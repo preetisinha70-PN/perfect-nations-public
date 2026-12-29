@@ -1,0 +1,737 @@
+{
+  "nation": "Malawi",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Chikondi Phiri",
+    "role": "Nation Steward of Malawi"
+  },
+  "population": 22216120,
+  "hero": {
+    "lead": "A nation of 22.2 million beside a lake with more fish species than almost anywhere on Earth, where fewer than one citizen in six has electricity.",
+    "stats": [
+      {
+        "value": "15.6%",
+        "label": "With electricity, 2024"
+      },
+      {
+        "value": "350+",
+        "label": "Mbuna fish species in the lake"
+      },
+      {
+        "value": "79%",
+        "label": "Of electricity from renewables, 2023"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From irrigation to hydropower on the Shire.",
+    "record": [
+      {
+        "value": "90.9%",
+        "money": false,
+        "text": "Public debt stock, percent of GDP, December 2025: K23.9 trillion, 65 percent of it domestic",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.finance.gov.mw/documents/uploads/2026-03/Doc%201_2026-27%20Budget%20Policy%20Statement_0.pdf"
+      },
+      {
+        "value": "$350M",
+        "money": true,
+        "text": "Mpatamanga Hydropower Storage Project: IDA grant for 358.5 MW on the Shire River, May 2025",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/15/malawi-afe-world-bank-approves-grant-financing-for-landmark-358-5-megawatt-mpatamanga-hydropower-storage-project"
+      },
+      {
+        "value": "SDR 187.1M",
+        "money": true,
+        "text": "ASCENT Malawi, about $245.8 million: power for more than 4 million people and clean cooking for 650,000, signed January 2025",
+        "source": "World Bank, 2025",
+        "url": "https://documents1.worldbank.org/curated/en/099012425082511126/pdf/P50246415317d40341a7fb1d7035f668740.pdf"
+      },
+      {
+        "value": "$150M",
+        "money": true,
+        "text": "Malawi Electricity Access Project: nearly two million people gained electricity, World Bank results of May 2026",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P164331"
+      },
+      {
+        "value": "$210M",
+        "money": true,
+        "text": "Shire Valley Transformation Program, Phase 1: Plus Phase 2, $134m, June 2022",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P158805"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "granted",
+        "name": "Integrated Social Protection for Resilience and Opportunity Project (INSPIRE-O)",
+        "detail": "Announced 17 September 2026 · Grant · IDA $110 million · Malawi Social Protection Multi-Donor Trust Fund $46.7 million · Global Shield Financing Facility $9.2 million",
+        "amount": "$165.9M",
+        "money": true,
+        "note": "Safety nets and public works in all 25 districts and four cities",
+        "text": "Expands adaptive safety nets built on the Social Cash Transfer Program, pays for climate-smart, labour-intensive public works, and upgrades the social registry, management information system and digital payments. Extra drought-responsive financing targets the 10 most drought-prone districts, in a nation where 81.6% of people are moderately or severely food insecure (FAO, 2024).",
+        "by": [
+          "World Bank",
+          "Malawi Social Protection Multi-Donor Trust Fund",
+          "Global Shield Financing Facility"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/17/malawi-world-bank-grant-financing-to-improve-resilience-to-climate"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Transforming High-potential Resilient Value Chains (M-THRiVE)",
+        "detail": "Approved 6 May 2026 · IDA · P508803",
+        "amount": "$50M",
+        "money": true,
+        "note": "High-potential, resilient value chains",
+        "text": "An IDA operation for high-potential, resilient value chains, approved on 6 May 2026. Value chains are where farm work becomes income, in a nation where 75.4% of people live below US$3.00 a day (World Bank, 2019).",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/Malawi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Governance to Enable Service Delivery Project (GESD 2.0)",
+        "detail": "Announced 24 April 2026 · IDA grant",
+        "amount": "$80M",
+        "money": true,
+        "note": "Performance grants for 28 district and 4 municipal councils",
+        "text": "Pays performance-based grants to local authorities that meet set standards, for classrooms, health facilities, water points and community works, and trains council staff in procurement and financial management. Councils deliver most of the services behind the BASE standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/04/24/malawi-world-bank-group-approves-grant-financing-to-strengthen-local-governance-and-improve-public-services"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Resilient and Strategic Transport Operational Enhancement Project (RESTORE)",
+        "detail": "Approved 4 September 2025 · IDA · P500625",
+        "amount": "$65M",
+        "money": true,
+        "note": "A more resilient strategic transport network",
+        "text": "An IDA transport operation, approved on 4 September 2025, to make Malawi’s strategic transport network more resilient and better run. A landlocked nation depends on its roads and corridors for food, fuel and medicines.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/Malawi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Mpatamanga Hydropower Storage Project",
+        "detail": "Approved 15 May 2025 · IDA grant · 358.5 MW on the Shire River · Total cost expected above $1.5 billion",
+        "amount": "$350M",
+        "money": true,
+        "note": "1,544 GWh of clean power a year, subject to private financing",
+        "text": "A public-private partnership co-developed by the Government of Malawi and IFC, with EDF and SN Malawi (British International Investment, Norfund and TotalEnergies) as strategic sponsors. Its main and regulating dams would generate and store power for peak demand, in a nation where 15.6% of citizens have electricity.",
+        "by": [
+          "World Bank",
+          "IFC"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/15/malawi-afe-world-bank-approves-grant-financing-for-landmark-358-5-megawatt-mpatamanga-hydropower-storage-project"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT Malawi)",
+        "detail": "IDA grant SDR 187.1 million · Financing agreement signed 24 January 2025 · Multiphase programme",
+        "amount": "SDR 187.1M",
+        "money": true,
+        "note": "About $245.8 million; power for more than 4 million people",
+        "text": "Electricity for more than 4 million people and 1,280 schools and health facilities, and clean cooking for 650,000 Malawians, with ESMAP co-financing the clean cooking component. Clean cooking is the standard that holds Malawi’s Coverage at 2; at least $34 million of private finance is expected for off-grid power.",
+        "by": [
+          "World Bank",
+          "ESMAP"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099012425082511126/pdf/P50246415317d40341a7fb1d7035f668740.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "First Growth and Resilience Development Policy Operation with a Catastrophe Deferred Drawdown Option",
+        "detail": "Approved 12 December 2023 · Development policy lending",
+        "amount": "$137M",
+        "money": true,
+        "note": "Funds that can be drawn when a disaster strikes",
+        "text": "Budget support for reforms, with a contingent line that pays out after a declared disaster.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P175072"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Water and Sanitation Project I",
+        "detail": "Approved 23 March 2023 · Investment project financing",
+        "amount": "$145M",
+        "money": true,
+        "note": "Water and sanitation",
+        "text": "Improves water and sanitation services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178954"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Emergency Project to Protect Essential Health Services",
+        "detail": "Approved 21 December 2022 · Investment project financing",
+        "amount": "$100M",
+        "money": true,
+        "note": "Primary care",
+        "text": "Protects essential health services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180231"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Malawi Education Reform Program",
+        "detail": "Approved 27 August 2021 · Investment project financing",
+        "amount": "$150M",
+        "money": true,
+        "note": "About 59 pupils per teacher",
+        "text": "Supports reform in primary schools.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174329"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Social Support for Resilient Livelihoods Project",
+        "detail": "Approved 10 December 2019 · Investment project financing",
+        "amount": "$142M",
+        "money": true,
+        "note": "Plus additional financing of $187.5m and $160.6m, 2022",
+        "text": "Cash transfers and livelihood support for poor households.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169198"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Malawi Electricity Access Project",
+        "detail": "Approved 20 June 2019 · Investment project financing",
+        "amount": "$150M",
+        "money": true,
+        "note": "Nearly two million people gained electricity",
+        "text": "Connected more than 190,000 households to the grid and installed nearly 257,000 solar home systems: nearly two million people gained electricity, against a target of 1.6 million (World Bank, May 2026). Energy is the standard that sets Malawi’s Coverage.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P164331"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Shire Valley Transformation Program, Phase 1",
+        "detail": "Approved 18 October 2017 · Investment project financing",
+        "amount": "$210M",
+        "money": true,
+        "note": "Plus Phase 2, $134m, June 2022",
+        "text": "Brings irrigation and land tenure to the Shire Valley, raising farm incomes.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P158805"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "granted",
+        "name": "Enhancing Climate-Adapted Agricultural Productivity through Improved Water Management (CAWMA)",
+        "detail": "Announced 23 June 2026 · ADF Climate Action Window grant · Total project $14.41 million · June 2026 to September 2031",
+        "amount": "$8.49M",
+        "money": true,
+        "note": "Three irrigation schemes rebuilt after Cyclone Freddy",
+        "text": "Rebuilds and climate-proofs three irrigation schemes covering 180 hectares in Phalombe and Thyolo, the districts hit hardest by Cyclone Freddy in 2023, trains about 28,000 farmers and restores 650 hectares of catchment. At least 40% of direct beneficiaries are to be women.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202606230799.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "granted",
+        "name": "Rehabilitation of the Kapichira I and Nkula B Hydropower Plants",
+        "detail": "Announced 9 December 2025 · African Development Fund grant · Kapichira I 64 MW · Nkula B 100 MW · Initiative of $118.7 million",
+        "amount": "$22.9M",
+        "money": true,
+        "note": "Annual generation from 916 to 1,426 GWh",
+        "text": "Rehabilitates Kapichira I in Chikwawa District and Nkula B, built in 1966, extending their operating life from 22 to 47 years and raising their annual generation from 916 to 1,426 GWh. Energy is the standard that sets Malawi’s Coverage.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202512100631.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Water-Energy Framework Loan Malawi",
+        "detail": "Approved 9 July 2024 · Signed 23 July 2025 · €90 million and €30 million · EU investment grants",
+        "amount": "€120M",
+        "money": true,
+        "note": "Solar pumping, storage and kiosks for the four water boards",
+        "text": "Finances investments by the Lilongwe, Central Region, Northern Region and Southern Region Water Boards: pumps powered mainly by solar plants, more storage, water kiosks and house connections in low-income areas, and SCADA systems and better meter reading. Only 18.2% of Malawians have safely managed drinking water (WHO/UNICEF, 2024).",
+        "by": [
+          "European Investment Bank",
+          "European Commission"
+        ],
+        "url": "https://www.eib.org/en/projects/all/20220718"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Sustainable Agriculture Malawi: EIB loan to Centenary Bank for MSMEs",
+        "detail": "Signed 3 June 2026 · Up to €15 million proposed · Long-tenor funding and technical assistance",
+        "amount": "€7.5M",
+        "money": true,
+        "note": "Half for women-led businesses, half for sustainable agriculture",
+        "text": "Funds on-lending by Centenary Bank Malawi to micro and small enterprises with fewer than 10 employees. Half of the funds go to women-owned or women-led businesses, and half to enterprises in sustainable agriculture.",
+        "by": [
+          "European Investment Bank"
+        ],
+        "url": "https://www.eib.org/en/projects/all/20240001"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "IFC loan to Illovo Sugar Malawi",
+        "detail": "Approved 16 April 2025 · Signed 18 September 2025 · Invested 22 January 2026 · Local-currency-linked, 8 years · IDA Private Sector Window hedging",
+        "amount": "Up to $81M",
+        "money": true,
+        "note": "Phase 1 $36 million for irrigation at Nchalo; Phase 2 $45 million for the mill",
+        "text": "Phase 1 upgrades bulk irrigation at the Nchalo Sugar Estate and connects it to the World Bank’s Shire Valley Transformation Program; Phase 2 replaces a boiler and removes bottlenecks in the sugar mill. The loan offers local-currency-linked terms otherwise unavailable in Malawi, with hedging from the IDA Private Sector Window.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/49377/illovo-malawi"
+      },
+      {
+        "cat": "impact",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Acumen Hardest-to-Reach and Yellow Malawi",
+        "detail": "Announced 19 September 2024 · blended-currency loan in two tranches of $1 million each: the first disbursed in US dollars and repaid in Malawian Kwacha, the second disbursed and repaid in US dollars · a subsidy from the TCX EU Market Creation Facility lowers the hedging cost",
+        "amount": "$2 million",
+        "money": true,
+        "note": "Energy access for 182,000 people",
+        "text": "A blended-currency loan from Acumen’s Hardest-to-Reach initiative to Yellow, an off-grid solar distributor in Malawi, for its purchases of solar home system inventory. About 145,000 of the 182,000 people it aims to reach would gain energy for the first time. It serves the energy standard.",
+        "by": [
+          "Acumen"
+        ],
+        "url": "https://acumen.org/news/acumens-hardest-to-reach-initiative-provides-innovative-blended-currency-loan-to-yellow-malawi-to-support-energy-access/"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2017",
+        "figure": "$160M",
+        "money": true,
+        "title": "Gravity-fed irrigation for the Shire Valley",
+        "text": "Approved 18 October 2017: US$160 million from IDA to provide access to reliable gravity fed irrigation and drainage services in the Shire Valley.",
+        "source": "World Bank",
+        "url": "https://documents1.worldbank.org/curated/en/099121823132519421/pdf/P158805059106106d0b7cd046520b7c8116.pdf"
+      },
+      {
+        "year": "2019",
+        "figure": "$150M",
+        "money": true,
+        "title": "Wider access to electricity",
+        "text": "US$150 million in total: an IDA credit of US$144.0 million and an IDA grant of SDR 4.4 million, US$6.0 million equivalent, to increase access to electricity.",
+        "source": "World Bank",
+        "url": "https://documents1.worldbank.org/curated/en/520771561341715792/pdf/Malawi-Electricity-Access-Project.pdf"
+      },
+      {
+        "year": "2023",
+        "figure": "SDR 131.86M",
+        "money": true,
+        "title": "An IMF arrangement for stability",
+        "text": "Approved 15 November 2023: a 48-month Extended Credit Facility of SDR 131.86 million, which aimed to support Malawi’s reform agenda to restore macroeconomic stability.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/news/articles/2023/11/15/pr23394-malawi-exec-board-2nd-review-ssmp-involvement-approved-48-month-arrangement-ecf"
+      },
+      {
+        "year": "2024",
+        "figure": "$57.6M",
+        "money": true,
+        "title": "Disaster finance, released in a crisis",
+        "text": "A quick-release grant through the Cat DDO approved in December 2023, made available after the national disaster declared on 23 March 2024, amid El Niño conditions.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/04/26/malawi-afe-world-bank-provides-additional-support-to-assist-food-crisis-response"
+      },
+      {
+        "year": "2025",
+        "figure": "$350M",
+        "money": true,
+        "title": "An IDA grant for Shire hydropower",
+        "text": "Approved 15 May 2025: a $350 million IDA grant for the 358.5 MW Mpatamanga project, to deliver 1,544 GWh a year, subject to the mobilization of private financing.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/15/malawi-afe-world-bank-approves-grant-financing-for-landmark-358-5-megawatt-mpatamanga-hydropower-storage-project"
+      },
+      {
+        "year": "2026",
+        "figure": "$165.9M",
+        "money": true,
+        "title": "Safety nets for every district",
+        "text": "Newly approved, announced on 17 September 2026: a grant project with $110 million from IDA, to benefit vulnerable households across all 25 districts and four cities.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/17/malawi-world-bank-grant-financing-to-improve-resilience-to-climate"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Lake",
+        "figure": "350+",
+        "money": false,
+        "label": "Mbuna species, all but five endemic",
+        "text": "A World Heritage site since 1984, and a fishery and a coast for millions.",
+        "alt": "Lake Malawi at dawn",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Lake-Malawi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Lake-Malawi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Shire River",
+        "figure": "79%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023, IRENA",
+        "text": "Clean power, reaching 15.6% of citizens. The gap is the grid, not the source.",
+        "alt": "The Shire River and its hydropower",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Shire-River-Malawi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Shire-River-Malawi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "65.0%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Maize, tobacco and tea, while a quarter of people are undernourished.",
+        "alt": "Maize and tobacco fields in Malawi",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Malawi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Malawi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "22.0%",
+        "money": false,
+        "label": "Of land under forest, 2024",
+        "text": "Woodland that protects the watersheds feeding the Shire.",
+        "alt": "Forest on the Zomba Plateau",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Malawi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Malawi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "22.2m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "More than four in five live in the countryside.",
+        "alt": "A market in Lilongwe",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Malawi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Malawi-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-16",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Ulangizi, an AI farm adviser",
+        "who": "Opportunity International",
+        "status": "In use",
+        "text": "In 2024, an AI chatbot delivered real-time, region-specific farming advice to farmers in rural Malawi; thousands of farmers used it in its first year.",
+        "source": "Opportunity International, 25 February 2025",
+        "url": "https://opportunity.org/news/blog/2025/february/how-ai-is-revolutionizing-smallholder-farming"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Malawi.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Illovo Sugar Malawi",
+        "text": "A sugar producer whose estates include Nchalo in the Shire Valley, employing more than 10,000 people directly and about 5,000 more through its supply chain. IFC lent it US$36 million in 2025 to upgrade irrigation.",
+        "source": "IFC, 2025",
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-partners-with-illovo-sugar-malawi-to-drive-sustainable-agriculture-and-job-cre"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Habitat for Humanity Malawi",
+        "text": "Working in Malawi since 1986, it has partnered with almost 133,600 families to reach decent housing, and builds homes, sanitation and water facilities for vulnerable rural families, with a Blantyre centre that trains young people in construction.",
+        "source": "Habitat for Humanity, FY2025",
+        "url": "https://www.habitat.org/sites/default/files/Malawi_Country_profile%20FY25%201.pdf"
+      },
+      {
+        "standard": "Education",
+        "name": "Imagine Worldwide (BEFIT)",
+        "text": "A non-profit partner of BEFIT, the Government of Malawi’s programme of solar-powered tablets for foundational learning in public primary schools: 811,500 students and 1,088 schools reached, and 18,000 teachers trained.",
+        "source": "Imagine Worldwide, 2026",
+        "url": "https://imagineworldwide.org/our-work/malawi"
+      },
+      {
+        "standard": "Health",
+        "name": "Mwaiwathu Private Hospital",
+        "text": "A private hospital in Blantyre, rated five stars in 2025 under the Ministry of Health and Sanitation’s Step Wise Quality Improvement Programme, up from three stars in 2024.",
+        "source": "The Nation, 2025",
+        "url": "https://mwnation.com/mwaiwathu-blantyre-adventist-hospitals-get-5-star-ratings/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Select Africa",
+        "text": "A microfinance institution lending to civil servants and other low-income earners in Malawi, Lesotho and Eswatini, for small businesses, farming, school costs and homes. Swedfund lent it up to US$15 million in September 2025.",
+        "source": "Swedfund, 2025",
+        "url": "https://www.swedfund.se/en/investments-and-projects/select-africa"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 2.0,
+    "set_by": "Energy",
+    "gap": "~22m",
+    "gap_text": "Malawians who cook without clean fuel or technology: almost everyone.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 18.4,
+      "display": "18.4%",
+      "note": "Not food insecure; 81.6% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MW"
+    },
+    {
+      "name": "Water",
+      "value": 18.2,
+      "display": "18.2%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MW"
+    },
+    {
+      "name": "Shelter",
+      "value": 46.2,
+      "display": "46.2%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MW"
+    },
+    {
+      "name": "Energy",
+      "value": 2.0,
+      "display": "2",
+      "note": "2% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MW"
+    },
+    {
+      "name": "Education",
+      "value": 24.4,
+      "display": "24.4",
+      "note": "Lower-secondary completion; reading data not published",
+      "source": "UNESCO, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MW"
+    },
+    {
+      "name": "Health",
+      "value": 52.0,
+      "display": "52",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MWI"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 24.6,
+      "display": "24.6%",
+      "note": "Above US$3.00 a day; 75.4% live below it, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=MW"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "source": "World Bank",
+      "dn": 240,
+      "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+      "dn_figure": "$2.1bn",
+      "dn_an": 27
+    },
+    {
+      "date": "2026-12-18",
+      "label": "18 Dec 2026",
+      "title": "African Development Fund grants Malawi US$30 million to mitigate the impact of El Niño and rising import costs on farmers",
+      "highlight": "US$30 million",
+      "url": "https://www.afdb.org/en/news-and-events/african-development-fund-grants-malawi-us30-99554",
+      "source": "African Development Bank",
+      "dn": 248,
+      "dn_title": "African Development Fund grants Malawi US$30 million to shield farmers from El Niño",
+      "dn_figure": "US$30m"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec 2026",
+      "title": "BII deepens long-standing partnership with ETG to support more farmers and strengthen food security across Africa",
+      "highlight": "",
+      "url": "https://www.bii.co.uk/en/news-insight/news/bii-announces-1-7-billion-commitment-to-india-at-14th-uk-india-economic-and-financial-dialogue-2/",
+      "source": "British International Investment",
+      "dn": 201,
+      "dn_title": "BII lends ETG US$100 million, sustainability-linked, for fertiliser and farm inputs",
+      "dn_figure": "$100m"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "Malawi to extend repayment periods on about $6.4 billion of domestic debt",
+      "highlight": "$6.4 billion",
+      "url": "https://www.cnbcafrica.com/2026/malawi-to-extend-repayment-periods-on-about-6-4-billion-of-domestic-debt",
+      "source": "CNBC Africa",
+      "dn": 136,
+      "dn_title": "Malawi moves to extend repayment on 10.98 trillion kwacha of domestic Treasury Notes",
+      "dn_figure": "MWK 10.98trn"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "10 Nov 2026",
+      "title": "Over 600,000 businesses to benefit as MAIIC rolls out K42bn rural finance facility",
+      "highlight": "K42bn",
+      "url": "https://www.nyasatimes.com/over-600000-businesses-to-benefit-as-maiic-rolls-out-k42bn-rural-finance-facility/",
+      "source": "Nyasa Times"
+    },
+    {
+      "date": "2026-10-09",
+      "label": "9 Oct 2026",
+      "title": "Malawi Govt Says Kwacha Devaluation Not Part of IMF Negotiations",
+      "highlight": "",
+      "url": "https://allafrica.com/stories/202610090093.html",
+      "source": "Nyasa Times (via allAfrica)"
+    },
+    {
+      "date": "2026-09-17",
+      "label": "17 Sep 2026",
+      "title": "Malawi: World Bank Group Approves Grant Financing to Improve Resilience to Climate and Economic Shocks and Create Pathways to More Jobs",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/09/17/malawi-world-bank-grant-financing-to-improve-resilience-to-climate",
+      "source": "World Bank"
+    },
+    {
+      "date": "2026-09-09",
+      "label": "9 Sep 2026",
+      "title": "AfDB opens new funding window for Malawi",
+      "highlight": "",
+      "url": "https://mwnation.com/afdb-opens-new-funding-window-for-malawi/",
+      "source": "The Nation (Nation Online)"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-03T04:19Z",
+  "reviewed": "2026-11-15T07:29Z",
+  "brief": {
+    "about": "The Malawi Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Malawi Blueprint · In brief",
+    "heading": "Grant finance for power and resilience. Energy still out of reach.",
+    "text": "Malawi finances its development with its partners: in May 2025 the World Bank approved a $350 million IDA grant for the Mpatamanga Hydropower Storage Project on the Shire River, and in April 2024, after a national disaster was declared, it made available a $57.6 million grant through a Catastrophe Deferred Drawdown Option. The BASE standards are far from reach: 81.6% are moderately or severely food insecure (FAO, 2024) and 18.2% have safely managed drinking water (WHO/UNICEF, 2024). Energy is furthest: 15.6% have electricity and 2% cook with clean fuels and technology (World Bank, 2024). The Blueprint: finance built on the Shire River, the lake, the land and the forest can bring clean power and clean cooking to every home.",
+    "link": {
+      "text": "The Data Room for Malawi",
+      "url": "https://perfectnations.com/blueprints/malawi/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2025 (the $350 million IDA grant for the Mpatamanga Hydropower Storage Project, approved 15 May 2025)",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/15/malawi-afe-world-bank-approves-grant-financing-for-landmark-358-5-megawatt-mpatamanga-hydropower-storage-project"
+      },
+      {
+        "text": "World Bank, 2024 (the $57.6 million quick-release grant through the Cat DDO, made available after the national disaster declared on 23 March 2024)",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/04/26/malawi-afe-world-bank-provides-additional-support-to-assist-food-crisis-response"
+      },
+      {
+        "text": "FAO, 2024 (81.6% of Malawians moderately or severely food insecure)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MW"
+      },
+      {
+        "text": "World Bank, 2024 (2% cook with clean fuels and technology)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MW"
+      }
+    ],
+    "checked": "2026-12-16"
+  }
+}

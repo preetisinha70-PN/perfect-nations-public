@@ -1,0 +1,608 @@
+{
+ "nation": "Timor-Leste",
+ "page_version": "1.0",
+ "updated": "2026-11-22",
+ "steward": {
+  "name": "Ermelinda Soares",
+  "role": "Nation Steward of Timor-Leste"
+ },
+ "population": 1418517,
+ "hero": {
+  "lead": "A young nation of 1.4 million whose Petroleum Fund held $18.43 billion at the end of June 2026, about nine times its non-oil economy on IMF figures, while only one Timorese in five cooks with clean fuel.",
+  "stats": [
+   {
+    "value": "$18.43bn",
+    "label": "Petroleum Fund, 30 June 2026"
+   },
+   {
+    "value": "13.3%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "4%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a port to the first solar plant.",
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$278.3M",
+    "money": true,
+    "title": "An international port in Tibar",
+    "text": "Made official in Dili on 3 June 2016: a public-private partnership with the Bolloré consortium, US$148.85 million from Bolloré and US$129.45 million from the Government.",
+    "source": "Government of Timor-Leste",
+    "url": "https://timor-leste.gov.tl/?lang=en&n=1&p=15648"
+   },
+   {
+    "year": "2019",
+    "figure": "$20.8M",
+    "money": true,
+    "title": "The first Green Climate Fund project",
+    "text": "Approved on 8 July 2019: Timor-Leste’s first GCF-funded project, a grant through UNDP for climate resilient building measures to improve small-scale rural infrastructure.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp109"
+   },
+   {
+    "year": "2022",
+    "figure": "$121M",
+    "money": true,
+    "title": "Drinking water for East Dili",
+    "text": "Approved on 25 May 2022: a US$121 million concessional IDA credit to expand the existing water supply system, to provide drinking water to 82,380 people in East Dili.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/05/25/timor-leste-s-capital-water-supply-set-for-major-upgrade"
+   },
+   {
+    "year": "2024",
+    "figure": "¥3,093M",
+    "money": true,
+    "title": "A grant for the national hospital",
+    "text": "Signed on 20 August 2024: a JICA grant of up to ¥3,093 million for buildings and medical equipment at Guido Valadares, the only tertiary level hospital in the country.",
+    "source": "JICA",
+    "url": "https://www.jica.go.jp/english/information/press/2024/20240819_31.html"
+   },
+   {
+    "year": "2025",
+    "figure": "$78M",
+    "money": true,
+    "title": "The road to the southern coast",
+    "text": "Announced on 15 December 2025: a $75 million ADB loan and a $3 million grant, signed for the national road network connecting the eastern region to the southern coast.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-timor-leste-sign-78-million-financing-upgrade-national-road-network"
+   },
+   {
+    "year": "2026",
+    "figure": "20 years",
+    "money": false,
+    "title": "The first independent power producer",
+    "text": "Issued on 11 November 2026: a MIGA political risk insurance guarantee for 20 years, supporting the first independent power producer, a 73.7 megawatt-AC solar plant.",
+    "source": "MIGA",
+    "url": "https://www.miga.org/press-release/miga-backs-landmark-investment-support-energy-transition-and-sustainable-growth-timor"
+   }
+  ],
+  "record": [
+   {
+    "value": "$18.43bn",
+    "money": true,
+    "text": "Petroleum Fund balance at 30 June 2026, up from $18.31 billion in March",
+    "source": "Central Bank of Timor-Leste, 2026",
+    "url": "https://www.bancocentral.tl/uploads/documentos/documento_1786069835_6085.pdf"
+   },
+   {
+    "value": "$85.7M",
+    "money": true,
+    "text": "Financing for the first utility-scale solar and battery storage project, 73.7 MW of solar and 80.2 MWh of storage, announced in July 2026",
+    "source": "ADB, 2026",
+    "url": "https://www.adb.org/news/adb-and-partners-power-timor-leste-energy-future-landmark-investment-solar-and-battery-storage"
+   },
+   {
+    "value": "A$146.6M",
+    "money": true,
+    "text": "Australian development assistance budgeted for 2026–27, up from A$135.9 million in 2025–26",
+    "source": "DFAT, 2026",
+    "url": "https://www.dfat.gov.au/sites/default/files/oda-development-budget-summary-2026-27.pdf"
+   },
+   {
+    "value": "13.3%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/TLS"
+   },
+   {
+    "value": "4%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/TLS"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Held",
+    "tone": "active",
+    "name": "Petroleum Fund of Timor-Leste",
+    "detail": "Central Bank of Timor-Leste · Quarterly report, 30 June 2026",
+    "amount": "$18.43bn",
+    "money": true,
+    "text": "The nation’s savings from oil and gas, invested abroad and drawn on by Parliament for each budget.",
+    "by": [
+     "Ministry of Finance",
+     "Central Bank of Timor-Leste"
+    ],
+    "url": "https://www.bancocentral.tl/uploads/documentos/documento_1786069835_6085.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Dili Water Supply Project",
+    "detail": "World Bank · approved 25 May 2022 · project P176687 · principal US$121,000,000",
+    "amount": "$121M",
+    "money": true,
+    "note": "An older instrument, approved in 2022; World Bank commitments to Timor-Leste total US$354.5 million across 16 IBRD and IDA projects (31 October 2026)",
+    "text": "World Bank financing of US$121 million for the water supply of Dili, the capital. It serves the water standard: 87.3% of Timorese have basic drinking water, and safely managed water is not yet measured.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/Timor-Leste"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Coffee and Agroforestry Livelihood Improvement Project, additional financing",
+    "detail": "ADB · approved 26 June 2026 · $4 million grant from the Asian Development Fund · $950,000 grant from the Green Climate Fund, Community Resilience Partnership Program",
+    "amount": "$4.95M",
+    "money": true,
+    "note": "Extends support to between 2,000 and 4,000 farming households in six municipalities",
+    "text": "Grant financing that scales up farmer training and resilient agroforestry, coffee quality and marketing, adaptation to climate shocks and livelihood support for women and youth. It serves the food and livelihood standards: 53.7% of Timorese are moderately or severely food insecure.",
+    "by": [
+     "Asian Development Bank",
+     "Green Climate Fund"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-additional-financing-strengthen-resilient-coffee-livelihoods-timor-leste"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Workforce Skills Development Project",
+    "detail": "ADB · grant agreement signed in Dili 12 December 2025 · Japan Fund for Prosperous and Resilient Asia and the Pacific",
+    "amount": "$3M",
+    "money": true,
+    "note": "Priority trades include construction, automotive and mechanics",
+    "text": "A grant, administered by ADB and funded by Japan, that improves teaching and learning at selected technical and vocational institutions and aligns curricula and certification with the needs of industry, with fair access for women and marginalised groups. It serves the education and livelihood standards.",
+    "by": [
+     "Asian Development Bank",
+     "Government of Japan"
+    ],
+    "url": "https://www.adb.org/tet/news/adb-boost-workforce-skills-development-timor-leste"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Dili West Water Supply Project",
+    "detail": "ADB · approved 20 September 2022 · loans signed 25 October 2022 · two treatment plants, 13 groundwater wells, five service reservoirs, 320 km of new water mains",
+    "amount": "$127M",
+    "money": true,
+    "note": "An older instrument, signed in 2022; to benefit 36,200 households and commercial establishments in Dili",
+    "text": "ADB loans for climate-resilient water infrastructure in Dili and for operational upgrades at the state water utility, Bee Timor-Leste, with regulatory guidelines for the National Authority for Water and Sanitation. It carries the water standard in the capital.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-127-million-loans-improve-dili-water-supply-network"
+   },
+   {
+    "cat": "bilat",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Australian development assistance, 2026–27",
+    "detail": "Australian Government · total ODA budget estimate 2026–27 · bilateral program A$98.7M · A$135.9M in 2025–26",
+    "amount": "A$146.6M",
+    "money": true,
+    "note": "Australia describes itself as Timor-Leste’s largest development partner",
+    "text": "Australia’s total official development assistance to Timor-Leste in its 2026–27 development budget. Its programme ensures the continuation of school feeding and vaccination programmes and supports the National Village Development Program (PNDS), whose works include clean water in Aileu; these serve the food, health and water standards.",
+    "by": [
+     "Australian Government",
+     "DFAT"
+    ],
+    "url": "https://www.dfat.gov.au/sites/default/files/oda-development-budget-summary-2026-27.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Improvement of Guido Valadares National Hospital",
+    "detail": "JICA · grant agreement signed in Dili 20 August 2024 · maximum grant ¥3,093 million · new buildings, medical equipment and consulting services",
+    "amount": "¥3,093M",
+    "money": true,
+    "note": "The only tertiary-level hospital in Timor-Leste",
+    "text": "A Japanese grant to build and equip the national referral hospital in Dili, to strengthen its capacity to deliver services and the quality of its medical care. It carries the health standard, where the WHO service coverage index stands at 48.",
+    "by": [
+     "JICA",
+     "Government of Japan"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2024/20240819_31.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Financing Sustainable Agriculture in Timor-Leste, credit line to KIF",
+    "detail": "European Investment Bank · approved 15 September 2026 · proposed EIB finance about €10 million · intermediary Kaebauk Investimentu no Finansas SA · credit lines · signature not yet listed",
+    "amount": "€10M",
+    "money": true,
+    "note": "Women’s economic empowerment is a cross-cutting priority",
+    "text": "A credit line through the microfinance institution Kaebauk Investimentu no Finansas for sustainable agriculture and the blue economy, aimed at underserved rural people, farmers, small traders and micro-enterprises. It serves the livelihood and food standards.",
+    "by": [
+     "European Investment Bank",
+     "Kaebauk Investimentu no Finansas"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250288"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Timor Solar Independent Power Project, Manatuto",
+    "detail": "Announced 27 and 28 July 2026 · JICA loan agreement signed 28 July 2026 · IFC $19M · ADB $12.2M · JICA $12.2M · ADB LEAP2 and CANPA $21.2M · IDA Private Sector Window and IFC Concessional Capital Window $21.2M · MIGA 20-year political risk insurance",
+    "amount": "$85.7M",
+    "money": true,
+    "note": "73.7 MW-AC of solar and 80.2 MWh of battery storage, selling to EDTL under a 25-year power purchase agreement; output equal to the use of about 80,000 households",
+    "text": "The first utility-scale solar and battery storage project in Timor-Leste and its first independent power producer, sponsored by EDF power solutions and I-Environment Investments Pacific, an ITOCHU subsidiary, and run by Manatuto Renewables Power. It carries the energy standard, toward the national goal of meeting 50% of energy needs from renewable sources by 2030.",
+    "by": [
+     "IFC",
+     "Asian Development Bank",
+     "JICA",
+     "IDA Private Sector Window",
+     "MIGA",
+     "Government of Canada",
+     "EDF power solutions",
+     "I-Environment Investments Pacific"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/07/28/development-partners-power-timor-leste-s-energy-future-with-landmark-investment"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Petroleum Fund",
+    "figure": "$18.43bn",
+    "money": true,
+    "label": "Savings from oil and gas, 30 June 2026",
+    "text": "A sovereign fund larger than the economy many times over: the nation’s endowment.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-petroleum-fund-timor-leste-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-petroleum-fund-timor-leste-300x225.jpg",
+    "alt": "The waterfront of Dili at dusk, with white buildings and palms along the bay and green hills behind, Timor-Leste"
+   },
+   {
+    "name": "The Forest",
+    "figure": "71%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest across seven tenths of the land, and coffee grown in its shade.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-timor-leste-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-timor-leste-300x225.jpg",
+    "alt": "Coffee growing in the shade of tall trees on forested mountain slopes, with mist in the valleys, Timor-Leste"
+   },
+   {
+    "name": "The People",
+    "figure": "1.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "33.1% are under fifteen: a young nation with its working life ahead.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-timor-leste-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-timor-leste-300x225.jpg",
+    "alt": "A shaded market street in Dili with fruit and vegetable stalls under large trees and the sea beyond, Timor-Leste"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "64%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Reefs of the Coral Triangle and mountain trails: a visitor economy still to grow.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-timor-leste-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-timor-leste-300x225.jpg",
+    "alt": "A turquoise reef and white beach seen from a hillside trail on Atauro Island, with the mountains of Timor across the strait, Timor-Leste"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "23%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-timor-leste-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-timor-leste-300x225.jpg",
+    "alt": "Green rice fields on a valley floor with maize plots, coconut palms and steep forested hills behind, Timor-Leste"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-25",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI-read X-rays on a TB van",
+    "who": "Ministry of Health, supported by WHO with the Global Fund",
+    "status": "In use",
+    "text": "Handed over to the Ministry of Health on 5 August 2022 and deployed in Dili: a TB laboratory on wheels whose digital X-ray films are read with artificial intelligence.",
+    "source": "WHO, 29 August 2022",
+    "url": "https://www.who.int/timorleste/news/detail/29-08-2022-a-tb-laboratory-on-wheels-in-timor-leste"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Machine learning to target social protection",
+    "who": "MSSI, INETL and the World Food Programme",
+    "status": "Pilot",
+    "text": "A Proxy Means Test with machine-learning enhancement assesses household vulnerability in a household census in Covalima, Ermera and Oecusse, starting in March 2026.",
+    "source": "INETL, 11 February 2026",
+    "url": "https://inetl-ip.gov.tl/2026/02/11/timor-leste-launches-innovative-data-based-initiative-to-improve-and-modernize-the-national-social-protection-system/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Timor-Leste.",
+  "items": [
+   {
+    "standard": "Energy",
+    "name": "Raw Material",
+    "text": "A social enterprise that works to maximise profits for smallholder coffee farmers, bringing solar-powered wet mills, drying and electric pulpers with battery storage to the off-grid communities of Koileki and Raimutin, with surplus power for household use.",
+    "source": "Engineers Without Borders Australia, 2025",
+    "url": "https://ewb.org.au/blog/2025/08/20/utilising-solar-power-for-better-coffee-in-off-grid-timor-leste-communities/"
+   },
+   {
+    "standard": "Health",
+    "name": "Cooperativa Café Timor",
+    "text": "A coffee cooperative formed in 2000 that pays farmers guaranteed prices 40 per cent above market prices and hosts seven Clinik Café Timor clinics that provide free health services to smallholder families.",
+    "source": "RSIS, 2026",
+    "url": "https://rsis.edu.sg/wp-content/uploads/2026/06/CO26135.pdf"
+   },
+   {
+    "standard": "Education",
+    "name": "Pro-ema Restaurant School",
+    "text": "A restaurant school in Dili that teaches culinary skills for careers in the food industry to young people from low-income backgrounds who have faced violence and abuse, within an organisation that also runs a beauty salon and an inn.",
+    "source": "The Star, 2025",
+    "url": "https://www.thestar.com.my/lifestyle/travel/2025/07/02/4-timor-leste-social-enterprises-that-empower-youth-and-women"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kaebauk Investimentu no Finansas (KIF)",
+    "text": "A microfinance institution with a loan portfolio of over US$28 million, reaching about 18,464 clients, 58% of them women, with financial services across the country.",
+    "source": "responsAbility, 2024",
+    "url": "https://insights.responsability.com/client-documents/en-global-package/case-study-kif"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Cooperativa Comercio Agricola de Timor (C-CAT)",
+    "text": "A Fairtrade-certified coffee cooperative whose 1,501 farmer members grow coffee on 2,481.5 hectares, and which has used its Fairtrade Premium to build community water tanks and spring-water systems and buy processing equipment.",
+    "source": "Fairtrade, 2026",
+    "url": "https://www.fairtrade.net/napp-en/transforming-coffee-communities-in-timor-leste--a-fairtrade-prem.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Agora Food Studio",
+    "text": "A gastronomic social enterprise in Dili, co-founded in 2016, whose restaurant and café promote local food and fund the mentoring of local youths to become leaders and entrepreneurs.",
+    "source": "The Star, 2025",
+    "url": "https://www.thestar.com.my/lifestyle/travel/2025/07/02/4-timor-leste-social-enterprises-that-empower-youth-and-women"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Biojoia de Atauro",
+    "text": "A cooperative on Atauro island formed by hearing-impaired women from impoverished backgrounds, who earn their living making handmade jewellery.",
+    "source": "The Star, 2025",
+    "url": "https://www.thestar.com.my/lifestyle/travel/2025/07/02/4-timor-leste-social-enterprises-that-empower-youth-and-women"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Boneca de Atauro",
+    "text": "A community-based enterprise on Atauro island, begun in 2006, whose members, 49 women and one boy, make and sell handmade dolls and bags and earn up to US$150 a month in busier months.",
+    "source": "The Star, 2025",
+    "url": "https://www.thestar.com.my/lifestyle/travel/2025/07/02/4-timor-leste-social-enterprises-that-empower-youth-and-women"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "81%",
+  "gap_text": "Of Timorese still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 46.3,
+   "display": "46.3%",
+   "note": "Not food insecure; 53.7% are moderately or severely food insecure",
+   "source": "FAO, 2021",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TL"
+  },
+  {
+   "name": "Water",
+   "value": 87.3,
+   "display": "87.3%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=TL"
+  },
+  {
+   "name": "Shelter",
+   "value": 66.1,
+   "display": "66.1%",
+   "note": "City dwellers outside slums; 33.9% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=TL"
+  },
+  {
+   "name": "Energy",
+   "value": 19.0,
+   "display": "19%",
+   "note": "19% cook with clean fuels and technology; 94.3% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TL"
+  },
+  {
+   "name": "Education",
+   "value": 88.3,
+   "display": "88.3",
+   "note": "88.3% of young people complete lower secondary school; 2020, dated",
+   "source": "World Bank, 2020",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=TL"
+  },
+  {
+   "name": "Health",
+   "value": 48.0,
+   "display": "48",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~TLS"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 28.6,
+   "display": "28.6%",
+   "note": "Above US$4.20 a day; 71.4% live below it, dated",
+   "source": "World Bank, 2014",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TL"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-08-07",
+   "title": "Timor-Leste Petroleum Fund rises to US$18.43 billion in Second Quarter",
+   "highlight": "US$18.43 billion",
+   "url": "https://en.tatoli.tl/2026/08/07/timor-leste-petroleum-fund-rises-to-us18-43-billion-in-second-quarter/17/",
+   "source": "Tatoli",
+   "label": "7 Aug 2026"
+  },
+  {
+   "date": "2026-07-27",
+   "label": "27 Jul 2026",
+   "title": "ADB and Partners Power Timor-Leste’s Energy Future with Landmark Investment in Solar and Battery Storage",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-and-partners-power-timor-leste-energy-future-landmark-investment-solar-and-battery-storage",
+   "source": "ADB"
+  },
+  {
+   "date": "2026-06-26",
+   "label": "26 Jun 2026",
+   "title": "ADB Approves Additional Financing to Strengthen Resilient Coffee Livelihoods in Timor-Leste",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-approves-additional-financing-strengthen-resilient-coffee-livelihoods-timor-leste",
+   "source": "ADB"
+  },
+  {
+   "date": "2025-12-15",
+   "label": "15 Dec 2025",
+   "title": "ADB, Timor-Leste Sign $78 Million Financing to Upgrade National Road Network",
+   "highlight": "$78 Million",
+   "url": "https://www.adb.org/news/adb-timor-leste-sign-78-million-financing-upgrade-national-road-network",
+   "source": "ADB"
+  },
+  {
+   "date": "2025-12-12",
+   "label": "12 Dec 2025",
+   "title": "ADB to Boost Workforce Skills Development in Timor-Leste",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-boost-workforce-skills-development-timor-leste",
+   "source": "ADB"
+  },
+  {
+   "date": "2025-09-30",
+   "title": "Land Reform Key to Unlocking Timor-Leste’s Economic Future, New World Bank Report Says",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/09/30/land-reform-key-to-unlocking-timor-leste-economic-future-new-world-bank-report-says",
+   "source": "World Bank",
+   "label": "30 Sep 2025"
+  },
+  {
+   "date": "2025-09-26",
+   "title": "IMF Executive Board Concludes 2025 Article IV Consultation for Timor-Leste",
+   "highlight": "",
+   "url": "https://www.imf.org/en/News/Articles/2025/09/25/pr-25315-timor-leste-imf-executive-board-concludes-2025-article-iv-consultation",
+   "source": "IMF",
+   "label": "26 Sep 2025"
+  },
+  {
+   "date": "2024-12-18",
+   "label": "18 Dec 2024",
+   "title": "ADB, Timor-Leste sign grant agreements to improve Climate Resilience and Rural Livelihoods",
+   "highlight": "",
+   "url": "https://en.tatoli.tl/2024/12/18/adb-timor-leste-sign-grant-agreements-to-improve-climate-resilience-and-rural-livelihoods/20/",
+   "source": "Tatoli"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-22T04:21Z",
+ "reviewed": "2026-11-21T07:26Z",
+ "symbols": [
+  {
+   "kicker": "National textile",
+   "title": "Tais",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/timor-leste-tais.svg",
+   "alt": "A tais, the hand-woven cloth, hanging from a rod, its bands of diamonds and zigzags around a large central diamond, with a fringe below, engraved in gold on deep teal",
+   "source": "Government of Timor-Leste, 2021",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=29803"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Pátria",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/timor-leste-anthem.svg",
+   "alt": "A sheet of music with a curled corner, its three staves carrying treble clefs and notes, for “Pátria”, the national anthem, engraved in gold on deep teal",
+   "source": "Government of Timor-Leste, National Symbols",
+   "url": "https://timor-leste.gov.tl/?p=34&lang=en"
+  },
+  {
+   "kicker": "2002",
+   "title": "20 May",
+   "mark": "20"
+  }
+ ],
+ "brief": {
+  "about": "The Timor-Leste Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Timor-Leste Blueprint · In brief",
+  "heading": "Oil wealth saved. Clean cooking out of reach.",
+  "text": "Timor-Leste has saved its oil wealth: the Petroleum Fund stood at US$18.06 billion in September 2026. In July 2026, development partners announced an $85.7 million package for the first utility-scale solar and battery storage project, the nation’s first independent power producer. The BASE standards stand far apart: 94.3% of Timorese have electricity, yet 53.7% are moderately or severely food insecure. Energy is furthest from reach: only 19% cook with clean fuels and technology. The Blueprint: finance built on the nation’s savings, its sun and its young people could bring clean cooking to every kitchen, blending development and private capital as its first solar project did.",
+  "link": {
+   "text": "The Data Room for Timor-Leste",
+   "url": "https://perfectnations.com/blueprints/timor-leste/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, Timor-Leste Economic Report, December 2026 (Petroleum Fund at US$18.06 billion in September 2026)",
+    "url": "https://thedocs.worldbank.org/en/doc/45573a1f7082409d47aaff1732fd5190-0070062026/original/Full-Report-December-2026-TLER.pdf"
+   },
+   {
+    "text": "World Bank, 2026 (an $85.7 million package for the first utility-scale solar and battery storage project)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/07/28/development-partners-power-timor-leste-s-energy-future-with-landmark-investment"
+   },
+   {
+    "text": "World Bank, 2024 (19% cook with clean fuels and technology; 94.3% have electricity)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TL"
+   },
+   {
+    "text": "FAO, 2021 (53.7% moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TL"
+   }
+  ],
+  "checked": "2026-12-25"
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "nation": "Papua New Guinea",
+ "page_version": "1.0",
+ "updated": "2026-12-13",
+ "steward": {
+  "name": "Grace Kaupa",
+  "role": "Nation Steward of Papua New Guinea"
+ },
+ "population": 10762817,
+ "hero": {
+  "lead": "A nation of 10.8 million, with forest over three quarters of its land and mineral and gas wealth, where fewer than half have electricity and the World Bank committed $200 million for energy access.",
+  "stats": [
+   {
+    "value": "$200M",
+    "label": "World Bank energy access financing, September 2024"
+   },
+   {
+    "value": "51.6%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "3.1%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From an inaugural bond to power and water.",
+  "record": [
+   {
+    "value": "$200M",
+    "money": true,
+    "text": "National Energy Access Transformation Project, September 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P173194"
+   },
+   {
+    "value": "$150M",
+    "money": true,
+    "text": "Reforms to boost revenue, December 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-backs-png-reforms-to-boost-revenue"
+   },
+   {
+    "value": "51.6%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/PNG"
+   },
+   {
+    "value": "3.1%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PNG"
+   },
+   {
+    "value": "SDR 742.23M",
+    "money": true,
+    "text": "Disbursed under IMF-supported programmes by June 2026, about US$1,012 million",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/06/08/pr26192-papua-new-guinea-imf-concl-6th-rev-under-ext-arr-eff-arr-under-ecf-3rd-rev-rsf-arr"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Presented",
+    "tone": "annual",
+    "name": "2026 Supplementary Budget",
+    "detail": "Department of Treasury · supplementary budget speech of 1 September 2026 · total 2026 expenditure K32,245 million · K1,330 million added to revenue and expenditure · deficit K1,608 million, 1.0% of GDP",
+    "amount": "K32,245M",
+    "money": true,
+    "note": "The speech expects the debt to GDP ratio to fall to under 45%, and cites up to K300 million in concessional World Bank financing for El Niño if a national emergency is declared",
+    "text": "The supplementary budget raises Papua New Guinea’s 2026 expenditure to a record K32,245 million while the deficit falls to 1.0% of GDP. It carries the public services behind the BASE standards, with large increases in support for teachers and health workers cited in the speech.",
+    "by": [
+     "Government of Papua New Guinea",
+     "Department of Treasury"
+    ],
+    "url": "https://www.treasury.gov.pg/wp-content/uploads/2026/09/2026-SUPPLEMENTARY-BUDGET-SPEECH.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Rural Service Delivery Project Phase 2 (RSDP-2)",
+    "detail": "World Bank (IDA credit) · approval announced 10 August 2026 · P508616 · appraisal document of 17 July 2026 · subnational governments add 15% in counterpart funds",
+    "amount": "$100M",
+    "money": true,
+    "note": "More than one million people, about 300,000 of them in remote areas; over 39,000 job opportunities expected from community works",
+    "text": "An IDA credit for at least 800 community-chosen investments in clean water, sanitation, health facilities, classrooms, rural roads, electricity and livelihood activities, with stronger local planning. It serves the water, health, education, energy and livelihood standards in the villages furthest from services.",
+    "by": [
+     "World Bank",
+     "IDA"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/08/10/more-than-one-million-papua-new-guineans-to-see-improved-rural-services-through-ne"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Extended Credit Facility and Extended Fund Facility",
+    "detail": "IMF · approved 22 March 2023 · 260% of quota · sixth reviews completed 8 June 2026 · SDR 60.53 million (about US$82 million) released",
+    "amount": "SDR 684.32M",
+    "money": true,
+    "note": "About SDR 742.23 million (about US$1,012 million) disbursed under IMF-supported programmes by June 2026",
+    "text": "IMF arrangements that support Papua New Guinea’s reforms to raise revenue, rationalise spending, restore the convertibility of the kina and strengthen governance. The Board urged fiscal space for social and capital spending; the arrangements finance the balance of payments and the budget as a whole.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/08/pr26192-papua-new-guinea-imf-concl-6th-rev-under-ext-arr-eff-arr-under-ecf-3rd-rev-rsf-arr"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Resilience and Sustainability Facility",
+    "detail": "IMF · approved 11 December 2024 · 75% of quota · 24 months · third review completed 8 June 2026 · SDR 59.22 million (about US$81 million) released",
+    "amount": "SDR 197.4M",
+    "money": true,
+    "note": "Three RSF reform measures implemented by the third review",
+    "text": "Longer-term IMF financing that runs alongside the ECF and EFF arrangements and rewards reforms for resilience. It finances the budget as a whole, in a nation exposed to natural disasters and unstable utilities.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/08/pr26192-papua-new-guinea-imf-concl-6th-rev-under-ext-arr-eff-arr-under-ecf-3rd-rev-rsf-arr"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Budget support for reforms to boost revenue",
+    "detail": "World Bank · Board approval announced 15 December 2025 · includes a US$50 million Catastrophe Deferred Drawdown Option, the first for Papua New Guinea",
+    "amount": "$150M",
+    "money": true,
+    "note": "Reforms include a new Income Tax Bill with a tax on capital gains, a stronger dividend policy for state-owned enterprises and the Biosecurity Bill 2025",
+    "text": "World Bank budget support for reforms that raise tax revenue and returns from state-owned enterprises and ease trade, with contingent finance ready for disasters. It finances the public budget as a whole and protects spending on the BASE standards when disaster strikes.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-backs-png-reforms-to-boost-revenue"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "REDD-plus results-based payments, 2014–2016 (FP273)",
+    "detail": "Green Climate Fund · approved at the 42nd Board meeting, held in Port Moresby, 30 June to 3 July 2025 · FAO · pilot programme for results-based payments",
+    "amount": "$63.4M",
+    "money": true,
+    "note": "Agroforestry, sustainable fuelwood and charcoal production, and community pole and timber plantations",
+    "text": "A Green Climate Fund payment for forest results Papua New Guinea achieved in 2014–2016, invested through FAO in sustainable forest management with benefit sharing for communities. It serves the livelihood and energy standards through agroforestry and sustainable fuelwood.",
+    "by": [
+     "Green Climate Fund",
+     "FAO"
+    ],
+    "url": "https://www.fao.org/newsroom/detail/green-climate-fund-approves-a-record--300-million-for-fao-designed-projects-in-papua-new-guinea--saint-lucia-and-the-sahel/en"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "National Energy Access Transformation Project",
+    "detail": "World Bank · Approved 24 September 2024 · P173194",
+    "amount": "$200M",
+    "money": true,
+    "note": "pv magazine reports a $204 million initiative, with a $4.2 million grant from the Global Partnership for Results-Based Approaches",
+    "text": "A World Bank project for grid extension and off-grid power for homes without electricity. It serves the energy standard, where fewer than half of Papua New Guineans have electricity.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P173194"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Urban Water Supply and Sanitation Security and Resilience Improvement Project",
+    "detail": "ADB · 25 February 2026 · $30M regular and $30.9M concessional ordinary capital resources loans · $1.5M technical assistance grant · $3M from the Government · Water PNG Limited",
+    "amount": "$60.9M",
+    "money": true,
+    "note": "More than 160,000 people in Port Moresby and Vanimo; ADB’s first loan to the water sector in more than 25 years",
+    "text": "ADB loans to rehabilitate the Mount Eriama water treatment plant and the Waigani sewage ponds in Port Moresby, cut non-revenue water and build a new water system with metered household connections in Vanimo, which has no reticulated supply. It serves the water and shelter standards, including in settlements.",
+    "by": [
+     "Asian Development Bank",
+     "Water PNG"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-60-9-million-strengthen-urban-water-sanitation-papua-new-guinea"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Sustainable Energy Sector Development Program",
+    "detail": "ADB · approval announced 16 December 2025 · $100M loan and a $10M grant from the Japan Fund for the Joint Crediting Mechanism · PNG Power Limited",
+    "amount": "$100M",
+    "money": true,
+    "note": "One of three ADB approvals totalling $275 million announced the same day",
+    "text": "ADB financing to make low-carbon electricity supply adequate, restore the sustainability of the power sector, improve the performance of PNG Power Limited and draw in private investment. It serves the energy standard, the furthest from reach.",
+    "by": [
+     "Asian Development Bank",
+     "Japan Fund for the Joint Crediting Mechanism"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-275-million-financing-expand-access-finance-clean-energy-and-transport-png"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Improving Financial Access Program, Subprogram 1",
+    "detail": "ADB · policy-based loan · approval announced 16 December 2025 · Subprogram 2 to continue the reforms",
+    "amount": "$100M",
+    "money": true,
+    "note": "Payments, remittances, credit and capital",
+    "text": "An ADB policy-based loan that strengthens the rules and institutions for payments, remittances, credit and capital, to widen access to finance for households and businesses. It supports the budget and the livelihood standard.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-275-million-financing-expand-access-finance-clean-energy-and-transport-png"
+   },
+   {
+    "cat": "bilat",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Australian development assistance, 2026–27",
+    "detail": "Australian Government · total ODA budget estimate 2026–27 · bilateral program A$500 million · an estimated A$707 million in 2025–26",
+    "amount": "A$681M",
+    "money": true,
+    "note": "Australia reports helping deliver solar power to more than 21,000 homes",
+    "text": "Australia’s official development assistance to Papua New Guinea for 2026–27, with A$500 million in the bilateral program for health and nutrition, education and economic growth. It serves several of the BASE standards, among them energy through household solar.",
+    "by": [
+     "Australian Government",
+     "DFAT"
+    ],
+    "url": "https://www.dfat.gov.au/sites/default/files/oda-development-budget-summary-2026-27.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Improvement of Facilities and Training Equipment of National Fisheries College",
+    "detail": "Government of Japan, JICA grant aid · grant agreement signed in Port Moresby 20 June 2025 · up to ¥3,255 million",
+    "amount": "¥3,255M",
+    "money": true,
+    "note": "A new jetty, a seawall, training facilities for fishing gear and maritime safety, and a training vessel",
+    "text": "A Japanese grant to rebuild the waterfront and training equipment of the National Fisheries College. It trains the people who work Papua New Guinea’s fisheries, serving the education and livelihood standards.",
+    "by": [
+     "Government of Japan",
+     "JICA"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20250617_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Budget support loan, 2024",
+    "detail": "Commonwealth of Australia · signed 12 December 2024 · 20 years · interest at the Australian Government cost of borrowing",
+    "amount": "A$570M",
+    "money": true,
+    "note": "Australia reports A$3.16 billion in budget support loans to Papua New Guinea since 2019, not counted as aid",
+    "text": "An Australian loan to help cover the financing shortfall of Papua New Guinea’s 2024 Budget and support reforms under its IMF programme. It finances the public budget as a whole.",
+    "by": [
+     "Australian Government",
+     "Treasury"
+    ],
+    "url": "https://treasury.gov.au/publication/p2025-622411"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$500M",
+    "money": true,
+    "title": "An inaugural sovereign bond",
+    "text": "Issued in 2018: an inaugural sovereign bond of US$500 million, for ten years at a coupon of 8.375 percent.",
+    "source": "Department of Treasury of Papua New Guinea",
+    "url": "https://treasury.gov.pg/wp-content/uploads/2024/11/PNG-2024-2028-MTDS.pdf"
+   },
+   {
+    "year": "2020",
+    "figure": "$363.6M",
+    "money": true,
+    "title": "Urgent IMF support in COVID-19",
+    "text": "Approved on 9 June 2020: SDR 263.2 million (about US$363.6 million) under the IMF’s Rapid Credit Facility, to help cover urgent balance of payments needs from COVID-19.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2020/06/09/pr20238-papa-new-guinea-imf-executive-board-approves-disbursement-to-address-the-covid-19-pandemic"
+   },
+   {
+    "year": "2023",
+    "figure": "$918M",
+    "money": true,
+    "title": "Two IMF arrangements, 38 months",
+    "text": "Approved on 22 March 2023: 38-month arrangements under the IMF’s Extended Credit Facility and Extended Fund Facility of SDR 684.3 million (equivalent to US$918 million).",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2023/03/22/pr2389-papua-new-guinea-imf-executive-board-approves-us918m-under-the-ecf-eff"
+   },
+   {
+    "year": "2024",
+    "figure": "$200M",
+    "money": true,
+    "title": "World Bank energy access project",
+    "text": "Approved on 24 September 2024: a total World Bank commitment of $200 million for the National Energy Access Transformation Project.",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/099456202182619865/pdf/SECBOS-73b960d7-b2d1-44a4-9b0d-87231e41cf83.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$150M",
+    "money": true,
+    "title": "Budget support with disaster finance",
+    "text": "Announced on 15 December 2025: US$150 million of World Bank budget support, with a US$50 million tranche the government can access immediately after a major disaster.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-backs-png-reforms-to-boost-revenue"
+   },
+   {
+    "year": "2026",
+    "figure": "$60.9M",
+    "money": true,
+    "title": "Urban water and sanitation",
+    "text": "Announced on 25 February 2026: ADB has approved a loan for water and sanitation in Port Moresby and Vanimo, its first in the country’s water sector in more than 25 years.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-60-9-million-strengthen-urban-water-sanitation-papua-new-guinea"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "75.2%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Rainforest across three quarters of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-papua-new-guinea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-papua-new-guinea-300x225.jpg",
+    "alt": "Tree ferns and rainforest on steep highland ridges, with white cloud lying in the valleys at dawn, Papua New Guinea"
+   },
+   {
+    "name": "The Minerals",
+    "figure": "14.4%",
+    "money": false,
+    "label": "Of GDP from mineral rents, 2021",
+    "text": "Gold and copper: mineral rents worth a seventh of the economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-papua-new-guinea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-papua-new-guinea-300x225.jpg",
+    "alt": "Open-pit gold and copper mine cut in terraces into a green mountain ridge below cloud, Papua New Guinea"
+   },
+   {
+    "name": "The Oil and Gas",
+    "figure": "11%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Natural gas from the highlands, exported as liquefied natural gas.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-papua-new-guinea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-papua-new-guinea-300x225.jpg",
+    "alt": "Gas pipeline curving through a green highland valley towards a distant gas plant below forested mountains, Papua New Guinea"
+   },
+   {
+    "name": "The People",
+    "figure": "10.8m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "33.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-papua-new-guinea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-papua-new-guinea-300x225.jpg",
+    "alt": "Houses among palms and flowering trees on a green hillside above the calm blue harbour of Port Moresby, Papua New Guinea"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "78,505 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "The Sepik and the Fly: more than 78,000 cubic metres of fresh water a person each year.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-papua-new-guinea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-papua-new-guinea-300x225.jpg",
+    "alt": "A broad brown river looping through lowland rainforest and lagoons under towering clouds, the Sepik, Papua New Guinea"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-22",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI X-rays to detect TB",
+    "who": "University of Papua New Guinea and partners, with Australian support",
+    "status": "In use",
+    "text": "In use since 2024: a portable X-ray with an AI tool gives a TB risk score within seconds for mothers and children at Port Moresby General Hospital, a PNG first.",
+    "source": "Australian High Commission, 18 September 2025",
+    "url": "https://png.embassy.gov.au/pmsb/1454.html"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Papua New Guinea.",
+  "items": [
+   {
+    "standard": "Energy",
+    "name": "Homes Purse Clean Energy",
+    "text": "A small business in Port Moresby that has taken to market a clean fuel for domestic use made from local waste, an affordable alternative to collecting firewood for cooking, given a special commendation in the 2026 Innovation PNG Awards.",
+    "source": "Innovation PNG Awards, 2026",
+    "url": "https://www.businessadvantagepng.com/wp-content/uploads/2026/06/2026_Innovation-PNG-Awards-Judges-Report.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Bayside Cooperative Society",
+    "text": "A community-driven cooperative on Sideia Island, Milne Bay, that supplies fresh fish to local markets, schools and shops, supported by the UNDP Gutpela Solwara, Gutpela Bisnis project.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/node/583536"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Refah Fisheries Suppliers",
+    "text": "A woman-led fisheries business in Gamadoudou ward, near Alotau, that buys fish from trained local fishers for buyers in town, enforces responsible fishing practices and is adding solar-powered refrigeration and ice-making.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/node/584561"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Women’s Micro Bank (Mama Bank)",
+    "text": "The only women-focused financial institution in Papua New Guinea, which reaches rural women through Mama Access Points and, with a UNCDF portfolio guarantee, had made 293 loans worth $265,000 to women-owned and women-led enterprises by December 2024.",
+    "source": "UNCDF, 2025",
+    "url": "https://www.uncdf.org/article/8980/de-risking-financial-inclusion-mama-bank-papua-new-guinea"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Highland Organic Agriculture Cooperative",
+    "text": "A Fairtrade-certified cooperative of coffee farmers whose members trained in 2025 to record farm geolocation data, which the European Union’s deforestation rules require of coffee sold there.",
+    "source": "Fairtrade, 2025",
+    "url": "https://www.fairtrade.net/en/get-involved/news/geolocation-data-project-advances-eudr-readiness-in-papua-new-guinea.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Club 3000 Farmers Cooperative Society",
+    "text": "A Fairtrade-certified cooperative of cocoa farmers whose members trained in 2025 to record farm geolocation data, keeping their cocoa open to European Union markets.",
+    "source": "Fairtrade, 2025",
+    "url": "https://www.fairtrade.net/en/get-involved/news/geolocation-data-project-advances-eudr-readiness-in-papua-new-guinea.html"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "88%",
+  "gap_text": "Of Papua New Guineans still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 42.7,
+   "display": "42.7%",
+   "note": "Not food insecure; 57.3% are moderately or severely food insecure, dated",
+   "source": "FAO, 2019",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PG"
+  },
+  {
+   "name": "Water",
+   "value": 53.3,
+   "display": "53.3%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=PG"
+  },
+  {
+   "name": "Shelter",
+   "value": 16.7,
+   "display": "16.7%",
+   "note": "Safely managed sanitation; 22.3% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=PG"
+  },
+  {
+   "name": "Energy",
+   "value": 12.0,
+   "display": "12%",
+   "note": "12% cook with clean fuels and technology; 43.3% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PG"
+  },
+  {
+   "name": "Education",
+   "value": 41.9,
+   "display": "41.9",
+   "note": "41.9% of young people complete lower secondary school",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PG"
+  },
+  {
+   "name": "Health",
+   "value": 32.0,
+   "display": "32",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~PNG"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 30.6,
+   "display": "30.6%",
+   "note": "Above US$4.20 a day; 69.4% live below it, dated",
+   "source": "World Bank, 2009",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=PG"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-09",
+   "label": "9 Dec 2026",
+   "title": "ADB and Australia Partner to Help Expand Quality Rural Health Care in Papua New Guinea",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-and-australia-partner-help-expand-quality-rural-health-care-papua-new-guinea",
+   "source": "Asian Development Bank",
+   "dn": 170,
+   "dn_title": "ADB lends Papua New Guinea US$100 million for rural hospitals, alongside an Australian grant",
+   "dn_figure": "US$100m"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "9 Dec 2026",
+   "title": "IMF unlocks $134 million in funding for Papua New Guinea",
+   "highlight": "$134 million",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K1YA:0-imf-unlocks-134-million-in-funding-for-papua-new-guinea/",
+   "source": "TradingView (Reuters)",
+   "dn": 171,
+   "dn_title": "IMF completes Papua New Guinea’s final programme reviews, unlocking about US$134 million",
+   "dn_figure": "US$134m"
+  },
+  {
+   "date": "2026-11-27",
+   "label": "27 Nov 2026",
+   "title": "ADB Approves K675 million Loan to Support Improved Governance, Accountability for PNG’s Public Sector",
+   "highlight": "K675 million",
+   "url": "https://www.thenational.com.pg/adb-approves-k675-million-loan-to-support-improved-governance-accountability-for-pngs-public-sector/",
+   "source": "The National",
+   "dn": 63,
+   "dn_title": "Papua New Guinea gets US$150 million from ADB for the second round of governance reforms",
+   "dn_figure": "US$150m"
+  },
+  {
+   "date": "2026-07-02",
+   "title": "Papua New Guinea’s Economy Grows, but Jobs Gap Remains",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/07/02/papua-new-guinea-s-economy-grows-but-jobs-gap-remains",
+   "source": "World Bank",
+   "label": "2 Jul 2026"
+  },
+  {
+   "date": "2026-06-08",
+   "label": "8 Jun 2026",
+   "title": "IMF Executive Board Concludes the Sixth Reviews Under the Extended Arrangement Under the Extended Fund Facility and the Arrangement Under the Extended Credit Facility, and Third Review Under the Resilience and Sustainability Facility Arrangement with Papua New Guinea",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/06/08/pr26192-papua-new-guinea-imf-concl-6th-rev-under-ext-arr-eff-arr-under-ecf-3rd-rev-rsf-arr",
+   "source": "International Monetary Fund"
+  },
+  {
+   "date": "2026-06-02",
+   "label": "2 Jun 2026",
+   "title": "Papua New Guinea to expand drinking-water networks with $25 million in financing from EIB Global",
+   "highlight": "$25 million",
+   "url": "https://www.eib.org/en/press/all/2026-190-papua-new-guinea-to-expand-drinking-water-networks-with-usd25-million-in-financing-from-eib-global",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-03-23",
+   "title": "Turning Resource Wealth into Jobs Key to PNG’s Development Ambitions: World Bank",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/03/23/turning-resource-wealth-into-jobs-key-to-png-s-development-ambitions-world-bank",
+   "source": "World Bank",
+   "label": "23 Mar 2026"
+  },
+  {
+   "date": "2026-02-25",
+   "label": "25 Feb 2026",
+   "title": "ADB Approves $60.9 Million to Strengthen Urban Water, Sanitation in Papua New Guinea",
+   "highlight": "$60.9 Million",
+   "url": "https://www.adb.org/news/adb-approves-60-9-million-strengthen-urban-water-sanitation-papua-new-guinea",
+   "source": "Asian Development Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-21T04:26Z",
+ "reviewed": "2026-11-19T19:16Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/pg.svg",
+   "alt": "The flag of Papua New Guinea: divided diagonally from the top of the hoist to the bottom of the fly, scarlet above with a yellow bird of paradise, black below with the five white stars of the Southern Cross",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "O Arise, All You Sons",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/papua-new-guinea-anthem.svg",
+   "alt": "An unrolled scroll of music, its two staves carrying treble clefs and rising notes, for the national anthem, engraved in gold on deep teal",
+   "source": "Department of Foreign Affairs of Papua New Guinea, 2024",
+   "url": "https://www.dfa.gov.pg/national-anthem-and-pledge/"
+  },
+  {
+   "kicker": "1975",
+   "title": "16 September",
+   "mark": "16"
+  }
+ ],
+ "brief": {
+  "about": "The Papua New Guinea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Papua New Guinea Blueprint · In brief",
+  "heading": "Capital from markets and partners. Energy still out of reach.",
+  "text": "Papua New Guinea finances its development in the markets and with its partners. In 2018 it issued its inaugural sovereign bond, US$500 million at a coupon of 8.375 percent, and on 22 March 2023 the IMF approved 38-month arrangements of SDR 684.3 million (equivalent to US$918 million). Safely managed sanitation reaches 16.7% of Papua New Guineans (2024). Energy is furthest from reach of the BASE standards: 12% cook with clean fuels and technology (2024). The Blueprint: finance built on the gas, the forest and the fresh water could bring clean cooking and electricity to every home in Papua New Guinea.",
+  "link": {
+   "text": "The Data Room for Papua New Guinea",
+   "url": "https://perfectnations.com/blueprints/papua-new-guinea/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Department of Treasury of Papua New Guinea, 2024 (the USD500.0 million inaugural sovereign bond issued in 2018, at a coupon of 8.375 percent; 2024–2028 Medium Term Debt Strategy, October 2024)",
+    "url": "https://treasury.gov.pg/wp-content/uploads/2024/11/PNG-2024-2028-MTDS.pdf"
+   },
+   {
+    "text": "IMF, 2023 (38-month arrangements under the Extended Credit Facility and Extended Fund Facility of SDR 684.3 million, equivalent to US$918 million, approved on 22 March 2023)",
+    "url": "https://www.imf.org/en/news/articles/2023/03/22/pr2389-papua-new-guinea-imf-executive-board-approves-us918m-under-the-ecf-eff"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (16.7% of Papua New Guineans have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=PG"
+   },
+   {
+    "text": "World Bank, 2024 (12% of Papua New Guineans cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PG"
+   }
+  ],
+  "checked": "2026-12-22"
+ }
+}

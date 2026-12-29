@@ -1,0 +1,664 @@
+{
+  "nation": "Belgium",
+  "page_version": "1.0",
+  "updated": "2026-12-19",
+  "steward": {
+    "name": "Elise Peeters",
+    "role": "Nation Steward of Belgium"
+  },
+  "population": 11941781,
+  "hero": {
+    "lead": "A nation of 11.9 million, home to the institutions of the European Union, with a €5.24 billion EU recovery and resilience plan of grants and loans.",
+    "stats": [
+      {
+        "value": "€5.24bn",
+        "label": "EU recovery and resilience plan"
+      },
+      {
+        "value": "107.9%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "0.7%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From a 50-year bond to an energy island.",
+    "record": [
+      {
+        "value": "€5.24bn",
+        "money": true,
+        "text": "Recovery and resilience plan: €5.03 billion in grants and €0.21 billion in loans, as amended (Council of the EU, document of 25 August 2026)",
+        "source": "Council of the EU, 2026",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-12323-2026-INIT/en/pdf"
+      },
+      {
+        "value": "€51.6bn",
+        "money": true,
+        "text": "Federal government bonds (OLOs) planned for 2026 (2025: €45.7 billion issued)",
+        "source": "Belgian Debt Agency, 2026",
+        "url": "https://www.debtagency.be/sites/default/files/content/download/files/review_outlook_2025_2026.pdf"
+      },
+      {
+        "value": "€2.6bn",
+        "money": true,
+        "text": "EIB Group financing in Belgium in 2025, of which €157 million from the European Investment Fund",
+        "source": "EIB, 2026",
+        "url": "https://www.eib.org/en/press/all/2026-038-activite-du-groupe-bei-en-2025-26-milliards-d-euros-pour-le-financement-d-infrastructures-sociales-de-l-innovation-et-de-la-transition-ecologique-en-belgique"
+      },
+      {
+        "value": "107.9%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/BEL"
+      },
+      {
+        "value": "0.7%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/BEL"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Green OLOs, 2025",
+        "detail": "Belgian Debt Agency · green OLO 96 (April 2039) reopened for €2.1bn · green OLO 86 (April 2033) reopened in October 2025 · no new green OLO planned for 2026",
+        "amount": "€2.7bn",
+        "money": true,
+        "note": "Green OLOs issued in 2025 by reopening the Kingdom’s two outstanding green bonds",
+        "text": "The Kingdom of Belgium issued €2.7 billion of green OLOs in 2025 by reopening its two outstanding green bonds, OLO 96 and OLO 86, which finance eligible green expenditure. The Belgian Debt Agency estimates green eligible expenditures at €5.0 billion; both bonds can be reopened in 2026.",
+        "by": [
+          "Kingdom of Belgium"
+        ],
+        "url": "https://www.debtagency.be/sites/default/files/content/download/files/review_outlook_2025_2026.pdf"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Recovery and resilience plan",
+        "detail": "European Commission · grants €5.03bn, loans €0.21bn (amended, Council document of 25 August 2026) · fifth payment request of €225M assessed positively 27 July 2026 · fifth instalment decision 21 September 2026",
+        "amount": "€5.24bn",
+        "money": true,
+        "note": "Loans reduced in 2026 from €230.1 million to €209.6 million; grants unchanged at €5.03 billion",
+        "text": "EU support for Belgium’s reforms and investments under the Recovery and Resilience Facility: €5,033,950,235 in grants and €209,604,000 in loans, paid in instalments against agreed milestones and targets. The fifth payment request, submitted on 17 April 2026, covered 19 milestones and targets, among them housing renovation and unemployment benefits; all measures were due by August 2026.",
+        "by": [
+          "European Union"
+        ],
+        "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/belgiums-recovery-and-resilience-plan_en"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Princess Elisabeth Island, phase 2 (Elia Transmission Belgium)",
+        "detail": "EIB · project 20250041 · green credit facility signed 17 July 2026 · first drawdown around the end of July 2026 · after €650M for phase 1 in 2024 · total cost about €2,296M",
+        "amount": "€1bn",
+        "money": true,
+        "note": "The largest financing the EIB has granted to an energy infrastructure project in the Benelux",
+        "text": "An EIB green credit facility to Elia Transmission Belgium for the electrical infrastructure of the Princess Elisabeth Island, an artificial island about 45 km off the Belgian coast that will link offshore wind farms to the onshore grid through a 220 kV substation and six 220 kV cables. The first offshore wind farms in the Princess Elisabeth Zone are to be connected from 2031; it serves the energy standard with clean power.",
+        "by": [
+          "European Investment Bank",
+          "Elia Transmission Belgium"
+        ],
+        "url": "https://www.eib.org/en/press/news/news-elia-transmission-belgium-obtient-une-facilite-de-credit-verte-de-eur1-milliard-de-la-banque-europeenne-d-investissement-pour-son-projet-de-l-ile-princesse-elisabeth"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Affordable housing finance in Brussels (Fonds du Logement)",
+        "detail": "Council of Europe Development Bank · approval announced 19 June 2026 · socially targeted mortgages and renovations",
+        "amount": "€100M",
+        "money": true,
+        "note": "Wider access to affordable housing finance for households in the Brussels-Capital Region",
+        "text": "A CEB loan to the Fonds du Logement de la Région de Bruxelles-Capitale to increase access to affordable housing finance for households in the capital region, with a focus on socially targeted mortgage lending and renovations. It serves the shelter standard.",
+        "by": [
+          "Council of Europe Development Bank",
+          "Fonds du Logement de la Région de Bruxelles-Capitale"
+        ],
+        "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-fourteen-loans-totalling-1-2-billion-euros/"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Flanders social housing",
+        "detail": "EIB · project 20250067 · €1.7bn agreement with the Flemish Region · first tranche of €700M signed 10 December 2025 · announced 22 January 2026 · total cost about €2,545M",
+        "amount": "€1.7bn",
+        "money": true,
+        "note": "About 6,350 new social housing units and the energy renovation of 10,100 more",
+        "text": "The EIB’s largest financing in Belgium, a €1.7 billion agreement with the Flemish Region, through the Flemish social housing company VMSW, to build about 6,350 new social housing units and renovate 10,100 existing units for energy efficiency. It serves the shelter standard and lowers energy bills for tenants, mainly middle- and lower-income households.",
+        "by": [
+          "European Investment Bank",
+          "Flemish Region",
+          "VMSW"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-019-eib-and-belgian-region-of-flanders-agree-landmark-eur1-7-billion-financing-agreement-to-boost-social-housing"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Home energy renovation in Wallonia (SWCS)",
+        "detail": "EIB · signed 11 December 2025 in Namur · first tranche of a €500M package to be drawn over three years · Rénopack and Rénoprêt loans",
+        "amount": "€250M",
+        "money": true,
+        "note": "More than 16,500 energy retrofits of single-family homes and flats by the end of 2027",
+        "text": "An EIB loan to the Société wallonne du crédit social (SWCS), the first tranche of a €500 million package, to finance energy efficiency retrofits of homes through its Rénopack and Rénoprêt loans. It is to finance more than 16,500 retrofits by the end of 2027, reaching the region’s most vulnerable households; it serves the shelter and energy standards.",
+        "by": [
+          "European Investment Bank",
+          "SWCS"
+        ],
+        "url": "https://www.eib.org/en/press/all/2025-527-bei-250-millions-d-euros-pour-la-renovation-energetique-des-habitations-en-wallonie-avec-la-swcs"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Mental health infrastructure in Leuven and Kortenberg (Z.org KU Leuven)",
+        "detail": "EIB · release of 11 December 2025 · €120,000,000 signed 22 November 2025 (EIB project 20230179, KU Leuven Health Sciences Campuses, promoters KU Leuven and Z.org KU Leuven vzw) · part of a programme of about €270M for 2026–2040",
+        "amount": "€120M",
+        "money": true,
+        "note": "The redesign of the Kortenberg psychiatric campus, a psychiatric nursing home in Lubbeek and a health and wellbeing centre in Leuven. Moved from Announced to Signed on 24 December 2026: the EIB project page, which the release names as its project, lists a signature of € 120,000,000 on 22 November 2025, beside € 230,000,000 signed 19 December 2024 for the same campuses, not added in: https://www.eib.org/en/projects/all/20230179",
+        "text": "An EIB loan to Z.org KU Leuven, the mental health network linked to KU Leuven, for the redesign of the psychiatric campus in Kortenberg, a new psychiatric nursing home in Lubbeek and a municipal health and wellbeing centre in Leuven. It serves the health standard; the EIB-financed parts are to be completed by 2036.",
+        "by": [
+          "European Investment Bank",
+          "Z.org KU Leuven"
+        ],
+        "url": "https://www.eib.org/de/press/all/2025-529-eib-supports-major-renewal-of-mental-health-infrastructure-in-leuven-and-kortenberg-with-eur120-million-loan"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Sustainability investments of small businesses (Wallonie Entreprendre)",
+        "detail": "EIB · 2025 · in the EIB Group’s 2025 figures for Belgium, 2 February 2026",
+        "amount": "€100M",
+        "money": true,
+        "note": "A collaboration to help small businesses with their sustainability investments",
+        "text": "EIB financing in a €100 million collaboration with Wallonie Entreprendre to help small businesses with their sustainability investments. It serves the livelihood standard through small businesses.",
+        "by": [
+          "European Investment Bank",
+          "Wallonie Entreprendre"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-038-activite-du-groupe-bei-en-2025-26-milliards-d-euros-pour-le-financement-d-infrastructures-sociales-de-l-innovation-et-de-la-transition-ecologique-en-belgique"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Small entrepreneurs in Brussels (finance&invest.brussels)",
+        "detail": "EIB · 2025 · in the EIB Group’s 2025 figures for Belgium, 2 February 2026",
+        "amount": "€50M",
+        "money": true,
+        "note": "Support for small entrepreneurs in the Brussels-Capital Region",
+        "text": "A €50 million EIB deal with finance&invest.brussels in support of small entrepreneurs in the Brussels-Capital Region. It serves the livelihood standard.",
+        "by": [
+          "European Investment Bank",
+          "finance&invest.brussels"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-038-activite-du-groupe-bei-en-2025-26-milliards-d-euros-pour-le-financement-d-infrastructures-sociales-de-l-innovation-et-de-la-transition-ecologique-en-belgique"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Flanders smart wastewater and sludge management (Aquafin)",
+        "detail": "EIB · project 20240877 · signed 31 July 2025 · Aquafin investment programme 2025–2028 · total cost about €531M",
+        "amount": "€265M",
+        "money": true,
+        "note": "Sewers, stormwater drainage and treatment plants for a service area of nearly seven million people",
+        "text": "An EIB loan to Aquafin that co-finances part of its 2025–2028 investment programme in Flanders: sewage collectors, stormwater drainage, pumping stations, wastewater treatment plants and two sludge dryers that run on residual heat. It serves the water standard and sanitation, part of the shelter standard, for a service area of nearly seven million people.",
+        "by": [
+          "European Investment Bank",
+          "Aquafin"
+        ],
+        "url": "https://www.eib.org/en/projects/all/20240877"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "ING loans for sustainable SMEs and mid-caps in Belgium",
+        "detail": "EIB · €400M loan to ING, matched by ING · €800M in all for the Netherlands and Belgium · announced 15 April 2026",
+        "amount": "€300M",
+        "money": true,
+        "note": "The share for companies in Belgium; €500 million goes to ING business customers in the Netherlands",
+        "text": "An EIB loan to ING, matched by the bank, that makes €800 million available for small and medium-sized enterprises and mid-caps to invest in sustainability, of which €300 million for companies in Belgium. The EIB’s terms let businesses borrow at lower interest rates; it serves the livelihood standard.",
+        "by": [
+          "European Investment Bank",
+          "ING"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-133-ing-and-eib-unlock-eur800-million-for-smes-and-mid-caps-in-the-netherlands-and-belgium"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Microfinance across Belgium (microStart)",
+        "detail": "Council of Europe Development Bank · approved 12 November 2025 · programme loan backed by the EU through the InvestEU Fund · in progress",
+        "amount": "€10M",
+        "money": true,
+        "note": "Microloans for people shut out of conventional banking, notably migrants, women, unemployed and young people",
+        "text": "A CEB programme loan to microStart, a social-economy cooperative, for its on-lending across Belgium to people shut out of conventional banking who start a business or become self-employed. It serves the livelihood standard, the furthest from reach in Belgium.",
+        "by": [
+          "Council of Europe Development Bank",
+          "European Union",
+          "microStart"
+        ],
+        "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/microstart-microfinance-facility-in-belgium/"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "€3bn",
+        "money": true,
+        "title": "A first fifty-year bond",
+        "text": "The Kingdom’s inaugural 50-year OLO, due in June 2066 at a 2.15% coupon, drew orders of more than €8.10 billion from more than 200 investors.",
+        "source": "Belgian Debt Agency, 2016",
+        "url": "https://www.debtagency.be/sites/default/files/content/download/files/rpt2016en.pdf"
+      },
+      {
+        "year": "2018",
+        "figure": "€4.5bn",
+        "money": true,
+        "title": "The first green OLO",
+        "text": "The Kingdom’s first green bond, issued in February 2018: 15 years at 1.250%, financing federal expenditure that qualifies under the Green OLO Framework.",
+        "source": "Belgian Debt Agency, 2018",
+        "url": "https://www.debtagency.be/en/green-olo"
+      },
+      {
+        "year": "2021",
+        "figure": "€5.9bn",
+        "money": true,
+        "title": "EU grants for the recovery",
+        "text": "The Council of the EU approved Belgium’s recovery and resilience plan on 13 July 2021, with €5.9 billion in grants first set for Belgium and up to 13% paid in advance.",
+        "source": "Secretary of State for Recovery, 2021",
+        "url": "https://dermine.belgium.be/en/recovery-and-resilience-plan-ratified-council"
+      },
+      {
+        "year": "2023",
+        "figure": "€21.896bn",
+        "money": true,
+        "title": "A record lent by Belgian savers",
+        "text": "The one-year State Note of September 2023, at 3.30%, became the most successful State Note issue ever, beating the €5.729 billion record set in 2011.",
+        "source": "Belgian Debt Agency, 2023",
+        "url": "https://www.debtagency.be/en/node/5295"
+      },
+      {
+        "year": "2024",
+        "figure": "€650M",
+        "money": true,
+        "title": "The world’s first artificial energy island",
+        "text": "EIB green credit for phase one of the Princess Elisabeth Island, about 45 km offshore, built to link 3.5 GW of offshore wind, enough for over 3 million households.",
+        "source": "European Investment Bank, 2024",
+        "url": "https://www.eib.org/en/press/all/2024-396-eib-commits-eur650-million-to-support-green-energy-transition-with-elia-transmission-belgium-for-princess-elisabeth-island-project"
+      },
+      {
+        "year": "2026",
+        "figure": "€1.7bn",
+        "money": true,
+        "title": "The EIB’s largest operation in Belgium",
+        "text": "An agreement with the Flemish Region to build 6,350 new social housing units and renovate 10,100 more for energy efficiency; a first €700 million is signed.",
+        "source": "European Investment Bank, 2026",
+        "url": "https://www.eib.org/en/press/all/2026-019-eib-and-belgian-region-of-flanders-agree-landmark-eur1-7-billion-financing-agreement-to-boost-social-housing"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Farmland",
+        "figure": "44.4%",
+        "money": false,
+        "label": "Of the land in agriculture, 2023",
+        "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belgium-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belgium-300x224.jpg",
+        "alt": "Neat fields and a brick farmhouse in Flanders, Belgium"
+      },
+      {
+        "name": "The People",
+        "figure": "11.9m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "15.7% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belgium-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belgium-300x224.jpg",
+        "alt": "A cobbled square of gabled guild houses in Brussels, Belgium"
+      },
+      {
+        "name": "The Forest",
+        "figure": "22%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belgium-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belgium-300x224.jpg",
+        "alt": "Beech forest in autumn colours in the Ardennes, Belgium"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "23.5%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Belgium-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Belgium-300x224.jpg",
+        "alt": "Offshore wind turbines in the North Sea and power lines on the coast, Belgium"
+      },
+      {
+        "name": "The Fresh Water",
+        "figure": "1,027 m³",
+        "money": false,
+        "label": "Renewable fresh water a person, 2022",
+        "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belgium-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belgium-300x224.jpg",
+        "alt": "The river Meuse in a wooded valley with limestone cliffs, Belgium"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-05",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "AI that flags emergencies on scans",
+        "who": "UZ Brussel, with Aidoc",
+        "status": "In use",
+        "text": "AI reads scans at the Brussels university hospital and flags nine acute conditions, such as a bleed in the brain, so that they are found sooner.",
+        "figure": "9",
+        "label": "acute conditions flagged",
+        "source": "UZ Brussel, Annual Report 2023",
+        "url": "https://www.uzbrussel.be/documents/d/guest/uz-brussel_jaarverslag2023_def"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "AI that matches people to jobs",
+        "who": "VDAB, the Flemish public employment service",
+        "status": "At scale",
+        "text": "Jobbereik shows people jobs within reach of their skills and Oriënt suggests occupations from their interests, among more than 25 AI tools VDAB has launched since 2018.",
+        "figure": "1M+",
+        "label": "users reached in four years",
+        "source": "VDAB, Annual Report 2024",
+        "url": "https://www.vdab.be/sites/default/files/media/files/VDAB-jaarverslag-2024.pdf"
+      },
+      {
+        "standard": "Enablers",
+        "name": "Smart cameras that recognise ships",
+        "who": "Port of Antwerp-Bruges",
+        "status": "In use",
+        "text": "Cameras and radars watch over more than 120 km² of the Antwerp port area for vessel traffic services; the smart cameras carry AI built to recognise ships.",
+        "figure": "460",
+        "label": "cameras, with 22 radars",
+        "source": "Port of Antwerp-Bruges, 28 June 2023",
+        "url": "https://newsroom.portofantwerpbruges.com/en/press-releases/comprehensive-radar-and-camera-network-over-the-entire-antwerp-port-area-"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Belgium.",
+    "items": [
+      {
+        "standard": "Livelihood",
+        "name": "microStart",
+        "text": "A social-economy cooperative that grants microcredits, with support, to people facing financial and social inequality who want to start or grow a business, many of them excluded from bank credit. In 2025 it granted 538 microcredits worth about €4.96 million from offices in Brussels, Ghent, Antwerp, Liège and Hainaut.",
+        "source": "microStart, Annual report 2025",
+        "url": "https://microstart.be/wp-content/uploads/2026/04/RapAn2025_FR.pdf"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "DUO for a JOB",
+        "text": "An intergenerational mentoring programme that matches young job seekers with a migrant background with volunteer mentors to help them find work. Since 2013 it has created 9,032 duos in Belgium, from offices in Antwerp, Brussels, Hainaut, Liège and East Flanders, and reports that 70% of the young people get a job, an internship or a training.",
+        "source": "DUO for a JOB, 2026",
+        "url": "https://duoforajob.be/en/get-involved/become-a-partner"
+      },
+      {
+        "standard": "Food",
+        "name": "Epi St Gilles",
+        "text": "A social grocery in Saint-Gilles, Brussels, that sells quality food, cleaning and hygiene products at reduced prices to people in precarious situations, as part of its work against poverty and for socio-professional insertion. It is one of the food aid organisations approved as a social enterprise in the Brussels-Capital Region.",
+        "source": "Fédération des Services Sociaux, 2025",
+        "url": "https://www.fdss.be/wp-content/uploads/2025_CAA_PUB_repis_fiche_recon_ent-soc-bxl_V04.pdf"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Community Land Trust Brussels",
+        "text": "A community land trust that owns the land while residents own their homes, with a limited resale price that keeps each home affordable and prevents speculation. In 2025 it reached 200 affordable homes inhabited on its land.",
+        "source": "European Urban Initiative, 2025",
+        "url": "https://www.urban-initiative.eu/sites/default/files/2025-11/Brussels_Case%20study.pdf"
+      },
+      {
+        "standard": "Energy",
+        "name": "Ecopower",
+        "text": "A citizen energy cooperative of 73,026 members that produces green electricity from its own installations, among them 29 wind turbines of 68 MW, and supplies 60,000 customers. Its POWER UP project with the city of Eeklo, completed in 2025, tackled energy poverty with social shares, solar panels on rented homes and budget monitoring.",
+        "source": "Ecopower, Annual report 2026",
+        "url": "https://cdn.nimbu.io/s/4tn7vz5/channelentries/0zfyrgb/files/1775829166940/20260410_jaarverslag_2026_boekjaar_2025.pdf"
+      },
+      {
+        "standard": "Education",
+        "name": "BeCode",
+        "text": "A coding school that has run inclusive bootcamps for job seekers since 2017: free, seven-month programmes in web development, artificial intelligence and cybersecurity, open to people outside formal education, in Brussels, Antwerp, Ghent, Charleroi and Liège.",
+        "source": "EU Digital Skills and Jobs Platform, 2026",
+        "url": "https://digital-skills-jobs.europa.eu/en/opportunities/training/becode-bootcamps-junior-web-developer-ai-devsecops"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Livelihood",
+    "gap": "12.3%",
+    "gap_text": "Of Belgians live below the national poverty line.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 91.9,
+      "display": "91.9%",
+      "note": "Not food insecure; 8.1% are moderately or severely food insecure",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BE"
+    },
+    {
+      "name": "Water",
+      "value": 99.6,
+      "display": "99.6%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=BE"
+    },
+    {
+      "name": "Shelter",
+      "value": 94.9,
+      "display": "94.9%",
+      "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BE"
+    },
+    {
+      "name": "Energy",
+      "value": 100.0,
+      "display": "100%",
+      "note": "100% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BE"
+    },
+    {
+      "name": "Education",
+      "value": 91.5,
+      "display": "91.5",
+      "note": "91.5% of children read a simple text by the end of primary school",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BE"
+    },
+    {
+      "name": "Health",
+      "value": 86.0,
+      "display": "86",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~BEL"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 87.7,
+      "display": "87.7%",
+      "note": "Above the national poverty line; 12.3% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BE"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec 2026",
+      "title": "Un accord à 476,6 millions pour la construction de l’hôpital de Houdemont",
+      "highlight": "476,6 millions",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/un-accord-a-4766-millions-pour-la-construction-de-lhopital-de-houdemont-HWC64AHLXVE2REZW3HIT7OZFD4/",
+      "source": "La DH",
+      "dn": 209,
+      "dn_title": "EIB and Belgian banks sign €476.6 million for Vivalia’s new Houdemont hospital",
+      "dn_figure": "EUR 476.6m"
+    },
+    {
+      "date": "2026-10-01",
+      "label": "1 Oct 2026",
+      "title": "Belgium secures €225m EU funds to advance green transport and housing reforms",
+      "highlight": "€225m",
+      "url": "https://www.brusselstimes.com/2342217/belgium-secures-e225m-eu-funds-to-advance-green-transport-and-housing-reforms",
+      "source": "The Brussels Times"
+    },
+    {
+      "date": "2026-09-25",
+      "label": "25 Sep 2026",
+      "title": "Council of Ministers okays final request for RRP support",
+      "highlight": "",
+      "url": "https://www.brusselstimes.com/2333811/council-of-ministers-okays-final-request-for-rrp-support",
+      "source": "The Brussels Times (Belga)"
+    },
+    {
+      "date": "2026-09-07",
+      "label": "7 Sep 2026",
+      "title": "Elia Transmission Belgium secures a €1 billion green credit facility from the European Investment Bank for the Princess Elisabeth Island project.",
+      "highlight": "€1 billion",
+      "url": "https://www.eib.org/en/press/news/news-elia-transmission-belgium-obtient-une-facilite-de-credit-verte-de-eur1-milliard-de-la-banque-europeenne-d-investissement-pour-son-projet-de-l-ile-princesse-elisabeth",
+      "source": "European Investment Bank"
+    },
+    {
+      "date": "2026-09-04",
+      "label": "4 Sep 2026",
+      "title": "Belgium’s latest state bonds raises €1.255 billion",
+      "highlight": "€1.255 billion",
+      "url": "https://www.brusselstimes.com/2302996/belgiums-latest-state-bonds-raises-e1-255-billion",
+      "source": "The Brussels Times"
+    },
+    {
+      "date": "2026-07-27",
+      "label": "27 Jul 2026",
+      "title": "European Commission approves Belgium’s fifth Recovery Plan payment request",
+      "highlight": "",
+      "url": "https://www.brusselstimes.com/2247920/european-commission-approves-belgiums-fifth-recovery-plan-payment-request",
+      "source": "The Brussels Times (Belga)"
+    },
+    {
+      "date": "2026-05-29",
+      "label": "29 May 2026",
+      "title": "Belgium set to receive €8.34 billion loan from EU to invest in defence",
+      "highlight": "€8.34 billion",
+      "url": "https://www.brusselstimes.com/2161098/belgium-set-to-receive-e8-34-billion-loan-from-eu-to-invest-in-defence",
+      "source": "The Brussels Times (Belga)"
+    },
+    {
+      "date": "2026-05-13",
+      "label": "13 May 2026",
+      "title": "EUR 8.0 billion for the new 5-year Belgian OLO 108",
+      "highlight": "EUR 8.0 billion",
+      "url": "https://news.belgium.be/en/node/43925",
+      "source": "Belgian Federal Debt Agency"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-19T04:26Z",
+  "reviewed": "2026-11-17T19:17Z",
+  "brief": {
+    "about": "The Belgium Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Belgium Blueprint · In brief",
+    "heading": "Backed by savers and markets. Livelihood still out of reach.",
+    "text": "Savers, markets and Europe back Belgium: a first green OLO of €4.5 billion in 2018, a record €21.896 billion State Note in 2023 and a €1.7 billion EIB agreement for Flemish social housing in 2026. Everyone has electricity, 99.6% safely managed drinking water and 94.9% safely managed sanitation; 91.9% are free of moderate or severe food insecurity, 91.5% of children read a simple text by the end of primary school and the WHO service coverage index is 86. Livelihood is furthest from reach: 12.3% live below the national poverty line. The Blueprint: finance built on the port of Antwerp-Bruges, North Sea wind, its institutions and people, sold to savers as the State Note was, can lift every household above it.",
+    "link": {
+      "text": "The Data Room for Belgium",
+      "url": "https://perfectnations.com/blueprints/belgium/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Belgian Debt Agency, 2018 (the first green OLO)",
+        "url": "https://www.debtagency.be/en/green-olo"
+      },
+      {
+        "text": "Belgian Debt Agency, 2023 (the record one-year State Note)",
+        "url": "https://www.debtagency.be/en/node/5295"
+      },
+      {
+        "text": "European Investment Bank, 2026 (social housing in Flanders)",
+        "url": "https://www.eib.org/en/press/all/2026-019-eib-and-belgian-region-of-flanders-agree-landmark-eur1-7-billion-financing-agreement-to-boost-social-housing"
+      },
+      {
+        "text": "World Bank, 2022 (people below the national poverty line)",
+        "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BE"
+      }
+    ],
+    "checked": "2026-12-05"
+  },
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/be.svg",
+      "alt": "The flag of Belgium: three vertical bands, black, yellow and red, with the black at the hoist",
+      "flag": true
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The Belgian lion",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/belgium-lion.svg",
+      "alt": "A lion rampant with its tongue out and its tail raised, the lion of the coat of arms, engraved in gold on deep teal",
+      "source": "Constitution of Belgium, Article 193, Belgian Senate, 2025",
+      "url": "https://www.senate.be/doc/const_fr.html"
+    },
+    {
+      "kicker": "L’union fait la force",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/belgium-scroll.svg",
+      "alt": "A motto scroll, the ribbon that carries the legend of the arms, engraved in gold on deep teal",
+      "source": "Constitution of Belgium, Article 193, Belgian Senate, 2025",
+      "url": "https://www.senate.be/doc/const_fr.html"
+    },
+    {
+      "kicker": "1831",
+      "title": "21 July",
+      "mark": "21"
+    }
+  ]
+}

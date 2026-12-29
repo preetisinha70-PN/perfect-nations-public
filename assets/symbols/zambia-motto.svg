@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">The map of Zambia, its rivers engraved within, above a ribbon in two panels, one for each half of the national motto, One Zambia, One Nation, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<path fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round" d="M75 72 82 73 92 76 102 80 113 82 120 88 130 95 144 101 141 88 137 87 131 84 130 75 128 66 127 56 129 51 131 47 133 43 141 42 152 40 154 43 158 46 159 44 168 49 180 54 186 64 188 71 183 79 184 88 180 96 177 104 180 109 172 116 164 119 155 122 150 128 141 129 132 133 131 139 121 147 110 156 103 156 97 156 90 154 79 151 68 152 59 144 52 135 52 97 75 97Z"/>
+<g fill="none" stroke="#0B3D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 98 65 109 66 114 64 123 67 134 71 141 75 148 79 151"/>
+<path d="M117 86 124 94 119 104 106 112 100 121 99 129 110 131 124 130 132 133"/>
+<path d="M183 67 176 74 169 87 164 98 157 108 152 116 151 127"/>
+</g>
+<ellipse cx="143" cy="74" rx="4.5" ry="3" fill="#0B3D45"/>
+<g fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M64 180L34 178L48 192L34 206L66 204Z" fill="#C9A846"/>
+<path d="M176 180L206 178L192 192L206 206L174 204Z" fill="#C9A846"/>
+<path d="M66 204L58 197V176L66 180Z" fill="#0B3D45"/>
+<path d="M174 204L182 197V176L174 180Z" fill="#0B3D45"/>
+<path d="M58 176Q120 160 182 176V197Q120 181 58 197Z"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-width="1.4" stroke-linecap="round">
+<path d="M120 168V189"/>
+<path d="M68 181Q90 176 112 173M128 173Q150 176 172 181M68 191Q90 186 112 183M128 183Q150 186 172 191" stroke-dasharray="6 4" opacity=".75"/>
+</g>
+</svg>

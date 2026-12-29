@@ -1,0 +1,741 @@
+{
+ "nation": "Paraguay",
+ "page_version": "1.0",
+ "updated": "2026-12-29",
+ "steward": {
+  "name": "Belén Giménez",
+  "role": "Nation Steward of Paraguay"
+ },
+ "population": 7013078,
+ "hero": {
+  "lead": "A nation of 7.0 million whose electricity is all renewable, with farmland across half its land, where the World Bank finances jobs, private sector growth and agroforestry.",
+  "stats": [
+   {
+    "value": "4.5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "38.2%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "$150M",
+    "label": "World Bank jobs and growth financing, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a climate grant to guaraní bonds.",
+  "record": [
+   {
+    "value": "$150M",
+    "money": true,
+    "text": "Financing to boost jobs and private sector growth, August 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/08/08/world-bank-approves-150-million-financing-to-boost-jobs-and-private-sector-growth-in-paraguay"
+   },
+   {
+    "value": "$125.3M",
+    "money": true,
+    "text": "Joining Efforts for an Education of Excellence, April 2023",
+    "source": "World Bank, 2023",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180015"
+   },
+   {
+    "value": "38.2%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/PRY"
+   },
+   {
+    "value": "4.5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PRY"
+   },
+   {
+    "value": "$1bn",
+    "money": true,
+    "text": "Global bond in guaraníes due 2038, the first at 12 years, February 2026, bought by 64 international investors",
+    "source": "Ministry of Economy and Finance, 2026",
+    "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/doble-grado-inversion-paraguay-emite-bonos-globales-guaranies"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Twelve-year global bond in guaraníes, due 2038",
+    "detail": "Ministry of Economy and Finance · issued 24 February 2026 · matures 4 April 2038 · coupon 8.5% · ₲6,506,960 million at ₲6,506.96 to the dollar · 64 international investors, demand 1.5 times the amount placed",
+    "amount": "$1bn",
+    "money": true,
+    "note": "Paraguay’s first global bond in guaraníes at 12 years; it replaces dollar debt due in 2027 and 2031",
+    "text": "A global bond of the Republic of Paraguay in its own currency, sold to international investors, which lets the fiscal deficit authorised in the 2026 national budget be financed entirely in local currency and replaces dollar debt due in 2027 and 2031. It funds the budget as a whole, which carries the BASE standards; its proceeds are not earmarked to any one of them.",
+    "by": [
+     "Republic of Paraguay",
+     "Ministry of Economy and Finance"
+    ],
+    "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/doble-grado-inversion-paraguay-emite-bonos-globales-guaranies"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Thirty-year dollar bond due 2055, reopened",
+    "detail": "Ministry of Economy and Finance · reopened with the guaraní bond, release of 24 February 2026 · yield 6.00% · first issued 25 February 2025 at a coupon of 6.65% · matures 4 March 2055 · 65 investors, demand 6.3 times the amount",
+    "amount": "$300M",
+    "money": true,
+    "note": "Demand reached USD 1,890 million",
+    "text": "A reopening of the Republic’s thirty-year dollar bond, sold alongside the guaraní bond of February 2026. It funds the budget as a whole, which carries the BASE standards; its proceeds are not earmarked to any one of them.",
+    "by": [
+     "Republic of Paraguay",
+     "Ministry of Economy and Finance"
+    ],
+    "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/doble-grado-inversion-paraguay-emite-bonos-globales-guaranies"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Itapúa Multimodal Logistics",
+    "detail": "World Bank · Board approval 27 October 2026 · project P511033 · variable spread, 30-year final maturity including a 10-year grace period · 271 km of roads and 223 km of the Paraná River",
+    "amount": "$280M",
+    "money": true,
+    "note": "About 416,000 people in Itapúa, nearly half of them women, including 32 indigenous communities",
+    "text": "A World Bank loan to rehabilitate and maintain 271 km of priority departmental and local corridors and port access roads in Itapúa under long-term, results-based contracts, and to dredge and modernise navigation along 223 km of the Paraná River. It serves the livelihood standard indirectly, through transport: more than 30,000 smallholder and commercial producers of soy, rice, dairy and cattle are expected to gain access to markets, and about 5,600 new jobs are expected.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.bancomundial.org/es/news/press-release/2026/10/27/upgrading-strategic-corridors-to-drive-paraguay-s-agricultural-competitiveness"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Scaling up Finance for Sustainable Agroforestry in Paraguay",
+    "detail": "World Bank (IBRD) · Board approval 30 April 2026 · project P504535 · variable spread loan, 17.5-year term, 3-year grace period · implemented by the Agencia Financiera de Desarrollo (AFD)",
+    "amount": "$100M",
+    "money": true,
+    "note": "A credit line for smallholder and medium-scale producers and a forestry equity fund",
+    "text": "A World Bank loan, implemented by Paraguay’s national development bank, that finances a line of credit for smallholder and medium-scale producers to invest in sustainable agroforestry and a forestry equity fund for larger plantation projects. It serves the livelihood standard, with jobs in agroforestry value chains in rural areas.",
+    "by": [
+     "World Bank",
+     "Agencia Financiera de Desarrollo"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/30/the-world-bank-scales-up-sustainable-agroforestry-financing-in-paraguay"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Resilience and Sustainability Facility arrangement",
+    "detail": "IMF · approved December 2023 · final reviews completed 22 January 2026, with the sixth review under the Policy Coordination Instrument · SDR 85.6M (about $117M) made available on completion · SDR 146M (about $199M) disbursed in 2025",
+    "amount": "SDR 302.1M",
+    "money": true,
+    "note": "Access of 150% of quota; press release PR 26/014",
+    "text": "An IMF arrangement that supported Paraguay’s climate reforms, among them preserving and expanding its renewable electricity matrix and making public investment more resilient to natural disasters. It serves the energy standard; its resources support the budget as a whole and are not earmarked to any one standard.",
+    "by": [
+     "International Monetary Fund"
+    ],
+    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1pryea2026001-source-pdf.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Private Sector-Led Growth and Jobs Development Policy Loan",
+    "detail": "World Bank (IBRD) · Board approval 8 August 2025 · project P508227 · variable spread loan, 17.5-year term, 3-year grace period",
+    "amount": "$150M",
+    "money": true,
+    "note": "Reforms to lower barriers to firm entry and growth, and public-private partnerships",
+    "text": "A World Bank development policy loan that supports reforms to lower the barriers to firm entry and growth and to develop public-private partnerships, to help micro, small and medium-sized enterprises overcome key challenges. It serves the livelihood standard; as a development policy loan, its proceeds are not earmarked to any one standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/08/08/world-bank-approves-150-million-financing-to-boost-jobs-and-private-sector-growth-in-paraguay"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Joining Efforts for an Education of Excellence (TAPE)",
+    "detail": "World Bank (IBRD) · approved 25 April 2023 · project P180015 · variable rate, 24-year maturity, 6-year grace period · the State adds $54.7M through the Fund for Excellence in Education and Research (FEEI), for $180M in all",
+    "amount": "$125.3M",
+    "money": true,
+    "note": "About 400,000 students and 14,500 teachers",
+    "text": "A World Bank loan for key school infrastructure and learning environments, focused on schools with vulnerable infrastructure, that also trains about 14,500 teachers and 500 staff of the Ministry of Education and Sciences. It serves education, the standard furthest from reach in Paraguay, where 22.3% of children read a simple text by the end of primary school (2019).",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2023/04/25/banco-mundial-aprueba-prestamo-para-mejorar-infraestructura-educativa-en-paraguay"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Poverty, Reforestation, Energy and Climate Change Project (PROEZA)",
+    "detail": "Green Climate Fund · FP062 · approved 1 March 2018 · effective 20 January 2020 · accredited entity FAO · grant · total project value $90.3M · latest disbursement $5.8M, 3 June 2026 · completion expected 19 June 2027",
+    "amount": "$25.06M",
+    "money": true,
+    "note": "GCF grant fully disbursed by June 2026; 807,000 people with increased resilience projected",
+    "text": "A Green Climate Fund grant, with the FAO and the Government of Paraguay, that pays environmental conditional cash transfers to local households for community-based, climate-sensitive agroforestry and finances credit for forest plantations for bioenergy, timber and silvo-pastoral production. It serves the livelihood and energy standards in poor rural households.",
+    "by": [
+     "Green Climate Fund",
+     "FAO",
+     "Government of Paraguay"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp062"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Emboscada substation and transmission lines, ANDE",
+    "detail": "EIB loan of up to $70M (€60.6M), approved 17 November 2025, signed 12 March 2026 · IDB loan of up to $70M, PR-L1204, approved 21 November 2025 · EU Global Gateway grant of up to €10M through LACIF · borrower ANDE, with the Republic as guarantor",
+    "amount": "$150M",
+    "money": true,
+    "note": "Estimated to benefit about 2.67 million residents, around 764,000 families, by 2030",
+    "text": "A package from the European Investment Bank, the Inter-American Development Bank and the European Union for ANDE, the national electricity company, to build the new 500/220 kV Emboscada substation and its transmission lines in the Metropolitan and Central systems, which carry a large part of the nation’s consumption. It serves the energy standard, with a more reliable supply and connections for new users.",
+    "by": [
+     "European Investment Bank",
+     "Inter-American Development Bank",
+     "European Union",
+     "ANDE"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-092-european-union-and-idb-provide-usd150-million-for-major-upgrades-to-paraguay-s-electricity-transmission-network"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Acaray hydroelectric plant, rehabilitation and modernisation, supplementary amount",
+    "detail": "IDB · PR-L1207 · approved 8 December 2025 · in implementation · supplementary amount to the Acaray rehabilitation and modernisation programme · in support of ANDE",
+    "amount": "$25M",
+    "money": true,
+    "note": "To extend the plant’s useful life and increase its generation capacity",
+    "text": "A supplementary amount of IDB financing to help ANDE, the national electricity company, rehabilitate and modernise the Acaray hydroelectric plant, extending its useful life, improving its availability and reliability and increasing its generation capacity. It serves the energy standard through more reliable renewable generation.",
+    "by": [
+     "Inter-American Development Bank",
+     "ANDE"
+    ],
+    "url": "https://www.iadb.org/es/proyecto/PR-L1207"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "IDB CLIMA: Sanitation Program for the Lake Ypacaraí Watershed",
+    "detail": "IDB · loan 5960/OC-PR, PR-L1193 · approved 27 November 2024 · in implementation · Ordinary Capital · with a $7.7M results-based grant, PR-J0001, approved the same day",
+    "amount": "$154M",
+    "money": true,
+    "note": "More sewage and wastewater treatment in priority areas of the basin",
+    "text": "An IDB loan to increase sewage and wastewater treatment coverage in prioritised areas of the Lake Ypacaraí basin, restore degraded areas and improve the management of water and sanitation services, with a grant that rewards results on phosphorus in treated effluent and on climate measures. It serves the shelter standard, measured by safely managed sanitation, at 58.5%, and the water standard.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/en/project/PR-L1193"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "pipeline",
+    "name": "Ruta PY10 Lot 1, Consorcio Ruta 10, IDB Invest bond facility",
+    "detail": "disclosed by IDB Invest 27 August 2026 (project 16207-01) · approved 17 November 2026 · investment type: bond · a securities purchase facility, an A Facility and a B Bond, linked to U.S. dollar-indexed interest-bearing certificates (CROPs) issued by the Government of Paraguay as construction milestones are completed and provisionally accepted · 36.8-km section of National Route PY10 under a public works contract of the Ministry of Public Works and Communications · investment of about USD 65 million",
+    "amount": "USD $ 6,500,000",
+    "money": true,
+    "note": "The page shows an approval date of 17 November 2026, the same as its projected board date, while its status still reads Proposed. Financing amount as IDB Invest writes it; no tenor and no B Bond investors named; estimated construction period 24 months",
+    "text": "IDB Invest would fund the building of 36.8 km of National Route PY10 by Consorcio Ruta 10, repaid through certificates the Government of Paraguay issues as each stage is finished. Roads carry the goods and workers on which the livelihood standard depends.",
+    "by": [
+     "IDB Invest",
+     "Consorcio Ruta 10"
+    ],
+    "url": "https://idbinvest.org/en/projects/financing-ruta-10-py-lote-1-consorcio-ruta-10"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Banco Familiar, credit for microentrepreneurs",
+    "detail": "IDB Invest · project 14827-01 · approved 3 March 2026 · announced 12 March 2026 · funded by IDB Invest’s local-currency bonds in Paraguay, among them a six-year ₲180bn bond of 14 April 2026",
+    "amount": "₲540bn",
+    "money": true,
+    "note": "The project page gives a loan of up to ₲360bn (USD 83,735,200)",
+    "text": "An IDB Invest loan in guaraníes to Banco Familiar to expand credit for microentrepreneurs, particularly in segments the financial system has traditionally excluded, and the reach of its digital wallet. It serves the livelihood standard, through local-currency finance for microenterprises and small entrepreneurs at the base of the pyramid.",
+    "by": [
+     "IDB Invest",
+     "Banco Familiar"
+    ],
+    "url": "https://idbinvest.org/en/news-media/idb-invest-banco-familiar-expand-credit-microentrepreneurs-paraguay"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest guaraní bond, PEG G3 Serie 2, 6.25% due 2027",
+    "detail": "announced 18 November 2024 · IDB Invest’s sixth bond in guaraníes, Serie 2 of its PEG G3 programme on the Bolsa de Valores de Asunción · approved by IDB Invest by act of 4 November 2024 · annual interest rate 6.25% · three-year term · principal in ten instalments of G. 7.500.000.000, the first on 20 August 2025 and the last four on 22 February, 20 May, 20 August and 22 November 2027 · final maturity due 22 November 2027 · placement agent Cadiem Casa de Bolsa S.A. · funds Tranche I of an IDB Invest loan of 150.000 millones de guaraníes to ueno bank",
+    "amount": "75.000 millones de guaraníes",
+    "money": true,
+    "note": "Amount at issue. The bond amortises and no source read states the amount outstanding or an ISIN. Coupon and schedule from the prospectus of November 2024, a scanned document read through text recognition, whose cover cites BVA resolution 3.138/24 and whose body cites 3.139/24 of 6 November 2024: https://www.bolsadevalores.com.py/uploads/2025/01/CII-PEG-G3-Serie-2-2024.pdf",
+    "text": "A guaraní bond of IDB Invest on the Asunción exchange whose proceeds fund a loan to ueno bank for financial inclusion in Paraguay; its last four principal instalments fall in 2027. Local-currency finance serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Cadiem Casa de Bolsa",
+     "ueno bank"
+    ],
+    "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-y-ueno-bank-se-unen-para-impulsar-la-inclusion-financiera-en-paraguay"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest fourth guaraní bond, 7.9%",
+    "detail": "announced 16 June 2022 · IDB Invest’s fourth bond in Paraguayan guaraníes · final interest rate 7.9% · broker CADIEM · funds medium- and long-term loans in local currency to small and medium-sized enterprises through Sudameris Bank",
+    "amount": "PYG100.000 millones",
+    "money": true,
+    "note": "Amount at issue (about US$15 million, as the release gives it). The release gives no tenor, maturity, listing or ISIN. Found during the watch, not on record",
+    "text": "The fourth local-currency bond of IDB Invest in Paraguay, whose proceeds fund longer-term loans in guaraníes to small and medium-sized businesses through Sudameris Bank. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "CADIEM",
+     "Sudameris Bank"
+    ],
+    "url": "https://idbinvest.org/es/medios-y-prensa/paraguay-emite-cuarto-bono-en-moneda-local-para-apoyar-pymes-traves-de-sudameris"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest fifth guaraní bond, five-year",
+    "detail": "announced 29 June 2023 · IDB Invest’s fifth bond in Paraguayan guaraníes · five-year tenor · intermediary Cadiem · funds private-sector operations through Banco Atlas",
+    "amount": "90 mil millones de guaraníes",
+    "money": true,
+    "note": "Amount at issue (approximately US$12 million, as the release gives it). The release gives no coupon, maturity date, listing or ISIN, and the maturity is not worked out from the tenor. Found during the watch, not on record",
+    "text": "The fifth local-currency bond of IDB Invest in Paraguay, whose proceeds fund private-sector operations through Banco Atlas. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Cadiem",
+     "Banco Atlas"
+    ],
+    "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-emite-bono-en-moneda-local-en-paraguay-para-apoyar-proyectos-de-desarrollo"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest seventh guaraní bond, 7.40% due 2031",
+    "detail": "issued 29 October 2025 · IDB Invest’s seventh and largest local bond issue in Paraguay · book closed 27 October 2025 · settlement 30 October 2025 · coupon 7.40% · six-year term · due 21 November 2031 · issue price 100% · listed on the Bolsa de Valores de Asunción (BVA) · placement agent CADIEM Casa de Bolsa S.A.",
+    "amount": "PYG 240.000.000.000",
+    "money": true,
+    "note": "Amount at issue (about US$34 million, as the release gives it). Placed with pension funds, insurers and mutual funds; no ISIN and no label given. Found during the watch, not on record",
+    "text": "The seventh and largest local-currency bond of IDB Invest in Paraguay, which helps its clients reduce currency and interest-rate risk. Local-currency finance serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "CADIEM Casa de Bolsa"
+    ],
+    "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-alcanza-un-hito-historico-con-la-mayor-emision-de-bonos-locales-en-paraguay"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest ninth guaraní bond, 7.35% due 2032",
+    "detail": "issued 17 June 2026 · IDB Invest’s ninth bond in local currency in Paraguay · settlement 18 June 2026 · coupon 7.35% · six-year term · due 20 June 2032 · issue price 100% · listed on the Bolsa de Valores de Asunción (BVA) · placement agents CADIEM Casa de Bolsa S.A. and Itaú Casa de Bolsa S.A.",
+    "amount": "PYG 180.000.000.000",
+    "money": true,
+    "note": "Amount at issue. No ISIN and no label given. Found during the watch, not on record",
+    "text": "The ninth local-currency bond of IDB Invest in Paraguay, issued to expand long-term financing for small and medium-sized enterprises. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "CADIEM Casa de Bolsa",
+     "Itaú Casa de Bolsa"
+    ],
+    "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-emite-su-noveno-bono-en-moneda-local-en-paraguay-para-apoyar-las-0"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "IDB Invest tenth guaraní bond, 7.40% due 2032",
+    "detail": "issued 8 September 2026 · IDB Invest’s tenth bond in Paraguay · coupon 7.40% · six-year tenor · settlement 9 September 2026 · due 20 August 2032 · issue price 100% · listed on the Bolsa de Valores de Asunción (BVA) · dealers CADIEM Casa de Bolsa S.A. and Itaú Invest · issuer rating AAA / AAA / Aa1 (S&P / Fitch / Moody’s)",
+    "amount": "PYG 180,000,000,000",
+    "money": true,
+    "note": "Amount at issue (PYG 180 billion, approximately $30 million, as the release gives it). Placed with local institutional investors; no label given. Found during the watch, not on record",
+    "text": "The tenth local-currency bond of IDB Invest in Paraguay, placed with local institutional investors to fund lending in guaraníes. Local-currency finance serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "CADIEM Casa de Bolsa",
+     "Itaú Invest"
+    ],
+    "url": "https://idbinvest.org/en/news-media/idb-invest-issues-tenth-bond-paraguay-new-milestone-supporting-local-capital-market"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$25.06M",
+    "money": true,
+    "title": "Environmental cash transfers for agroforestry",
+    "text": "Approved on 1 March 2018: a Green Climate Fund grant, through the FAO, for environmental conditional cash transfers in return for climate-sensitive agroforestry.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp062"
+   },
+   {
+    "year": "2020",
+    "figure": "$274M",
+    "money": true,
+    "title": "Emergency support for the COVID-19 pandemic",
+    "text": "Announced on 21 April 2020: the IMF approved US$274 million (SDR 201.4 million) under its Rapid Financing Instrument, to help meet urgent balance of payments needs.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2020/04/21/pr20181-paraguay-imf-executive-board-approves-us-emergency-support-address-covid-19-pandemic"
+   },
+   {
+    "year": "2023",
+    "figure": "SDR 302.1M",
+    "money": true,
+    "title": "The first RSF in South America",
+    "text": "Approved on 19 December 2023: a two-year IMF Resilience and Sustainability Facility of up to SDR 302.1 million, the first secured by a South American country.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2023/12/19/pr23466-imf-concludes-second-review-under-the-pci-and-approves-rsf-for-paraguay"
+   },
+   {
+    "year": "2024",
+    "figure": "$500M",
+    "money": true,
+    "title": "The first global bond in guaraníes",
+    "text": "Issued on 5 February 2024: Paraguay’s first global bond in guaraníes, PYG 3,643,235 million, equal to USD 500 million, at 7.90% for seven years, due 2031.",
+    "source": "Ministry of Economy and Finance of Paraguay",
+    "url": "https://www.economia.gov.py/application/files/5617/3921/0647/Informe_de_las_Finanzas_Publicas_2024.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$150M",
+    "money": true,
+    "title": "Jobs and private sector growth",
+    "text": "Approved on 8 August 2025: a World Bank Development Policy Loan to support reforms that lower barriers to firm entry and growth and promote public-private partnerships.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/08/08/world-bank-approves-150-million-financing-to-boost-jobs-and-private-sector-growth-in-paraguay"
+   },
+   {
+    "year": "2026",
+    "figure": "$1bn",
+    "money": true,
+    "title": "The largest guaraní bond abroad",
+    "text": "Announced on 24 February 2026: a 12-year bond in guaraníes at 8.5%, equal to USD 1,000 million, Paraguay’s third and largest issue in local currency abroad.",
+    "source": "Central Bank of Paraguay",
+    "url": "https://www.bcp.gov.py/web/institucional/w/paraguay-alcanza-su-mayor-emisin-de-bonos-en-guaranes-en-mercados-internacionales"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Clean Grid",
+    "figure": "100%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2012",
+    "text": "All the electricity from renewable sources: every new connection is already clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-paraguay-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-paraguay-300x225.jpg",
+    "alt": "A vast hydroelectric dam across the broad Parana River releasing white water, with power lines over red earth and forest, Paraguay"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "54.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-paraguay-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-paraguay-300x225.jpg",
+    "alt": "A red earth track between wide green fields of soybean and maize under a big sky at golden hour, Paraguay"
+   },
+   {
+    "name": "The Forest",
+    "figure": "36.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-paraguay-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-paraguay-300x225.jpg",
+    "alt": "Dry Chaco woodland with bottle trees in pink bloom reflected in a still lagoon at sunrise, Paraguay"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "17,307 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-paraguay-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-paraguay-300x225.jpg",
+    "alt": "The wide Paraguay River glowing at sunset between green banks and wetlands, seen from above, Paraguay"
+   },
+   {
+    "name": "The People",
+    "figure": "7.0m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "28.4% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-paraguay-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-paraguay-300x225.jpg",
+    "alt": "Terracotta rooftops and lapacho trees in pink bloom above the bay of the Paraguay River at sunset, Asuncion, Paraguay"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Paraguay.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Fundación Paraguaya",
+    "text": "A social enterprise dedicated to the elimination of poverty, with 100,521 active microfinance clients, 92% of them women, credit for women’s groups, youth, farmers and people with disabilities, and the Poverty Stoplight, a self-assessment tool adopted by more than 516,100 families in 59 countries.",
+    "source": "Fundación Paraguaya, 2024 results",
+    "url": "https://noticias.fundacionparaguaya.org.py/?p=604"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Cooperativa Manduvirá",
+    "text": "A cooperative of 950 family farmers in Arroyos y Esteros, about 70 km from Asunción, that runs the world’s first producer-owned Fairtrade organic sugar mill and has become a leading producer and exporter of certified-organic sugar.",
+    "source": "One Degree Organics, 2026",
+    "url": "https://onedegreeorganics.com/?p=10787"
+   },
+   {
+    "standard": "Food",
+    "name": "Red de Mujeres Productoras del Chaco",
+    "text": "A network of more than 300 women producers in the Paraguayan Chaco, begun in 2014 as a seed-saving effort, that gathers and processes algarrobo and other native fruits into six product lines and keeps a community seed bank, with support from the GEF Small Grants Programme implemented by UNDP.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/es/node/569196"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Habitat for Humanity Paraguay",
+    "text": "At work in Paraguay since 1998, it builds and repairs homes, improves water and sanitation, and works with partner banks and a cooperative on housing microfinance, with affordable financing and technical assistance for families excluded from the financial system.",
+    "source": "Habitat for Humanity, FY2025",
+    "url": "https://www.habitat.org/lac-es/where-we-build/paraguay"
+   },
+   {
+    "standard": "Health",
+    "name": "Fundación Visión",
+    "text": "A non-profit whose aim is that no one in Paraguay goes blind from preventable causes, which offers eye, dental and hearing care at social prices through five fixed clinics and mobile eye clinics for low-income and rural people, and has helped more than 30,000 people recover their sight through cataract surgery.",
+    "source": "MIT Solve, 2022",
+    "url": "https://solve.mit.edu/solutions/63759"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "77.7%",
+  "gap_text": "Of children in Paraguay cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 74.2,
+   "display": "74.2%",
+   "note": "Not food insecure; 25.8% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PY"
+  },
+  {
+   "name": "Water",
+   "value": 64.4,
+   "display": "64.4%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PY"
+  },
+  {
+   "name": "Shelter",
+   "value": 58.5,
+   "display": "58.5%",
+   "note": "Safely managed sanitation; 15.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=PY"
+  },
+  {
+   "name": "Energy",
+   "value": 76.0,
+   "display": "76%",
+   "note": "76% cook with clean fuels and technology; 99.8% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PY"
+  },
+  {
+   "name": "Education",
+   "value": 22.3,
+   "display": "22.3",
+   "note": "22.3% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=PY"
+  },
+  {
+   "name": "Health",
+   "value": 79.0,
+   "display": "79",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~PRY"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 79.5,
+   "display": "79.5%",
+   "note": "Above US$8.30 a day; 20.5% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=PY"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-21",
+   "label": "21 Dec 2026",
+   "title": "Río de la Plata Basin’s adjacent areas to boost economic opportunities with IDB support",
+   "highlight": "",
+   "url": "https://www.iadb.org/en/news/rio-de-la-plata-basins-adjacent-areas-boost-economic-opportunities-idb-support",
+   "source": "Inter-American Development Bank",
+   "dn": 242,
+   "dn_title": "IDB approves US$100 million for FONPLATA to fund cross-border projects in the Plata Basin",
+   "dn_figure": "US$100m"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+   "highlight": "US$1.85 billion+",
+   "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+   "source": "OPEC Fund",
+   "dn": 270,
+   "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+   "dn_figure": "US$1.85bn+"
+  },
+  {
+   "date": "2026-10-27",
+   "title": "Paraguay y el Banco Mundial modernizarán corredores estratégicos para promover la competitividad agrícola",
+   "title_en": "Paraguay and the World Bank will modernize strategic corridors to promote agricultural competitiveness",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://www.bancomundial.org/es/news/press-release/2026/10/27/upgrading-strategic-corridors-to-drive-paraguay-s-agricultural-competitiveness",
+   "source": "World Bank",
+   "label": "27 Oct 2026"
+  },
+  {
+   "date": "2026-10-09",
+   "title": "AFD coloca bonos por USD 17,5 millones para impulsar programa Paraguay Industrial",
+   "title_en": "AFD places US$17.5 million in bonds to drive the Paraguay Industrial program",
+   "lang": "es",
+   "highlight_en": "US$17.5 million",
+   "highlight": "USD 17,5 millones",
+   "url": "https://www.lanacion.com.py/negocios/2026/10/09/afd-coloca-bonos-por-usd-175-millones-para-impulsar-programa-paraguay-industrial/",
+   "source": "La Nación",
+   "label": "9 Oct 2026"
+  },
+  {
+   "date": "2026-09-08",
+   "title": "IDB Invest Issues Tenth Bond in Paraguay, a New Milestone in Supporting Local Capital Market Development",
+   "highlight": "",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-issues-tenth-bond-paraguay-new-milestone-supporting-local-capital-market",
+   "source": "IDB Invest",
+   "label": "8 Sep 2026"
+  },
+  {
+   "date": "2026-06-17",
+   "title": "IDB Invest Issues Its Ninth Local-Currency Bond in Paraguay to Support Small and Medium-Sized Businesses",
+   "highlight": "",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-issues-its-ninth-local-currency-bond-paraguay-support-small-and-medium-sized",
+   "source": "IDB Invest",
+   "label": "17 Jun 2026"
+  },
+  {
+   "date": "2026-04-30",
+   "title": "The World Bank Scales Up Sustainable Agroforestry Financing in Paraguay",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/30/the-world-bank-scales-up-sustainable-agroforestry-financing-in-paraguay",
+   "source": "World Bank",
+   "label": "30 Apr 2026"
+  },
+  {
+   "date": "2026-03-13",
+   "title": "IDB Invest Coordinates Financing for Paraguay’s First Green Hydrogen Fertilizer Project",
+   "highlight": "",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-coordinates-financing-paraguays-first-green-hydrogen-fertilizer-project",
+   "source": "IDB Invest",
+   "label": "13 Mar 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T20:31Z",
+ "reviewed": "2026-12-08T09:43Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/py.svg",
+   "alt": "The flag of Paraguay: three horizontal bands of red, white and blue, with the national coat of arms in the centre of the white band",
+   "flag": true
+  },
+  {
+   "kicker": "The national coat of arms",
+   "title": "The star, the palm and the olive",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/paraguay-star.svg",
+   "alt": "A five-pointed star between a palm branch and an olive branch with its olives, their stems crossed below, from the national coat of arms on the flag of Paraguay, engraved in gold on deep teal",
+   "source": "Agencia de Información Paraguaya, 2024",
+   "url": "https://www.ip.gov.py/ip/2024/08/14/dia-de-la-bandera-paraguaya-5-datos-interesantes-que-quizas-no-sabias-sobre-nuestro-pabellon-patrio/"
+  },
+  {
+   "kicker": "Paz y Justicia",
+   "title": "The Treasury seal",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/paraguay-lion.svg",
+   "alt": "A lion seated on guard beside a pike topped by the Phrygian cap of liberty, from the Treasury seal on the reverse of the flag of Paraguay, engraved in gold on deep teal",
+   "source": "Agencia de Información Paraguaya, 2024",
+   "url": "https://www.ip.gov.py/ip/2024/08/14/dia-de-la-bandera-paraguaya-5-datos-interesantes-que-quizas-no-sabias-sobre-nuestro-pabellon-patrio/"
+  },
+  {
+   "kicker": "1811",
+   "title": "15 May",
+   "mark": "15"
+  }
+ ],
+ "brief": {
+  "about": "The Paraguay Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Paraguay Blueprint · In brief",
+  "heading": "Bonds in its own currency. Education still out of reach.",
+  "text": "Paraguay finances its development in its own currency on world markets and with the development banks. On 5 February 2024 it issued its first global bond in guaraníes, equal to USD 500 million, and in February 2026 a 12-year guaraní bond equal to USD 1,000 million, its largest in guaraníes abroad. Safely managed drinking water reaches 64.4% of people in Paraguay (2024). Education is furthest from reach of the BASE standards: 22.3% of children read a simple text by the end of primary school (2019). The Blueprint: finance built on the clean grid, the farmland and the people could help every child in Paraguay read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for Paraguay",
+   "url": "https://perfectnations.com/blueprints/paraguay/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Economy and Finance of Paraguay, 2024 (Informe de las Finanzas Públicas 2024: the first issue of global bonds in guaraníes on 5 February 2024, PYG 3,643,235 million, equal to USD 500 million, at 7.90% for seven years, due 2031)",
+    "url": "https://www.economia.gov.py/application/files/5617/3921/0647/Informe_de_las_Finanzas_Publicas_2024.pdf"
+   },
+   {
+    "text": "Central Bank of Paraguay, 2026 (24 February 2026: a 12-year bond in guaraníes at 8.5%, equal to USD 1,000 million, the nation’s largest issue in guaraníes on international markets)",
+    "url": "https://www.bcp.gov.py/web/institucional/w/paraguay-alcanza-su-mayor-emisin-de-bonos-en-guaranes-en-mercados-internacionales"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (64.4% of people in Paraguay have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PY"
+   },
+   {
+    "text": "World Bank, 2019 (22.3% of children read a simple text by the end of primary school; 77.7% are in learning poverty, a measure that also counts children out of school)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=PY"
+   }
+  ],
+  "checked": "2026-12-22"
+ }
+}

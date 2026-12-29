@@ -1,0 +1,601 @@
+{
+ "nation": "United States",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Rachel Morgan",
+  "role": "Nation Steward of United States"
+ },
+ "population": 341784857,
+ "hero": {
+  "lead": "A nation of 341.8 million with farmland across almost half its land, where Treasury securities outstanding reached $40.5 trillion at the end of October 2026.",
+  "stats": [
+   {
+    "value": "$40.5tn",
+    "label": "Treasury securities outstanding, end of October 2026"
+   },
+   {
+    "value": "124.4%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.3%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From food boxes to social bonds for homes.",
+  "lead": "Six landmarks in how the United States, its cities and Puerto Rico finance food, homes, power and recovery, from 2020 to 2026, each with its source.",
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "$5.5B",
+    "money": true,
+    "title": "Food boxes from farms to families",
+    "text": "Delivered from 15 May 2020 to 31 May 2021 by USDA’s Farmers to Families Food Box Program: 176.4 million food boxes, at a cost of about $5.5 billion.",
+    "source": "USDA Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/charts-of-note/104314"
+   },
+   {
+    "year": "2021",
+    "figure": "$1.25B",
+    "money": true,
+    "title": "Relief capital for community lenders",
+    "text": "Awarded on 15 June 2021 by the Treasury’s CDFI Fund: $1.25 billion in COVID-19 relief funds to 863 community development financial institutions.",
+    "source": "CDFI Fund, US Treasury",
+    "url": "https://www.cdfifund.gov/news/420"
+   },
+   {
+    "year": "2022",
+    "figure": "$33B",
+    "money": true,
+    "title": "Puerto Rico’s liabilities restructured",
+    "text": "Effective on 15 March 2022: a Plan of Adjustment restructured $33 billion of liabilities of Puerto Rico’s Commonwealth, Public Building Authority and retirement system.",
+    "source": "Financial Oversight and Management Board for Puerto Rico",
+    "url": "https://oversightboard.pr.gov/debt/"
+   },
+   {
+    "year": "2024",
+    "figure": "$1.52B",
+    "money": true,
+    "title": "Restarting a nuclear plant",
+    "text": "Closed in September 2024 by the Department of Energy: a $1.52 billion loan to restore and restart the 800-megawatt Palisades Nuclear Plant in Covert Township, Michigan.",
+    "source": "US Department of Energy",
+    "url": "https://www.energy.gov/edf/holtec-palisades"
+   },
+   {
+    "year": "2025",
+    "figure": "$460M",
+    "money": true,
+    "title": "Social bonds for affordable homes",
+    "text": "Announced on 16 October 2025 by New York City: the sale of $460 million of Social Bonds, its fourth, supporting the development of nearly 2,200 affordable housing units.",
+    "source": "New York City Comptroller",
+    "url": "https://comptroller.nyc.gov/nyc-bonds/the-city-of-new-york-announces-successful-sale-of-1-88-billion-of-general-obligation-bonds-including-460-million-of-social-bonds/"
+   },
+   {
+    "year": "2026",
+    "figure": "$25B",
+    "money": true,
+    "title": "Rural loans for homes and power",
+    "text": "Announced on 6 October 2026 by USDA: nearly $25 billion of Rural Development loans and grants in fiscal year 2026, $10.9 billion for homes and $9.7 billion for power.",
+    "source": "USDA Rural Development",
+    "url": "https://www.rd.usda.gov/newsroom/news-release/usda-invests-25-billion-strengthen-rural-communities"
+   }
+  ],
+  "record": [
+   {
+    "value": "$40.52tn",
+    "money": true,
+    "text": "Total Treasury securities outstanding at the close of October 2026; $32.74 trillion of it is debt held by the public",
+    "source": "US Treasury, Monthly Treasury Statement, 2026",
+    "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202610.pdf"
+   },
+   {
+    "value": "$1.99tn",
+    "money": true,
+    "text": "Federal deficit for fiscal year 2026, which ended on 30 September 2026",
+    "source": "US Treasury, Monthly Treasury Statement, 2026",
+    "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf"
+   },
+   {
+    "value": "$25bn",
+    "money": true,
+    "text": "Nearly $25 billion of USDA Rural Development investment in rural communities in fiscal year 2026",
+    "source": "USDA Rural Development, 2026",
+    "url": "https://www.rd.usda.gov/newsroom/news-release/usda-rural-development-invests-25-billion-strengthen-rural-communities-nationwide"
+   },
+   {
+    "value": "124.4%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/USA"
+   },
+   {
+    "value": "2.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/USA"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Section 32 food purchase for food banks (October 2026)",
+    "detail": "USDA Agricultural Marketing Service · announced 29 October 2026 · Section 32 authority · up to $472.5M across 15 products",
+    "amount": "$472.5M",
+    "money": true,
+    "note": "Dairy $165.5 million, the largest line",
+    "text": "American-grown food bought from farmers and delivered to food banks and nutrition programs: dairy, pulses, nuts, fruit, rice, pork, chicken and fish.",
+    "by": [
+     "US Department of Agriculture"
+    ],
+    "url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/430ebf7"
+   },
+   {
+    "cat": "govt",
+    "status": "Invested",
+    "tone": "annual",
+    "name": "USDA Rural Development loans and grants, fiscal year 2026",
+    "detail": "USDA Rural Development · announced 7 October 2026 · fiscal year to 30 September 2026 · in West Virginia, $184.2M for housing and $34.2M for water and wastewater systems",
+    "amount": "$25bn",
+    "money": true,
+    "note": "Nearly $25 billion nationwide; more than $265.9 million of it in West Virginia",
+    "text": "Investment by USDA Rural Development in rural communities across the nation in fiscal year 2026. In West Virginia alone its loans and grants financed homeownership and affordable rental housing, water and wastewater systems, hospitals and other community facilities, small businesses and internet access, which carry the shelter, water, health and livelihood standards.",
+    "by": [
+     "US Department of Agriculture",
+     "USDA Rural Development"
+    ],
+    "url": "https://www.rd.usda.gov/newsroom/news-release/usda-rural-development-invests-25-billion-strengthen-rural-communities-nationwide"
+   },
+   {
+    "cat": "govt",
+    "status": "Awarded",
+    "tone": "granted",
+    "name": "CDFI Fund awards: CDFI, NACA, Bank Enterprise Award and Small Dollar Loan Programs",
+    "detail": "US Treasury, CDFI Fund · announced 15 September 2026 · FY 2025 CDFI Program and Native American CDFI Assistance Program awards · FY 2026 Bank Enterprise Award and Small Dollar Loan Program awards · awardees notified by 30 September 2026",
+    "amount": "",
+    "money": false,
+    "note": "The release does not state the amounts awarded",
+    "text": "Treasury awards to community development financial institutions, Native American CDFIs and banks serving underserved communities, made from appropriations that would have expired on 30 September 2026. CDFI Program financial assistance can fund financial products, loan loss reserves and capital reserves, and the awards are meant to help small businesses expand and create jobs, which carries the livelihood standard.",
+    "by": [
+     "US Department of the Treasury",
+     "CDFI Fund"
+    ],
+    "url": "https://www.cdfifund.gov/news/740"
+   },
+   {
+    "cat": "govt",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Section 32 food purchase for schools and food banks (August 2026)",
+    "detail": "USDA Agricultural Marketing Service · announced 24 August 2026 · Section 32 of the Agriculture Act of 1935 · up to $156M across eight products",
+    "amount": "$156M",
+    "money": true,
+    "note": "Walnuts $30 million, the largest line",
+    "text": "American-grown food bought from producers for schools and food banks through the National School Lunch Program and The Emergency Food Assistance Program: walnuts, pork, mandarins, raisins, grape juice, shrimp, prunes and canned peaches. It carries the food standard for children and families who rely on school meals and food banks.",
+    "by": [
+     "US Department of Agriculture"
+    ],
+    "url": "https://www.ams.usda.gov/node/46097"
+   },
+   {
+    "cat": "govt",
+    "status": "Pipeline",
+    "tone": "pipeline",
+    "name": "Healthy Food Financing Partnerships, 2026 round",
+    "detail": "Reinvestment Fund for USDA · opened 29 June 2026 · grants of $200,000 to $3 million",
+    "amount": "$20M",
+    "money": true,
+    "text": "Grants to the public-private partnerships that finance grocers and food enterprises in their own state or region.",
+    "by": [
+     "US Department of Agriculture",
+     "Reinvestment Fund"
+    ],
+    "url": "https://www.reinvestment.com/?p=26386"
+   },
+   {
+    "cat": "govt",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Healthy Food Financing Initiative, FARE Fund",
+    "detail": "Reinvestment Fund for USDA Rural Development · 2024-25 rounds, completed 16 April 2026",
+    "amount": "$16.5M",
+    "money": true,
+    "note": "$9 million in grants, $6 million in loans, $1.5 million in technical assistance",
+    "text": "Grants and loans to 62 food retail and supply chain projects in 39 states, 30 of them rural.",
+    "by": [
+     "US Department of Agriculture",
+     "Reinvestment Fund"
+    ],
+    "url": "https://www.reinvestment.com/insights/healthy-food-financing-initiative-completes-2024-25-funding-cycle-with-16-5-million-to-promote-food-access-nationwide/"
+   },
+   {
+    "cat": "govt",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Section 32 food purchase for food banks (February 2026)",
+    "detail": "USDA Agricultural Marketing Service · announced 19 February 2026 · Section 32 of the Agriculture Act of 1935 · up to $263M across 12 products",
+    "amount": "$263M",
+    "money": true,
+    "note": "Butter $75 million, the largest line",
+    "text": "Dairy products, dried beans, chickpeas, lentils, split peas, pears and nuts bought from American producers for food banks and nutrition assistance programs, including The Emergency Food Assistance Program. It carries the food standard through the charitable food network.",
+    "by": [
+     "US Department of Agriculture"
+    ],
+    "url": "https://www.fna.usda.gov/newsroom/usda-0033.26"
+   },
+   {
+    "cat": "govt",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Pennsylvania Fresh Food Financing Initiative",
+    "detail": "Commonwealth of Pennsylvania and Reinvestment Fund · 2004 to 2010",
+    "amount": "$30M",
+    "money": true,
+    "note": "State seed money, leveraged with $145 million in additional investment",
+    "text": "Loans and grants for 88 fresh food retail projects in underserved urban and rural communities; the model for the national Healthy Food Financing Initiative.",
+    "by": [
+     "Commonwealth of Pennsylvania",
+     "Reinvestment Fund"
+    ],
+    "url": "https://www.reinvestment.com/insights/pennsylvania-fresh-food-financing-initiative/"
+   },
+   {
+    "cat": "private",
+    "status": "Priced",
+    "tone": "active",
+    "name": "Ursa Re 2026-1 catastrophe bond",
+    "detail": "Ursa Re Ltd. for the California Earthquake Authority · priced in November 2026 · about four years · indemnity trigger, annual aggregate · Class D $500M at a 3.5% spread · Class H $400M at an 8% spread",
+    "amount": "$900M",
+    "money": true,
+    "note": "Upsized from a $600 million target; the second-largest cat bond the Authority has sponsored directly",
+    "text": "Fully collateralized California earthquake reinsurance from capital market investors for the California Earthquake Authority, the state’s earthquake insurer. It helps the insurer pay claims after a major earthquake, which bears on the shelter standard.",
+    "by": [
+     "California Earthquake Authority",
+     "Ursa Re Ltd."
+    ],
+    "url": "https://www.artemis.bm/news/california-earthquake-authority-secures-its-second-largest-cat-bond-900m-ursa-re-2026-1/"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "46.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-united-states-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-united-states-300x225.jpg",
+    "alt": "Rows of maize and soybeans over gentle hills at golden hour, with a red barn and white farmhouse far away, United States"
+   },
+   {
+    "name": "The Forest",
+    "figure": "33.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-united-states-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-united-states-300x225.jpg",
+    "alt": "Tall Douglas firs and cedars over ferns and mossy logs, mist in a valley below a snow-capped peak, United States"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "8,437 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-united-states-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-united-states-300x225.jpg",
+    "alt": "Clear fresh water over coloured pebbles where a river meets a great lake, with birch and pine on the rocky shore, United States"
+   },
+   {
+    "name": "The People",
+    "figure": "341.8m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-united-states-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-united-states-300x225.jpg",
+    "alt": "A tree-lined street of brownstone row houses in autumn light, with two people walking far away, United States"
+   },
+   {
+    "name": "The Oil and Gas",
+    "figure": "1%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Oil and gas already earn; the task is to turn the rent into assets that outlast it.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-united-states-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-united-states-300x225.jpg",
+    "alt": "Oil pumpjacks silhouetted against an orange and violet dusk sky over flat scrubland, United States"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-26",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI-powered platforms in Indiana classrooms",
+    "who": "Indiana Department of Education",
+    "status": "Pilot",
+    "text": "Awarded in September 2023: over $2 million for AI-powered platforms in 112 Indiana schools, aimed at high-dosage tutoring and reducing teacher workload.",
+    "figure": "45,000+",
+    "label": "students supported with an AI-powered platform",
+    "source": "Indiana Department of Education, 29 September 2023",
+    "url": "https://secure.in.gov/doe/files/SAMS-9-29-23.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "REACH VET suicide-risk algorithm",
+    "who": "US Department of Veterans Affairs",
+    "status": "At scale",
+    "text": "Listed in the VA’s AI inventory: a validated algorithm identifies veterans at highest statistical risk of suicide, so their clinicians can reach out; national since 2017.",
+    "source": "US Department of Veterans Affairs, 29 July 2024",
+    "url": "https://department.va.gov/ai/wp-content/uploads/sites/26/2024/07/VA-AI-Inventory.pdf"
+   },
+   {
+    "standard": "Enablers",
+    "name": "AI voice bots for taxpayers",
+    "who": "Internal Revenue Service",
+    "status": "In use",
+    "text": "Voice bots powered by artificial intelligence cut time on hold for taxpayers verifying their identity to set up or modify a payment plan; in use since January 2022.",
+    "figure": "3M+",
+    "label": "calls answered by July 2022",
+    "source": "Internal Revenue Service, 5 July 2022",
+    "url": "https://www.irs.gov/newsroom/new-voice-bot-options-mean-faster-service-and-less-wait-time-for-taxpayers"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in the United States.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "DC Central Kitchen",
+    "text": "A Washington, DC non-profit that runs a culinary job training programme with 161 graduates a year and earns its own revenue through three social enterprise cafés and its school food service, which serves 12,000 meals a day at 30 schools, within a regular output of 17,000 meals a day in 2025.",
+    "source": "DC Central Kitchen, 2025",
+    "url": "https://dccentralkitchen.org/impact25/"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Champlain Housing Trust",
+    "text": "A community land trust in northwest Vermont with 2,929 affordable apartments and 706 shared equity homes, which signed 337 new leases in fiscal year 2025, 94 of them with formerly homeless households, and earned 32.2% of its income from rent.",
+    "source": "Champlain Housing Trust, 2025",
+    "url": "https://www.getahome.org/wp-content/uploads/CHT-Annual-Report-2025.pdf"
+   },
+   {
+    "standard": "Energy",
+    "name": "GRID Alternatives",
+    "text": "A non-profit that designs, installs and maintains solar and clean energy systems for economic and environmental justice communities across the country, and administers California’s Disadvantaged Communities Single-Family Solar Homes programme, which installed a record 3,076 kW in 2025.",
+    "source": "GRID Alternatives, 2026",
+    "url": "https://gridalternatives.org/sites/default/files/2026-04/2025%20Q3-Q4%20DAC-SASH%20Semi-Annual%20Report.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "Civica Rx",
+    "text": "A non-profit generic drug company created by US health systems and philanthropies to prevent and mitigate drug shortages, which supplies more than 50 drugs to 60 health systems with 1,400 hospitals and runs its own sterile injectable plant in Petersburg, Virginia.",
+    "source": "US Senate Special Committee on Aging, 2025",
+    "url": "https://www.aging.senate.gov/download/testimony_coukell-111925pdf?download=1"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Homeboy Industries",
+    "text": "A Los Angeles organisation for formerly gang-involved and previously incarcerated people that runs an 18-month programme for over 450 people a year and offers more than 300 jobs and training places in its 15 social enterprises, among them Homeboy Bakery and Homegirl Café.",
+    "source": "Homeboy Industries, 2026",
+    "url": "https://homeboyindustries.org/wp-content/uploads/2026/02/Fact-Sheet-2026v2-compressed1.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "13.7%",
+  "gap_text": "Of American households were food insecure at times in 2024.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 86.3,
+   "display": "86.3%",
+   "note": "Households food secure all year; 13.7% were food insecure at times in 2024",
+   "source": "USDA ERS, 2025",
+   "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358_Summary.pdf?v=61636"
+  },
+  {
+   "name": "Water",
+   "value": 97.6,
+   "display": "97.6%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=US"
+  },
+  {
+   "name": "Shelter",
+   "value": 97.0,
+   "display": "97%",
+   "note": "Safely managed sanitation; 0.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=US"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=US"
+  },
+  {
+   "name": "Education",
+   "value": 90.3,
+   "display": "90.3",
+   "note": "90.3% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=US"
+  },
+  {
+   "name": "Health",
+   "value": 88.0,
+   "display": "88",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~USA"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 98.2,
+   "display": "98.2%",
+   "note": "Above US$8.30 a day; 1.8% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=US"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
+   "highlight": "$2.8 Billion",
+   "url": "https://www.energy.gov/node/4861427",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "California Earthquake Authority secures its second-largest cat bond, $900m Ursa Re 2026-1",
+   "highlight": "$900m",
+   "url": "https://www.artemis.bm/news/california-earthquake-authority-secures-its-second-largest-cat-bond-900m-ursa-re-2026-1/",
+   "source": "Artemis"
+  },
+  {
+   "date": "2026-11-11",
+   "label": "11 Nov 2026",
+   "title": "California Earthquake Authority lifts Ursa Re 2026-1 cat bond to target $900m of reinsurance",
+   "highlight": "$900m",
+   "url": "https://www.artemis.bm/news/california-earthquake-authority-lifts-ursa-re-2026-1-cat-bond-to-target-900m-of-reinsurance/",
+   "source": "Artemis"
+  },
+  {
+   "date": "2026-11-09",
+   "label": "9 Nov 2026",
+   "title": "Trump Administration Announces $10 Billion in Second Year of Rural Health Transformation Awards to All 50 States",
+   "highlight": "$10 Billion",
+   "url": "https://www.hhs.gov/press-room/trump-administration-awards-10-billion-rural-health-transformation-program-year-two.html",
+   "source": "U.S. Department of Health and Human Services"
+  },
+  {
+   "date": "2026-11-09",
+   "label": "9 Nov 2026",
+   "title": "Treasurer Goldberg announces $108.1 million in loan forgiveness for 46 municipal water projects",
+   "highlight": "$108.1 million",
+   "url": "https://www.mass.gov/news/treasurer-goldberg-announces-1081-million-in-loan-forgiveness-for-46-municipal-water-projects",
+   "source": "Massachusetts Office of the State Treasurer"
+  },
+  {
+   "date": "2026-10-29",
+   "label": "29 Oct 2026",
+   "title": "USDA to buy up to $472.5 million of American-grown food for food banks and nutrition programs",
+   "highlight": "$472.5 million",
+   "url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/430ebf7",
+   "source": "USDA"
+  },
+  {
+   "date": "2026-10-16",
+   "label": "16 Oct 2026",
+   "title": "EPA Announces $109 Million WIFIA Loan to Increase Water Supply Reliability in Honolulu, Hawaii",
+   "highlight": "$109 Million",
+   "url": "https://www.epa.gov/newsreleases/epa-announces-109-million-wifia-loan-increase-water-supply-reliability-honolulu-hawaii",
+   "source": "U.S. Environmental Protection Agency"
+  },
+  {
+   "date": "2026-10-01",
+   "label": "1 Oct 2026",
+   "title": "Forty states have appropriated funds for new SNAP administrative cost share",
+   "url": "https://news.ballotpedia.org/2026/10/01/forty-states-have-appropriated-funds-for-new-snap-administrative-cost-share/",
+   "source": "Ballotpedia News"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-24T04:29Z",
+ "reviewed": "2026-11-22T07:26Z",
+ "symbols": [
+  {
+   "kicker": "National flower",
+   "title": "The rose",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-states-rose.svg",
+   "alt": "A rose in bloom on its stem, with leaves and thorns, engraved in gold on deep teal",
+   "source": "United States Code, 36 U.S.C. 303, govinfo, 2023",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title36/html/USCODE-2023-title36-subtitleI-partA-chap3-sec303.htm"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The bald eagle",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-states-eagle.svg",
+   "alt": "A bald eagle perched at rest on a bare branch, its wings folded, engraved in gold on deep teal",
+   "source": "United States Code, 36 U.S.C. 306, Office of the Law Revision Counsel, 2024",
+   "url": "https://uscode.house.gov/us/usc/119-124/t36/s306/"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The oak",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-states-oak.svg",
+   "alt": "A broad, spreading oak above two oak leaves and two acorns, engraved in gold on deep teal",
+   "source": "United States Code, 36 U.S.C. 305, govinfo, 2014",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2014-title36/html/USCODE-2014-title36-subtitleI-partA-chap3.htm"
+  },
+  {
+   "kicker": "1776",
+   "title": "4 July",
+   "mark": "4"
+  }
+ ],
+ "brief": {
+  "about": "The United States Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The United States Blueprint · In brief",
+  "heading": "Energy for all. Food still out of reach.",
+  "text": "The United States finances development through public programmes, cities and territories: food boxes for families at a cost of about $5.5 billion, $33 billion of liabilities restructured in Puerto Rico, social bonds for homes in New York City and nearly $25 billion of rural loans and grants in fiscal year 2026. Energy reaches everyone, 97.6% of people have safely managed drinking water and 98.2% live above US$8.30 a day. Food is furthest from reach of the BASE standards: 86.3% of households were food secure throughout 2024, and 13.7% were food insecure at least some time during the year. The Blueprint: finance built on the nation’s farms, food banks and community lenders can close that gap, household by household.",
+  "link": {
+   "text": "The Data Room for the United States",
+   "url": "https://perfectnations.com/blueprints/united-states/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "USDA Economic Research Service, 2025 (household food security in 2024)",
+    "url": "https://www.ers.usda.gov/publications/113622"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=US"
+   },
+   {
+    "text": "World Bank, 2024 (people living above US$8.30 a day)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=US"
+   },
+   {
+    "text": "Financial Oversight and Management Board for Puerto Rico, 2022 (the Plan of Adjustment)",
+    "url": "https://oversightboard.pr.gov/debt/"
+   }
+  ],
+  "checked": "2026-12-26"
+ }
+}

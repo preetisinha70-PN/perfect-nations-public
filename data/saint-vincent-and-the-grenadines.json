@@ -1,0 +1,570 @@
+{
+ "nation": "Saint Vincent and the Grenadines",
+ "page_version": "1.0",
+ "updated": "2026-12-08",
+ "steward": {
+  "name": "Kezia Browne",
+  "role": "Nation Steward of Saint Vincent and the Grenadines"
+ },
+ "population": 99924,
+ "hero": {
+  "lead": "A nation of 100,000 across St Vincent and the Grenadines, rebuilding after Hurricane Beryl with the World Bank, where visitors earned almost half of export income in 2020.",
+  "stats": [
+   {
+    "value": "107.7%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "7%",
+    "label": "Remittances, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a new port to recovery after Beryl.",
+  "record": [
+   {
+    "value": "107.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/VCT"
+   },
+   {
+    "value": "2.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/VCT"
+   },
+   {
+    "value": "7%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=VC"
+   },
+   {
+    "value": "$230.6M",
+    "money": true,
+    "text": "Estimated economic damage of Hurricane Beryl, 22 percent of 2023 GDP",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/10/st-vincent-and-the-grenadines-secures-20-million-to-strengthen-disaster-resilience"
+   },
+   {
+    "value": "$63M",
+    "money": true,
+    "text": "World Bank financing for the Beryl Emergency Resilient Recovery Project, approved in October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/18/world-bank-to-support-hurricane-beryl-affected-communities-in-st-vincent-and-the-grenadines"
+   }
+  ],
+  "register": [
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Hurricane Beryl response plan, Grenada and Saint Vincent and the Grenadines",
+    "detail": "United Nations and partners · launched 10 July 2024 · a $9 million plan for the two nations · FAO, ILO, IOM, ITU, OCHA, UN Women, UNICEF and WFP",
+    "amount": "$4M",
+    "money": true,
+    "note": "Shelter, food and health care among the top priorities; about 43,000 people in the two nations",
+    "text": "The response plan of the United Nations and its partners after Hurricane Beryl, of which $4 million is for Saint Vincent and the Grenadines, for about 43,000 people in the two nations together. The partners named shelter, food and health care among the top priorities: it serves food, the standard furthest from reach, with shelter and health.",
+    "by": [
+     "United Nations",
+     "FAO",
+     "UNICEF",
+     "WFP"
+    ],
+    "url": "https://easterncaribbean.un.org/en/273764-un-partners-launch-9-million-response-plan-help-people-affected-hurricane-beryl-grenada"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Disaster Risk Management Development Policy Program",
+    "detail": "OPEC Fund · policy-based loan · approved 25 March 2026 · signed 16 April 2026 · co-financed with IDA · total programme cost US$40 million",
+    "amount": "$20M",
+    "money": true,
+    "note": "Recorded by the Ministry of Finance among the new borrowings of the second quarter of 2026",
+    "text": "A policy-based loan of US$20 million from the OPEC Fund for International Development, approved on 25 March 2026 and signed on 16 April 2026, co-financed with the International Development Association of the World Bank in a programme of US$40 million for disaster risk management. Policy-based loans finance the budget as a whole while the Government carries out agreed policy reforms; disaster risk management protects homes and incomes from storms, serving the shelter and livelihood standards.",
+    "by": [
+     "OPEC Fund"
+    ],
+    "url": "https://opecfund.org/where-we-work/list/disaster-risk-management-development-policy-program"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Prevention, Preparedness and Response to Emerging Health Threats in the OECS Region",
+    "detail": "World Bank, from the Pandemic Fund · grant approved 9 May 2025 · P509060 · closing 31 March 2028 · Dominica, Grenada, Saint Lucia, and Saint Vincent and the Grenadines",
+    "amount": "$915,043",
+    "money": true,
+    "note": "The nation’s share of a US$2,247,448 grant for four OECS nations",
+    "text": "A Pandemic Fund grant, administered by the World Bank, to strengthen surveillance and diagnostic capacity in four OECS nations through a One Health approach. In Saint Vincent and the Grenadines it is implemented by the Public Sector Investment Project Management Unit of the Ministry of Finance, with the Ministry of Health, Wellness and the Environment leading activities; it serves the health standard.",
+    "by": [
+     "World Bank",
+     "Pandemic Fund"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099051025183538142/pdf/P509060-67f5ff9c-688a-4171-8204-c69c8cea4a3c.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Caribbean Resilient Renewable Energy Infrastructure Investment Facility (RREIIF)",
+    "detail": "World Bank (IDA) · approved 17 April 2025 · P180831 · Grenada, Saint Lucia, and Saint Vincent and the Grenadines · signing ceremony 11 July 2025 · closing 31 December 2032 · US$29.3 million for the nation (World Bank FinancesOne)",
+    "amount": "$29.3M",
+    "money": true,
+    "note": "The nation’s part of a US$110 million regional facility; a target of 10 MW of renewable capacity in Saint Vincent and the Grenadines",
+    "text": "A regional World Bank facility of US$110 million that pools renewable energy projects across three nations to lower costs and attract private developers, reinforces transmission and distribution with battery storage, and uses partial credit guarantees to mobilise up to US$120 million of commercial credit. It serves the energy standard, with a target of 10 MW of renewable capacity in Saint Vincent and the Grenadines.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/17/caribbean-countries-strengthen-energy-resilience-via-new-facility"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Risk Management Development Policy Financing with a Catastrophe Deferred Drawdown Option",
+    "detail": "World Bank (IDA) · approval announced 10 April 2025 · Cat DDO, a fast-access line of credit for disasters",
+    "amount": "$20M",
+    "money": true,
+    "note": "Reforms include a national disaster management policy, school safety protocols and modern rules for land use and environmental assessment",
+    "text": "IDA financing of US$20 million with a Catastrophe Deferred Drawdown Option, a fast-access line of credit when a disaster strikes, approved after Hurricane Beryl, whose economic damage was estimated at US$230.6 million, 22 percent of 2023 GDP. It supports reforms in disaster risk management, land use and school safety, serving the shelter and education standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/10/st-vincent-and-the-grenadines-secures-20-million-to-strengthen-disaster-resilience"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Beryl Emergency Resilient Recovery Project (BERRy)",
+    "detail": "World Bank (IDA) · approved 17 October 2024 · P507316 · income support, small-business grants, cash for work and resilient rebuilding",
+    "amount": "$63M",
+    "money": true,
+    "note": "Over 5,200 households paid income support by mid-2025; more than 35 school renovations reimbursed",
+    "text": "An IDA operation of US$63 million to restore incomes and rebuild after Hurricane Beryl, with temporary income grants for affected households, grants and support for small businesses, cash-for-work jobs and the repair of water systems and public buildings to withstand future hazards. By January 2026 it had reimbursed over US$9 million for more than 35 school renovations, serving the livelihood, education and water standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/18/world-bank-to-support-hurricane-beryl-affected-communities-in-st-vincent-and-the-grenadines"
+   },
+   {
+    "cat": "regional",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Basic Needs Trust Fund, eleventh programme (BNTF 11)",
+    "detail": "Caribbean Development Bank · release of 23 October 2026 · with the Government of Saint Vincent and the Grenadines · over four years",
+    "amount": "$4M",
+    "money": true,
+    "note": "More than 700 Vincentians expected to benefit",
+    "text": "The Caribbean Development Bank’s community programme in Saint Vincent and the Grenadines, of approximately US$4 million over four years. Its sub-projects include footpaths, stairs, drainage and retaining walls in Golden Vale and Acres Hill, and education infrastructure at Canouan Primary School, serving the shelter and education standards.",
+    "by": [
+     "Caribbean Development Bank",
+     "Government of Saint Vincent and the Grenadines"
+    ],
+    "url": "https://www.caribank.org/newsroom/news-and-events/cdb-launches-us4-million-programme-strengthen-communities-saint-vincent-and-grenadines"
+   },
+   {
+    "cat": "regional",
+    "status": "Contracted",
+    "tone": "active",
+    "name": "Canouan Airport Rehabilitation Project",
+    "detail": "Caribbean Development Bank · multi-tranche loan · among the Central Government’s new borrowings in the first quarter of 2026 (Ministry of Finance, Debt Bulletin)",
+    "amount": "$46.7M",
+    "money": true,
+    "note": "Follows technical assistance from the Bank for the rehabilitation of the Canouan airport runway, still disbursing in 2025",
+    "text": "A multi-tranche loan of US$46.7 million from the Caribbean Development Bank for the rehabilitation of the airport on the Grenadine island of Canouan, recorded by the Ministry of Finance among the Central Government’s new borrowings in the first quarter of 2026. Air links carry the visitors whose spending earned almost half of export income in 2020: it serves the livelihood standard.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://finance.gov.vc/finance/images/PDF/Publications/Debt_Bulletin_Qtr1_2026.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Policy-based financing package for climate action",
+    "detail": "Caribbean Development Bank · among the Bank’s climate action approvals of 2025 · policy-based financing · announced 12 March 2026",
+    "amount": "$30M",
+    "money": true,
+    "note": "One of the packages behind the Bank’s record US$226.7 million for climate action in 2025",
+    "text": "A policy-based financing package of US$30 million from the Caribbean Development Bank, counted among the Bank’s climate action approvals of 2025. Policy-based loans finance the budget as a whole while the Government carries out agreed reforms; the Bank says its 2025 policy-based loans support reforms in biodiversity conservation, climate action and water resource management, serving the water and shelter standards.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/node/11842"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Hurricane Beryl relief package",
+    "detail": "Caribbean Development Bank · approved after Hurricane Beryl, as for Grenada · grant and concessional loan financing · reported at the Bank’s annual news conference, 19 March 2025",
+    "amount": "$5.5M",
+    "money": true,
+    "note": "For Grenada and Saint Vincent and the Grenadines together, the Bank gave US$10 million of concessional Immediate Response Loans and US$600,000 of grants",
+    "text": "A relief package of US$5.5 million approved by the Caribbean Development Bank for Saint Vincent and the Grenadines after Hurricane Beryl. The Bank offered grant and concessional loan financing for the most urgent needs, among them damage to power, health and social service facilities, serving the energy, health and livelihood standards.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/newsroom/news-and-events/2025-annual-news-conference"
+   },
+   {
+    "cat": "regional",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Strengthening response and resilience in the health sector",
+    "detail": "Caribbean Development Bank · approved December 2022 · approved total $4,603,000 · under implementation, project page updated 19 November 2026",
+    "amount": "$4.6M",
+    "money": true,
+    "note": "Surveillance, case detection and critical care services",
+    "text": "A Caribbean Development Bank operation to boost the capacity of public healthcare in Saint Vincent and the Grenadines for COVID-19 related challenges and other emergencies, through increased surveillance, case detection and critical care services. Approved in 2022 and still under implementation, it serves the health standard.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/our-work/projects-map/strengthening-response-and-resilience-health-sector-st-vincent-and-grenadines-0"
+   },
+   {
+    "cat": "regional",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Safety Nets for Vulnerable Populations",
+    "detail": "Caribbean Development Bank · approved December 2021 · approved total $7,725,800 · under implementation, project page updated 19 November 2026",
+    "amount": "$7.7M",
+    "money": true,
+    "note": "A minimum quality of life for vulnerable populations, with incomes and jobs maintained",
+    "text": "A Caribbean Development Bank operation to ensure a minimum quality of life for vulnerable populations in Saint Vincent and the Grenadines, maintain income and employment levels while preserving essential human capital, and improve educational continuity. Approved in 2021 and still under implementation, it serves the livelihood and education standards.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/our-work/projects-map/safety-nets-vulnerable-populations-1"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Social relief grant",
+    "detail": "Republic of China (Taiwan) · signed 3 February 2026 · EC$8,064,600",
+    "amount": "$3M",
+    "money": true,
+    "note": "To support families, strengthen communities and reinforce social institutions",
+    "text": "A grant of US$3 million (EC$8,064,600) from the Republic of China (Taiwan) to the Government of Saint Vincent and the Grenadines, signed on 3 February 2026. The Government states that it will be used to support families, strengthen communities and reinforce social institutions across the country; it serves the livelihood standard.",
+    "by": [
+     "Republic of China (Taiwan)"
+    ],
+    "url": "https://www.gov.vc/images/pdf_documents/TAIWAN-PROVIDES-US-3-MILLION--SOCIAL-RELIEF-GRANT-TO-SVG.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$110M",
+    "money": true,
+    "title": "A new cargo port for Kingstown",
+    "text": "Approved by the CDB Board on 12 December 2019: a USD110 million loan to modernise Kingstown Port, with a GBP25.6 million United Kingdom Infrastructure Fund grant.",
+    "source": "Caribbean Development Bank",
+    "url": "https://www.caribank.org/newsroom/news-and-events/cdb-uk-assist-modernising-kingstown-port-st-vincent"
+   },
+   {
+    "year": "2021",
+    "figure": "$20M",
+    "money": true,
+    "title": "Contingent credit for the eruption",
+    "text": "Announced on 12 April 2021: the World Bank disbursed US$20 million from a contingent credit line approved in June 2020, for the response to the La Soufrière eruption.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/04/12/world-bank-provides-us-20-million-for-saint-vincent-and-the-grenadines-response-to-la-soufri-re-eruption"
+   },
+   {
+    "year": "2024",
+    "figure": "$63M",
+    "money": true,
+    "title": "Recovery after Hurricane Beryl",
+    "text": "Announced on 18 October 2024: the World Bank’s Board approved $63 million from the International Development Association to aid recovery after Hurricane Beryl.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/18/world-bank-to-support-hurricane-beryl-affected-communities-in-st-vincent-and-the-grenadines"
+   },
+   {
+    "year": "2025",
+    "figure": "$110M",
+    "money": true,
+    "title": "Renewable energy, aggregated across countries",
+    "text": "Approved on 17 April 2025: a World Bank facility of US$110 million to aggregate renewable energy projects in Grenada, Saint Lucia, and Saint Vincent and the Grenadines.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/17/caribbean-countries-strengthen-energy-resilience-via-new-facility"
+   },
+   {
+    "year": "2026",
+    "figure": "$20M",
+    "money": true,
+    "title": "Disaster risk management, co-financed with IDA",
+    "text": "Signed on 16 April 2026: a US$20 million OPEC Fund contribution, approved on 25 March 2026, to a Disaster Risk Management Development Policy Program co-financed by IDA.",
+    "source": "OPEC Fund",
+    "url": "https://opecfund.org/where-we-work/list/disaster-risk-management-development-policy-program"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "73.4%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-saint-vincent-and-the-grenadines-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-saint-vincent-and-the-grenadines-300x225.jpg",
+    "alt": "Rainforest, tree ferns and red heliconia beside a clear stream, with misty forested peaks beyond, Saint Vincent and the Grenadines"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "46%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-saint-vincent-and-the-grenadines-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-saint-vincent-and-the-grenadines-300x225.jpg",
+    "alt": "Small palm-covered cays ringed by white sand and turquoise reef water, with green island hills on the horizon, Saint Vincent and the Grenadines"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "7%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-saint-vincent-and-the-grenadines-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-saint-vincent-and-the-grenadines-300x225.jpg",
+    "alt": "An island airport arrivals hall at dusk, tall windows onto palms and green volcanic peaks, travellers far off, Saint Vincent and the Grenadines"
+   },
+   {
+    "name": "The People",
+    "figure": "99,924",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "20.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-saint-vincent-and-the-grenadines-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-saint-vincent-and-the-grenadines-300x225.jpg",
+    "alt": "Red roofs, palms and old church towers of Kingstown at dusk, with the calm harbour and green hills behind, Saint Vincent and the Grenadines"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "18%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-saint-vincent-and-the-grenadines-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-saint-vincent-and-the-grenadines-300x225.jpg",
+    "alt": "Terraced plots of dasheen, arrowroot and banana on steep green slopes, with palms and cloud-wrapped volcanic hills, Saint Vincent and the Grenadines"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Saint Vincent and the Grenadines.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Eco Home Gardens",
+    "text": "A women-led home and community gardening project that farms organically and turns surplus harvests into ginger and turmeric powders, grated coconut, fruit blends and crystallised ginger, already sold at home and abroad, building the capacity of more than 100 women in organic farming.",
+    "source": "Sandals Foundation, 2026",
+    "url": "https://sandalsfoundation.org/news/rooted-in-resilience-vincentian-women-turn-survival-into-a-thriving-agribusiness-movement"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "33.3%",
+  "gap_text": "Of Vincentians are moderately or severely food insecure, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 66.7,
+   "display": "66.7%",
+   "note": "Not food insecure; 33.3% are moderately or severely food insecure, dated",
+   "source": "FAO, 2019",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=VC"
+  },
+  {
+   "name": "Water",
+   "value": 97.7,
+   "display": "97.7%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient), dated",
+   "source": "WHO/UNICEF, 2018",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=VC"
+  },
+  {
+   "name": "Shelter",
+   "value": 97.2,
+   "display": "97.2%",
+   "note": "City dwellers outside slums; 2.8% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=VC"
+  },
+  {
+   "name": "Energy",
+   "value": 98.0,
+   "display": "98%",
+   "note": "98% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=VC"
+  },
+  {
+   "name": "Education",
+   "value": 100.0,
+   "display": "100",
+   "note": "100% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=VC"
+  },
+  {
+   "name": "Health",
+   "value": 80.0,
+   "display": "80",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~VCT"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Saint Vincent and the Grenadines is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=VC"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-07-03",
+   "label": "3 Jul 2026",
+   "title": "Gov’t follows through on ULP loans amidst tight fiscal space",
+   "highlight": "",
+   "url": "https://www.iwnsvg.com/2026/07/03/govt-follows-through-on-ulp-loans-amidst-tight-fiscal-space/",
+   "source": "iWitness News"
+  },
+  {
+   "date": "2026-03-24",
+   "label": "24 Mar 2026",
+   "title": "OPEC Fund approves US$890 million in new financing to advance sustainable and resilient development",
+   "highlight": "",
+   "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-us-890-million-in-new-financing-to-advance-sustainable-and-resilient-development",
+   "source": "OPEC Fund"
+  },
+  {
+   "date": "2026-02-04",
+   "label": "4 Feb 2026",
+   "title": "TAIWAN PROVIDES US $3 MILLION SOCIAL RELIEF GRANT TO SVG",
+   "highlight": "US $3 MILLION",
+   "url": "https://www.gov.vc/images/pdf_documents/TAIWAN-PROVIDES-US-3-MILLION--SOCIAL-RELIEF-GRANT-TO-SVG.pdf",
+   "source": "Agency for Public Information"
+  },
+  {
+   "date": "2025-04-10",
+   "label": "10 Apr 2025",
+   "title": "St. Vincent and the Grenadines Secures $20 Million to Strengthen Disaster Resilience",
+   "highlight": "$20 Million",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/04/10/st-vincent-and-the-grenadines-secures-20-million-to-strengthen-disaster-resilience",
+   "source": "World Bank"
+  },
+  {
+   "date": "2024-07-22",
+   "title": "St. Vincent and the Grenadines: 2024 Article IV Consultation",
+   "highlight": "",
+   "url": "https://www.imf.org/en/publications/cr/issues/2024/07/22/st-552186",
+   "source": "IMF",
+   "label": "22 Jul 2024"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T20:32Z",
+ "reviewed": "2026-12-08T10:59Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/vc.svg",
+   "alt": "The flag of Saint Vincent and the Grenadines: blue, gold of double width and green, upright, with three green diamonds set in a V on the gold",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The Soufriere tree",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/saint-vincent-and-the-grenadines-soufriere-tree.svg",
+   "alt": "A flowering spray of the Soufriere tree, five-petalled flowers with rounded, clawed petals and buds over pairs of leaves, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs, Saint Vincent and the Grenadines, 2026",
+   "url": "https://foreign.gov.vc/foreign/index.php/the-national-flower"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The St. Vincent parrot",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/saint-vincent-and-the-grenadines-parrot.svg",
+   "alt": "A St. Vincent parrot perched on a branch, with its hooked beak, pale face and long tail, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs, Saint Vincent and the Grenadines, 2026",
+   "url": "https://foreign.gov.vc/foreign/index.php/the-national-bird"
+  },
+  {
+   "kicker": "National dish",
+   "title": "Roasted breadfruit and fried jack fish",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/saint-vincent-and-the-grenadines-breadfruit.svg",
+   "alt": "A roasted breadfruit and a fried jack fish on a plate, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs, Saint Vincent and the Grenadines, 2026",
+   "url": "https://foreign.gov.vc/foreign/index.php/the-national-dish"
+  },
+  {
+   "kicker": "1979",
+   "title": "27 October",
+   "mark": "27"
+  }
+ ],
+ "brief": {
+  "about": "The Saint Vincent and the Grenadines Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Saint Vincent and the Grenadines Blueprint · In brief",
+  "heading": "Partners finance recovery from volcano and storm. Food still out of reach.",
+  "text": "Saint Vincent and the Grenadines finances its recovery from volcano and storm with its partners. On 12 April 2021 the World Bank announced it had disbursed US$20 million from a contingent credit line, approved in June 2020, for the response to the La Soufrière eruption; on 18 October 2024 it announced $63 million for the Beryl Emergency Resilient Recovery Project. Energy is close to reach: 98% cook with clean fuels and technology (2024). Food is furthest from reach of the BASE standards: 33.3% are moderately or severely food insecure (2019), so food stands at 66.7%. The Blueprint: finance built on the farmland, the visitors and the diaspora could build farms that withstand the storms and feed every family.",
+  "link": {
+   "text": "The Data Room for Saint Vincent and the Grenadines",
+   "url": "https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, 2021 (US$20 million disbursed to support the Government’s response to the crisis posed by the La Soufrière volcano eruption, from a contingent credit line, the Catastrophe Deferred Drawdown Option (Cat-DDO), approved in June 2020; release of 12 April 2021)",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/04/12/world-bank-provides-us-20-million-for-saint-vincent-and-the-grenadines-response-to-la-soufri-re-eruption"
+   },
+   {
+    "text": "World Bank, 2024 (the World Bank’s Board of Executive Directors has approved new financing to aid recovery efforts after Hurricane Beryl: the support totals $63 million from the International Development Association, for the Beryl Emergency Resilient Recovery Project; release of 18 October 2024)",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/18/world-bank-to-support-hurricane-beryl-affected-communities-in-st-vincent-and-the-grenadines"
+   },
+   {
+    "text": "World Bank, 2024 (98% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=VC"
+   },
+   {
+    "text": "FAO, 2019 (33.3% are moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=VC"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

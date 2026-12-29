@@ -1,0 +1,518 @@
+{
+  "nation": "Andorra",
+  "page_version": "1.0",
+  "updated": "2026-12-19",
+  "steward": {
+    "name": "Montserrat Riba",
+    "role": "Nation Steward of Andorra"
+  },
+  "population": 82904,
+  "hero": {
+    "lead": "A principality of 83,000 in the Pyrenees, where visitors earned eight tenths of export income in 2019 and nine tenths of the power generated is renewable.",
+    "stats": [
+      {
+        "value": "€500M",
+        "label": "Sustainable notes issued, September 2026"
+      },
+      {
+        "value": "30.3%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "1.9%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "A small state the markets seek out.",
+    "record": [
+      {
+        "value": "€1,292M",
+        "money": true,
+        "text": "Investor demand for Andorra’s €500 million sustainable notes, 2.58 times the amount issued, 30 September 2026",
+        "source": "Govern d’Andorra, 2026",
+        "url": "https://www.govern.ad/ca/w/andorra-consolida-l-acces-als-mercats-internacionals-amb-una-emissio-de-500-milions-d-euros-de-deute-sostenible"
+      },
+      {
+        "value": "81.8%",
+        "money": false,
+        "text": "Tourism receipts, share of export earnings, 2019",
+        "source": "World Bank, 2019",
+        "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=AD"
+      },
+      {
+        "value": "30.3%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/AND"
+      },
+      {
+        "value": "1.9%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/AND"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sustainable notes, three-year (2026)",
+        "detail": "Govern d’Andorra · Decret 386/2026 of 30 September 2026 · announced 30 September 2026 · three-year term · coupon 3.87% · under the €1.2 billion programme of 23 September 2026 (Decret 375/2026)",
+        "amount": "€500M",
+        "money": true,
+        "note": "Demand of €1,292 million, 2.58 times the amount issued, from 57 investors in 16 countries",
+        "text": "Sustainable notes of the Principality of Andorra, issued under Andorra’s sustainable financing framework to investors that include the European Commission and the European Investment Bank. They refinance in advance the €500 million of notes issued in 2022, which mature in February 2027, at a spread of 32 basis points against 71 in 2022, and fund the public budget that carries the BASE standards.",
+        "by": [
+          "Govern d’Andorra"
+        ],
+        "url": "https://www.govern.ad/ca/w/andorra-consolida-l-acces-als-mercats-internacionals-amb-una-emissio-de-500-milions-d-euros-de-deute-sostenible"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "Sustainable notes due February 2027",
+        "detail": "Govern d’Andorra · issued 23 February 2022 · Decret 64/2022 of 16 February 2022 · matures 23 February 2027",
+        "amount": "€500M",
+        "money": true,
+        "note": "Refinanced in advance by the €500 million sustainable notes of September 2026",
+        "text": "Sustainable notes of the Principality of Andorra on international markets, issued under Andorra’s Green, Social and Sustainability Bond Framework of 2022 with a Second Party Opinion. The Government publishes a Sustainability Bond Report on the green and social spending they finance.",
+        "by": [
+          "Govern d’Andorra"
+        ],
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-finances/emissions-de-deute-public"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "Sustainable notes of May 2021",
+        "detail": "Govern d’Andorra · issued 6 May 2021 · Decret 140/2021 of 28 April 2021 · under the €1.2 billion programme of 23 April 2021 (Decret 132/2021)",
+        "amount": "€500M",
+        "money": true,
+        "note": "Listed among current issues by the Ministry of Finance; a partial buyback was reported in December 2025",
+        "text": "Sustainable notes of the Principality of Andorra on international markets, issued under Andorra’s Green, Social and Sustainability Bond Framework with a Second Party Opinion. The Government publishes a Sustainability Bond Report on the green and social spending they finance.",
+        "by": [
+          "Govern d’Andorra"
+        ],
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-finances/emissions-de-deute-public"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Andorra electricity and district heating framework loan",
+        "detail": "EIB · project 20230708 · €60 million approved · first tranche of €30 million signed 27 March 2026 · total cost €137 million · investments 2024-2028",
+        "amount": "€60M",
+        "money": true,
+        "note": "The EIB approved the €60 million framework loan; the first tranche of €30 million is signed",
+        "text": "A framework loan for renewable electricity generation, transmission and distribution networks, and district heating and cooling in Andorra, with projects developed mainly by Forces Elèctriques d’Andorra (FEDA). It widens the pool of international finance for the Principality and serves the energy standard.",
+        "by": [
+          "European Investment Bank"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-122-eib-lends-eur60-million-for-sustainable-energy-generation-and-power-grids-in-andorra"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2020",
+        "figure": "SDR 82.5M",
+        "money": true,
+        "title": "The IMF’s 190th member",
+        "text": "Andorra joined the IMF on 16 October 2020 with a quota of SDR 82.5 million, which sets its voting power and its access to IMF financing.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/news/articles/2020/10/16/pr20315-andorra-principality-of-andorra-becomes-imfs-190th-member"
+      },
+      {
+        "year": "2021",
+        "figure": "€500M",
+        "money": true,
+        "title": "Sustainable notes on world markets",
+        "text": "Sustainable notes of the Principality on international markets, issued on 6 May 2021 and covered by the Government’s inaugural Sustainability Bond Report.",
+        "source": "Govern d’Andorra",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-finances/emissions-de-deute-public"
+      },
+      {
+        "year": "2022",
+        "figure": "€500M",
+        "money": true,
+        "title": "Sustainable notes due 2027",
+        "text": "Sustainable notes issued on 23 February 2022 and due in February 2027, which the Government refinanced in advance in September 2026.",
+        "source": "Govern d’Andorra",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-finances/emissions-de-deute-public"
+      },
+      {
+        "year": "2026",
+        "figure": "€60M",
+        "money": true,
+        "title": "The EIB’s first loan to Andorra",
+        "text": "A framework loan for renewable power, power grids and district heating and cooling, developed mainly by FEDA; the first €30 million tranche was signed in March 2026.",
+        "source": "European Investment Bank",
+        "url": "https://www.eib.org/en/press/all/2026-122-eib-lends-eur60-million-for-sustainable-energy-generation-and-power-grids-in-andorra"
+      },
+      {
+        "year": "2026",
+        "figure": "€500M",
+        "money": true,
+        "title": "Demand 2.58 times the issue",
+        "text": "Three-year sustainable notes at a 3.87% coupon drew €1,292 million from 57 investors in 16 countries; the spread fell to 32 basis points, from 71 in 2022.",
+        "source": "Govern d’Andorra",
+        "url": "https://www.govern.ad/ca/w/andorra-consolida-l-acces-als-mercats-internacionals-amb-una-emissio-de-500-milions-d-euros-de-deute-sostenible"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Visitors",
+        "figure": "81.8%",
+        "money": false,
+        "label": "Of export earnings from visitors, 2019",
+        "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Andorra-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Andorra-300x224.jpg",
+        "alt": "Stone village with a Romanesque bell tower in a green Pyrenees valley, Andorra"
+      },
+      {
+        "name": "The Fresh Water",
+        "figure": "3,960 m³",
+        "money": false,
+        "label": "Renewable fresh water a person, 2022",
+        "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Andorra-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Andorra-300x224.jpg",
+        "alt": "Mountain lake and stream among the peaks of the Pyrenees in Andorra"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "93.3%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Andorra-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Andorra-300x224.jpg",
+        "alt": "Small hydroelectric station and power lines in a mountain valley of Andorra"
+      },
+      {
+        "name": "The Forest",
+        "figure": "38.9%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Andorra-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Andorra-300x224.jpg",
+        "alt": "Pine and fir forest on the mountain slopes of Andorra"
+      },
+      {
+        "name": "The People",
+        "figure": "82,904",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "11.6% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Andorra-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Andorra-300x224.jpg",
+        "alt": "Street in Andorra la Vella with the mountains behind"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-05",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "Computer-vision rehabilitation in day centres",
+        "who": "Andorra Recerca + Innovació and Creu Roja, with Muvity",
+        "status": "Pilot",
+        "text": "A telerehabilitation platform based on computer vision turns recovery exercises into games for day-centre users, in a six-month pilot at four centres in four parishes.",
+        "figure": "4",
+        "label": "day centres in the six-month pilot",
+        "source": "Andorra Recerca + Innovació, 16 June 2026",
+        "url": "https://ari.ad/noticies/ari-creu-roja-posen-marxa-prova"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Andorra.",
+    "items": [
+      {
+        "standard": "Livelihood",
+        "name": "Fundació Privada Nostra Senyora de Meritxell",
+        "text": "The principal Andorran organisation offering care and support to people with intellectual disabilities. Its Xeridell occupational service, running since 2017, places participants in practical work experience with companies that offer an accessible setting.",
+        "source": "Fundación Pilares, 2026",
+        "url": "https://www.fundacionpilares.org/wp-content/uploads/2026/08/256MetodologiaProcesoEleccion.pdf"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Carisma",
+        "text": "An Andorran NGO founded in 2011 that runs charity shops in La Massana, Escaldes-Engordany and Sant Julià de Lòria, selling donated goods, giving work to people who find it hard to join the job market through an agreement with Agentas, and supporting organisations that do social work, mainly in Andorra.",
+        "source": "MoraBanc, 2026",
+        "url": "https://www.morabanc.ad/en/individuals/accounts-and-cards/solidarity-cards/"
+      },
+      {
+        "standard": "Health",
+        "name": "Creu Roja Andorrana",
+        "text": "The Andorran Red Cross runs a telecare service that reached 774 users by the end of 2025, 41.76% more than in 2020: home units for 711 people, geolocated watches for 63 active seniors and a fall-detection add-on used by more than 250.",
+        "source": "Alto, 2026",
+        "url": "https://www.alto.ad/health/2026/03/andorra-red-cross-telecare-774-users-growth"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Water",
+    "gap": "9.4%",
+    "gap_text": "Of Andorrans lack safely managed drinking water.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": null,
+      "display": "Not measured",
+      "note": "No FAO measure of food insecurity is published for Andorra",
+      "source": "FAO",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AD"
+    },
+    {
+      "name": "Water",
+      "value": 90.6,
+      "display": "90.6%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AD"
+    },
+    {
+      "name": "Shelter",
+      "value": 100.0,
+      "display": "100%",
+      "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AD"
+    },
+    {
+      "name": "Energy",
+      "value": 100.0,
+      "display": "100%",
+      "note": "100% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AD"
+    },
+    {
+      "name": "Education",
+      "value": 94.8,
+      "display": "94.8",
+      "note": "94.8% of young people complete lower secondary school",
+      "source": "World Bank, 2025",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AD"
+    },
+    {
+      "name": "Health",
+      "value": 75.0,
+      "display": "75",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~AND"
+    },
+    {
+      "name": "Livelihoods",
+      "value": null,
+      "display": "Not measured",
+      "note": "No poverty survey for Andorra is published by the World Bank",
+      "source": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AD"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-09-30",
+      "label": "30 Sep 2026",
+      "title": "Andorra consolida l’accés als mercats internacionals amb una emissió de 500 milions d’euros de deute sostenible",
+      "title_en": "Andorra consolidates its access to international markets with a €500 million sustainable debt issue",
+      "lang": "ca",
+      "highlight_en": "€500 million",
+      "highlight": "500 milions d’euros",
+      "url": "https://www.govern.ad/ca/w/andorra-consolida-l-acces-als-mercats-internacionals-amb-una-emissio-de-500-milions-d-euros-de-deute-sostenible",
+      "source": "Govern d’Andorra"
+    },
+    {
+      "date": "2026-09-24",
+      "label": "24 Sep 2026",
+      "title": "El Govern aprova el programa que permetrà fer futures emissions de deute públic als mercats internacionals",
+      "title_en": "The Government approves the program that will allow future public debt issues on international markets",
+      "lang": "ca",
+      "highlight": "",
+      "url": "https://www.govern.ad/ca/w/el-govern-aprova-el-programa-que-permetra-fer-futures-emissions-de-deute-public-als-mercats-internacionals",
+      "source": "Govern d’Andorra"
+    },
+    {
+      "date": "2026-06-10",
+      "label": "10 Jun 2026",
+      "title": "El Govern activa el concurs per comprar més edificis i ampliar el parc públic d'habitatge destinat a lloguer assequible",
+      "title_en": "The Government opens the tender to buy more buildings and expand the public stock of affordable rental housing",
+      "lang": "ca",
+      "highlight": "",
+      "url": "https://www.govern.ad/ca/w/el-govern-activa-el-concurs-per-comprar-mes-edificis-i-ampliar-el-parc-public-d-habitatge-destinat-a-lloguer-assequible",
+      "source": "Govern d’Andorra"
+    },
+    {
+      "date": "2026-05-06",
+      "label": "6 May 2026",
+      "title": "Pluja de milions per a pisos i sanitat",
+      "title_en": "A shower of millions for housing and health care",
+      "lang": "ca",
+      "highlight": "",
+      "url": "https://www.diariandorra.ad/nacional/260506/pluja-milions-per-pisos-i-sanitat_195572.html",
+      "source": "Diari d’Andorra"
+    },
+    {
+      "date": "2026-03-31",
+      "label": "31 Mar 2026",
+      "title": "EIB lends €60 million for sustainable energy generation and power grids in Andorra",
+      "highlight": "€60 million",
+      "url": "https://www.eib.org/en/press/all/2026-122-eib-lends-eur60-million-for-sustainable-energy-generation-and-power-grids-in-andorra",
+      "source": "European Investment Bank"
+    },
+    {
+      "date": "2025-12-17",
+      "label": "17 Dec 2025",
+      "title": "Govern s'estalvia 3,2 milions en una compra avançada de deute públic",
+      "title_en": "Government saves 3.2 million in an early buyback of public debt",
+      "lang": "ca",
+      "highlight": "",
+      "url": "https://www.diariandorra.ad/nacional/251217/govern-s-estalvia-1-6-milions-primera-operacio-recompra-deute_186368.html",
+      "source": "Diari d’Andorra"
+    },
+    {
+      "date": "2025-04-11",
+      "title": "Principality of Andorra: 2025 Article IV Consultation",
+      "highlight": "",
+      "url": "https://www.imf.org/en/publications/cr/issues/2025/04/10/principality-of-andorra-2025-article-iv-consultation-press-release-and-staff-report-566031",
+      "source": "IMF",
+      "label": "11 Apr 2025"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-17T04:24Z",
+  "reviewed": "2026-12-18T09:11Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ad.svg",
+      "alt": "The flag of Andorra: blue, yellow and red vertical bands, with the coat of arms on the yellow band",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The grandalla",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/andorra-grandalla.svg",
+      "alt": "Two grandalla flowers, the poet’s daffodil, engraved in gold on deep teal",
+      "source": "Andorra Turisme, 2026",
+      "url": "https://visitandorra.com/content/dam/visitandorra/ca/assets/documents/visitor-information/tourist-guides/2026/WEB-GUIA%20ANDORRA%202026-EN.pdf"
+    },
+    {
+      "kicker": "Coat of arms",
+      "title": "The mitre and crozier",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/andorra-mitre.svg",
+      "alt": "A bishop’s mitre and crozier, from the coat of arms of Andorra, engraved in gold on deep teal",
+      "source": "Consell General d’Andorra, 1996",
+      "url": "https://www.govern.ad/documents/d/guest/llei_se_versio_consolidada_2022"
+    },
+    {
+      "kicker": "Virtus Unita Fortior",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/andorra-cows.svg",
+      "alt": "The two cows of Béarn, from the coat of arms of Andorra, engraved in gold on deep teal",
+      "source": "Consell General d’Andorra, 1996",
+      "url": "https://www.govern.ad/documents/d/guest/llei_se_versio_consolidada_2022"
+    },
+    {
+      "kicker": "1873",
+      "title": "8 September",
+      "mark": "8"
+    }
+  ],
+  "ratings": {
+    "about": "Sovereign credit ratings of Andorra, long term, as the Government of Andorra published them (govern.ad: the Government’s releases and the Ministry of Finance’s page “Ràting del país”). Shown at the top of the Andorra Data Room (tools/build_data_room.py). The President and CEO, 3 Dec 2026: “Add the sovereign ratings from all 3 rating agencies on the top of the data room.”",
+    "checked": "2026-12-18",
+    "items": [
+      {
+        "agency": "Fitch Ratings",
+        "rating": "A−",
+        "outlook": "Stable",
+        "scale": "Long-term sovereign credit rating",
+        "action": "Maintained",
+        "date": "2026-09-18",
+        "source": "Govern d’Andorra, release of 18 September 2026",
+        "url": "https://www.govern.ad/ca/w/fitch-mante-la-qualificacio-d-andorra-en-a-amb-perspectiva-estable-i-destaca-el-reforc-de-la-liquiditat-amb-l-eurep"
+      },
+      {
+        "agency": "Moody’s Ratings",
+        "rating": "Baa1",
+        "outlook": "Positive",
+        "scale": "Sovereign rating",
+        "action": "Confirmed",
+        "date": "2026-07-09",
+        "source": "Govern d’Andorra, release of 9 July 2026",
+        "url": "https://www.govern.ad/ca/w/moody-s-referma-la-solidesa-financera-d-andorra-i-mant%C3%A9-la-qualificaci%C3%B3-baa1-amb-perspectiva-positiva"
+      },
+      {
+        "agency": "S&P Global Ratings",
+        "rating": "A",
+        "outlook": "Stable",
+        "scale": "Long-term sovereign credit rating; short-term A-1",
+        "action": "Raised from A−",
+        "date": "2026-11-09",
+        "source": "Govern d’Andorra, release of 9 November 2026",
+        "url": "https://www.govern.ad/ca/w/standard-poor-s-eleva-la-qualificacio-d-andorra-a-a-destacant-la-fortalesa-economica-la-disciplina-fiscal-i-el-reforc-de-l-estabilitat-financera-del-principat"
+      }
+    ],
+    "note": "Dates are those of the Government of Andorra’s releases. The Ministry of Finance’s page “Ràting del país” records Fitch Ratings at A−, short-term F2, stable, maintained in September 2026, and Moody’s at Baa1, positive, confirmed in July 2026. Investment grade begins at BBB− at Fitch and S&P, and at Baa3 at Moody’s."
+  },
+  "brief": {
+    "about": "The Andorra Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Andorra Blueprint · In brief",
+    "heading": "Trusted by the markets. Safe water not yet for all.",
+    "text": "Andorra joined the IMF in 2020 and has issued sustainable notes on international markets since 2021; in September 2026, demand for its €500 million issue reached 2.58 times the amount, and in March 2026 it signed its first loan from the European Investment Bank, for clean power and district heating. Shelter and energy are met: everyone has safely managed sanitation, electricity and clean cooking, and 94.8% of young people complete lower secondary school. Water is furthest from reach: 90.6% have safely managed drinking water. No measure of food insecurity or poverty is published for Andorra. The Blueprint: invest the Principality’s market access in safe water for every home, drawn from its own mountain water.",
+    "link": {
+      "text": "The Data Room for Andorra",
+      "url": "https://perfectnations.com/blueprints/andorra/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IMF, 2020 (membership)",
+        "url": "https://www.imf.org/en/news/articles/2020/10/16/pr20315-andorra-principality-of-andorra-becomes-imfs-190th-member"
+      },
+      {
+        "text": "Govern d’Andorra, 2026 (the sustainable notes)",
+        "url": "https://www.govern.ad/ca/w/andorra-consolida-l-acces-als-mercats-internacionals-amb-una-emissio-de-500-milions-d-euros-de-deute-sostenible"
+      },
+      {
+        "text": "European Investment Bank, 2026 (the first loan)",
+        "url": "https://www.eib.org/en/press/all/2026-122-eib-lends-eur60-million-for-sustainable-energy-generation-and-power-grids-in-andorra"
+      },
+      {
+        "text": "WHO/UNICEF, 2024 (safely managed water)",
+        "url": "https://www.sdg6data.org/country-or-area/Andorra"
+      }
+    ],
+    "checked": "2026-12-18"
+  }
+}

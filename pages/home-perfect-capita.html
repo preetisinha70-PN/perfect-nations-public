@@ -1,0 +1,437 @@
+<!-- ===========================================================================
+PERFECT NATIONS - HOMEPAGE - SECTION 05 - 03 SOLUTIONS: PERFECT CAPITA, THE SEVEN STARS - v7.0 LIGHT - 2026-11-10
+v7.0: light reading sections, Earthrise accents (the Steward-General, 10 Nov 2026).
+v6.3 (the Steward-General, 9 Nov 2026): every element of the logo in one gold, #E3C258; no part of the logo is drawn dimmed. Choosing a star no longer dims the others.
+v6.2: fewer words, the Steward-General, 9 Nov 2026: the caption under the stars is one short line; the method notes
+(the groups overlap; Barbados in 2025 US dollars, to be confirmed) move into a Read more; the sum is marked an estimate.
+v6.1: the steps are Assets, Capital, Solutions (the Steward-General, 8 Nov 2026, evening): Perfect Capita
+is the Solutions, step 03, and comes last, after Capital.
+v6.0: the Steward-General's choices of 8 Nov 2026: the wheel (too close to the SDGs) becomes the seven
+stars of the logo, rising from the cup, Food the larger centre star (the crown). Each star still carries
+the world figure for its standard (read live from figures/perfect-capita.json) and opens the card below.
+The stars are drawn from the logo kit (pages/home-logo-kit.html). The arrow keys follow the stars left to right.
+v5.0: the Steward-General's choices of 8 Nov 2026 (homepage v8.1): Perfect Capita returns as step 02
+of How it works (Price); the gold mark 02 leads back to the map (#pn-steps).
+  - The world figures on the wheel now match the Perfect Capita page (Energy 2.0bn and Livelihood
+    824m, from figures/perfect-capita.json; were 2.1bn and 838m), and are read live from that file
+    once the section nears the screen, so the two pages can no longer disagree.
+  - Barbados (Perfect Capita, people and the price of Perfect Barbados) is read live from
+    data/barbados.json. Anything missing or malformed keeps the figure written here.
+v4.4: fewer words. The caption under the wheel is one short line, and the coverage bar (a composite
+score, which the Standard holds back until the method is revised) is removed.
+v4.3: Earthrise ground (was amethyst), as the whole homepage keeps one palette; the painted seams
+above and below separate it from its neighbours. "Perfect Capita" in the title is pale gold.
+v4.2: a ground of its own, deep amethyst, so Perfect Capita no longer reads as part of Sovereign
+Assets (malachite) above it; gold and the seven colours of the wheel stand out on it. More compact:
+the Living Line sentence is removed, the wheel is smaller, less air above and below, and phones
+get a tighter layout (a 290 px wheel, smaller sum, two buttons side by side).
+v4.1: the second of the five moves. The eyebrow carries the gold chapter mark 02, which leads back
+to the five moves in The ReDesign Studio. Nothing else changes.
+v4.0 THE WHEEL - 2026-11-02
+One Elementor Custom HTML widget, Full Width, padding 0. Served live from GitHub
+(pages/home-perfect-capita.html) by the Perfect Nations Live Pages plugin. Root id pn-capita (the live
+section 04); an empty alias carries pn-hpc, so a pasted v3 is replaced too.
+v4: graphic first, far less text. The seven basic living standards as one wheel; each segment carries
+the latest world figure for people below the line on that standard, and the selected one opens a
+one-line card with its source. Perfect Capita is defined in one sentence, then shown as a sum, with
+Barbados: $6,204 a person x 282,623 people = $1.75 billion a year, the price of Perfect Barbados,
+and a Coverage bar (69 of 100, held by food). Gold marks only money and the buttons.
+EDITORIAL: the Food source links to the UN partners' release of the SOFI report; swap in the FAO
+SOFI page once its address is confirmed.
+=========================================================================== -->
+<style>
+#pn-capita{
+  --g:var(--pn-brand-gold,#E3C258); --gs:#F0D68F; --iv:#F5F1E8; --ink:#1A140C;
+  --tm:rgba(245,241,232,.84); --td:rgba(245,241,232,.62); --hair:rgba(245,241,232,.16); --em:#F0D68F;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  position:relative; isolation:isolate; width:100vw; margin-left:calc(50% - 50vw); overflow-x:hidden; overflow-x:clip; box-sizing:border-box;
+  padding:clamp(26px,4.2vh,48px) 0 clamp(24px,3.8vh,42px); color:var(--iv); font-family:var(--bd); line-height:1.5;
+  background:radial-gradient(45% 60% at 22% 50%, rgba(227,194,88,.12) 0%, transparent 62%), radial-gradient(50% 55% at 96% 100%, rgba(120,200,205,.16) 0%, transparent 64%), linear-gradient(180deg,#0B3D45 0%,#093239 55%,#072A30 100%);
+}
+#pn-capita *,#pn-capita *::before,#pn-capita *::after{ box-sizing:border-box; }
+.elementor-widget-html:has(#pn-capita),.elementor-widget:has(#pn-capita),.elementor-widget-wrap:has(#pn-capita),
+.elementor-container:has(#pn-capita),.elementor-column:has(#pn-capita),.elementor-section:has(#pn-capita),
+.e-con-inner:has(#pn-capita),.e-con:has(#pn-capita){
+  padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; margin-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+#pn-capita .pc4-in{ width:100%; max-width:1400px; margin:0 auto; padding:0 clamp(16px,4.5vw,72px); }
+#pn-capita .pc4-grid{ display:grid; gap:clamp(22px,4vw,72px); grid-template-columns:minmax(0,1fr); align-items:center; }
+@media (min-width:1000px){
+  #pn-capita .pc4-grid{ grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); grid-template-areas:"wheel head" "wheel rest"; row-gap:0; }
+  #pn-capita .pc4-wheelcol{ grid-area:wheel; }
+  #pn-capita .pc4-head{ grid-area:head; align-self:end; }
+  #pn-capita .pc4-rest{ grid-area:rest; align-self:start; }
+}
+
+/* the wheel */
+#pn-capita .pc4-wheelcol{ display:flex; flex-direction:column; align-items:center; }
+#pn-capita .pc4-wheel{ display:block; width:100%; max-width:420px; height:auto; overflow:visible; }
+#pn-capita .pc4-ring{ fill:none; stroke:rgba(227,194,88,.38); stroke-width:1.2; }
+#pn-capita .pc4-ticks line{ stroke:rgba(227,194,88,.7); stroke-width:2; }
+#pn-capita .pc4-seg{ cursor:pointer; outline:none; transform-box:view-box; transform-origin:300px 300px; transition:transform .45s cubic-bezier(.22,1,.36,1), opacity .35s ease; }
+#pn-capita .pc4-fill{ stroke:#0A3038; stroke-width:2; }
+#pn-capita .pc4-ic{ fill:none; stroke:#FFF4D6; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; pointer-events:none; }
+#pn-capita .pc4-lab{ font-family:var(--hd); font-size:13.5px; font-weight:700; letter-spacing:.14em; fill:rgba(255,244,214,.92); pointer-events:none; }
+#pn-capita .pc4-val{ font-family:var(--hd); font-size:25px; font-weight:700; fill:#FFF4D6; pointer-events:none; }
+#pn-capita .pc4-wheel.has-on .pc4-seg{ opacity:.74; }
+#pn-capita .pc4-wheel.has-on .pc4-seg.is-on{ opacity:1; transform:translate(var(--dx),var(--dy)); }
+#pn-capita .pc4-seg.is-on .pc4-fill{ filter:drop-shadow(0 10px 18px rgba(0,0,0,.4)); }
+#pn-capita .pc4-seg:focus-visible .pc4-fill{ stroke:var(--gs); stroke-width:3; }
+#pn-capita .pc4-core{ fill:#072A30; stroke:rgba(227,194,88,.5); stroke-width:1.5; }
+#pn-capita .pc4-core-line{ fill:none; stroke:rgba(227,194,88,.45); stroke-width:1; stroke-dasharray:2 5; }
+#pn-capita .pc4-c1{ font-family:var(--hd); font-size:15px; font-weight:700; letter-spacing:.24em; fill:var(--em); }
+#pn-capita .pc4-c2{ font-family:var(--hd); font-size:96px; font-weight:600; fill:var(--iv); }
+#pn-capita .pc4-c3{ font-family:var(--hd); font-size:12px; font-weight:700; letter-spacing:.18em; fill:rgba(245,241,232,.75); }
+@media (prefers-reduced-motion:no-preference){
+  #pn-capita .pc4-wheel.is-in .pc4-seg{ animation:pc4In .8s cubic-bezier(.22,1,.36,1) backwards; animation-delay:var(--d); }
+  #pn-capita .pc4-core-line{ animation:pc4Spin 60s linear infinite; transform-origin:300px 300px; }
+}
+@keyframes pc4In{ from{ opacity:0; transform:scale(.82); } to{ opacity:1; transform:none; } }
+@keyframes pc4Spin{ to{ transform:rotate(360deg); } }
+
+/* the card under the wheel */
+#pn-capita .pc4-call{ position:relative; display:flex; align-items:center; gap:14px; width:100%; max-width:470px; margin-top:12px; padding:12px 16px 12px 20px; border-radius:16px; background:var(--iv); color:var(--ink); box-shadow:0 18px 40px rgba(2,14,10,.38); overflow:hidden; }
+#pn-capita .pc4-call::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:6px; background:var(--c,#8A5A12); transition:background .35s ease; }
+#pn-capita .pc4-call b{ flex:none; font-family:var(--hd); font-weight:700; font-size:2.3rem; line-height:.9; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+#pn-capita .pc4-call__t{ min-width:0; font-size:.9rem; line-height:1.35; color:rgba(26,20,12,.82); }
+#pn-capita .pc4-call__t small{ display:block; font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--c,#8A5A12); }
+#pn-capita .pc4-call__t a{ display:inline-block; margin-top:2px; font-size:11px; color:#5A430E; text-decoration:none; border-bottom:1px solid rgba(90,67,14,.4); }
+#pn-capita .pc4-cap{ margin:10px 0 0; max-width:470px; text-align:center; font-size:.78rem; line-height:1.4; color:var(--td); }
+#pn-capita .pc4-fade{ animation:pc4Fade .45s ease both; }
+@keyframes pc4Fade{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+
+/* the words and the sum */
+#pn-capita .pc4-eb{ display:flex; align-items:center; gap:10px; margin:0 0 10px; font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.3em; text-transform:uppercase; color:var(--tm); }
+#pn-capita .pc4-eb::before{ content:""; width:24px; height:2px; background:currentColor; }
+#pn-capita h2.pc4-h2{ margin:0; max-width:20ch; font-family:var(--hd); font-weight:600; font-size:clamp(2rem,3.4vw,3.4rem); line-height:.96; letter-spacing:-.025em; text-transform:none; color:var(--iv) !important; text-wrap:balance; }
+#pn-capita h2.pc4-h2 em{ font-style:normal; color:var(--em); }
+#pn-capita .pc4-def{ margin:14px 0 0; max-width:46ch; font-family:var(--hd); font-weight:600; font-size:clamp(1.12rem,1.4vw,1.32rem); line-height:1.2; color:var(--iv); }
+#pn-capita .pc4-ll{ display:flex; align-items:center; gap:10px; margin:10px 0 0; font-size:.9rem; color:var(--tm); }
+#pn-capita .pc4-ll span{ flex:none; width:30px; height:2px; border-radius:2px; background:var(--em); box-shadow:0 0 10px rgba(207,232,216,.7); }
+#pn-capita .pc4-sum{ margin:clamp(16px,2.6vh,24px) 0 0; padding:clamp(14px,1.8vw,20px); border-radius:20px; background:rgba(245,241,232,.06); border:1px solid var(--hair); }
+#pn-capita .pc4-sum__k{ margin:0 0 10px; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--td); }
+#pn-capita .pc4-row{ display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,.9fr) auto minmax(0,1.15fr); gap:8px; align-items:stretch; }
+#pn-capita .pc4-row > i{ align-self:center; font-style:normal; font-family:Arial,sans-serif; font-size:1.2rem; color:var(--td); }
+#pn-capita .pc4-t{ display:flex; flex-direction:column; justify-content:center; padding:12px 12px 10px; border-radius:14px; background:rgba(245,241,232,.08); }
+#pn-capita .pc4-t b{ font-family:var(--hd); font-weight:700; font-size:clamp(1.7rem,2.3vw,2.2rem); line-height:.95; letter-spacing:-.02em; color:var(--iv); font-variant-numeric:tabular-nums; white-space:nowrap; }
+#pn-capita .pc4-t span{ margin-top:4px; font-size:.78rem; line-height:1.25; color:var(--tm); }
+#pn-capita .pc4-t--total{ background:var(--iv); }
+#pn-capita .pc4-t--total span{ color:rgba(26,20,12,.75); }
+#pn-capita .pc4-t b.pc4-money{ color:var(--g); }
+#pn-capita .pc4-t--total b.pc4-money{ color:#7E5A0C; }
+#pn-capita .pc4-cov{ display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:10px; align-items:center; margin-top:12px; font-size:.82rem; color:var(--tm); }
+#pn-capita .pc4-cov b{ font-family:var(--hd); font-size:1.5rem; line-height:1; color:var(--iv); }
+#pn-capita .pc4-bar{ position:relative; height:10px; border-radius:999px; background:rgba(245,241,232,.12); }
+#pn-capita .pc4-bar i{ position:absolute; left:0; top:0; bottom:0; width:69%; border-radius:999px; background:linear-gradient(90deg,#B07A1E,#8A5A12); }
+#pn-capita .pc4-bar::after{ content:""; position:absolute; right:-1px; top:-4px; bottom:-4px; width:2px; background:var(--em); }
+@media (prefers-reduced-motion:no-preference){ #pn-capita.is-anim .pc4-bar i{ width:0; transition:width 1.4s cubic-bezier(.22,1,.36,1) .3s; } #pn-capita.is-anim.is-in .pc4-bar i{ width:69%; } }
+#pn-capita .pc4-btns{ display:flex; flex-wrap:wrap; gap:10px; margin-top:clamp(16px,2.4vh,22px); }
+#pn-capita .pc4-btn{ display:inline-flex; align-items:center; gap:12px; padding:13px 24px 11px; border-radius:999px; text-decoration:none; font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; border:1px solid var(--g); transition:transform .22s ease, background .22s ease; }
+#pn-capita .pc4-btn::after{ content:"\2192"; font-family:Arial,sans-serif; font-size:1rem; letter-spacing:0; transition:transform .3s cubic-bezier(.22,1,.36,1); }
+#pn-capita .pc4-btn:hover{ transform:translateY(-2px); }
+#pn-capita .pc4-btn:hover::after{ transform:translateX(5px); }
+#pn-capita .pc4-btn:focus-visible, #pn-capita a:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+#pn-capita .pc4-btn--gold{ background:var(--g); color:#1A140C; box-shadow:0 14px 34px rgba(227,194,88,.26); }
+#pn-capita .pc4-btn--gold:hover{ background:var(--gs); color:#1A140C; }
+#pn-capita .pc4-btn--line{ background:transparent; color:var(--g); border-color:rgba(227,194,88,.55); }
+#pn-capita .pc4-btn--line:hover{ background:rgba(227,194,88,.1); color:var(--g); }
+#pn-capita .pc4-note{ margin:10px 0 0; font-size:.74rem; color:var(--td); }
+
+@media (max-width:640px){
+  #pn-capita{ padding:28px 0 30px; }
+  #pn-capita .pc4-in{ padding:0 16px; }
+  #pn-capita .pc4-eb{ font-size:.58rem; letter-spacing:.22em; margin-bottom:8px; }
+  #pn-capita h2.pc4-h2{ font-size:1.8rem; line-height:1; }
+  #pn-capita .pc4-def{ font-size:1.06rem; margin-top:10px; }
+  #pn-capita .pc4-ll{ font-size:.82rem; }
+  #pn-capita .pc4-wheel{ max-width:340px; }
+  #pn-capita .pc4-call{ padding:10px 12px 10px 16px; gap:10px; }
+  #pn-capita .pc4-call b{ font-size:1.9rem; }
+  #pn-capita .pc4-call__t{ font-size:.82rem; }
+  #pn-capita .pc4-sum{ padding:12px; border-radius:16px; }
+  #pn-capita .pc4-row{ grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); }
+  #pn-capita .pc4-row > i:nth-of-type(2){ display:none; }
+  #pn-capita .pc4-t--total{ grid-column:1 / -1; flex-direction:row; align-items:baseline; gap:10px; }
+  #pn-capita .pc4-t b{ font-size:1.55rem; }
+  #pn-capita .pc4-t span{ font-size:.72rem; }
+  #pn-capita .pc4-cov{ font-size:.76rem; gap:8px; }
+  #pn-capita .pc4-btns{ flex-direction:column; }
+  #pn-capita .pc4-btn{ justify-content:center; padding:12px 20px 10px; font-size:.68rem; }
+}
+@media (prefers-reduced-motion:reduce){ #pn-capita *{ transition:none !important; animation:none !important; } }
+/* chapter mark: the move this section opens, linked back to the five moves */
+#pn-capita .pn-ch{
+  display:inline-flex; align-items:center; justify-content:center; flex:none; width:30px; height:30px; border-radius:50%;
+  border:1.5px solid var(--g); color:var(--g); text-decoration:none;
+  font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.02em; line-height:1;
+  transition:background .2s ease, color .2s ease;
+}
+#pn-capita .pn-ch:hover{ background:var(--g); color:#1A140C; }
+#pn-capita .pn-ch:focus-visible{ outline:2px solid #F0D68F; outline-offset:3px; }
+#pn-capita .pc4-eb::before{ display:none !important; }
+#pn-capita .pc4-eb .pc4-step{ font-weight:700; color:#E3C258; }
+/* v4.2 compact */
+#pn-capita .pc4-call{ max-width:420px; margin-top:10px; }
+#pn-capita .pc4-cap{ max-width:420px; margin-top:8px; }
+#pn-capita .pc4-def{ margin-top:12px; }
+#pn-capita .pc4-sum{ margin-top:clamp(14px,2.2vh,20px); }
+#pn-capita .pc4-btns{ margin-top:clamp(14px,2vh,18px); }
+#pn-capita h2,#pn-capita b{ text-shadow:none !important; }
+@media (max-width:640px){
+  #pn-capita{ padding:22px 0 24px !important; }
+  #pn-capita .pc4-in{ padding:0 18px; }
+  #pn-capita .pc4-grid{ gap:14px; }
+  #pn-capita h2.pc4-h2{ font-size:clamp(1.7rem,7.6vw,2rem); }
+  #pn-capita .pc4-def{ margin-top:8px; font-size:.98rem; line-height:1.25; }
+  #pn-capita .pc4-wheel{ max-width:290px; }
+  #pn-capita .pc4-call{ margin-top:8px; padding:9px 12px 9px 16px; }
+  #pn-capita .pc4-call b{ font-size:1.7rem; }
+  #pn-capita .pc4-call__t{ font-size:.8rem; }
+  #pn-capita .pc4-cap{ margin-top:6px; font-size:.7rem; }
+  #pn-capita .pc4-sum{ margin-top:0; padding:10px; border-radius:14px; }
+  #pn-capita .pc4-sum__k{ margin-bottom:8px; font-size:.58rem; }
+  #pn-capita .pc4-t{ padding:9px 9px 8px; border-radius:11px; }
+  #pn-capita .pc4-t b{ font-size:1.35rem; }
+  #pn-capita .pc4-t span{ font-size:.68rem; }
+  #pn-capita .pc4-cov{ margin-top:10px; font-size:.72rem; }
+  #pn-capita .pc4-cov b{ font-size:1.2rem; }
+  #pn-capita .pc4-btns{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:12px; }
+  #pn-capita .pc4-btn{ justify-content:center; min-height:44px; padding:11px 10px 9px; font-size:.62rem; letter-spacing:.1em; text-align:center; }
+  #pn-capita .pc4-btn::after{ display:none; }
+  #pn-capita .pc4-note{ margin-top:8px; font-size:.66rem; }
+}
+/* v6.0: the stars of the logo, rising from the cup, in place of the wheel */
+#pn-capita .pc4-sky{ max-width:520px; }
+#pn-capita .pc4-sky .pc4-body{ fill:url(#pnk-gold); opacity:.2; }
+#pn-capita .pc4-sky .pc4-rays line{ stroke:rgba(227,194,88,.32); stroke-width:1.2; stroke-dasharray:2 6; }
+#pn-capita .pc4-sky .pc4-seg{ transform-origin:center; transform-box:fill-box; opacity:1; }
+#pn-capita .pc4-sky.has-on .pc4-seg,#pn-capita .pc4-sky.has-on .pc4-seg.is-on{ opacity:1; transform:none; }
+#pn-capita .pc4-sky .pc4-star{ fill:url(#pnk-gold); transition:filter .35s ease, opacity .35s ease; }
+#pn-capita .pc4-sky .pc4-halo{ fill:var(--c); opacity:0; transition:opacity .35s ease; }
+#pn-capita .pc4-sky .pc4-lab{ font-size:12.5px; letter-spacing:.16em; fill:rgba(245,241,232,.78); }
+#pn-capita .pc4-sky .pc4-val{ font-size:24px; fill:#FFF4D6; }
+#pn-capita .pc4-sky .pc4-seg--crown .pc4-lab{ font-size:14px; fill:var(--gs); }
+#pn-capita .pc4-sky .pc4-seg--crown .pc4-val{ font-size:32px; }
+#pn-capita .pc4-sky.has-on .pc4-seg.is-on .pc4-star{ opacity:1; filter:drop-shadow(0 0 12px rgba(240,214,143,.75)); }
+#pn-capita .pc4-sky .pc4-seg.is-on .pc4-halo{ opacity:.42; }
+#pn-capita .pc4-sky .pc4-seg.is-on .pc4-lab{ fill:var(--gs); }
+#pn-capita .pc4-sky .pc4-seg:focus-visible .pc4-halo{ opacity:.5; stroke:var(--gs); stroke-width:2; }
+@media (prefers-reduced-motion:no-preference){
+  #pn-capita .pc4-sky.is-in .pc4-seg{ animation:pc4Rise 1s cubic-bezier(.22,1,.36,1) backwards; animation-delay:calc(.15s + var(--d)); }
+  #pn-capita .pc4-sky.is-in .pc4-rays line{ animation:pc4Ray 1.2s ease backwards; }
+}
+@keyframes pc4Rise{ from{ opacity:0; transform:translateY(46px) scale(.6); } to{ opacity:1; transform:none; } }
+@keyframes pc4Ray{ from{ opacity:0; } to{ opacity:1; } }
+@media (max-width:760px){
+  #pn-capita .pc4-sky{ max-width:360px; }
+}
+
+/* v6.2: Read more, the detail one click away */
+#pn-capita details.pc4-rm{ margin:10px 0 0; }
+#pn-capita .pc4-rm summary{
+  display:inline-flex; align-items:center; gap:9px; min-height:40px; cursor:pointer; list-style:none;
+  font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--g);
+}
+#pn-capita .pc4-rm summary::-webkit-details-marker{ display:none; }
+#pn-capita .pc4-rm summary::before{
+  content:"+"; display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; border-radius:50%;
+  border:1px solid rgba(227,194,88,.6); font-family:Arial,sans-serif; font-size:.9rem; font-weight:400; letter-spacing:0; line-height:1;
+}
+#pn-capita .pc4-rm[open] summary::before{ content:"\2212"; }
+#pn-capita .pc4-rm summary:hover{ color:var(--gs); }
+#pn-capita .pc4-rm summary:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; border-radius:4px; }
+#pn-capita .pc4-rm > p{ margin:2px 0 0; max-width:60ch; font-size:.86rem; line-height:1.5; color:var(--tm); }
+@media (max-width:640px){
+  #pn-capita details.pc4-rm{ margin-top:6px; }
+  #pn-capita .pc4-rm > p{ font-size:.8rem; }
+}
+
+/* ---------- v7.0 LIGHT (the Steward-General, 10 Nov 2026: "the site is a little dark and heavy to read ...
+   make sections the lighter colour with the Earthrise for the accents"). A paper ground with ink type;
+   the stars rise from the cup on an Earthrise panel (the logo is never drawn in gold straight onto
+   ivory), and the price of Perfect Barbados is an Earthrise tile in a white card; Earthrise for the headline,
+   the numbers and the outline button; terracotta for the eyebrow and Perfect Capita; gold only for the
+   button and money (a deep gold on light). */
+#pn-capita{
+  --tm:#34464A; --td:#5C696C; --hair:rgba(16,38,43,.13); --em:#8A3A22;
+  color:#10262B;
+  background:
+    radial-gradient(48% 60% at 96% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(11,61,69,.06) 0%, rgba(11,61,69,0) 70%),
+    linear-gradient(180deg,#FBF8F1 0%,#F6EFE0 100%);
+}
+#pn-capita .pc4-eb,#pn-capita .pc4-eb .pc4-step{ color:#8A3A22; }
+#pn-capita .pn-ch{ border-color:rgba(11,61,69,.6); color:#0B3D45; }
+#pn-capita .pn-ch:hover{ background:#0B3D45; color:#F5F1E8; }
+#pn-capita .pn-ch:focus-visible{ outline-color:#0B3D45; }
+#pn-capita h2.pc4-h2{ color:#0B3D45 !important; }
+#pn-capita .pc4-def{ color:#34464A; }
+/* the stars and the cup: an Earthrise panel, the accent of the section */
+#pn-capita .pc4-wheelcol{
+  --tm:rgba(245,241,232,.84); --td:rgba(245,241,232,.66); --hair:rgba(245,241,232,.16); --em:#F0D68F;
+  color:#F5F1E8; padding:clamp(14px,2vw,24px) clamp(12px,1.6vw,22px) clamp(14px,1.8vw,20px);
+  border-radius:22px; border:1px solid rgba(227,194,88,.3);
+  background:
+    radial-gradient(48% 52% at 50% 34%, rgba(227,194,88,.14) 0%, rgba(227,194,88,0) 66%),
+    radial-gradient(50% 55% at 96% 100%, rgba(120,200,205,.14) 0%, rgba(120,200,205,0) 64%),
+    linear-gradient(165deg,#10505F 0%,#0B3D45 46%,#082A30 100%);
+  box-shadow:0 18px 44px rgba(11,61,69,.28);
+}
+/* the sum: a white card, its total an Earthrise tile */
+#pn-capita .pc4-sum{
+  background:#FFFDF8; border-color:rgba(16,38,43,.12);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 10px 26px rgba(16,38,43,.08);
+}
+#pn-capita .pc4-t{ background:rgba(11,61,69,.055); }
+#pn-capita .pc4-t b{ color:#0B3D45; }
+#pn-capita .pc4-t b.pc4-money{ color:#8C6A12; }
+#pn-capita .pc4-t--total{ background:linear-gradient(165deg,#10505F 0%,#0B3D45 52%,#09313A 100%); box-shadow:0 10px 24px rgba(11,61,69,.22); }
+#pn-capita .pc4-t--total b.pc4-money{ color:#E3C258; }
+#pn-capita .pc4-t--total span{ color:rgba(245,241,232,.86); }
+#pn-capita .pc4-btn--gold{ box-shadow:0 10px 24px rgba(140,106,18,.22); }
+#pn-capita .pc4-btn--line{ background:transparent; color:#0B3D45; border-color:rgba(11,61,69,.45); }
+#pn-capita .pc4-btn--line:hover{ background:rgba(11,61,69,.07); color:#0B3D45; }
+#pn-capita .pc4-btn:focus-visible,#pn-capita .pc4-rest a:focus-visible,#pn-capita .pc4-head a:focus-visible{ outline-color:#0B3D45; }
+#pn-capita .pc4-rm summary{ color:#0B3D45; }
+#pn-capita .pc4-rm summary::before{ border-color:rgba(11,61,69,.5); }
+#pn-capita .pc4-rm summary:hover{ color:#8A3A22; }
+#pn-capita .pc4-rm summary:focus-visible{ outline-color:#0B3D45; }
+@media (max-width:640px){
+  #pn-capita .pc4-wheelcol{ padding:12px 10px 12px; border-radius:18px; }
+}
+
+</style>
+<section id="pn-capita" aria-labelledby="pc4-h">
+  <span id="pn-hpc" hidden></span>
+  <div class="pc4-in pc4-grid">
+    <div class="pc4-head">
+      <p class="pc4-eb"><a class="pn-ch" href="#pn-steps" aria-label="Step 03 of 03, Solutions. Back to What we do">03</a><span><b class="pc4-step">Solutions</b> &middot; The stars &middot; Perfect Capita</span></p>
+      <h2 class="pc4-h2" id="pc4-h">GDP counts what a nation makes. <em>Perfect Capita</em> counts what it costs to reach everyone.</h2>
+      <p class="pc4-def">The yearly cost, per person, of lifting everyone above the Living Line in all the BASE standards.</p>
+    </div>
+    <div class="pc4-wheelcol">
+      <svg class="pc4-wheel pc4-sky" viewBox="0 0 640 452" role="group" aria-labelledby="pc4-wt" focusable="false"><title id="pc4-wt">The stars of the logo, one for each BASE standard, rising from the cup; Food is the larger centre star. Each star shows the people still below that standard today.</title><g class="pc4-body" transform="translate(161.3 128.2) scale(0.62)"><use href="#pnk-cl"/></g><g class="pc4-rays"><line x1="320.0" y1="232.4" x2="69.5" y2="194.9"/><line x1="320.0" y1="232.4" x2="138.3" y2="137.9"/><line x1="320.0" y1="232.4" x2="219.7" y2="100.9"/><line x1="320.0" y1="232.4" x2="319.6" y2="119.3"/><line x1="320.0" y1="232.4" x2="420.2" y2="100.9"/><line x1="320.0" y1="232.4" x2="501.6" y2="137.9"/><line x1="320.0" y1="232.4" x2="570.6" y2="194.9"/></g><g class="pc4-seg" data-i="1" role="button" tabindex="0" aria-pressed="false" aria-label="Water: 2.1bn people without safely managed drinking water at home" style="--c:#0E5A80;--d:0.36s"><circle class="pc4-halo" cx="69.5" cy="171.2" r="34.8"/><use class="pc4-star" href="#pnk-s0" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="69.5" y="214.5" text-anchor="middle" class="pc4-lab">WATER</text><text x="69.5" y="241.5" text-anchor="middle" class="pc4-val">2.1bn</text></g><g class="pc4-seg" data-i="2" role="button" tabindex="0" aria-pressed="false" aria-label="Shelter: 3.4bn people without safely managed sanitation, the first test of a decent home" style="--c:#9A3E22;--d:0.24s"><circle class="pc4-halo" cx="138.3" cy="114.2" r="34.8"/><use class="pc4-star" href="#pnk-s1" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="138.3" y="157.5" text-anchor="middle" class="pc4-lab">SHELTER</text><text x="138.3" y="184.5" text-anchor="middle" class="pc4-val">3.4bn</text></g><g class="pc4-seg" data-i="3" role="button" tabindex="0" aria-pressed="false" aria-label="Energy: 2.0bn people still cooking with polluting fuels; 655 million have no electricity" style="--c:#C08A12;--d:0.12s"><circle class="pc4-halo" cx="219.7" cy="77.2" r="34.8"/><use class="pc4-star" href="#pnk-s2" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="219.7" y="120.5" text-anchor="middle" class="pc4-lab">ENERGY</text><text x="219.7" y="147.5" text-anchor="middle" class="pc4-val">2.0bn</text></g><g class="pc4-seg pc4-seg--crown" data-i="0" role="button" tabindex="0" aria-pressed="false" aria-label="Food: 2.1bn people moderately or severely food insecure, one in four on Earth" style="--c:#8A5A12;--d:0.00s"><circle class="pc4-halo" cx="319.6" cy="75.9" r="63.7"/><use class="pc4-star" href="#pnk-s3" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="319.6" y="144.2" text-anchor="middle" class="pc4-lab">FOOD</text><text x="319.6" y="178.2" text-anchor="middle" class="pc4-val">2.1bn</text></g><g class="pc4-seg" data-i="4" role="button" tabindex="0" aria-pressed="false" aria-label="Education: 7 in 10 ten-year-olds in low- and middle-income nations cannot read a simple text" style="--c:#1F4C96;--d:0.12s"><circle class="pc4-halo" cx="420.2" cy="77.2" r="34.8"/><use class="pc4-star" href="#pnk-s4" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="420.2" y="120.5" text-anchor="middle" class="pc4-lab">EDUCATION</text><text x="420.2" y="147.5" text-anchor="middle" class="pc4-val">7 in 10</text></g><g class="pc4-seg" data-i="5" role="button" tabindex="0" aria-pressed="false" aria-label="Health: 4.6bn people without full access to essential health services" style="--c:#167A5F;--d:0.24s"><circle class="pc4-halo" cx="501.6" cy="114.2" r="34.8"/><use class="pc4-star" href="#pnk-s5" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="501.6" y="157.5" text-anchor="middle" class="pc4-lab">HEALTH</text><text x="501.6" y="184.5" text-anchor="middle" class="pc4-val">4.6bn</text></g><g class="pc4-seg" data-i="6" role="button" tabindex="0" aria-pressed="false" aria-label="Livelihood: 824m people living on less than $3.00 a day, the extreme poverty line alone" style="--c:#2F5A2A;--d:0.36s"><circle class="pc4-halo" cx="570.6" cy="171.2" r="34.8"/><use class="pc4-star" href="#pnk-s6" transform="translate(43.0 30.0) scale(1.85) translate(-105.9 -19.8)"/><text x="570.6" y="214.5" text-anchor="middle" class="pc4-lab">LIVELIHOOD</text><text x="570.6" y="241.5" text-anchor="middle" class="pc4-val">824m</text></g></svg>
+      <div class="pc4-call" id="pc4-call" style="--c:#8A5A12" aria-live="polite">
+        <b id="pc4-f">2.1bn</b>
+        <div class="pc4-call__t" id="pc4-body"><small id="pc4-n">Food</small><span id="pc4-l">people moderately or severely food insecure, one in four on Earth</span><br><a id="pc4-s" href="https://doi.org/10.4060/cd8306en" target="_blank" rel="noopener noreferrer">FAO and UN partners, SOFI 2026 (2025 data)</a></div>
+      </div>
+      <p class="pc4-cap">People below each standard today.</p>
+    </div>
+    <div class="pc4-rest">
+      <div class="pc4-sum">
+        <p class="pc4-sum__k">Barbados, the first nation priced: an estimate</p>
+        <div class="pc4-row" role="group" aria-label="6,204 dollars a person, times 282,623 people, is 1.75 billion dollars a year: the price of Perfect Barbados">
+          <div class="pc4-t"><b class="pc4-money" data-count="6204" data-pre="$">$6,204</b><span>Perfect Capita, per person</span></div>
+          <i aria-hidden="true">&times;</i>
+          <div class="pc4-t"><b data-count="282623">282,623</b><span>people</span></div>
+          <i aria-hidden="true">=</i>
+          <div class="pc4-t pc4-t--total"><b class="pc4-money">$1.75bn</b><span>The price of Perfect Barbados, a year</span></div>
+        </div>
+      </div>
+      <div class="pc4-btns">
+        <a class="pc4-btn pc4-btn--gold" href="https://perfectnations.com/perfect-capita/">How Perfect Capita works</a>
+        <a class="pc4-btn pc4-btn--line" href="https://perfectnations.com/blueprints/barbados/#bp-pc">Barbados, priced</a>
+      </div>
+      <details class="pc4-rm">
+        <summary>Read more</summary>
+        <p>Each star shows the people below that standard today; the groups overlap.</p>
+        <p>Barbados: Perfect Nations estimate in 2025 US dollars, to be confirmed with Barbados.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var root=document.getElementById('pn-capita');
+  if(!root||root.getAttribute('data-ready')==='true')return; root.setAttribute('data-ready','true');
+  var G=[{"n": "Food", "c": "#8A5A12", "f": "2.1bn", "l": "people moderately or severely food insecure, one in four on Earth", "s": "FAO and UN partners, SOFI 2026 (2025 data)", "u": "https://doi.org/10.4060/cd8306en"}, {"n": "Water", "c": "#0E5A80", "f": "2.1bn", "l": "people without safely managed drinking water at home", "s": "WHO and UNICEF, 2025 (2024 data)", "u": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef"}, {"n": "Shelter", "c": "#9A3E22", "f": "3.4bn", "l": "people without safely managed sanitation, the first test of a decent home", "s": "WHO and UNICEF, 2025 (2024 data)", "u": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef"}, {"n": "Energy", "c": "#C08A12", "f": "2.0bn", "l": "people still cooking with polluting fuels; 655 million have no electricity", "s": "Tracking SDG 7, 2026 (2024 data)", "u": "https://trackingsdg7.esmap.org/"}, {"n": "Education", "c": "#1F4C96", "f": "7 in 10", "l": "ten-year-olds in low- and middle-income nations cannot read a simple text", "s": "World Bank, UNESCO and UNICEF, 2022", "u": "https://www.unicef.org/press-releases/70-cent-10-year-olds-learning-poverty-unable-read-and-understand-simple-text"}, {"n": "Health", "c": "#167A5F", "f": "4.6bn", "l": "people without full access to essential health services", "s": "WHO and World Bank, 2025", "u": "https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds"}, {"n": "Livelihood", "c": "#2F5A2A", "f": "824m", "l": "people living on less than $3.00 a day, the extreme poverty line alone", "s": "World Bank, September 2026 (2024 data)", "u": "https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in"}];
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wheel=root.querySelector('.pc4-wheel'), segs=root.querySelectorAll('.pc4-seg'), call=document.getElementById('pc4-call'), body=document.getElementById('pc4-body');
+  var cur=0, timer=null, userSet=false, seen=false;
+  /* v6.0: the stars stand left to right as in the logo (Food the crown), so a segment is found by its data-i */
+  var VIS=[]; for(var v=0;v<segs.length;v++){ VIS.push(+segs[v].getAttribute('data-i')); }
+  function byI(i){ return segs[VIS.indexOf(i)]; }
+  function pick(i,byUser){
+    cur=i; if(byUser){ userSet=true; stop(); }
+    var g=G[i]; wheel.classList.add('has-on');
+    for(var s=0;s<segs.length;s++){ var on=+segs[s].getAttribute('data-i')===i; segs[s].classList.toggle('is-on',on); segs[s].setAttribute('aria-pressed',on?'true':'false'); }
+    call.style.setProperty('--c',g.c);
+    document.getElementById('pc4-f').textContent=g.f;
+    document.getElementById('pc4-n').textContent=g.n;
+    document.getElementById('pc4-l').textContent=g.l;
+    var a=document.getElementById('pc4-s'); a.textContent=g.s; a.href=g.u;
+    body.classList.remove('pc4-fade'); void body.offsetWidth; body.classList.add('pc4-fade');
+  }
+  for(var s=0;s<segs.length;s++){ (function(el){
+    var k=+el.getAttribute('data-i');
+    el.addEventListener('click',function(){ pick(k,true); });
+    el.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(k,true); }
+      if(e.key==='ArrowRight'||e.key==='ArrowDown'){ e.preventDefault(); var n=+segs[(VIS.indexOf(k)+1)%7].getAttribute('data-i'); pick(n,true); byI(n).focus(); }
+      if(e.key==='ArrowLeft'||e.key==='ArrowUp'){ e.preventDefault(); var p=+segs[(VIS.indexOf(k)+6)%7].getAttribute('data-i'); pick(p,true); byI(p).focus(); }
+    });
+    el.addEventListener('mouseenter',function(){ if(window.matchMedia('(hover:hover)').matches) pick(k,true); });
+  })(segs[s]); }
+  function start(){ if(reduce||userSet||timer)return; timer=setInterval(function(){ pick(+segs[(VIS.indexOf(cur)+1)%7].getAttribute('data-i'),false); },3400); }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  pick(0,false);
+  /* v5.0: the live figures. The Perfect Capita Steward keeps the world figures and the Nation Steward
+     of Barbados keeps Barbados; anything missing or malformed keeps the figure written here. */
+  var RAW='https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/', MIRROR='https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/';
+  function getJSON(path){
+    return fetch(RAW+path,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function(){ return fetch(MIRROR+path).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); });
+  }
+  function okText(t,max){ return typeof t==='string' && t.trim().length>0 && t.length<=max; }
+  function loadLive(){
+    getJSON('figures/perfect-capita.json').then(function(d){
+      var W=(d&&d.world)||[];
+      W.forEach(function(w){
+        for(var i=0;i<G.length;i++){
+          if(!w||G[i].n!==w.standard) continue;
+          var f=String(w.value||'')+String(w.unit||'');
+          if(!/^[0-9][0-9.,]*(bn|m|k| in 10)?$/.test(f.trim())) return;
+          G[i].f=f.trim();
+          if(okText(w.text,160)) G[i].l=w.text.replace(/\.\s*$/,'');
+          if(okText(w.source,80)&&/^https:\/\//.test(String(w.url||''))){ G[i].s=w.source; G[i].u=w.url; }
+          var sg=byI(i), v=sg&&sg.querySelector('.pc4-val'); if(v) v.textContent=G[i].f;
+          if(sg) sg.setAttribute('aria-label',G[i].n+': '+G[i].f+' '+G[i].l);
+        }
+      });
+      pick(cur,false);
+    }).catch(function(){});
+    getJSON('data/barbados.json').then(function(d){
+      if(!d||d.nation!=='Barbados') return;
+      var c=d.coverage||{}, pc=String(c.perfect_capita||''), price=String(c.price||''), pop=+d.population;
+      var els=root.querySelectorAll('[data-count]');
+      if(/^\$[0-9][0-9,]*$/.test(pc)&&els[0]){ els[0].setAttribute('data-count',pc.replace(/[^0-9]/g,'')); if(root.classList.contains('is-in')||reduce) els[0].textContent=pc; }
+      if(pop>1000&&pop<2e9&&els[1]){ els[1].setAttribute('data-count',String(Math.round(pop))); if(root.classList.contains('is-in')||reduce) els[1].textContent=fmt(Math.round(pop)); }
+      var tot=root.querySelector('.pc4-t--total b');
+      if(/^\$[0-9][0-9.,]*(bn|m)$/.test(price)&&tot) tot.textContent=price;
+    }).catch(function(){});
+  }
+  if('IntersectionObserver' in window){
+    var nearLive=new IntersectionObserver(function(en){ if(en[0].isIntersecting){ nearLive.disconnect(); loadLive(); } },{rootMargin:'600px 0px'});
+    nearLive.observe(root);
+  } else { setTimeout(loadLive,2500); }
+  /* the sum counts up once, when it is first seen */
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+  function countUp(){
+    var els=root.querySelectorAll('[data-count]');
+    for(var j=0;j<els.length;j++){ (function(el){
+      var to=+el.getAttribute('data-count'), pre=el.getAttribute('data-pre')||'', t0=null;
+      function step(ts){ if(!t0)t0=ts; var p=Math.min(1,(ts-t0)/1300), e=1-Math.pow(1-p,3); el.textContent=pre+fmt(Math.round(to*e)); if(p<1)requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    })(els[j]); }
+  }
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('is-anim');
+    var shown=false, show=function(){ if(shown)return; shown=true; root.classList.add('is-in'); countUp(); };
+    var so=new IntersectionObserver(function(en){ if(en[0].isIntersecting){ show(); so.disconnect(); } },{threshold:.2}); so.observe(root.querySelector('.pc4-sum'));
+    window.setTimeout(function(){ if(!shown){ shown=true; root.classList.add('is-in'); } },4000);
+    new IntersectionObserver(function(en){ if(en[0].isIntersecting){ if(!seen){ seen=true; wheel.classList.add('is-in'); } start(); } else { stop(); } },{threshold:.25}).observe(wheel);
+  } else { wheel.classList.add('is-in'); root.classList.add('is-in'); start(); }
+})();
+</script>

@@ -1,0 +1,2347 @@
+{
+  "about": "The open blueprints on perfectnations.com/blueprints/, built by tools/build_blueprints.py from pages/manifest.json and data/<nation>.json. Read by the Blueprints page on every visit.",
+  "updated": "2026-12-28T09:50Z",
+  "count": 195,
+  "open": [
+    {
+      "slug": "afghanistan",
+      "name": "Afghanistan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/afghanistan/",
+      "steward": "Farid Rahimi",
+      "figure": {
+        "value": "$1.2B",
+        "label": "CASA-1000 power corridor",
+        "money": true
+      }
+    },
+    {
+      "slug": "albania",
+      "name": "Albania",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/albania/",
+      "steward": "Elira Dervishi",
+      "figure": {
+        "value": "€922.1M",
+        "label": "EU Growth Plan allocation, 2024-2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "algeria",
+      "name": "Algeria",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/algeria/",
+      "steward": "Amina Benali",
+      "figure": {
+        "value": "$51.0bn",
+        "label": "Gross official reserves, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "andorra",
+      "name": "Andorra",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/andorra/",
+      "steward": "Montserrat Riba",
+      "figure": {
+        "value": "€500M",
+        "label": "Sustainable notes issued, September 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "angola",
+      "name": "Angola",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/angola/",
+      "steward": "Joana Kiala",
+      "figure": {
+        "value": "$4.0B",
+        "label": "Eurobonds raised, March and May 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/antigua-and-barbuda/",
+      "steward": "Shermaine Henry",
+      "figure": {
+        "value": "70%",
+        "label": "Tourism, share of exports, 2020",
+        "money": false
+      }
+    },
+    {
+      "slug": "argentina",
+      "name": "Argentina",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/argentina/",
+      "steward": "Valentina Ferraro",
+      "figure": {
+        "value": "$20bn",
+        "label": "IMF Extended Fund Facility, April 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "armenia",
+      "name": "Armenia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/armenia/",
+      "steward": "Ani Petrosyan",
+      "figure": {
+        "value": "5.5%",
+        "label": "Growth projected for 2026, IMF",
+        "money": false
+      }
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/australia/",
+      "steward": "Charlotte Nguyen",
+      "figure": {
+        "value": "A$125bn",
+        "label": "Treasury bond issuance planned, 2026-27",
+        "money": true
+      }
+    },
+    {
+      "slug": "austria",
+      "name": "Austria",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/austria/",
+      "steward": "Katharina Huber",
+      "figure": {
+        "value": "€43–47bn",
+        "label": "Federal bonds planned for 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "azerbaijan",
+      "name": "Azerbaijan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/azerbaijan/",
+      "steward": "Leyla Mammadova",
+      "figure": {
+        "value": "20.1%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "bahamas",
+      "name": "Bahamas",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/bahamas/",
+      "steward": "Danielle Rolle",
+      "figure": {
+        "value": "$300M",
+        "label": "Debt refinanced for marine conservation, 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "bahrain",
+      "name": "Bahrain",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/bahrain/",
+      "steward": "Noora Al Mahmood",
+      "figure": {
+        "value": "BHD 2bn",
+        "label": "Currency swap with the UAE, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "bangladesh",
+      "name": "Bangladesh",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/bangladesh/",
+      "steward": "Nusrat Rahman",
+      "figure": {
+        "value": "$1.1B",
+        "label": "Emergency support for food security and livelihoods, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "barbados",
+      "name": "Barbados",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/barbados/",
+      "steward": "Nia Carrington",
+      "figure": {
+        "value": "430×",
+        "label": "Sea to land",
+        "money": false
+      }
+    },
+    {
+      "slug": "belarus",
+      "name": "Belarus",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/belarus/",
+      "steward": "Alesia Kavalenka",
+      "figure": {
+        "value": "31.3%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "belgium",
+      "name": "Belgium",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/belgium/",
+      "steward": "Elise Peeters",
+      "figure": {
+        "value": "€5.24bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "belize",
+      "name": "Belize",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/belize/",
+      "steward": "Marisol Chun",
+      "figure": {
+        "value": "$364M",
+        "label": "Blue bond for ocean conservation, 2021",
+        "money": true
+      }
+    },
+    {
+      "slug": "benin",
+      "name": "Benin",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/benin/",
+      "steward": "Rachida Dossou",
+      "figure": {
+        "value": "$320M",
+        "label": "World Bank financing approved, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "bhutan",
+      "name": "Bhutan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/bhutan/",
+      "steward": "Pema Choden",
+      "figure": {
+        "value": "$515M",
+        "label": "World Bank financing for Dorjilung hydropower, May 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/bolivia/",
+      "steward": "Ximena Quispe",
+      "figure": {
+        "value": "$200M",
+        "label": "World Bank social protection, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/bosnia-and-herzegovina/",
+      "steward": "Amra Hadžić",
+      "figure": {
+        "value": "€976.6M",
+        "label": "EU Growth Plan allocation",
+        "money": true
+      }
+    },
+    {
+      "slug": "botswana",
+      "name": "Botswana",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/botswana/",
+      "steward": "Kagiso Molefe",
+      "figure": {
+        "value": "Two thirds",
+        "label": "Of exports from diamonds, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/brazil/",
+      "steward": "Luana Ferraz",
+      "figure": {
+        "value": "$7.8B",
+        "label": "Committed to the Tropical Forest Forever Facility",
+        "money": true
+      }
+    },
+    {
+      "slug": "brunei",
+      "name": "Brunei",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/brunei/",
+      "steward": "Siti Nurhaliza Rahman",
+      "figure": {
+        "value": "1.6%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "bulgaria",
+      "name": "Bulgaria",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/bulgaria/",
+      "steward": "Desislava Petrova",
+      "figure": {
+        "value": "€6.17bn",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "burkina-faso",
+      "name": "Burkina Faso",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/burkina-faso/",
+      "steward": "Aminata Ouédraogo",
+      "figure": {
+        "value": "$215.9M",
+        "label": "Agricultural transformation financing, March 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "burundi",
+      "name": "Burundi",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/burundi/",
+      "steward": "Aline Iradukunda",
+      "figure": {
+        "value": "20.1%",
+        "label": "With electricity, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "cabo-verde",
+      "name": "Cabo Verde",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/cabo-verde/",
+      "steward": "Djamila Tavares",
+      "figure": {
+        "value": "$71.6M",
+        "label": "IMF Extended Credit Facility, total access",
+        "money": true
+      }
+    },
+    {
+      "slug": "cambodia",
+      "name": "Cambodia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/cambodia/",
+      "steward": "Sophea Chan",
+      "figure": {
+        "value": "$150M",
+        "label": "World Bank transport financing, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "cameroon",
+      "name": "Cameroon",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/cameroon/",
+      "steward": "Esther Mbarga",
+      "figure": {
+        "value": "XAF 15.6tn",
+        "label": "Public debt stock, end June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/canada/",
+      "steward": "Claire Tremblay",
+      "figure": {
+        "value": "C$298bn",
+        "label": "Bond programme, 2026-27",
+        "money": true
+      }
+    },
+    {
+      "slug": "central-african-republic",
+      "name": "Central African Republic",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/central-african-republic/",
+      "steward": "Grâce Yakité",
+      "figure": {
+        "value": "$197M",
+        "label": "IMF Extended Credit Facility, approved 2023",
+        "money": true
+      }
+    },
+    {
+      "slug": "chad",
+      "name": "Chad",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/chad/",
+      "steward": "Achta Mahamat",
+      "figure": {
+        "value": "$625M",
+        "label": "IMF Extended Credit Facility, July 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "chile",
+      "name": "Chile",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/chile/",
+      "steward": "Catalina Rojas",
+      "figure": {
+        "value": "€3.1bn",
+        "label": "Euro bonds sold, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "china",
+      "name": "China",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/china/",
+      "steward": "Lin Xiaoyu",
+      "figure": {
+        "value": "CNY 1.3tn",
+        "label": "Ultra-long special treasury bonds, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/colombia/",
+      "steward": "Andres Mejia",
+      "figure": {
+        "value": "$530M",
+        "label": "For the Bogota Metro, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "comoros",
+      "name": "Comoros",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/comoros/",
+      "steward": "Faiza Said Ali",
+      "figure": {
+        "value": "20.8%",
+        "label": "Remittances, share of GDP, 2023",
+        "money": false
+      }
+    },
+    {
+      "slug": "costa-rica",
+      "name": "Costa Rica",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/costa-rica/",
+      "steward": "Daniela Mora",
+      "figure": {
+        "value": "SDR 1.22bn",
+        "label": "IMF credit outstanding, 31 March 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "cote-divoire",
+      "name": "Côte d’Ivoire",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/cote-d-ivoire/",
+      "steward": "Yao Kouassi",
+      "figure": {
+        "value": "EUR 330M",
+        "label": "Freed for schools by a debt swap",
+        "money": true
+      }
+    },
+    {
+      "slug": "croatia",
+      "name": "Croatia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/croatia/",
+      "steward": "Ivana Horvat",
+      "figure": {
+        "value": "€10bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "cuba",
+      "name": "Cuba",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/cuba/",
+      "steward": "Yanelis Ortega",
+      "figure": {
+        "value": "9.4m",
+        "label": "People, end of 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "cyprus",
+      "name": "Cyprus",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/cyprus/",
+      "steward": "Eleni Georgiou",
+      "figure": {
+        "value": "€1.02bn",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "czechia",
+      "name": "Czechia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/czechia/",
+      "steward": "Tereza Novotná",
+      "figure": {
+        "value": "€8.67bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "denmark",
+      "name": "Denmark",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/denmark/",
+      "steward": "Freja Nielsen",
+      "figure": {
+        "value": "€1.63bn",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "djibouti",
+      "name": "Djibouti",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/djibouti/",
+      "steward": "Hodan Ahmed Robleh",
+      "figure": {
+        "value": "$205M",
+        "label": "World Bank financing for the Djibouti corridor",
+        "money": true
+      }
+    },
+    {
+      "slug": "dominica",
+      "name": "Dominica",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/dominica/",
+      "steward": "Joelle Lestrade",
+      "figure": {
+        "value": "99.9%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "dominican-republic",
+      "name": "Dominican Republic",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/dominican-republic/",
+      "steward": "Rosanna Peralta",
+      "figure": {
+        "value": "$2.75bn",
+        "label": "Sovereign bonds sold, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "dr-congo",
+      "name": "DR Congo",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/dr-congo/",
+      "steward": "Patrick Mbuyi",
+      "figure": {
+        "value": "$1.25B",
+        "label": "Debut Eurobond, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "ecuador",
+      "name": "Ecuador",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/ecuador/",
+      "steward": "Paola Andrade",
+      "figure": {
+        "value": "$5B",
+        "label": "IMF programme, 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "egypt",
+      "name": "Egypt",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/egypt/",
+      "steward": "Omar Farouk",
+      "figure": {
+        "value": "$1B",
+        "label": "World Bank GROWTH II, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "el-salvador",
+      "name": "El Salvador",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/el-salvador/",
+      "steward": "Gabriela Alvarado",
+      "figure": {
+        "value": "$1.4bn",
+        "label": "IMF Extended Fund Facility, February 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/equatorial-guinea/",
+      "steward": "Mercedes Nchama Ondo",
+      "figure": {
+        "value": "$690M",
+        "label": "Aseng gas project, investment decision March 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "eritrea",
+      "name": "Eritrea",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/eritrea/",
+      "steward": "Senait Tesfay",
+      "figure": {
+        "value": "$58M",
+        "label": "African Development Bank solar grants, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "estonia",
+      "name": "Estonia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/estonia/",
+      "steward": "Liis Tamm",
+      "figure": {
+        "value": "€953M",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "eswatini",
+      "name": "Eswatini",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/eswatini/",
+      "steward": "Lindiwe Simelane",
+      "figure": {
+        "value": "72",
+        "label": "Health service coverage index, 2023",
+        "money": false
+      }
+    },
+    {
+      "slug": "ethiopia",
+      "name": "Ethiopia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/ethiopia/",
+      "steward": "Selam Tesfaye",
+      "figure": {
+        "value": "$3.4B",
+        "label": "IMF programme, approved 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "fiji",
+      "name": "Fiji",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/fiji/",
+      "steward": "Litia Naivalu",
+      "figure": {
+        "value": "$199.6M",
+        "label": "For four critical bridges, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "finland",
+      "name": "Finland",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/finland/",
+      "steward": "Aino Virtanen",
+      "figure": {
+        "value": "€44.7bn",
+        "label": "Gross borrowing requirement for 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "france",
+      "name": "France",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/france/",
+      "steward": "Camille Laurent",
+      "figure": {
+        "value": "€310bn",
+        "label": "State financing programme, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "gabon",
+      "name": "Gabon",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/gabon/",
+      "steward": "Laure Ondo",
+      "figure": {
+        "value": "$920M",
+        "label": "Seven-year Eurobond, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "gambia",
+      "name": "Gambia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/gambia/",
+      "steward": "Fatou Ceesay",
+      "figure": {
+        "value": "$22.5M",
+        "label": "IMF disbursement, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "georgia",
+      "name": "Georgia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/georgia/",
+      "steward": "Nino Beridze",
+      "figure": {
+        "value": "$372M",
+        "label": "World Bank corridor financing, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/germany/",
+      "steward": "Johanna Becker",
+      "figure": {
+        "value": "€512bn",
+        "label": "Federal securities planned for 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "ghana",
+      "name": "Ghana",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/ghana/",
+      "steward": "Kofi Mensah",
+      "figure": {
+        "value": "$3B",
+        "label": "IMF programme, completed 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "greece",
+      "name": "Greece",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/greece/",
+      "steward": "Sofia Papadaki",
+      "figure": {
+        "value": "€35.95bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "grenada",
+      "name": "Grenada",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/grenada/",
+      "steward": "Nadia Charles",
+      "figure": {
+        "value": "88.2%",
+        "label": "Tourism, share of exports, 2018",
+        "money": false
+      }
+    },
+    {
+      "slug": "guatemala",
+      "name": "Guatemala",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/guatemala/",
+      "steward": "Lucía Ixcoy",
+      "figure": {
+        "value": "20.8%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "guinea",
+      "name": "Guinea",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/guinea/",
+      "steward": "Kadiatou Diallo",
+      "figure": {
+        "value": "$3bn+",
+        "label": "World Bank Group partnership, 2027 to 2033",
+        "money": true
+      }
+    },
+    {
+      "slug": "guinea-bissau",
+      "name": "Guinea-Bissau",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/guinea-bissau/",
+      "steward": "Aissatu Có",
+      "figure": {
+        "value": "75.1%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "guyana",
+      "name": "Guyana",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/guyana/",
+      "steward": "Anjali Persaud",
+      "figure": {
+        "value": "$3.3bn",
+        "label": "Natural Resource Fund, end of 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "haiti",
+      "name": "Haiti",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/haiti/",
+      "steward": "Nadège Pierre-Louis",
+      "figure": {
+        "value": "$320M",
+        "label": "World Bank strategy, March 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "holy-see",
+      "name": "Holy See",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/holy-see/",
+      "steward": "Chiara Romano",
+      "figure": {
+        "value": "€2.69bn",
+        "label": "Net equity of APSA, end of 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "honduras",
+      "name": "Honduras",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/honduras/",
+      "steward": "Karla Mejía",
+      "figure": {
+        "value": "30.1%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "hungary",
+      "name": "Hungary",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/hungary/",
+      "steward": "Réka Nagy",
+      "figure": {
+        "value": "€10bn",
+        "label": "New EU recovery and resilience plan, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "iceland",
+      "name": "Iceland",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/iceland/",
+      "steward": "Sigrún Jónsdóttir",
+      "figure": {
+        "value": "$98,323",
+        "label": "Income a person, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "india",
+      "name": "India",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/india/",
+      "steward": "Ananya Rao",
+      "figure": {
+        "value": "INR 15,000 cr",
+        "label": "Green bonds scheduled, Oct 2026 to Jan 2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/indonesia/",
+      "steward": "Ayu Pratiwi",
+      "figure": {
+        "value": "$2.1B",
+        "label": "World Bank package, June 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "iran",
+      "name": "Iran",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/iran/",
+      "steward": "Shirin Farahani",
+      "figure": {
+        "value": "−7.6%",
+        "label": "Growth projected for 2026, IMF",
+        "money": false
+      }
+    },
+    {
+      "slug": "iraq",
+      "name": "Iraq",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/iraq/",
+      "steward": "Zainab Hassan Kareem",
+      "figure": {
+        "value": "$900M",
+        "label": "World Bank financing for roads and jobs, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "ireland",
+      "name": "Ireland",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/ireland/",
+      "steward": "Aoife Byrne",
+      "figure": {
+        "value": "€1.16bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "israel",
+      "name": "Israel",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/israel/",
+      "steward": "Noa Ben-David",
+      "figure": {
+        "value": "$6bn",
+        "label": "International dollar bonds, January 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/italy/",
+      "steward": "Giulia Esposito",
+      "figure": {
+        "value": "€194.4bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "jamaica",
+      "name": "Jamaica",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/jamaica/",
+      "steward": "Marcus Campbell",
+      "figure": {
+        "value": "$150M",
+        "label": "Catastrophe bond paid out in full, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "japan",
+      "name": "Japan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/japan/",
+      "steward": "Aiko Tanaka",
+      "figure": {
+        "value": "¥183.8tn",
+        "label": "Government bond issuance plan, fiscal 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "jordan",
+      "name": "Jordan",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/jordan/",
+      "steward": "Layla Haddad",
+      "figure": {
+        "value": "$700M",
+        "label": "For private investment and jobs, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "kazakhstan",
+      "name": "Kazakhstan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/kazakhstan/",
+      "steward": "Aigerim Nurlanova",
+      "figure": {
+        "value": "$846M",
+        "label": "World Bank rail guarantee, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/kenya/",
+      "steward": "Wanjiru Mwangi",
+      "figure": {
+        "value": "$2.25B",
+        "label": "Dual-tranche Eurobond, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "kiribati",
+      "name": "Kiribati",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/kiribati/",
+      "steward": "Teretia Tabwena",
+      "figure": {
+        "value": "8%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "kuwait",
+      "name": "Kuwait",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/kuwait/",
+      "steward": "Dana Al-Mutawa",
+      "figure": {
+        "value": "$6bn",
+        "label": "Sovereign bonds, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/kyrgyzstan/",
+      "steward": "Aizada Toktogulova",
+      "figure": {
+        "value": "$95.75M",
+        "label": "World Bank water and farming financing, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "laos",
+      "name": "Laos",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/laos/",
+      "steward": "Souksavanh Phommachanh",
+      "figure": {
+        "value": "88.8%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "latvia",
+      "name": "Latvia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/latvia/",
+      "steward": "Ilze Bērziņa",
+      "figure": {
+        "value": "€1.97bn",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "lebanon",
+      "name": "Lebanon",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/lebanon/",
+      "steward": "Rania Haddad",
+      "figure": {
+        "value": "$350M",
+        "label": "World Bank financing, January 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "lesotho",
+      "name": "Lesotho",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/lesotho/",
+      "steward": "Thabo Mokoena",
+      "figure": {
+        "value": "M4.78bn",
+        "label": "Water royalties expected, 2025/26",
+        "money": true
+      }
+    },
+    {
+      "slug": "liberia",
+      "name": "Liberia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/liberia/",
+      "steward": "Comfort Kollie",
+      "figure": {
+        "value": "$266M",
+        "label": "IMF Resilience and Sustainability Facility, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "libya",
+      "name": "Libya",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/libya/",
+      "steward": "Salma Ben Omran",
+      "figure": {
+        "value": "$30bn",
+        "label": "First unified budget in 13 years, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "liechtenstein",
+      "name": "Liechtenstein",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/liechtenstein/",
+      "steward": "Sabine Frick",
+      "figure": {
+        "value": "$220,167",
+        "label": "Income a person, 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "lithuania",
+      "name": "Lithuania",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/lithuania/",
+      "steward": "Eglė Kazlauskienė",
+      "figure": {
+        "value": "€3.85bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "luxembourg",
+      "name": "Luxembourg",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/luxembourg/",
+      "steward": "Anne Schmit",
+      "figure": {
+        "value": "$147,252",
+        "label": "Income a person, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/madagascar/",
+      "steward": "Fanja Rasoanaivo",
+      "figure": {
+        "value": "42%",
+        "label": "Of world vanilla production",
+        "money": false
+      }
+    },
+    {
+      "slug": "malawi",
+      "name": "Malawi",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/malawi/",
+      "steward": "Chikondi Phiri",
+      "figure": {
+        "value": "15.6%",
+        "label": "With electricity, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/malaysia/",
+      "steward": "Nurul Aisyah Hamid",
+      "figure": {
+        "value": "$1.5bn",
+        "label": "Global sukuk, July 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "maldives",
+      "name": "Maldives",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/maldives/",
+      "steward": "Aishath Shifa",
+      "figure": {
+        "value": "$500M",
+        "label": "Sukuk repaid in full, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "mali",
+      "name": "Mali",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/mali/",
+      "steward": "Oumou Traoré",
+      "figure": {
+        "value": "$800M",
+        "label": "Infrastructure a mining-backed fund could unlock",
+        "money": true
+      }
+    },
+    {
+      "slug": "malta",
+      "name": "Malta",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/malta/",
+      "steward": "Maria Borg",
+      "figure": {
+        "value": "€328.2M",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "marshall-islands",
+      "name": "Marshall Islands",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/marshall-islands/",
+      "steward": "Kathy Jetnil",
+      "figure": {
+        "value": "$2.3bn",
+        "label": "US Compact assistance, 2024 to 2043",
+        "money": true
+      }
+    },
+    {
+      "slug": "mauritania",
+      "name": "Mauritania",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/mauritania/",
+      "steward": "Mariem Mint Ahmed",
+      "figure": {
+        "value": "$95.8M",
+        "label": "New IMF arrangement, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "mauritius",
+      "name": "Mauritius",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/mauritius/",
+      "steward": "Priya Ramdin",
+      "figure": {
+        "value": "$10.3bn",
+        "label": "Gross international reserves, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/mexico/",
+      "steward": "Ximena Robles",
+      "figure": {
+        "value": "$12B",
+        "label": "Private capital mobilised with the World Bank Group",
+        "money": true
+      }
+    },
+    {
+      "slug": "micronesia",
+      "name": "Micronesia",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/micronesia/",
+      "steward": "Maria Etscheit",
+      "figure": {
+        "value": "$3.3bn",
+        "label": "US Compact assistance, 2024 to 2043",
+        "money": true
+      }
+    },
+    {
+      "slug": "moldova",
+      "name": "Moldova",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/moldova/",
+      "steward": "Doina Rusu",
+      "figure": {
+        "value": "€1.9bn",
+        "label": "EU Growth Plan, 2025-2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "monaco",
+      "name": "Monaco",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/monaco/",
+      "steward": "Isabelle Rinaldi",
+      "figure": {
+        "value": "$312,317",
+        "label": "Income a person, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "mongolia",
+      "name": "Mongolia",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/mongolia/",
+      "steward": "Oyunchimeg Batbayar",
+      "figure": {
+        "value": "6.2%",
+        "label": "Growth projected for 2026, IMF",
+        "money": false
+      }
+    },
+    {
+      "slug": "montenegro",
+      "name": "Montenegro",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/montenegro/",
+      "steward": "Jelena Vuković",
+      "figure": {
+        "value": "€383.5M",
+        "label": "EU Growth Plan allocation, 2024-2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/morocco/",
+      "steward": "Salma Benali",
+      "figure": {
+        "value": "$4.5B",
+        "label": "IMF Flexible Credit Line, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "mozambique",
+      "name": "Mozambique",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/mozambique/",
+      "steward": "Tomas Macuacua",
+      "figure": {
+        "value": "$20B",
+        "label": "Mozambique LNG, restarted",
+        "money": true
+      }
+    },
+    {
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/myanmar/",
+      "steward": "Thandar Win",
+      "figure": {
+        "value": "2%",
+        "label": "Growth projected for 2026, IMF",
+        "money": false
+      }
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/namibia/",
+      "steward": "Ndapewa Shikongo",
+      "figure": {
+        "value": "$10B",
+        "label": "Green hydrogen agreement, 2023",
+        "money": true
+      }
+    },
+    {
+      "slug": "nauru",
+      "name": "Nauru",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/nauru/",
+      "steward": "Ruby Dediya",
+      "figure": {
+        "value": "A$140M",
+        "label": "Australian support over five years, 2024 treaty",
+        "money": true
+      }
+    },
+    {
+      "slug": "nepal",
+      "name": "Nepal",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/nepal/",
+      "steward": "Sita Gurung",
+      "figure": {
+        "value": "32.3%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/netherlands/",
+      "steward": "Sanne de Vries",
+      "figure": {
+        "value": "€5.44bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/new-zealand/",
+      "steward": "Aroha Williams",
+      "figure": {
+        "value": "NZ$30bn",
+        "label": "Government bond programme, 2026/27",
+        "money": true
+      }
+    },
+    {
+      "slug": "nicaragua",
+      "name": "Nicaragua",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/nicaragua/",
+      "steward": "Fernanda Castillo",
+      "figure": {
+        "value": "26.6%",
+        "label": "Remittances, share of GDP, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "niger",
+      "name": "Niger",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/niger/",
+      "steward": "Hadiza Moussa",
+      "figure": {
+        "value": "$4.6bn",
+        "label": "World Bank commitments, 23 operations, September 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/nigeria/",
+      "steward": "Adaeze Okafor",
+      "figure": {
+        "value": "$13B+",
+        "label": "Orders for the 2025 Eurobond",
+        "money": true
+      }
+    },
+    {
+      "slug": "north-korea",
+      "name": "North Korea",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/north-korea/",
+      "steward": "Kim Soo-ah",
+      "figure": {
+        "value": "26.6m",
+        "label": "People, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "north-macedonia",
+      "name": "North Macedonia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/north-macedonia/",
+      "steward": "Marija Stojanovska",
+      "figure": {
+        "value": "€750.4M",
+        "label": "EU Growth Plan allocation, 2024-2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "norway",
+      "name": "Norway",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/norway/",
+      "steward": "Ingrid Hansen",
+      "figure": {
+        "value": "NOK 22,014bn",
+        "label": "Government Pension Fund Global, 30 September 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "oman",
+      "name": "Oman",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/oman/",
+      "steward": "Aisha Al-Balushi",
+      "figure": {
+        "value": "4.1%",
+        "label": "Growth projected for 2026, IMF",
+        "money": false
+      }
+    },
+    {
+      "slug": "pakistan",
+      "name": "Pakistan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/pakistan/",
+      "steward": "Hamza Qureshi",
+      "figure": {
+        "value": "$21.5B",
+        "label": "Gross reserves, September 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "palau",
+      "name": "Palau",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/palau/",
+      "steward": "Ngirasol Remengesau",
+      "figure": {
+        "value": "$889M",
+        "label": "US Compact assistance, 2024 to 2043",
+        "money": true
+      }
+    },
+    {
+      "slug": "palestine",
+      "name": "Palestine",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/state-of-palestine/",
+      "steward": "Lina Khalidi",
+      "figure": {
+        "value": "$71.4bn",
+        "label": "Gaza recovery and reconstruction needs, April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "panama",
+      "name": "Panama",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/panama/",
+      "steward": "Ana Lucía Pinzón",
+      "figure": {
+        "value": "$350M",
+        "label": "World Bank climate resilience loan, 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "papua-new-guinea",
+      "name": "Papua New Guinea",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/papua-new-guinea/",
+      "steward": "Grace Kaupa",
+      "figure": {
+        "value": "$200M",
+        "label": "World Bank energy access financing, September 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "paraguay",
+      "name": "Paraguay",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/paraguay/",
+      "steward": "Belén Giménez",
+      "figure": {
+        "value": "$150M",
+        "label": "World Bank jobs and growth financing, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "peru",
+      "name": "Peru",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/peru/",
+      "steward": "Rosa Mamani",
+      "figure": {
+        "value": "$500M",
+        "label": "World Bank resilience programme, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "philippines",
+      "name": "Philippines",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/philippines/",
+      "steward": "Isabel Santos",
+      "figure": {
+        "value": "$1B",
+        "label": "Energy and water reform loan, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "poland",
+      "name": "Poland",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/poland/",
+      "steward": "Zofia Kowalska",
+      "figure": {
+        "value": "€54.72bn",
+        "label": "EU recovery and resilience allocation",
+        "money": true
+      }
+    },
+    {
+      "slug": "portugal",
+      "name": "Portugal",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/portugal/",
+      "steward": "Inês Ferreira",
+      "figure": {
+        "value": "€21.9bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "qatar",
+      "name": "Qatar",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/qatar/",
+      "steward": "Maryam Al-Sulaiti",
+      "figure": {
+        "value": "$3bn",
+        "label": "Dual-tranche bonds, September 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "republic-of-congo",
+      "name": "Republic of the Congo",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/republic-of-congo/",
+      "steward": "Merveille Okemba",
+      "figure": {
+        "value": "64.0%",
+        "label": "Of land under forest",
+        "money": false
+      }
+    },
+    {
+      "slug": "romania",
+      "name": "Romania",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/romania/",
+      "steward": "Ioana Popescu",
+      "figure": {
+        "value": "€4.7bn",
+        "label": "Eurobonds sold, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/russia/",
+      "steward": "Anna Smirnova",
+      "figure": {
+        "value": "RUB 12.985tn",
+        "label": "National Wealth Fund, 1 October 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/rwanda/",
+      "steward": "Jean-Paul Mugisha",
+      "figure": {
+        "value": "$685M",
+        "label": "Tourism revenue, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "name": "Saint Kitts and Nevis",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/saint-kitts-and-nevis/",
+      "steward": "Tamara Liburd",
+      "figure": {
+        "value": "61.8%",
+        "label": "Tourism, share of exports, 2018",
+        "money": false
+      }
+    },
+    {
+      "slug": "saint-lucia",
+      "name": "Saint Lucia",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/saint-lucia/",
+      "steward": "Marcia Auguste",
+      "figure": {
+        "value": "88.8%",
+        "label": "Tourism, share of exports, 2018",
+        "money": false
+      }
+    },
+    {
+      "slug": "saint-vincent-and-the-grenadines",
+      "name": "Saint Vincent and the Grenadines",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/",
+      "steward": "Kezia Browne",
+      "figure": {
+        "value": "107.7%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "samoa",
+      "name": "Samoa",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/samoa/",
+      "steward": "Leilani Tuilagi",
+      "figure": {
+        "value": "22.4%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "san-marino",
+      "name": "San Marino",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/san-marino/",
+      "steward": "Francesca Gasperoni",
+      "figure": {
+        "value": "$59,871",
+        "label": "Income a person, 2023",
+        "money": true
+      }
+    },
+    {
+      "slug": "sao-tome-and-principe",
+      "name": "São Tomé and Príncipe",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/",
+      "steward": "Leonor Ceita",
+      "figure": {
+        "value": "73.2%",
+        "label": "Tourism, share of exports, 2018",
+        "money": false
+      }
+    },
+    {
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/saudi-arabia/",
+      "steward": "Reem Al-Otaibi",
+      "figure": {
+        "value": "$11.5bn",
+        "label": "International bonds, January 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "senegal",
+      "name": "Senegal",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/senegal/",
+      "steward": "Awa Diop",
+      "figure": {
+        "value": "$2.2B",
+        "label": "IMF programme agreed by staff, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "serbia",
+      "name": "Serbia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/serbia/",
+      "steward": "Milica Jovanović",
+      "figure": {
+        "value": "€1.59bn",
+        "label": "EU Growth Plan allocation, 2024-2027",
+        "money": true
+      }
+    },
+    {
+      "slug": "seychelles",
+      "name": "Seychelles",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/seychelles/",
+      "steward": "Marie-Claire Hoareau",
+      "figure": {
+        "value": "$30M",
+        "label": "World Bank reform financing, May 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "sierra-leone",
+      "name": "Sierra Leone",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/sierra-leone/",
+      "steward": "Isata Kamara",
+      "figure": {
+        "value": "$211.5M",
+        "label": "IMF Resilience and Sustainability Facility, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/singapore/",
+      "steward": "Tan Hui Min",
+      "figure": {
+        "value": "S$25.8bn",
+        "label": "Public sector green bonds issued, to March 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "slovakia",
+      "name": "Slovakia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/slovakia/",
+      "steward": "Zuzana Kováčová",
+      "figure": {
+        "value": "€6.4bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "slovenia",
+      "name": "Slovenia",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/slovenia/",
+      "steward": "Nina Kovač",
+      "figure": {
+        "value": "€2.08bn",
+        "label": "EU recovery and resilience plan",
+        "money": true
+      }
+    },
+    {
+      "slug": "solomon-islands",
+      "name": "Solomon Islands",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/solomon-islands/",
+      "steward": "Esther Maeniuta",
+      "figure": {
+        "value": "89.8%",
+        "label": "Of the land under forest, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "somalia",
+      "name": "Somalia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/somalia/",
+      "steward": "Hodan Warsame",
+      "figure": {
+        "value": "$5.3B to $0.6B",
+        "label": "External debt, 2018 to 2023",
+        "money": true
+      }
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/south-africa/",
+      "steward": "Sizwe Khumalo",
+      "figure": {
+        "value": "$13.7B",
+        "label": "Just Energy Transition Partnership pledges, 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "south-korea",
+      "name": "South Korea",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/south-korea/",
+      "steward": "Park Ji-yeon",
+      "figure": {
+        "value": "52.4%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "south-sudan",
+      "name": "South Sudan",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/south-sudan/",
+      "steward": "Achol Deng",
+      "figure": {
+        "value": "5.4%",
+        "label": "With electricity, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "spain",
+      "name": "Spain",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/spain/",
+      "steward": "Lucía Fernández",
+      "figure": {
+        "value": "€102.6bn",
+        "label": "EU recovery and resilience plan, as amended",
+        "money": true
+      }
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/sri-lanka/",
+      "steward": "Kavinda Perera",
+      "figure": {
+        "value": "$2.4B",
+        "label": "Drawn under the IMF programme since 2023",
+        "money": true
+      }
+    },
+    {
+      "slug": "sudan",
+      "name": "Sudan",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/sudan/",
+      "steward": "Nour Abdelrahman",
+      "figure": {
+        "value": "$2.9bn",
+        "label": "Humanitarian Needs and Response Plan, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "suriname",
+      "name": "Suriname",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/suriname/",
+      "steward": "Sharda Ramdin",
+      "figure": {
+        "value": "$10.5bn",
+        "label": "GranMorgu offshore oil investment, decided 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "sweden",
+      "name": "Sweden",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/sweden/",
+      "steward": "Astrid Lindqvist",
+      "figure": {
+        "value": "€3.4bn",
+        "label": "EU recovery and resilience grants",
+        "money": true
+      }
+    },
+    {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/switzerland/",
+      "steward": "Lea Meier",
+      "figure": {
+        "value": "CHF 4.5bn",
+        "label": "Confederation bonds planned for 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "syria",
+      "name": "Syria",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/syria/",
+      "steward": "Nour Kassab",
+      "figure": {
+        "value": "$216bn",
+        "label": "Reconstruction cost, World Bank estimate, October 2025",
+        "money": true
+      }
+    },
+    {
+      "slug": "tajikistan",
+      "name": "Tajikistan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/tajikistan/",
+      "steward": "Zarina Rahimova",
+      "figure": {
+        "value": "57.7%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/tanzania/",
+      "steward": "Neema Mwakyusa",
+      "figure": {
+        "value": "2,115 MW",
+        "label": "Julius Nyerere hydropower",
+        "money": false
+      }
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/thailand/",
+      "steward": "Siriporn Chaiyaphum",
+      "figure": {
+        "value": "64.7%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "timor-leste",
+      "name": "Timor-Leste",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/timor-leste/",
+      "steward": "Ermelinda Soares",
+      "figure": {
+        "value": "$18.43bn",
+        "label": "Petroleum Fund, 30 June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "togo",
+      "name": "Togo",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/togo/",
+      "steward": "Akossiwa Mensah",
+      "figure": {
+        "value": "$429M",
+        "label": "Five World Bank agreements signed, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "tonga",
+      "name": "Tonga",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/tonga/",
+      "steward": "Mele Fifita",
+      "figure": {
+        "value": "39.3%",
+        "label": "Remittances, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/trinidad-and-tobago/",
+      "steward": "Aaliyah Mohammed",
+      "figure": {
+        "value": "$1.8bn",
+        "label": "Sovereign bonds sold in 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "tunisia",
+      "name": "Tunisia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/tunisia/",
+      "steward": "Yasmine Gharbi",
+      "figure": {
+        "value": "$500M",
+        "label": "Afreximbank term loan, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "turkiye",
+      "name": "Türkiye",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/turkiye/",
+      "steward": "Elif Aydın",
+      "figure": {
+        "value": "$2bn",
+        "label": "World Bank rail financing, March 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "turkmenistan",
+      "name": "Turkmenistan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/turkmenistan/",
+      "steward": "Gulnara Atayeva",
+      "figure": {
+        "value": "3.1%",
+        "label": "Public debt, share of GDP, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "tuvalu",
+      "name": "Tuvalu",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/tuvalu/",
+      "steward": "Seini Teafa",
+      "figure": {
+        "value": "9,492",
+        "label": "People, 2025",
+        "money": false
+      }
+    },
+    {
+      "slug": "uganda",
+      "name": "Uganda",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/uganda/",
+      "steward": "Daniel Okello",
+      "figure": {
+        "value": "600 MW",
+        "label": "Karuma hydropower, 2024",
+        "money": false
+      }
+    },
+    {
+      "slug": "ukraine",
+      "name": "Ukraine",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/ukraine/",
+      "steward": "Oksana Kovalenko",
+      "figure": {
+        "value": "$8.1B",
+        "label": "IMF programme, February 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/united-arab-emirates/",
+      "steward": "Mariam Al-Suwaidi",
+      "figure": {
+        "value": "$5.5bn",
+        "label": "Abu Dhabi bonds, February and April 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "united-kingdom",
+      "name": "United Kingdom",
+      "region": "europe",
+      "url": "https://perfectnations.com/blueprints/united-kingdom/",
+      "steward": "Eleanor Hughes",
+      "figure": {
+        "value": "£250.6bn",
+        "label": "Gilt sales planned for 2026-27",
+        "money": true
+      }
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/united-states/",
+      "steward": "Rachel Morgan",
+      "figure": {
+        "value": "$40.5tn",
+        "label": "Treasury securities outstanding, end of October 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "uruguay",
+      "name": "Uruguay",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/uruguay/",
+      "steward": "Florencia Pereira",
+      "figure": {
+        "value": "$1.7bn",
+        "label": "International bonds issued, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "uzbekistan",
+      "name": "Uzbekistan",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/uzbekistan/",
+      "steward": "Dilnoza Karimova",
+      "figure": {
+        "value": "$150M",
+        "label": "World Bank rural infrastructure, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "vanuatu",
+      "name": "Vanuatu",
+      "region": "oceania",
+      "url": "https://perfectnations.com/blueprints/vanuatu/",
+      "steward": "Marie Tari",
+      "figure": {
+        "value": "50.4%",
+        "label": "Tourism, share of exports, 2020",
+        "money": false
+      }
+    },
+    {
+      "slug": "venezuela",
+      "name": "Venezuela",
+      "region": "americas",
+      "url": "https://perfectnations.com/blueprints/venezuela/",
+      "steward": "Mariana Briceño",
+      "figure": {
+        "value": "$19.6bn",
+        "label": "Earthquake damage, World Bank estimate, 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "region": "asia",
+      "url": "https://perfectnations.com/blueprints/vietnam/",
+      "steward": "Linh Tran",
+      "figure": {
+        "value": "Up to $5B",
+        "label": "Portfolio flows from the index upgrade, World Bank estimate",
+        "money": true
+      }
+    },
+    {
+      "slug": "yemen",
+      "name": "Yemen",
+      "region": "middle-east",
+      "url": "https://perfectnations.com/blueprints/yemen/",
+      "steward": "Amal Al-Sharabi",
+      "figure": {
+        "value": "$285M",
+        "label": "World Bank projects, June 2026",
+        "money": true
+      }
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/zambia/",
+      "steward": "Mutale Chanda",
+      "figure": {
+        "value": "$3B",
+        "label": "Eurobonds restructured, 2024",
+        "money": true
+      }
+    },
+    {
+      "slug": "zimbabwe",
+      "name": "Zimbabwe",
+      "region": "africa",
+      "url": "https://perfectnations.com/blueprints/zimbabwe/",
+      "steward": "Tendai Moyo",
+      "figure": {
+        "value": "$782M",
+        "label": "Lithium exports, first half of 2026",
+        "money": true
+      }
+    }
+  ]
+}

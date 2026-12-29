@@ -1,0 +1,495 @@
+{
+ "nation": "Iraq",
+ "page_version": "1.0",
+ "updated": "2026-11-23",
+ "steward": {
+  "name": "Zainab Hassan Kareem",
+  "role": "Nation Steward of Iraq"
+ },
+ "population": 47020774,
+ "hero": {
+  "lead": "A nation of 47 million between the Tigris and the Euphrates, where oil and gas rents equal more than two fifths of the economy and the World Bank committed $900 million for roads and jobs in June 2026.",
+  "stats": [
+   {
+    "value": "$900M",
+    "label": "World Bank financing for roads and jobs, June 2026"
+   },
+   {
+    "value": "52.8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "−16%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From an IMF arrangement to new roads.",
+  "record": [
+   {
+    "value": "$900M",
+    "money": true,
+    "text": "New World Bank financing for road connectivity and jobs, June 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/new-us-900-million-world-bank-financing-to-improve-iraq-s-road-connectivity-and-support-job-creation"
+   },
+   {
+    "value": "52.8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/IRQ"
+   },
+   {
+    "value": "−16%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/IRQ"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Economic stimulus financing package",
+    "detail": "Meeting of 4 October 2026 · $2.7B · IQD 1trn for housing · IQD 500bn for farmers’ dues",
+    "amount": "IQD 3.5trn",
+    "money": true,
+    "note": "Reported by Arab News from the Iraqi News Agency; no government page opened.",
+    "text": "A financing package directed by the Prime Minister to stimulate the economy. It redirects 1 trillion dinars of Central Bank of Iraq initiatives to housing, pays 500 billion dinars owed to farmers and adds at least 1 trillion dinars of liquidity for industrial lending. The housing and farm payments bear on shelter and livelihood.",
+    "by": [
+     "Government of Iraq",
+     "Central Bank of Iraq"
+    ],
+    "url": "https://www.arabnews.pk/business/iraq-approves-27bn-financing-package-to-stimulate-economy-3003229"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Iraq Transport Economic Corridors (ITREC)",
+    "detail": "Board approval 4 June 2026 · 7.9 million people along the roads",
+    "amount": "$900M",
+    "money": true,
+    "note": "Livelihood: road works create jobs and connect people to markets and services.",
+    "text": "World Bank financing to improve Iraq’s road connectivity and support job creation, for about 7.9 million people who live along new or improved roads, including 3.0 million women and 1.5 million youth. It serves livelihood: road construction and rehabilitation generate jobs, and the roads connect people to markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/new-us-900-million-world-bank-financing-to-improve-iraq-s-road-connectivity-and-support-job-creation"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Climate-resilient livelihoods for food-insecure people in southern Iraq (SAP060)",
+    "detail": "GCF grant · Approved 30 October 2025 · Effective 23 September 2026 · To September 2030",
+    "amount": "$20.2M",
+    "money": true,
+    "note": "Implemented by WFP; total value $22.3M; about 801,000 people.",
+    "text": "A Green Climate Fund grant, implemented by the World Food Programme and co-financed by the Government of Iraq, for efficient irrigation, sustainable farming and renewable energy in southern Iraq. It is expected to raise the resilience of about 801,000 people, 207,000 of them directly. It serves food and livelihood for farming families facing drought and heat.",
+    "by": [
+     "Green Climate Fund",
+     "WFP"
+    ],
+    "url": "https://www.greenclimate.fund/project/sap060"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Pollution Management Project",
+    "detail": "Board approval, February 2025 · GEF grant $13.49M · I3RF grant $5M",
+    "amount": "$18.5M",
+    "money": true,
+    "note": "Health: lower health risks for about seven million people.",
+    "text": "Destroys, disposes of or contains about 4,000 tons of persistent organic pollutants and hazardous chemicals, and builds the rules and the system to monitor them. It is expected to reduce health risks for about seven million people and to improve livelihoods in the communities affected.",
+    "by": [
+     "World Bank",
+     "Global Environment Facility"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/20/iraq-pollution-management-project-to-improve-health-and-livelihoods-of-communities"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Climate resilience of vulnerable agriculture livelihoods (SRVALI, FP249)",
+    "detail": "GCF grant · Approved 24 October 2024 · Effective 22 April 2025 · To April 2031",
+    "amount": "$29.3M",
+    "money": true,
+    "note": "Implemented by FAO; total value $39M, with $9.7M of co-financing.",
+    "text": "A Green Climate Fund grant, implemented by the Food and Agriculture Organization, to strengthen the climate resilience of vulnerable farming livelihoods in Iraq. It is expected to raise the resilience of about 2.0 million people. It serves food and livelihood where drought and heat threaten harvests.",
+    "by": [
+     "Green Climate Fund",
+     "FAO"
+    ],
+    "url": "https://www.greenclimate.fund/project/FP249"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sewerage for Khalidiya (Anbar) and Hamza (Diwaniyah)",
+    "detail": "Signed 6 May 2025 · €30M supplementary loan for Khalidiya (€110M in all) · €100M for Hamza",
+    "amount": "€130M",
+    "money": true,
+    "note": "Reported by Iraq Business News from the Ministry of Finance; no AFD page opened.",
+    "text": "Two credit agreements between the Ministry of Finance and the Agence Française de Développement for sewage projects in Khalidiya district, Anbar, and Hamza district, Diwaniyah. They serve shelter and water: safe sanitation for the households of the two districts.",
+    "by": [
+     "AFD"
+    ],
+    "url": "https://www.iraq-businessnews.com/2025/05/07/iraq-signs-e130m-infrastructure-agreements-with-france/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "SDR 3.831bn",
+    "money": true,
+    "title": "A three-year IMF Stand-By Arrangement",
+    "text": "The IMF approved a three-year Stand-By Arrangement for Iraq in July 2016, of SDR 3.831 billion, about US$5.34 billion at the time of approval.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/News/Articles/2016/12/05/PR16540-Iraq-IMF-Executive-Board-Completes-First-Review-of-Stand-By-Arrangement"
+   },
+   {
+    "year": "2017",
+    "figure": "$1B",
+    "money": true,
+    "title": "A U.S.-guaranteed sovereign bond",
+    "text": "A five-year sovereign bond issued on international markets, with a 2.149 percent coupon and a 100 percent U.S. government guarantee of principal and interest.",
+    "source": "U.S. Agency for International Development",
+    "url": "https://2017-2020.usaid.gov/news-information/press-releases/jan-18-2017-government-iraq-issues-1-billion-sovereign-bond-us-guarantee"
+   },
+   {
+    "year": "2018",
+    "figure": "$300M",
+    "money": true,
+    "title": "A social fund for jobs",
+    "text": "Approved by the World Bank Board in February 2018 for the Social Fund for Development, to improve the living conditions of over 1.5 million poor households.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2018/02/06/us300-million-to-improve-livelihoods-and-create-jobs-for-15-million-poor-households-in-iraq"
+   },
+   {
+    "year": "2023",
+    "figure": "¥45,298M",
+    "money": true,
+    "title": "Water and desalination for Samawah",
+    "text": "A Japanese ODA loan of up to 45,298 million yen, signed by JICA in Baghdad on 24 December 2023, for water-supply facilities, including desalination, in Samawah City.",
+    "source": "Japan International Cooperation Agency",
+    "url": "https://www.jica.go.jp/english/information/press/2023/20231225.41.html"
+   },
+   {
+    "year": "2024",
+    "figure": "$29.252M",
+    "money": true,
+    "title": "A climate grant for farmers",
+    "text": "A Green Climate Fund grant approved on 24 October 2024, through FAO, to strengthen the climate resilience of vulnerable agriculture livelihoods in Iraq.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/project/fp249"
+   },
+   {
+    "year": "2026",
+    "figure": "$900M",
+    "money": true,
+    "title": "Roads for jobs and markets",
+    "text": "World Bank financing approved by its Board in June 2026 for the Iraq Transport Economic Corridors project, for about 7.9 million people along new or improved roads.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/new-us-900-million-world-bank-financing-to-improve-iraq-s-road-connectivity-and-support-job-creation"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "43.5%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Among the world’s largest oil reserves: rents worth more than two fifths of the economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-iraq-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-iraq-300x225.jpg",
+    "alt": "Pumpjacks and a long pipeline on the flat desert plain of an oil field in southern Iraq, under a pale late-afternoon sky"
+   },
+   {
+    "name": "The People",
+    "figure": "47.0m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "36% are under fifteen: one of the youngest populations in the region, ready for work beyond oil.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-iraq-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-iraq-300x225.jpg",
+    "alt": "A riverside promenade in Baghdad, Iraq, with old brick buildings, wooden balconies, market stalls and palm trees beside the Tigris in early-morning light"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "21.8%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "The fertile land of Mesopotamia, where farming began.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-iraq-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-iraq-300x225.jpg",
+    "alt": "Green wheat fields and date palm groves beside an irrigation canal and a mud-brick wall on the fertile plain of Mesopotamia, Iraq"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "799 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "The Tigris and the Euphrates: rivers to be shared, stored and used with care.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-iraq-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-iraq-300x225.jpg",
+    "alt": "The Tigris river winding through green fields and palm groves on the plain of northern Iraq, with low hills beyond in golden evening light"
+   },
+   {
+    "name": "The Land",
+    "figure": "434,130 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-iraq-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-iraq-300x225.jpg",
+    "alt": "Green foothills with red wild flowers below rugged mountains in northern Iraq in spring, with a small stone village in the valley"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Iraq.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Al Jabal Agriculture",
+    "text": "Provides smart farming services to farmers across Iraq, using satellite monitoring, GIS and agricultural analytics, and manages and monitors thousands of dunams of farmland.",
+    "source": "Wamda, 2026",
+    "url": "https://www.wamda.com/en/2026/06/mabiati-al-jabal-agriculture-raise-figure-investments-iraqi-investors"
+   },
+   {
+    "standard": "Energy",
+    "name": "Ras Al-Ain Sky",
+    "text": "Sells solar water pumps, solar irrigation systems and inverters to smallholder farmers, with microloans of US$3,000 to US$5,000 repaid quarterly, and serves between 1,001 and 10,000 end users.",
+    "source": "WE4F, 2024",
+    "url": "https://we4f.org/innovators/ras-al-ain-sky"
+   },
+   {
+    "standard": "Energy",
+    "name": "KESK",
+    "text": "Designs, supplies and installs solar energy systems for businesses in Iraq, and had reached an installation capacity of 1,000 kWp a year by 2023.",
+    "source": "Wilson Center, 2023",
+    "url": "https://wilsoncenter.org/blog-post/green-building-addresses-energy-crisis-iraq"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kasho Company",
+    "text": "Supplies smallholder farmers with sunflower seeds, buys their harvest and presses it into cold-pressed sunflower oil.",
+    "source": "WE4F, 2024",
+    "url": "https://we4f.org/innovators/kasho-company"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Vitas Iraq",
+    "text": "A microfinance institution that lends to micro, small and medium-sized enterprises across Iraq, with more than 375,000 clients and 410,000 loans since it began.",
+    "source": "Proparco, 2022",
+    "url": "https://proparco.fr/en/actualites/proparco-and-vitas-group-join-efforts-support-small-entrepreneurs-iraq-new-partnership"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "55.3%",
+  "gap_text": "Of the electricity Iraq needs is not supplied: 24,600 MW against at least 55,000 MW, September 2026.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Iraq",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=IQ"
+  },
+  {
+   "name": "Water",
+   "value": 59.8,
+   "display": "59.8%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=IQ"
+  },
+  {
+   "name": "Shelter",
+   "value": 50.7,
+   "display": "50.7%",
+   "note": "City dwellers outside slums; 49.3% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=IQ"
+  },
+  {
+   "name": "Energy",
+   "value": 44.7,
+   "display": "44.7%",
+   "note": "The grid produced 24,600 MW in September 2026, against the 55,000 to 60,000 MW needed for power around the clock. 99% cook with clean fuels (2024)",
+   "source": "Ministry of Electricity, Sep 2026",
+   "url": "https://www.iraqinews.com/iraq/iraqs-electricity-shortage-surpasses-35000-megawatts/"
+  },
+  {
+   "name": "Education",
+   "value": 44.9,
+   "display": "44.9",
+   "note": "44.9% of young people complete lower secondary school; 2007, dated",
+   "source": "World Bank, 2007",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=IQ"
+  },
+  {
+   "name": "Health",
+   "value": 64.0,
+   "display": "64",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~IRQ"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 72.0,
+   "display": "72%",
+   "note": "Above US$8.30 a day; 28% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IQ"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-05",
+   "label": "5 Nov 2026",
+   "title": "Iraq finalizes $111M Bismayah payment paperwork",
+   "highlight": "$111M",
+   "url": "https://shafaq.com/en/Economy/Iraq-finalizes-111M-Bismayah-payment-paperwork",
+   "source": "Shafaq News"
+  },
+  {
+   "date": "2026-10-05",
+   "label": "5 Oct 2026",
+   "title": "Iraq approves $2.7b financing package to stimulate economy",
+   "highlight": "$2.7b",
+   "url": "https://www.arabnews.com/business/iraq-approves-27b-financing-package-to-stimulate-economy-3004687",
+   "source": "Arab News (Asharq Bloomberg)"
+  },
+  {
+   "date": "2026-09-13",
+   "label": "13 Sep 2026",
+   "title": "Mosul secures $46M for Iraq’s largest university solar project",
+   "highlight": "$46M",
+   "url": "https://shafaq.com/en/society/Mosul-secures-46M-for-Iraq-s-largest-university-solar-project",
+   "source": "Shafaq News"
+  },
+  {
+   "date": "2026-06-05",
+   "title": "New US$900 million World Bank Financing to Improve Iraq’s Road Connectivity and Support Job Creation",
+   "highlight": "US$900 million",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/new-us-900-million-world-bank-financing-to-improve-iraq-s-road-connectivity-and-support-job-creation",
+   "source": "World Bank",
+   "label": "5 Jun 2026"
+  },
+  {
+   "date": "2026-02-26",
+   "label": "26 Feb 2026",
+   "title": "IFC Supports the Expansion of Iraq’s Umm Qasr Port to Enhance Regional Trade",
+   "highlight": "",
+   "url": "https://www.ifc.org/en/pressroom/2026/ifc-supports-the-expansion-of-iraq-s-umm-qasr-port-to-enhance-regional-trade",
+   "source": "IFC"
+  },
+  {
+   "date": "2026-02-18",
+   "label": "18 Feb 2026",
+   "title": "Arab Energy Fund arranges $346m financing for Iraq oil field expansion",
+   "highlight": "$346m",
+   "url": "https://www.arabnews.pk/node/2633499",
+   "source": "Arab News"
+  },
+  {
+   "date": "2025-10-31",
+   "label": "31 Oct 2025",
+   "title": "Iraq, WFP and the Green Climate Fund Launch Project to Support Climate-Resilient Farming in Southern Iraq",
+   "highlight": "",
+   "url": "https://www.wfp.org/news/iraq-wfp-and-green-climate-fund-launch-project-support-climate-resilient-farming-southern-iraq",
+   "source": "WFP"
+  },
+  {
+   "date": "2025-06-25",
+   "label": "25 Jun 2025",
+   "title": "Iraq: New US$930 Million Project to Extend and Modernize Railways, Promote Regional Connectivity and Boost Growth",
+   "highlight": "US$930 Million",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/06/25/iraq-new-us-930-million-project-to-extend-and-modernize-railways-promote-regional-connectivity-and-boost-growth",
+   "source": "World Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T11:39Z",
+ "reviewed": "2026-11-23T07:31Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/iq.svg",
+   "alt": "The flag of Iraq: three horizontal bands, red at the top, white in the middle and black at the bottom, with the phrase Allahu Akbar (“God is great”) on the white band",
+   "flag": true
+  },
+  {
+   "kicker": "National emblem",
+   "title": "The eagle",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/iraq-eagle.svg",
+   "alt": "The eagle of the national emblem, its wings spread and its head in profile, with a shield on its breast and a scroll beneath its talons, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs of the Republic of Iraq, 2026",
+   "url": "https://mofa.gov.iq/about-iraq/"
+  },
+  {
+   "kicker": "1932",
+   "title": "3 October",
+   "mark": "3"
+  }
+ ],
+ "brief": {
+  "about": "The Iraq Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Iraq Blueprint · In brief",
+  "heading": "Capital committed to roads and jobs. Shelter still out of reach.",
+  "text": "Iraq finances its development with a wide set of partners: in July 2016 the IMF approved a three-year Stand-By Arrangement of SDR 3.831 billion, about US$5.34 billion; in 2017 a five-year $1 billion sovereign bond carried a 100 percent U.S. government guarantee; and in June 2026 the World Bank Board approved US$900 million for roads and jobs. Safely managed drinking water reaches 59.8% of people (2024), and 72% live above US$8.30 a day (2023). Shelter is furthest from reach: 49.3% of city dwellers live in slums (2022). The Blueprint: finance built on Iraq’s oil and gas, its rivers and its farmland can put a decent home within reach of every city family.",
+  "link": {
+   "text": "The Data Room for Iraq",
+   "url": "https://perfectnations.com/blueprints/iraq/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "International Monetary Fund, 2016 (the SDR 3.831 billion Stand-By Arrangement, about US$5.34 billion, approved in July 2016)",
+    "url": "https://www.imf.org/en/News/Articles/2016/12/05/PR16540-Iraq-IMF-Executive-Board-Completes-First-Review-of-Stand-By-Arrangement"
+   },
+   {
+    "text": "U.S. Agency for International Development, 2017 (a $1 billion five-year sovereign bond with a 100 percent U.S. government guarantee)",
+    "url": "https://2017-2020.usaid.gov/news-information/press-releases/jan-18-2017-government-iraq-issues-1-billion-sovereign-bond-us-guarantee"
+   },
+   {
+    "text": "World Bank, 2026 (US$900 million for the Iraq Transport Economic Corridors project)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/new-us-900-million-world-bank-financing-to-improve-iraq-s-road-connectivity-and-support-job-creation"
+   },
+   {
+    "text": "UN-Habitat, 2022 (population living in slums, share of the urban population)",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=IQ"
+   }
+  ],
+  "checked": "2026-12-11"
+ }
+}

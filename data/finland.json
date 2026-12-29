@@ -1,0 +1,641 @@
+{
+ "nation": "Finland",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Aino Virtanen",
+  "role": "Nation Steward of Finland"
+ },
+ "population": 5646436,
+ "hero": {
+  "lead": "A nation of 5.6 million with forest across three quarters of its land, whose State Treasury puts gross borrowing for 2026 at about €44.7 billion.",
+  "stats": [
+   {
+    "value": "€44.7bn",
+    "label": "Gross borrowing requirement for 2026"
+   },
+   {
+    "value": "88.4%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.7%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Schools, hospitals, then schools again.",
+  "record": [
+   {
+    "value": "€44.7bn",
+    "money": true,
+    "text": "Gross central government borrowing requirement for 2026, about €44.7 billion, with net borrowing of €13.6 billion, as the State Treasury stated in November 2026",
+    "source": "State Treasury of Finland, 2026",
+    "url": "https://treasuryfinland.fi/"
+   },
+   {
+    "value": "€203.5bn",
+    "money": true,
+    "text": "Central government debt at the end of October 2026, €35,846 a person; it was €187.7 billion, 66.7% of GDP, at the end of 2025",
+    "source": "State Treasury of Finland, 2026",
+    "url": "https://treasuryfinland.fi/"
+   },
+   {
+    "value": "€1.95bn",
+    "money": true,
+    "text": "EU recovery and resilience grants under the plan approved by the Council on 29 October 2021; the Commission authorised the fourth payment on 12 May 2026",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/finlands-recovery-and-resilience-plan_en"
+   },
+   {
+    "value": "88.4%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/FIN"
+   },
+   {
+    "value": "1.7%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/FIN"
+   }
+  ],
+  "register": [
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · Recovery and Resilience Facility · grants · Council approval 29 October 2021 · amended 14 March 2023 and 8 December 2023 · fourth payment authorised 12 May 2026",
+    "amount": "€1.95bn",
+    "money": true,
+    "note": "Pre-financing of €271 million was paid; the Commission has made a preliminary assessment of the fifth payment request",
+    "text": "EU grants under NextGenerationEU for reforms and investments agreed with Finland, paid in instalments against milestones and targets; 52.3% of the plan supports climate objectives. Its measures include €371.8 million to clear the backlog in social and health services, which serves the health standard, and €90 million to reform the public employment services, which serves the livelihood standard.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/finlands-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Joensuu social infrastructure (Public Sector Loan Facility)",
+    "detail": "European Investment Bank · project 20250237 · signed 17 December 2025 · announced 26 June 2026 · with an €18M EU grant under the Public Sector Loan Facility",
+    "amount": "€120M",
+    "money": true,
+    "note": "A €160 million programme, including €22 million from the City of Joensuu",
+    "text": "An EIB loan to the City of Joensuu, with an €18 million EU grant from the Public Sector Loan Facility, one of the three pillars of the Just Transition Mechanism, to build and renovate schools, childcare centres and student housing and to improve cultural facilities. It serves the education and shelter standards in eastern Finland.",
+    "by": [
+     "European Investment Bank",
+     "European Union",
+     "City of Joensuu"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-229-the-city-of-joensuu-in-finland-receives-eur18-million-eu-grant-and-eur120-million-eib-loan-for-advancing-a-just-transition-and-sustainable-urban-development"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Schools and kindergartens, City of Turku",
+    "detail": "Nordic Investment Bank · announced 9 March 2026 · 25-year uncommitted credit facility · 11 comprehensive schools, five school-and-kindergarten facilities, three kindergartens and one vocational school",
+    "amount": "€250M",
+    "money": true,
+    "note": "Co-finances the construction and renovation of twenty education buildings",
+    "text": "A 25-year NIB credit facility to the City of Turku to co-finance the construction and renovation of schools and kindergartens. It serves the education standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "City of Turku"
+    ],
+    "url": "https://www.nib.int/news/nib-supports-the-development-and-renovation-of-schools-and-kindergartens-in-turku-finland"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Laakso Hospital, second phase",
+    "detail": "Council of Europe Development Bank · approved 20 November 2025 · additional request · borrower Laakso Joint Hospital · Helsinki",
+    "amount": "€150M",
+    "money": true,
+    "note": "For patients in the Helsinki metropolitan area and beyond",
+    "text": "A CEB loan that partly finances the second phase of the reconstruction of the Laakso Hospital area in Helsinki, including the main hospital, tunnels and a forensic psychiatric facility. It serves the health standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Laakso Joint Hospital"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/laakso-hospital-add-1/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Hospital modernisation, Helsinki University Hospital (HUS)",
+    "detail": "European Investment Bank · signed 13 June 2025 · part of a €300M package · Meilahti (Helsinki), Jorvi (Espoo) and Peijas (Vantaa)",
+    "amount": "€135M",
+    "money": true,
+    "note": "Most of the hospital works in Uusimaa are due to be finished at the end of 2026",
+    "text": "The first EIB agreement in a €300 million package with Helsinki University Hospital, to modernise hospital buildings for better access to specialist care, better medical training and lower energy use. It serves the health standard.",
+    "by": [
+     "European Investment Bank",
+     "Helsinki University Hospital (HUS)"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-239-finland-to-receive-eur235-million-in-eib-financing-for-hospital-and-school-upgrades?lang=sv"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Schools and learning facilities, City of Vantaa",
+    "detail": "European Investment Bank · signed 13 June 2025 · part of a €350M package · more than 30 facilities and 160,000 m²",
+    "amount": "€100M",
+    "money": true,
+    "note": "Over 11,000 pupils are expected to benefit; works planned over five years",
+    "text": "An EIB loan for new and renovated schools, preschools and sports halls in Vantaa, part of a €350 million package. It serves the education standard.",
+    "by": [
+     "European Investment Bank",
+     "City of Vantaa"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-239-finland-to-receive-eur235-million-in-eib-financing-for-hospital-and-school-upgrades?lang=sv"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Laakso Joint Hospital, finance contract",
+    "detail": "European Investment Bank · finance contract announced 18 November 2024 · first instalment of up to €480M approved · total cost €1,011M",
+    "amount": "€100M",
+    "money": true,
+    "note": "The CEB (€150 million) and Municipality Finance (€50 million) also lend to the project",
+    "text": "The first instalment of EIB financing for the Laakso Joint Hospital, which will provide psychiatric and somatic care in the Laakso Hospital area in Helsinki and in Ohkola, Mäntsälä. It serves the health standard.",
+    "by": [
+     "European Investment Bank",
+     "Laakso Joint Hospital"
+    ],
+    "url": "https://laaksonyhteissairaala.fi/en/yleinen-en/finance-contract-for-100-me-with-european-investment-bank-for-laakso-joint-hospital-construction-project/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Assi central hospital, Hämeenlinna",
+    "detail": "Nordic Investment Bank · announced 24 April 2024 · 25-year uncommitted credit facility · Wellbeing Services County of Kanta-Häme · total cost about €460M",
+    "amount": "€100M",
+    "money": true,
+    "note": "The 97,000 m² hospital is scheduled to become operational in November 2026",
+    "text": "A 25-year NIB credit facility of up to €100 million to the Wellbeing Services County of Kanta-Häme for the new Assi hospital on the Ahvenisto hospital campus, for a county of about 170,000 people. It serves the health standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Wellbeing Services County of Kanta-Häme"
+    ],
+    "url": "https://www.nib.int/news/nib-finances-new-central-hospital-in-hameenlinna/"
+   },
+   {
+    "cat": "regional",
+    "status": "Agreed",
+    "tone": "active",
+    "name": "Steady Energy, heat-only small modular reactor",
+    "detail": "European Investment Bank · announced 15 September 2026 · up to €40M · backed by InvestEU · research, testing and licensing in Finland, 2026–2028",
+    "amount": "€40M",
+    "money": true,
+    "note": "A reactor designed to produce heat rather than electricity, for district heating networks",
+    "text": "An EIB loan of up to €40 million to Steady Energy, backed by InvestEU, for the research, testing and licensing of its small modular reactor technology in Finland. It serves the energy standard with low-carbon heat for Finnish homes.",
+    "by": [
+     "European Investment Bank",
+     "European Commission",
+     "Steady Energy"
+    ],
+    "url": "https://single-market-economy.ec.europa.eu/news/commission-backs-eur40-million-eib-investment-finnish-small-modular-reactor-technology-2026-09-15_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Atria convenience food factory, Nurmo",
+    "detail": "Nordic Investment Bank · announced 2 September 2026 · 10 years · modernisation and energy efficiency · operational in 2028",
+    "amount": "€41M",
+    "money": true,
+    "note": "The upgrade electrifies key production processes and is expected to reduce the company’s Scope 1 and 2 emissions",
+    "text": "A ten-year NIB loan to Atria Plc for a full refurbishment and modernisation of its convenience food factory in Nurmo, with energy efficiency improvements. It serves the food standard through food made in Finland, and the energy standard through lower energy use.",
+    "by": [
+     "Nordic Investment Bank",
+     "Atria Plc"
+    ],
+    "url": "https://www.nib.int/news/nib-finances-modernisation-of-atrias-convenience-food-factory-in-finland"
+   },
+   {
+    "cat": "impact",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Y-Säätiö sustainability notes (4.875%, 2030)",
+    "detail": "Y-Säätiö · issued 18 September 2025 · due 18 September 2030 · coupon 4.875% · issue price 99.593% · ISIN FI4000592209",
+    "amount": "€100M",
+    "money": true,
+    "note": "Also refinances the €100 million notes of 2021 due 2026, of which €61.25 million were tendered and bought back",
+    "text": "Five-year unsecured sustainability notes of a foundation that provides affordable rental homes and works to reduce homelessness, one of the key national developers of the Housing First principle in Finland. Its proceeds finance or refinance eligible assets under its Sustainability Bond Framework; it serves the shelter standard.",
+    "by": [
+     "Y-Säätiö"
+    ],
+    "url": "https://ysaatio.fi/en/news/y-saatio-issued-a-100-million-euro-sustainability-bond/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "€50M",
+    "money": true,
+    "title": "Schools and day care in Turku",
+    "text": "A 25-year NIB loan signed with the City of Turku for the construction and renovation of schools and day care facilities in the city up to 2019.",
+    "source": "Nordic Investment Bank, 2016",
+    "url": "https://www.nib.int/news/nib-finances-new-schools-in-turku-western-finland"
+   },
+   {
+    "year": "2018",
+    "figure": "€78M",
+    "money": true,
+    "title": "A new central hospital for Kainuu",
+    "text": "An EIB loan signed with the Kainuu Social and Health Care Joint Authority to build a new central hospital in Kajaani and replace outdated facilities.",
+    "source": "European Investment Bank, 2018",
+    "url": "https://www.eib.org/en/press/all/2018-109-eib-continues-healthcare-financing-in-finland-loan-for-new-kainuu-hospital"
+   },
+   {
+    "year": "2020",
+    "figure": "€60M",
+    "money": true,
+    "title": "The first Finnish PPP for schools",
+    "text": "An EIB loan, with up to €75 million from NIB, for the first Finnish public-private partnership financing for schools: eight schools and day-care centres in Espoo.",
+    "source": "Nordic Investment Bank, 2020",
+    "url": "https://www.nib.int/files/5746867cb37dfb3147fb8c21cc1cd5c27f89ecd3/10347-joint-pr-european-and-nordic-support-for-first-finnish-ppp-financing-for-public-schools.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "€1.95bn",
+    "money": true,
+    "title": "A recovery and resilience plan",
+    "text": "EU recovery and resilience grants under the plan approved by the Council on 29 October 2021 and since amended: 52.3% for climate and 28.9% for digital objectives.",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/finlands-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2024",
+    "figure": "€100M",
+    "money": true,
+    "title": "Assi, a new central hospital",
+    "text": "A 25-year uncommitted NIB credit facility of up to €100 million, signed with the Wellbeing Services County of Kanta-Häme for the new Assi central hospital in Hämeenlinna.",
+    "source": "Nordic Investment Bank, 2024",
+    "url": "https://nib.int/releases/nib-finances-new-central-hospital-in-hameenlinna"
+   },
+   {
+    "year": "2026",
+    "figure": "€250M",
+    "money": true,
+    "title": "Turku’s schools, ten years on",
+    "text": "A 25-year uncommitted NIB credit facility signed with the City of Turku to develop and renovate schools and kindergartens, including 11 comprehensive schools.",
+    "source": "Nordic Investment Bank, 2026",
+    "url": "https://www.nib.int/news/nib-supports-the-development-and-renovation-of-schools-and-kindergartens-in-turku-finland"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "74.2%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-finland-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-finland-1-300x225.jpg",
+    "alt": "Pine, spruce and birch forest on the shore of a misty lake in the Finnish Lakeland, Finland"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "19,258 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-finland-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-finland-1-300x225.jpg",
+    "alt": "Clear blue lakes joined by a fast river among granite, pine and birch in the Finnish Lakeland, Finland"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "52.9%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-finland-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-finland-1-300x225.jpg",
+    "alt": "A coastal wind farm by the Gulf of Bothnia, a solar park and power lines across pine forest in Finland"
+   },
+   {
+    "name": "The People",
+    "figure": "5.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-finland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-finland-300x225.jpg",
+    "alt": "The tree-lined Esplanadi park walk in central Helsinki at golden hour, with pale stone buildings and people seen only far away, Finland"
+   },
+   {
+    "name": "The Land",
+    "figure": "303,960 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-finland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-finland-300x225.jpg",
+    "alt": "Harvested fields, red wooden farmhouses, pine forest and a calm lake in the Finnish countryside, Finland"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-09",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "AI that prepares benefit attachments",
+    "who": "Kela",
+    "status": "In use",
+    "text": "AI pre-processes attachments that customers and partners send in OmaKela, speeding up benefit processing and putting documents in the right format for specialists.",
+    "source": "Kela, 11 February 2026",
+    "url": "https://www.kela.fi/news/kela-publishes-new-ai-register-with-information-on-all-ai-applications-used-at-kela"
+   },
+   {
+    "standard": "Health",
+    "name": "AI in hospital imaging",
+    "who": "HUS Helsinki University Hospital",
+    "status": "In use",
+    "text": "AI applications introduced in imaging support radiologists in reading images or speed up image formation in magnetic resonance imaging.",
+    "source": "HUS, 4 April 2025",
+    "url": "https://www.hus.fi/en/about-us/annual-reports/hus-year-2024/patient-care/hus-year-2024-laboratories-and-imaging"
+   },
+   {
+    "standard": "Enablers",
+    "name": "The MyTax and vero.fi chatbot",
+    "who": "Finnish Tax Administration (Vero)",
+    "status": "In use",
+    "text": "A chatbot using Tax Administration AI answers easy and frequently asked questions in real time in MyTax and on vero.fi, at any time of day.",
+    "source": "Finnish Tax Administration, 16 November 2026",
+    "url": "https://www.vero.fi/en/About-us/finnish-tax-administration/operations/development/artificial-intelligence-at-the-finnish-tax-administration/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Finland.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Fiksuruoka",
+    "text": "A Finnish online shop for rescued food that sells quality surplus and discontinued products at low prices, and since autumn 2025 has opened shops in Espoo, Vantaa and Turku; it says it has saved more than 23 million kilograms of food from waste.",
+    "source": "Fiksuruoka, 2026",
+    "url": "https://www.sttinfo.fi/uutishuone/69817922/fiksuruokafi/r"
+   },
+   {
+    "standard": "Food",
+    "name": "ResQ Club",
+    "text": "A Finnish app through which restaurants, cafés and shops sell surplus meals and groceries at a discount instead of throwing them away; with its users it has rescued more than 20 million items from waste.",
+    "source": "ResQ Club, 2025",
+    "url": "https://www.resq-club.com/?p=3968"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Y-Säätiö (Y-Foundation)",
+    "text": "A foundation that rents affordable homes and works to reduce homelessness, one of the key national developers of the Housing First principle in Finland; at the end of June 2026 its group owned 18,518 apartments in 55 municipalities, with rental income of €83.1 million in the first half of 2026.",
+    "source": "Y-Säätiö, 2026",
+    "url": "https://ysaatio.fi/wp-content/uploads/2026/09/Y-Saatio_puolivuosikertomus_H1_2026_ENG_FINAL.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kontti recycling department stores",
+    "text": "The second-hand department stores of the Finnish Red Cross, which sell donated goods to fund humanitarian work and offer supported employment through wage subsidies and work trials; in 2024 they operated in twelve cities, from Helsinki to Rovaniemi, and online.",
+    "source": "Finnish Red Cross, 2025",
+    "url": "https://vapaaehtoistieto.punainenristi.fi/globalassets/vapaaehtoistieto/jarjestotoiminta/osastojen-tukimateriaalit/tt-ot-osastojen-tuki/tt-ot-punaisen-ristin-johtamisvalmennus/spr-tukityollistaminen-2024.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kierrätyskeskus (Helsinki Metropolitan Area Reuse Centre)",
+    "text": "A non-profit founded in 1990 that runs second-hand shops and a nationwide online shop and employs long-term unemployed people as part of its business model; it circulates over 4 million products a year from 14 sites in Finland.",
+    "source": "RREUSE, 2025",
+    "url": "https://www.rreuse.org/organisations/kierratyskeskus-oy"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "13.4%",
+  "gap_text": "Of Finns are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 86.6,
+   "display": "86.6%",
+   "note": "Not food insecure; 13.4% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=FI"
+  },
+  {
+   "name": "Water",
+   "value": 99.7,
+   "display": "99.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=FI"
+  },
+  {
+   "name": "Shelter",
+   "value": 90.1,
+   "display": "90.1%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=FI"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=FI"
+  },
+  {
+   "name": "Education",
+   "value": 95.2,
+   "display": "95.2",
+   "note": "95.2% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=FI"
+  },
+  {
+   "name": "Health",
+   "value": 86.0,
+   "display": "86",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~FIN"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 87.8,
+   "display": "87.8%",
+   "note": "Above the national poverty line; 12.2% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=FI"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-05",
+   "label": "5 Oct 2026",
+   "title": "Finland's Espoo builds €30m hub for learning, community with EU-backed funds",
+   "highlight": "€30m",
+   "url": "https://www.brusselstimes.com/2347394/finlands-espoo-builds-e30m-hub-for-learning-community-with-eu-backed-funds",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-09-15",
+   "label": "15 Sep 2026",
+   "title": "Finland: EIB backs nuclear-technology company Steady Energy with €40 million financing",
+   "highlight": "€40 million",
+   "url": "https://www.eib.org/en/press/all/2026-294-eib-backs-finnish-nuclear-technology-company-steady-energy-with-eur40-million-financing",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-09-02",
+   "label": "2 Sep 2026",
+   "title": "NIB finances modernisation of Atria's convenience food factory in Finland",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-modernisation-of-atrias-convenience-food-factory-in-finland",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-08-19",
+   "label": "19 Aug 2026",
+   "title": "Finland issued new 7-year benchmark bond",
+   "highlight": "",
+   "url": "https://www.treasuryfinland.fi/news/finland-issued-new-7-year-benchmark-bond-2/",
+   "source": "Treasury Finland"
+  },
+  {
+   "date": "2026-06-26",
+   "label": "26 Jun 2026",
+   "title": "Finland: The City of Joensuu receives €18 million EU grant and €120 million EIB loan for advancing a just transition and sustainable urban development",
+   "highlight": "€120 million",
+   "url": "https://www.eib.org/en/press/all/2026-229-the-city-of-joensuu-in-finland-receives-eur18-million-eu-grant-and-eur120-million-eib-loan-for-advancing-a-just-transition-and-sustainable-urban-development",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-05-27",
+   "label": "27 May 2026",
+   "title": "Finland issued new 10-year USD-denominated bond",
+   "highlight": "",
+   "url": "https://www.treasuryfinland.fi/news/finland-issued-new-10-year-usd-denominated-bond/",
+   "source": "Treasury Finland"
+  },
+  {
+   "date": "2026-04-09",
+   "label": "9 Apr 2026",
+   "title": "Finland issued new 10-year benchmark bond",
+   "highlight": "",
+   "url": "https://www.treasuryfinland.fi/news/finland-issued-new-10-year-benchmark-bond-5/",
+   "source": "Treasury Finland"
+  },
+  {
+   "date": "2026-03-19",
+   "label": "19 Mar 2026",
+   "title": "NIB finances production and logistics facilities for Snellman Group in Finland",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-production-and-logistics-facilities-for-snellman-group-in-finland",
+   "source": "Nordic Investment Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-29T04:32Z",
+ "reviewed": "2026-11-18T07:17Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/fi.svg",
+   "alt": "The flag of Finland: a blue cross on a white field, its upright set towards the hoist",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The lily of the valley",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/finland-lily.svg",
+   "alt": "A lily of the valley, its bell-shaped flowers hanging from an arching stem beside its broad leaves, engraved in gold on deep teal",
+   "source": "This is Finland, Ministry for Foreign Affairs of Finland, 2014",
+   "url": "https://finland.fi/life-society/iconic-finnish-nature-symbols-stand-out/"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The whooper swan",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/finland-swan.svg",
+   "alt": "A whooper swan low on the water, its long, slender neck held upright and its wings folded, engraved in gold on deep teal",
+   "source": "This is Finland, Ministry for Foreign Affairs of Finland, 2014",
+   "url": "https://finland.fi/life-society/iconic-finnish-nature-symbols-stand-out/"
+  },
+  {
+   "kicker": "National animal",
+   "title": "The brown bear",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/finland-bear.svg",
+   "alt": "A brown bear walking in profile, the heavy hump of its shoulders raised, engraved in gold on deep teal",
+   "source": "This is Finland, Ministry for Foreign Affairs of Finland, 2014",
+   "url": "https://finland.fi/life-society/iconic-finnish-nature-symbols-stand-out/"
+  },
+  {
+   "kicker": "1917",
+   "title": "6 December",
+   "mark": "6"
+  }
+ ],
+ "brief": {
+  "about": "The Finland Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Finland Blueprint · In brief",
+  "heading": "Schools and hospitals financed. Food still out of reach.",
+  "text": "Finland finances schools and hospitals with long-term loans: €50 million from NIB for Turku’s schools in 2016, the first Finnish PPP financing for schools in 2020 and a €250 million uncommitted NIB facility for Turku in 2026; its EU recovery plan, approved in 2021, carries €1.95 billion in grants. Everyone has electricity and clean cooking, 99.7% safely managed drinking water and 90.1% safely managed sanitation (all 2024); 95.2% of children read by the end of primary school (2021) and 87.8% live above the national poverty line (2022). Food is furthest from reach: 13.4% are moderately or severely food insecure (2023). The Blueprint: finance built on Finland’s forests, lakes, people and institutions can put a full table within every household’s reach.",
+  "link": {
+   "text": "The Data Room for Finland",
+   "url": "https://perfectnations.com/blueprints/finland/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Nordic Investment Bank and European Investment Bank, 2020 (the first Finnish PPP financing for public schools, Espoo)",
+    "url": "https://www.nib.int/files/5746867cb37dfb3147fb8c21cc1cd5c27f89ecd3/10347-joint-pr-european-and-nordic-support-for-first-finnish-ppp-financing-for-public-schools.pdf"
+   },
+   {
+    "text": "European Commission, 2026 (the recovery and resilience plan: €1.95 billion in grants; approved by the Council on 29 October 2021)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/finlands-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "Nordic Investment Bank, 2026 (a €250 million uncommitted credit facility for schools and kindergartens in Turku; the €50 million loan to Turku in 2016)",
+    "url": "https://www.nib.int/news/nib-supports-the-development-and-renovation-of-schools-and-kindergartens-in-turku-finland"
+   },
+   {
+    "text": "FAO, 2023 (moderate or severe food insecurity: 13.4%)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=FI"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "nation": "Slovenia",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Nina Kovač",
+  "role": "Nation Steward of Slovenia"
+ },
+ "population": 2130986,
+ "hero": {
+  "lead": "A nation of 2.1 million with forest across six tenths of its land, a €2.08 billion EU recovery and resilience plan, and growth of 3.2% projected by the IMF this year.",
+  "stats": [
+   {
+    "value": "€2.08bn",
+    "label": "EU recovery and resilience plan"
+   },
+   {
+    "value": "3.2%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "65.1%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Three bond firsts, and EU funds in full.",
+  "landmarks": [
+   {
+    "year": "2021",
+    "figure": "€1bn",
+    "money": true,
+    "title": "A debut sustainability bond",
+    "text": "Priced on 23 June 2021: a ten-year bond to fund government investments for environmental and social goals, the first sustainability bond by a sovereign in the CEE.",
+    "source": "Ministry of Finance of Slovenia",
+    "url": "https://www.gov.si/en/news/2021-06-23-the-republic-of-slovenia-debut-eur-1bn-0-125-10-year-sustainability-bond-offering-due-1-july-2031"
+   },
+   {
+    "year": "2024",
+    "figure": "JPY50.0bn",
+    "money": true,
+    "title": "The first sovereign social Samurai bond",
+    "text": "Priced on 29 August 2024 in three- and five-year notes: the first Social Samurai Bond issued by a sovereign, its proceeds for eligible social projects.",
+    "source": "Ministry of Finance of Slovenia",
+    "url": "https://www.gov.si/en/news/2024-08-29-the-republic-of-slovenia-jpy50-0bn-inaugural-dual-tranche-social-samurai-bond-transaction/"
+   },
+   {
+    "year": "2024",
+    "figure": "€428.4M",
+    "money": true,
+    "title": "EU solidarity after the floods",
+    "text": "Received in full by December 2024: EU Solidarity Fund grants for recovery and reconstruction after the devastating floods that hit Slovenia in August 2023.",
+    "source": "Government of Slovenia",
+    "url": "https://www.gov.si/en/news/2024-12-10-slovenia-receives-the-entire-eu-solidarity-fund-aid/"
+   },
+   {
+    "year": "2025",
+    "figure": "€1bn",
+    "money": true,
+    "title": "Europe’s first sovereign sustainability-linked bond",
+    "text": "Priced on 24 June 2025, due 2035: its rate increases by 50 bps from nine years after settlement if total greenhouse gas emissions do not fall 35% from 2005 by 2030.",
+    "source": "Ministry of Finance of Slovenia",
+    "url": "https://www.gov.si/en/news/2025-06-24-the-republic-of-slovenia-eur-1-0bn-3-125-percent-10-year-sustainability-linked-notes"
+   },
+   {
+    "year": "2026",
+    "figure": "€2.08bn",
+    "money": true,
+    "title": "The recovery plan, received in full",
+    "text": "By 22 December 2026 the EC had disbursed every payment in full: €1.61 billion in grants and €469 million in loans; Slovenia achieved all 182 milestones and targets.",
+    "source": "Government of Slovenia",
+    "url": "https://www.gov.si/en/news/2026-12-22-slovenia-receives-final-payment-of-eu-recovery-and-resilience-funds"
+   }
+  ],
+  "record": [
+   {
+    "value": "€2.08bn",
+    "money": true,
+    "text": "Recovery and resilience plan after its fifth amendment, approved by the Council of the EU in April 2026: €1.61 billion in grants and €469 million in loans",
+    "source": "Government of Slovenia, 2026",
+    "url": "https://www.gov.si/en/news/2026-04-28-council-of-the-eu-approves-fifth-amendment-to-slovenias-recovery-and-resilience-plan/"
+   },
+   {
+    "value": "€428.4M",
+    "money": true,
+    "text": "EU Solidarity Fund aid for the floods of August 2023, received in full by December 2024",
+    "source": "Government of Slovenia, 2024",
+    "url": "https://www.gov.si/novice/2024-12-10-slovenija-prejela-vsa-sredstva-solidarnostnega-sklada/"
+   },
+   {
+    "value": "€300M",
+    "money": true,
+    "text": "Public rental housing programme of SID Bank, financed by €150 million each from the EIB (signed July 2026) and the CEB (approved March 2026)",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/projects/all/20250692"
+   },
+   {
+    "value": "3.2%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SVN"
+   },
+   {
+    "value": "65.1%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SVN"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Adopted",
+    "tone": "pipeline",
+    "name": "Public rental housing construction, 2027 and 2028",
+    "detail": "Government of Slovenia · spending plan adopted 12 March 2026 · €150M to the Housing Fund of the Republic of Slovenia and €50M to SID Bank · 2,524 public rental and supported rental dwellings in progress at the Housing Fund",
+    "amount": "€200M",
+    "money": true,
+    "note": "SID Bank lends to municipalities, public housing funds and non-profit housing organisations at a 1% fixed rate over 30 years, under a mechanism signed with the ministry on 10 March 2026",
+    "text": "Funds the government has made available for housing construction in 2027 and 2028. The Housing Fund of the Republic of Slovenia acquires public rental dwellings through its own construction, purchase or work with local partners, and SID Bank finances public rental housing built by others. It serves the shelter standard.",
+    "by": [
+     "Government of Slovenia",
+     "Housing Fund of the Republic of Slovenia",
+     "SID Bank"
+    ],
+    "url": "https://www.gov.si/novice/2026-03-12-vlada-sprejela-nacrt-porabe-sredstev-za-stanovanjsko-gradnjo-za-leti-2027-in-2028/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Three-year social Samurai bond",
+    "detail": "Ministry of Finance · priced 7 November 2025 · coupon 1.24% · TONA mid-swaps + 20 bp · demand of nearly JPY 50bn · swapped into euros (EUR 175M) · 57:43 split between Japanese and international investors",
+    "amount": "JPY 31bn",
+    "money": true,
+    "note": "Issued under the Sustainability Bond Framework, with a second-party opinion from Morningstar Sustainalytics of January 2023",
+    "text": "A social bond of the Republic of Slovenia sold in the Japanese market, whose proceeds are used exclusively to finance or refinance eligible social projects under the Sustainability Bond Framework. The Ministry’s releases do not name the social categories, so no one of the BASE standards is named.",
+    "by": [
+     "Republic of Slovenia",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.gov.si/en/news/2025-11-07-the-republic-of-slovenia-jpy31-0bn-3yr-social-samurai-bond-transaction/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ten-year sustainability-linked bond",
+    "detail": "Ministry of Finance · priced 24 June 2025 · matures 2 July 2035 · coupon 3.125% · yield 3.155% · mid-swaps + 61 bp · books above €6.5bn",
+    "amount": "€1bn",
+    "money": true,
+    "note": "The first sovereign sustainability-linked bond in Europe; the coupon rises by 50 bp from the ninth year if emissions do not fall 35% from 2005 by 2030, and falls by 50 bp if they fall 45%",
+    "text": "A bond whose proceeds may be used without restriction, while the Republic commits to cut total greenhouse gas emissions by 2030 under the Sustainability-linked Bond Framework published in March 2025. It funds the budget as a whole; no one of the BASE standards is named.",
+    "by": [
+     "Republic of Slovenia",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.gov.si/en/news/2025-06-24-the-republic-of-slovenia-eur-1-0bn-3-125-percent-10-year-sustainability-linked-notes/"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Union · €1.61bn in grants and €469M in loans after the fifth amendment (April 2026) · sixth amendment approved 10 July 2026 · €1.81bn received by 31 July 2026 · final payment request of €271.77M submitted 29 September 2026",
+    "amount": "€2.08bn",
+    "money": true,
+    "note": "86.9% of the available funds received by 31 July 2026; €1.7 billion paid to final recipients",
+    "text": "EU grants and loans for 36 reforms and 49 investments across five pillars, tied to 182 milestones and targets. Its measures include flood risk reduction, educational infrastructure, the electricity distribution network and emergency medical vehicles, serving the shelter, education, energy and health standards.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://www.gov.si/en/news/2026-04-28-council-of-the-eu-approves-fifth-amendment-to-slovenias-recovery-and-resilience-plan/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Social and affordable housing, SID Bank",
+    "detail": "European Investment Bank · intermediated framework loan · project 20250692 · signed 22 July 2026 · total cost €300M · backed by a statutory State guarantee of SID Bank’s obligations",
+    "amount": "€150M",
+    "money": true,
+    "note": "Matched by a €150 million CEB loan; lent on at a 1% fixed rate over 30 years",
+    "text": "An EIB loan to SID Bank, the Slovenian export and development bank, to finance rental social housing across Slovenia, with new dwellings and the deep refurbishment of ageing stock under regulated rents. It serves the shelter standard by improving the availability of adequate public rental housing.",
+    "by": [
+     "European Investment Bank",
+     "SID Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250692"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Social and Affordable Housing Facility, SID Bank",
+    "detail": "Council of Europe Development Bank · programme loan approved 16 March 2026 · on-lending to public and non-profit housing entities and municipalities",
+    "amount": "€150M",
+    "money": true,
+    "note": "About 1,200 housing units and 3,000 citizens expected to benefit",
+    "text": "A CEB loan to SID Bank for public and non-profit housing providers and municipalities to build, renovate and convert housing, expand the public rental stock and improve its energy performance. It serves the shelter standard for low-income households, young families, older people, persons with disabilities and households at risk of housing exclusion.",
+    "by": [
+     "Council of Europe Development Bank",
+     "SID Bank"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/social-and-affordable-housing-facility/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Energy poverty reduction programme 2024–2027, Eco Fund",
+    "detail": "European Regional Development Fund · EU cohesion policy 2021–2027, priority “Green transformation for climate neutrality” · announced 29 May 2025 · total value €32.94M · implemented by Eko sklad, the Eco Fund",
+    "amount": "€23.5M",
+    "money": true,
+    "note": "About 1,100 energy-poor households",
+    "text": "EU cohesion funding for energy-efficiency and renewable-energy investments in energy-poor households, with advice, behaviour-change measures and coordinators who identify and guide eligible households. It serves the energy standard for households in energy poverty.",
+    "by": [
+     "European Union",
+     "Eco Fund"
+    ],
+    "url": "https://www.gov.si/novice/2025-05-29-235-milijona-evrov-evropskih-sredstev-za-zmanjsevanje-energetske-revscine/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Municipal infrastructure in Slovenia, SID Bank",
+    "detail": "Council of Europe Development Bank · programme loan approved 5 April 2025 · co-financing of municipal investments across Slovenia · the fourth CEB loan to SID Bank for housing activities",
+    "amount": "€50M",
+    "money": true,
+    "note": "Also responds to disaster-recovery needs after the severe floods of 2023",
+    "text": "A CEB loan to SID Bank to co-finance municipal infrastructure across Slovenia, including social and affordable housing for low-to-middle-income households and other vulnerable groups. It serves the shelter standard and supports recovery after the floods of 2023.",
+    "by": [
+     "Council of Europe Development Bank",
+     "SID Bank"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/municipal-infrastructure-in-slovenia/"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursed",
+    "tone": "completed",
+    "name": "EU Solidarity Fund, floods of August 2023",
+    "detail": "European Union · advance of €100M paid 11 December 2023 · balance of €328.4M received 9 December 2024 · implementation period ended 9 June 2026",
+    "amount": "€428.4M",
+    "money": true,
+    "note": "The implementation report is due within six months of the end of the implementation period",
+    "text": "EU grant aid for emergency and recovery operations after the floods of August 2023, which caused nearly three billion euros in direct damage. Eligible operations include restoring energy, water supply and wastewater, healthcare and education facilities, and temporary housing, serving the energy, water, shelter, health and education standards.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://evropskasredstva.si/en/european-union-solidarity-fund/"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "61.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-slovenia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-slovenia-300x225.jpg",
+    "alt": "Beech and fir forest in early autumn colour on rolling uplands, mist rising from the valleys and the limestone peaks of the Julian Alps beyond, Slovenia"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "8,840 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-slovenia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-slovenia-300x225.jpg",
+    "alt": "An emerald-green river running through a gorge of white limestone, pine trees on the banks and rocky mountain peaks beyond, Slovenia"
+   },
+   {
+    "name": "The People",
+    "figure": "2.1m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.5% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-slovenia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-slovenia-300x225.jpg",
+    "alt": "A river embankment in central Ljubljana in the evening, pastel facades and cafe awnings, weeping willows over the water and a stone bridge beyond, Slovenia"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "36.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-slovenia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-slovenia-300x225.jpg",
+    "alt": "A hydroelectric weir and power plant across a green river between wooded hills, water foaming through the gates and power lines leading away, Slovenia"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "30.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-slovenia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-slovenia-300x225.jpg",
+    "alt": "Vineyards on green terraced hills with a white farmhouse under a red roof, fields and orchards in the valley below in the late-afternoon light, Slovenia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-24",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "Generative AI tax chatbot",
+    "who": "Financial Administration of the Republic of Slovenia",
+    "status": "In use",
+    "text": "Introduced gradually in 2025: a chatbot based on generative artificial intelligence answers taxpayers’ questions on the Financial Administration’s website, day and night.",
+    "figure": "800,000+",
+    "label": "questions answered by March 2026",
+    "source": "Financial Administration of the Republic of Slovenia, 12 March 2026",
+    "url": "https://www.gov.si/novice/2026-03-12-klepetalni-robot-financne-uprave-odgovoril-ze-na-vec-kot-800-000-vprasanj/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Slovenia.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Center ponovne uporabe (CPU)",
+    "text": "The social enterprise that launched Slovenia’s first reuse centre, which collects, prepares and resells furniture and mattresses at four locations and in 2025 had 36 full-time roles, over half of them on work-integration contracts for people who face barriers in the labour market.",
+    "source": "RREUSE, 2025",
+    "url": "https://www.rreuse.org/our-network/meet-our-members/furniture-and-mattress-to-build-jobs-and-inclusion"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Korenika eco-social farm (Pribinovina)",
+    "text": "An eco-social farm in Šalovci, in the Goričko Landscape Park, that grows crops, herbs, fruit and vegetables on some twenty hectares and processes them into organic products, employing disabled people and people from other vulnerable groups.",
+    "source": "EPEKA, 2025",
+    "url": "https://epeka.si/en/?p=84627"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Mozaik – društvo za socialno vključenost",
+    "text": "An association with social enterprise status in Murska Sobota that has worked since 2003 to meet the needs of vulnerable social groups in Pomurje, and ensures their inclusion by developing social entrepreneurship.",
+    "source": "EPEKA, 2025",
+    "url": "https://epeka.si/en/?p=84627"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "EPEKA",
+    "text": "An association with social enterprise status in Maribor, with its own online store and reservation platform, that runs an employment rehabilitation service in 2024 and 2025 for people with disabilities who need support to develop their work abilities and skills.",
+    "source": "EPEKA, 2025",
+    "url": "https://epeka.si/en/?p=83491"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Društvo Verjamem vate",
+    "text": "A social enterprise in Domžale dedicated to including people with physical and intellectual disabilities in work environments, selected by the Employment Service of Slovenia in December 2025 to employ a person from its Učne delavnice+ training workshops.",
+    "source": "Employment Service of Slovenia, 2025",
+    "url": "https://www.ess.gov.si/fileadmin/user_upload/Delodajalci/Javna_povabila/JP_Zaposlovanje/Ucne_delavnice_subv/Seznam_izbranih_ponudnikov_UcneDelavnicePlus_Spodbude.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "Zavod VITICA",
+    "text": "A social enterprise in Gornja Radgona that provides home help to families, selected by the Employment Service of Slovenia in December 2025 to employ a person from its Učne delavnice+ training workshops.",
+    "source": "Employment Service of Slovenia, 2025",
+    "url": "https://www.ess.gov.si/fileadmin/user_upload/Delodajalci/Javna_povabila/JP_Zaposlovanje/Ucne_delavnice_subv/Seznam_izbranih_ponudnikov_UcneDelavnicePlus_Spodbude.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "15.5%",
+  "gap_text": "Of people in Slovenia lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 91.8,
+   "display": "91.8%",
+   "note": "Not food insecure; 8.2% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SI"
+  },
+  {
+   "name": "Water",
+   "value": 99.6,
+   "display": "99.6%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SI"
+  },
+  {
+   "name": "Shelter",
+   "value": 84.5,
+   "display": "84.5%",
+   "note": "Safely managed sanitation; 0.5% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SI"
+  },
+  {
+   "name": "Energy",
+   "value": 98.0,
+   "display": "98%",
+   "note": "98% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SI"
+  },
+  {
+   "name": "Education",
+   "value": 92.8,
+   "display": "92.8",
+   "note": "92.8% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SI"
+  },
+  {
+   "name": "Health",
+   "value": 84.0,
+   "display": "84",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SVN"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 87.3,
+   "display": "87.3%",
+   "note": "Above the national poverty line; 12.7% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SI"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-27",
+   "label": "27 Oct 2026",
+   "title": "The Republic of Slovenia: US$ 500mn 5.600 percent 10-year 144A/Reg S Bond offering",
+   "highlight": "US$ 500mn",
+   "url": "https://www.gov.si/en/news/2026-10-27-the-republic-of-slovenia-us-500mn-5-600-percent-10-year-144areg-s-bond-offering/",
+   "source": "Ministry of Finance of Slovenia"
+  },
+  {
+   "date": "2026-07-31",
+   "label": "31 Jul 2026",
+   "title": "Slovenia receives EUR 41 million in European recovery and resilience funding",
+   "highlight": "EUR 41 million",
+   "url": "https://www.gov.si/en/news/2026-07-31-slovenia-receives-eur-41-million-in-european-recovery-and-resilience-funding/",
+   "source": "Government of Slovenia"
+  },
+  {
+   "date": "2026-05-27",
+   "label": "27 May 2026",
+   "title": "Slovenia Successfully Issued €350 Million seven-Year Floating Rate Bond",
+   "highlight": "€350 Million",
+   "url": "https://www.gov.si/en/news/2026-05-27-slovenia-successfully-issued-350-million-seven-year-floating-rate-bond/",
+   "source": "Ministry of Finance of Slovenia"
+  },
+  {
+   "date": "2026-04-21",
+   "label": "21 Apr 2026",
+   "title": "Slovenia receives €230 million in European recovery and resilience funding",
+   "highlight": "€230 million",
+   "url": "https://www.gov.si/en/news/2026-04-21-slovenia-receives-230-million-in-european-recovery-and-resilience-funding/",
+   "source": "Government of Slovenia"
+  },
+  {
+   "date": "2026-03-10",
+   "label": "10 Mar 2026",
+   "title": "Podpis sporazuma s SID Banko o finančnem mehanizmu za podporo javni stanovanjski gradnji",
+   "title_en": "Agreement signed with SID Bank on a financial mechanism to support public housing construction",
+   "lang": "sl",
+   "highlight": "",
+   "url": "https://www.gov.si/novice/2026-03-10-podpis-sporazuma-s-sid-banko-o-financnem-mehanizmu-za-podporo-javni-stanovanjski-gradnji/",
+   "source": "Ministry for Solidarity-Based Future"
+  },
+  {
+   "date": "2026-01-05",
+   "label": "5 Jan 2026",
+   "title": "Slovenia successfully issued a new 10-year EUR bond via the international capital markets",
+   "highlight": "",
+   "url": "https://www.gov.si/en/news/2026-01-05-slovenia-successfully-issued-a-new-10-year-eur-bond-via-the-international-capital-markets/",
+   "source": "Ministry of Finance of Slovenia"
+  },
+  {
+   "date": "2025-11-07",
+   "label": "7 Nov 2025",
+   "title": "The Republic of Slovenia: JPY31.0bn 3yr Social Samurai bond transaction",
+   "highlight": "JPY31.0bn",
+   "url": "https://www.gov.si/en/news/2025-11-07-the-republic-of-slovenia-jpy31-0bn-3yr-social-samurai-bond-transaction/",
+   "source": "Ministry of Finance of Slovenia"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T12:23Z",
+ "reviewed": "2026-11-20T07:31Z",
+ "symbols": [
+  {
+   "kicker": "The state flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/si.svg",
+   "alt": "The flag of Slovenia: three equal horizontal bands of white, blue and red, with the coat of arms in the upper hoist, Mount Triglav in white beneath three gold stars, above two wavy lines, on a blue shield edged in red",
+   "flag": true
+  },
+  {
+   "kicker": "Symbol of national identity",
+   "title": "The Lipizzan",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/slovenia-lipizzan.svg",
+   "alt": "A Lipizzan horse in a high-stepping trot, its neck arched and its mane flowing, engraved in gold on deep teal",
+   "source": "Government of Slovenia, Ministry of Agriculture, Forestry and Food, 2026",
+   "url": "https://www.gov.si/en/news/2026-01-15-government-declares-lipizzan-day/"
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "Mount Triglav",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/slovenia-triglav.svg",
+   "alt": "Mount Triglav beneath three six-pointed stars, with two wavy lines for the sea and rivers, from the coat of arms, engraved in gold on deep teal",
+   "source": "Government of Slovenia, National symbols, 2022",
+   "url": "https://www.gov.si/en/policies/state-and-society/about-slovenia/national-symbols/"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Zdravljica",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/slovenia-anthem.svg",
+   "alt": "Two glasses of wine raised in a toast, for “Zdravljica” (“A Toast”), the national anthem, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Slovenia (1991), Article 6, National Electoral Commission",
+   "url": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/zakonodaja/ustava.republike.slovenije.pdf"
+  },
+  {
+   "kicker": "1991",
+   "title": "25 June",
+   "mark": "25"
+  }
+ ],
+ "brief": {
+  "about": "The Slovenia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Slovenia Blueprint · In brief",
+  "heading": "Firsts in sustainable bonds. Shelter furthest from reach.",
+  "text": "Slovenia finances its development with sustainable bonds and EU funds. On 23 June 2021 it priced a €1 billion debut sustainability bond, the first by a sovereign in the CEE, and on 24 June 2025 a €1 billion sustainability-linked bond, the first-ever from a European sovereign; by 22 December 2026 it had received its entire €2.08 billion EU recovery and resilience allocation. Shelter is furthest from reach of the BASE standards: 84.5% have safely managed sanitation (2024). The Blueprint: finance built on Slovenia’s forests and fresh water, raised through the sustainable bonds it already issues, could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Slovenia",
+   "url": "https://perfectnations.com/blueprints/slovenia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance of Slovenia, 2021 (a €1 billion debut sustainability bond priced on 23 June 2021, the first by a sovereign in the CEE)",
+    "url": "https://www.gov.si/en/news/2021-06-23-the-republic-of-slovenia-debut-eur-1bn-0-125-10-year-sustainability-bond-offering-due-1-july-2031"
+   },
+   {
+    "text": "Ministry of Finance of Slovenia, 2025 (€1 billion of sustainability-linked notes priced on 24 June 2025, the first-ever sustainability-linked bond from a European sovereign)",
+    "url": "https://www.gov.si/en/news/2025-06-24-the-republic-of-slovenia-eur-1-0bn-3-125-percent-10-year-sustainability-linked-notes"
+   },
+   {
+    "text": "Government of Slovenia, 2026 (the entire allocation of €2.08 billion received by 22 December 2026)",
+    "url": "https://www.gov.si/en/news/2026-12-22-slovenia-receives-final-payment-of-eu-recovery-and-resilience-funds"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (84.5% have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SI"
+   }
+  ],
+  "checked": "2026-12-24"
+ }
+}

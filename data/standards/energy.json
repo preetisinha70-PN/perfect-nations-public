@@ -1,0 +1,135 @@
+{
+ "page": "standard-energy",
+ "updated": "2026-11-30",
+ "about": "The Energy standard page (perfectnations.com/energy/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
+ "no": 4,
+ "name": "Energy",
+ "slug": "energy",
+ "line": "Clean power and clean cooking.",
+ "lead": "Every financing, technology and enterprise already proven to bring clean power and clean cooking into homes, with the deals that prove it, the investors behind them and the nations furthest from reach.",
+ "gap": {
+  "figure": "2.0B",
+  "label": "people without clean cooking, and 655 million without electricity",
+  "source": "Tracking SDG7 2026 (IEA, IRENA, UN, World Bank, WHO), June 2026",
+  "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
+ },
+ "match": "\\b(energy|power|electri\\w*|solar|wind|grids?|renewables?|hydropower|hydroelectric|geothermal|clean cooking|cookstoves?|stoves?|mini-?grids?|photovoltaic|batter(y|ies))\\b",
+ "not": "\\b(monetis\\w*|monetiz\\w*|upstream|exploration|refiner\\w*|crude|LNG export\\w*|oil ?fields?|oil production|oil blocks?)\\b",
+ "indicator": "Energy",
+ "set_by": [
+  "Energy"
+ ],
+ "ncol": "Clean cooking",
+ "nsub": "Share of people who cook with clean fuels and technology, from each nation’s blueprint (WHO).",
+ "measures": [
+  {
+   "key": "cook",
+   "label": "Clean cooking",
+   "match": "cook with clean"
+  },
+  {
+   "key": "other",
+   "label": "Other measures",
+   "match": "."
+  }
+ ],
+ "exclude": [
+  "Atria convenience food factory, Nurmo",
+  "CBZ Bank facilities",
+  "Climate-neutral investment programme of Tauragė",
+  "Development projects package, 28 projects",
+  "Disaster Risk Management Development Policy Credit with a Catastrophe Deferred Drawdown Option",
+  "Disaster risk management development policy loan with a Catastrophe Deferred Drawdown Option (Cat DDO)",
+  "EIB financing signed in 2025",
+  "Fiji Growth and Resilience Second Development Policy Financing",
+  "Fiji Growth and Resilience Second Development Policy Financing, AIIB co-financing",
+  "Forest and Savanna Restoration",
+  "Green investment programme of the City of Tartu",
+  "Illizi South hydrocarbon development",
+  "Infrastructure Governance Reform Program",
+  "KfW promotional business in Germany, 2025",
+  "Local-currency loan to Bank Arvand",
+  "Modernisation of schools, Model Schools Network",
+  "RISE Program: AIIB cofinancing",
+  "Sheikh Zayed Housing Programme, housing decisions of 2025",
+  "Six EU grant agreements on security, recovery and reforms",
+  "Six concessional development loans",
+  "Social rental housing, Barcelona City Council (IMHAB)",
+  "Standard Gauge Railway, Lot 6: commercial financing facility",
+  "Three European Union financings for youth employment and eastern Chad",
+  "UK Export Finance, four infrastructure projects",
+  "University of the West Indies Five Islands expansion"
+ ],
+ "exclude_prefix": [],
+ "solutions": [
+  {
+   "kind": "Finance",
+   "lib": "green-bond",
+   "name": "Sovereign green bond"
+  },
+  {
+   "kind": "Finance",
+   "lib": "project-finance",
+   "name": "Project finance for clean power"
+  },
+  {
+   "kind": "Finance",
+   "lib": "breach-of-contract-cover",
+   "name": "Cover for rural electrification"
+  },
+  {
+   "kind": "Finance",
+   "lib": "green-bank",
+   "name": "National green bank"
+  },
+  {
+   "kind": "Finance",
+   "lib": "carbon-outcome-bond",
+   "name": "Carbon-linked bond for clean cookstoves"
+  },
+  {
+   "kind": "Technology",
+   "name": "Solar home systems and mini-grids",
+   "how": "Grid extension, solar mini-grids and stand-alone solar connect households first, where the grid is far away, financed by development banks and private developers together.",
+   "where": "40 nations in Africa",
+   "year": "2026",
+   "figure": "50M+",
+   "label": "people connected to electricity under Mission 300",
+   "source": "World Bank and African Development Bank, 16 June 2026",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/under-mission-300-a-new-way-of-doing-business-connects-over-50-million-people-to-electricity-across-africa"
+  },
+  {
+   "kind": "Enterprise",
+   "name": "Pay-as-you-go solar, securitised",
+   "how": "Families buy solar systems in small daily payments by mobile money; the company bundles those future payments into local-currency notes sold to banks and investors.",
+   "where": "Kenya",
+   "slug": "kenya",
+   "year": "2025",
+   "figure": "$156M",
+   "label": "KES 20.1 billion, the largest securitisation in Sub-Saharan Africa outside South Africa",
+   "source": "Citi, July 2025",
+   "url": "https://www.citigroup.com/global/news/press-release/2025/citi-sun-king-securitization-deliver-solar-million-kenyans"
+  },
+  {
+   "kind": "Enterprise",
+   "name": "Pay-as-you-go solar mini-grids for villages",
+   "how": "A private company builds solar mini-grids in rural villages and sells households pay-as-you-go connections, so families pay for power as they use it.",
+   "where": "Madagascar",
+   "slug": "madagascar",
+   "year": "2026",
+   "figure": "174",
+   "label": "villages where WeLight has deployed solar mini-grids",
+   "source": "World Bank, 14 August 2026",
+   "url": "https://www.worldbank.org/en/news/feature/2026/08/14/the-missing-ingredient-how-power-is-fueling-madagascar-s-economic-future"
+  }
+ ],
+ "fuel": {
+  "rule": "Count by purpose, label by fuel (Preeti Sinha, Founder, 29 Nov 2026). A deal for power or cooking counts toward Energy when it finances clean power or clean cooking, alone or alongside gas or diesel (labelled Mixed fuels). A deal that brings only gas or diesel to power stations is shown apart, labelled, and not counted as clean power. A deal that produces, refines or exports fossil fuels is left out of Energy (it stays on its nation record).",
+  "fossil": "\\b(oil|gas|LNG|diesel|crude|petrol\\w*)\\b|\\bcoal\\b(?![- ]mines?)",
+  "clean": "\\b(solar|wind|hydro\\w*|geotherm\\w*|mini-?grids?|photovoltaic|PV|renewables?|batter(y|ies)|clean cooking|cookstoves?)\\b",
+  "mixed": "Mixed fuels",
+  "apart": "Gas and diesel for power",
+  "apart_note": "Deals that bring gas or diesel to power stations so that people get electricity. They are shown here, labelled, and not counted as clean power above."
+ },
+ "sdg": "SDG 7"
+}

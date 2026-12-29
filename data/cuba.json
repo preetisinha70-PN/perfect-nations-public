@@ -1,0 +1,628 @@
+{
+ "nation": "Cuba",
+ "page_version": "1.0",
+ "updated": "2026-12-25",
+ "steward": {
+  "name": "Yanelis Ortega",
+  "role": "Nation Steward of Cuba"
+ },
+ "population": 9434593,
+ "hero": {
+  "lead": "An island nation of 9.4 million in the Caribbean, with farmland across six tenths of its land, where Cuba is not a member of the IMF or the World Bank and the capital on record is aid from partner governments, arrangements with official creditors, UN programmes and climate grants.",
+  "stats": [
+   {
+    "value": "9.4m",
+    "label": "People, end of 2025"
+   },
+   {
+    "value": "61.7%",
+    "label": "Of the land in agriculture, 2024"
+   },
+   {
+    "value": "89.2%",
+    "label": "Complete lower secondary school, 2024"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a debt accord to a UN food plan.",
+  "record": [
+   {
+    "value": "$116.4M",
+    "money": true,
+    "text": "WFP Cuba country strategic plan, total cost to WFP from 1 July 2026 to 31 December 2030, approved by the WFP Executive Board in June 2026, for about 5 million people",
+    "source": "WFP, 2026",
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+   },
+   {
+    "value": "$62.1M",
+    "money": true,
+    "text": "Green Climate Fund financing for Cuba: two projects under implementation, with UNDP and FAO; readiness support of $7.0 million (read 23 November 2026)",
+    "source": "Green Climate Fund, 2026",
+    "url": "https://www.greenclimate.fund/countries/cuba"
+   },
+   {
+    "value": "€10M",
+    "money": true,
+    "text": "EU humanitarian aid released on 23 July 2026, after a Caribbean regional allocation of €4 million, mainly for Cuba, in early 2026 and €2 million in April 2026",
+    "source": "European Commission, 2026",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur10-million-humanitarian-aid-cuban-population-2026-07-23_en"
+   }
+  ],
+  "register": [
+   {
+    "cat": "humanitarian",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "EU humanitarian aid for the Cuban population",
+    "detail": "Released 23 July 2026 · grant through humanitarian partners on the ground · adds to €4 million in early 2026 and €2 million in April 2026",
+    "amount": "€10M",
+    "money": true,
+    "note": "Medicines, maternal care, food and nutrition, water systems and renewable energy",
+    "text": "The European Union released an additional €10 million in humanitarian aid for the most vulnerable people in Cuba, amid fuel shortages and the energy crisis. It finances medicines, primary and maternal healthcare, emergency food assistance and nutrition treatment for children and mothers, the rehabilitation of water systems and renewable energy solutions. It reaches four of the BASE standards: health, food, water and energy.",
+    "by": [
+     "European Union (DG ECHO)"
+    ],
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur10-million-humanitarian-aid-cuban-population-2026-07-23_en"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Canada, new assistance to help Cubans",
+    "detail": "Announced 17 April 2026 · C$5 million to PAHO · the rest to WFP",
+    "amount": "C$5.5M",
+    "money": true,
+    "note": "Essential health services and medicines; food assistance and logistics",
+    "text": "Canada announced an additional $5.5 million (Canadian dollars) in international assistance for Cuba. The Pan American Health Organization receives $5 million to improve the availability of and access to essential health services, critical medicines and medical supplies; the World Food Programme receives the rest for food assistance and the logistics and fuel of the humanitarian response. It serves health and food.",
+    "by": [
+     "Government of Canada",
+     "PAHO",
+     "WFP"
+    ],
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/04/canada-provides-new-assistance-to-help-cubans.html"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "EU humanitarian aid, logistics for relief",
+    "detail": "Released 1 April 2026 · grant through humanitarian partners · logistics support",
+    "amount": "€2M",
+    "money": true,
+    "note": "Relief amid disruptions to the distribution of food and drinking water",
+    "text": "The European Union released an additional €2 million in humanitarian aid for Cuba, for logistics support to the partners delivering urgent relief to the most vulnerable. It responds to the energy crisis and to disruptions in the distribution of food and drinking water. It serves food and water.",
+    "by": [
+     "European Union (DG ECHO)"
+    ],
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eu2-million-humanitarian-aid-cuban-population-2026-04-01_en"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Canada, food and nutrition for vulnerable Cubans",
+    "detail": "Announced 25 February 2026 · accelerated funding released immediately · through WFP and UNICEF",
+    "amount": "C$8M",
+    "money": true,
+    "note": "Food and nutrition assistance",
+    "text": "Canada accelerated $8 million (Canadian dollars) of funding, released immediately, to scale up food and nutrition for vulnerable Cubans. It is delivered through the World Food Programme and UNICEF. Canada had provided over $3 million in humanitarian assistance after Hurricane Melissa in October 2025.",
+    "by": [
+     "Government of Canada",
+     "WFP",
+     "UNICEF"
+    ],
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/02/canada-provides-assistance-to-the-people-of-cuba.html"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Announced",
+    "tone": "granted",
+    "name": "United States, humanitarian supplies through the Catholic Church",
+    "detail": "Announced 5 February 2026 · delivered by the Catholic Church and Caritas · mainly in eastern Cuba",
+    "amount": "$6M",
+    "money": true,
+    "note": "Food and solar lamps; reported by the Associated Press",
+    "text": "The United States Department of State announced an additional $6 million in aid for Cuba, mainly for people in the eastern region, to be delivered by the Catholic Church and Caritas. The supplies include rice, beans, pasta, canned tuna and solar lamps. It follows $3 million of disaster relief for Cubans affected by Hurricane Melissa, and serves food and energy.",
+    "by": [
+     "United States Department of State",
+     "Caritas Cuba"
+    ],
+    "url": "https://www.click2houston.com/news/world/2026/02/05/us-announces-6m-in-aid-for-cuba-as-islands-leader-accuses-it-of-imposing-an-energy-blockade/"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Japan, emergency grant after the hurricane disasters",
+    "detail": "Decided 18 November 2025 · emergency grant through WFP · Cuba’s share of USD 4 million for Jamaica, Cuba and Haiti",
+    "amount": "$1M",
+    "money": true,
+    "note": "Food assistance in the areas hit by the hurricanes",
+    "text": "The Government of Japan decided an Emergency Grant of USD 4 million in response to the hurricane disasters in Jamaica, Cuba and Haiti, of which USD 1 million is for Cuba. Cuba’s share is delivered through the World Food Programme as food assistance in the affected areas. It serves food, which no survey yet measures in Cuba.",
+    "by": [
+     "Government of Japan",
+     "WFP"
+    ],
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_01833.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "WFP Cuba country strategic plan 2026–2030",
+    "detail": "Approved by the WFP Executive Board, June 2026 · 1 July 2026 to 31 December 2030 · about 5 million people",
+    "amount": "$116.4M",
+    "money": true,
+    "note": "Total cost to WFP over the plan",
+    "text": "The World Food Programme’s plan for Cuba to the end of 2030, approved by its Executive Board in June 2026, with a total cost to WFP of USD 116,425,668. It funds emergency food assistance and preparedness for shocks, nutrition for vulnerable groups through social protection, local food systems linked to school meals and other institutional markets, and supply chains for emergency responders. It aims to reach about 5 million people and serves food and livelihood, the two standards no survey yet measures in Cuba.",
+    "by": [
+     "World Food Programme"
+    ],
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Mi Emprendimiento: small and medium enterprises and entrepreneurship (UNDP, Sweden)",
+    "detail": "February 2022 to December 2026 · funded by Sida and UNDP · microcredit pilot in three municipalities",
+    "amount": "$1.6M",
+    "money": true,
+    "note": "Total contributions of $1,595,721; ongoing",
+    "text": "A UNDP project, funded by the Swedish International Development Cooperation Agency (Sida) and UNDP with total contributions of $1,595,721, that helps small and medium enterprises and other ventures take their place in the productive fabric of Cuba’s territories. It trains advisers and entrepreneurs in inclusive business management, supports public–private partnerships and is piloting microcredit in three municipalities, with a focus on women. It serves livelihood, which no survey yet measures in Cuba.",
+    "by": [
+     "UNDP",
+     "Sida (Sweden)"
+    ],
+    "url": "https://www.undp.org/es/cuba/proyectos/mi-emprendimiento"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Mi Costa: coastal resilience through ecosystem-based adaptation (GCF FP157)",
+    "detail": "Approved 19 March 2021 (B.28) · effective 13 September 2021 to 13 September 2029 · 83% disbursed · UNDP",
+    "amount": "$23.9M",
+    "money": true,
+    "note": "GCF grant; $44.3 million with co-financing",
+    "text": "A Green Climate Fund grant of USD 23,927,294 for coastal resilience in Cuba, implemented by UNDP, with USD 20.4 million of co-financing. It restores mangroves, swamp forests and grass swamps to improve the health of seagrass beds and coral reefs, the natural defences of coastal communities, for over 1.3 million vulnerable people. Approved in 2021 and under implementation to 2029, it protects homes and so serves shelter.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp157"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "IRES-Cuba: climate resilience of rural households and communities (GCF FP126)",
+    "detail": "Approved 12 March 2020 (B.25) · effective 8 June 2020 to 8 December 2029 · 63% disbursed · FAO",
+    "amount": "$38.2M",
+    "money": true,
+    "note": "GCF grant; $120 million with co-financing",
+    "text": "A Green Climate Fund grant of USD 38,206,791 for the climate resilience of rural households and communities in Cuba, implemented by FAO, with USD 81.7 million of co-financing. It finances agroforestry, silvopastoral systems, reforestation and assisted natural regeneration in seven municipalities vulnerable to climate change, for an anticipated 292,000 people. Approved in 2020 and under implementation to 2029, it protects food production and so serves food and livelihood.",
+    "by": [
+     "Green Climate Fund",
+     "FAO"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp126"
+   },
+   {
+    "cat": "bilat",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Japan, renewable energy for Cuban hospitals",
+    "detail": "Announced 5 May 2026 · donation of the Government of Japan · implemented by UNDP over two years",
+    "amount": "$6.5M",
+    "money": true,
+    "note": "Solar panels, power conditioners and storage batteries for hospitals in several provinces",
+    "text": "A donation of $6.5 million from the Government of Japan, implemented by UNDP, to equip hospitals in several provinces of Cuba with solar generation: panels, power conditioners and storage batteries. It gives hospitals their own power during cuts, and serves health and energy, the two standards furthest from reach in Cuba.",
+    "by": [
+     "Government of Japan",
+     "UNDP"
+    ],
+    "url": "https://www.undp.org/es/node/582151"
+   },
+   {
+    "cat": "bilat",
+    "status": "Approved",
+    "tone": "active",
+    "name": "China, aid for electrical equipment and urgent needs",
+    "detail": "Approved by President Xi Jinping, conveyed 21 January 2026 · emergency financial assistance, form not stated · with a donation of 60,000 tonnes of rice",
+    "amount": "$80M",
+    "money": true,
+    "note": "Reported by the Cuban News Agency (ACN), citing the Presidency of Cuba",
+    "text": "China approved emergency financial assistance valued at US$80 million for the purchase of electrical equipment and other urgent needs; its ambassador, Hua Xin, conveyed the decision to the President of Cuba. China also made a donation of 60,000 tonnes of rice. It serves energy and food.",
+    "by": [
+     "Government of China"
+    ],
+    "url": "https://www.acn.cu/mundo/aprobo-xi-jinping-nueva-ayuda-financiera-y-alimentaria-a-cuba"
+   },
+   {
+    "cat": "bilat",
+    "status": "Agreed",
+    "tone": "active",
+    "name": "Paris Club creditors, amendment of the 2015 and 2021 agreements",
+    "detail": "Agreed in Paris, 16 to 17 January 2025 · amends the agreements of 12 December 2015 and 10 June 2021 · 14 creditor governments",
+    "amount": "",
+    "money": false,
+    "note": "A rescheduling; no amount published",
+    "text": "Cuba and the Group of Creditors of Cuba, 14 governments, agreed in Paris to amend the terms of their agreements of 2015 and 2021, to give Cuba better conditions to deal with its economic and financial difficulties in the years ahead. It reschedules debt owed to official creditors; no amount was published. It bears on every one of the BASE standards through the public budget.",
+    "by": [
+     "Group of Creditors of Cuba (Paris Club)",
+     "Government of Cuba"
+    ],
+    "url": "https://clubdeparis.org/en/clubdeparis/accueil/actualites1/2025/cuba-17-01-2025.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Amended in 2025",
+    "tone": "active",
+    "name": "Paris Club creditors, deferral of payments under the 2015 arrangement",
+    "detail": "Met in Paris 9 June 2021 · agreement dated 10 June 2021 · defers several payments due under the 2015 arrangement · present value maintained",
+    "amount": "",
+    "money": false,
+    "note": "More time to pay, during the COVID-19 crisis; no amount published",
+    "text": "The 14 creditor governments of the Group of Creditors of Cuba agreed to give Cuba more time to honour several payments due under the 2015 arrangement, while maintaining the present value of those amounts. Both sides confirmed their commitment to implement the 2015 arrangement in full. It was amended again in January 2025.",
+    "by": [
+     "Group of Creditors of Cuba (Paris Club)",
+     "Government of Cuba"
+    ],
+    "url": "https://clubdeparis.org/en/node/1812"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Paris Club creditors, arrangement on Cuba’s arrears",
+    "detail": "Signed 12 December 2015 · 14 creditor governments · $2.6 billion of arrears over 18 years · total stock $11.1 billion with late interest · amended 2021 and 2025",
+    "amount": "$2.6B",
+    "money": true,
+    "note": "Arrears to be cleared over 18 years",
+    "text": "An arrangement between Cuba and 14 creditor governments to clear $2.6 billion of arrears over 18 years, on a total stock of debt of $11.1 billion including late interest. It sets the terms of Cuba’s debt to its official creditors, and was amended in 2021 and 2025. It bears on every one of the BASE standards through the public budget.",
+    "by": [
+     "Group of Creditors of Cuba (Paris Club)",
+     "Government of Cuba"
+    ],
+    "url": "https://clubdeparis.org/sites/default/files/node/field_news_files/pr20151212cuba_0.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2015",
+    "figure": "$2.6B",
+    "money": true,
+    "title": "A debt arrangement with 14 creditors",
+    "text": "An arrangement with 14 creditor governments to clear $2.6 billion of arrears over 18 years, on a total stock of debt of $11.1 billion including late interest.",
+    "source": "Paris Club, 2015",
+    "url": "https://clubdeparis.org/en/communications/press-release/agreement-on-the-debt-between-cuba-and-the-group-of-creditors-of-cuba"
+   },
+   {
+    "year": "2020",
+    "figure": "$38.2M",
+    "money": true,
+    "title": "Climate resilience for rural households",
+    "text": "Green Climate Fund financing through FAO for agroforestry and reforestation, aimed at the climate resilience of rural households, with $81.7M of co-financing.",
+    "source": "Green Climate Fund, 2020",
+    "url": "https://www.greenclimate.fund/project/fp126"
+   },
+   {
+    "year": "2021",
+    "figure": "$23.9M",
+    "money": true,
+    "title": "Mangroves as a coastal defence",
+    "text": "A Green Climate Fund grant through UNDP to restore mangroves, swamp forests and grass swamps, for over 1.3 million vulnerable people in target coastal communities.",
+    "source": "Green Climate Fund, 2021",
+    "url": "https://www.greenclimate.fund/project/fp157"
+   },
+   {
+    "year": "2025",
+    "figure": "",
+    "money": false,
+    "title": "Official creditors reschedule the debt",
+    "text": "Cuba and its 14 official creditors agreed in Paris to amend the 2015 and 2021 agreements, a rescheduling meant to give Cuba better conditions in the next few years.",
+    "source": "Paris Club, 2025",
+    "url": "https://clubdeparis.org/en/clubdeparis/accueil/actualites1/2025/cuba-17-01-2025.html"
+   },
+   {
+    "year": "2026",
+    "figure": "$116.4M",
+    "money": true,
+    "title": "A UN food plan to 2030",
+    "text": "WFP’s plan to December 2030, approved by its Executive Board in June 2026, for food in shocks, nutrition and local food systems; it aims to reach about 5 million people.",
+    "source": "WFP, 2026",
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+   }
+  ],
+  "lead": "Five landmarks in how Cuba has worked with official creditors, climate funds and the United Nations, from 2015 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "61.7%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-cuba-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-cuba-300x225.jpg",
+    "alt": "Tobacco fields and a thatched drying barn below limestone hills in the Viñales valley, Cuba"
+   },
+   {
+    "name": "The Forest",
+    "figure": "34.9%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-cuba-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-cuba-300x225.jpg",
+    "alt": "Tropical forest on steep mountain ridges above a clear river, eastern Cuba"
+   },
+   {
+    "name": "The People",
+    "figure": "9.4m",
+    "money": false,
+    "label": "Citizens, end of 2025",
+    "text": "15% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-cuba-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-cuba-300x225.jpg",
+    "alt": "A cobbled street of pastel colonial facades in Old Havana in morning light, with a classic car, Cuba"
+   },
+   {
+    "name": "The Land",
+    "figure": "103,800 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-cuba-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-cuba-300x225.jpg",
+    "alt": "Green plains of sugar cane and royal palms below the Escambray mountains, central Cuba"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "3,447 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-cuba-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-cuba-300x225.jpg",
+    "alt": "A blue reservoir between forested hills with royal palms and a waterfall, central Cuba"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Cuba.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Finca Marta",
+    "text": "An eight-hectare agroecological family farm outside Havana that uses renewable energy and recycled water, receives visitors for farm-to-table meals and organises a network of about one hundred farms.",
+    "source": "Belly of the Beast, 2025",
+    "url": "https://www.bellyofthebeastcuba.com/cubas-agroecology-farm-leading-by-example"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Artecorte",
+    "text": "A community project in Old Havana, founded by a barber in 1999, that runs a free hairdressing school for young people, most of them out of work or study, in an alley it revived that now hosts more than 20 small local businesses.",
+    "source": "Prensa Latina, 2026",
+    "url": "https://www.prensa-latina.cu/2026/06/26/barberos-en-cuba-atractivo-turistico-por-su-historia/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Health",
+  "gap": "70%",
+  "gap_text": "Of the basic list of medicines is not available to Cubans.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO food insecurity survey is published for Cuba. WFP reports that the state ration covered only 46% of recommended daily energy in 2023",
+   "source": "WFP, May 2026",
+   "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+  },
+  {
+   "name": "Water",
+   "value": 71.6,
+   "display": "71.6%",
+   "note": "On 3 November 2026, 2,681,770 Cubans, 28.4% of the population, had their piped water cut (INRH). 95.2% have basic water (WHO/UNICEF, 2024)",
+   "source": "INRH, 3 Nov 2026",
+   "url": "https://www.cubadebate.cu/noticias/2026/11/04/diaz-canel-sobre-el-abasto-de-agua-en-criterio-compartido-responder-al-pueblo-con-hechos-y-no-con-retorica/"
+  },
+  {
+   "name": "Shelter",
+   "value": 46,
+   "display": "46%",
+   "note": "Safely managed sanitation; 11% of city dwellers live in slums",
+   "source": "UN-Water (WHO/UNICEF), 2024",
+   "url": "https://www.sdg6data.org/country-or-area/Cuba"
+  },
+  {
+   "name": "Energy",
+   "value": 33.4,
+   "display": "33.4%",
+   "note": "At the evening peak on 10 November 2026 the grid could serve 970 of 2,900 MW of demand; the day before, supply was cut for all 24 hours. 96% cook with clean fuels (2024)",
+   "source": "Unión Eléctrica, 10 Nov 2026",
+   "url": "https://www.granma.cu/cuba/2026-11-10/afectacion-10-11-2026-07-11-12"
+  },
+  {
+   "name": "Education",
+   "value": 89.2,
+   "display": "89.2",
+   "note": "89.2% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CU"
+  },
+  {
+   "name": "Health",
+   "value": 30.0,
+   "display": "30%",
+   "note": "Only 30% of the basic list of medicines is available (President of Cuba, August 2026). WHO service coverage index: 86 (2023)",
+   "source": "President of Cuba, 8 Aug 2026",
+   "url": "https://communistparty.ie/en/2026/08/it-is-not-enough-to-condemn-the-empire-we-must-build-popular-power-at-the-grassroots-level-win-the-streets/"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey is published for Cuba. WFP reports that a household needed ten to eleven times the minimum monthly wage to buy the food it needs (2023)",
+   "source": "WFP, May 2026",
+   "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-24",
+   "label": "24 Nov 2026",
+   "title": "El Director General de la OMS anuncia apoyo a vacunas y equipos médicos durante una visita oficial a Cuba",
+   "highlight": "",
+   "url": "https://www.paho.org/es/noticias/24-11-2026-director-general-oms-anuncia-apoyo-vacunas-equipos-medicos-durante-visita",
+   "source": "Pan American Health Organization (PAHO/WHO)"
+  },
+  {
+   "date": "2026-07-23",
+   "label": "23 Jul 2026",
+   "title": "EU releases an additional €10 million in humanitarian aid for the Cuban population",
+   "highlight": "€10 million",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eur10-million-humanitarian-aid-cuban-population-2026-07-23_en",
+   "source": "European Commission"
+  },
+  {
+   "date": "2026-06-26",
+   "label": "26 Jun 2026",
+   "title": "Cuba to Receive $116Mln in Food Security Funding – Foreign Ministry",
+   "highlight": "$116Mln",
+   "url": "https://www.nampa.org/text/22955097",
+   "source": "NAMPA (Sputnik)"
+  },
+  {
+   "date": "2026-05-11",
+   "label": "11 May 2026",
+   "title": "PNUD y Japón donan equipos de energía renovable a hospitales de Cuba",
+   "title_en": "UNDP and Japan donate renewable energy equipment to Cuba’s hospitals",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://www.prensa-latina.cu/2026/05/11/pnud-y-japon-donan-equipos-de-energia-renovable-a-hospitales-de-cuba/",
+   "source": "Prensa Latina"
+  },
+  {
+   "date": "2026-04-17",
+   "label": "17 Apr 2026",
+   "title": "Canada provides new assistance to help Cubans",
+   "highlight": "",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/04/canada-provides-new-assistance-to-help-cubans.html",
+   "source": "Global Affairs Canada"
+  },
+  {
+   "date": "2026-04-01",
+   "label": "1 Apr 2026",
+   "title": "EU releases additional €2 million in humanitarian aid for the Cuban population",
+   "highlight": "€2 million",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-additional-eu2-million-humanitarian-aid-cuban-population-2026-04-01_en",
+   "source": "European Commission"
+  },
+  {
+   "date": "2026-02-25",
+   "label": "25 Feb 2026",
+   "title": "Canada provides assistance to the people of Cuba",
+   "highlight": "",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/02/canada-provides-assistance-to-the-people-of-cuba.html",
+   "source": "Global Affairs Canada"
+  },
+  {
+   "date": "2026-02-05",
+   "label": "5 Feb 2026",
+   "title": "US announces $6M in aid for Cuba as island's leader accuses it of imposing an 'energy blockade'",
+   "highlight": "$6M",
+   "url": "https://www.click2houston.com/news/world/2026/02/05/us-announces-6m-in-aid-for-cuba-as-islands-leader-accuses-it-of-imposing-an-energy-blockade/",
+   "source": "Associated Press"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-26T04:38Z",
+ "reviewed": "2026-12-10T09:23Z",
+ "symbols": [
+  {
+   "kicker": "The flag of the lone star",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cu.svg",
+   "alt": "The flag of Cuba: five horizontal stripes, three blue and two white, with a red equilateral triangle at the hoist bearing a white five-pointed star",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The mariposa",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cuba-mariposa.svg",
+   "alt": "A mariposa flower, two upper petals spread like a butterfly’s wings over a broad two-lobed lip, with narrow side petals, a long stamen and a cone of bracts below, engraved in gold on deep teal",
+   "source": "Ministry of Education of Cuba, 2024",
+   "url": "https://www.mined.gob.cu/wp-content/uploads/2024/09/om_primaria_educacion_ciudadana_5to.pdf"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The tocororo",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cuba-tocororo.svg",
+   "alt": "A tocororo perched upright on a branch, its long tail ending in a flared, notched tip, engraved in gold on deep teal",
+   "source": "Ministry of Education of Cuba, 2024",
+   "url": "https://www.mined.gob.cu/wp-content/uploads/2024/09/om_primaria_educacion_ciudadana_5to.pdf"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The royal palm",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cuba-palm.svg",
+   "alt": "A royal palm, its tall smooth trunk and crownshaft crowned by arching fronds, over open country and hills, engraved in gold on deep teal",
+   "source": "Ministry of Education of Cuba, 2024",
+   "url": "https://www.mined.gob.cu/wp-content/uploads/2024/09/om_primaria_educacion_ciudadana_5to.pdf"
+  },
+  {
+   "kicker": "1959",
+   "title": "1 January",
+   "mark": "1"
+  }
+ ],
+ "brief": {
+  "about": "The Cuba Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Cuba Blueprint · In brief",
+  "heading": "Nine in ten complete lower secondary. Sanitation still out of reach.",
+  "text": "Cuba has reached arrangements with its official creditors and drawn on climate funds and the United Nations: a 2015 arrangement with 14 creditor governments to clear $2.6 billion of arrears over 18 years, rescheduled in 2025; Green Climate Fund financing of $38.2 million (2020) and $23.9 million (2021); and a $116.4 million WFP plan approved in June 2026. The lower secondary completion rate is 89.2% (2024). Shelter is furthest from reach: 46% have safely managed sanitation (2024). Food is not surveyed; in 2023 the regulated family food basket covered only 46% of the recommended energy intake. The Blueprint: finance built on Cuba’s land and coast can put safe sanitation and a full diet within every family’s reach.",
+  "link": {
+   "text": "The Data Room for Cuba",
+   "url": "https://perfectnations.com/blueprints/cuba/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Paris Club, 2015 (the arrangement on Cuba’s arrears; rescheduled in 2025)",
+    "url": "https://clubdeparis.org/en/communications/press-release/agreement-on-the-debt-between-cuba-and-the-group-of-creditors-of-cuba"
+   },
+   {
+    "text": "Green Climate Fund, 2026 (the two projects in Cuba; amounts on each project page)",
+    "url": "https://www.greenclimate.fund/countries/cuba"
+   },
+   {
+    "text": "World Food Programme, Executive Board, 2026 (the country strategic plan and the family food basket)",
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+    "url": "https://www.sdg6data.org/en/country-or-area/Cuba"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

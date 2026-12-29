@@ -1,0 +1,632 @@
+{
+ "nation": "Cyprus",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Eleni Georgiou",
+  "role": "Nation Steward of Cyprus"
+ },
+ "population": 1370754,
+ "hero": {
+  "lead": "An island nation of 1.4 million in the eastern Mediterranean, with €1.02 billion of EU recovery and resilience grants and growth of 2.9% projected this year.",
+  "stats": [
+   {
+    "value": "€1.02bn",
+    "label": "EU recovery and resilience grants"
+   },
+   {
+    "value": "2.9%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "55%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From rescue loans to a sustainable bond.",
+  "record": [
+   {
+    "value": "€1.02bn",
+    "money": true,
+    "text": "Recovery and resilience plan, all in grants, of which €52.4 million from REPowerEU and €52.1 million from the Brexit Adjustment Reserve",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/cyprus-recovery-and-resilience-plan_en"
+   },
+   {
+    "value": "€372M",
+    "money": true,
+    "text": "EIB Group financing in Cyprus in 2025, a record: €354 million of EIB loans and €18 million mobilised by the European Investment Fund",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-100-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   },
+   {
+    "value": "2.9%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/CYP"
+   },
+   {
+    "value": "55%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CYP"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Inaugural sustainable bond, ten years",
+    "detail": "Public Debt Management Office · announced 4 April 2023 · due 13 April 2033 · coupon 4.125% · re-offer yield 4.219%, mid-swaps plus 125 bp · EMTN programme, listed in London",
+    "amount": "€1bn",
+    "money": true,
+    "note": "Final demand above €12.1 billion",
+    "text": "The first sustainable ten-year benchmark bond of the Republic of Cyprus, a €1 billion fixed-rate issue launched off its EMTN programme and listed on the London Stock Exchange under English law. Its proceeds finance or refinance projects and activities that promote sustainability under the Republic’s Sustainable Finance Framework; final demand exceeded €12.1 billion.",
+    "by": [
+     "Republic of Cyprus"
+    ],
+    "url": "https://pio.gov.cy/en/press-releases-article.html?id=33926"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · Recovery and Resilience Facility · €1,020M in grants, of which €52.4M from REPowerEU and €52.1M from the Brexit Adjustment Reserve · seventh-instalment decision 21 September 2026",
+    "amount": "€1.02bn",
+    "money": true,
+    "note": "The Commission now states €1,020 million, all in grants; estimated total cost of the amended plan €1,022 million",
+    "text": "EU grants under NextGenerationEU for reforms and investments agreed with Cyprus, including a REPowerEU chapter, paid in instalments as it meets its milestones and targets. The plan was amended again in 2026 with the EU financial contribution unchanged at €1,020,223,681; the Commission adopted its decision on the seventh instalment on 21 September 2026.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/cyprus-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Cyprus School Infrastructure, Phase IV",
+    "detail": "Council of Europe Development Bank · approved 16 March 2026 · borrower the Government · public sector financing facility · investments 2026–2029",
+    "amount": "€21M",
+    "money": true,
+    "note": "3,575 new places expected to be created in public schools and kindergartens",
+    "text": "An additional €21 million CEB loan to the Government of Cyprus that partly finances new construction, extensions and upgrades of pre-primary, primary and secondary school buildings and vocational training facilities over 2026–2029. Its final beneficiaries are the teachers and children of public schools and kindergartens; it serves the education standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/cyprus-school-infrastructure-phase-iv/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Cohesion Policy Programme THALIA 2021–2027",
+    "detail": "European Commission · decision C(2026)1396 · final approval 4 March 2026 · ERDF, Cohesion Fund, ESF+ and Just Transition Fund · total public contribution €1,477M",
+    "amount": "€968.6M",
+    "money": true,
+    "note": "The EU investment in the programme for 2021–2027; national co-financing makes up the rest",
+    "text": "Cyprus’s cohesion policy programme for 2021–2027, funded by the ERDF, the Cohesion Fund, the Just Transition Fund and the European Social Fund Plus. Its objectives include sustainable water and waste and water management, active inclusion and employability, and addressing material deprivation; it serves the water, shelter and livelihood standards.",
+    "by": [
+     "European Union",
+     "Republic of Cyprus"
+    ],
+    "url": "https://ec.europa.eu/regional_policy/in-your-country/programmes/2021-2027/cy/2021cy16ffpr001_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Cyprus Education Modernization Investment Plan",
+    "detail": "EIB · project 20240887 · signed 18 December 2025 · Ministry of Education, Sport and Youth · total cost about €208M",
+    "amount": "€125M",
+    "money": true,
+    "note": "More than 140,000 square metres of new and renovated school space",
+    "text": "An EIB loan to modernise the school estate of Cyprus through new schools, extensions and renovations with energy efficiency measures, from pre-primary and primary to secondary and vocational education. It serves the education standard.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20240887"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Cyprus Institute of Neurology and Genetics (CING)",
+    "detail": "EIB · additional €5M in 2025 · in the EIB Group’s 2025 figures for Cyprus, 18 March 2026",
+    "amount": "€5M",
+    "money": true,
+    "note": "Brings total EIB backing for the Institute to €31 million",
+    "text": "Additional EIB financing for the Cyprus Institute of Neurology and Genetics, which brings the Bank’s total backing for the Institute to €31 million. It serves the health standard through medical research.",
+    "by": [
+     "European Investment Bank",
+     "Cyprus Institute of Neurology and Genetics"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-100-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "EU funds co-financing 2021–2027 (THALIA structural programme loan)",
+    "detail": "EIB · project 20220231 · approved 25 August 2023 · €130M signed 20 December 2023 · €50M signed 30 July 2025 · of about €369M proposed · total cost about €1,487M",
+    "amount": "€180M",
+    "money": true,
+    "note": "Drinking water networks, sewerage, water supply replacements and smart water meters, among other sectors",
+    "text": "An EIB structural programme loan for the national co-financing of priority investments under the THALIA programme 2021–2027, across energy, water and sewerage, solid waste, transport, education and health. It serves the water and shelter standards, among others.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://eib.org/en/projects/pipelines/all/20220231"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "National road network, second tranche",
+    "detail": "EIB · project 20240371 · second tranche of €100M signed 16 July 2025 · in the EIB Group’s 2025 figures for Cyprus, 18 March 2026",
+    "amount": "€100M",
+    "money": true,
+    "note": "Highways, regional and rural roads, bridges, tunnels, and pedestrian and cycling infrastructure",
+    "text": "The second €100 million tranche of EIB support for the national road network of Cyprus, covering highways, regional and rural roads, bridges, tunnels, and pedestrian and cycling infrastructure.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-100-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "New Cyprus Archaeological Museum",
+    "detail": "Council of Europe Development Bank · approved 27 September 2024 · loan agreement signed, release of 27 February 2025 · borrower the Government · Nicosia",
+    "amount": "€72M",
+    "money": true,
+    "note": "Final beneficiaries include school children, students and people with special needs",
+    "text": "A CEB loan agreement with the Republic of Cyprus to finance the construction of the new Cyprus Archaeological Museum in Nicosia, an international-level centre for Cypriot archaeology built with attention to sustainability, accessibility and energy efficiency. The CEB names the inhabitants of Cyprus, in particular school children and students, as its final beneficiaries; it serves the education standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-to-finance-the-new-cyprus-archaeological-museum-to-preserve-cultural-heritage/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "National road network, first tranche",
+    "detail": "EIB · project 20240371 · first tranche signed 18 December 2024 · framework loan of €200M · Ministry of Transport, Communications and Works · total cost about €400M",
+    "amount": "€100M",
+    "money": true,
+    "note": "The EIB covers 50% of the planned road renovations and extensions, due for completion by 2029",
+    "text": "The first €100 million tranche of a €200 million EIB loan for the multi-year road infrastructure programme of the Public Works Department of Cyprus. It finances motorways, regional and rural roads, new bridges, tunnels, walking and cycling lanes, traffic management and drainage systems; the EIB lists €18 million of the tranche under water and sewerage.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Cyprus"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20240371"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Wastewater management in Nicosia, Limassol and Larnaca",
+    "detail": "EIB · signed 19 December 2023 · release of 22 December 2023 · sewerage boards of Nicosia and Limassol-Amathus and the Municipality of Larnaca",
+    "amount": "€100M",
+    "money": true,
+    "note": "Sewer networks and treatment facilities, so that Cyprus complies fully with the EU Urban Wastewater Treatment Directive",
+    "text": "An EIB loan for the preparation and construction of sewer networks and treatment facilities in Nicosia, Limassol and Larnaca, the three main cities of Cyprus, to help the country comply fully with the EU Urban Wastewater Treatment Directive. It serves the shelter standard, where safely managed sanitation is furthest from reach.",
+    "by": [
+     "European Investment Bank",
+     "Nicosia Sewerage Board",
+     "Limassol-Amathus Sewerage Board",
+     "Municipality of Larnaca"
+    ],
+    "url": "https://www.eib.org/fr/press/all/2023-552-cyprus-eib-commits-eur230-million-support-for-vital-wastewater-management-and-multi-sector-investments"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "InvestEU guarantee for SME and start-up loans (Eurobank Ltd)",
+    "detail": "European Investment Fund · launched 2025 · its first InvestEU guarantee with Eurobank Ltd · in the EIB Group’s 2025 figures for Cyprus, 18 March 2026",
+    "amount": "€5M",
+    "money": true,
+    "note": "Expected to mobilise loans of up to €62.5 million for SMEs and start-ups",
+    "text": "A European Investment Fund guarantee under InvestEU that lets Eurobank Ltd lend more to small and medium-sized enterprises and start-ups in Cyprus; it is expected to mobilise loans of up to €62.5 million. It serves the livelihood standard.",
+    "by": [
+     "European Investment Fund",
+     "Eurobank Ltd"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-100-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "€6.3bn",
+    "money": true,
+    "title": "Out of the rescue programme",
+    "text": "Cyprus concluded its three-year ESM programme on 31 March 2016 after drawing €6.3 billion, without needing the remaining €2.7 billion or further assistance.",
+    "source": "ESM, 2016",
+    "url": "https://www.esm.europa.eu/press-releases/cyprus-successfully-exits-esm-programme"
+   },
+   {
+    "year": "2021",
+    "figure": "€65.5M",
+    "money": true,
+    "title": "More room in Cyprus’s schools",
+    "text": "A Council of Europe Development Bank loan approved on 24 September 2021 to expand the capacity of schools across Cyprus and improve their energy efficiency.",
+    "source": "Council of Europe Development Bank, 2022",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/cyprus-school-infrastructure-phase-iii/"
+   },
+   {
+    "year": "2023",
+    "figure": "€1bn",
+    "money": true,
+    "title": "A first ten-year sustainable bond",
+    "text": "In April 2023 Cyprus issued its first ten-year sustainable bond, of €1 billion, with a large bid book and a yield of 4.2 percent.",
+    "source": "IMF, 2023",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1cypea2023001.pdf"
+   },
+   {
+    "year": "2023",
+    "figure": "€100M",
+    "money": true,
+    "title": "Wastewater for three cities",
+    "text": "An EIB loan signed on 19 December 2023 for sewers and treatment in Nicosia, Limassol and Larnaca, toward full compliance with the EU Urban Wastewater Treatment Directive.",
+    "source": "EIB, 2023",
+    "url": "https://www.eib.org/en/press/all/2023-552-cyprus-eib-commits-eur230-million-support-for-vital-wastewater-management-and-multi-sector-investments"
+   },
+   {
+    "year": "2024",
+    "figure": "€72M",
+    "money": true,
+    "title": "A new archaeological museum",
+    "text": "A CEB loan approved on 27 September 2024 for the new Cyprus Archaeological Museum in Nicosia, for the people of Cyprus, schoolchildren and students above all.",
+    "source": "Council of Europe Development Bank, 2024",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/new-cyprus-archaeological-museum/"
+   },
+   {
+    "year": "2025",
+    "figure": "€372M",
+    "money": true,
+    "title": "A record year with the EIB",
+    "text": "A record €372 million of EIB Group financing in 2025, including a €125 million loan signed in December to modernise public schools across Cyprus.",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-101-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "1.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "16.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-cyprus-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-cyprus-300x225.jpg",
+    "alt": "A pedestrian street of stone houses with bougainvillea and café tables in old Nicosia, Cyprus"
+   },
+   {
+    "name": "The Forest",
+    "figure": "18.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-cyprus-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-cyprus-300x225.jpg",
+    "alt": "Pine forest on the ridges of the Troodos mountains in warm afternoon light, Cyprus"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "14%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-cyprus-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-cyprus-300x225.jpg",
+    "alt": "Terraced vineyards and olive groves on sunlit foothills of the Troodos mountains, Cyprus"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "586 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-cyprus-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-cyprus-300x225.jpg",
+    "alt": "A blue reservoir among dry golden hills with the Troodos mountains beyond, Cyprus"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "15.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-cyprus-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-cyprus-300x225.jpg",
+    "alt": "A solar park on a dry plain with power lines leading towards the mountains, Cyprus"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-08",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "A generative AI assistant on gov.cy",
+    "who": "Government of Cyprus, on the gov.cy portal",
+    "status": "In use",
+    "text": "The Cypriot public sector’s first generative AI application gives citizens information on gov.cy around the clock, to questions typed in Greek, English or Greeklish.",
+    "source": "OECD.AI, 25 December 2025",
+    "url": "https://oecd.ai/en/dashboards/policy-initiatives/digital-ai-assistant"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Cyprus.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Food Connect (Friends of the Earth Cyprus)",
+    "text": "A free app launched by Friends of the Earth Cyprus in July 2026 that lets hotels, restaurants, bakeries, supermarkets and food producers list surplus food that is safe to eat, for charities and the public to reserve and collect at no cost. It operates in Cyprus, Malta and Portugal under the EU Life programme, in a country with around 286 kg of food wasted per person a year.",
+    "source": "Cyprus Mail, 2026",
+    "url": "https://cyprus-mail.com/2026/07/23/food-connect-app-launched-to-tackle-cyprus-food-surplus"
+   },
+   {
+    "standard": "Energy",
+    "name": "Tylliria Energy Community",
+    "text": "A not-for-profit energy community of the local councils of Kato Pyrgos, Pano Pyrgos, Pachyammos, Mosfili and Pigenia, registered in November 2025, that plans solar panels and energy storage on about 200 buildings to reduce energy poverty through shared benefits. Over 100 applications for photovoltaic and storage systems were submitted in its first phase.",
+    "source": "FEDARENE, 2026",
+    "url": "https://fedarene.org/best-practice/the-tylliria-energy-community-a-milestone-for-communities-led-energy-in-cyprus/"
+   },
+   {
+    "standard": "Health",
+    "name": "Agia Skepi Therapeutic Community",
+    "text": "Cyprus’s first and only residential therapeutic community for people with long-term substance dependence, established in 1999, which supports its work through sales of its certified organic products in supermarkets and organic stores across Cyprus. Production gives its members work experience and vocational skills, and it employs programme graduates.",
+    "source": "Cyprus Business Now, 2026",
+    "url": "https://www.cbn.com.cy/article/132628"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "True Heart Café (Voice for Autism)",
+    "text": "A café in central Nicosia, an initiative of the NGO Voice for Autism, that gives young people on the autism spectrum paid work and vocational training, with profits reinvested in training. Opened in May 2026 as the country’s first registered social enterprise, it employs 18 people with support needs who completed its training.",
+    "source": "Cyprus Mail, 2026",
+    "url": "https://cyprus-mail.com/2026/05/15/cyprus-opens-its-first-social-enterprise-with-the-launch-of-true-heart-cafe"
+   },
+   {
+    "standard": "Health",
+    "name": "Thalpori Elderly Care Home Ltd",
+    "text": "A care home that provides care, nursing and rehabilitation services for older people and in 2026 became Cyprus’s first registered general-purpose social enterprise, receiving a €10,000 state grant to expand those services and develop intergenerational programmes in the community.",
+    "source": "Cyprus Mail, 2026",
+    "url": "https://cyprus-mail.com/2026/12/01/four-social-enterprises-registered-in-cyprus-in-2026"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "23%",
+  "gap_text": "Of Cypriots lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 98.6,
+   "display": "98.6%",
+   "note": "Not food insecure; 1.4% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CY"
+  },
+  {
+   "name": "Water",
+   "value": 99.7,
+   "display": "99.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CY"
+  },
+  {
+   "name": "Shelter",
+   "value": 77.0,
+   "display": "77%",
+   "note": "Safely managed sanitation; 0.3% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CY"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CY"
+  },
+  {
+   "name": "Education",
+   "value": 89.8,
+   "display": "89.8",
+   "note": "89.8% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CY"
+  },
+  {
+   "name": "Health",
+   "value": 76.0,
+   "display": "76",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~CYP"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 86.1,
+   "display": "86.1%",
+   "note": "Above the national poverty line; 13.9% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CY"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-02",
+   "label": "2 Oct 2026",
+   "title": "Cyprus receives nearly €120m from EU recovery fund after meeting targets",
+   "highlight": "€120m",
+   "url": "https://cyprus-mail.com/2026/10/02/cyprus-receives-nearly-e120m-from-eu-recovery-fund-after-meeting-targets",
+   "source": "Cyprus Mail"
+  },
+  {
+   "date": "2026-03-18",
+   "label": "18 Mar 2026",
+   "title": "Cyprus achieves record €372 million EIB Group financing in 2025, including new €125 million loan for public school modernisation",
+   "highlight": "€125 million",
+   "url": "https://www.eib.org/en/press/all/2026-100-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-03-12",
+   "label": "12 Mar 2026",
+   "title": "Commission disburses €21.2 million to Cyprus under NextGenerationEU",
+   "highlight": "€21.2 million",
+   "url": "https://cyprus.representation.ec.europa.eu/news/commission-disburses-eu212-million-cyprus-under-nextgenerationeu-2026-03-12_en",
+   "source": "European Commission Representation in Cyprus"
+  },
+  {
+   "date": "2026-01-22",
+   "label": "22 Jan 2026",
+   "title": "Finance Minister hails historic €16.5 billion demand for Cyprus bond",
+   "highlight": "",
+   "url": "https://cyprus-mail.com/2026/01/22/finance-minister-hails-historic-e16-5-billion-demand-for-cyprus-bond",
+   "source": "Cyprus Mail"
+  },
+  {
+   "date": "2025-09-26",
+   "label": "26 Sep 2025",
+   "title": "EIB, Finance Ministry and CING sign agreements for additional €55m funding for Cyprus",
+   "highlight": "€55m",
+   "url": "https://www.cbn.com.cy/article/119445/eib-finance-ministry-and-cing-sign-agreements-for-additional-55m-funding-for-cyprus",
+   "source": "Cyprus Business Now"
+  },
+  {
+   "date": "2025-08-01",
+   "label": "1 Aug 2025",
+   "title": "Commission disburses €37 million to Cyprus under NextGenerationEU",
+   "highlight": "€37 million",
+   "url": "https://cyprus.representation.ec.europa.eu/news/commission-disburses-eu37-million-cyprus-under-nextgenerationeu-2025-08-01_en",
+   "source": "European Commission Representation in Cyprus"
+  },
+  {
+   "date": "2025-07-31",
+   "label": "31 Jul 2025",
+   "title": "Cyprus unlocks €100 million from EIB to fund road and transport projects",
+   "highlight": "€100 million",
+   "url": "https://cyprus-mail.com/2025/07/31/eib-vice-president-in-cyprus-for-e100-million-road-infrastructure-loan-signing",
+   "source": "Cyprus Mail"
+  },
+  {
+   "date": "2025-04-02",
+   "label": "2 Apr 2025",
+   "title": "Commission disburses the third payment of €76.9 million to Cyprus under the Recovery and Resilience Facility",
+   "highlight": "€76.9 million",
+   "url": "https://cyprus.representation.ec.europa.eu/news/commission-disburses-third-payment-eu769-million-cyprus-under-recovery-and-resilience-facility-2025-04-02_en",
+   "source": "European Commission Representation in Cyprus"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-29T04:32Z",
+ "reviewed": "2026-12-05T11:24Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cy.svg",
+   "alt": "The flag of Cyprus: white, with a copper-coloured map of the island at the centre above two crossed olive-green olive branches",
+   "flag": true
+  },
+  {
+   "kicker": "National plant",
+   "title": "The Cyprus cyclamen",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cyprus-cyclamen.svg",
+   "alt": "Cyprus cyclamen flowers nodding on curved stems, their petals swept upward, above two heart-shaped marbled leaves, engraved in gold on deep teal",
+   "source": "Press and Information Office, Cyprus at a Glance, 2018",
+   "url": "https://publications.gov.cy/assets/user/publications/GAAG/CAAG_EN_2018/CAAG_EN_2018.pdf"
+  },
+  {
+   "kicker": "National animal",
+   "title": "The mouflon",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cyprus-mouflon.svg",
+   "alt": "A Cyprus mouflon ram standing on a rock, with its great curved horns, engraved in gold on deep teal",
+   "source": "Deputy Ministry of Tourism, Visit Cyprus, 2025",
+   "url": "https://www.visitcyprus.com/discover-cyprus/nature/"
+  },
+  {
+   "kicker": "Emblem of the Republic",
+   "title": "The dove and the olive branch",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cyprus-dove.svg",
+   "alt": "A dove carrying an olive branch in its beak, on the shield of the emblem, braced by two olive branches, engraved in gold on deep teal",
+   "source": "Press and Information Office, Cyprus at a Glance, 2018",
+   "url": "https://publications.gov.cy/assets/user/publications/GAAG/CAAG_EN_2018/CAAG_EN_2018.pdf"
+  },
+  {
+   "kicker": "1960",
+   "title": "1 October",
+   "mark": "1"
+  }
+ ],
+ "brief": {
+  "about": "The Cyprus Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Cyprus Blueprint · In brief",
+  "heading": "From rescue to record EIB financing. Shelter still out of reach.",
+  "text": "Cyprus concluded its ESM financial assistance programme in 2016 after drawing €6.3 billion, issued its first ten-year sustainable bond, of €1 billion, in 2023, and received a record €372 million of EIB Group financing in 2025. Everyone has electricity, 99.7% have safely managed drinking water (2024), 99% cook with clean fuels (2024), 98.6% are not moderately or severely food insecure (2024) and 89.8% of children read a simple text by the end of primary school (2021). Shelter is furthest from reach: 77% have safely managed sanitation (2024). The Blueprint: finance built on Cyprus’s sun, its forests and the investors its sustainable bond has already drawn can bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Cyprus",
+   "url": "https://perfectnations.com/blueprints/cyprus/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "ESM, 2016 (the end of the ESM programme and the €6.3 billion drawn)",
+    "url": "https://www.esm.europa.eu/press-releases/cyprus-successfully-exits-esm-programme"
+   },
+   {
+    "text": "IMF, 2023 (Cyprus’s first ten-year sustainable bond, of €1 billion)",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1cypea2023001.pdf"
+   },
+   {
+    "text": "EIB, 2026 (a record €372 million of EIB Group financing in 2025)",
+    "url": "https://www.eib.org/en/press/all/2026-101-cyprus-achieves-record-eur372-million-eib-group-financing-in-2025-including-new-eur125-million-loan-for-public-school-modernisation"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CY"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

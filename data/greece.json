@@ -1,0 +1,616 @@
+{
+ "nation": "Greece",
+ "page_version": "1.0",
+ "updated": "2026-12-28",
+ "steward": {
+  "name": "Sofia Papadaki",
+  "role": "Nation Steward of Greece"
+ },
+ "population": 10413962,
+ "hero": {
+  "lead": "A nation of 10.4 million with a €35.95 billion recovery and resilience plan, where public debt is 146.6% of GDP and the IMF projects growth of 1.8% this year.",
+  "stats": [
+   {
+    "value": "€35.95bn",
+    "label": "EU recovery and resilience plan"
+   },
+   {
+    "value": "146.6%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.8%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From the ESM exit to island power lines.",
+  "record": [
+   {
+    "value": "€35.95bn",
+    "money": true,
+    "text": "Recovery and resilience plan, total allocation: €18.22 billion in grants and €17.73 billion in loans, as stated on 23 April 2026",
+    "source": "Greece 2.0, 2026",
+    "url": "https://greece20.gov.gr/en/commission-disburses-e1-18-billion-to-greece-under-nextgenerationeu/"
+   },
+   {
+    "value": "€24.6bn",
+    "money": true,
+    "text": "Received under the Recovery and Resilience Facility by 23 April 2026, 68.5% of the total allocation",
+    "source": "Greece 2.0, 2026",
+    "url": "https://greece20.gov.gr/en/commission-disburses-e1-18-billion-to-greece-under-nextgenerationeu/"
+   },
+   {
+    "value": "146.6%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/GRC"
+   },
+   {
+    "value": "1.8%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/GRC"
+   }
+  ],
+  "register": [
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Dodecanese interconnection, phase 1: EU grant",
+    "detail": "European Commission (CINEA) · Public Sector Loan Facility · announced 16 November 2026 · phase 1 budget €2.54bn",
+    "amount": "€228.9M",
+    "money": true,
+    "note": "Alongside a €1.53 billion EIB loan and a €534 million grant from the Greek Decarbonisation Fund",
+    "text": "An EU grant for the first phase of the link joining the Dodecanese islands to the mainland grid: a High Voltage Direct Current submarine link from Corinth to Kos with two AC/DC converter stations, delivered by the Independent Power Transmission Operator (IPTO). It serves the energy standard, and the agency expects phase 1 to cut CO₂ emissions by around 7.7 million tonnes over 25 years and to create 40 permanent jobs.",
+    "by": [
+     "European Commission (CINEA)"
+    ],
+    "url": "https://cinea.ec.europa.eu/news-events/news/greek-dodecanese-islands-will-be-connected-mainland-grid-thanks-eur2289-million-eu-grant-2026-11-16_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Loan for agriculture and bioeconomy SMEs and mid-caps, via Piraeus Bank",
+    "detail": "EIB · signed 3 July 2026 · on-lending through Piraeus Bank · at least 30% for climate action and environmental sustainability",
+    "amount": "€100M",
+    "money": true,
+    "note": "Listed in the EIB pipeline at about €200 million; €100 million signed",
+    "text": "An EIB loan to Piraeus Bank to on-lend to small and mid-sized firms active in agriculture and the bioeconomy, including green projects and firms that promote youth employment. It serves the food and livelihood standards.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/fr/projects/all/20240790"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Union · Recovery and Resilience Facility · €18.22bn in grants and €17.73bn in loans · €24.6bn received by 23 April 2026",
+    "amount": "€35.95bn",
+    "money": true,
+    "note": "Seventh payment of €1.18 billion disbursed on 23 April 2026, after the request submitted on 19 December 2025",
+    "text": "EU funding, in grants and loans, for the reforms and investments agreed in Greece 2.0, the national recovery and resilience plan. By 23 April 2026 Greece had received €24.6 billion, 68.5% of its total allocation of €35.95 billion.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://greece20.gov.gr/en/commission-disburses-e1-18-billion-to-greece-under-nextgenerationeu/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Dodecanese interconnection: EIB loan to IPTO",
+    "detail": "EIB · €600M signed 5 February 2026 · proposed EIB finance about €1.9bn · total cost about €2,548M",
+    "amount": "€600M",
+    "money": true,
+    "note": "The first signature under a proposed EIB financing of about €1.9 billion",
+    "text": "An EIB loan to the Independent Power Transmission Operator to connect Kos, Rhodes and Karpathos to the mainland grid, with converter stations, HVDC submarine cables and new substations. It serves the energy standard by replacing diesel and heavy fuel oil generation, improving security of supply and opening the islands to more renewable power.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250177"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Loan for agriculture and bioeconomy SMEs and mid-caps, via National Bank of Greece",
+    "detail": "EIB · signed 28 January 2026 · first tranche of up to €200M · at least 30% for climate action and environmental sustainability",
+    "amount": "€100M",
+    "money": true,
+    "note": "The first €100 million tranche of up to €200 million approved for the programme",
+    "text": "An EIB loan to the National Bank of Greece to on-lend to small and mid-sized firms in agriculture and the bioeconomy, with a significant share for green investments, including water management and sustainable farming. It serves the food and livelihood standards.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20240791"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "North East Aegean interconnection: EIB loan to IPTO",
+    "detail": "EIB · signed in three tranches, 17 December 2025 to 26 January 2026 · total cost about €1,628M",
+    "amount": "€490M",
+    "money": true,
+    "note": "Tranches of €50 million, €238 million and €202 million",
+    "text": "An EIB loan to the Independent Power Transmission Operator to connect Lemnos, Lesvos, Chios, Samos and Skyros to the mainland transmission grid, and to the Dodecanese grid through Kos. It serves the energy standard by ending the islands’ electrical isolation and their reliance on diesel and heavy fuel oil power stations.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250178"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Water and wastewater upgrade in Attica, EYDAP",
+    "detail": "EIB · signed 25 July 2025 · up to 50% of a €514M investment programme, 2025 to 2030",
+    "amount": "€250M",
+    "money": true,
+    "note": "Water services for more than 4 million residents in the Attica region",
+    "text": "An EIB loan to the Athens Water Supply and Sewerage Company (EYDAP) for network replacement, treatment plant upgrades, smart meters and energy efficiency. It serves the water and shelter standards, with more drought-resilient water supply and wastewater services for more than 4 million residents.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20240748"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Antonis Tritsis programme: green and sustainable urban development",
+    "detail": "EIB · signing announced 18 June 2025 · loan to the Consignment Deposits and Loans Fund (CDLF), which lends to municipalities",
+    "amount": "€500M",
+    "money": true,
+    "note": "Takes the EIB’s total support for the Antonis Tritsis programme to €1 billion",
+    "text": "An EIB loan to the Consignment Deposits and Loans Fund for hundreds of projects in Greek cities and towns: water and wastewater management, anti-seismic measures in schools, energy-efficient public buildings, waste and recycling, and climate-resilient roads. It serves the water, education and energy standards.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-245-the-eib-strengthens-its-support-for-green-and-sustainable-urban-development-in-greece-with-a-new-eur500-million-financing-agreement-in-partnership-with-the-consignment-deposits-and-loans-fund-cdlf"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "University of Crete student accommodation, public-private partnership",
+    "detail": "EIB · signed 20 March 2025 · promoter: Hellenic Republic · total cost about €243M · two campuses",
+    "amount": "€95M",
+    "money": true,
+    "note": "Energy-efficient student dormitories, in the EIB Group’s 2025 results for Greece",
+    "text": "An EIB loan for the design, construction, financing and operation of student accommodation and other facilities on two campuses of the University of Crete. It serves the education and shelter standards.",
+    "by": [
+     "European Investment Bank"
+    ],
+    "url": "https://www.eib.org/en/projects/pipelines/all/20230788"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "€61.9bn",
+    "money": true,
+    "title": "The ESM programme completed",
+    "text": "Greece completed the ESM programme on 20 August 2018; the ESM disbursed a total of €61.9 billion, out of a maximum programme volume of €86 billion.",
+    "source": "European Stability Mechanism, 2026",
+    "url": "https://www.esm.europa.eu/assistance/greece"
+   },
+   {
+    "year": "2021",
+    "figure": "€18.22bn",
+    "money": true,
+    "title": "A recovery plan with the EU",
+    "text": "EU recovery and resilience grants of €18.22 billion and loans of €17.73 billion, under the plan approved by the Council on 13 July 2021 and since amended.",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/greeces-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2022",
+    "figure": "2 years",
+    "money": false,
+    "title": "IMF loans repaid early",
+    "text": "Greece repaid its loans from the International Monetary Fund two years ahead of schedule, in 2022.",
+    "source": "European Stability Mechanism, 2026",
+    "url": "https://www.esm.europa.eu/press-releases/esm-and-efsf-waive-greeces-repayment-obligation-enabling-additional-early-repayment"
+   },
+   {
+    "year": "2024",
+    "figure": "€7.9bn",
+    "money": true,
+    "title": "Greek Loan Facility partly prepaid",
+    "text": "A prepayment of €7,935 million of Greek Loan Facility debt in December 2024, for the maturities due in 2026, 2027 and 2028.",
+    "source": "Ministry of Economy and Finance and PDMA, 2025",
+    "url": "https://minfin.gov.gr/wp-content/uploads/2025/06/Annual_Bulletin_2024EN.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "€250M",
+    "money": true,
+    "title": "Climate-resilient water for Attica",
+    "text": "An EIB framework with which EYDAP secures long-term financing for the first time, for its strategic investment plan serving more than 4 million residents of Attica.",
+    "source": "European Investment Bank, 2025",
+    "url": "https://www.eib.org/en/press/all/2025-316-eib-eur250-million-financing-supports-eydap-s-investment-programme-for-sustainable-and-climate-resilient-water-services-in-attica"
+   },
+   {
+    "year": "2026",
+    "figure": "€600M",
+    "money": true,
+    "title": "Linking the Dodecanese to the grid",
+    "text": "An EIB loan to IPTO, signed on 5 February 2026, to connect Kos, Rhodes and Karpathos to the transmission system and replace diesel and heavy fuel oil power.",
+    "source": "European Investment Bank, 2026",
+    "url": "https://www.eib.org/en/projects/all/20250177"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "10.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "12.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-greece-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-greece-300x225.jpg",
+    "alt": "A pedestrian street in central Athens, Greece, with neoclassical buildings, orange trees and café tables, the Acropolis in the distance and people seen only far away"
+   },
+   {
+    "name": "The Forest",
+    "figure": "36.9%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-greece-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-greece-300x225.jpg",
+    "alt": "Pine, fir and golden beech forest below limestone peaks in the Pindus mountains, with a clear stream, Greece"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "41.7%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-greece-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-greece-300x225.jpg",
+    "alt": "Olive groves and vines on terraced hillsides with a stone farmhouse and mountains beyond, in the Peloponnese, Greece"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "40.6%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-greece-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-greece-300x225.jpg",
+    "alt": "Wind turbines on a rocky mountain ridge above olive groves and the Aegean Sea, with power lines running down the slope, Greece"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "5,557 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-greece-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-greece-1-300x225.jpg",
+    "alt": "A clear turquoise mountain river under an old arched stone bridge in a green gorge of Epirus, Greece"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-10",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "The Digital Doctor’s Assistant",
+    "who": "IDIKA, for the Ministries of Health and Digital Governance",
+    "status": "Rolling out",
+    "text": "An AI assistant in the National Electronic Health Record answers doctors’ plain-language questions, typed or spoken, on a patient’s medicines and medical history.",
+    "source": "Ministry of Digital Governance, 30 October 2025",
+    "url": "https://www.mindigital.gr/archives/8044"
+   },
+   {
+    "standard": "Health",
+    "name": "MyHealth Agent, for citizens",
+    "who": "IDIKA, for the Ministries of Health and Digital Governance",
+    "status": "Rolling out",
+    "text": "An AI assistant in the myHealth app answers citizens’ questions, typed or spoken, on their own prescriptions, test results, referrals and vaccinations.",
+    "source": "Ministries of Health and of Digital Governance and Artificial Intelligence, 11 December 2025",
+    "url": "https://www.mindigital.gr/archives/8210"
+   },
+   {
+    "standard": "Enablers",
+    "name": "mAigov, the gov.gr assistant",
+    "who": "Ministry of Digital Governance",
+    "status": "In use",
+    "text": "A chatbot on gov.gr, the first large-scale AI application in the Greek public sector, answers people’s questions in the 24 official EU languages and Albanian.",
+    "source": "Ministry of Digital Governance, 26 April 2024",
+    "url": "https://www.mindigital.gr/archives/6071",
+    "figure": "Almost 700,000",
+    "label": "questions since it began"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Greece.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Boroume",
+    "text": "A non-profit that matches surplus food that would otherwise go to waste with people in need, through one of the largest food aid networks in Greece. It matches an average of 24,400 meals a day with people in need and works with over 650 non-profits across the country.",
+    "source": "Stavros Niarchos Foundation",
+    "url": "https://www.snf.org/en/news-stories/stories/boroume-saving-food-to-save-people-from-hunger/"
+   },
+   {
+    "standard": "Food",
+    "name": "Food Bank Greece",
+    "text": "Founded in 1995 and a member of the European Food Banks Federation, it collects surplus food from supermarkets, food manufacturers and agricultural cooperatives and distributes it to charities that support households and soup kitchens. It works with 324 institutions and, with support from The Hellenic Initiative, has helped provide over 1.8 million meals to vulnerable families.",
+    "source": "Greek City Times, 2025",
+    "url": "https://greekcitytimes.com/2025/11/27/thi-food-bank-greece-support/"
+   },
+   {
+    "standard": "Energy",
+    "name": "Electra Energy Cooperative",
+    "text": "A certified social cooperative in Athens, founded in 2016, that helps citizens found and run energy communities across Greece and renovates homes for vulnerable households. Since 2025 it has been a partner in SPETE, one of the enablers of the European Commission’s Support Service for Citizen-led Renovation.",
+    "source": "European Commission, 2026",
+    "url": "https://citizen-led-renovation.ec.europa.eu/enablers/spete-greece_en"
+   },
+   {
+    "standard": "Energy",
+    "name": "Hyperion Energy Community",
+    "text": "A citizen energy community in Athens with 123 members and a 500 kWp solar park for self-consumption, and a founding member of the national coalition of energy communities. Its current project aims to help 20 energy-vulnerable women in Athens address energy poverty.",
+    "source": "EU Energy Poverty Advisory Hub, 2026",
+    "url": "https://energy-poverty.ec.europa.eu/system/files/2026-04/3.%20Sandy%20EPAH%202026%20-%20Energy%20poverty%20Greece%20-%20G4P%20_%20COMET.pptx.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Shedia",
+    "text": "Greece’s street paper, launched in Athens in March 2013 and sold by a network of 120 to 150 vendors in Athens and Thessaloniki, all direct victims of the socio-economic crisis; in 2023 it was the largest-selling Greek monthly magazine. It has added a restaurant, whose first cooks came from its vendors and social organisations, and upcycling workshops that turn unsold copies into products for sale.",
+    "source": "Homeless World Cup, 2023",
+    "url": "https://www.homelessworldcup.org/stories/celebrating-10-years-of-shedia"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Livelihood",
+  "gap": "18.8%",
+  "gap_text": "Of Greeks live below the national poverty line.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 93.4,
+   "display": "93.4%",
+   "note": "Not food insecure; 6.6% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GR"
+  },
+  {
+   "name": "Water",
+   "value": 96.7,
+   "display": "96.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=GR"
+  },
+  {
+   "name": "Shelter",
+   "value": 92.9,
+   "display": "92.9%",
+   "note": "Safely managed sanitation; 0.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=GR"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GR"
+  },
+  {
+   "name": "Education",
+   "value": 92.3,
+   "display": "92.3",
+   "note": "92.3% of children read a simple text by the end of primary school; 2001, dated",
+   "source": "World Bank, 2001",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=GR"
+  },
+  {
+   "name": "Health",
+   "value": 77.0,
+   "display": "77",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~GRC"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 81.2,
+   "display": "81.2%",
+   "note": "Above the national poverty line; 18.8% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GR"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-23",
+   "label": "23 Dec 2026",
+   "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+   "highlight": "€38 billion",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "source": "European Commission"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "21 Dec 2026",
+   "title": "EIB provides €150 million to EYATH to modernise water infrastructure and strengthen water security in Thessaloniki",
+   "highlight": "€150 million",
+   "url": "https://www.eib.org/en/press/all/2026-529-eib-provides-eur150-million-to-eyath-to-modernise-water-infrastructure-and-strengthen-water-security-in-thessaloniki",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 Dec 2026",
+   "title": "EIB and Alpha Bank to unlock €200 million in new lending for Greece’s security and defence sector",
+   "highlight": "€200 million",
+   "url": "https://www.eib.org/en/press/all/2026-502-eib-and-alpha-bank-to-unlock-eur200-million-in-new-lending-for-greece-s-security-and-defence-sector",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "The Greek Dodecanese islands will be connected to the mainland grid thanks to a €228.9 million EU grant",
+   "highlight": "€228.9 million",
+   "url": "https://cinea.ec.europa.eu/news-events/news/greek-dodecanese-islands-will-be-connected-mainland-grid-thanks-eur2289-million-eu-grant-2026-11-16_en",
+   "source": "European Commission (CINEA)"
+  },
+  {
+   "date": "2026-09-18",
+   "label": "18 Sep 2026",
+   "title": "Greece: EIB and National Bank of Greece join forces to boost financing for security and defence businesses",
+   "highlight": "",
+   "url": "https://www.eib.org/fr/press/all/2026-297-eib-and-national-bank-of-greece-join-forces-to-boost-financing-for-security-and-defence-businesses",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-06-05",
+   "label": "5 Jun 2026",
+   "title": "Greece gets green light to repay €6.95bn of bailout loans early",
+   "highlight": "€6.95bn",
+   "url": "https://euronews.com/business/2026/06/05/greece-gets-green-light-to-repay-695bn-of-bailout-loans-early",
+   "source": "Euronews"
+  },
+  {
+   "date": "2026-04-23",
+   "label": "23 Apr 2026",
+   "title": "Commission disburses €1.18 billion to Greece under NextGenerationEU",
+   "highlight": "€1.18 billion",
+   "url": "https://greece20.gov.gr/en/commission-disburses-e1-18-billion-to-greece-under-nextgenerationeu",
+   "source": "Greece 2.0"
+  },
+  {
+   "date": "2026-02-12",
+   "label": "12 Feb 2026",
+   "title": "EIB and Greek TSO agree on €1.9B financing for Dodecanese interconnection",
+   "highlight": "€1.9B",
+   "url": "https://www.offshore-energy.biz/eib-and-greek-tso-agree-on-e1-9b-financing-for-dodecanese-interconnection/",
+   "source": "Offshore Energy"
+  }
+ ],
+ "dispatches": [
+  {
+   "no": 54,
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "author": "steward",
+   "title": "EU awards €228.9 million grant to link the Dodecanese to Greece’s grid",
+   "summary": "On 16 November 2026 the European Commission announced a €228.9 million EU grant, paired with a €1.53 billion European Investment Bank loan, for the first phase of the subsea link joining the Dodecanese islands to the Greek mainland grid.",
+   "body": [
+    "On 16 November 2026 the European Climate, Infrastructure and Environment Executive Agency (CINEA) announced that the Dodecanese islands will be connected to the Greek mainland grid with the support of a €228.9 million EU grant. The chairman of the Independent Power Transmission Operator (IPTO), which delivers the project, called it the largest grant awarded to date under this EU funding programme.",
+    "The grant comes from the Public Sector Loan Facility, part of the EU’s Just Transition Mechanism, which pairs EU grants with loans from the European Investment Bank. Phase 1 has an estimated budget of €2.54 billion: the €228.9 million EU grant, a €1.53 billion EIB loan and a €534 million grant from the Greek Decarbonisation Fund. The announcement does not state the loan’s tenor or rate, or when the grant agreement is signed.",
+    "The money finances the first of two phases of the interconnection: a High Voltage Direct Current (HVDC) submarine link between the mainland at Corinth and the island of Kos, together with two AC/DC converter stations and the associated transmission infrastructure. The agency expects phase 1 alone to cut CO₂ emissions by around 7.7 million tonnes over 25 years, roughly 309,000 tonnes a year, and to create 40 permanent jobs.",
+    "It moves energy, one of the BASE standards: islands that are electrically isolated today gain a link to the national grid, and the agency expects the project to replace oil-fired generation with a cleaner, more efficient electricity supply.",
+    "The structure could work for another nation. Cyprus, another island member state of the European Union, could pair an EU grant with a long-term EIB loan in the same way to finance the modernisation of its grid."
+   ],
+   "sources": [
+    {
+     "label": "European Commission, CINEA: The Greek Dodecanese islands will be connected to the mainland grid thanks to a €228.9 million EU grant (16 November 2026)",
+     "url": "https://cinea.ec.europa.eu/news-events/news/greek-dodecanese-islands-will-be-connected-mainland-grid-thanks-eur2289-million-eu-grant-2026-11-16_en"
+    }
+   ]
+  }
+ ],
+ "checked": "2026-12-29T04:32Z",
+ "reviewed": "2026-11-17T07:40Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/gr.svg",
+   "alt": "The flag of Greece: nine horizontal stripes of equal width, five blue and four white, alternating, with a white cross on a blue square in the upper corner by the staff",
+   "flag": true
+  },
+  {
+   "kicker": "On the national emblem",
+   "title": "The laurel branches",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/greece-laurel.svg",
+   "alt": "Two laurel branches, their stems crossed at the base, curving up to form a wreath, as they surround the shield of the national emblem, engraved in gold on deep teal",
+   "source": "Presidency of the Hellenic Republic, 2026",
+   "url": "https://www.presidency.gr/en/presidency/the-national-emblem/"
+  },
+  {
+   "kicker": "On the national emblem",
+   "title": "The white cross",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/greece-cross.svg",
+   "alt": "The shield of the national emblem, a white cross on a blue field shown in heraldic hatching, engraved in gold on deep teal",
+   "source": "Presidency of the Hellenic Republic, 2026",
+   "url": "https://www.presidency.gr/en/presidency/the-national-emblem/"
+  },
+  {
+   "kicker": "Eleftheria i Thanatos",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/greece-stripes.svg",
+   "alt": "The nine stripes of the flag, one for each syllable of the motto, flying from a staff topped by a cross, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs of Greece, 2026",
+   "url": "https://www.mfa.gr/missionsabroad/en/about-greece/government-and-politics/state-symbols.html"
+  },
+  {
+   "kicker": "1821",
+   "title": "25 March",
+   "mark": "25"
+  }
+ ],
+ "brief": {
+  "about": "The Greece Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Greece Blueprint · In brief",
+  "heading": "Repaying ahead of schedule. Livelihood still out of reach.",
+  "text": "Greece completed its ESM programme on 20 August 2018, with €61.9 billion disbursed; it prepaid €7.9 billion of Greek Loan Facility loans in December 2024, and its EU recovery plan carries €18.22 billion in grants and €17.73 billion in loans. Everyone has electricity and clean cooking fuels; safely managed drinking water reaches 96.7% and sanitation 92.9% (2024), and 93.4% are free of moderate or severe food insecurity (2023). Livelihood is furthest from reach: 18.8% live below the national poverty line (2021). The Blueprint: finance built on Greece’s sun, sea, islands and heritage can bring a living income to every household.",
+  "link": {
+   "text": "The Data Room for Greece",
+   "url": "https://perfectnations.com/blueprints/greece/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "European Stability Mechanism, 2026 (the ESM programme completed on 20 August 2018; €61.9 billion disbursed)",
+    "url": "https://www.esm.europa.eu/assistance/greece"
+   },
+   {
+    "text": "Ministry of Economy and Finance and PDMA, 2025 (a prepayment of €7,935 million of Greek Loan Facility loans in December 2024)",
+    "url": "https://minfin.gov.gr/wp-content/uploads/2025/06/Annual_Bulletin_2024EN.pdf"
+   },
+   {
+    "text": "European Commission, 2026 (the recovery and resilience plan: €18.22 billion in grants and €17.73 billion in loans; approved by the Council on 13 July 2021 and since amended)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/greeces-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "World Bank, 2021 (share below the national poverty line: 18.8%)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GR"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

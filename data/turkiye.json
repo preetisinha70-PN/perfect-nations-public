@@ -1,0 +1,1195 @@
+{
+ "nation": "Türkiye",
+ "page_version": "1.0",
+ "updated": "2026-12-29",
+ "steward": {
+  "name": "Elif Aydın",
+  "role": "Nation Steward of Türkiye"
+ },
+ "population": 85878556,
+ "hero": {
+  "lead": "A nation of 86 million bridging Europe and Asia, where the World Bank approved $2 billion in March 2026 for rail across the Istanbul Strait and public debt stood at 23.7% of GDP in 2025.",
+  "stats": [
+   {
+    "value": "$2bn",
+    "label": "World Bank rail financing, March 2026"
+   },
+   {
+    "value": "23.7%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.7%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Exposed to earthquakes, financing approved.",
+  "lead": "Six landmarks in how development partners and bond investors finance Türkiye’s development, from 2016 to 2026, each with its source.",
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$250M",
+    "money": true,
+    "title": "Geothermal energy development",
+    "text": "Announced on 1 November 2016: an IBRD loan and a US$39.8 million Clean Technology Fund grant, approved by the World Bank’s Board for a geothermal development project.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2016/10/31/turkey-to-expand-renewable-geothermal-energy-generation-with-world-bank-support"
+   },
+   {
+    "year": "2021",
+    "figure": "$265M",
+    "money": true,
+    "title": "Earthquake resilience and energy efficiency",
+    "text": "Approved on 9 June 2021 by the World Bank: a loan to better insulate, strengthen or reconstruct more than 140 schools, dormitories, hospitals and government buildings.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/06/09/world-bank-provides-265-million-boost-to-improve-earthquake-resilience-and-energy-efficiency-of-public-buildings-in-turk"
+   },
+   {
+    "year": "2023",
+    "figure": "$2.5bn",
+    "money": true,
+    "title": "A green bond in international markets",
+    "text": "Announced on 6 April 2023: a seven-year green bond, the Treasury’s first ESG bond issuance in the international capital markets.",
+    "source": "Ministry of Treasury and Finance",
+    "url": "https://ms.hmb.gov.tr/uploads/sites/2/2023/04/20230406_Press-Release.pdf"
+   },
+   {
+    "year": "2023",
+    "figure": "$1bn",
+    "money": true,
+    "title": "Recovery after the earthquakes",
+    "text": "Approved on 27 June 2023 by the World Bank Board: financing to support efforts to restore essential public services and resilient rural housing in earthquake-hit areas.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/06/27/world-bank-approves-1-billion-for-turkiye-to-help-restore-rural-homes-and-essential-public-services-to-people-in-earthqu"
+   },
+   {
+    "year": "2024",
+    "figure": "$660M",
+    "money": true,
+    "title": "Electric rail on the Middle Corridor",
+    "text": "Approved on 5 December 2024 by the World Bank Board: financing for a project to expand connectivity between Divriği and Kars via a 660-kilometre, fully electrified line.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/12/05/world-bank-approves-660-million-for-turkiye-to-expand-low-carbon-rail-network-to-boost-growth-and-jobs"
+   },
+   {
+    "year": "2026",
+    "figure": "$2bn",
+    "money": true,
+    "title": "Rail across the Istanbul Strait",
+    "text": "Announced on 31 March 2026: a World Bank loan approved for the Istanbul North Rail Crossing, leading six multilateral development banks in providing $6.75 billion.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/world-bank-approves-2-billion-financing-to-strengthen-turkiye-rail-connectivity-across-the-istanbul-strait"
+   }
+  ],
+  "record": [
+   {
+    "value": "$2bn",
+    "money": true,
+    "text": "World Bank financing for rail connectivity across the Istanbul Strait, March 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/world-bank-approves-2-billion-financing-to-strengthen-turkiye-rail-connectivity-across-the-istanbul-strait"
+   },
+   {
+    "value": "$700M",
+    "money": true,
+    "text": "World Bank financing for nine disaster-resilient university hospitals with 4,021 beds, October 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/10/30/turkiye-to-invest-in-disaster-resilient-university-hospitals-to-protect-access-to"
+   },
+   {
+    "value": "$1.5bn",
+    "money": true,
+    "text": "Ten-year sustainable bond of the Treasury, September 2026",
+    "source": "Ministry of Treasury and Finance, 2026",
+    "url": "https://ms.hmb.gov.tr/uploads/sites/2/2026/09/20260924_Press-Release-512b2c07e2a98de6.pdf"
+   },
+   {
+    "value": "$411M",
+    "money": true,
+    "text": "Education financing for students and teachers, December 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/18/transforming-education-in-turkiye-equipping-students-and-teachers-for-tomorrow-s-careers"
+   },
+   {
+    "value": "23.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/TUR"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Priced",
+    "tone": "active",
+    "name": "Green bond in euros due 2034",
+    "detail": "announced 19 November 2026 · ESG bond (green) · due 25 November 2034 · coupon 5.850% · yield 6.125% · proceeds to be credited 25 November 2026 · demand close to three times the issue size · Bank of America, BBVA, Deutsche Bank and J.P. Morgan mandated",
+    "amount": "1.25 billion euros",
+    "money": true,
+    "note": "The Treasury’s release (in Turkish, “1,25 milyar avro”) names no eligible project categories",
+    "text": "A euro ESG bond (green) of the Republic of Türkiye, due 2034. The Treasury’s release names no eligible project categories, so the bond is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Republic of Türkiye",
+     "Ministry of Treasury and Finance"
+    ],
+    "url": "https://ms.hmb.gov.tr/uploads/2026/11/20261119_Basin-Duyurusu-4fcd6787a27020fc.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ten-year sustainable bond in US dollars",
+    "detail": "Ministry of Treasury and Finance · announced 23 September 2026 · proceeds received 30 September 2026 · due 30 January 2037 · coupon 7.500% · yield 7.650% · orders more than three times the issue size from over 100 accounts",
+    "amount": "$1.5bn",
+    "money": true,
+    "note": "The Treasury’s second ESG bond in international markets, and its first since 2023",
+    "text": "A dollar ESG bond (Sustainable) of the Republic of Türkiye, due 2037. The Treasury’s release names no eligible project categories, so the bond is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Republic of Türkiye",
+     "Ministry of Treasury and Finance"
+    ],
+    "url": "https://ms.hmb.gov.tr/uploads/sites/2/2026/09/20260924_Press-Release-512b2c07e2a98de6.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven-year green bond in US dollars",
+    "detail": "Ministry of Treasury and Finance · announced 5 April 2023 · issue date 13 April 2023 · due 13 July 2030 · coupon 9.125% · issue price 99.117% · net proceeds $2.476bn",
+    "amount": "$2.5bn",
+    "money": true,
+    "note": "The first green bond of the Republic of Türkiye; an older instrument, due 2030",
+    "text": "The inaugural green bond of the Republic of Türkiye, registered with the US SEC. In the Treasury’s 2024 allocation report, 12.83% of the allocation went to sustainable water and wastewater management, with more than 1.4 million people to gain improved sanitation, which carries the shelter and water standards; 56.39% went to clean transportation.",
+    "by": [
+     "Republic of Türkiye",
+     "Ministry of Treasury and Finance"
+    ],
+    "url": "https://ms.hmb.gov.tr/uploads/2024/09/MoTF-Green-Bond-Allocation-Report-2024.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "University Hospital Resilience Project",
+    "detail": "World Bank · approved 30 October 2026 · co-financed with $347 million from the AIIB · total $1.047 billion",
+    "amount": "$700M",
+    "money": true,
+    "note": "Nine university hospital buildings with 4,021 beds",
+    "text": "Builds nine modern, disaster-resilient university hospital buildings in Ağrı, Adana, Erzurum, İzmir, Kahramanmaraş, Kastamonu, Kayseri, Konya and Samsun, with 4,021 beds. It is expected to improve access to tertiary health services for an estimated 3.14 million people a year, which carries the health standard.",
+    "by": [
+     "World Bank",
+     "AIIB"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/10/30/turkiye-to-invest-in-disaster-resilient-university-hospitals-to-protect-access-to"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Transforming Industry with Technology (TransformIndustry)",
+    "detail": "World Bank · approved 27 October 2026 · long-term financing through participating financial institutions",
+    "amount": "$485M",
+    "money": true,
+    "note": "Financing for 280 firms; about 102,000 more and better-paid jobs expected",
+    "text": "Supports small and medium-size manufacturers in adopting digital and green technology, with financing for 280 firms and help for about 400 firms to prepare transformation plans. It is expected to generate about 102,000 more and better-paid jobs and promotes the participation of women-owned and women-led businesses, which carries the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/10/27/turkiye-strengthens-industrial-competitiveness-and-job-creation-through-digital-tr"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Agrifood Sector Transformation for Rural Jobs and Growth (TARGET)",
+    "detail": "World Bank Group · approved 24 September 2026 · P514478",
+    "amount": "$750M",
+    "money": true,
+    "note": "Expected to benefit about 225,000 farmers",
+    "text": "Strengthens agrifood value chains to bring investment, markets and rural jobs, including in less developed regions and for women and youth. It is expected to benefit about 225,000 farmers, which carries the food and livelihood standards.",
+    "by": [
+     "World Bank Group"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/turkiye-strengthens-agrifood-value-chains-boost-investment-markets-and-rural-jobs"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Earthquake recovery and resilient housing, additional financing",
+    "detail": "World Bank · approved 30 June 2026 · with €150 million of co-financing from the AFD · total €400 million · P180849, US$291 million",
+    "amount": "€250M",
+    "money": true,
+    "note": "3,000 more rural homes for families still living in temporary shelters",
+    "text": "An additional loan to the Türkiye Earthquake Recovery and Reconstruction Project, first approved in June 2023. It finances 3,000 additional rural homes for families still living in temporary shelters, homes for an additional 10,470 people in the earthquake-affected areas, which carries the shelter standard.",
+    "by": [
+     "World Bank",
+     "AFD"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/world-bank-provides-additional-financing-to-support-earthquake-recovery-and-resilient-housing-in-t-rkiye"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Distributed energy market transition, additional financing",
+    "detail": "World Bank · approved 15 June 2026 · two €200 million IBRD loans to TKYB and TSKB, guaranteed by the Republic of Türkiye · US$468.4 million equivalent",
+    "amount": "€400M",
+    "money": true,
+    "note": "1,579 MW of renewable capacity enabled, up from 963 MW, and 392 MWh of battery storage",
+    "text": "Additional financing for the distributed energy program approved in 2024, part of the Europe and Central Asia Renewable Energy Scale-up (ECARES) Program, now extended to onshore wind, new types of distributed solar and battery storage, which carries the energy standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/15/world-bank-group-backs-expansion-of-turkiye-s-distributed-renewable-energy-market"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Green and Future Cities Project",
+    "detail": "World Bank Group · approved, announced 5 June 2026 · through İller Bankası (ILBANK) with the guarantee of the Republic of Türkiye · Antalya and Konya · US$219.4 million",
+    "amount": "€191.5M",
+    "money": true,
+    "note": "Water supply, wastewater treatment and sanitation, with tramlines and energy efficiency",
+    "text": "A loan to modernise Antalya and Konya, implemented through İller Bankası. It finances upgrades to water supply, wastewater treatment and sanitation infrastructure, which carry the water and shelter standards, alongside public transport, energy efficiency and climate adaptation.",
+    "by": [
+     "World Bank Group",
+     "İller Bankası"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/05/world-bank-group-supports-resilient-municipal-infrastructure-to-modernize-cities-in-turkiye"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Rail connectivity across the Istanbul Strait",
+    "detail": "World Bank · Approved March 2026",
+    "amount": "$2bn",
+    "money": true,
+    "text": "Strengthens rail links between Europe and Asia across the Bosphorus.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/world-bank-approves-2-billion-financing-to-strengthen-turkiye-rail-connectivity-across-the-istanbul-strait"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Education for tomorrow’s careers",
+    "detail": "World Bank · December 2025",
+    "amount": "$411M",
+    "money": true,
+    "text": "Equips students and teachers for the careers ahead.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/18/transforming-education-in-turkiye-equipping-students-and-teachers-for-tomorrow-s-careers"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Access to Finance for Jobs and Growth (FINGROW)",
+    "detail": "World Bank · approved by the Board 15 December 2025 · IBRD guarantee (US$867.8 million equivalent) · backs a 10-year facility of up to €1.5 billion from international lenders to VakıfBank",
+    "amount": "€750M",
+    "money": true,
+    "note": "About 30,000 MSMEs, 15,000 of them women-led; up to 800,000 jobs",
+    "text": "An IBRD guarantee that mobilises up to €1.5 billion of commercial financing for micro, small and medium enterprises through VakıfBank, with a focus on women and youth and on underdeveloped and disaster-affected regions. It is expected to reach about 30,000 firms, including 15,000 women-led and 1,000 youth-led firms, which carries the livelihood standard.",
+    "by": [
+     "World Bank",
+     "VakıfBank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-scales-up-access-to-finance-and-job-creation-in-turkiye"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Eastern Türkiye Middle Corridor Railway",
+    "detail": "IBRD · Approved 5 December 2024",
+    "amount": "$660M",
+    "money": true,
+    "text": "Rail on the Middle Corridor to the Caucasus and Central Asia.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179128"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Small Industrial Estates Reconstruction",
+    "detail": "IBRD · Approved 29 July 2024",
+    "amount": "$600M",
+    "money": true,
+    "text": "Rebuilds industrial estates in the earthquake region.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P502837"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Distributed energy market transition (ECARES)",
+    "detail": "IBRD · Approved 28 March 2024",
+    "amount": "$664.4M",
+    "money": true,
+    "text": "Rooftop and distributed renewable power.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P176375"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Green Export Project",
+    "detail": "IBRD · Approved 22 February 2024",
+    "amount": "$654.9M",
+    "money": true,
+    "text": "Helps exporters meet green standards in their markets.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181436"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Türk Eximbank sustainable infrastructure and economic resilience loans",
+    "detail": "AIIB · signed 13 November 2026, Antalya · two sovereign-backed loans: $100 million for sustainable infrastructure and $200 million for economic resilience",
+    "amount": "$300M",
+    "money": true,
+    "note": "A portion is earmarked for borrowers in the 11 provinces affected by the 2023 earthquakes",
+    "text": "Two loans to Türk Eximbank, Türkiye’s official export credit agency. One gives private firms long-term finance for renewable energy, energy storage, energy efficiency, clean mobility and climate adaptation; the other gives liquidity to businesses, including small and medium-sized enterprises, which carries the energy and livelihood standards.",
+    "by": [
+     "AIIB",
+     "Türk Eximbank"
+    ],
+    "url": "https://www.aiib.org/en/news-events/news/2026/aiib-lends-turk-eximbank-usd300-million-for-sustainable-infrastructure-economic-resilience.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Water Efficiency and Climate Resilience for Results",
+    "detail": "AIIB · loan agreement signed, announced 24 April 2026 · results-based financing program · P001015",
+    "amount": "$500M",
+    "money": true,
+    "note": "Nearly 45,000 hectares and more than 540,000 people",
+    "text": "A results-based program with the Republic of Türkiye that upgrades irrigation with efficient pipelines and volumetric flow meters and strengthens flood risk management across priority river basins. It is expected to improve water management across nearly 45,000 hectares and benefit more than 540,000 people; it serves farming and flood protection, which carries the food standard, rather than drinking water.",
+    "by": [
+     "AIIB"
+    ],
+    "url": "https://www.aiib.org/en/news-events/news/2026/aiib-lend-usd-500-million-support-water-efficiency-climate-resilience-turkiye.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "ISMEP V, seismic risk mitigation for public facilities",
+    "detail": "Council of Europe Development Bank · approved 13 June 2025 · borrower: Government",
+    "amount": "€230M",
+    "money": true,
+    "note": "Includes the reconstruction of two critical public hospitals in Istanbul",
+    "text": "Part-finances earthquake preparedness in Istanbul, with a focus on the reconstruction of two critical public hospitals. Its beneficiaries are the 16 million inhabitants of Istanbul, including migrants and refugees, which carries the health standard.",
+    "by": [
+     "Council of Europe Development Bank"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/ismep-v-seismic-risk-mitigation-for-public-facilities/"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "DenizLeasing green economy financing (GEFF III)",
+    "detail": "EBRD · announced during COP31 in Antalya, November 2026 · up to €70.5 million from the EBRD and up to €4.5 million of concessional funding from the CIF Clean Technology Fund",
+    "amount": "€75M",
+    "money": true,
+    "note": "At least 30% for businesses in the regions hit by the 2023 earthquakes",
+    "text": "A new EBRD loan to Deniz Finansal Kiralama under the Türkiye Green Economy Financing Facility III, for investments in energy and resource efficiency, renewable energy and climate resilience. At least 30 per cent goes to businesses in the earthquake regions, and DenizLeasing aims to finance more women-led businesses, which carries the energy and livelihood standards.",
+    "by": [
+     "EBRD",
+     "Climate Investment Funds",
+     "DenizLeasing"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-loan-to-denizleasing-supports-green-finance-and-reconstruct.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Ak Lease green economy financing (GEFF III)",
+    "detail": "EBRD · 16 November 2026 · €47.4 million from the EBRD and €2.6 million of concessional financing from TaiwanICDF",
+    "amount": "€50M",
+    "money": true,
+    "note": "At least 30% for new leases in the regions affected by the 2023 earthquakes",
+    "text": "An EBRD loan to Ak Lease under the €1 billion Türkiye Green Economy Financing Facility III, for private companies investing in energy and resource efficiency and renewable energy. At least 30 per cent is earmarked for new leases in the earthquake regions, which carries the energy and livelihood standards.",
+    "by": [
+     "EBRD",
+     "TaiwanICDF",
+     "Ak Lease"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-ak-lease-expand-green-financing-in-tuerkiye.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "DenizBank women, youth and green finance package",
+    "detail": "EBRD · 12 November 2026 · up to €50 million under Women in Business II · up to €50 million under Youth in Business · up to €75 million under GEFF III (€70.5 million EBRD, €4.5 million Clean Technology Fund)",
+    "amount": "€175M",
+    "money": true,
+    "note": "Women and youth lending supported by the Türkiye Credit Guarantee Fund",
+    "text": "Longer-term loans through DenizBank to micro, small and medium-sized enterprises owned or led by women and to firms led by young entrepreneurs, including in the earthquake-affected regions, with green finance for businesses and individuals. At least 30 per cent of the green finance is earmarked for new loans in the earthquake regions, which carries the livelihood standard.",
+    "by": [
+     "EBRD",
+     "Clean Technology Fund",
+     "European Union",
+     "DenizBank"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-provides--175-million-financing-package-to-denizbank-in-tue.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "İş Leasing green investment and earthquake recovery (GEFF III)",
+    "detail": "EBRD · 23 October 2026 · financing package of up to €100 million",
+    "amount": "€100M",
+    "money": true,
+    "note": "At least 30% for the regions affected by the 2023 earthquakes",
+    "text": "An EBRD package to İş Finansal Kiralama under the Türkiye Green Economy Financing Facility III, for energy and resource efficiency, renewable energy and climate resilience. At least 30 per cent goes to the earthquake regions, and it seeks to broaden women’s access to green finance, which carries the energy and livelihood standards.",
+    "by": [
+     "EBRD",
+     "İş Leasing"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-green-investment-and-earthquake-recovery-through-is-leasing.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "TEB lending to women-led small businesses",
+    "detail": "EBRD · 24 September 2026 · under the €600 million Türkiye Women in Business II programme",
+    "amount": "€50M",
+    "money": true,
+    "note": "At least 70% of the lending to women-led MSMEs outside major cities",
+    "text": "An EBRD loan to Türk Ekonomi Bankası for women-owned and women-led micro, small and medium-sized enterprises, with at least 70 per cent of the lending outside the major cities and 35 per cent to new clients, which carries the livelihood standard.",
+    "by": [
+     "EBRD",
+     "Türk Ekonomi Bankası"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-loan-to-support-msmes-in-tuerkiye.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "DenizBank green bond",
+    "detail": "AIIB · nonsovereign · approved 16 December 2025 · five-year amortizing green bond, private placement · investment announced 10 September 2026",
+    "amount": "$100M",
+    "money": true,
+    "note": "Proceeds for climate mitigation projects of corporate, commercial and SME borrowers",
+    "text": "An AIIB investment in a five-year green bond of DenizBank. Its proceeds fund climate mitigation projects in renewable energy, energy efficiency, clean transportation and sustainable water and wastewater management, which carries the energy and water standards.",
+    "by": [
+     "AIIB",
+     "DenizBank"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2026/approved/turkiye-denizbank-green-bond-project.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Akbank digital gender bond",
+    "detail": "IFC · 3 December 2025 · Digitally Native Note, issued and settled the same day",
+    "amount": "$100M",
+    "money": true,
+    "note": "Described by the IFC as the world’s first digitally issued gender bond",
+    "text": "An IFC investment in a digitally issued gender bond of Akbank, with all proceeds going to projects that expand financing for women-owned small and medium enterprises, which carries the livelihood standard.",
+    "by": [
+     "IFC",
+     "Akbank"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2025/ifc-invests-in-world-s-first-digital-gender-bond-by-akbank-to-empower-women-in-t-r"
+   },
+   {
+    "cat": "multi",
+    "status": "Committed",
+    "tone": "active",
+    "name": "TEB subordinated loan for climate and women-owned businesses",
+    "detail": "IFC · 8 May 2024 · up to €100 million of Tier-2 subordinated debt",
+    "amount": "€100M",
+    "money": true,
+    "text": "IFC financing to Türk Ekonomi Bankası to lend to small and medium enterprises for climate mitigation and adaptation projects, to women-owned businesses and to agribusinesses, which carries the livelihood standard.",
+    "by": [
+     "IFC",
+     "Türk Ekonomi Bankası"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2024/ifc-invests-in-tuerk-ekonomi-bankas-to-enhance-access-to-finance",
+    "note": "For small and medium enterprises, women-owned businesses and agribusinesses"
+   },
+   {
+    "cat": "multi",
+    "status": "Announced",
+    "tone": "pipeline",
+    "name": "MIGA guarantee for a fourth commercial loan facility to Türk Eximbank",
+    "detail": "disclosed by MIGA 1 October 2026 (project 15810) · status Proposed · Non-Honoring of Financial Obligations by a State-Owned Enterprise (NHSOE) guarantee covering non-payment of principal and interest on a loan from international commercial banks of up to US$650 million · tenor of up to 10 years · guarantee holder: international lender to be determined",
+    "amount": "$617.5 million",
+    "money": true,
+    "note": "Guarantee amount as MIGA gives it in the project header; the loan facility is of up to US$650 million. No board date on the page",
+    "text": "MIGA would guarantee a loan facility from international commercial banks to Türk Eximbank, Türkiye’s export credit agency, for longer-term, lower-cost funding of working capital and investment loans to exporters, with priority for small and medium-sized enterprises, women-inclusive companies, medium-high technology firms and firms in the provinces affected by the earthquakes. It serves the livelihood standard.",
+    "by": [
+     "MIGA",
+     "Türk Eximbank"
+    ],
+    "url": "https://www.miga.org/project/turk-eximbank-iv"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "pipeline",
+    "name": "Enerjisa Üretim sustainability-linked loan, EBRD",
+    "detail": "announced 8 October 2026 · EBRD sustainability-linked loan of up to US$ 150 million to Enerjisa Enerji Üretim A.Ş. · long-term financing to replace short-term debt · the borrower commits to increasing its installed renewable energy capacity and reducing its CO2 emissions",
+    "amount": "up to US$ 150 million",
+    "money": true,
+    "note": "The release says the EBRD “is providing” the loan; it gives no signing date, tenor, pricing, targets in figures or co-lender. Found during the watch, not on record",
+    "text": "An EBRD sustainability-linked loan to Enerjisa Üretim, a power producer in Türkiye, tied to more renewable capacity and lower carbon emissions. It serves the energy standard.",
+    "by": [
+     "EBRD",
+     "Enerjisa Üretim"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-loan-to-enerjisa-ueretim-supports-resilience--renewables.html"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Yapı Kredi sustainable Eurobond due 2028",
+    "detail": "sale completed 13 September 2023 · Sustainable Bond issued abroad by Yapı ve Kredi Bankası A.Ş. · fixed rate 9.25%, yield 9.375%, coupons every six months · due 16 October 2028 · ISINs XS2445343689 and US984848AQ43 · no lead managers named",
+    "amount": "USD 500.000.000",
+    "money": true,
+    "note": "Nominal value sold, 500.000.000 in US dollars, on the KAP notice of completion of the sale. The coupon and yield are on the KAP notice of 5 September 2023 (https://www.kap.org.tr/en/Bildirim/1192429). Neither KAP page prints the filer’s name; Borsa Istanbul’s BIST-KYD Corporate Eurobond Indices review of 25 September 2023 lists XS2445343689 under Yapi ve Kredi Bankasi AS, issued 13 September 2023, due 16 October 2028, USD 500,000,000 outstanding, 9.25 (https://www.borsaistanbul.com/duyuru/5978). A later reopening is reported in the press only and is not on record. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable Eurobond of Yapı Kredi, a private bank of Türkiye, falling due on 16 October 2028. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Yapı Kredi"
+    ],
+    "url": "https://www.kap.org.tr/en/Bildirim/1194609"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "TSKB sustainable Eurobond due 2028",
+    "detail": "issued 19 September 2023 · sustainable Eurobond of Türkiye Sınai Kalkınma Bankası A.Ş. (TSKB) · 9.375% · due 19 October 2028 · ISINs XS2678232781 and US90015YAE95 · no lead managers named",
+    "amount": "USD 300 million",
+    "money": true,
+    "note": "Amount, issue date, redemption date and ISINs from TSKB’s KAP notice of 12 March 2025, which attaches the allocation and impact report. The coupon, 9.375, is from Borsa Istanbul’s BIST-KYD Corporate Eurobond Indices review of 25 September 2023, which lists USD 300,000,000 outstanding (https://www.borsaistanbul.com/duyuru/5978). TSKB’s 2024 allocation report prints the maturity as 19.20.2028 and also speaks of USD 200 million raised in December 2023; its 2025 report gives 300 milyon ABD doları in total. Found during the wall build, not on record",
+    "text": "A sustainable Eurobond of TSKB, the Industrial Development Bank of Türkiye, falling due on 19 October 2028. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "TSKB"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1405817"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "QNB Türkiye green bond, with IFC and EBRD",
+    "detail": "IFC investment announced 17 October 2024 · green bond of QNB Türkiye · IFC and EBRD in equal amounts, up to $50 million each · five-year tenor with a two-year grace period · no maturity date, coupon or ISIN printed",
+    "amount": "up to $100 million",
+    "money": true,
+    "note": "The EBRD release, which shows no date, gives a total subscription of US$ 100 million in equal tranches from EBRD and IFC, the EBRD’s part US$ 50 million (€46 million): https://www.ebrd.com/news/2024/ebrd-supports-green-financing-through-qnb-trkiye-bond-.html. Issued alongside the blue bond. Found during the wall build, not on record",
+    "text": "A green bond of QNB Türkiye bought by IFC and the EBRD to address climate change.",
+    "by": [
+     "QNB Türkiye",
+     "IFC",
+     "EBRD"
+    ],
+    "url": "https://ifc.org/en/pressroom/2024/ifc-invests-in-t-rkiye-s-first-blue-bond-alongside-green-bond-issuance-to-address-climate-change"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "QNB Türkiye blue bond, the first in Türkiye, with IFC",
+    "detail": "IFC investment announced 17 October 2024 · blue bond of QNB Türkiye · IFC the sole investor · five-year tenor with a two-year grace period · no maturity date, coupon or ISIN printed",
+    "amount": "up to $25 million",
+    "money": true,
+    "note": "Issued alongside the green bond of up to $100 million. Found during the wall build, not on record",
+    "text": "The first blue bond of Türkiye, issued by QNB Türkiye and bought by IFC alone, to address climate change.",
+    "by": [
+     "QNB Türkiye",
+     "IFC"
+    ],
+    "url": "https://ifc.org/en/pressroom/2024/ifc-invests-in-t-rkiye-s-first-blue-bond-alongside-green-bond-issuance-to-address-climate-change"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "QNB Türkiye climate transition bond, with IFC",
+    "detail": "announced 8 December 2025 · climate transition bond of QNB Bank Anonim Şirketi (QNB Türkiye), aligned with the ICMA Climate Transition Bond Guidelines · five-year · IFC invested $100 million · no maturity date, coupon or ISIN printed",
+    "amount": "$100 million",
+    "money": true,
+    "note": "IFC also provided advisory support. No arranger is named. Found during the wall build, not on record",
+    "text": "A climate transition bond of QNB Türkiye, the first of its kind in Türkiye, bought by IFC to spur productivity and competitiveness.",
+    "by": [
+     "QNB Türkiye",
+     "IFC"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2025/ifc-partners-with-qnb-t-rkiye-on-first-of-its-kind-transition-bond-to-spur-product"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable Eurobond due 2029",
+    "detail": "announced 11 June 2024 · sustainable Eurobond of Türkiye İş Bankası A.Ş. (İşbank), its first public sustainable offering abroad · 7.75% · 5-year · issued 12 June 2024 · due 12 June 2029 · ISINs XS2654059752 and US90016BAH15 · listed on the Irish Stock Exchange · international bookrunners, not named",
+    "amount": "USD 500 million",
+    "money": true,
+    "note": "Amount, coupon and tenor from İşbank’s release of 11 June 2024. Issue date, maturity, ISINs and listing from the table of the issuer’s securities (section 6.3: “Yurt Dışı Sürdürülebilir Eurobond 500.000.000 ABD Doları 1826 12.06.2024 12.06.2029”) in İşbank’s capital markets instrument note filed on KAP in 2024, its approval date left blank: https://kap.org.tr/en/api/file/download/4028328c919f164b0192ddde079769ed. The proceeds go to the green and social categories of the bank’s Sustainable Finance Framework. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable Eurobond of İşbank, a private bank of Türkiye, falling due on 12 June 2029. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/en/about-us/isbank-issues-usd-500-million-sustainable-eurobond"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank green Eurobond due 2029",
+    "detail": "issued 30 September 2024 · green Eurobond of Türkiye İş Bankası A.Ş. (İşbank) in US dollars, 1826 days, in its green finance instruments, 100% allocated · due 30 September 2029 · ISIN XS2908813400 · traded on the Irish exchange · no coupon or banks printed",
+    "amount": "USD 20.000.000",
+    "money": true,
+    "note": "ISIN, issue date, maturity and amount from section 2.1 (“Green Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2025. The type, the term and the exchange from section 6.3 of İşbank’s capital markets instrument note filed on KAP in 2024, its approval date left blank (“Yurt Dışı Yeşil Eurobond 20.000.000 ABD Doları 1826 30.09.2024 30.09.2029 XS2908813400 İrlanda Borsası”): https://kap.org.tr/en/api/file/download/4028328d919f18490192e81dc0a260f3. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A green Eurobond of İşbank, a private bank of Türkiye, falling due on 30 September 2029. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/prospectuses-and-offering-circulars/isbank-sustainable-finance-allocation-report-2025-final.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable bond in US dollars due 2028",
+    "detail": "issued 22 August 2025 · Sustainable Bond of Türkiye İş Bankası A.Ş. (İşbank) in US dollars · due 28 August 2028 · ISIN XS3163517199 · no coupon, listing or banks printed",
+    "amount": "USD 75.000.000",
+    "money": true,
+    "note": "ISIN, issue date, maturity, currency and amount from section 2.2 (“Sustainability Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2026, which gives the instrument type as Sustainable Bond. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable bond of İşbank, a private bank of Türkiye, falling due on 28 August 2028. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/isbank-sustainable-finance-allocation-report-iki-bin-yirmi-alti-final-iki.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable bond in sterling due 2028",
+    "detail": "issued 6 January 2026 · Sustainable Bond of Türkiye İş Bankası A.Ş. (İşbank) in pounds sterling · due 6 January 2028 · ISIN XS3267138728 · no coupon, listing or banks printed",
+    "amount": "GBP 21.000.000",
+    "money": true,
+    "note": "ISIN, issue date, maturity, currency and amount from section 2.2 (“Sustainability Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2026, which gives the instrument type as Sustainable Bond. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable bond of İşbank, a private bank of Türkiye, falling due on 6 January 2028. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/isbank-sustainable-finance-allocation-report-iki-bin-yirmi-alti-final-iki.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable bond in US dollars due October 2027",
+    "detail": "issued 28 July 2026 · Sustainable Bond of Türkiye İş Bankası A.Ş. (İşbank) in US dollars · due 12 October 2027 · ISIN XS3455087836 · no coupon, listing or banks printed",
+    "amount": "USD 50.000.000",
+    "money": true,
+    "note": "ISIN, issue date, maturity, currency and amount from section 2.2 (“Sustainability Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2026, which gives the instrument type as Sustainable Bond. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable bond of İşbank, a private bank of Türkiye, falling due on 12 October 2027. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/isbank-sustainable-finance-allocation-report-iki-bin-yirmi-alti-final-iki.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable bond in euros due August 2027",
+    "detail": "issued 11 August 2026 · Sustainable Bond of Türkiye İş Bankası A.Ş. (İşbank) in euros · due 16 August 2027 · ISIN XS3468095669 · no coupon, listing or banks printed",
+    "amount": "EUR 50.000.000",
+    "money": true,
+    "note": "ISIN, issue date, maturity, currency and amount from section 2.2 (“Sustainability Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2026, which gives the instrument type as Sustainable Bond. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable bond of İşbank, a private bank of Türkiye, falling due on 16 August 2027. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/isbank-sustainable-finance-allocation-report-iki-bin-yirmi-alti-final-iki.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank blue bond due 2031",
+    "detail": "issued 22 January 2026 · Blue Bond of Türkiye İş Bankası A.Ş. (İşbank) in US dollars, 100% allocated · due 5 February 2031 · ISINs XS3277822584 and US90016BAK44 · no coupon, listing or banks printed",
+    "amount": "USD 50.000.000",
+    "money": true,
+    "note": "ISINs, issue date, maturity and amount from section 2.1 (“Green Finance Instruments”) of İşbank’s Sustainable Finance Allocation and Impact Report of September 2026, which gives the instrument type as Blue Bond. It falls due after 2030, so it is a comparable deal and not on the wall. Found during the wall build, not on record",
+    "text": "A blue bond of İşbank, a private bank of Türkiye, falling due on 5 February 2031. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/contentmanagement/IsbankInvestorRelationsGeneric/isbank-sustainable-finance-allocation-report-iki-bin-yirmi-alti-final-iki.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "İşbank sustainable bond in US dollars due August 2029, a private placement",
+    "detail": "issued 6 August 2024 · sustainable bond of Türkiye İş Bankası A.Ş. (İşbank) in US dollars, a private placement · due 6 August 2029 · ISIN XS2874388858 · no coupon, listing or banks printed",
+    "amount": "USD 20,000,000",
+    "money": true,
+    "note": "ISIN, issuance date, maturity date and amount from section 2.2.1 (“Private Placements”, under 2.2 “Sustainable Bonds”) of İşbank’s Sustainable Finance Allocation and Impact Report of December 2024: “XS2874388858 06.08.2024 06.08.2029 USD 20,000,000”. The same bond appears as a “Yurt Dışı Sürdürülebilir Eurobond” in section 6.3 of İşbank’s capital markets instrument note filed on KAP in 2024, whose approval date is blank. A GSS+ bond of a private bank with no development bank named, on the wall since 10 December 2026. Found during the wall build, not on record",
+    "text": "A sustainable bond of İşbank, a private bank of Türkiye, placed privately and falling due on 6 August 2029. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "İşbank"
+    ],
+    "url": "https://www.isbank.com.tr/en/about-us/Documents/sustainability/isbank-sustainable-finance-allocation-report2024.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "VakıfBank sustainable Eurobond due 2030",
+    "detail": "issued 9 July 2025 · sustainable Eurobond of Türkiye Vakıflar Bankası T.A.O. (VakıfBank), five-year, in US dollars · fixed rate 7.250%, yield 7.375% · due 31 July 2030 · ISIN XS3108471197 · issued in Ireland, sold abroad · a consortium of international banks, not named",
+    "amount": "USD 750.000.000",
+    "money": true,
+    "note": "Nominal value sold, coupon, yield and dates on VakıfBank’s KAP notice of 2 July 2025, which marks the instrument green or sustainability-themed. A GSS+ bond of a bank with no development bank named. Found during the wall build, not on record",
+    "text": "A sustainable Eurobond of VakıfBank, a bank of Türkiye, falling due on 31 July 2030. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "VakıfBank"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1454191"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Akbank sustainable bond due 2030",
+    "detail": "issued 20 June 2024 · sustainable bond of AKBANK T.A.Ş. in US dollars · fixed rate, no coupon printed · due 20 January 2030 · ISIN XS2842188687 · a second line, ISIN US00971YAL48, USD 42.655.000 · traded on an exchange, not named · no lead managers named",
+    "amount": "USD 457.345.000",
+    "money": true,
+    "note": "Nominal value sold for ISIN XS2842188687, with its dates, on Akbank’s KAP notice of 20 July 2026 (a coupon payment); the second line is on its Turkish notice of the same day (https://kap.org.tr/tr/api/BildirimPdf/1634988). The two lines are named, not added in. A GSS+ bond of a bank with no development bank named. Found during the wall build, not on record",
+    "text": "A sustainable bond of Akbank, a bank of Türkiye, falling due on 20 January 2030. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Akbank"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1634987"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ziraat Bankası sustainable bond due 2029",
+    "detail": "sale completed 16 January 2024 · sustainable bond of T.C. Ziraat Bankası A.Ş. issued abroad, in US dollars · fixed rate 8.00%, yield 8.125% · due 16 January 2029 · ISIN XS2741927805 · to be listed on Euronext Dublin · no lead managers named",
+    "amount": "USD 500.000.000",
+    "money": true,
+    "note": "Nominal value sold, dates and ISIN on Ziraat Bankası’s KAP notice of 23 July 2026 (a coupon payment), which marks the instrument green or sustainability-themed. The coupon, yield and Euronext Dublin listing are from Ziraat’s own copy of its KAP notice of 9 January 2024, on its investor relations site, which is not on the trusted list and is named without a link. A GSS+ bond of a bank with no development bank named. Found during the wall build, not on record",
+    "text": "A sustainable bond of Ziraat Bankası, a bank of Türkiye, falling due on 16 January 2029. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Ziraat Bankası"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1636073"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Türk Telekom sustainable bond due 2029",
+    "detail": "issued 20 May 2024 · sustainable bond of Türk Telekomünikasyon A.Ş. in US dollars · fixed rate, no coupon printed · due 20 May 2029 · ISIN XS2820499619 · no lead managers named",
+    "amount": "USD 500.000.000",
+    "money": true,
+    "note": "Nominal value sold, dates and ISIN on Türk Telekom’s KAP notice of 20 November 2026 (a coupon payment), which marks the instrument green or sustainability-themed. A GSS+ bond of a company with no development bank named. Found during the wall build, not on record",
+    "text": "A sustainable bond of Türk Telekom, a telecommunications company of Türkiye, falling due on 20 May 2029. A refinancing need of the company, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Türk Telekom"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1700872"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Coca-Cola İçecek sustainability-linked bond due 2029",
+    "detail": "issued 20 January 2022 · sustainability-linked bond of COCA-COLA İÇECEK A.Ş. in US dollars, seven-year · 4.75% · due 20 January 2029 · ISIN US1912ERAA89 · targets to increase water use efficiency by 13% until 2027 and 17% until 2029, against 2020 · no lead managers named",
+    "amount": "USD 500.000.000",
+    "money": true,
+    "note": "Nominal value sold, dates and ISIN on Coca-Cola İçecek’s KAP notice of 20 July 2026, which prints no label. The sustainability-linked label, the 4.75% interest rate and the water targets are from the company’s release of 21 January 2022 on cci.com.tr, which is not on the trusted list and is named without a link. A GSS+ bond of a company with no development bank named. Found during the wall build, not on record",
+    "text": "A sustainability-linked bond of Coca-Cola İçecek, a beverage company of Türkiye, falling due on 20 January 2029, with targets for water use efficiency. A refinancing need of the company, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Coca-Cola İçecek"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1634944"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "DenizBank green bond due 2030, with IFC",
+    "detail": "issued 18 September 2025 · green bond of DENİZBANK A.Ş. in US dollars under its EMTN programme, five-year · floating rate, reference SOFR · due 15 September 2030 · ISIN XS3183127375 · IFC invested $100 million of the bond totaling $270 million · not traded on an exchange",
+    "amount": "USD 270.000.000",
+    "money": true,
+    "note": "Nominal value sold, rate type, dates and ISIN on DenizBank’s KAP notice of 15 September 2026 (the second coupon). IFC’s investment and the five-year tenor are from IFC’s release of 19 September 2025: https://www.ifc.org/en/pressroom/2025/ifc-invests-in-denizbank-s-green-bond-supporting-productivity-and-resilience-in-tu. The AIIB’s green bond of DenizBank (approved 16 December 2025) is a separate line. Found during the wall build, not on record",
+    "text": "A five-year green bond of DenizBank, falling due on 15 September 2030, in which IFC invested $100 million. A refinancing need of the bank, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "DenizBank",
+     "IFC"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1663074"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "85.9m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "21% are under fifteen: a large, young workforce at the meeting point of Europe and Asia.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-turkiye-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-turkiye-300x225.jpg",
+    "alt": "A steep cobbled street of colourful old houses with bay windows and flower boxes, leading down to the water, with people far off, Türkiye"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "50.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Half the land in farming: hazelnuts, figs, apricots and grain for the world.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-turkiye-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-turkiye-300x225.jpg",
+    "alt": "Hazelnut orchards over rolling green hills with farmhouses and golden grain fields, the sea and morning mist beyond, Türkiye"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "35.4%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "A third of the power from water, wind and sun, and room for much more.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-turkiye-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-turkiye-300x225.jpg",
+    "alt": "A tall concrete arch dam across a rocky gorge holding a turquoise reservoir, with pylons on the slopes, Türkiye"
+   },
+   {
+    "name": "The Forest",
+    "figure": "29.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-turkiye-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-turkiye-300x225.jpg",
+    "alt": "Dense spruce and fir forest on steep mountain slopes above a misty valley and a mountain stream, with high peaks behind, Türkiye"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "6.6%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Istanbul, Cappadocia and the Aegean coast: visitors from every continent.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-turkiye-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-turkiye-300x225.jpg",
+    "alt": "Rock valleys and fairy chimneys with cave dwellings at sunrise, with hot-air balloons far off in a pink sky, Türkiye"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-26",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "MEBİ, an AI-supported learning platform",
+    "who": "Ministry of National Education",
+    "status": "In use",
+    "text": "An AI-supported individual learning platform follows students’ learning traces; offered to high school students the year before, it was opened to grades 5, 6 and 8.",
+    "source": "Ministry of National Education, 16 September 2025",
+    "url": "https://www.meb.gov.tr/yapay-zeka-destekli-mebi-platformu-ortaokul-ogrencilerinin-kullanimina-sunuldu/haber/38317/tr"
+   },
+   {
+    "standard": "Health",
+    "name": "The NeyimVar? application",
+    "who": "Ministry of Health, Health Information Systems",
+    "status": "In use",
+    "text": "Launched in 2022, it asks about a patient’s main complaint; its AI evaluates the answers, past illnesses and tests for probable diagnoses and a clinic is suggested.",
+    "figure": "9 million",
+    "label": "people used it more than 11 million times, to 28 December 2022",
+    "source": "Ministry of Health, 28 December 2022",
+    "url": "https://sbsgm.saglik.gov.tr/TR-94051/neyimvar-uygulamasina-yilin-saglik-bilgi-sistemleri---yenilikci-uygulamasi-odulu.html"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Türkiye.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Fazla",
+    "text": "An Istanbul waste-management company and certified B Corporation that uses technology to reduce waste and to create the highest environmental, social and economic value out of surplus food and goods, including donations to food banks and charities.",
+    "source": "B Lab, 2025",
+    "url": "https://www.bcorporation.net//find-a-b-corp/company/fazla"
+   },
+   {
+    "standard": "Education",
+    "name": "Otsimo",
+    "text": "A subscription app that gives neurodiverse children, including children with autism, cognitive and behavioural education and speech therapy, and that has been used free of charge in autism classrooms in cities across Türkiye.",
+    "source": "MIT Solve, 2021",
+    "url": "https://solve.mit.edu/articles/how-otsimo-is-using-assistive-technology-to-help-students-with-autism-thrive-in-the-classroom"
+   },
+   {
+    "standard": "Health",
+    "name": "b-fit",
+    "text": "A national chain of women-only gyms franchised only to women entrepreneurs, which in 19 years has given more than 5,000 women the chance to become entrepreneurs.",
+    "source": "Para, 2025",
+    "url": "https://www.paradergi.com.tr/sektorler/2025/05/12/en-hareketli-girisim"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Turkish Grameen Microfinance Program",
+    "text": "A non-profit microfinance organisation that lends to women, especially in rural areas not served by formal financial institutions; on Kiva, 99.96% of its loans go to women and the average loan is $310.",
+    "source": "Kiva, 2026",
+    "url": "https://kiva.org/partners/622"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Nahıl",
+    "text": "The economic enterprise of the Kadın Emeğini Değerlendirme Vakfı (KEDV), which sells the products of women’s cooperatives and in December 2025 brought products from 101 women’s cooperatives in 44 provinces to Istanbul.",
+    "source": "bianet, 2025",
+    "url": "https://bianet.org/haber/nahil-yilbasi-alisveris-senligi-basladi-314644"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "21.1%",
+  "gap_text": "Of people in Türkiye lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Türkiye",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TR"
+  },
+  {
+   "name": "Water",
+   "value": 96.0,
+   "display": "96%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=TR"
+  },
+  {
+   "name": "Shelter",
+   "value": 78.9,
+   "display": "78.9%",
+   "note": "Safely managed sanitation; 14.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=TR"
+  },
+  {
+   "name": "Energy",
+   "value": 98.0,
+   "display": "98%",
+   "note": "98% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TR"
+  },
+  {
+   "name": "Education",
+   "value": 81.5,
+   "display": "81.5",
+   "note": "81.5% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=TR"
+  },
+  {
+   "name": "Health",
+   "value": 77.0,
+   "display": "77",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~TUR"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 87.0,
+   "display": "87%",
+   "note": "Above the national poverty line; 13% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TR"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-28",
+   "label": "28 Dec 2026",
+   "title": "AIIB Invests USD100 Million in Two Financial Leasing Services to Support Clean Energy and Mobility in Türkiye",
+   "highlight": "USD100 Million",
+   "url": "https://www.aiib.org/en/news-events/news/2026/aiib-invests-usd100-million-two-financial-leasing-services-support-clean-energy-mobility-in-turkiye.html",
+   "source": "AIIB",
+   "dn": 276,
+   "dn_title": "AIIB lends US$100 million to two Turkish leasing companies for cleaner energy and transport",
+   "dn_figure": "US$100m"
+  },
+  {
+   "date": "2026-12-16",
+   "label": "16 Dec 2026",
+   "title": "World Bank backs $2 bln Turkish facility for exports, jobs",
+   "highlight": "$2 bln",
+   "url": "https://www.hurriyetdailynews.com/world-bank-backs-2-bln-turkish-facility-for-exports-jobs-230622",
+   "source": "Hürriyet Daily News",
+   "dn": 192,
+   "dn_title": "World Bank guarantee backs VakıfBank’s €2 billion, 12-year export financing for manufacturers",
+   "dn_figure": "EUR 2bn"
+  },
+  {
+   "date": "2026-11-23",
+   "label": "23 Nov 2026",
+   "title": "EBRD and İşbank expand green and youth finance in Türkiye",
+   "highlight": "",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-isbank-expand-green-and-youth-finance-in-turkiye.html",
+   "source": "EBRD",
+   "dn": 95,
+   "dn_title": "EBRD lends İşbank €151.5 million for green and youth-led small firms in Türkiye",
+   "dn_figure": "EUR 151.5m"
+  },
+  {
+   "date": "2026-11-19",
+   "label": "19 Nov 2026",
+   "title": "Treasury raises 1.25 billion euros through green bond issuance",
+   "highlight": "1.25 billion euros",
+   "url": "https://www.hurriyetdailynews.com/treasury-raises-1-25-billion-euros-through-green-bond-issuance-229600",
+   "source": "Hürriyet Daily News",
+   "dn": 77,
+   "dn_title": "Türkiye sells a €1.25 billion eight-year green bond with demand near three times",
+   "dn_figure": "EUR 1.25bn"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "EBRD loan to DenizLeasing supports green finance and reconstruction",
+   "highlight": "",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-loan-to-denizleasing-supports-green-finance-and-reconstruct.html",
+   "source": "EBRD"
+  },
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "Proparco grants a €75 million loan to QNB Leasing to support Türkiye’s energy transition",
+   "highlight": "€75 million",
+   "url": "https://www.proparco.fr/en/news/proparco-grants-eur75-million-loan-qnb-leasing-support-turkiyes-energy-transition",
+   "source": "Proparco"
+  },
+  {
+   "date": "2026-11-13",
+   "label": "13 Nov 2026",
+   "title": "AIIB Lends Türk Eximbank USD300 Million for Sustainable Infrastructure and Economic Resilience",
+   "highlight": "USD300 Million",
+   "url": "https://aiib.org/en/news-events/news/2026/aiib-lends-turk-eximbank-usd300-million-for-sustainable-infrastructure-economic-resilience.html",
+   "source": "Asian Infrastructure Investment Bank"
+  },
+  {
+   "date": "2026-11-13",
+   "label": "13 Nov 2026",
+   "title": "ADB, Türkiye Financial Institutions Sign Agreements to Expand Access to Finance for MSEs, Unlock Green Investments",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-t-rkiye-financial-institutions-sign-agreements-expand-access-finance-mses-unlock-green",
+   "source": "ADB"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-24T04:29Z",
+ "reviewed": "2026-11-21T07:26Z",
+ "symbols": [
+  {
+   "kicker": "The Turkish Flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/tr.svg",
+   "alt": "The flag of Türkiye: a white crescent and star on a red background",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "The Independence March",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/turkiye-anthem.svg",
+   "alt": "An open book of music with a ribbon marker, its staves carrying a treble clef and notes, two notes rising above it, for the “Independence March”, the national anthem, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Türkiye, Article 3, Grand National Assembly of Türkiye, 2019",
+   "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/ea266075-d26a-4bad-8007-efa2b7b773a8.pdf"
+  },
+  {
+   "kicker": "1923",
+   "title": "29 October",
+   "mark": "29"
+  }
+ ],
+ "brief": {
+  "about": "The Türkiye Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Türkiye Blueprint · In brief",
+  "heading": "Rated Not Free, financing approved. More than a fifth lack safely managed sanitation.",
+  "text": "Freedom House rates Türkiye Not Free, 32 out of 100 (2026). The World Bank approved a $2 billion loan for the Istanbul North Rail Crossing, announced on 31 March 2026, and a $700 million financing package for nine disaster-resilient university hospital buildings providing 4,021 beds, announced on 30 October 2026, to be co-financed with $347 million from the AIIB. 100% have electricity and 96% basic drinking water (2024), and 13% live below the national poverty line (2024). Shelter is furthest from reach of the BASE standards: 78.9% have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the clean grid, the visitors and the people could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Türkiye",
+   "url": "https://perfectnations.com/blueprints/turkiye/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Türkiye rated Not Free, with a global score of 32 out of 100)",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2026"
+   },
+   {
+    "text": "World Bank, 2026 (announced on 31 March 2026: the World Bank approved a $2 billion loan for the Istanbul North Rail Crossing Project, INRAIL, leading a coordinated effort by six Multilateral Development Banks to provide $6.75 billion)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/world-bank-approves-2-billion-financing-to-strengthen-turkiye-rail-connectivity-across-the-istanbul-strait"
+   },
+   {
+    "text": "World Bank, 2026 (announced on 30 October 2026: the World Bank approved a $700 million financing package for nine disaster-resilient university hospital buildings providing 4,021 beds, to be co-financed with $347 million from the AIIB)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/10/30/turkiye-to-invest-in-disaster-resilient-university-hospitals-to-protect-access-to"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (78.9% of people in Türkiye have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=TR"
+   }
+  ],
+  "checked": "2026-12-26"
+ }
+}

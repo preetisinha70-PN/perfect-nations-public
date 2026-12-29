@@ -1,0 +1,791 @@
+{
+ "nation": "Nepal",
+ "page_version": "1.0",
+ "updated": "2026-12-12",
+ "steward": {
+  "name": "Sita Gurung",
+  "role": "Nation Steward of Nepal"
+ },
+ "population": 29618118,
+ "hero": {
+  "lead": "A Himalayan nation of 29.6 million where citizens abroad send home a third of the economy, rivers give 84% of the power, and the World Bank approved $145 million for finance and digital services in February 2026.",
+  "stats": [
+   {
+    "value": "32.3%",
+    "label": "Remittances, share of GDP, 2025"
+   },
+   {
+    "value": "84%",
+    "label": "Of electricity from renewable sources, 2021"
+   },
+   {
+    "value": "3.6%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a power compact to water for towns.",
+  "record": [
+   {
+    "value": "32.3%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=NP"
+   },
+   {
+    "value": "$95M",
+    "money": true,
+    "text": "Sustainable and inclusive finance, February 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/03/nepal-world-bank-approves-95-million-to-support-sustainable-and-inclusive-finance"
+   },
+   {
+    "value": "$50M",
+    "money": true,
+    "text": "Digital transformation, February 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/09/nepal-world-bank-approves-50-million-digital-transformation-project"
+   },
+   {
+    "value": "$9.4M",
+    "money": true,
+    "text": "Paid for verified forest carbon reductions under the Forest Carbon Partnership Facility, November 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/16/nepal-receives-9-4-million-for-forest-carbon-credits-under-the-forest-carbon-partnership-facility"
+   },
+   {
+    "value": "Rs 2.97T",
+    "money": true,
+    "text": "Total public debt at the end of Bhadra 2083 (mid-September 2026), 45.05% of GDP: Rs 1.611 trillion external and Rs 1.361 trillion domestic, from Public Debt Management Office figures",
+    "source": "Onlinekhabar, 2026",
+    "url": "https://english.onlinekhabar.com/nepals-public-debt-nears-3-trillion.html"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Extended Credit Facility (seventh and final review)",
+    "detail": "IMF · Approved 12 January 2022 · Seventh and final review 8 June 2026 · Extended to 11 July 2026",
+    "amount": "$384.1M",
+    "money": true,
+    "note": "SDR 282.42 million disbursed in total for budget support",
+    "text": "The IMF’s 38-month Extended Credit Facility closed with its seventh and final review on 8 June 2026, which released SDR 31.32 million (about $42.9 million) and brought total disbursements for budget support to SDR 282.42 million. It is budget-wide support, not tied to one of the BASE standards.",
+    "by": [
+     "International Monetary Fund"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/08/pr26188-nepal-imf-exec-board-concludes-2026-article-iv-consult-completes-seventh-review-ecf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Greater Lumbini Area Development Project",
+    "detail": "World Bank · Approved 13 March 2026 · P512377",
+    "amount": "$85M",
+    "money": true,
+    "note": "Listed on the World Bank’s country finance page for Nepal; components not yet published",
+    "text": "World Bank financing for the development of the Greater Lumbini area, around the birthplace of the Buddha. The World Bank’s country finance page lists the project without its components, so the standards it serves are not yet stated.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/nepal"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Clean Air and Prosperity Project",
+    "detail": "World Bank · Approved March 2026 · $52 million credit and a $5 million grant",
+    "amount": "$52M",
+    "money": true,
+    "note": "Plus a $5 million Resilient Asia Program grant (UK and Switzerland)",
+    "text": "Cuts fine-particle (PM2.5) pollution from industrial and commercial boilers and furnaces in the Kathmandu Valley, the Terai and the surrounding foothills, helping about 400 enterprises adopt electric or modern biomass boilers and furnaces or advanced emission controls, and strengthens national air quality management. It serves health and energy.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/11/world-bank-supports-nepal-s-clean-air-and-prosperity-project-to-reduce-air-pollution-from-industries-strengthen-air-qual"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Digital transformation",
+    "detail": "World Bank (IDA) · Approved 9 February 2026 · Lead lender, with $40 million from ADB",
+    "amount": "$50M",
+    "money": true,
+    "text": "Builds an integrated citizen service portal, an integrated social registry, a secure government-wide data exchange and a digital locker for verifiable credentials, and digitizes land administration. It serves livelihood by making public services and the social registry easier to reach.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/09/nepal-world-bank-approves-50-million-digital-transformation-project",
+    "note": "Digital public infrastructure and services"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Sustainable and inclusive finance",
+    "detail": "World Bank · Approved 3 February 2026 · Sustainable and Inclusive Finance Project",
+    "amount": "$95M",
+    "money": true,
+    "text": "Strengthens Nepal’s Deposit and Credit Guarantee Fund to share more of lenders’ risk and add guarantee products for underserved borrowers such as women-led businesses, and upgrades the technology and reach of the Credit Information Bureau of Nepal. It serves livelihood through credit for small firms and households.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/03/nepal-world-bank-approves-95-million-to-support-sustainable-and-inclusive-finance",
+    "note": "Risk-sharing for lenders and a stronger credit bureau"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Glacial lake outburst flood protection (FP272)",
+    "detail": "Green Climate Fund · Approved 3 July 2025 · Funded Activity Agreement 28 November 2025 · UNDP",
+    "amount": "$36.2M",
+    "money": true,
+    "note": "Grant of $36,158,230, with $13.8 million of co-financing",
+    "text": "Protects communities, infrastructure and ecosystems in Nepal’s glacial river basins from glacial lake outburst floods, combining the physical lowering of dangerous lakes with other measures, for 385,956 direct and 1,986,980 indirect beneficiaries. It serves shelter and livelihood in the mountains.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/node/20707"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Green, Resilient and Inclusive Development Policy Credit",
+    "detail": "World Bank · Approved 12 December 2024",
+    "amount": "$100M",
+    "money": true,
+    "text": "Budget support for green and inclusive reform.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178687"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Resilience DPC with a Cat DDO",
+    "detail": "World Bank · Approved 8 October 2024",
+    "amount": "$150M",
+    "money": true,
+    "text": "Budget support that pays out when disaster strikes.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181344"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Provincial and Local Roads Improvement Program, Phase 1",
+    "detail": "World Bank · Approved 29 February 2024",
+    "amount": "$100M",
+    "money": true,
+    "text": "Roads for provinces and towns.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171836"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strategic highways and wildlife conservation",
+    "detail": "ADB · Announced 9 October 2026",
+    "amount": "$305.75M",
+    "money": true,
+    "note": "Highway upgrades with wildlife conservation",
+    "text": "Asian Development Bank financing to upgrade strategic highways and strengthen wildlife conservation in Nepal. It serves livelihood through the roads that carry trade and visitors.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-305-75-million-financing-upgrade-strategic-highways-strengthen-wildlife-conservation-nepal"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Emergency response to the 2026 Bhotekoshi flood",
+    "detail": "ADB · 28 August 2026 · Project 10014858-000",
+    "amount": "$5M",
+    "money": true,
+    "note": "Immediate grant after the floods",
+    "text": "An immediate Asian Development Bank grant for the emergency response to the 2026 Bhotekoshi flood disaster. It is humanitarian relief, not tied to one of the BASE standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-responds-immediately-nepal-floods-5-million-grant"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "SASEC Customs and Logistics Reforms Program, Subprogram 2",
+    "detail": "ADB · Announced 1 July 2026 · Policy-based loan · Signed in July 2026",
+    "amount": "$50M",
+    "money": true,
+    "note": "Customs modernization and logistics reform",
+    "text": "Supports customs digitalization, risk-based inspections and simpler procedures, and the planning, rules and coordination of logistics, to lower trade costs and make borders more predictable. It is budget-wide support for reform; it serves livelihood through trade and jobs.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-50-million-loan-modernize-nepal-customs-boost-trade-and-jobs"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Integrated Water Supply and Sewerage Management (Sector) Project",
+    "detail": "ADB · Approved 18 June 2026 · Signed 6 July 2026 · Loan 4788-NEP, concessional",
+    "amount": "$115M",
+    "money": true,
+    "note": "Water supply in eight towns, sanitation in seven",
+    "text": "Brings water supply to Damak, Itahari, Birgunj, Butwal, Kohalpur-Karkado, Gurbhakot, Bhimdatta and Kerabari, and sanitation to Birgunj, Hetauda, Pokhara, Butwal, Nepalgunj, Bharatpur and Dhangadhi; ADB expects it to serve more than 850,000 people. It serves water, the standard furthest from reach, and shelter through sanitation.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/projects/55202-001/main"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Nepal Digital Transformation Project (ADB cofinancing)",
+    "detail": "ADB · Announced 10 March 2026 · Concessional loan · ADB and World Bank Full Mutual Reliance Framework",
+    "amount": "$40M",
+    "money": true,
+    "note": "The first project in South Asia under the framework; World Bank leads",
+    "text": "ADB’s share of the digital transformation project led by the World Bank: government data hosting and cybersecurity, core digital public infrastructure, a citizen service portal, an improved national social registry and about 11 high-impact services digitized. It serves livelihood by making public services easier to reach.",
+    "by": [
+     "Asian Development Bank",
+     "World Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-supports-nepal-digital-transformation-toward-high-impact-services-citizens-businesses"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Siddhartha Highway (Butwal–Pokhara) project preparation",
+    "detail": "AIIB · Approved 22 September 2025 · Project Preparation Special Fund grant",
+    "amount": "$2.1M",
+    "money": true,
+    "note": "Detailed project report and environmental and social assessments",
+    "text": "Prepares the upgrade of the Butwal–Pokhara section of the Siddhartha Highway to modern standards, with realignment, widening, tunnels, viaducts, bridges and slope stabilization, to improve road safety, climate resilience and transport efficiency. It serves livelihood.",
+    "by": [
+     "Asian Infrastructure Investment Bank"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2025/special-fund/nepal-siddhartha-highway-butwal-pokhara-section-improvement-project.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Air traffic control facilities at Tribhuvan International Airport",
+    "detail": "JICA · Grant Agreement, 8 October 2026 · Completion expected in 2030",
+    "amount": "¥2.85B",
+    "money": true,
+    "note": "JPY 2,853 million grant, with an Exchange of Notes",
+    "text": "Builds new air traffic control facilities, installs advanced air traffic management systems and supplies aviation equipment at the nation’s main international airport. It serves livelihood through the visitors and trade the airport carries.",
+    "by": [
+     "JICA",
+     "Government of Japan"
+    ],
+    "url": "https://www.jica.go.jp/english/overseas/nepal/information/press/2026/1586210_70955.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Nagdhunga Tunnel Construction Project (II)",
+    "detail": "JICA · Signed 3 June 2026 · 1.95% a year · 30 years, 10 years’ grace",
+    "amount": "¥5.7B",
+    "money": true,
+    "note": "Additional ODA loan; JICA loans for the tunnel now exceed ¥22 billion",
+    "text": "Additional Japanese ODA loan for the 2.68 km Nagdhunga Tunnel, about 99% complete at signing, which improves the road link between Kathmandu and the rest of Nepal. It serves livelihood.",
+    "by": [
+     "JICA",
+     "Government of Japan"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260529_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "MCC Nepal Compact",
+    "detail": "MCC · Signed 14 September 2017 · In force 30 August 2023 · Projects due by 30 August 2028",
+    "amount": "$500M",
+    "money": true,
+    "note": "Nepal contributes $197 million",
+    "text": "A United States grant for the Electricity Transmission Project, about 300 km of high-voltage lines and three substations, and the Road Maintenance Project; Nepal’s $197 million is the largest up-front partner contribution in MCC’s history. It serves energy and livelihood.",
+    "by": [
+     "Millennium Challenge Corporation",
+     "Government of Nepal"
+    ],
+    "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+   },
+   {
+    "cat": "multi",
+    "status": "Issued",
+    "tone": "active",
+    "name": "NMB Bank green bond",
+    "detail": "IFC · April 2025 · Nepal’s first green bond · With BII and MetLife",
+    "amount": "$60M",
+    "money": true,
+    "note": "IFC’s largest local currency investment in Nepal",
+    "text": "Nepal’s first green bond and first thematic bond, issued by NMB Bank and anchored by IFC with British International Investment and MetLife, to finance small and medium enterprises in sustainable projects, including solar power and electric vehicles; it is projected to create about 8,000 jobs over five years. It serves energy and livelihood.",
+    "by": [
+     "IFC",
+     "British International Investment",
+     "MetLife",
+     "NMB Bank"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2025/nepal-signs-landmark-green-bond-deal-to-drive-sustainable-growth"
+   },
+   {
+    "cat": "regional",
+    "status": "Financed",
+    "tone": "active",
+    "name": "Upper Trishuli-1 Hydropower (216 MW)",
+    "detail": "AIIB approved 21 May 2019 · First disbursement October 2022 · MIGA exposure $87.4 million at 31 October 2026",
+    "amount": "$647M",
+    "money": true,
+    "note": "Total cost; AIIB and IFC loans of up to $90 million each",
+    "text": "A 216 MW run-of-river hydropower plant on the Upper Trishuli river, which IFC describes as of strategic national importance and the largest foreign direct investment in Nepal, co-financed by AIIB, IFC and ADB, with a MIGA guarantee. It serves energy.",
+    "by": [
+     "AIIB",
+     "IFC",
+     "ADB",
+     "MIGA"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2025/_download/Nepal/PSI-P000085-Nepal-Upper-Trishuli-1-Hydropower-updated-Oct-2025-v2.pdf"
+   },
+   {
+    "cat": "impact",
+    "status": "Paid",
+    "tone": "active",
+    "name": "Forest carbon credits",
+    "detail": "Forest Carbon Partnership Facility · November 2025",
+    "amount": "$9.4M",
+    "money": true,
+    "text": "Payment for verified emission reductions from Nepal’s community forests.",
+    "by": [
+     "World Bank",
+     "FCPF"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/16/nepal-receives-9-4-million-for-forest-carbon-credits-under-the-forest-carbon-partnership-facility"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Risk-sharing facility for MSME lending, Laxmi Sunrise Bank",
+    "detail": "signed 23 December 2025 (approved 22 December 2025; IFC project 52345) · unfunded risk-sharing facility on a 50:50 basis on up to US$20 million, NPR equivalent, of eligible MSME loans · IFC’s maximum risk amount up to US$10 million · including women-owned and climate MSMEs",
+    "amount": "up to US$10 million",
+    "money": true,
+    "note": "IFC’s figures are indicative; status Pending Disbursement",
+    "text": "IFC shares half the risk on Laxmi Sunrise Bank’s loans to micro, small and medium-sized enterprises, among them firms owned by women and climate businesses. It serves the livelihood standard.",
+    "by": [
+     "IFC",
+     "Laxmi Sunrise Bank"
+    ],
+    "url": "https://disclosures.ifc.org/project-detail/SII/52345/slgp-lsl-rsf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$500M",
+    "money": true,
+    "title": "A compact for power and roads",
+    "text": "Signed on 14 September 2017 and in force since 30 August 2023, with $197M from Nepal, the largest up-front partner country contribution in MCC’s history.",
+    "source": "Millennium Challenge Corporation",
+    "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+   },
+   {
+    "year": "2019",
+    "figure": "$650M",
+    "money": true,
+    "title": "AIIB’s first project in Nepal",
+    "text": "Announced on 10 June 2019: an AIIB loan of up to $90M for the 216 MW Upper Trishuli-1 hydropower plant, a $650M investment financed entirely by foreign capital.",
+    "source": "Asian Infrastructure Investment Bank",
+    "url": "https://www.aiib.org/en/news-events/news/2019/AIIB-Approves-First-Investment-in-Nepal.html"
+   },
+   {
+    "year": "2022",
+    "figure": "$395.9M",
+    "money": true,
+    "title": "A 38-month IMF arrangement",
+    "text": "Announced on 13 January 2022: an Extended Credit Facility arrangement of about US$395.9 million, to mitigate the Covid-19 impact and protect vulnerable groups.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2022/01/13/pr2206-nepal-imf-executive-board-approves-us-million-ecf-arrangement"
+   },
+   {
+    "year": "2024",
+    "figure": "$150M",
+    "money": true,
+    "title": "Money ready before disaster strikes",
+    "text": "Contingent financing approved on 8 October 2024 for a natural or climate-induced hazard or health emergency, with access to immediate liquidity after a disaster.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/07/world-bank-approves-150-million-to-strengthen-nepal-s-disaster-response-and-resilience"
+   },
+   {
+    "year": "2025",
+    "figure": "$60M",
+    "money": true,
+    "title": "Nepal’s first-ever green bond issuance",
+    "text": "Announced on 28 April 2025: IFC invested as anchor investor, with BII and MetLife, in NMB Bank’s green bond, the first thematic bond issuance in Nepal’s capital markets.",
+    "source": "IFC",
+    "url": "https://www.ifc.org/en/pressroom/2025/nepal-signs-landmark-green-bond-deal-to-drive-sustainable-growth"
+   },
+   {
+    "year": "2026",
+    "figure": "$115M",
+    "money": true,
+    "title": "Water and sewerage for secondary towns",
+    "text": "A concessional loan approved on 18 June 2026 and signed on 6 July 2026 for water supply and sanitation in secondary and small towns, among them Birgunj and Pokhara.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/projects/55202-001/main"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "32.3%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Nepalis working abroad send home a third of the economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-nepal-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-nepal-300x225.jpg",
+    "alt": "An airport arrivals hall at dusk with the hills of the Kathmandu Valley beyond the windows, Nepal"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "84%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Himalayan rivers give 84% of the power, with far more still to build and sell.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-nepal-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-nepal-300x225.jpg",
+    "alt": "A hydroelectric dam on a glacier-fed Himalayan river, with power lines on the terraced hillside and snow peaks beyond, Nepal"
+   },
+   {
+    "name": "The Forest",
+    "figure": "43.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Community forests across more than two fifths of the land, already paid for the carbon they store.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-nepal-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-nepal-300x225.jpg",
+    "alt": "Forest of tall trees and flowering rhododendron on misty green hills, with terraced fields and farmhouses below, Nepal"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "13.4%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Everest, the Himalaya and Lumbini: visitors from every continent.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-nepal-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-nepal-300x225.jpg",
+    "alt": "Snow peaks of the high Himalaya at sunrise above a stone trekking path and a small mountain village, Nepal"
+   },
+   {
+    "name": "The People",
+    "figure": "29.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "28.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-nepal-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-nepal-300x225.jpg",
+    "alt": "Red-brick rooftops of old Kathmandu at golden hour, with green hills and the snow peaks of the Himalaya beyond, Nepal"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-18",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Tele Plant Doctor App",
+    "who": "FAO’s Digital Villages Initiative",
+    "status": "Pilot",
+    "text": "An AI-based system detects crop pests and diseases and recommends ways to manage them, for smallholder farmers; launched in Nepal in January 2024.",
+    "source": "FAO, 13 January 2024",
+    "url": "https://www.fao.org/director-general/news/details/FAO-Director-General-visits-IPM-Farmers-Group-attends-launch-of-Tele-Plant-Doctor-App/en"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Nepal.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Gham Power",
+    "text": "Solar irrigation pumps, farm data and advice for smallholders in the Terai, paid for with collateral-free loans from partner microfinance institutions; in its pilots farmers raised their incomes by up to 80%.",
+    "source": "WE4F, 2025",
+    "url": "https://we4f.org/innovators/gham-power-nepal-private-limited"
+   },
+   {
+    "standard": "Water",
+    "name": "SmartPaani",
+    "text": "A Kathmandu social enterprise for rainwater harvesting, filtration, recycling and wastewater treatment; with Dopper it has fitted 104 schools across Nepal with a safe water supply.",
+    "source": "Dopper, 2026",
+    "url": "https://dopper.com/mission/nepal"
+   },
+   {
+    "standard": "Water",
+    "name": "Diyalo Technologies",
+    "text": "Billing, accounting and website services for drinking water consumer committees, 852 of them in March 2026, which GSMA reports serve about 1.2 million households.",
+    "source": "Ratopati, 2026",
+    "url": "https://english.ratopati.com/story/54981"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Build Up Nepal",
+    "text": "Trains and equips local entrepreneurs to make low-carbon interlocking earth bricks and build disaster-resilient homes: 12,000 houses built and about 220 active enterprises across Nepal.",
+    "source": "Deseret News, 2025",
+    "url": "https://www.deseret.com/education/2025/09/26/all-about-empowering-university-of-utah-awards-build-up-nepal-nonprofit-250k-prize/"
+   },
+   {
+    "standard": "Health",
+    "name": "Chhaya Nepal",
+    "text": "Live video consultations, with the Karnali Province Ministry of Social Development, that link hospitals and health posts in Mugu, Humla, Dolpa, Jajarkot and Kalikot with specialists in Surkhet: 1,407 patients treated since April 2025.",
+    "source": "The Annapurna Express, 2025",
+    "url": "https://theannapurnaexpress.com/story/59955"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Water",
+  "gap": "83.5%",
+  "gap_text": "Of Nepalis lack safely managed drinking water.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 63.4,
+   "display": "63.4%",
+   "note": "Not food insecure; 36.6% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NP"
+  },
+  {
+   "name": "Water",
+   "value": 16.5,
+   "display": "16.5%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NP"
+  },
+  {
+   "name": "Shelter",
+   "value": 53.4,
+   "display": "53.4%",
+   "note": "Safely managed sanitation; 40.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=NP"
+  },
+  {
+   "name": "Energy",
+   "value": 37.2,
+   "display": "37.2",
+   "note": "About 372 kWh of electricity a person a year, against the Living Line of 1,000; 45% cook with clean fuels (2024)",
+   "source": "Ember, 2024",
+   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+  },
+  {
+   "name": "Education",
+   "value": 98.2,
+   "display": "98.2",
+   "note": "98.2% of young people complete lower secondary school",
+   "source": "World Bank, 2025",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=NP"
+  },
+  {
+   "name": "Health",
+   "value": 58.0,
+   "display": "58",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~NPL"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 79.7,
+   "display": "79.7%",
+   "note": "Above the national poverty line; 20.3% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NP"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec 2026",
+   "title": "IMF approves $105m for Nepal after devastating floods",
+   "highlight": "$105m",
+   "url": "https://www.24newshd.tv/11-Dec-2026/imf-approves-dollar-105m-nepal-devastating-floods",
+   "source": "24NewsHD",
+   "dn": 167,
+   "dn_title": "IMF approves US$105 million Rapid Credit Facility for Nepal after the August floods",
+   "dn_figure": "US$105m"
+  },
+  {
+   "date": "2026-11-27",
+   "label": "27 Nov 2026",
+   "title": "ADB approves $50 million loan for Kathmandu Valley water sector reforms",
+   "highlight": "$50 million",
+   "url": "https://kathmandupost.com/money/2026/11/27/adb-approves-50-million-loan-for-kathmandu-valley-water-sector-reforms",
+   "source": "The Kathmandu Post",
+   "dn": 61,
+   "dn_title": "Kathmandu’s water utilities get US$50 million to reform before they expand",
+   "dn_figure": "US$50m"
+  },
+  {
+   "date": "2026-10-09",
+   "label": "9 Oct 2026",
+   "title": "ADB Approves $305.75 Million Financing to Upgrade Strategic Highways, Strengthen Wildlife Conservation in Nepal",
+   "highlight": "$305.75 Million",
+   "url": "https://www.adb.org/news/adb-approves-305-75-million-financing-upgrade-strategic-highways-strengthen-wildlife-conservation-nepal",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2026-08-28",
+   "label": "28 Aug 2026",
+   "title": "ADB Responds Immediately to Nepal Floods with $5 Million Grant",
+   "highlight": "$5 Million",
+   "url": "https://www.adb.org/news/adb-responds-immediately-nepal-floods-5-million-grant",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2026-07-06",
+   "label": "6 Jul 2026",
+   "title": "Nepal and ADB sign $165 million in financing agreements",
+   "highlight": "$165 million",
+   "url": "https://kathmandupost.com/money/2026/07/06/nepal-and-adb-sign-165-million-in-financing-agreements",
+   "source": "The Kathmandu Post"
+  },
+  {
+   "date": "2026-06-19",
+   "label": "19 Jun 2026",
+   "title": "ADB Approves $115 Million Loan to Strengthen Water Supply, Sanitation, and Resilience in Nepal’s Municipalities",
+   "highlight": "$115 Million",
+   "url": "https://www.adb.org/news/adb-approves-115-million-loan-strengthen-water-supply-sanitation-and-resilience-nepal-municipalities",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2026-04-08",
+   "title": "Nepal’s Growth Projected to Moderate in FY26 Amid Middle East Conflict and Lingering Effects of Domestic Disruptions",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/08/nepal-s-growth-projected-to-moderate-in-fy26-amid-middle-east-conflict-and-lingering-effects-of-domestic-disruptions",
+   "source": "World Bank",
+   "label": "8 Apr 2026"
+  },
+  {
+   "date": "2026-02-09",
+   "title": "Nepal: World Bank Approves $50 Million Digital Transformation Project",
+   "highlight": "$50 Million",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/02/09/nepal-world-bank-approves-50-million-digital-transformation-project",
+   "source": "World Bank",
+   "label": "9 Feb 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-21T04:26Z",
+ "reviewed": "2026-11-26T07:31Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/np.svg",
+   "alt": "The flag of Nepal: two juxtaposed triangular figures in crimson with deep blue borders, a white crescent moon with eight visible rays in the upper part and a white twelve-rayed sun in the lower part",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The rhododendron",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/nepal-rhododendron.svg",
+   "alt": "A rounded truss of rhododendron flowers, Rhododendron arboreum, open blooms at its heart and bell-shaped flowers around them, above a rosette of long leathery leaves, engraved in gold on deep teal",
+   "source": "Constitution of Nepal, Article 9, Ministry of Home Affairs, 2015",
+   "url": "https://daosyangja.moha.gov.np/assets/12/Constitution_of_Nepal_English_with_1st_Amendment_2_0%281%29.pdf/file"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The danphe",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/nepal-danphe.svg",
+   "alt": "A danphe, the Impeyan pheasant, standing on a rock with its crest of spoon-tipped plumes raised and its broad tail fanned, engraved in gold on deep teal",
+   "source": "Constitution of Nepal, Article 9, Ministry of Home Affairs, 2015",
+   "url": "https://daosyangja.moha.gov.np/assets/12/Constitution_of_Nepal_English_with_1st_Amendment_2_0%281%29.pdf/file"
+  },
+  {
+   "kicker": "National animal",
+   "title": "The cow",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/nepal-cow.svg",
+   "alt": "A humped cow standing in profile, with short upturned horns, a hanging dewlap and a tufted tail, engraved in gold on deep teal",
+   "source": "Constitution of Nepal, Article 9, Ministry of Home Affairs, 2015",
+   "url": "https://daosyangja.moha.gov.np/assets/12/Constitution_of_Nepal_English_with_1st_Amendment_2_0%281%29.pdf/file"
+  },
+  {
+   "kicker": "2015",
+   "title": "20 September",
+   "mark": "20"
+  }
+ ],
+ "brief": {
+  "about": "The Nepal Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Nepal Blueprint · In brief",
+  "heading": "Capital from partners and markets. Water still out of reach.",
+  "text": "Nepal finances its development with partners and with markets. In September 2017 it signed a $500 million compact with the Millennium Challenge Corporation, adding $197 million of its own, the largest up-front partner country contribution in MCC’s history. In April 2025 IFC, BII and MetLife announced a $60 million investment, with IFC as anchor investor, in the country’s first-ever green bond issuance by NMB Bank. The lower-secondary completion rate is 96.3% (2025), but water is furthest from reach of the BASE standards: 16.5% of Nepalis have safely managed drinking water (2024). The Blueprint: finance built on the diaspora, the clean grid and the forest can bring safely managed drinking water to every home.",
+  "link": {
+   "text": "The Data Room for Nepal",
+   "url": "https://perfectnations.com/blueprints/nepal/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Millennium Challenge Corporation, 2017 (the $500 million Nepal Compact, signed on 14 September 2017, and the $197 million contribution from the Government of Nepal, the largest up-front partner country contribution in MCC’s history)",
+    "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+   },
+   {
+    "text": "IFC, 2025 (the $60 million investment by IFC, BII and MetLife in the country’s first-ever green bond issuance by NMB Bank; release of 28 April 2025)",
+    "url": "https://www.ifc.org/en/pressroom/2025/nepal-signs-landmark-green-bond-deal-to-drive-sustainable-growth"
+   },
+   {
+    "text": "World Bank, 2025 (lower-secondary completion rate)",
+    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=NP"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NP"
+   }
+  ],
+  "checked": "2026-12-18"
+ }
+}

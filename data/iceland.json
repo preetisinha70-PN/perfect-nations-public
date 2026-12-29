@@ -1,0 +1,655 @@
+{
+ "nation": "Iceland",
+ "page_version": "1.0",
+ "updated": "2026-11-18",
+ "steward": {
+  "name": "Sigrún Jónsdóttir",
+  "role": "Nation Steward of Iceland"
+ },
+ "population": 392404,
+ "hero": {
+  "lead": "An island nation of 392,000 in the North Atlantic whose electricity is all renewable, with 445,023 cubic metres of fresh water renewed a person each year.",
+  "stats": [
+   {
+    "value": "56.7%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.4%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "$98,323",
+    "label": "Income a person, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From capital controls to green bonds.",
+  "record": [
+   {
+    "value": "€100M",
+    "money": true,
+    "text": "Council of Europe Development Bank loan to the City of Reykjavík for its pre-school and compulsory school buildings, serving almost 22,500 children, signed 6 June 2024",
+    "source": "CEB, 2024",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-city-of-reykjavik-partner-to-improve-education-infrastructure-as-bank-holds-joint-meeting-in-iceland/"
+   },
+   {
+    "value": "€150M",
+    "money": true,
+    "text": "Council of Europe Development Bank loan to the Government of Iceland for the volcanic crisis on the Reykjanes peninsula, including a voluntary purchase of homes in Grindavík, approved June 2024",
+    "source": "CEB, 2024",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-eight-new-loans-totalling-1-1-billion/"
+   },
+   {
+    "value": "$220M",
+    "money": true,
+    "text": "Green bonds issued by Landsvirkjun, the National Power Company of Iceland, on 28 May 2026, with demand above four times the amount offered",
+    "source": "Landsvirkjun, 2026",
+    "url": "https://www.landsvirkjun.com/news/landsvirkjun-issues-usd-220-million-green-bonds"
+   },
+   {
+    "value": "56.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/ISL"
+   },
+   {
+    "value": "1.4%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/ISL"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Landsvirkjun green bonds, US private placement, 2026",
+    "detail": "Landsvirkjun · issued 28 May 2026 · two tranches, six and eight years · fixed 5.33%, 115 basis points over US Treasuries; floating SOFR plus 169 basis points · upsized from US$180M · demand above four times the amount offered",
+    "amount": "$220M",
+    "money": true,
+    "note": "Proceeds for new power projects, including the Vaðalda Wind Farm, Iceland’s first wind farm: 28 turbines, 120 MW",
+    "text": "Green bonds of Landsvirkjun, the National Power Company of Iceland, placed in the US private placement market under its Green Finance Framework. The proceeds finance new power projects, including the Vaðalda Wind Farm, planned to be in full operation before the end of 2027. It serves the energy standard, keeping new supply renewable.",
+    "by": [
+     "Landsvirkjun"
+    ],
+    "url": "https://www.landsvirkjun.com/news/landsvirkjun-issues-usd-220-million-green-bonds"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Landsvirkjun green bonds, US private placement, 2025",
+    "detail": "Landsvirkjun · issued 15 May 2025 · three tranches, six and eight years · fixed 5.17% and 5.37%, 115 to 125 basis points over US Treasuries; floating SOFR plus 144 basis points · upsized from US$125M · covenant-free",
+    "amount": "$150M",
+    "money": true,
+    "note": "Proceeds for the Vaðalda Wind Farm and the Hvammur Hydropower Station",
+    "text": "Green bonds of Landsvirkjun, the National Power Company of Iceland, placed in the US private placement market under its Green Finance Framework, which sends proceeds only to assets or projects with positive environmental and climate impacts. They finance the Vaðalda Wind Farm and the Hvammur Hydropower Station, the eighth plant in the Þjórsá and Tungnaá region. It serves the energy standard.",
+    "by": [
+     "Landsvirkjun"
+    ],
+    "url": "https://www.landsvirkjun.com/news/landsvirkjun-successfully-issues-green-bonds-in-the-u.s.-market"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "City of Reykjavík green bonds (RVKG 48 1 and RVKNG 40 1)",
+    "detail": "City of Reykjavík · RVKG 48 1, first issued 17 December 2018, due 21 October 2048, ISK 14.545bn · RVKNG 40 1, first issued 15 December 2020, due 21 August 2040, ISK 9.13bn · issued totals at 31 December 2025 · no new issue in 2025",
+    "amount": "ISK 23.7bn",
+    "money": true,
+    "note": "Green Bond Impact Report 2025, 13 May 2026: eligible projects of ISK 24,709.9M in total",
+    "text": "Two green bond series of the City of Reykjavík, issued under its Green Bond Framework, with ISK 23.675 billion issued at the end of 2025. The eligible projects include Dalskóli, a BREEAM-certified preschool, primary school and after-school programme (ISK 5,562 million), the Miðborg preschool, LED street lighting and cycling and walking paths. Dalskóli serves the education standard, the one furthest from reach.",
+    "by": [
+     "City of Reykjavík"
+    ],
+    "url": "https://korpuskoli.reykjavik.is/sites/default/files/2026-08/2026-04-22%20-%20Green%20Bond%20Impact%20Report%202025%20me%C3%B0%20%C3%A1ritun.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursed",
+    "tone": "active",
+    "name": "Hellisheiði geothermal plant, heat production (Reykjavík Energy)",
+    "detail": "Nordic Investment Bank · loan dated 13 April 2026 · ISK 4,625M, EUR 32M · 10 years · EUR 32.1M disbursed · total cost ISK 6,338M, investments of 2025–2027",
+    "amount": "€32M",
+    "money": true,
+    "note": "75,000 MWh a year of additional renewable heat during peak demand",
+    "text": "An NIB loan to Orkuveita Reykjavíkur (Reykjavík Energy) to co-finance more thermal production at the Hellisheiði geothermal power plant, a new production well and a maintenance and storage facility. Peak hot-water demand grows by 120 litres per second each year, and the investments strengthen security of supply, especially at peak demand. It serves the energy standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Orkuveita Reykjavíkur"
+    ],
+    "url": "https://www.nib.int/loan/orkuveita-reykjavikur-81901"
+   },
+   {
+    "cat": "regional",
+    "status": "Provided",
+    "tone": "active",
+    "name": "Municipal projects (Municipality Credit Iceland)",
+    "detail": "Nordic Investment Bank · loan dated 16 December 2025 · ISK 3,500M, EUR 23.8M · 7 years · on-lent to projects aligned with NIB’s mandate",
+    "amount": "€23.8M",
+    "money": true,
+    "note": "MCI has lent to schools, sport facilities, district heating, social housing and waste collection",
+    "text": "An NIB loan to Lánasjóður sveitarfélaga (Municipality Credit Iceland), which borrows and lends on favourable terms to Icelandic municipalities, to finance municipal projects. Its lending includes schools, district heating and social housing, which serve the education, energy and shelter standards.",
+    "by": [
+     "Nordic Investment Bank",
+     "Municipality Credit Iceland"
+    ],
+    "url": "https://www.nib.int/loan/lanasjodur-sveitarfelaga-ohf-municipality-credit-iceland-78644"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursed",
+    "tone": "active",
+    "name": "National grid upgrades (Landsnet)",
+    "detail": "Nordic Investment Bank · loan dated 12 September 2025 · USD 35M, EUR 29.5M · 15 years · EUR 29.8M disbursed · financed from NIB Environmental Bond proceeds",
+    "amount": "$35M",
+    "money": true,
+    "note": "Underground cables Akureyri–Dalvík (42 km) and Hella–Rimakot (36 km), and two submarine cables to the Westman Islands",
+    "text": "An NIB loan to Landsnet, Iceland’s transmission system operator, for three grid projects: underground cables between Akureyri and Dalvík and between Hella and Rimakot, and two new submarine cables reinforcing the link to the Westman Islands. They improve security of supply, reduce transmission losses and support growing demand. It serves the energy standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Landsnet"
+    ],
+    "url": "https://www.nib.int/loan/landsnet-hf-76645"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Hot water distribution and utility systems (Reykjavík Energy)",
+    "detail": "Council of Europe Development Bank · approved, news of 27 September 2024 · Public Sector Financing Facility loan",
+    "amount": "€75M",
+    "money": true,
+    "note": "Water and heating networks for a growing capital area, more resilient to crises",
+    "text": "A CEB loan to Reykjavík Energy that will finance climate mitigation through the renewal and expansion of its hot water distribution systems, with upgrades to its water and heating networks for the city’s growing population and greater resilience to crises. It serves the energy and water standards.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Orkuveita Reykjavíkur"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-ten-new-loans-totalling-1-2-billion/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Volcanic crisis on the Reykjanes peninsula, emergency and relief",
+    "detail": "Council of Europe Development Bank · approved, news of 7 June 2024 · Public Sector Financing Facility · borrower the Government of Iceland · an initial 70% expected to be disbursed early",
+    "amount": "€150M",
+    "money": true,
+    "note": "Includes a voluntary government purchase of homes from residents of Grindavík, evacuated on 10 November 2023",
+    "text": "A CEB loan to the Government of Iceland for its emergency and relief measures in the volcanic crisis on the Reykjanes peninsula: evacuation and emergency services, immediate help for the residents of Grindavík, a voluntary programme to buy the homes of residents who own property in the affected area, and early recovery. It serves the shelter standard for the families of an evacuated town.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Government of Iceland"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-eight-new-loans-totalling-1-1-billion/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Pre-school and compulsory school buildings (City of Reykjavík)",
+    "detail": "Council of Europe Development Bank · signed 6 June 2024, ahead of the CEB’s 57th Joint Meeting, held in Iceland · part of a €223M investment programme for 2023–2028",
+    "amount": "€100M",
+    "money": true,
+    "note": "Almost 22,500 children, including migrant and Ukrainian refugee children and children displaced from Grindavík",
+    "text": "A CEB loan to the City of Reykjavík for major maintenance to upgrade its pre-school and compulsory school buildings, improving their quality, safety and health standards and creating modern learning spaces. The investments benefit almost 22,500 children. It serves the education standard, the one furthest from reach in Iceland.",
+    "by": [
+     "Council of Europe Development Bank",
+     "City of Reykjavík"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-city-of-reykjavik-partner-to-improve-education-infrastructure-as-bank-holds-joint-meeting-in-iceland/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Municipal financing in Iceland 4 (Municipality Credit Iceland)",
+    "detail": "Council of Europe Development Bank · approved 18 November 2021 · programme loan · status In progress on the CEB page · at least 50% expected for green investments",
+    "amount": "€20M",
+    "money": true,
+    "note": "Urban and rural public infrastructure, public services and energy efficiency in municipalities across Iceland",
+    "text": "A CEB programme loan to Municipality Credit Iceland, the lender to Icelandic municipalities and municipal companies, to co-finance investments that revitalise and modernise urban and rural public infrastructure, improve public services and save energy. It serves the living conditions of residents of the participating municipalities, and the energy standard through energy efficiency.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Municipality Credit Iceland"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/municipal-financing-iceland-4/"
+   },
+   {
+    "cat": "regional",
+    "status": "Provided",
+    "tone": "active",
+    "name": "Nursing home and healthcare facilities in Reykjavík (Reitir)",
+    "detail": "Nordic Investment Bank · loan dated 14 April 2026 · ISK 4,375M, about EUR 29M · 10 years · conversion of two former office buildings",
+    "amount": "€29M",
+    "money": true,
+    "note": "A nursing home for 87 residents, scheduled to open in the first half of 2027, and new operating rooms, a pharmacy and radiology",
+    "text": "An NIB loan to Reitir, an Icelandic real estate company, to co-finance the conversion of two former office buildings in Reykjavík: one into a nursing home of about 6,500 square metres for 87 residents, the other into healthcare facilities with operating rooms, a pharmacy and radiology, to be run by the private clinic Klíníkin. It serves the health standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Reitir"
+    ],
+    "url": "https://www.nib.int/loan/reitir-hf-81859"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Arion Bank Blue Economy Loan",
+    "detail": "European Investment Bank · project 20250375 · approved 16 December 2025 · signed 19 December 2025 · announced 10 February 2026 · tranches of €80M for Iceland and €10M each for Greenland and the Faroe Islands",
+    "amount": "€100M",
+    "money": true,
+    "note": "For small and medium-sized companies in sustainable fishing, seafood processing and fish and algae farming, with projects of 2026–2029",
+    "text": "An EIB intermediated framework loan to Arion Bank, one of Iceland’s three largest banks, under an EIB instrument for sustainable investment in EFTA countries, for lending on to small and medium-sized marine businesses. All fisheries and aquaculture projects must be certified under internationally recognised schemes, such as the Marine Stewardship Council or the Aquaculture Stewardship Council. It serves the food and livelihood standards.",
+    "by": [
+     "European Investment Bank",
+     "Arion Bank"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-049-marine-industries-in-the-arctic-to-get-eur100-million-eib-support-via-arion-bank"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "ISK 72bn",
+    "money": true,
+    "title": "An auction to lift capital controls",
+    "text": "In its auction of 16 June 2016, the Central Bank of Iceland accepted offers of just over ISK 72 billion in offshore krónur, an element in capital account liberalisation.",
+    "source": "Central Bank of Iceland",
+    "url": "https://cb.is/publications/news/news/2016/06/21/Results-of-foreign-currency-auction-of-16-June-2016/"
+   },
+   {
+    "year": "2018",
+    "figure": "$200M",
+    "money": true,
+    "title": "The first Icelandic green bond issuer",
+    "text": "Landsvirkjun, the national power company, became the first Icelandic issuer of green bonds in March 2018, with a USD 200 million US private placement.",
+    "source": "Landsvirkjun",
+    "url": "https://www.landsvirkjun.com/green-finance"
+   },
+   {
+    "year": "2024",
+    "figure": "€750M",
+    "money": true,
+    "title": "The Treasury’s inaugural green bond",
+    "text": "Issued off Iceland’s Sustainable Financing Framework: ten years at a 3.5% coupon, with demand of EUR 7 bn, more than nine times the issue size.",
+    "source": "Government of Iceland",
+    "url": "https://government.is/news/article/2024/03/14/Treasury-successfully-issues-its-inaugural-Green-bond-"
+   },
+   {
+    "year": "2024",
+    "figure": "€150M",
+    "money": true,
+    "title": "Relief after the volcanic eruptions",
+    "text": "A Council of Europe Development Bank loan to the Government, approved on 7 June 2024, for housing assistance, including the purchase of housing stock in Grindavík.",
+    "source": "Council of Europe Development Bank",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/emergency-support-for-volcano-relief-and-recovery-measures/"
+   },
+   {
+    "year": "2025",
+    "figure": "€100M",
+    "money": true,
+    "title": "A blue economy loan via Arion",
+    "text": "An EIB loan to Arion Bank, signed on 19 December 2025, for SMEs in the sustainable blue economy; €80 million for Iceland, the rest for Greenland and the Faeroe Islands.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/projects/all/20250375"
+   },
+   {
+    "year": "2026",
+    "figure": "$220M",
+    "money": true,
+    "title": "Bonds for the Vaðalda wind farm",
+    "text": "Issued on 28 May 2026, with demand above four times the amount offered, for new power projects including Vaðalda Wind Farm, of 120 MW, where construction had begun.",
+    "source": "Landsvirkjun",
+    "url": "https://www.landsvirkjun.com/news/landsvirkjun-issues-usd-220-million-green-bonds"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Fresh Water",
+    "figure": "445,023 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-iceland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-iceland-300x225.jpg",
+    "alt": "A glacial river braiding across a black volcanic plain below a waterfall in southern Iceland"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "100%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2016",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-iceland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-iceland-300x225.jpg",
+    "alt": "A hydroelectric dam, its glacial reservoir and a high-voltage power line on pylons in the highlands of Iceland at dusk"
+   },
+   {
+    "name": "The People",
+    "figure": "392,404",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.5% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-iceland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-iceland-300x225.jpg",
+    "alt": "A street of colourful houses in Reykjavík, Iceland, sloping down to the bay and snow-capped mountains, with a few people walking far off"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "16.2%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-iceland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-iceland-300x225.jpg",
+    "alt": "Hayfields with round bales, grazing sheep and horses, and a red-roofed farmhouse below waterfalls in a green valley in southern Iceland"
+   },
+   {
+    "name": "The Land",
+    "figure": "100,830 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-iceland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-iceland-300x225.jpg",
+    "alt": "A mossy lava field, coloured rhyolite ridges, a braided river and a distant glacier in the highlands of Iceland at sunset"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-11",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI assistants for teachers",
+    "who": "Directorate of Education and School Services, with the Icelandic Teachers’ Union",
+    "status": "Pilot",
+    "text": "Teachers across Iceland were offered Claude for Education and Gemini in Google Classroom to prepare lessons, in a development project begun in November 2025.",
+    "figure": "600",
+    "label": "teachers across the country offered access",
+    "source": "Ministry of Education and Children, 4 November 2025",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/11/04/Framsaekid-throunarverkefni-um-nytingu-gervigreindar-i-islensku-menntakerfi/"
+   },
+   {
+    "standard": "Health",
+    "name": "Skríban, an AI clinical scribe",
+    "who": "HSN, the Healthcare Institution of North Iceland, with Careflux",
+    "status": "Pilot",
+    "text": "An AI tool turns a doctor’s speech into a clinical note, leaving more time with each patient; piloted by four doctors at HSN in Akureyri from February 2026.",
+    "figure": "4",
+    "label": "HSN doctors in the pilot phase",
+    "source": "HSN, 9 March 2026",
+    "url": "https://island.is/en/news/minni-pappirsvinna-laeknis-meiri-timi-med-skjolstaedingi"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Iceland.",
+  "items": [
+   {
+    "standard": "Shelter",
+    "name": "Bjarg Housing Foundation (Bjarg íbúðafélag)",
+    "text": "An independent non-profit housing foundation, established in December 2016 by the Icelandic Confederation of Labour (ASÍ) and BSRB, that builds and lets stable, long-term rental homes for low-income individuals and families; by October 2024 it had built and delivered more than a thousand homes to tenants, with around 500 more in preparation, design or construction.",
+    "source": "City of Reykjavík, 2024",
+    "url": "https://reykjavik.is/en/node/36960"
+   },
+   {
+    "standard": "Food",
+    "name": "Samhjálp",
+    "text": "A non-profit that has worked for more than five decades with people living in poverty and social isolation; its soup kitchen Kaffistofan is open every day of the year and serves around 100,000 meals a year, up to 250 a day, and it runs the Hlaðgerðarkot rehabilitation home for 30 people and supported homes in Reykjavík and Kópavogur.",
+    "source": "Reykjavík Marathon, Samhjálp",
+    "url": "https://rmi.is/en/charity/charities/416-samhjalp-nonprofit"
+   },
+   {
+    "standard": "Health",
+    "name": "Hrafnista",
+    "text": "A group of nursing homes that opened a new 80-place nursing home at Nesvellir in Reykjanesbær on 15 January 2026, built under the oversight of Sjómannadagsráð, which brings seven decades of experience in running nursing homes, after 64 new nursing places at Hrafnista Boðaþing in Kópavogur in September 2025.",
+    "source": "Government of Iceland, 2026",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/01/15/Nytt-80-ryma-hjukrunarheimili-Hrafnistu-opnad-i-Reykjanesbae/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Sólheimar",
+    "text": "An eco-village founded in 1930 on the vision of a society where people with and without special needs live and work together; it grows vegetables in organic greenhouses, runs woodworking, ceramics and candle-making workshops and sells organic vegetables and products crafted by residents in its café and shop, with a guesthouse for visitors.",
+    "source": "Guide to Iceland, 2026",
+    "url": "https://guidetoiceland.is/travel-iceland/drive/solheimar-ecovillage"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Brynja leigufélag",
+    "text": "A rental housing company that builds and buys homes for disabled people and spreads them across ordinary neighbourhoods, mainly by buying single apartments in apartment blocks, and has built serviced houses in Reykjavík, Hafnarfjörður, Reykjanesbær and Egilsstaðir; in 2024 it was working with the housing cooperative Búseti to build at least 27 more apartments.",
+    "source": "ÖBÍ, submission to Althingi, 2024",
+    "url": "https://www.althingi.is/altext/erindi/154/154-1771.pdf"
+   },
+   {
+    "standard": "Education",
+    "name": "Hringsjá",
+    "text": "An education and vocational rehabilitation centre in Reykjavík (Hringsjá náms- og starfsendurhæfing) that the Ministry of Education and Children recognised on 23 September 2024 as a provider of adult education for three years, to 23 September 2027.",
+    "source": "Ministry of Education and Children, 2024",
+    "url": "https://stjornarradid.is/library/03-Verkefni/Menntamal/FramhaldsfrAedsla/vidurkenning-framhaldsfraedsluadila-Hringsj-2024.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "9.3%",
+  "gap_text": "Of children in Iceland cannot read a simple text by the end of primary school, on 2006 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 92.2,
+   "display": "92.2%",
+   "note": "Not food insecure; 7.8% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=IS"
+  },
+  {
+   "name": "Water",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=IS"
+  },
+  {
+   "name": "Shelter",
+   "value": 100.0,
+   "display": "100%",
+   "note": "City dwellers outside slums; 0% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=IS"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=IS"
+  },
+  {
+   "name": "Education",
+   "value": 90.7,
+   "display": "90.7",
+   "note": "90.7% of children read a simple text by the end of primary school; 2006, dated",
+   "source": "World Bank, 2006",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IS"
+  },
+  {
+   "name": "Health",
+   "value": 90.0,
+   "display": "90",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~ISL"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 91.2,
+   "display": "91.2%",
+   "note": "Above the national poverty line; 8.8% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IS"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-07-09",
+   "label": "9 Jul 2026",
+   "title": "Issuance of Government bonds in exchange for non-marketable government debt",
+   "highlight": "",
+   "url": "https://www.globenewswire.com/news-release/2026/07/09/3325023/0/en/Issuance-of-Government-bonds-in-exchange-for-non-marketable-government-debt.html",
+   "source": "Government Debt Management, Iceland (GlobeNewswire)"
+  },
+  {
+   "date": "2026-05-28",
+   "label": "28 May 2026",
+   "title": "Landsvirkjun Successfully Issues USD 220 Million Green Bonds",
+   "highlight": "USD 220 Million",
+   "url": "https://www.landsvirkjun.com/news/landsvirkjun-issues-usd-220-million-green-bonds",
+   "source": "Landsvirkjun"
+  },
+  {
+   "date": "2026-05-19",
+   "label": "19 May 2026",
+   "title": "Successful Eurobond Issuance",
+   "highlight": "",
+   "url": "https://ministryoffinance.is/news/article/prufa-2026-05-19",
+   "source": "Ministry of Finance and Economic Affairs, Iceland"
+  },
+  {
+   "date": "2026-04-17",
+   "label": "17 Apr 2026",
+   "title": "NIB supports geothermal power production increase in Iceland",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-supports-geothermal-power-production-increase-in-iceland",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-04-17",
+   "label": "17 Apr 2026",
+   "title": "NIB finances nursing home and healthcare facilities in Reykjavik, Iceland",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-nursing-home-and-healthcare-facilities-in-reykjavik-iceland",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2025-12-17",
+   "label": "17 Dec 2025",
+   "title": "NIB supports municipal projects in Iceland",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-supports-municipal-projects-in-iceland",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2025-09-17",
+   "label": "17 Sep 2025",
+   "title": "NIB finances upgrades to Iceland’s electricity grid",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-upgrades-to-icelands-electricity-grid/",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2025-06-24",
+   "title": "Iceland: 2025 Article IV Consultation",
+   "highlight": "",
+   "url": "https://www.imf.org/en/publications/cr/issues/2025/06/23/iceland-2025-article-iv-consultation-press-release-staff-report-and-statement-by-the-567916",
+   "source": "IMF",
+   "label": "24 Jun 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T04:32Z",
+ "reviewed": "2026-11-18T19:24Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/is.svg",
+   "alt": "The flag of Iceland: sky blue, with a snow-white cross bearing a narrower fire-red cross, its upright set towards the staff",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The mountain avens",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/iceland-avens.svg",
+   "alt": "A mountain avens (holtasóley) in flower, eight petals around a golden heart, with its scalloped leaves, engraved in gold on deep teal",
+   "source": "Government Offices of Iceland, 2004",
+   "url": "https://www.stjornarradid.is/efst-a-baugi/eldri-frettir/stok-frett/2004-10-22-Thjodarblomid/"
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The bull",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/iceland-bull.svg",
+   "alt": "A horned bull with a tufted tail, one of the four guardian spirits that hold the shield of the coat of arms, standing on a slab of columnar basalt, engraved in gold on deep teal",
+   "source": "Government Offices of Iceland, 2026",
+   "url": "https://www.stjornarradid.is/page/0a1453b5-8b6c-488c-97f7-b04c188cd184"
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The dragon",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/iceland-dragon.svg",
+   "alt": "A winged dragon with a spiked back, a forked tongue and a curling tail, one of the four guardian spirits that hold the shield of the coat of arms, engraved in gold on deep teal",
+   "source": "Government Offices of Iceland, 2026",
+   "url": "https://www.stjornarradid.is/page/0a1453b5-8b6c-488c-97f7-b04c188cd184"
+  },
+  {
+   "kicker": "1944",
+   "title": "17 June",
+   "mark": "17"
+  }
+ ],
+ "brief": {
+  "about": "The Iceland Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Iceland Blueprint · In brief",
+  "heading": "Green bonds in high demand. Food still out of reach.",
+  "text": "Iceland finances its future from strength: in its June 2016 auction the Central Bank accepted just over ISK 72 billion of offshore krónur, an element in capital account liberalisation; in 2024 the Treasury issued its inaugural green bond, €750 million with demand over nine times the issue size, and the Council of Europe Development Bank approved €150 million for volcano relief, including housing in Grindavík. Everyone has safely managed drinking water, electricity and clean cooking fuels (2024), and no city dweller lives in a slum (2022). Food is furthest from reach: 7.8% are moderately or severely food insecure (2023). The Blueprint: finance built on Iceland’s geothermal heat, rivers and fishing grounds can put a full table within every household’s reach.",
+  "link": {
+   "text": "The Data Room for Iceland",
+   "url": "https://perfectnations.com/blueprints/iceland/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Central Bank of Iceland, 2016 (offers of just over ISK 72 billion accepted in the foreign currency auction of 16 June 2016)",
+    "url": "https://cb.is/publications/news/news/2016/06/21/Results-of-foreign-currency-auction-of-16-June-2016/"
+   },
+   {
+    "text": "Government of Iceland, 2024 (the Treasury’s inaugural green bond, €750 million, demand of EUR 7 bn)",
+    "url": "https://government.is/news/article/2024/03/14/Treasury-successfully-issues-its-inaugural-Green-bond-"
+   },
+   {
+    "text": "Council of Europe Development Bank, 2024 (€150 million emergency support for volcano relief and recovery, approved 7 June 2024)",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/emergency-support-for-volcano-relief-and-recovery-measures/"
+   },
+   {
+    "text": "FAO, 2023 (moderate or severe food insecurity)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=IS"
+   }
+  ],
+  "checked": "2026-12-11"
+ }
+}

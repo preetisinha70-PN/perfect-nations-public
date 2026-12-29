@@ -1,0 +1,657 @@
+{
+ "nation": "United Arab Emirates",
+ "page_version": "1.0",
+ "updated": "2026-12-02",
+ "steward": {
+  "name": "Mariam Al-Suwaidi",
+  "role": "Nation Steward of United Arab Emirates"
+ },
+ "population": 11513149,
+ "hero": {
+  "lead": "A federation of seven emirates and 11.5 million residents, a global hub for trade and finance, where Abu Dhabi raised $5.5 billion in bonds in the first half of 2026 and the UAE will host the World Bank and IMF meetings in 2029.",
+  "stats": [
+   {
+    "value": "$5.5bn",
+    "label": "Abu Dhabi bonds, February and April 2026"
+   },
+   {
+    "value": "33.9%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "−3.9%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From federal bonds to round-the-clock solar.",
+  "lead": "Six landmarks in how the federal government, Abu Dhabi and Masdar raise finance: bonds, sukuk, green bonds and solar project finance, from 2021 to 2026, each with its source.",
+  "landmarks": [
+   {
+    "year": "2021",
+    "figure": "$4bn",
+    "money": true,
+    "title": "Federal bonds due 2031 to 2061",
+    "text": "Priced on 6 October 2021 and settled on 19 October 2021: $1bn due 2031, $1bn due 2041 and a $2bn Formosa tranche due 2061.",
+    "source": "UAE Ministry of Finance",
+    "url": "https://mof.gov.ae/en/public-finance/public-debt/international-bonds/"
+   },
+   {
+    "year": "2022",
+    "figure": "AED 1.5bn",
+    "money": true,
+    "title": "The first federal dirham bonds",
+    "text": "Announced on 26 August 2022: the first auction of federal Treasury Bonds in dirhams, AED 750M each of two and three years, with bids of AED 9.4bn.",
+    "source": "UAE Ministry of Finance",
+    "url": "https://mof.gov.ae/en/news/first-auction-of-federal-treasury-bonds-achieves-bids-worth-aed-9-4-billion-and-an-oversubscription-of-6-3x/"
+   },
+   {
+    "year": "2023",
+    "figure": "AED 1.1bn",
+    "money": true,
+    "title": "The first Islamic Treasury Sukuk",
+    "text": "Announced on 9 May 2023: the first auction of dirham Islamic Treasury Sukuk, AED 550M each of two and three years, with bids of AED 8.3bn through eight primary dealers.",
+    "source": "UAE Ministry of Finance",
+    "url": "https://mof.gov.ae/en/news/islamic-treasury-sukuk-achieve-bids-worth-aed-8-3-billion-and-an-oversubscription-of-7-6x/"
+   },
+   {
+    "year": "2024",
+    "figure": "$1bn",
+    "money": true,
+    "title": "Masdar’s second green bond",
+    "text": "Announced on 19 July 2024: two tranches of $500M, of five and ten years, to fund Masdar’s equity in new greenfield projects, several in developing economies.",
+    "source": "Masdar",
+    "url": "https://masdar.ae/en/news/newsroom/green-bond"
+   },
+   {
+    "year": "2025",
+    "figure": "$3bn",
+    "money": true,
+    "title": "Abu Dhabi’s dollar bonds",
+    "text": "Announced on 30 September 2025 by the Department of Finance: $1bn of three years and $2bn of ten years, five times oversubscribed, with peak orders of $18.5bn.",
+    "source": "Abu Dhabi Media Office",
+    "url": "https://www.mediaoffice.abudhabi/en/economy/department-of-finance-issues-us3bn-bonds/"
+   },
+   {
+    "year": "2026",
+    "figure": "$5.1bn",
+    "money": true,
+    "title": "Financing for round-the-clock solar",
+    "text": "Announced on 13 July 2026: financial close on a $5.1bn financing package from 13 banks for 5.2GW of solar and 19GWh of battery storage in Abu Dhabi.",
+    "source": "Masdar",
+    "url": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project"
+   }
+  ],
+  "record": [
+   {
+    "value": "$3bn",
+    "money": true,
+    "text": "Abu Dhabi dual-tranche bonds of 5 and 10 years, February 2026; orders above $12.7 billion",
+    "source": "MUFG Research, 2026",
+    "url": "https://www.mufgresearch.com/macro/middle-east-daily-27-february-2026"
+   },
+   {
+    "value": "$2.5bn",
+    "money": true,
+    "text": "Abu Dhabi bond reopenings, 15 April 2026",
+    "source": "Enterprise, 2026",
+    "url": "https://enterpriseam.com/uae/2026/06/11/abu-dhabi-raises-another-usd-2-5-bn-through-bond-reopenings/"
+   },
+   {
+    "value": "AED 106bn",
+    "money": true,
+    "text": "Thirteen housing projects for more than 40,000 homes and residential plots for citizens in Abu Dhabi emirate, launched 24 September 2025 and all due for completion by 2029",
+    "source": "Abu Dhabi Media Office, 2025",
+    "url": "https://www.mediaoffice.abudhabi/en/government-affairs/uae-president-witnesses-launch-of-13-new-projects-to-deliver-over-40000-homes-residential-plots-for-citizens-in-abu-dhabi-emirate-at-cost-of-aed106-billion/"
+   },
+   {
+    "value": "AED 32.5bn",
+    "money": true,
+    "text": "Overall domestic public debt of the federal government in Treasury Bonds and Treasury Sukuk, outstanding on 6 November 2026; AED 33.6 billion projected for 31 December 2026",
+    "source": "UAE Ministry of Finance, 2026",
+    "url": "https://mof.gov.ae/en/public-finance/public-debt/issuance-programme/"
+   },
+   {
+    "value": "33.9%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/ARE"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issuing",
+    "tone": "active",
+    "name": "Federal Treasury Bonds and Islamic Treasury Sukuk, 2026 calendar",
+    "detail": "UAE Ministry of Finance · dirham auctions from 27 January 2026 · AED 11bn institutional and AED 150M retail in the 2026 calendar · AED 4.4bn redeemed in 2026 · AED 32.5bn outstanding on 6 November 2026",
+    "amount": "AED 11.15bn",
+    "money": true,
+    "note": "Budget-wide; in July, bids of AED 4.83 billion for AED 1.1 billion issued, an oversubscription of 4.4 times",
+    "text": "Dirham bonds and Islamic sukuk of the federal government, sold at monthly auctions to institutions and, from 2026, to retail investors. They fund the federal budget as a whole and are not earmarked to any one of the BASE standards.",
+    "by": [
+     "UAE Ministry of Finance"
+    ],
+    "url": "https://mof.gov.ae/en/public-finance/public-debt/issuance-programme/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "TAQA blue bond (five years, 5.125%)",
+    "detail": "TAQA Group · 30 July 2026 · five years · coupon 5.125% · private placement · rated Aa3 by Moody’s and AA by Fitch",
+    "amount": "$750M",
+    "money": true,
+    "note": "The first Blue Bond under TAQA’s Green and Blue Finance Framework",
+    "text": "A blue bond of TAQA Group, placed privately with international investors. Its net proceeds finance or refinance eligible blue projects under the framework, in a group that invests in desalination, water transmission and distribution, and wastewater treatment and reuse, which carry the water standard.",
+    "by": [
+     "TAQA Group"
+    ],
+    "url": "https://en.aletihad.ae/news/business/4682219/taqa-group-successfully-issues--750-million-blue-bond"
+   },
+   {
+    "cat": "govt",
+    "status": "Financial close",
+    "tone": "active",
+    "name": "Round-the-clock solar and battery project, Abu Dhabi",
+    "detail": "Masdar with the Emirates Water and Electricity Company · financial close 13 July 2026 · 5.2GW solar PV and 19GWh battery storage · 13 banks · US$1bn of equity from Masdar · operation expected in 2027",
+    "amount": "$6.1bn",
+    "money": true,
+    "note": "Total capital investment; the debt amount is not stated",
+    "text": "Project finance from 13 international and local banks, among them First Abu Dhabi Bank, Abu Dhabi Commercial Bank, Abu Dhabi Islamic Bank, Dubai Islamic Bank and KfW IPEX-Bank, for a solar plant integrated with battery storage that Masdar calls the world’s first gigascale 24/7 clean energy project. It is being developed in Abu Dhabi and bears on the energy standard.",
+    "by": [
+     "Masdar",
+     "Emirates Water and Electricity Company",
+     "Abu Dhabi Commercial Bank",
+     "Abu Dhabi Islamic Bank",
+     "BNP Paribas",
+     "Bank of China",
+     "Crédit Agricole CIB",
+     "Dubai Islamic Bank",
+     "First Abu Dhabi Bank",
+     "HSBC",
+     "KfW IPEX-Bank",
+     "Natixis",
+     "Sumitomo Mitsui Banking Corporation",
+     "Standard Chartered Bank",
+     "Societe Generale"
+    ],
+    "url": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Abu Dhabi bond reopenings",
+    "detail": "Department of Finance, Abu Dhabi · 15 April 2026 · US$1bn of 4.875% notes due 2029 and US$1.5bn of 5.0% notes due 2034",
+    "amount": "$2.5bn",
+    "money": true,
+    "note": "Budget-wide; each series now has US$3 billion outstanding",
+    "text": "$1.5 billion of 5.0% notes due 2034 and $1 billion of 4.875% notes due 2029, added to existing bonds of the Government of Abu Dhabi under its global medium-term note programme. They fund the emirate’s budget as a whole and are not earmarked to any one of the BASE standards.",
+    "by": [
+     "Government of Abu Dhabi",
+     "Department of Finance, Abu Dhabi"
+    ],
+    "url": "https://enterpriseam.com/uae/2026/06/11/abu-dhabi-raises-another-usd-2-5-bn-through-bond-reopenings/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Abu Dhabi dual-tranche bonds",
+    "detail": "Department of Finance, Abu Dhabi · 5 and 10 years · February 2026",
+    "amount": "$3bn",
+    "money": true,
+    "note": "Budget-wide; orders above US$12.7 billion",
+    "text": "The emirate’s first bond sale of 2026, a dual-tranche offering of five and ten years by the Government of Abu Dhabi. It funds the emirate’s budget as a whole and is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Government of Abu Dhabi",
+     "Department of Finance, Abu Dhabi"
+    ],
+    "url": "https://www.mufgresearch.com/macro/middle-east-daily-27-february-2026"
+   },
+   {
+    "cat": "govt",
+    "status": "Approved",
+    "tone": "annual",
+    "name": "Sheikh Zayed Housing Programme, housing decisions of 2025",
+    "detail": "UAE Ministry of Energy and Infrastructure · 3,567 decisions in 2025 · grants, government housing loans and housing financing with national banks · 759 more approvals worth AED 616M in the first quarter of 2026",
+    "amount": "AED 2.546bn",
+    "money": true,
+    "note": "More than 73,000 housing support decisions worth more than AED 50 billion since the programme began in 1999",
+    "text": "Federal housing support for UAE citizens. In 2025 it issued 524 presidential grants worth AED 356.3 million, 623 government housing loans worth AED 270.2 million, 32 housing grants worth AED 25.4 million and 2,388 housing financing decisions worth AED 1.894 billion, which carry the shelter standard.",
+    "by": [
+     "Sheikh Zayed Housing Programme",
+     "UAE Ministry of Energy and Infrastructure",
+     "UAE Cabinet"
+    ],
+    "url": "https://mediaoffice.ae/en/news/2025/november/28-11/mohammed-bin-rashid-housing-decisions"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Abu Dhabi bonds of three and ten years",
+    "detail": "Department of Finance, Abu Dhabi · 30 September 2025 · US$1bn due in three years and US$2bn due in ten years · 10 and 18 bps over US Treasuries · peak orders US$18.5bn",
+    "amount": "$3bn",
+    "money": true,
+    "note": "Budget-wide; the tightest spreads in Abu Dhabi’s history, the Department of Finance says",
+    "text": "US dollar bonds of the Government of Abu Dhabi, five times oversubscribed. The Department of Finance says they secure a lower cost of capital for the strategic entities that drive the emirate’s growth; they fund the budget as a whole and are not earmarked to any one of the BASE standards.",
+    "by": [
+     "Government of Abu Dhabi",
+     "Department of Finance, Abu Dhabi"
+    ],
+    "url": "https://www.mediaoffice.abudhabi/en/economy/department-of-finance-issues-us3bn-bonds/"
+   },
+   {
+    "cat": "govt",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Abu Dhabi housing projects for citizens",
+    "detail": "Abu Dhabi Housing Authority and Abu Dhabi Projects and Infrastructure Centre · 24 September 2025 · 13 projects · 25,244 homes (AED 94bn) and about 14,876 residential plots (AED 12bn) · all due by 2029",
+    "amount": "AED 106bn",
+    "money": true,
+    "note": "Agreements with Aldar Properties, Bloom Holding, Modon Properties, Lead Development Real Estate and IMKAN Properties",
+    "text": "Agreements with property developers for more than 40,000 homes and residential plots for Emirati citizens in Abu Dhabi city, Al Ain and Al Dhafra. The release gives the cost but not how it is financed; the homes carry the shelter standard.",
+    "by": [
+     "Abu Dhabi Housing Authority",
+     "Abu Dhabi Projects and Infrastructure Centre",
+     "Aldar Properties",
+     "Bloom Holding",
+     "Modon Properties",
+     "Lead Development Real Estate",
+     "IMKAN Properties"
+    ],
+    "url": "https://www.mediaoffice.abudhabi/en/government-affairs/uae-president-witnesses-launch-of-13-new-projects-to-deliver-over-40000-homes-residential-plots-for-citizens-in-abu-dhabi-emirate-at-cost-of-aed106-billion/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Masdar green bond (five and ten years)",
+    "detail": "Masdar · 16 May 2025 · two tranches of US$500M · 5 and 10 years · coupons 4.875% and 5.375% · 80 and 90 bps over US Treasuries · peak orders US$6.6bn",
+    "amount": "$1bn",
+    "money": true,
+    "note": "Masdar’s third green bond; US$2.75 billion outstanding under its green bond programme",
+    "text": "A green bond of Masdar, the UAE clean energy company, whose proceeds go exclusively to greenfield renewable energy projects. The release does not say where the projects are; the line bears on the energy standard.",
+    "by": [
+     "Masdar"
+    ],
+    "url": "https://masdar.ae/en/news/newsroom/green-bond-issuance"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Currency swap between the dirham and the Bahraini dinar",
+    "detail": "Central Bank of the UAE and Central Bank of Bahrain · signed 8 April 2026 · AED 20bn (BHD 2bn) · five years",
+    "amount": "AED 20bn",
+    "money": true,
+    "note": "Signed by the two governors at a virtual ceremony",
+    "text": "A currency swap agreement between the UAE dirham and the Bahraini dinar, with a nominal value of AED 20 billion and a tenor of five years. The Central Bank of the UAE says it promotes the use of local currencies and strengthens trade and investment ties; it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Central Bank of the UAE",
+     "Central Bank of Bahrain"
+    ],
+    "url": "https://www.centralbank.ae/media/yq5ensrp/cbuae-and-cbb-sign-aed-20-billion-aedbhd-currency-swap-agreement-en.pdf"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "17.7%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Oil and gas rents near a fifth of the economy, and some of the world’s largest sovereign funds built on them.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-united-arab-emirates-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-united-arab-emirates-300x225.jpg",
+    "alt": "An offshore oil and gas platform with a lit flare far out on a calm sea at dusk, United Arab Emirates"
+   },
+   {
+    "name": "The People",
+    "figure": "11.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "16% are under fifteen in a nation of 11.5 million residents.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-united-arab-emirates-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-united-arab-emirates-300x225.jpg",
+    "alt": "A palm-lined seaside promenade beside a pale beach and turquoise sea at golden hour, with three people walking far away, United Arab Emirates"
+   },
+   {
+    "name": "The Land",
+    "figure": "71,020 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Desert, mountains and coast across seven emirates.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-united-arab-emirates-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-united-arab-emirates-300x225.jpg",
+    "alt": "Red-gold sand dunes before a gravel plain and jagged brown mountains, with a glimpse of the sea, United Arab Emirates"
+   },
+   {
+    "name": "The Forest",
+    "figure": "4.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Mangroves along the coast: blue carbon the nation is replanting.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-united-arab-emirates-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-united-arab-emirates-300x225.jpg",
+    "alt": "Grey mangroves and young replanted seedlings along a shallow coastal channel at low tide, United Arab Emirates"
+   },
+   {
+    "name": "The Hub",
+    "figure": "2029",
+    "money": false,
+    "label": "Host of the World Bank and IMF Annual Meetings",
+    "text": "Ports, airlines and financial centres that connect East and West.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-hub-united-arab-emirates-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-hub-united-arab-emirates-300x225.jpg",
+    "alt": "A container port from above at golden hour, with cranes along the quay, stacked containers and a ship far out at sea, United Arab Emirates"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-26",
+  "items": [
+   {
+    "standard": "Energy",
+    "name": "Rammas, DEWA’s virtual assistant",
+    "who": "Dubai Electricity and Water Authority",
+    "status": "In use",
+    "text": "DEWA’s AI-powered virtual assistant uses generative AI to give real-time answers, drawn from DEWA’s website, across its communication channels.",
+    "figure": "13M+",
+    "label": "Inquiries handled across DEWA’s channels",
+    "source": "Dubai Electricity and Water Authority, 6 July 2026",
+    "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2026/7/dewa-deploys-agentic-ai-across-its-digital-platforms"
+   },
+   {
+    "standard": "Education",
+    "name": "The AI-powered Alef Platform",
+    "who": "Ministry of Education",
+    "status": "Rolling out",
+    "text": "The AI-powered Alef Platform carries lessons in Arabic, mathematics, science, Islamic studies, social studies and English for grades five to nine in 196 public schools.",
+    "figure": "40,000+",
+    "label": "Students",
+    "source": "Ministry of Education, 18 October 2020",
+    "url": "https://www.moe.gov.ae/En/MediaCenter/News/Pages/AlefPlatforminallUAEPublic.aspx"
+   },
+   {
+    "standard": "Health",
+    "name": "AI risk scores on Malaffi",
+    "who": "Malaffi, Department of Health – Abu Dhabi",
+    "status": "In use",
+    "text": "AI gives doctors on Malaffi risk scores for diabetes, congestive heart failure, chronic kidney disease, hypertension and acute events such as heart attack and stroke.",
+    "source": "Department of Health – Abu Dhabi, 11 August 2022",
+    "url": "https://www.doh.gov.ae/en/news/Department-of-Health-and-Malaffi-use-AI-to-predict-patients-future-risk-of-disease-in-Abu-Dhabi"
+   },
+   {
+    "standard": "Enablers",
+    "name": "U-Ask, the government AI assistant",
+    "who": "Telecommunications and Digital Government Regulatory Authority",
+    "status": "In use",
+    "text": "On U.ae, the U Ask virtual assistant uses generative AI to answer questions on government services in over 57 languages; portals using DLS 2.0 can integrate it.",
+    "source": "TDRA, 1 March 2024",
+    "url": "https://tdra.gov.ae/en/media/press-release/2024/tdra-provides-generative-ai-on-government-portals-aligned-with-dls-2"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in the United Arab Emirates.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Peekabox",
+    "text": "A Dubai start-up whose app sells end-of-day surplus food from more than 1,000 shops, among them Carrefour, Costa Coffee and Pret a Manger, at 50% to 70% below the retail price, to cut waste and ease the cost of living.",
+    "source": "The National, 2026",
+    "url": "https://www.thenationalnews.com/news/uae/2026/05/14/uae-start-up-sells-surplus-food-at-discount-prices-to-cut-waste-and-ease-cost-of-living/"
+   },
+   {
+    "standard": "Food",
+    "name": "Platable",
+    "text": "A Dubai app that turns surplus meals into steep discounts, with more than 200 outlets listing their surplus, over 1.5 tonnes of food rescued and about 30,000 people signed up in its first four months.",
+    "source": "Khaleej Times, 2025",
+    "url": "https://www.khaleejtimes.com/business/platable-turns-surplus-into-sustainability-and-dubai-is-eating-it-up?amp=1"
+   },
+   {
+    "standard": "Health",
+    "name": "Jade",
+    "text": "An SME from the UAE whose gamified platform screens children for neurodevelopmental conditions with cognitive assessments, eye-tracking and personalised learning; it is used in over 450 institutions in 179 countries, has supported more than 180,000 children and won the Health category of the Zayed Sustainability Prize in 2026.",
+    "source": "Abu Dhabi Media Office, 2026",
+    "url": "https://www.mediaoffice.abudhabi/en/energy/zayed-sustainability-prize-honours-global-pioneers-advancing-progress/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Mawaheb",
+    "text": "An art studio and café in Al Quoz, Dubai, that has supported people of determination since 2010 through art, life skills training and vocational programmes, with students aged 18 to 62, and serves specialty coffee and food to the public.",
+    "source": "Gulf News, 2026",
+    "url": "https://gulfnews.com/lifestyle/inside-mawaheb-how-one-dubai-art-studio-is-helping-people-of-determination-find-their-voice-1.500623220"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "21 Cafe",
+    "text": "A café in Al Ghurair Centre, Deira, opened in April 2025 by a parent, where four young adults with Down syndrome support the baristas by serving coffee and cakes, with plans to grow into a chain.",
+    "source": "Gulf News, 2025",
+    "url": "https://gulfnews.com/uae/down-syndrome-cafe-opens-in-dubai-brewed-with-love-and-inclusion-1.500112771"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "25.9%",
+  "gap_text": "Of children in the United Arab Emirates cannot read a simple text by the end of primary school.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 96.4,
+   "display": "96.4%",
+   "note": "Not food insecure; 3.6% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AE"
+  },
+  {
+   "name": "Water",
+   "value": 98.6,
+   "display": "98.6%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AE"
+  },
+  {
+   "name": "Shelter",
+   "value": 98.5,
+   "display": "98.5%",
+   "note": "Safely managed sanitation; 0.1% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AE"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AE"
+  },
+  {
+   "name": "Education",
+   "value": 74.1,
+   "display": "74.1",
+   "note": "74.1% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AE"
+  },
+  {
+   "name": "Health",
+   "value": 84.0,
+   "display": "84",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~ARE"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 99.4,
+   "display": "99.4%",
+   "note": "Above US$8.30 a day; 0.6% live below it, dated",
+   "source": "World Bank, 2018",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AE"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-02",
+   "label": "2 Dec 2026",
+   "title": "UAE finance ministry issues first AED-denominated digital treasury bonds",
+   "highlight": "",
+   "url": "https://www.globalgovernmentfinance.com/uae-finance-ministry-first-digital-treasury-bonds/",
+   "source": "Global Government Finance",
+   "dn": 80,
+   "dn_title": "The UAE issues its first digital treasury bonds, AED 180 million on a distributed ledger",
+   "dn_figure": "AED 180m"
+  },
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "Abu Dhabi Fund for Development signs US$500 million agreement with Mozambique",
+   "highlight": "US$500 million",
+   "url": "https://clubofmozambique.com/news/abu-dhabi-fund-for-development-signs-us500-million-agreement-with-mozambique/",
+   "source": "Club of Mozambique (WAM)"
+  },
+  {
+   "date": "2026-10-31",
+   "label": "31 Oct 2026",
+   "title": "UAE Treasury Sukuk, bonds auction brings bids worth Dh4.54 billion",
+   "highlight": "Dh4.54 billion",
+   "url": "https://www.khaleejtimes.com/business/finance/uae-treasury-sukuk-bonds-auction-bids-worth-dh454-billion",
+   "source": "Khaleej Times (WAM)"
+  },
+  {
+   "date": "2026-07-30",
+   "label": "30 Jul 2026",
+   "title": "Treasury Sukuk & Bonds Auctions Attract AED 4.83 Billion in Bids",
+   "highlight": "AED 4.83 Billion",
+   "url": "https://mof.gov.ae/en/news/treasury-sukuk-bonds-auctions-attract-aed-4-83-billion-in-bids/",
+   "source": "UAE Ministry of Finance"
+  },
+  {
+   "date": "2026-07-13",
+   "label": "13 Jul 2026",
+   "title": "Masdar reaches financial close for world-first US$6.1 billion gigascale 24/7 clean energy project",
+   "highlight": "US$6.1 billion",
+   "url": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project",
+   "source": "Masdar"
+  },
+  {
+   "date": "2026-07-02",
+   "label": "2 Jul 2026",
+   "title": "UAE doubles size of sovereign retail T-sukuk offering as orders hit Dh445m",
+   "highlight": "Dh445m",
+   "url": "https://www.thenationalnews.com/business/markets/2026/07/02/uae-doubles-size-of-sovereign-retail-t-sukuk-offering-as-orders-hit-dh445m/",
+   "source": "The National"
+  },
+  {
+   "date": "2026-06-11",
+   "title": "Abu Dhabi raises another USD 2.5 bn through bond reopenings",
+   "highlight": "USD 2.5 bn",
+   "url": "https://enterpriseam.com/uae/2026/06/11/abu-dhabi-raises-another-usd-2-5-bn-through-bond-reopenings/",
+   "source": "Enterprise",
+   "label": "11 Jun 2026"
+  },
+  {
+   "date": "2026-05-08",
+   "label": "8 May 2026",
+   "title": "Sheikh Zayed Housing Programme Issues 759 Housing Approvals in Q1 2026 Worth AED 616 Million",
+   "highlight": "AED 616 Million",
+   "url": "https://moei.gov.ae/en/media-center/news/8/5/2026/sheikh-zayed-housing-programme-issues-759-housing-approvals-in-q1-2026-worth-aed-616-million",
+   "source": "UAE Ministry of Energy and Infrastructure"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-20T04:29Z",
+ "reviewed": "2026-11-22T07:25Z",
+ "symbols": [
+  {
+   "kicker": "The Union Flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ae.svg",
+   "alt": "The flag of the United Arab Emirates: three equal horizontal bands, green at the top, white in the middle and black at the base, with a wider vertical red band by the flagpole",
+   "flag": true
+  },
+  {
+   "kicker": "National tree",
+   "title": "The ghaf",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-arab-emirates-ghaf.svg",
+   "alt": "A ghaf tree, its wide crown and drooping branches spread over a sand dune, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs, United Arab Emirates, 2024",
+   "url": "https://www.mofa.gov.ae/en/mediahub/news/2024/3/30/30-3-2024-uae-self-built-pavilion"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The falcon",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-arab-emirates-falcon.svg",
+   "alt": "A falcon perched on a falconer’s block, its wings folded, engraved in gold on deep teal",
+   "source": "Embassy of the United Arab Emirates, Washington, DC, 2026",
+   "url": "https://www.uae-embassy.org/stories/50-years-50-faces/ali-alghfeli"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Ishy Bilady",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/united-arab-emirates-anthem.svg",
+   "alt": "A sheet of music, its staves carrying treble clefs and notes, for “Ishy Bilady”, the national anthem of the United Arab Emirates, engraved in gold on deep teal",
+   "source": "The Official Portal of the UAE Government, 2026",
+   "url": "https://u.ae/en/about-the-uae/fact-sheet"
+  },
+  {
+   "kicker": "1971",
+   "title": "2 December",
+   "mark": "2"
+  }
+ ],
+ "brief": {
+  "about": "The United Arab Emirates Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The United Arab Emirates Blueprint · In brief",
+  "heading": "Rated Not Free, with bonds and sukuk issued. Education still out of reach.",
+  "text": "Freedom House rates the United Arab Emirates Not Free, 18 out of 100 (2026). The federal government has issued dirham Treasury Bonds since 2022 and Islamic Treasury Sukuk since 2023, and in July 2026 Masdar announced financial close on $5.1 billion of financing from 13 banks for round-the-clock solar power in Abu Dhabi. Safely managed drinking water reaches 98.6% of people (2024). Education is furthest from reach of the BASE standards: 74.1% of children read a simple text by the end of primary school (2021). The Blueprint: through independent, monitored channels, finance built on the trade hub, the oil and gas and the people could help every child in the United Arab Emirates read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for the United Arab Emirates",
+   "url": "https://perfectnations.com/blueprints/united-arab-emirates/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (the United Arab Emirates rated Not Free, with a global score of 18 out of 100)",
+    "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2026"
+   },
+   {
+    "text": "Masdar, 2026 (financial close announced on 13 July 2026: a US$5.1 billion financing package from 13 banks for a 5.2GW solar and 19GWh battery storage project in Abu Dhabi, developed with the Emirates Water and Electricity Company)",
+    "url": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (98.6% of people in the United Arab Emirates use safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AE"
+   },
+   {
+    "text": "World Bank, 2021 (25.9% of children are in learning poverty at the end of primary school, a measure that also counts children out of school; 74.1% read a simple text)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AE"
+   }
+  ],
+  "checked": "2026-12-26"
+ }
+}

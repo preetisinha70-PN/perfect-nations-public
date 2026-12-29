@@ -1,0 +1,719 @@
+{
+ "nation": "Poland",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Zofia Kowalska",
+  "role": "Nation Steward of Poland"
+ },
+ "population": 36435861,
+ "hero": {
+  "lead": "A nation of 36.4 million with farmland across almost half its land, where the EU’s recovery funding for Poland totals €54.72 billion and the IMF projects growth of 3.4% this year.",
+  "stats": [
+   {
+    "value": "€54.72bn",
+    "label": "EU recovery and resilience allocation"
+   },
+   {
+    "value": "3.4%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "59.7%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From the first green bond to Swiss francs.",
+  "record": [
+   {
+    "value": "€54.72bn",
+    "money": true,
+    "text": "Recovery and resilience allocation: €25.28 billion in grants and €29.44 billion in loans; 77% received by October 2026",
+    "source": "European Commission, 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1730"
+   },
+   {
+    "value": "€8bn",
+    "money": true,
+    "text": "New EIB Group financing signed in Poland in 2025, a record; financing for climate and environment projects more than doubled on the year to €5.5 billion",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-066-eib-group-invested-record-eur8-billion-in-poland-in-2025"
+   },
+   {
+    "value": "3.4%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/POL"
+   },
+   {
+    "value": "59.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/POL"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ten-year green bond in Swiss francs",
+    "detail": "Ministry of Finance · priced 21 May 2026 · matures 5 June 2036 · 90 bp over mid-swaps · yield 1.6425% · issued at par · 94% bought by investors from Switzerland",
+    "amount": "CHF 200M",
+    "money": true,
+    "note": "One of three tranches of a CHF 885 million issue, the others of three and seven years",
+    "text": "A ten-year green bond of the Republic of Poland in Swiss francs, sold alongside three- and seven-year bonds. As a green bond its proceeds go to environmental projects, which can carry the energy and water standards; the pricing release does not list the projects.",
+    "by": [
+     "Republic of Poland",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.gov.pl/web/finance/pricing-of-chf-bonds-20260521"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Three- and seven-year bonds in Swiss francs",
+    "detail": "Ministry of Finance · priced 21 May 2026 · CHF 485M maturing 5 June 2029, 50 bp over mid-swaps, yield 0.8350% · CHF 160M maturing 3 June 2033, 80 bp over mid-swaps, yield 1.3822% · issued at par",
+    "amount": "CHF 645M",
+    "money": true,
+    "note": "Bought mainly by investors from Switzerland: 80% of the three-year and 83% of the seven-year bond",
+    "text": "Two fixed-rate bonds of the Republic of Poland in Swiss francs, bought mainly by investors from Switzerland. Their proceeds fund the state budget as a whole, which carries the public services behind the BASE standards; they are not earmarked to any one standard.",
+    "by": [
+     "Republic of Poland",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.gov.pl/web/finance/pricing-of-chf-bonds-20260521"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven- and twelve-year euro bonds, with a green tranche",
+    "detail": "Ministry of Finance · priced 30 June 2025 · €1.75bn due 7 July 2032, coupon 3.125%, yield 3.178% · €1.25bn due 7 July 2037, coupon 3.875%, yield 3.903% · demand above €5.7bn · EMTN Programme",
+    "amount": "€3bn",
+    "money": true,
+    "note": "The first green bond issue of Poland since 2019; the Ministry notes that Poland was the first country to issue green bonds, in 2016",
+    "text": "Two euro benchmark bonds of the Republic of Poland, one of them a green bond tranche under the Green Bond Framework, with a second-party opinion from Sustainalytics. The funds of the green tranche finance pro-environmental projects, which can carry the energy and water standards; the release does not say which tranche is green, and the other funds the budget as a whole and is not earmarked to any one standard.",
+    "by": [
+     "Republic of Poland",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.gov.pl/web/finance/pricing-of-eur-bonds-20250630"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · €25.28bn in grants and €29.44bn in loans · fifth payment request assessed positively 10 August 2026 · €7.9bn paid 1 October 2026 · 77% of the allocation received",
+    "amount": "€54.72bn",
+    "money": true,
+    "text": "EU Recovery and Resilience Facility funding for Poland’s reforms and investments, €25.28 billion in grants and €29.44 billion in loans, with 77% received by October 2026. It finances renewables, power grids and energy-efficient building renovation, laptops and tablets for schools, childcare facilities and hospital modernisation, serving the energy, shelter, education and health standards.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1730",
+    "note": "Key investments include renewables, power grids, energy-efficient building renovation, childcare facilities and hospital modernisation"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Social and affordable rental housing, BGK (second framework loan)",
+    "detail": "European Investment Bank · framework loan to Bank Gospodarstwa Krajowego · approved 7 August 2026 · total cost PLN 4,444M (€1,034M) · government rental housing programme",
+    "amount": "PLN 2bn",
+    "money": true,
+    "note": "About 8,750 social and affordable rental homes to be built or refurbished; EIB finance of about €465M",
+    "text": "An EIB framework loan through BGK, Poland’s state development bank, for the construction and refurbishment of about 8,750 social and affordable rental homes under the government rental housing programme. It serves the shelter standard for citizens whose incomes are too low to rent at market rates.",
+    "by": [
+     "European Investment Bank",
+     "Bank Gospodarstwa Krajowego"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20260037"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Energy savings in public buildings and district heating (ELENA)",
+    "detail": "European Investment Bank · EIB Advisory, ELENA · announced 3 March 2026 · National Fund for Environmental Protection and Water Management (NFOŚiGW) · energy renovation of over 80 public buildings and at least 65 district heating systems",
+    "amount": "€288M",
+    "money": true,
+    "note": "Annual energy savings of around 23 GWh projected; the ELENA grant amount is not disclosed",
+    "text": "EIB Advisory support under ELENA to prepare almost €300 million of investment by Poland’s environmental fund with national and local authorities. It finances the energy renovation of public buildings and the transformation of district heating systems, serving the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "NFOŚiGW"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-082-poland-to-deploy-almost-eur300-million-for-energy-savings-with-eib-advisory-support-under-elena"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Agriculture and rural development, Ministry of Finance",
+    "detail": "European Investment Bank · signature with the Polish Ministry of Finance announced, as reported in the EIB release of 19 February 2026 · part of €1.3bn in new financing approved by the EIB",
+    "amount": "€500M",
+    "money": true,
+    "note": "For small entrepreneurs and individual farmers: digitalisation, energy efficiency, afforestation, soil protection and animal welfare in food production",
+    "text": "An EIB financing agreement with the Republic of Poland, part of €1.3 billion approved to support the development of Polish agriculture and rural areas. It reaches small entrepreneurs and individual farmers who produce the nation’s food, serving the food and livelihood standards.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Poland",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-066-eib-group-invested-record-eur8-billion-in-poland-in-2025"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Aid Fund for Ukrainian citizens under temporary protection",
+    "detail": "Council of Europe Development Bank · additional loan approved 13 June 2025 · raises the CEB loan from €565M to €740M · earlier additional €115M approved 7 June 2024 under the Public Sector Finance Facility",
+    "amount": "€175M",
+    "money": true,
+    "note": "The initial loan of €450 million, approved in June 2022, was the largest in the CEB’s history at the time",
+    "text": "A CEB loan to the Republic of Poland for the Aid Fund for Ukrainian citizens under temporary protection, for vulnerable arrivals such as single parents, older people and families with children. It sustains social and family allowances and basic access to essential services, serving the livelihood standard, the standard furthest from reach in Poland.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Republic of Poland"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-nine-new-loans-totalling-878-million-euros/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Miejska Górka onshore wind farm, TAURON",
+    "detail": "European Investment Bank · signed 29 July 2026 · PLN 1.12bn · 190 MW in the Greater Poland region · operation planned for 2027 · EIB provides over half of the project’s total cost",
+    "amount": "€260M",
+    "money": true,
+    "note": "Poland’s second-largest onshore wind farm, to supply nearly 200,000 households",
+    "text": "An EIB loan of over €260 million to the power utility TAURON for a 190 MW onshore wind farm in western Poland. It adds clean power for nearly 200,000 households and serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "TAURON"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-264-eib-contributes-over-eur260-million-to-poland-s-second-largest-onshore-wind-farm"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "BC-Wind offshore wind farm, Ocean Winds",
+    "detail": "European Investment Bank · signed 28 November 2025 · 390 MW from 26 turbines of up to 15 MW · part of a financing of around €2bn with 15 lenders",
+    "amount": "€600M",
+    "money": true,
+    "note": "The EIB is the largest lender; the farm is to supply nearly half a million Polish households and businesses",
+    "text": "An EIB loan to the BC-Wind offshore wind farm, developed by Ocean Winds, a joint venture of ENGIE and EDPR. It brings clean power to nearly half a million Polish households and businesses and serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "Ocean Winds"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-482-with-eur600-million-loan-eib-is-the-main-financier-behind-new-offshore-wind-farm-in-poland"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Loans for micro, small and medium enterprises, EFL (Crédit Agricole)",
+    "detail": "Council of Europe Development Bank · approved 20 November 2025 · loan to Crédit Agricole SA for its Polish leasing company Europejski Fundusz Leasingowy · about 30% for businesses owned or led by women",
+    "amount": "€250M",
+    "money": true,
+    "note": "Expected to reach about 12,500 Polish micro, small and medium enterprises, including in struggling regions",
+    "text": "A CEB loan channelled through Europejski Fundusz Leasingowy to micro, small and medium enterprises in Poland, with easier access to finance for disadvantaged groups and businesses in struggling regions. It serves the livelihood standard, the standard furthest from reach.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Crédit Agricole",
+     "Europejski Fundusz Leasingowy"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-eight-new-loans-totalling-902-million-euros/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy-efficiency loans for housing associations, BNP Paribas Bank Polska",
+    "detail": "European Investment Fund · InvestEU portfolio guarantee of up to €105M · signed 26 November 2024 · over €160M of new debt financing, of which €40M for housing associations",
+    "amount": "€160M",
+    "money": true,
+    "note": "A further €40 million for micro and small companies investing in energy efficiency and renewable energy",
+    "text": "An EIF guarantee under InvestEU that lets BNP Paribas Bank Polska lend over €160 million, with €40 million earmarked for housing associations modernising residential buildings for better energy efficiency. It serves the shelter and energy standards.",
+    "by": [
+     "European Investment Fund",
+     "BNP Paribas Bank Polska",
+     "InvestEU"
+    ],
+    "url": "https://www.eif.org/press/all/new-eif-guarantee-to-bnp-paribas-bank-polska-will-inject-over-160-million-in-financing-to-smes-and-housing-associations-in-poland"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ten-year green bond in euros, 1% due 2029",
+    "detail": "priced 28 February 2019 · Ministry of Finance · 10-year green bond · annual coupon 1% · due 7 March 2029 · 35 basis points over mid-swaps · yield 1.057% · total demand EUR 4.8bn for both tranches · lead managers and bookrunners Citi, ING, J.P. Morgan, PKO BP, Santander and Societe Generale",
+    "amount": "EUR 1.5bn",
+    "money": true,
+    "note": "Amount at issue (“allowed for issue of EUR 1.5bn”). Priced with a 30-year green tranche. No source read states a reopening, the amount outstanding or the ISIN",
+    "text": "A ten-year green bond of the Republic of Poland in euros, a refinancing need in March 2029. As a green bond its proceeds go to environmental projects, which can carry the energy and water standards; the pricing release does not list the projects.",
+    "by": [
+     "Republic of Poland",
+     "Ministry of Finance",
+     "Citi",
+     "ING",
+     "J.P. Morgan",
+     "PKO BP",
+     "Santander",
+     "Societe Generale"
+    ],
+    "url": "https://www.gov.pl/web/finance/green-bonds-pricing"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Thirty-year green bond in euros, 2% due 2049",
+    "detail": "priced 28 February 2019 · Ministry of Finance · 30-year green bond · annual coupon 2% · due 8 March 2049 · 77 basis points over mid-swaps · yield 2.071% · total demand EUR 4.8bn for both tranches · lead managers and bookrunners Citi, ING, J.P. Morgan, PKO BP, Santander and Societe Generale",
+    "amount": "EUR 0.5bn",
+    "money": true,
+    "note": "Amount at issue (“allowed for issue of EUR 0.5bn”). Priced with a 10-year green tranche due 7 March 2029. No source read states a reopening, the amount outstanding or the ISIN",
+    "text": "A thirty-year green bond of the Republic of Poland in euros. As a green bond its proceeds go to environmental projects, which can carry the energy and water standards; the pricing release does not list the projects.",
+    "by": [
+     "Republic of Poland",
+     "Ministry of Finance",
+     "Citi",
+     "ING",
+     "J.P. Morgan",
+     "PKO BP",
+     "Santander",
+     "Societe Generale"
+    ],
+    "url": "https://www.gov.pl/web/finance/green-bonds-pricing"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Erste Leasing synthetic securitisation, EBRD guarantee",
+    "detail": "announced 10 December 2026 · synthetic securitisation signed by the EBRD and Erste Leasing, a subsidiary of Erste Bank Polska · EBRD guarantee of €50.5 million covering part of the credit risk on existing loans and leases to SMEs and larger corporate clients · unlocks approximately €400 million in new lending capacity, up to €80 million of it for green investments · no co-investor named",
+    "amount": "€50.5 million",
+    "money": true,
+    "note": "The €400 million is new lending capacity, not a loan of that amount. The release gives no signing date, tenor or portfolio size. Found during the watch, not on record",
+    "text": "An EBRD guarantee on part of the credit risk of Erste Leasing’s loans and leases to Polish businesses, which frees about €400 million of new lending, up to €80 million of it for green investments. It serves the livelihood standard.",
+    "by": [
+     "EBRD",
+     "Erste Leasing"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-erste-leasing-partner-on-synthetic-securitisation.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "VEHIS auto lease securitisation, EBRD senior notes",
+    "detail": "announced 25 June 2026 · true-sale asset-backed securitisation of performing auto leases originated by VEHIS, a vehicle leasing platform · EBRD invested PLN 520 million (€122 million equivalent) in senior notes · at least 15 per cent of the EBRD’s investment for new electric vehicle leases · international and local private investors, not named · no issuer vehicle, tenor, coupon or arranger given",
+    "amount": "PLN 520 million",
+    "money": true,
+    "note": "€122 million equivalent, as the release gives it. Found during the watch, not on record",
+    "text": "An EBRD investment in the senior notes of a securitisation of vehicle leases by VEHIS, which widens leasing finance for Polish businesses and supports new electric vehicle leases. It serves the livelihood standard.",
+    "by": [
+     "EBRD",
+     "VEHIS"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-advances-securitisation-in-poland-with-vehis.html"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "€750M",
+    "money": true,
+    "title": "First sovereign issuer of green bonds",
+    "text": "Issued on 20 December 2016: five-year green bonds at a 0.5% coupon, Poland the first sovereign issuer; demand of €1.5bn raised the size from a planned €500M.",
+    "source": "Ministry of Finance of Poland",
+    "url": "https://www.gov.pl/attachment/b8cb7d50-abd4-44a0-9026-726ea7125fd1"
+   },
+   {
+    "year": "2018",
+    "figure": "€1bn",
+    "money": true,
+    "title": "Green bond funds for clean transport",
+    "text": "Priced on 31 January 2018: an eight-year green bond with a 1.125% coupon and investor demand of €3.25bn; most of the funds, 77%, were allocated to clean transportation.",
+    "source": "Ministry of Finance of Poland",
+    "url": "https://www.gov.pl/attachment/661a077f-0e52-43c5-b27b-92f74885412c"
+   },
+   {
+    "year": "2022",
+    "figure": "€54.7bn",
+    "money": true,
+    "title": "EU recovery grants and loans",
+    "text": "Approved by the Council on 17 June 2022 and since updated: the recovery plan, now €25.3bn in EU grants and €29.4bn in loans, 46.6% for climate objectives.",
+    "source": "European Commission",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/polands-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2022",
+    "figure": "€450M",
+    "money": true,
+    "title": "A record loan for displaced people",
+    "text": "Signed on 24 June 2022: then the largest-ever CEB loan, to partly finance the Aid Fund for displaced people from Ukraine; Poland had welcomed over 4 million.",
+    "source": "Council of Europe Development Bank",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-signs-a-record-450-million-loan-with-poland-to-aid-displaced-people-from-ukraine/"
+   },
+   {
+    "year": "2025",
+    "figure": "€3bn",
+    "money": true,
+    "title": "Euro bonds with a green tranche",
+    "text": "Priced on 30 June 2025: seven- and twelve-year euro bonds with a green bond tranche, the first green issue since 2019; total demand exceeded €5.7bn.",
+    "source": "Ministry of Finance of Poland",
+    "url": "https://www.gov.pl/web/finance/pricing-of-eur-bonds-20250630"
+   },
+   {
+    "year": "2026",
+    "figure": "CHF 200M",
+    "money": true,
+    "title": "A green bond in Swiss francs",
+    "text": "Priced on 21 May 2026: a ten-year green bond yielding 1.6425%, part of CHF 885M that marks Poland’s return to the Swiss franc bond market, last tapped in 2015.",
+    "source": "Ministry of Finance of Poland",
+    "url": "https://www.gov.pl/web/finance/pricing-of-chf-bonds-20260521"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "47.6%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-poland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-poland-300x225.jpg",
+    "alt": "Golden wheat stubble with round straw bales, yellow rapeseed and poplars on rolling farmland, Poland"
+   },
+   {
+    "name": "The Forest",
+    "figure": "31%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-poland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-poland-300x225.jpg",
+    "alt": "Ancient oaks and spruce over a mossy forest floor with ferns and fallen trunks in morning mist, Białowieża Forest, Poland"
+   },
+   {
+    "name": "The People",
+    "figure": "36.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.5% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-poland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-poland-300x225.jpg",
+    "alt": "Kraków’s Main Market Square and the Cloth Hall seen from a rooftop, people small in the distance, Poland"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "1,456 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-poland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-poland-300x225.jpg",
+    "alt": "Calm blue lakes and wooded islands among pine and birch forest in the Masurian Lake District, Poland"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "17.5%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-poland-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-poland-300x225.jpg",
+    "alt": "Wind turbines and high-voltage power lines across green farmland in Pomerania, Poland"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-22",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "MedBrain L reads scans with AI",
+    "who": "Lubuskie Voivodeship, with Pixel Technology",
+    "status": "In use",
+    "text": "AI analyses chest X-rays and CT scans, head CT scans for suspected stroke and mammograms in three Lubuskie hospitals, in a project completed in December 2023.",
+    "figure": "14,000",
+    "label": "Scans analysed with MedBrain L, as of April 2024",
+    "source": "Lubuskie Voivodeship, 11 April 2024",
+    "url": "https://lubuskie.pl/wiadomosci/22211/przelom-w-lubuskiej-medycynie-sztuczna-inteligencja-zapewni-szyb.pdf"
+   },
+   {
+    "standard": "Enablers",
+    "name": "mObywatel’s AI virtual assistant",
+    "who": "Ministry of Digital Affairs",
+    "status": "In use",
+    "text": "An AI chatbot on PLLuM, the Polish language model, answers questions and points people to public services; open to all mObywatel users since 31 December 2025.",
+    "source": "Ministry of Digital Affairs, 30 December 2025",
+    "url": "https://www.gov.pl/web/cyfryzacja/nowa-usluga-w-mobywatelu-wirtualny-asystent-ulatwi-korzystanie-z-uslug-publicznych"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Poland.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Spółdzielnia Socjalna „Integracja”",
+    "text": "A social cooperative in Adelin, founded in 2020 by the Gmina of Zabrodzie and the Wyszków district, that provides catering to various local bodies and now delivers balanced, easily digestible meals adapted to low-sodium, diabetic and gluten-free diets to the homes of older people.",
+    "source": "Mazowieckie Centrum Polityki Społecznej, 2025",
+    "url": "https://mcps.com.pl/wp-content/uploads/2025/10/Przedsiebiorstwo-spoleczne-korzysci-dla-samorzadu.pdf"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Habitat for Humanity Poland",
+    "text": "A housing foundation, part-funded by its ReStore charity furniture shop, that in 2025 helped 117 households, almost 400 people, into homes on the private rental market and supported a social rental agency model in Dąbrowa Górnicza.",
+    "source": "Habitat for Humanity Poland, 2026",
+    "url": "https://habitat.pl/files/Sprawozdanie-merytoryczne-Habitat-for-Humanity-Poland-2025.pdf"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Spółdzielnia Socjalna „Rodzinny Dom”",
+    "text": "A social cooperative in Długi Kąt that since 2018, on commission from the town of Józefów na Roztoczu, has run a round-the-clock home for eight dependent older people, with six staff on employment contracts, at a monthly cost well below that of a traditional social care home.",
+    "source": "Mazowieckie Centrum Polityki Społecznej, 2025",
+    "url": "https://mcps.com.pl/wp-content/uploads/2025/10/Przedsiebiorstwo-spoleczne-korzysci-dla-samorzadu.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "Spółdzielnia Socjalna „Podkowa”",
+    "text": "A social cooperative created in 2021 by the town of Kobyłka and the Gmina of Jadów that provides care, personal assistance and respite services in Kobyłka and neighbouring municipalities, and cleaning and maintenance services in Jadów, employing about 50 people.",
+    "source": "Mazowieckie Centrum Polityki Społecznej, 2025",
+    "url": "https://mcps.com.pl/wp-content/uploads/2025/10/Przedsiebiorstwo-spoleczne-korzysci-dla-samorzadu.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "Spółdzielnia Socjalna „Odmiana”",
+    "text": "A social cooperative created by the Krokus Wiązowna Foundation and the Gmina of Wiązowna to give work to people at risk of exclusion, which in 2024 provided care services to 29 people and handyman services to 40 on commission from the local Centre for Social Services.",
+    "source": "Mazowieckie Centrum Polityki Społecznej, 2025",
+    "url": "https://mcps.com.pl/wp-content/uploads/2025/10/Przedsiebiorstwo-spoleczne-korzysci-dla-samorzadu.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Spółdzielnia Socjalna DALBA",
+    "text": "A social cooperative that runs a craft brewery in Puck and a pub in Gdańsk, teaches brewing, numeracy, literacy and organisational skills, and employs mostly people who had no chance on the open labour market because of their disability.",
+    "source": "European Commission, 2024",
+    "url": "https://european-social-fund-plus.ec.europa.eu/en/projects/brewing-new-jobs-polands-most-vulnerable"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Arte Cooperative",
+    "text": "A cooperative in Bielawa that helps people facing homelessness or addiction learn new skills and enter the labour market, featured by the European Social Fund Plus in April 2026.",
+    "source": "European Commission, 2026",
+    "url": "https://european-social-fund-plus.ec.europa.eu/en/support-your-country/esf-poland"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Livelihood",
+  "gap": "13.5%",
+  "gap_text": "Of people in Poland live below the national poverty line.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 96.6,
+   "display": "96.6%",
+   "note": "Not food insecure; 3.4% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PL"
+  },
+  {
+   "name": "Water",
+   "value": 88.7,
+   "display": "88.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PL"
+  },
+  {
+   "name": "Shelter",
+   "value": 95.8,
+   "display": "95.8%",
+   "note": "City dwellers outside slums; 4.2% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PL"
+  },
+  {
+   "name": "Energy",
+   "value": 98.0,
+   "display": "98%",
+   "note": "98% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PL"
+  },
+  {
+   "name": "Education",
+   "value": 94.5,
+   "display": "94.5",
+   "note": "94.5% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=PL"
+  },
+  {
+   "name": "Health",
+   "value": 82.0,
+   "display": "82",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~POL"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 86.5,
+   "display": "86.5%",
+   "note": "Above the national poverty line; 13.5% live below it",
+   "source": "World Bank, 2025",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PL"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-01",
+   "label": "1 Oct 2026",
+   "title": "EU delivers €7.9 billion to Poland, but funds hinge on reforms",
+   "highlight": "€7.9 billion",
+   "url": "https://www.brusselstimes.com/2342176/eu-delivers-e7-9-billion-to-poland-but-funds-hinge-on-reforms",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-09-14",
+   "label": "14 Sep 2026",
+   "title": "Poland: EIB finances new tech park at a leading university",
+   "highlight": "",
+   "url": "https://www.eib.org/en/press/all/2026-292-eib-finances-new-tech-park-at-a-leading-polish-university",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-09-03",
+   "label": "3 Sep 2026",
+   "title": "EIB supports Poland’s energy security with new loan to nuclear research institute and hydropower advisory agreement",
+   "highlight": "",
+   "url": "https://www.eib.org/en/press/all/2026-279-eib-supports-poland-s-energy-security-with-new-loan-to-nuclear-research-institute-and-hydropower-advisory-agreement",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-07-29",
+   "label": "29 Jul 2026",
+   "title": "EIB contributes over €260 million to Poland’s second-largest onshore wind farm",
+   "highlight": "€260 million",
+   "url": "https://www.eib.org/en/press/all/2026-264-eib-contributes-over-eur260-million-to-poland-s-second-largest-onshore-wind-farm",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-06-01",
+   "label": "1 Jun 2026",
+   "title": "Poland: EIB backs Allegro with PLN 1 billion to supercharge AI and e-commerce innovation",
+   "highlight": "PLN 1 billion",
+   "url": "https://www.eib.org/en/press/all/2026-185-eib-backs-poland-s-allegro-with-pln-1-billion-to-supercharge-ai-and-e-commerce-innovation",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-05-29",
+   "label": "29 May 2026",
+   "title": "Poland receives first €6.6 billion payment under SAFE",
+   "highlight": "€6.6 billion",
+   "url": "https://defence-industry-space.ec.europa.eu/poland-receives-first-eu66-billion-payment-under-safe-2026-05-29_en",
+   "source": "European Commission"
+  },
+  {
+   "date": "2026-04-23",
+   "label": "23 Apr 2026",
+   "title": "Poland will receive over 30 billion zlotys from the 6th and 7th payment request under the National Recovery Plan (NRP)",
+   "highlight": "30 billion zlotys",
+   "url": "https://www.gov.pl/web/funds-regional-policy/poland-will-receive-over-30-billion-zlotys-from-the-6th-and-7th-payment-request-under-the-national-recovery-plan-nrp",
+   "source": "Ministry of Funds and Regional Policy"
+  },
+  {
+   "date": "2026-04-07",
+   "label": "7 Apr 2026",
+   "title": "Pricing of USD Bonds",
+   "highlight": "",
+   "url": "https://www.gov.pl/web/finance/pricing-of-usd-bonds5",
+   "source": "Ministry of Finance"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T12:16Z",
+ "reviewed": "2026-11-20T00:40Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/pl.svg",
+   "alt": "The flag of Poland: two horizontal bands of equal size, white above red",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Mazurek Dąbrowskiego",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/poland-anthem.svg",
+   "alt": "An unrolled score, its stave carrying a treble clef and notes, with two notes rising above it, for “Mazurek Dąbrowskiego” (Dąbrowski’s Mazurka), the national anthem, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Poland, 1997",
+   "url": "https://eli.gov.pl/api/acts/DU/1997/483/text/O/D19970483.pdf"
+  },
+  {
+   "kicker": "1791",
+   "title": "3 May",
+   "mark": "3"
+  }
+ ],
+ "brief": {
+  "about": "The Poland Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Poland Blueprint · In brief",
+  "heading": "The first sovereign green bond. Livelihood still out of reach.",
+  "text": "Poland finances its development in the markets and with Europe. It was the first country to issue green bonds, in 2016, and on 30 June 2025 it priced €3 billion of euro bonds with a green tranche; its recovery and resilience plan, approved by the Council on 17 June 2022 and since updated, brings €25.3 billion in EU grants and €29.4 billion in loans. Safely managed drinking water reaches 88.7% of Poles (2024). Livelihood is furthest from reach of the BASE standards: 13.5% live below the national poverty line (2025). The Blueprint: finance built on Poland’s farmland, forest and people could lift every household above that line.",
+  "link": {
+   "text": "The Data Room for Poland",
+   "url": "https://perfectnations.com/blueprints/poland/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance of Poland, 2025 (Poland was the first country to issue green bonds, in 2016; €3.0 billion of seven- and twelve-year euro bonds with a green bond tranche, priced on 30 June 2025)",
+    "url": "https://www.gov.pl/web/finance/pricing-of-eur-bonds-20250630"
+   },
+   {
+    "text": "European Commission, Poland’s recovery and resilience plan (€54.7 billion: €25.3 billion in grants and €29.4 billion in loans; Council approval of 17 June 2022; updated on 8 December 2023 with a REPowerEU chapter)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/polands-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (88.7% of Poles have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PL"
+   },
+   {
+    "text": "World Bank, 2025 (13.5% live below the national poverty line)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PL"
+   }
+  ],
+  "checked": "2026-12-22"
+ }
+}

@@ -1,0 +1,593 @@
+{
+ "nation": "Guinea-Bissau",
+ "page_version": "1.0",
+ "updated": "2026-12-06",
+ "steward": {
+  "name": "Aissatu Có",
+  "role": "Nation Steward of Guinea-Bissau"
+ },
+ "population": 2249515,
+ "hero": {
+  "lead": "A West African nation of 2.2 million where forest covers three quarters of the land, cashew is the great harvest and an IMF programme supports the budget.",
+  "stats": [
+   {
+    "value": "75.1%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "4.7%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "74.8%",
+    "label": "Of the land under forest, 2024"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Grants for health, coast and the sun.",
+  "record": [
+   {
+    "value": "75.1%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/GNB"
+   },
+   {
+    "value": "4.7%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/GNB"
+   },
+   {
+    "value": "$48.2M",
+    "money": true,
+    "text": "Solar Energy Scale-up and Access Project, approved by the World Bank May 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174576"
+   },
+   {
+    "value": "$54.8M",
+    "money": true,
+    "text": "Disbursed under the IMF Extended Credit Facility by June 2026 (SDR 38.59 million), with the arrangement extended through 29 December 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/06/12/pr-26204-guinea-bissau-imf-completes-the-11th-rev-under-ecf-arrang"
+   },
+   {
+    "value": "9.9%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2024",
+    "source": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=GW"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Treasury bills and bonds on the UMOA-Titres regional market",
+    "detail": "State of Guinea-Bissau, through UMOA-Titres · auction of 6 July 2026, value date 7 July 2026 · 364-day bills due 5 July 2027 and 3-year bonds due 7 July 2029, coupon 6.25% · bids of FCFA 52.59bn, 420.75% of the amount offered",
+    "amount": "FCFA 12.5bn",
+    "money": true,
+    "note": "Weighted average yields of 5.94% on the bills and 7.97% on the bonds",
+    "text": "The State of Guinea-Bissau raised FCFA 12.5 billion by auction of Treasury bills and bonds on the regional securities market of the West African Economic and Monetary Union, run by UMOA-Titres. Investors bid FCFA 52.59 billion, more than four times the amount offered. It is the sovereign’s own borrowing, in CFA francs, for the State budget.",
+    "by": [
+     "Republic of Guinea-Bissau",
+     "UMOA-Titres"
+    ],
+    "url": "https://www.umoatitres.org/wp-content/uploads/2026/07/Compte-Rendu-GW-ES-06.07.2026.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Adaptation of agricultural production systems in coastal areas of northwest Guinea-Bissau (SAP025)",
+    "detail": "Green Climate Fund · grant · approved 20 October 2022 (B.34) · effective 15 September 2023 · 42% disbursed, latest disbursement 24 June 2026 · completion expected 15 September 2028",
+    "amount": "$9.8M",
+    "money": true,
+    "note": "More than 200,000 vulnerable people expected to benefit",
+    "text": "A Green Climate Fund grant of US$9.8 million, with the Sahara and Sahel Observatory as accredited entity, that rehabilitates small-scale water management schemes such as rainwater retention and irrigation, restores mangroves on 250 hectares of mangrove swamp and strengthens farm value chains with microenterprises. It serves the food and water standards in the coastal farming areas of the northwest.",
+    "by": [
+     "Green Climate Fund",
+     "Sahara and Sahel Observatory"
+    ],
+    "url": "https://www.greenclimate.fund/project/sap025"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Extended Credit Facility",
+    "detail": "IMF · approved 30 January 2023 · access augmented 29 November 2023 · extended through 29 December 2026 · eleventh review completed 12 June 2026",
+    "amount": "$54.8M",
+    "money": true,
+    "note": "Disbursed to June 2026: SDR 38.59 million, of which SDR 1.18 million on the eleventh review",
+    "text": "A three-year IMF arrangement approved in January 2023 and extended in March 2026 through 29 December 2026, with access rephased in March 2026 to support implementation of the 2026 budget. Disbursements reached SDR 38.59 million (about US$54.8 million) with the eleventh review, completed on 12 June 2026. Outstanding IMF credit stood at SDR 56.27 million on 31 March 2026.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/12/pr-26204-guinea-bissau-imf-completes-the-11th-rev-under-ecf-arrang"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Rural Transport Project",
+    "detail": "World Bank · US$15 million credit · implemented 2019 to 2025 · Ingoré to Ponte Caur main road and eight rural roads, Oio and Cacheu · completion reported 28 June 2025",
+    "amount": "$15M",
+    "money": true,
+    "note": "About 30,000 residents of the northern regions expected to benefit",
+    "text": "A World Bank credit of US$15 million, implemented from 2019 to 2025, that rehabilitated the Ingoré to Ponte Caur main road and eight rural roads in the northern regions of Oio and Cacheu. Rehabilitated roads serve the livelihood standard through access to markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/28/guinea-bissau-30-000-people-in-northern-regions-to-benefit-from-newly-rehabilitated-roads"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Enhancing Connectivity in Northern Guinea-Bissau Project",
+    "detail": "World Bank (IDA) · commitment approved 25 June 2025 · P176948",
+    "amount": "$14.7M",
+    "money": true,
+    "note": "The commitment shown for the project on World Bank Finances One",
+    "text": "A World Bank commitment of US$14.7 million, approved on 25 June 2025, for transport connectivity in the north of the country. It serves the livelihood standard through access to markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P176948"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Reform Advancement Development Policy Financing",
+    "detail": "World Bank (IDA) · grant · approved 1 May 2025, announced 2 May 2025 · P500567",
+    "amount": "$10M",
+    "money": true,
+    "note": "Budget support tied to reforms of public finances, utilities and digital services",
+    "text": "A US$10 million IDA grant of budget support for reforms of public financial management and domestic revenue, including the VAT law and a Treasury Single Account, and for the viability of electricity and water services and digital growth. Its expected results include lower electricity costs, lower internet costs and more fiscal space for education, health and social protection.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/05/02/world-bank-approves-10-million-grant-to-strengthen-fiscal-governance-improve-public-service-delivery-in-guinea-bissau"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "First digital census, additional financing (HISWACA)",
+    "detail": "World Bank (IDA) · grant · approved 31 March 2025 · Harmonizing and Improving Statistics in West and Central Africa, P178497 · census financing brought to US$10 million",
+    "amount": "$4M",
+    "money": true,
+    "note": "Covers a cost overrun in carrying out the census",
+    "text": "An additional IDA grant of US$4 million for Guinea-Bissau’s first fully digital census, the first census since 2009, under a regional statistics project that provides US$19 million for the country’s statistical capacity. A census counts the people whom each of the BASE standards must reach.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/31/world-bank-provides-additional-financing-of-us-4-million-to-support-guinea-bissau-first-digital-census"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Human Capital Project",
+    "detail": "World Bank (IDA) · grant · approved January 2025, announced 15 January 2025 · P179509",
+    "amount": "$20M",
+    "money": true,
+    "note": "Cash transfers to poor and vulnerable families and an expanded National Social Registry",
+    "text": "A US$20 million IDA grant to strengthen health, education and social services, with cash transfers to poor and vulnerable families, an expanded National Social Registry, a national community health strategy and new learning materials for schools. It is expected to benefit 111,000 primary school children, more than 200,000 pregnant women and adolescent girls and more than one million children under five.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/01/15/world-bank-approves-20-million-dollar-project-to-strengthen-health-education-and-social-services-in-guinea-bissau"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Solar Energy Scale-up and Access Project",
+    "detail": "World Bank · IDA grant $35M, Green Climate Fund $10.5M, ESMAP $2.65M · approved 28 May 2024 · financing agreement E3330-GW signed 10 June 2024 · P174576",
+    "amount": "$48.2M",
+    "money": true,
+    "note": "Utility-scale solar parks and an upgraded and expanded grid",
+    "text": "Solar generation and grid financing of US$48.15 million: a US$35 million IDA grant, US$10.5 million from the Green Climate Fund and US$2.65 million from ESMAP, for utility-scale solar parks, an upgraded and expanded grid, and support to the Ministry of Energy and the national utility, EAGB. It serves the energy standard, the one furthest from reach.",
+    "by": [
+     "World Bank",
+     "Green Climate Fund",
+     "ESMAP"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174576"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Agro-industrial cashew processing complex",
+    "detail": "West African Development Bank (BOAD) · approved by the Board of Directors 18 December 2025 · operation of FCFA 10bn, including a BOAD equity stake of FCFA 600M and FCFA 250M to prefinance the State’s share in the company’s capital · capacity of 30,000 tonnes a year, extensible to 50,000",
+    "amount": "FCFA 10bn",
+    "money": true,
+    "note": "In March 2026 the State and the BOAD launched the Société de Cajou de Guinée-Bissau (SOCA GB) SA, with BOAD financing of FCFA 9,150 million",
+    "text": "A West African Development Bank operation of FCFA 10 billion, approved in December 2025, for the construction and operation of an agro-industrial complex that processes raw cashew nuts in Guinea-Bissau, including an equity stake for the BOAD and the prefinancing of the State’s share in the company. It serves the livelihood standard: the aim is to raise local processing of the cashew crop from 10% to 50% by 2030, and with it the incomes of producers.",
+    "by": [
+     "West African Development Bank"
+    ],
+    "url": "https://admin.boad.org/wp-content/uploads/2025/12/COMPRESS-CA-149-VF-3.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Public Administration and Public Finance Reform Programme, phase I",
+    "detail": "African Development Bank · grant from the Transition Support Facility · approved by the Board 31 October 2024",
+    "amount": "$6.75M",
+    "money": true,
+    "note": "Domestic revenue, control of public spending and transparency in public finances",
+    "text": "A US$6.75 million grant from the African Development Bank’s Transition Support Facility, a window for states in transition, for the first phase of reforms of the public administration and public finances. It aims to raise domestic revenue, tighten control of public spending and strengthen oversight and transparency in the management of public money, which pays for public services.",
+    "by": [
+     "African Development Bank"
+    ],
+    "url": "https://www.afdb.org/fr/news-and-events/press-releases/guinee-bissau-la-banque-africaine-developpement-accorde-un-don-de-pres-de-sept-millions-de-dollars-pour-ameliorer-la-viabilite-budgetaire-le-controle-et-la-transparence-dans-la-gestion-des-finances-publiques-76262"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$25M",
+    "money": true,
+    "title": "Health care for mothers and children",
+    "text": "A World Bank IDA grant, approved by the Board on 31 May 2018, to improve coverage of essential maternal and child health services in Guinea-Bissau.",
+    "source": "World Bank, 2021",
+    "url": "https://documents1.worldbank.org/curated/en/773351624664579112/pdf/Disclosable-Restructuring-Paper-Guinea-Bissau-Strengthening-Maternal-and-Child-Health-Service-Delivery-P163954.pdf"
+   },
+   {
+    "year": "2022",
+    "figure": "$9.8M",
+    "money": true,
+    "title": "Adapting coastal farms to climate",
+    "text": "A Green Climate Fund grant, approved on 20 October 2022, to rehabilitate small-scale water schemes such as rainwater retention and irrigation in the coastal northwest.",
+    "source": "Green Climate Fund, 2026",
+    "url": "https://www.greenclimate.fund/project/sap025"
+   },
+   {
+    "year": "2023",
+    "figure": "SDR 28.4M",
+    "money": true,
+    "title": "A three-year IMF arrangement",
+    "text": "An Extended Credit Facility arrangement approved on 30 January 2023, about $38.4 million at the time of approval, or 100 percent of quota.",
+    "source": "IMF, 2023",
+    "url": "https://www.imf.org/en/news/articles/2023/05/10/pr23142-guinea-bissau-imf-executive-board-approves-the-ecf-arrangement"
+   },
+   {
+    "year": "2024",
+    "figure": "$35M",
+    "money": true,
+    "title": "A grant for solar power",
+    "text": "A World Bank IDA grant, approved on 28 May 2024 and signed on 10 June 2024, to enable solar power generation and increase access to electricity in Guinea-Bissau.",
+    "source": "World Bank, 2025",
+    "url": "https://documents1.worldbank.org/curated/en/099051625133012301/pdf/P174576-629b29bd-6098-44e3-9413-d9416b7b8ab9.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$20M",
+    "money": true,
+    "title": "Health, schooling and cash transfers",
+    "text": "World Bank approval, announced on 15 January 2025, of a grant for cash transfers to poor and vulnerable families, a social registry and learning materials for schools.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/01/15/world-bank-approves-20-million-dollar-project-to-strengthen-health-education-and-social-services-in-guinea-bissau"
+   }
+  ],
+  "lead": "Five landmarks in how grants and IMF support finance Guinea-Bissau’s development, from 2018 to 2025, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "74.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Mangroves, the Bijagós islands and forest across three quarters of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-guinea-bissau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-guinea-bissau-300x225.jpg",
+    "alt": "Mangrove forest along a calm tidal channel in the Bijagós islands, with palms and woodland stretching inland, Guinea-Bissau"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "7,599 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-guinea-bissau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-guinea-bissau-300x225.jpg",
+    "alt": "A broad river running over low rocky rapids between tropical woodland and tall grass under grey rain clouds, Guinea-Bissau"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "31.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Cashew orchards: a harvest that can be processed at home and sold for more.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-guinea-bissau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-guinea-bissau-300x225.jpg",
+    "alt": "Rows of cashew trees hung with ripening red and yellow cashew apples on red earth, low hills beyond, Guinea-Bissau"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "9.9%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2024",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-guinea-bissau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-guinea-bissau-300x225.jpg",
+    "alt": "Wooden passenger boats and a small ferry moored at a quay on a calm estuary at dusk under an orange and violet sky, Guinea-Bissau"
+   },
+   {
+    "name": "The People",
+    "figure": "2.2m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "38.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-guinea-bissau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-guinea-bissau-300x225.jpg",
+    "alt": "A street market of cashew nuts, fruit and cloth stalls under arcaded colonial-era buildings and palms in late-afternoon light, Guinea-Bissau"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Guinea-Bissau.",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "Nha Lua",
+    "text": "A Bissau venture, launched in May 2021, that sells reusable menstrual underwear and sanitary napkins and teaches menstrual health, with five employees; a winner of the Nô Firmanta entrepreneurship programme of UNDP’s Accelerator Lab.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   },
+   {
+    "standard": "Food",
+    "name": "Ninho de Ovos Sarl",
+    "text": "A Bissau poultry business, born of the egg shortage in the Bissau market, that has grown from an aviary of 20 hens to more than a thousand, with five employees.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   },
+   {
+    "standard": "Food",
+    "name": "Badjudessa",
+    "text": "A business in Gabú that produces organic honey with modern hives and techniques and makes honey-based soaps and processed foods, with 15 employees.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   },
+   {
+    "standard": "Food",
+    "name": "Damaia",
+    "text": "A business in the Oio region that processes local products, bought from local farmers, into nutritious foods such as black corn porridge and into medicinal soap, with six employees.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Nha Dinheru",
+    "text": "A Bissau digital venture whose Android app gives small businesses accounting entries, invoicing and other tools to manage their finances.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Plásticos Utilitários",
+    "text": "A venture in Quinara in which women melt and layer plastic waste collected from bins into durable sheets, made into bags, wallets and phone cases sold in local markets, with six employees.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/guinea-bissau/blog/no-firmanta-winner-profiles"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "98%",
+  "gap_text": "Of Bissau-Guineans still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 37.5,
+   "display": "37.5%",
+   "note": "Not food insecure; 62.5% are moderately or severely food insecure",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GW"
+  },
+  {
+   "name": "Water",
+   "value": 24.0,
+   "display": "24%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=GW"
+  },
+  {
+   "name": "Shelter",
+   "value": 22.6,
+   "display": "22.6%",
+   "note": "Safely managed sanitation; 59% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=GW"
+  },
+  {
+   "name": "Energy",
+   "value": 2.0,
+   "display": "2%",
+   "note": "2% cook with clean fuels and technology; 43.7% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GW"
+  },
+  {
+   "name": "Education",
+   "value": 36.3,
+   "display": "36.3",
+   "note": "36.3% of young people complete lower secondary school; 2010, dated",
+   "source": "World Bank, 2010",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GW"
+  },
+  {
+   "name": "Health",
+   "value": 43.0,
+   "display": "43",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~GNB"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 49.5,
+   "display": "49.5%",
+   "note": "Above the national poverty line; 50.5% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GW"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-06-24",
+   "title": "World Bank Group Report: Pathways for Unlocking Productivity-Led Private Sector Growth in Guinea-Bissau",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/24/world-bank-group-report-pathways-for-unlocking-productivity-led-private-sector-growth-in-guinea-bissau",
+   "source": "World Bank",
+   "label": "24 Jun 2026"
+  },
+  {
+   "date": "2026-06-12",
+   "label": "12 Jun 2026",
+   "title": "IMF Executive Board Completes the Eleventh Review under the Extended Credit Facility Arrangement for Guinea-Bissau",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/06/12/pr-26204-guinea-bissau-imf-completes-the-11th-rev-under-ecf-arrang",
+   "source": "IMF"
+  },
+  {
+   "date": "2026-06-04",
+   "label": "4 Jun 2026",
+   "title": "Guinea-Bissau Secures Investment to Strengthen Coastal and Urban Resilience Against Climate Risks",
+   "highlight": "",
+   "url": "https://www.undp.org/guinea-bissau/press-releases/guinea-bissau-secures-investment-strengthen-coastal-and-urban-resilience-against-climate-risks",
+   "source": "UNDP Guinea-Bissau"
+  },
+  {
+   "date": "2026-03-21",
+   "label": "21 Mar 2026",
+   "title": "Guinea-Bissau: IMF approves $3.2 mln disbursement, extends credit program to end-2026",
+   "highlight": "$3.2 mln",
+   "url": "https://www.ecofinagency.com/news/2103-53979-guinea-bissau-imf-approves-3-2-mln-disbursement-extends-credit-program-to-end-2026",
+   "source": "Ecofin Agency"
+  },
+  {
+   "date": "2026-03-13",
+   "label": "13 Mar 2026",
+   "title": "Filière cajou : La Guinée Bissau et la BOAD lancent la SOCA GB SA pour accroître la valeur ajoutée locale",
+   "title_en": "Cashew sector: Guinea-Bissau and BOAD launch SOCA GB SA to increase local value added",
+   "lang": "fr",
+   "highlight": "",
+   "url": "https://admin.boad.org/wp-content/uploads/2026/03/COMMUNIQUE-DE-PRESSE-SOCA-BISSAU.pdf",
+   "source": "BOAD"
+  },
+  {
+   "date": "2025-06-28",
+   "title": "Guinea-Bissau: 30,000 People in Northern Regions to Benefit from Newly Rehabilitated Roads",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/06/28/guinea-bissau-30-000-people-in-northern-regions-to-benefit-from-newly-rehabilitated-roads",
+   "source": "World Bank",
+   "label": "28 Jun 2025"
+  },
+  {
+   "date": "2025-01-15",
+   "title": "World Bank Approves a $20 Million Project to Strengthen Health, Education, and Social Services in Guinea-Bissau",
+   "highlight": "$20 Million",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/01/15/world-bank-approves-20-million-dollar-project-to-strengthen-health-education-and-social-services-in-guinea-bissau",
+   "source": "World Bank",
+   "label": "15 Jan 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-20T04:29Z",
+ "reviewed": "2026-12-06T10:44Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/gw.svg",
+   "alt": "The flag of Guinea-Bissau: a red vertical band at the staff bearing a black five-pointed star, with yellow above green to the fly",
+   "flag": true
+  },
+  {
+   "kicker": "On the arms of the Republic",
+   "title": "The black star",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/guinea-bissau-star.svg",
+   "alt": "The five-pointed star from the top of the arms of the Republic, its points bevelled, among fine rays, engraved in gold on deep teal",
+   "source": "National People’s Assembly of Guinea-Bissau, Constitution, article 22",
+   "url": "https://www.parlamento.gw/leis/constituicao/constituicao-da-republica"
+  },
+  {
+   "kicker": "On the arms of the Republic",
+   "title": "The yellow shell",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/guinea-bissau-shell.svg",
+   "alt": "A scallop shell, its ribbed fan rising from two small ears at the hinge, from the arms of the Republic, engraved in gold on deep teal",
+   "source": "National People’s Assembly of Guinea-Bissau, Constitution, article 22",
+   "url": "https://www.parlamento.gw/leis/constituicao/constituicao-da-republica"
+  },
+  {
+   "kicker": "Unidade Luta Progresso",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/guinea-bissau-palms.svg",
+   "alt": "Two palm branches set in a circle and joined at the base by the ribbon that carries the motto, from the arms of the Republic, engraved in gold on deep teal",
+   "source": "National People’s Assembly of Guinea-Bissau, Constitution, article 22",
+   "url": "https://www.parlamento.gw/leis/constituicao/constituicao-da-republica"
+  },
+  {
+   "kicker": "1973",
+   "title": "24 September",
+   "mark": "24"
+  }
+ ],
+ "brief": {
+  "about": "The Guinea-Bissau Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Guinea-Bissau Blueprint · In brief",
+  "heading": "Grants for health and solar power. Energy still out of reach.",
+  "text": "Guinea-Bissau draws on grants: $25 million from the World Bank for maternal and child health in 2018, $9.8 million from the Green Climate Fund for coastal farms in 2022, $35 million for solar power in 2024 and $20 million for health, schooling and cash transfers in 2025; the IMF completed the eleventh review of its January 2023 arrangement in June 2026. Safely managed drinking water reaches 24% and sanitation 22.6% (2024); 37.5% are free of moderate or severe food insecurity (2022). Energy is furthest from reach: 43.7% have electricity and 2% cook with clean fuels and technology (2024). The Blueprint: finance built on Guinea-Bissau’s cashew harvest, forests and rivers can bring clean power and clean cooking to every home.",
+  "link": {
+   "text": "The Data Room for Guinea-Bissau",
+   "url": "https://perfectnations.com/blueprints/guinea-bissau/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "IMF, 12 June 2026 (the three-year arrangement approved on 30 January 2023; the eleventh review completed)",
+    "url": "https://www.imf.org/en/news/articles/2026/06/12/pr-26204-guinea-bissau-imf-completes-the-11th-rev-under-ecf-arrang"
+   },
+   {
+    "text": "World Bank, 15 January 2025 (the $20 million grant for education, health and social protection)",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/01/15/world-bank-approves-20-million-dollar-project-to-strengthen-health-education-and-social-services-in-guinea-bissau"
+   },
+   {
+    "text": "World Bank, Implementation Status and Results Report, May 2025 (the $35 million IDA grant for solar power, approved on 28 May 2024)",
+    "url": "https://documents1.worldbank.org/curated/en/099051625133012301/pdf/P174576-629b29bd-6098-44e3-9413-d9416b7b8ab9.pdf"
+   },
+   {
+    "text": "World Bank, 2024 (share cooking with clean fuels and technology: 2%)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GW"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,828 @@
+{
+  "nation": "Madagascar",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Fanja Rasoanaivo",
+    "role": "Nation Steward of Madagascar"
+  },
+  "population": 32740678,
+  "hero": {
+    "lead": "An island nation of 32.7 million that grows more of the world’s vanilla than any other, and where three in four citizens live below the poverty line.",
+    "stats": [
+      {
+        "value": "42%",
+        "label": "Of world vanilla production"
+      },
+      {
+        "value": "11,072 m³",
+        "label": "Fresh water per person"
+      },
+      {
+        "value": "42.5%",
+        "label": "With electricity, 2024"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From least-cost power to clean cooking.",
+    "record": [
+      {
+        "value": "$658M",
+        "money": true,
+        "text": "IMF Extended Credit Facility and Resilience and Sustainability Facility, approved June 2024; about $155 million released 30 September 2026",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/09/30/pr26312-republic-of-madagascar"
+      },
+      {
+        "value": "47.7%",
+        "money": false,
+        "text": "Public debt, percent of GDP, 2025, down from 52.1% in 2023",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/09/30/pr26312-republic-of-madagascar"
+      },
+      {
+        "value": "$250M",
+        "money": true,
+        "text": "ASCENT Madagascar: electricity for more than 2.5 million people and 1.5 million clean cooking appliances, 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/madagascar-new-world-bank-program-set-to-provide-reliable-and-affordable-energy-to-over-2-5-million-people-by-2030"
+      },
+      {
+        "value": "$225M",
+        "money": true,
+        "text": "PRODUIRE2: flood protection and resilient homes in Antananarivo and Toamasina, 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/06/madagascar-to-boost-urban-resilience-and-jobs-in-antananarivo-and-toamasina"
+      },
+      {
+        "value": "$400M",
+        "money": true,
+        "text": "Digital and Energy Connectivity for Inclusion in Madagascar: Power and broadband together",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178701"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Integrated Urban Development and Resilience Project for Jobs (PRODUIRE2)",
+        "detail": "Announced 6 July 2026 · IDA · Results by 2032",
+        "amount": "$225M",
+        "money": true,
+        "note": "Climate-resilient infrastructure for about 1.5 million people",
+        "text": "Flood protection, drainage, solid waste and land titles in Greater Antananarivo, and 20,000 homes rebuilt to resilient standards in Greater Toamasina, with schools and health facilities. About 17,000 jobs and land documents for 50,000 parcels are expected, at least 40% of them naming women.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/06/madagascar-to-boost-urban-resilience-and-jobs-in-antananarivo-and-toamasina"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Improving Nutrition Outcomes Program, additional financing",
+        "detail": "Announced 8 June 2026 · $80 million IDA · $10 million Global Financing Facility grant",
+        "amount": "$90M",
+        "money": true,
+        "note": "Health and nutrition services for more than 5 million people",
+        "text": "Scales up maternal, newborn, child and adolescent health and nutrition services in the most vulnerable regions, with facility upgrades and more health workers. The programme aims to reach 600,000 children by 2028 and to cut child stunting by 30 percent.",
+        "by": [
+          "World Bank",
+          "Global Financing Facility"
+        ],
+        "url": "https://www.globalfinancingfacility.org/news/press-release/madagascar-receives-additional-support-expand-health-and-nutrition-services-over"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT Madagascar)",
+        "detail": "Announced 6 May 2026 · Program-for-Results, the first in Madagascar",
+        "amount": "$250M",
+        "money": true,
+        "note": "Electricity for more than 2.5 million people by 2030",
+        "text": "200,000 new JIRAMA household connections, solar and batteries for 30 isolated power centres, 312,500 off-grid connections and 1.5 million clean or improved cooking appliances. Clean cooking is the standard that holds Madagascar’s Coverage at 2; each tranche is paid on verified results.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/madagascar-new-world-bank-program-set-to-provide-reliable-and-affordable-energy-to-over-2-5-million-people-by-2030"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Madagascar Multimodal Transport and Logistics Project",
+        "detail": "Announced 28 April 2026 · AIIB co-financing expected",
+        "amount": "$200M",
+        "money": true,
+        "note": "Rail, ports, the Pangalanes Canal and airports, for about 3.8 million people",
+        "text": "Rehabilitates key sections of the 371 km railway from Antananarivo to the port of Toamasina, the ports of Majunga and Tulear, about 200 km of the Pangalanes Canal and three regional airports. Coastal traders, fishers and tourism businesses gain year-round, cyclone-resilient access to markets.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/04/28/madagascar-s-transport-infrastructure-gets-a-major-boost-with-world-bank-group-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Paid",
+        "tone": "completed",
+        "name": "Cyclone payouts after Fytia and Gezani",
+        "detail": "Reported 2 April 2026 · REPAIR $19.9 million · ARC insurance about $5.6 million · Replica cover $3.79 million",
+        "amount": "More than $29M",
+        "money": true,
+        "note": "Rapid funds after the cyclones of February 2026",
+        "text": "Pre-arranged finance paid out after the cyclones of February 2026: reserves of the World Bank’s REPAIR programme, supported by the Global Shield Financing Facility, and African Risk Capacity parametric insurance, with replica cover for humanitarian partners. The REPAIR reserves were drawn first, for the early response.",
+        "by": [
+          "World Bank",
+          "African Risk Capacity",
+          "Global Shield Financing Facility"
+        ],
+        "url": "https://www.financialprotectionforum.org/news/over-29-million-payout-madagascar-after-cyclones-fytia-and-gezani"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Second Equitable and Resilient Growth Development Policy Operation",
+        "detail": "Announced 18 June 2025 · IDA · The second of a series of three",
+        "amount": "$100M",
+        "money": true,
+        "note": "Budget support for reforms in telecoms, energy, mining and public finance",
+        "text": "Supports the opening of the telecoms market, a stronger JIRAMA with fewer power cuts, a new Mining Code and the removal of some tax incentives in the 2025 budget. Internet prices have fallen since new operators entered the market.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/18/madagascar-leveling-the-playing-field-for-equitable-and-resilient-growth-across-key-sectors"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Extended Credit Facility and Resilience and Sustainability Facility",
+        "detail": "Approved 21 June 2024 · 36 months · ECF SDR 256.62 million · RSF SDR 244.4 million · Third and fourth reviews completed 30 September 2026",
+        "amount": "$658M",
+        "money": true,
+        "note": "About $155 million made available on 30 September 2026",
+        "text": "The ECF (about $337 million) supports fiscal sustainability, governance and human capital; the RSF (about $321 million) finances climate adaptation, disaster resilience and ecosystem protection. The combined reviews of September 2026 released SDR 114.052 million, about $155 million, during the political transition.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/09/30/pr26312-republic-of-madagascar"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Digital and Energy Connectivity for Inclusion in Madagascar",
+        "detail": "Approved 30 March 2023 · Investment project financing",
+        "amount": "$400M",
+        "money": true,
+        "note": "Power and broadband together",
+        "text": "Extends electricity and digital connectivity to underserved areas.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178701"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Rural Livelihoods Productivity and Resilience Project",
+        "detail": "Approved 30 March 2023 · Investment project financing",
+        "amount": "$225M",
+        "money": true,
+        "note": "Farm incomes",
+        "text": "Raises the productivity and resilience of rural livelihoods.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P175269"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Madagascar Safety Nets and Resilience Project",
+        "detail": "Approved 21 December 2022 · Investment project financing",
+        "amount": "$250M",
+        "money": true,
+        "note": "Cash transfers",
+        "text": "Supports the poorest households and their resilience to shocks.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179466"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Madagascar National Water Project",
+        "detail": "Approved 25 May 2022 · Investment project financing",
+        "amount": "$220M",
+        "money": true,
+        "note": "Drinking water",
+        "text": "Extends water supply where just over half of citizens have a basic service.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174477"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Pandemic Preparedness and Basic Health Services Delivery Project",
+        "detail": "Approved 29 March 2022 · Investment project financing",
+        "amount": "$134.9M",
+        "money": true,
+        "note": "Basic health services; coverage 33 on the WHO index",
+        "text": "Strengthens basic health services, where coverage stands at 33 on the WHO index.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174903"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Connecting Madagascar for Inclusive Growth",
+        "detail": "Approved 25 March 2022 · Investment project financing",
+        "amount": "$400M",
+        "money": true,
+        "note": "Roads and links",
+        "text": "Connects regions and markets.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P173711"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Least-Cost Electricity Access Development Project (LEAD)",
+        "detail": "Approved 1 March 2019 · Investment project financing",
+        "amount": "$150M",
+        "money": true,
+        "note": "Electricity access",
+        "text": "Expands access to electricity at least cost.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P163870"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Financial Management and Economic Resilience Support Programme, Phase II",
+        "detail": "Announced 26 May 2026 · ADF loan $27.2 million · Transition Support Facility loan $40.8 million",
+        "amount": "$68M",
+        "money": true,
+        "note": "Second phase of a $136 million programme",
+        "text": "Supports public financial management and private sector competitiveness, an independent electricity regulator, a National Fund for Sustainable Energy for off-grid and rural power, and a modern public-private partnership law. Tax revenue is projected to rise from 10.5% to 12% of GDP by the end of 2026.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202605270532.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "granted",
+        "name": "Japan grant aid: Economic and Social Development Programme (mineral analysis equipment)",
+        "detail": "Signed 3 November 2026 · Grant aid · Antananarivo",
+        "amount": "¥300M",
+        "money": true,
+        "note": "Equipment to analyse minerals and assess resources",
+        "text": "Funds an energy-dispersive X-ray fluorescence set and a fully automatic X-ray diffractometer, so that Madagascar can produce reliable geological data on minerals such as graphite and nickel. Both minerals are used in electric-vehicle batteries.",
+        "by": [
+          "Government of Japan"
+        ],
+        "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04414.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "granted",
+        "name": "Japan grant aid: Food Aid",
+        "detail": "Signed 4 September 2026 · Grant aid · Antananarivo",
+        "amount": "¥300M",
+        "money": true,
+        "note": "Food assistance for people in need of food and nutrition",
+        "text": "Grant aid for food assistance to people in Madagascar who need food and nutrition, to improve food security. Food is a standard where 61.1% of Malagasy are moderately or severely food insecure (FAO, 2024).",
+        "by": [
+          "Government of Japan"
+        ],
+        "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04133.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "AFD: Lalankely IV, justice support (PAJMA 2) and budget support",
+        "detail": "Signed 19 June 2026 · Lalankely IV €31 million · PAJMA 2 €22 million · Budget support €4 million",
+        "amount": "€57M",
+        "money": true,
+        "note": "Concessional loans of €41 million and grants of €16 million",
+        "text": "Lalankely IV (a €26 million concessional loan and a €5 million grant) improves priority neighbourhoods of Greater Antananarivo, in 17 peripheral communes and 4 arrondissements of the capital, with works for mobility, essential services and climate resilience. PAJMA 2 (€15 million loan, €7 million grant) modernises courts and prison services and builds a national school for magistrates and clerks; the €4 million budget-support grant funds health and food security, school canteens and crisis response.",
+        "by": [
+          "Agence Française de Développement"
+        ],
+        "url": "https://www.mef.gov.mg/page_personnalisee/index/news/1784"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "IFC investment in WeLight MG",
+        "detail": "Approved 10 June 2026 · Signed 29 June 2026 · Invested 18 September 2026 · Loan $10.30 million and equity $1.34 million, indicative",
+        "amount": "$11.64M",
+        "money": true,
+        "note": "Solar mini-grids in off-grid villages",
+        "text": "Finances WeLight, which owns and operates 172 solar mini-grids in off-grid villages of Madagascar (186 with Mali) and counted more than 50,000 connections at the end of 2025. Electricity reaches 42.5% of Malagasy (2024).",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/49984/welight-mg"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "AfDB trade finance transaction guarantee for BMOI",
+        "detail": "Approved 29 May 2026 · Three years · Up to 100% payment guarantee to confirming banks",
+        "amount": "$20M",
+        "money": true,
+        "note": "Imports for industry and agribusiness",
+        "text": "Guarantees confirming banks up to 100% of the payment risk on letters of credit and other trade instruments issued by the Banque malgache de l’Océan Indien. It supports imports of production inputs, machinery and telecommunications equipment for large firms and small and medium enterprises, including women-led businesses.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://fr.allafrica.com/stories/202606050729.html"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "IFC loan to Groupe Talys",
+        "detail": "Announced 24 April 2026 · Long-term loan · Sanifer and Kibo",
+        "amount": "€9M",
+        "money": true,
+        "note": "Construction materials and grocery retail",
+        "text": "Finances Sanifer, the largest importer and distributor of construction materials in Madagascar, and the Kibo cash-and-carry stores. Madagascar is short of about two million homes, a deficit that grows by more than 100,000 a year; up to 14,000 indirect jobs are expected.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-partners-with-groupe-talys-to-expand-retail-bridge-housing-gap-and-empower-wom"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "IFC local-currency loan to BNI Madagascar",
+        "detail": "Announced 9 January 2025 · In ariary · IDA Private Sector Window first-loss guarantee",
+        "amount": "$30M",
+        "money": true,
+        "note": "At least 30% for women-led businesses",
+        "text": "Lends in ariary to micro, small and medium enterprises, including informal entrepreneurs, through one of the largest banks in Madagascar. The formal finance gap for small firms is 24% of GDP, against 19% across sub-Saharan Africa.",
+        "by": [
+          "IFC",
+          "IDA Private Sector Window"
+        ],
+        "url": "https://ifc.org/en/pressroom/2025/ifc-and-bni-madagascar-partner-to-expand-access-to-finance-for-smaller-businesses-in-madagascar"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$304.7M",
+        "money": true,
+        "title": "An IMF programme for stability",
+        "text": "Approved 27 July 2016: a 40-month Extended Credit Facility of about US$304.7 million, to reinforce macroeconomic stability and promote sustainable and inclusive growth.",
+        "source": "IMF",
+        "url": "https://www.imf.org/external/pubs/ft/scr/2016/cr16273.pdf"
+      },
+      {
+        "year": "2019",
+        "figure": "$150M",
+        "money": true,
+        "title": "Electricity at least cost",
+        "text": "A $150 million IDA credit approved on 1 March 2019, expected to electrify a minimum of 1.7 million people including 10,000 enterprises and 750 health centres.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2019/03/01/madagascar-150-million-to-increase-access-to-electricity-services-for-households-enterprises-and-health-facilities"
+      },
+      {
+        "year": "2022",
+        "figure": "$220M",
+        "money": true,
+        "title": "The National Water Project",
+        "text": "Announced on 17 June 2022: signed with the World Bank, funded through the IDA Crisis Response Window, to directly provide improved water services to 625,000 people.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/06/20/madagascar-220-million-to-improve-basic-water-and-sanitation-services-and-supply"
+      },
+      {
+        "year": "2024",
+        "figure": "$321M",
+        "money": true,
+        "title": "Climate resilience, with IMF support",
+        "text": "Approved 21 June 2024 with an Extended Credit Facility: a Resilience and Sustainability Facility of about US$321 million, to strengthen adaptation to climate change.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/News/Articles/2024/06/21/pr-24232-madagascar-imf-approves-us-337-million-under-the-ecf-and-us-321-million-under-the-rsf"
+      },
+      {
+        "year": "2025",
+        "figure": "$100M",
+        "money": true,
+        "title": "Reforms in telecoms, energy and mining",
+        "text": "Announced on 18 June 2025: $100 million from IDA approved, the second in a series of three development policy operations, especially in telecoms, energy and mining.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/18/madagascar-leveling-the-playing-field-for-equitable-and-resilient-growth-across-key-sectors"
+      },
+      {
+        "year": "2026",
+        "figure": "$250M",
+        "money": true,
+        "title": "Madagascar’s first-ever Program for Results",
+        "text": "Announced on 6 May 2026: the World Bank Group approved $250 million to provide electricity and modern cooking solutions to more than 2.5 million people by 2030.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/madagascar-new-world-bank-program-set-to-provide-reliable-and-affordable-energy-to-over-2-5-million-people-by-2030"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Vanilla",
+        "figure": "42%",
+        "money": false,
+        "label": "Of world production, 2018 to 2023, FAO",
+        "text": "Grown and pollinated by hand. The world’s largest producer.",
+        "alt": "Vanilla vines in the SAVA region of Madagascar",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Vanilla-Madagascar-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Vanilla-Madagascar-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "11,072 m³",
+        "money": false,
+        "label": "Renewable fresh water per person, 2022",
+        "text": "Abundant fresh water, while just over half of citizens have a basic supply.",
+        "alt": "A river in the highlands of Madagascar",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Madagascar-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Madagascar-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "70.4%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Rice, vanilla, cloves and cattle, while 41.8% of people are undernourished.",
+        "alt": "Rice terraces in the central highlands",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Madagascar-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Madagascar-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "17.3%",
+        "money": false,
+        "label": "Of land under forest, 2024",
+        "text": "Home to a living world found nowhere else on Earth.",
+        "alt": "Rainforest in eastern Madagascar",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Madagascar-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Madagascar-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "32.7m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Two in three live in the countryside.",
+        "alt": "A market in Antananarivo",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Madagascar-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Madagascar-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-16",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "An AI chatbot for teachers",
+        "who": "FHI 360, FIANTSO project, funded by the Hempel Foundation",
+        "status": "Pilot",
+        "text": "Answers teachers’ questions on pedagogy from Ministry of National Education-validated training modules, piloted in Atsimo-Atsinanana over three weeks in January.",
+        "figure": "16",
+        "label": "teachers and instructional leaders in the pilot",
+        "source": "FHI 360, 11 May 2026",
+        "url": "https://www.fhi360.org/articles/new-ai-chatbot-aims-to-boost-teacher-pedagogical-support/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Madagascar.",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "Ranontsika (1001fontaines)",
+        "text": "Ranontsika, “Our Water” in Malagasy, is the Madagascar brand of 1001fontaines, a partnership since 2008. Its production site and four kiosks made 14,866,000 litres of safe drinking water in 2025, and it counts 73,663 beneficiaries, more than 6,050 of them children.",
+        "source": "1001fontaines",
+        "url": "https://www.1001fontaines.com/en/madagascar/"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Groupe Talys (Sanifer)",
+        "text": "Sanifer is the largest importer and distributor of construction materials and home-improvement products in Madagascar, a family-owned group based in Antananarivo. IFC lent the group €9 million in 2026.",
+        "source": "IFC, 2026",
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-partners-with-groupe-talys-to-expand-retail-bridge-housing-gap-and-empower-wom"
+      },
+      {
+        "standard": "Energy",
+        "name": "WeLight",
+        "text": "Owns and operates 172 solar mini-grids in off-grid villages of Madagascar and 14 in Mali, the largest number of mini-grids in sub-Saharan Africa, with more than 50,000 connections at the end of 2025. IFC invested in 2026.",
+        "source": "IFC, 2026",
+        "url": "https://disclosures.ifc.org/project-detail/SII/49984/welight-mg"
+      },
+      {
+        "standard": "Health",
+        "name": "Espace Sanitaire Interentreprises d’Antananarivo (ESIA)",
+        "text": "An inter-company health service in Antananarivo, founded twenty years ago, with nearly 17,000 members in 2025, about 350 member companies, and more than 94,000 general and 11,000 specialist consultations in a year.",
+        "source": "L’Express de Madagascar, 2026",
+        "url": "https://www.lexpress.mg/2026/05/entreprise-lacces-des-travailleurs-aux.html"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "BNI Madagascar",
+        "text": "One of the largest banks in Madagascar, lending in ariary to micro, small and medium enterprises, with at least 30% of an IFC loan of $30 million set aside for women-led businesses.",
+        "source": "IFC, 2025",
+        "url": "https://ifc.org/en/pressroom/2025/ifc-and-bni-madagascar-partner-to-expand-access-to-finance-for-smaller-businesses-in-madagascar"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 2.0,
+    "set_by": "Energy",
+    "gap": "~32m",
+    "gap_text": "Malagasy who cook without clean fuel or technology: almost everyone.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 38.9,
+      "display": "38.9%",
+      "note": "Not food insecure; 61.1% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MG"
+    },
+    {
+      "name": "Water",
+      "value": 22.1,
+      "display": "22.1%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MG"
+    },
+    {
+      "name": "Shelter",
+      "value": 12.8,
+      "display": "12.8%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MG"
+    },
+    {
+      "name": "Energy",
+      "value": 2.0,
+      "display": "2",
+      "note": "2% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MG"
+    },
+    {
+      "name": "Education",
+      "value": 4.8,
+      "display": "4.8",
+      "note": "4.8% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MG"
+    },
+    {
+      "name": "Health",
+      "value": 33.0,
+      "display": "33",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MDG"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 30.8,
+      "display": "30.8%",
+      "note": "Above US$3.00 a day; 69.2% live below it",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=MG"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "source": "World Bank",
+      "dn": 240,
+      "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+      "dn_figure": "$2.1bn",
+      "dn_an": 27
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "World Bank Pumps $59.5M More into Madagascar’s Drought-Ravaged South",
+      "highlight": "$59.5M",
+      "url": "https://lesafriques.com/en/2026/12/world-bank-pumps-59-5m-more-into-madagascar-s-drought-ravaged-south/",
+      "source": "Les Afriques",
+      "dn": 177,
+      "dn_title": "World Bank adds US$59.5 million to bring water to Madagascar’s drought-hit south",
+      "dn_figure": "US$59.5m"
+    },
+    {
+      "date": "2026-11-04",
+      "label": "4 Nov 2026",
+      "title": "Madagascar: Ressources minières - 8,6 milliards d’ariary du Japon pour percer les secrets du sous-sol",
+      "title_en": "Madagascar, mineral resources: 8.6 billion ariary from Japan to unlock the secrets of the subsoil",
+      "lang": "fr",
+      "highlight_en": "8.6 billion ariary",
+      "highlight": "8,6 milliards d’ariary",
+      "url": "https://fr.allafrica.com/stories/202611040368.html",
+      "source": "Midi Madagasikara (via AllAfrica)"
+    },
+    {
+      "date": "2026-09-30",
+      "label": "30 Sep 2026",
+      "title": "IMF Executive Board Completes the Combined Third and Fourth Reviews Under the Extended Credit Facility and the Resilience and Sustainability Facility Arrangements with the Republic of Madagascar",
+      "highlight": "",
+      "url": "https://www.imf.org/en/news/articles/2026/09/30/pr26312-republic-of-madagascar",
+      "source": "IMF"
+    },
+    {
+      "date": "2026-09-29",
+      "label": "29 Sep 2026",
+      "title": "Madagascar/Accès à l’énergie : ratification d’un accord de prêt de 237,5 millions USD de la Banque mondiale",
+      "title_en": "Madagascar, energy access: ratification of a US$237.5 million World Bank loan agreement",
+      "lang": "fr",
+      "highlight_en": "US$237.5 million",
+      "highlight": "237,5 millions USD",
+      "url": "https://energies-media.com/madagascar-acces-energie-ratification-accord-de-pret-de-237-5-millions-usd-de-la-bm/",
+      "source": "Energies Media"
+    },
+    {
+      "date": "2026-07-06",
+      "label": "6 Jul 2026",
+      "title": "Madagascar to Boost Urban Resilience and Jobs in Antananarivo and Toamasina",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/07/06/madagascar-to-boost-urban-resilience-and-jobs-in-antananarivo-and-toamasina",
+      "source": "World Bank"
+    },
+    {
+      "date": "2026-06-19",
+      "label": "19 Jun 2026",
+      "title": "FINANCEMENT – Madagascar et la France signent près de 60 millions d’euros pour l’aménagement urbain, la justice et l’aide budgétaire",
+      "title_en": "Financing: Madagascar and France sign almost €60 million for urban development, justice and budget support",
+      "lang": "fr",
+      "highlight_en": "€60 million",
+      "highlight": "60 millions d’euros",
+      "url": "https://2424.mg/financement-madagascar-et-la-france-signent-pres-de-60-millions-deuros-pour-lamenagement-urbain-la-justice-et-laide-budgetaire/",
+      "source": "2424.mg"
+    },
+    {
+      "date": "2026-06-05",
+      "label": "5 Jun 2026",
+      "title": "Madagascar - La Banque africaine de développement accorde à la BMOI une facilité de garantie de transaction de 20 millions de dollars pour soutenir les entreprises locales et les PME",
+      "title_en": "Madagascar: the African Development Bank grants BMOI a US$20 million transaction guarantee facility for local businesses and SMEs",
+      "lang": "fr",
+      "highlight_en": "US$20 million",
+      "highlight": "20 millions de dollars",
+      "url": "https://fr.allafrica.com/stories/202606050729.html",
+      "source": "African Development Bank (via AllAfrica)"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-03T04:19Z",
+  "reviewed": "2026-11-15T07:25Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/mg.svg",
+      "alt": "The flag of Madagascar: three bands of equal size, a vertical white band at the hoist and two horizontal bands, red above and green below",
+      "flag": true
+    },
+    {
+      "kicker": "Fitiavana – Tanindrazana – Fandrosoana",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/madagascar-motto.svg",
+      "alt": "The island of Madagascar above a ribbon scroll in three folds, one for each word of the motto of the Republic, engraved in gold on deep teal",
+      "source": "Constitution of Madagascar, Article 4, CNLEGIS, 2010",
+      "url": "https://cnlegis.gov.mg/page_acces_pdf/fpUblYeoV45"
+    },
+    {
+      "kicker": "1960",
+      "title": "26 June",
+      "mark": "26"
+    }
+  ],
+  "brief": {
+    "about": "The Madagascar Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Madagascar Blueprint · In brief",
+    "heading": "A decade of IMF-backed reform. Energy still out of reach.",
+    "text": "Madagascar finances its development with its partners: the IMF approved an Extended Credit Facility of about US$304.7 million in 2016 and, in June 2024, a Resilience and Sustainability Facility of about US$321 million; in May 2026 the World Bank Group announced $250 million for electricity and modern cooking, Madagascar’s first-ever Program for Results operation. Most of the BASE standards are far from reach: 22.1% have safely managed drinking water (WHO/UNICEF, 2024) and 61.1% are moderately or severely food insecure (FAO, 2024). Energy is furthest: 2% cook with clean fuels and technology and 42.5% have electricity (World Bank, 2024). The Blueprint: finance built on Madagascar’s water, forest, land and vanilla can bring electricity and clean cooking to every home.",
+    "link": {
+      "text": "The Data Room for Madagascar",
+      "url": "https://perfectnations.com/blueprints/madagascar/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IMF, 2024 (Resilience and Sustainability Facility of SDR 244.4 million, about US$321 million, approved 21 June 2024)",
+        "url": "https://www.imf.org/en/News/Articles/2024/06/21/pr-24232-madagascar-imf-approves-us-337-million-under-the-ecf-and-us-321-million-under-the-rsf"
+      },
+      {
+        "text": "World Bank, 2026 ($250 million, Madagascar’s first-ever Program for Results operation)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/madagascar-new-world-bank-program-set-to-provide-reliable-and-affordable-energy-to-over-2-5-million-people-by-2030"
+      },
+      {
+        "text": "World Bank, 2024 (42.5% of Malagasy have access to electricity)",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MG"
+      },
+      {
+        "text": "World Bank, 2024 (2% of Malagasy cook with clean fuels and technology)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MG"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "ratings": {
+    "about": "Sovereign credit rating of Madagascar, long term. No official Malagasy page could be opened (the Ministry of Economy and Finance’s site, mef.gov.mg, was offline on 19 December 2026, and no page of the central bank was found), so the rating rests on the closest source found, a national newspaper’s report of S&P Global Ratings’ own update. Shown at the top of the Madagascar Data Room (tools/build_data_room.py). The President and CEO, 19 Dec 2026: “Add all the sovereign ratings. Use source closest to official source.”",
+    "checked": "2026-12-19",
+    "items": [
+      {
+        "agency": "S&P Global Ratings",
+        "rating": "B−",
+        "outlook": "Stable",
+        "scale": "Long-term rating, foreign and local currency debt",
+        "action": "Maintained (CreditWatch negative removed in January 2026)",
+        "date": "2026-07-27",
+        "source": "Newsmada, “S&P Global Ratings – Dettes de l’Etat : Madagascar conserve des marges de résilience” (4 August 2026), on S&P’s update of 27 July 2026",
+        "url": "https://newsmada.com/?p=190149"
+      }
+    ],
+    "note": "S&P Global Ratings is the only major agency found to rate Madagascar; no rating by Fitch Ratings or Moody’s was found. Investment grade begins at BBB− at S&P Global Ratings. To be replaced by the Ministry of Economy and Finance’s own page when it opens."
+  }
+}

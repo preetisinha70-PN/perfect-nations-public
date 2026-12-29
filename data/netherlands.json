@@ -1,0 +1,650 @@
+{
+ "nation": "Netherlands",
+ "page_version": "1.0",
+ "updated": "2026-11-19",
+ "steward": {
+  "name": "Sanne de Vries",
+  "role": "Nation Steward of Netherlands"
+ },
+ "population": 18087633,
+ "hero": {
+  "lead": "A nation of 18.1 million with farmland across half its land and a €5.4 billion recovery and resilience plan, with public debt of 44.7% of GDP.",
+  "stats": [
+   {
+    "value": "44.7%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "€5.44bn",
+    "label": "EU recovery and resilience plan"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a green bond to a stronger grid.",
+  "record": [
+   {
+    "value": "€5.44bn",
+    "money": true,
+    "text": "Recovery and resilience plan, in grants; the amended plan was approved by the Council of the EU on 20 January 2026",
+    "source": "European Commission, 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1801"
+   },
+   {
+    "value": "€661M",
+    "money": true,
+    "text": "Fourth payment request under the recovery and resilience plan, assessed positively by the European Commission on 7 September 2026",
+    "source": "European Commission, 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1801"
+   },
+   {
+    "value": "€26.998bn",
+    "money": true,
+    "text": "Green Dutch State Loans outstanding at 31 December 2025",
+    "source": "DSTA, 2026",
+    "url": "https://english.dsta.nl/latest/news/2026/05/28/dutch-state-publishes-the-2025-green-bond-report"
+   },
+   {
+    "value": "44.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/NLD"
+   },
+   {
+    "value": "1.5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/NLD"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "New 20-year Dutch State Loan, DSL 2048",
+    "detail": "Dutch State Treasury Agency · Dutch Direct Auction 29 September 2026 · coupon 3.75% · matures 15 January 2048 · issuance yield 3.990%",
+    "amount": "€5.99bn",
+    "money": true,
+    "note": "€24.03 billion in bids in the order book",
+    "text": "A new 20-year bond of the Dutch State, sold by Dutch Direct Auction at an annual coupon of 3.75%. It funds the central government budget as a whole, which carries the BASE standards; its proceeds are not earmarked to any one of them.",
+    "by": [
+     "Dutch State Treasury Agency"
+    ],
+    "url": "https://english.dsta.nl/latest/news/2026/09/29/new-20-year-dsl-2048-raises-euro5.99-billion"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Five-year Social Bond, NWB Bank",
+    "detail": "NWB Bank · issued 8 September 2026 · coupon 3.250% · matures 15 October 2031 · reoffer yield 3.355%, mid-swaps +9bps",
+    "amount": "€1.25bn",
+    "money": true,
+    "note": "Proceeds fully allocated to loans for Dutch social housing associations",
+    "text": "A social bond of NWB Bank, which lends to the Dutch public sector, whose proceeds fund loans to social housing associations for affordable and environmentally sustainable rental housing for lower-income households. It serves the shelter standard and the households on the lowest incomes.",
+    "by": [
+     "NWB Bank"
+    ],
+    "url": "https://nwbbank.com/en/news/nwb-bank-proudly-issues-5-year-eur-125-bln-social-bond"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven-year Water Bond, NWB Bank",
+    "detail": "NWB Bank · priced 28 May 2026 · coupon 3.0% · matures 3 June 2033 · reoffer yield 3.083%, mid-swaps +19bps",
+    "amount": "€1bn",
+    "money": true,
+    "note": "Proceeds go to the Dutch water authorities, for flood protection, water management and water quality",
+    "text": "A green bond of NWB Bank whose proceeds are lent to the Dutch water authorities, whose tasks are flood protection, water management and water quality. It serves the water standard and keeps homes and farmland safe from flooding.",
+    "by": [
+     "NWB Bank"
+    ],
+    "url": "https://nwbbank.com/en/news/nwb-bank-successfully-issues-7-year-eur-1-bln-water-bond"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green Dutch State Loans",
+    "detail": "Dutch State Treasury Agency · outstanding at 31 December 2025 · €2.055 billion raised in the Green DSL 2044 by tap auction in 2025 · Green Bond Report 2025 published 28 May 2026",
+    "amount": "€26.998bn",
+    "money": true,
+    "note": "Allocated to renewable energy, energy efficiency, sustainable transport, and climate adaptation and sustainable water management",
+    "text": "The green bonds of the Dutch State, whose proceeds are allocated to climate-related expenditure and reported on each year. They finance renewable energy, energy efficiency and water management, serving the energy, water and shelter standards.",
+    "by": [
+     "Dutch State Treasury Agency"
+    ],
+    "url": "https://english.dsta.nl/latest/news/2026/05/28/dutch-state-publishes-the-2025-green-bond-report"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "New 10-year Dutch State Loan, DSL 2036",
+    "detail": "Dutch State Treasury Agency · Dutch Direct Auction 3 March 2026 · coupon 2.75% · matures 15 July 2036 · issuance yield 2.995%",
+    "amount": "€6.99bn",
+    "money": true,
+    "note": "€24.1 billion in bids in the order book",
+    "text": "A new 10-year bond of the Dutch State at an annual coupon of 2.75%, sold by Dutch Direct Auction. It funds the central government budget as a whole, which carries the BASE standards; its proceeds are not earmarked to any one of them.",
+    "by": [
+     "Dutch State Treasury Agency"
+    ],
+    "url": "https://english.dsta.nl/latest/news/2026/03/03/new-10-year-dsl-2036-raises-%E2%82%AC-6.99-billion"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "New 5-year Dutch State Loan, DSL 2031",
+    "detail": "Dutch State Treasury Agency · auction 13 January 2026 · coupon 2.50% · matures 15 January 2031 · average yield 2.526%",
+    "amount": "€4.875bn",
+    "money": true,
+    "note": "Auctioned through the screens of MTS Netherlands; settled 15 January 2026",
+    "text": "A new five-year bond of the Dutch State at an annual coupon of 2.50%, sold by auction. It funds the central government budget as a whole, which carries the BASE standards; its proceeds are not earmarked to any one of them.",
+    "by": [
+     "Dutch State Treasury Agency"
+    ],
+    "url": "https://english.dsta.nl/latest/news/2026/01/13/new-5-year-dsl-3031-raises-%E2%82%AC-x.xx-billion"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission and Council of the EU · amended plan approved 20 January 2026 · in grants · fourth payment request of €661 million assessed positively 7 September 2026",
+    "amount": "€5.44bn",
+    "money": true,
+    "note": "The plan includes over 820,000 energy-saving upgrades for homes",
+    "text": "EU grants under the Recovery and Resilience Facility for agreed reforms and investments, among them energy-saving upgrades for homes, help for jobless people to find work, up- and reskilling, a more resilient public health system and the digitalisation of education. It serves the energy, shelter, livelihood, health and education standards.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1801"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Grid reinforcement, Enexis",
+    "detail": "European Investment Bank · signed 27 July 2026 · about 2,800 km of medium-voltage and 1,800 km of low-voltage cable · Groningen, Drenthe, Overijssel, Noord-Brabant and Limburg",
+    "amount": "€500M",
+    "money": true,
+    "note": "Enexis serves 3 million households and businesses",
+    "text": "An EIB financing facility for Enexis, a regional grid operator, to reinforce and expand the electricity network as demand for new connections grows. It serves the energy standard for households and businesses in five provinces.",
+    "by": [
+     "European Investment Bank",
+     "Enexis"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-263-enexis-secures-eur500-million-eib-financing-to-boost-network-capacity?lang=nl"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy-efficiency loans, Nationaal Warmtefonds",
+    "detail": "European Investment Bank · signed 20 July 2026 · total cost about €200 million · loans to households and homeowners’ associations",
+    "amount": "€150M",
+    "money": true,
+    "note": "Meets demand from lower-income segments and homeowners’ associations",
+    "text": "EIB financing for the Nationaal Warmtefonds, which lends to individual households and homeowners’ associations for energy-efficient renovation of their homes, including households on lower incomes. It serves the energy and shelter standards.",
+    "by": [
+     "European Investment Bank",
+     "Nationaal Warmtefonds"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20240931"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Drinking water network, PWN",
+    "detail": "European Investment Bank · 10 July 2026 · InvestEU · PWN investment programme 2026–2029 · about 750 km of pipelines renewed, renovated or newly installed",
+    "amount": "€100M",
+    "money": true,
+    "note": "About 35,000 new connections; PWN supplies more than 800,000 households, businesses and public institutions in North Holland",
+    "text": "An EIB loan to PWN, the drinking water company of North Holland, to modernise, expand and future-proof its distribution network, with new pipelines, service connections and water meters. It serves the water standard for one of the most densely populated provinces.",
+    "by": [
+     "European Investment Bank",
+     "PWN",
+     "InvestEU"
+    ],
+    "url": "https://www.eib.org/de/press/all/2026-245-european-support-to-future-proof-drinking-water-infrastructure-in-dutch-province-of-north-holland"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "OLVG hospital redevelopment, Amsterdam",
+    "detail": "European Investment Bank · signed 27 March 2026 · first phase to 2031 · with partner banks and the Waarborgfonds voor de Zorgsector",
+    "amount": "€225M",
+    "money": true,
+    "note": "OLVG will redevelop its West site in four main phases by 2047",
+    "text": "An EIB loan for the first phase of the redevelopment of OLVG, Amsterdam’s city hospital, with new energy-efficient buildings and digital care that reaches patients at home. It serves the health standard.",
+    "by": [
+     "European Investment Bank",
+     "OLVG"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-121-eu-financing-for-olvg-hospital-redevelopment-in-amsterdam"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Lending to healthcare and educational institutions, BNG Bank",
+    "detail": "European Investment Bank · lending agreement 8 June 2023 · on-lent by BNG Bank on favourable terms",
+    "amount": "€300M",
+    "money": true,
+    "note": "Can generate €600 million in loans, as the EIB typically finances up to 50% of a project",
+    "text": "An EIB loan to BNG Bank, on-lent on favourable terms to Dutch public sector entities, mainly healthcare and educational institutions. It serves the health and education standards.",
+    "by": [
+     "European Investment Bank",
+     "BNG Bank"
+    ],
+    "url": "https://www.eib.org/en/press/news/eib-and-bng-bank-renew-collaboration-to-extend-eur600-million-in-new-financing"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "pipeline",
+    "name": "Zeevonk phase 1 offshore wind farm, EIB financing",
+    "detail": "announced 4 December 2026 · the EIB contributes €210 million in financing to the €1.2 billion debt raised by CIP, through its Energy Transition Fund 1, to fund its 50% share in the project, alongside a consortium of commercial lenders · final investment decision reached the day before · developed with Vattenfall · installed capacity of around 1 GW from 69 offshore wind turbines · a 15-year corporate power purchase agreement is expected",
+    "amount": "€210 million",
+    "money": true,
+    "note": "The release does not say the loan is signed and names no commercial lender, tenor or pricing",
+    "text": "The EIB is financing part of the debt that CIP raised for its half of Zeevonk, an offshore wind farm of around 1 GW in the Netherlands developed with Vattenfall. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "CIP",
+     "Vattenfall"
+    ],
+    "url": "https://www.eib.org/en/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "€5.98bn",
+    "money": true,
+    "title": "A 20-year green State Loan",
+    "text": "Sold by Dutch Direct Auction on 21 May 2019: the green DSL 2040, a 20-year bond of the Dutch State at a 0.50% coupon, against €21.2 billion in bids.",
+    "source": "Dutch State Treasury Agency",
+    "url": "https://english.dsta.nl/latest/news/2019/05/21/%E2%82%AC-5.98-billion-issued-in-new-20-year-green-dsl-2040"
+   },
+   {
+    "year": "2022",
+    "figure": "€4.7bn",
+    "money": true,
+    "title": "EU grants for recovery and resilience",
+    "text": "Approved by the Council of the EU on 4 October 2022: up to a total allocation of €4.7 billion in grants, with 48% of it for measures that support climate objectives.",
+    "source": "Council of the European Union",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/10/04/nextgenerationeu-council-gives-go-ahead-to-national-plan-of-the-netherlands/"
+   },
+   {
+    "year": "2023",
+    "figure": "€300M",
+    "money": true,
+    "title": "Lending for healthcare and education",
+    "text": "Announced on 8 June 2023: €300 million from the EIB to BNG Bank, which commits to on-lend it on favourable terms mainly to healthcare and educational institutions.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/news/eib-and-bng-bank-renew-collaboration-to-extend-eur600-million-in-new-financing"
+   },
+   {
+    "year": "2024",
+    "figure": "€115M",
+    "money": true,
+    "title": "Renewing a hospital in Tilburg",
+    "text": "Announced on 23 February 2024: signed lending agreements worth €115 million, €100 million of it from the EIB, for new construction at ETZ’s St Elisabeth site in Tilburg.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/2024-080-etz-to-renew-tilburg-hospital-with-financing-from-eib-and-bng"
+   },
+   {
+    "year": "2026",
+    "figure": "€500M",
+    "money": true,
+    "title": "A stronger grid for five provinces",
+    "text": "Signed on 27 July 2026: an EIB financing facility for Enexis, for works on around 4,600 km of power lines in Groningen, Drenthe, Overijssel, North Brabant and Limburg.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/2026-263-enexis-secures-eur500-million-eib-financing-to-boost-network-capacity"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "53.5%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-netherlands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-netherlands-300x225.jpg",
+    "alt": "Rows of red, yellow and pink tulips beside a ditch and green pasture with grazing cows and a windmill, the Netherlands"
+   },
+   {
+    "name": "The People",
+    "figure": "18.1m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-netherlands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-netherlands-300x225.jpg",
+    "alt": "A canal in Amsterdam lined with elm trees, gabled brick houses and bicycles on the railings, the Netherlands"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "621 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-netherlands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-netherlands-300x225.jpg",
+    "alt": "A river between grassy dikes, with a brick pumping station, willows and water meadows under breaking rain clouds, the Netherlands"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "33.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-netherlands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-netherlands-300x225.jpg",
+    "alt": "Wind turbines along a dike beside a wide lake, with power lines crossing flat green polder land, the Netherlands"
+   },
+   {
+    "name": "The Forest",
+    "figure": "11%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-netherlands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-netherlands-300x225.jpg",
+    "alt": "A forest of tall pines and an old beech with heather and sandy paths in morning sunbeams, the Netherlands"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-18",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "Bliekbot, an AI chatbot for residents",
+    "who": "Municipality of Gorinchem",
+    "status": "In use",
+    "text": "In use since January 2025, an AI chatbot with the knowledge of gorinchem.nl aims to give residents faster answers to their general questions, 24/7.",
+    "source": "Algorithm Register of the Dutch Government, 21 July 2026",
+    "url": "https://algoritmes.overheid.nl/nl/algoritme/gm0512/56443833/chatbot"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in the Netherlands.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Herenboeren",
+    "text": "A cooperative model, founded by Ashoka Fellow Geert van der Veer, in which about 200 households co-own a nature-driven farm, hire a farmer and share its seasonal harvest, with 22 farms in operation and almost 10,000 households engaged.",
+    "source": "EU CAP Network, 2025",
+    "url": "https://eu-cap-network.ec.europa.eu/sites/default/files/2025-06/eu-cap-network-tg-vfwcs-2nd-meeting-inspiring-examples-paul-05.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Phood Farm",
+    "text": "An aquaponic care farm and community farm in the south-east of Eindhoven that grows vegetables indoors and outdoors, sells them directly to consumers and businesses, and gives work and daytime activities to young people facing obstacles to work, such as autism, ADHD or burnout.",
+    "source": "Rabo Foundation, 2024",
+    "url": "https://www.rabobank.nl/en/about-us/rabofoundation/project/011433263/growing-opportunities-phood-farms-journey"
+   },
+   {
+    "standard": "Energy",
+    "name": "Energie van Ons",
+    "text": "A national cooperative energy supplier, formed in July 2026 by the merger of Energie VanOns and om | nieuwe energie, that supplies locally generated, 100% renewable energy without a profit motive and brings together more than 250 local energy cooperatives.",
+    "source": "Solar Magazine, 2026",
+    "url": "https://solarmagazine.nl/nieuws-zonne-energie/i44287/energieleveranciers-vanons-en-om-fuseren-tot-energie-van-ons"
+   },
+   {
+    "standard": "Health",
+    "name": "Buurtzorg",
+    "text": "A nurse-led home-care organisation founded in 2006 whose small, self-managing neighbourhood teams grew in its first ten years to more than 10,000 nurses in 850 teams in towns and villages across the Netherlands.",
+    "source": "Buurtzorg, 2026",
+    "url": "https://www.buurtzorg.com/about-us/"
+   },
+   {
+    "standard": "Education",
+    "name": "Prins Heerlijk",
+    "text": "Training centres with a lunch café, a restaurant and a healthcare centre where young people aged 16 to 27 with learning difficulties learn to work in catering, retail or healthcare, almost 400 of them in 2023, with some 75 vocational diplomas and 110 paid jobs each year.",
+    "source": "Rabo Foundation, 2024",
+    "url": "https://www.rabobank.nl/en/about-us/rabofoundation/project/011432563/learn-work-and-do-it-yourself-at-prins-heerlijk"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Brownies&downieS",
+    "text": "A social franchise of cafés, part of the caterer Albron since 2022, where colleagues at a distance from the labour market work alongside other staff, listed at 58 locations across the Netherlands in its autumn 2025 menu.",
+    "source": "Brownies&downieS, 2025",
+    "url": "https://issuu.com/browniesanddownies/docs/en_menukaart_najaar_2025"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Oscar Circulair",
+    "text": "A waste-collection enterprise in Amsterdam and Rotterdam that collects and sorts the waste of local businesses through entrepreneurs’ collectives and employs “Oscars”, people from varied backgrounds, some in vulnerable positions on the job market, 14 of whom joined in 2023.",
+    "source": "Rabo Foundation, 2024",
+    "url": "https://www.rabobank.nl/en/about-us/rabofoundation/project/011432551/towards-waste-free-cities-with-oscar-circular"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Livelihood",
+  "gap": "14.5%",
+  "gap_text": "Of people in the Netherlands live below the national poverty line.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 92.5,
+   "display": "92.5%",
+   "note": "Not food insecure; 7.5% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NL"
+  },
+  {
+   "name": "Water",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NL"
+  },
+  {
+   "name": "Shelter",
+   "value": 97.5,
+   "display": "97.5%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=NL"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NL"
+  },
+  {
+   "name": "Education",
+   "value": 95.5,
+   "display": "95.5",
+   "note": "95.5% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=NL"
+  },
+  {
+   "name": "Health",
+   "value": 85.0,
+   "display": "85",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~NLD"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 85.5,
+   "display": "85.5%",
+   "note": "Above the national poverty line; 14.5% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NL"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-14",
+   "label": "14 Oct 2026",
+   "title": "EU grants €661m in pandemic recovery funds to Netherlands",
+   "highlight": "€661m",
+   "url": "https://www.brusselstimes.com/2360967/eu-grants-e661m-in-pandemic-recovery-funds-to-netherlands",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-09-29",
+   "label": "29 Sep 2026",
+   "title": "New 20-year DSL 2048 raises €5.99 billion",
+   "highlight": "€5.99 billion",
+   "url": "https://english.dsta.nl/latest/news/2026/09/29/new-20-year-dsl-2048-raises-euro5.99-billion",
+   "source": "Dutch State Treasury Agency"
+  },
+  {
+   "date": "2026-07-28",
+   "label": "28 Jul 2026",
+   "title": "Enexis tekent €500 miljoen EIB-financiering voor netwerkverzwaring",
+   "title_en": "Enexis signs €500 million in EIB financing to reinforce its grid",
+   "lang": "nl",
+   "highlight_en": "€500 million",
+   "highlight": "€500 miljoen",
+   "url": "https://www.eib.org/de/press/all/2026-263-enexis-secures-eur500-million-eib-financing-to-boost-network-capacity",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-07-10",
+   "label": "10 Jul 2026",
+   "title": "The Netherlands: European support to future-proof drinking water infrastructure in Dutch province of North Holland",
+   "highlight": "",
+   "url": "https://www.eib.org/de/press/all/2026-245-european-support-to-future-proof-drinking-water-infrastructure-in-dutch-province-of-north-holland",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-06-11",
+   "label": "11 Jun 2026",
+   "title": "Government puts €360 million more into high-risk tech fund",
+   "highlight": "€360 million",
+   "url": "https://www.dutchnews.nl/2026/06/government-puts-e360-million-more-into-high-risk-tech-fund/",
+   "source": "DutchNews.nl"
+  },
+  {
+   "date": "2026-03-31",
+   "label": "31 Mar 2026",
+   "title": "Netherlands: EU financing for OLVG hospital redevelopment in Amsterdam",
+   "highlight": "",
+   "url": "https://www.eib.org/en/press/all/2026-121-eu-financing-for-olvg-hospital-redevelopment-in-amsterdam",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-03-03",
+   "label": "3 Mar 2026",
+   "title": "New 10-year DSL 2036 raises € 6.99 billion",
+   "highlight": "€ 6.99 billion",
+   "url": "https://english.dsta.nl/latest/news/2026/03/03/new-10-year-dsl-2036-raises-%E2%82%AC-6.99-billion",
+   "source": "Dutch State Treasury Agency"
+  },
+  {
+   "date": "2025-01-16",
+   "label": "16 Jan 2025",
+   "title": "BNG issues USD 2.5bn 5 Year Social Benchmark",
+   "highlight": "USD 2.5bn",
+   "url": "https://www.bngbank.com/Newspages/BNG-issues-USD-2-5bn-5-Year-Social-Benchmark",
+   "source": "BNG Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T12:12Z",
+ "reviewed": "2026-11-19T19:15Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/nl.svg",
+   "alt": "The flag of the Netherlands: three horizontal bands, bright vermilion red at the top, bright white in the middle and cobalt blue at the bottom",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "The Wilhelmus",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/netherlands-wilhelmus.svg",
+   "alt": "A scroll unrolled to show a stave of music with a treble clef and notes, for the Wilhelmus, engraved in gold on deep teal",
+   "source": "Royal House of the Netherlands, 2026",
+   "url": "https://www.koninklijkhuis.nl/onderwerpen/koninklijk-huis/volkslied"
+  },
+  {
+   "kicker": "National colour",
+   "title": "Orange",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/netherlands-pennant.svg",
+   "alt": "A long pennant streaming from the top of a flagpole above the flag of the Netherlands, the orange pennant flown on King’s Day, engraved in gold on deep teal",
+   "source": "Netherlands and You (the Netherlands and the United Kingdom), 2024",
+   "url": "https://www.netherlandsandyou.nl/web/united-kingdom/w/king-s-day-2024"
+  },
+  {
+   "kicker": "1967",
+   "title": "27 April",
+   "mark": "27"
+  }
+ ],
+ "brief": {
+  "about": "The Netherlands Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Netherlands Blueprint · In brief",
+  "heading": "Green bonds and EU grants. Livelihood still out of reach.",
+  "text": "The Netherlands finances its development in the markets and with the European Union. On 21 May 2019 the Dutch State issued €5.98 billion in a new 20-year green DSL 2040, against €21.2 billion in bids; on 4 October 2022 the Council of the EU approved the recovery and resilience plan of the Netherlands, with up to a total allocation of €4.7 billion in grants. In 2024, 100% of people in the Netherlands had electricity. Livelihood is furthest from reach of the BASE standards: 14.5% of people in the Netherlands lived below the national poverty line in 2021. The Blueprint: finance built on the Netherlands’ farmland, fresh water and clean grid can lift every household above that line.",
+  "link": {
+   "text": "The Data Room for the Netherlands",
+   "url": "https://perfectnations.com/blueprints/netherlands/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Dutch State Treasury Agency, 2019 (€5.98 billion issued in the new 20-year green DSL 2040 by Dutch Direct Auction on 21 May 2019; €21.2 billion in bids)",
+    "url": "https://english.dsta.nl/latest/news/2019/05/21/%E2%82%AC-5.98-billion-issued-in-new-20-year-green-dsl-2040"
+   },
+   {
+    "text": "Council of the European Union, 2022 (approval of the recovery and resilience plan of the Netherlands on 4 October 2022; up to a total allocation of €4.7 billion in grants)",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/10/04/nextgenerationeu-council-gives-go-ahead-to-national-plan-of-the-netherlands/"
+   },
+   {
+    "text": "World Bank, 2024 (access to electricity)",
+    "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NL"
+   },
+   {
+    "text": "World Bank, 2021 (poverty headcount ratio at the national poverty line)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NL"
+   }
+  ],
+  "checked": "2026-12-18"
+ }
+}

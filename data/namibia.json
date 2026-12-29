@@ -1,0 +1,694 @@
+{
+  "nation": "Namibia",
+  "page_version": "9.0",
+  "updated": "2026-12-28",
+  "steward": {
+    "name": "Ndapewa Shikongo",
+    "role": "Nation Steward of Namibia"
+  },
+  "population": 3092816,
+  "hero": {
+    "lead": "A desert nation of 3.09 million that signed a $10 billion green hydrogen agreement in 2023, and where four in ten citizens still have no electricity.",
+    "stats": [
+      {
+        "value": "$10B",
+        "label": "Green hydrogen agreement, 2023"
+      },
+      {
+        "value": "93.4%",
+        "label": "Renewable share of electricity output"
+      },
+      {
+        "value": "59.3%",
+        "label": "With electricity, 2024"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From a 2015 Eurobond to water for the north.",
+    "record": [
+      {
+        "value": "65.4%",
+        "money": false,
+        "text": "Debt-to-GDP ratio, FY2025/26, down from 67.3%; total public debt is projected at N$201.7 billion, 68.7% of GDP, for FY2026/27 (Mid-Year Budget Review, 22 October 2026)",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.pwc.com/na/en/assets/pdf/2026-minister-of-finance-mid-year-budget-statement.pdf"
+      },
+      {
+        "value": "$10B",
+        "money": true,
+        "text": "Hyphen green hydrogen project: Feasibility and Implementation Agreement signed 26 May 2023, for 2 million tonnes of green ammonia a year at full scale",
+        "source": "Government of Namibia and Hyphen, 2023",
+        "url": "https://hyphenafrica.com/the-government-of-the-republic-of-namibia-and-hyphen-hydrogen-energy-sign-us10-billion-green-hydrogen-project-agreement-at-official-ceremony/"
+      },
+      {
+        "value": "$138.5M",
+        "money": true,
+        "text": "Transmission Expansion and Energy Storage Project, approved 6 May 2024: a $100 million IBRD loan with grants and a Green Climate Fund loan",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/05/06/world-bank-loan-to-afe-namibia-supports-renewable-energy-integration"
+      },
+      {
+        "value": "$63M",
+        "money": true,
+        "text": "Namibia for Life, launched May 2026: Africa’s first Project Finance for Permanence, for community conservation on more than 20% of the land",
+        "source": "WWF, 2026",
+        "url": "https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/"
+      },
+      {
+        "value": "$750M",
+        "money": true,
+        "text": "Eurobond redeemed in October 2025",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26092-namibia-imf-staff-completes-2026-article-iv-mission-to-namibia"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Eurobond, redeemed",
+        "detail": "Redeemed October 2025",
+        "amount": "$750M",
+        "money": true,
+        "note": "Redeemed in full",
+        "text": "Namibia redeemed its $750 million Eurobond in October 2025, as the IMF recorded in March 2026. The Ministry of Finance counts the redemption among the foreign debt repayments of 2025/26.",
+        "by": [
+          "Government of Namibia"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26092-namibia-imf-staff-completes-2026-article-iv-mission-to-namibia"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Transmission Expansion and Energy Storage Project",
+        "detail": "Approved 6 May 2024 · IBRD loan of $100 million · $138.5 million project with an IBRD Global Public Goods grant and a Green Climate Fund loan and grant",
+        "amount": "$138.5M",
+        "money": true,
+        "note": "A second Auas–Kokerboom line and utility-scale battery storage",
+        "text": "Namibia’s first World Bank financed energy project, carried out by NamPower: a second Auas–Kokerboom transmission line, a utility-scale battery storage facility and support to prepare bankable renewable projects. It lets more clean power reach the grid in a nation where 59.3% of citizens have electricity (2024).",
+        "by": [
+          "World Bank",
+          "Green Climate Fund",
+          "NamPower"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/05/06/world-bank-loan-to-afe-namibia-supports-renewable-energy-integration"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Namibia Renewable Energy Scale Up Support Project",
+        "detail": "Grant from the Energy Sector Management Assistance Program · Recipient NamPower · Advance of $300,000 disbursed 14 November 2023",
+        "amount": "$4.4M",
+        "money": true,
+        "note": "Studies and procurement advice for renewable power",
+        "text": "A World Bank administered grant for preparatory studies and for advice on procuring variable renewable energy projects. It prepares the clean generation that energy for every citizen will need.",
+        "by": [
+          "World Bank",
+          "Energy Sector Management Assistance Program",
+          "NamPower"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099141002072335332/pdf/P179377091d3540d30b5a90c259052040dc.pdf"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Transport Infrastructure Improvement Project, phase two (railway)",
+        "detail": "Approved 31 October 2023 · Loan · 51.8% of the project cost; the Government of Namibia provides 48.2%",
+        "amount": "$196.4M",
+        "money": true,
+        "note": "207 km of new rail track",
+        "text": "An African Development Bank loan for the second phase of the national railway upgrade, including 207 km of new track. Cheaper freight lowers the cost of goods and supports trade and jobs, and so livelihoods.",
+        "by": [
+          "African Development Bank",
+          "Government of Namibia"
+        ],
+        "url": "https://allafrica.com/stories/202311020652.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Water Sector Support Program II, KfW concessional loan",
+        "detail": "Signed 20 May 2025 · Concessional loan in local currency, N$1.5 billion · Executing agency NamWater · Primary focus on northern Namibia",
+        "amount": "€75M",
+        "money": true,
+        "note": "N$1.5 billion for key water infrastructure",
+        "text": "A German concessional loan in Namibian dollars, through KfW, for the construction and rehabilitation of key water infrastructure under the second Water Sector Support Program, with NamWater as executing agency. It serves the water standard, above all in the north of the country.",
+        "by": [
+          "KfW Development Bank",
+          "Government of Germany",
+          "Government of Namibia",
+          "NamWater"
+        ],
+        "url": "https://windhuk.diplo.de/na-en/2739540-2739540"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Hyphen Hydrogen Energy, front-end engineering design loan",
+        "detail": "Approval announced 9 December 2025 · Loan from the Sustainable Energy Fund for Africa",
+        "amount": "$10M",
+        "money": true,
+        "note": "Phase one: 3.75 GW of renewables and 1.5 GW of electrolysers",
+        "text": "An African Development Bank loan to Hyphen Hydrogen Energy for front-end engineering design of solar and wind generation, battery storage, electrolysers and desalination. It moves a green ammonia project valued at more than $10 billion towards construction.",
+        "by": [
+          "African Development Bank",
+          "Sustainable Energy Fund for Africa",
+          "Hyphen Hydrogen Energy"
+        ],
+        "url": "https://allafrica.com/stories/202512090610.html"
+      },
+      {
+        "cat": "private",
+        "status": "Signed",
+        "tone": "pipeline",
+        "name": "Hyphen Hydrogen Energy green hydrogen project",
+        "detail": "Signed 26 May 2023 · Feasibility and Implementation Agreement · Approved by Cabinet 23 May 2023 · Government stake of 24% completed 18 December 2024",
+        "amount": "$10B",
+        "money": true,
+        "note": "2 million tonnes of green ammonia a year at full scale",
+        "text": "A privately developed green hydrogen and ammonia project, in which the Government of Namibia completed the purchase of a 24% stake in December 2024. The African Development Bank valued it at more than $10 billion in December 2025, when it lent $10 million for front-end engineering design. Its first phase includes 3.75 GW of renewable generation and 1.5 GW of electrolysers.",
+        "by": [
+          "Government of Namibia",
+          "Hyphen Hydrogen Energy"
+        ],
+        "url": "https://hyphenafrica.com/the-government-of-the-republic-of-namibia-and-hyphen-hydrogen-energy-sign-us10-billion-green-hydrogen-project-agreement-at-official-ceremony/"
+      },
+      {
+        "cat": "impact",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Green Climate Fund, SDG Namibia One",
+        "detail": "Approved at the 46th GCF Board meeting, 26 to 29 October 2026 · Southern African Industrial Decarbonisation Facility (FP314), DBSA the accredited entity · Development tranche $15 million · Construction equity tranche $41 million",
+        "amount": "$56M",
+        "money": true,
+        "note": "Part of $140 million for Namibia and South Africa",
+        "text": "Catalytic Green Climate Fund capital for the SDG Namibia One Fund: $15 million for project development and $41 million of construction equity. The fund has development funding agreements with the Hyphen, HyIron Oshivela, Zhero Walvis Bay and Dâures projects, which build green industry on Namibia’s sun and wind and so serve the energy and livelihood standards.",
+        "by": [
+          "Green Climate Fund",
+          "Development Bank of Southern Africa",
+          "Climate Fund Managers",
+          "SDG Namibia One Fund"
+        ],
+        "url": "https://climatefundmanagers.com/2026/10/28/climate-fund-managers-secures-approval-for-usd-140-million-from-green-climate-fund-to-advance-industrial-decarbonisation-in-southern-africa-through-climate-investor-three/"
+      },
+      {
+        "cat": "impact",
+        "status": "Signed",
+        "tone": "active",
+        "name": "SDG Namibia One Fund, Dâures Green Fertiliser development funding",
+        "detail": "Announced 10 September 2026 · Development funding agreement with Enersense Energy Namibia · Total development budget up to $7.07 million · Financial close targeted for the second quarter of 2028 · Operation expected in the first quarter of 2030",
+        "amount": "$3.6M",
+        "money": true,
+        "note": "Up to 20,000 tonnes of green ammonia and 80,000 tonnes of ammonium sulphate a year",
+        "text": "Namibia’s green hydrogen fund commits up to $3.6 million, from the EU’s Global Gateway and Invest International, to co-develop a 40 MW green fertiliser plant in the Erongo Region, about 50 km inland. It links new clean energy to fertiliser, an input to food.",
+        "by": [
+          "SDG Namibia One Fund",
+          "Climate Fund Managers",
+          "Enersense Energy Namibia"
+        ],
+        "url": "https://climatefundmanagers.com/2026/09/10/sdg-namibia-one-and-enersense-energy-namibia-sign-development-funding-agreement-for-daures-green-fertiliser-project/"
+      },
+      {
+        "cat": "impact",
+        "status": "Launched",
+        "tone": "active",
+        "name": "Namibia for Life",
+        "detail": "Launched May 2026 · Africa’s first Project Finance for Permanence · Up to 100 communal conservancies · May grow to more than $75 million",
+        "amount": "$63M",
+        "money": true,
+        "note": "More than 283,000 conservancy members, more than 20% of the land",
+        "text": "A long-term financing initiative for community-led conservation across up to 100 communal conservancies covering more than 20% of Namibia, backed by the Government, philanthropies, the Green Climate Fund, the Global Environment Facility and Germany. The Community Conservation Fund of Namibia counts it as N$1 billion of long-term conservation financing. It reaches more than 283,000 conservancy members, for whom conservation is a livelihood.",
+        "by": [
+          "Ministry of Environment, Forestry and Tourism",
+          "Community Conservation Fund of Namibia",
+          "WWF",
+          "Enduring Earth"
+        ],
+        "url": "https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/"
+      },
+      {
+        "cat": "impact",
+        "status": "Signed",
+        "tone": "active",
+        "name": "SDG Namibia One Fund, Zhero Molecules Walvis Bay development funding",
+        "detail": "Signed 19 December 2025 · Development funding agreement · Final investment decision targeted for 2027 · Operation expected 2030",
+        "amount": "$5.15M",
+        "money": true,
+        "note": "500,000 tonnes of green ammonia a year, near Walvis Bay",
+        "text": "Namibia’s green hydrogen fund commits up to $5.15 million to develop a green ammonia project near Walvis Bay in the Erongo Region. The fund is managed by Climate Fund Managers with Invest International and the Environmental Investment Fund of Namibia, and holds €65 million of early-stage development funding.",
+        "by": [
+          "SDG Namibia One Fund",
+          "Climate Fund Managers",
+          "Zhero Europe"
+        ],
+        "url": "https://climatefundmanagers.com/2025/12/19/sdg-namibia-one-fund-and-zhero-europe-sign-development-funding-agreement-for-industrial-scale-green-ammonia-project-in-namibia/"
+      },
+      {
+        "cat": "impact",
+        "status": "Committed",
+        "tone": "active",
+        "name": "European Union investment in the SDG Namibia One Fund",
+        "detail": "Announced 4 September 2024 · After Invest International and USAID · Fund target $1 billion of blended finance",
+        "amount": "€25M",
+        "money": true,
+        "note": "Development capital for green hydrogen",
+        "text": "The European Union invests €25 million in SDG Namibia One, the blended finance fund for green hydrogen whose manager is co-owned by the Environmental Investment Fund of Namibia. The fund aims to raise $1 billion for the sector.",
+        "by": [
+          "European Union",
+          "SDG Namibia One Fund",
+          "Environmental Investment Fund of Namibia"
+        ],
+        "url": "https://climatefundmanagers.com/2024/09/04/nam-h2-fund-managers-secures-eur-25-million-investment-from-the-european-union-to-propel-namibias-green-hydrogen-sector/"
+      },
+      {
+        "cat": "impact",
+        "status": "Acquired",
+        "tone": "active",
+        "name": "SDG Namibia One Fund, 24% stake in the Hyphen project",
+        "detail": "Agreed 22 December 2023 · Acquisition completed 18 December 2024 · Initial development funding",
+        "amount": "€23M",
+        "money": true,
+        "note": "The Government of Namibia’s 24% stake",
+        "text": "SDG Namibia One took a 24% stake in the Hyphen green hydrogen project, backed by initial development funding of €23 million, giving the Government of Namibia direct ownership. The project is planned to produce 2 million tonnes of green ammonia a year from about 7 GW of mostly wind and solar power.",
+        "by": [
+          "SDG Namibia One Fund",
+          "Environmental Investment Fund of Namibia",
+          "Climate Fund Managers",
+          "Hyphen Hydrogen Energy"
+        ],
+        "url": "https://climatefundmanagers.com/2023/12/22/hyphen-hydrogen-energy-and-sdg-namibia-one-fund-agree-on-equity-stake-in-countrys-first-gigawatt-scale-green-hydrogen-project/"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2015",
+        "figure": "$750M",
+        "money": true,
+        "title": "A ten-year Eurobond",
+        "text": "Issued in October 2015: a US$750 million 10-year Eurobond at a coupon of 5.25%, to fund the development budget and support the foreign reserve position.",
+        "source": "Government of Namibia",
+        "url": "https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/62/62b6596e-dd5a-4cab-9b9e-a57e0e636d9d.pdf"
+      },
+      {
+        "year": "2021",
+        "figure": "$270.83M",
+        "money": true,
+        "title": "Rapid IMF financing in the pandemic",
+        "text": "Announced on 31 March 2021: about US$270.83M from the IMF’s Rapid Financing Instrument, for uses including vaccines, emergency health and education spending.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/news/articles/2021/04/01/pr2195-namibia-imf-executive-board-approves-disbursement-to-address-covid-19-pandemic"
+      },
+      {
+        "year": "2023",
+        "figure": "$196.43M",
+        "money": true,
+        "title": "New rail track to Otjiwarongo",
+        "text": "Approved on 31 October 2023: an African Development Bank loan of $196.43 million, 51.8% of the cost, for 207 km of new rail track near the Kranzberg–Otjiwarongo line.",
+        "source": "African Development Bank",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/namibia-african-development-bank-approves-196-million-loan-modernize-railway-infrastructure-65439"
+      },
+      {
+        "year": "2024",
+        "figure": "$138.5M",
+        "money": true,
+        "title": "Namibia’s first World Bank-financed energy project",
+        "text": "Approved on 6 May 2024: a $138.5 million project, Namibia’s first ever World Bank financed energy project, including the second Auas–Kokerboom line and battery storage.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/05/06/world-bank-loan-to-afe-namibia-supports-renewable-energy-integration"
+      },
+      {
+        "year": "2025",
+        "figure": "N$1.5bn",
+        "money": true,
+        "title": "Water for northern Namibia",
+        "text": "Signed on 20 May 2025: a KfW concessional loan in local currency for Water Sector Support Program II, executed by NamWater, with its primary focus in the north.",
+        "source": "Embassy of Germany, Windhoek",
+        "url": "https://windhuk.diplo.de/na-en/2739540-2739540"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Sun and Wind",
+        "figure": "$10B",
+        "money": false,
+        "label": "Green hydrogen agreement, May 2023",
+        "text": "A feasibility and implementation agreement aimed at two million tonnes of green ammonia a year at full scale.",
+        "alt": "The Namib desert at dawn",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-and-Wind-Namibia-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-and-Wind-Namibia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "93.4%",
+        "money": false,
+        "label": "Renewable share of electricity output, 2021",
+        "text": "Clean generation, reaching 59.3% of citizens.",
+        "alt": "The Ruacana hydropower station on the Kunene",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Grid-Namibia-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Grid-Namibia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Coast",
+        "figure": "4.0%",
+        "money": false,
+        "label": "Natural resource rents, share of GDP, 2021",
+        "text": "Fisheries, ports and minerals along the Atlantic.",
+        "alt": "The Skeleton Coast and the Atlantic",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Coast-Namibia-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Coast-Namibia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "47.1%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Rangeland for cattle and game across nearly half the country.",
+        "alt": "Cattle on the Namibian rangeland",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Namibia-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Namibia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "3.09m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Half live in towns and cities.",
+        "alt": "A street in Windhoek",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Namibia-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Namibia-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-18",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "AI tutoring labs in Lüderitz",
+        "who": "YYeni AI, sponsored by BW Kudu and Namport",
+        "status": "In use",
+        "text": "An AI tutor tests learners, gives immediate feedback and guides them to find and correct their mistakes, in two labs at Angra Pequena Secondary School, Lüderitz.",
+        "source": "New Era, 24 September 2026",
+        "url": "https://neweralive.na/yyeni-ai-bw-kudu-namport-bless-luderitz-with-ai-labs/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Namibia.",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "NamWater",
+        "text": "The state-owned company in charge of bulk water supply to Namibia, with 195 water supply schemes, 37 treatment plants and 6,996 km of pipelines. It recorded revenue of N$2.2 billion in the year to 31 March 2025.",
+        "source": "NamWater, 2025",
+        "url": "https://namwater.com.na/images/docs/NW_IAR_2024_2025.pdf"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Shack Dwellers Federation of Namibia",
+        "text": "A federation through which low-income Namibians build their own homes, supported by FNB Namibia, the Pupkewitz Foundation and Ohorongo Cement with N$1 million a year each. It has delivered more than 530 houses valued at over N$23 million over the past decade (2026).",
+        "source": "The Brief, 2026",
+        "url": "https://thebrief.com.na/2026/04/shack-dwellers-builds-536-homes-worth-n23-6m-through-private-partnerships/"
+      },
+      {
+        "standard": "Energy",
+        "name": "Solarcentury Africa, Gerus solar plant",
+        "text": "A 19.3 MWp solar plant in commercial operation, wholly owned by Solarcentury Africa, whose power is sold into the Southern African Power Pool by Solarcentury Trading. It is expected to produce about 50.8 GWh of clean electricity a year, enough for more than 14,000 Namibian homes.",
+        "source": "Solarcentury Africa",
+        "url": "https://solarcenturyafrica.com/en/articles/gerus-solar-cimmercial-operation"
+      },
+      {
+        "standard": "Education",
+        "name": "International University of Management",
+        "text": "A private university launched on 26 October 2002, with more than 24,000 students on six campuses and branches in five regions, from Khomas and Erongo to Oshana, Ohangwena and Kavango West.",
+        "source": "IUM, 2025",
+        "url": "https://www.ium.edu.na/downloads/IUM%202025%20Profile.pdf"
+      },
+      {
+        "standard": "Health",
+        "name": "Mediclinic Windhoek",
+        "text": "A private hospital in Windhoek, part of Mediclinic Southern Africa, offering a comprehensive range of medical and surgical services. It has served the Namibian community for more than 35 years.",
+        "source": "Mediclinic, 2026",
+        "url": "https://www.mediclinic.co.za/en/windhoek/about-us.html"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Letshego Namibia",
+        "text": "A lender that opened in 2002 as Edu Loan Namibia and is 79% owned by Letshego Holdings. IFC provided a $50 million facility in 2021 so that it could extend affordable housing finance to more than 4,000 Namibians.",
+        "source": "IFC, 2021",
+        "url": "https://www.ifc.org/en/pressroom/2021/ifc-partners-with-letshego-africa-to-increase-access-to-affordable-housing-in-namibia"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 38.9,
+    "set_by": "Livelihoods",
+    "gap": "~1.9m",
+    "gap_text": "Namibians living below US$8.30 a day, on the 2015 survey.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 46.0,
+      "display": "46%",
+      "note": "Not food insecure; 54% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NA"
+    },
+    {
+      "name": "Water",
+      "value": 86.5,
+      "display": "86.5%",
+      "note": "Basic water; safely managed water is not measured",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=NA"
+    },
+    {
+      "name": "Shelter",
+      "value": 78.9,
+      "display": "78.9%",
+      "note": "Outside urban slums; 41.4% of city dwellers live in slums; safe sanitation not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=NA"
+    },
+    {
+      "name": "Energy",
+      "value": 46.0,
+      "display": "46",
+      "note": "46% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NA"
+    },
+    {
+      "name": "Education",
+      "value": 71.9,
+      "display": "71.9",
+      "note": "Lower-secondary completion; reading data not published",
+      "source": "UNESCO, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=NA"
+    },
+    {
+      "name": "Health",
+      "value": 66.0,
+      "display": "66",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~NAM"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 38.9,
+      "display": "38.9%",
+      "note": "Above US$8.30 a day; 61.1% live below it, dated",
+      "source": "World Bank, 2015",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=NA"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "World Bank Group, FirstRand to Boost Small Business Lending, Climate Finance and Jobs across Sub-Saharan Africa",
+      "highlight": "",
+      "url": "https://www.miga.org/press-release/world-bank-group-firstrand-boost-small-business-lending-climate-finance-and-jobs",
+      "source": "MIGA",
+      "dn": 268,
+      "dn_title": "MIGA guarantees US$333 million to free FNB capital for small firms in four nations",
+      "dn_figure": "$333m"
+    },
+    {
+      "date": "2026-11-05",
+      "label": "5 Nov 2026",
+      "title": "N$4.7 billion to be Borrowed in Next 3 Months",
+      "highlight": "N$4.7 billion",
+      "url": "https://www.thevillager.com.na/finance/2026/n4-7-billion-to-be-borrowed-in-next-3-months/",
+      "source": "The Villager"
+    },
+    {
+      "date": "2026-10-27",
+      "label": "27 Oct 2026",
+      "title": "Mid-Year Budget Review: debt projected at N$201.7 billion and a review of VAT on sugar",
+      "highlight": "N$201.7 billion",
+      "url": "https://www.accountingweekly.com/namibia-updates/mid-year-budget-review-debt-projected-at-n2017-billion-and-a-review-of-vat-on-sugar",
+      "source": "Accounting Weekly"
+    },
+    {
+      "date": "2026-09-23",
+      "label": "23 Sep 2026",
+      "title": "Namibia: AfDB Backs Hyphen With N$100m",
+      "highlight": "N$100m",
+      "url": "https://allafrica.com/stories/202609230338.html",
+      "source": "New Era via allAfrica"
+    },
+    {
+      "date": "2026-05-21",
+      "label": "21 May 2026",
+      "title": "Namibia Secures Landmark N$1-Billion Sustainable Conservation Funding Deal",
+      "highlight": "N$1-Billion",
+      "url": "https://www.meft.gov.na/news/344/namibia-secures-landmark-n1-billion-sustainable-conservation-funding-deal/",
+      "source": "Ministry of Environment, Forestry and Tourism"
+    },
+    {
+      "date": "2026-04-30",
+      "label": "30 Apr 2026",
+      "title": "Namibia repays N$3.9bn IMF emergency loan",
+      "highlight": "N$3.9bn",
+      "url": "https://thebrief.com.na/2026/04/namibia-repays-n3-9bn-imf-emergency-loan/",
+      "source": "The Brief"
+    },
+    {
+      "date": "2024-05-06",
+      "label": "6 May 2024",
+      "title": "World Bank approves USD 100m for transmission and storage",
+      "highlight": "USD 100m",
+      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177328",
+      "source": "World Bank"
+    },
+    {
+      "date": "2023-05-29",
+      "label": "29 May 2023",
+      "title": "Namibia Greenlights $10 Billion Green Hydrogen Project",
+      "highlight": "",
+      "url": "https://mercomindia.com/namibia-greenlights-green-hydrogen-project",
+      "source": "Mercom"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-05T04:22Z",
+  "reviewed": "2026-11-16T00:23Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/na.svg",
+      "alt": "The flag of Namibia: a red diagonal band edged in white, rising from the lower hoist to the upper fly, between a blue triangle at the upper hoist bearing a gold sun of twelve straight rays and a green triangle at the lower fly",
+      "flag": true
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "The oryx",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/namibia-oryx.svg",
+      "alt": "An oryx standing in profile on a desert dune, with its long straight horns, face mask and flank stripe, one of the two oryx that support the coat of arms, engraved in gold on deep teal",
+      "source": "Symbols of the State, High Commission of the Republic of Namibia in London",
+      "url": "https://www.namibiahc.org.uk/symbols-of-the-state.php"
+    },
+    {
+      "kicker": "On the national flag",
+      "title": "The sun",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/namibia-sun.svg",
+      "alt": "The sun of the national flag, a gold disc within a ring and twelve straight triangular rays, engraved in gold on deep teal",
+      "source": "Symbols of the State, High Commission of the Republic of Namibia in London",
+      "url": "https://www.namibiahc.org.uk/symbols-of-the-state.php"
+    },
+    {
+      "kicker": "Unity, Liberty, Justice",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/namibia-motto.svg",
+      "alt": "A motto banderole in three panels with forked ends, one panel for each word of the motto, engraved in gold on deep teal",
+      "source": "Symbols of the State, High Commission of the Republic of Namibia in London",
+      "url": "https://www.namibiahc.org.uk/symbols-of-the-state.php"
+    },
+    {
+      "kicker": "1990",
+      "title": "21 March",
+      "mark": "21"
+    }
+  ],
+  "brief": {
+    "about": "The Namibia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Namibia Blueprint · In brief",
+    "heading": "Credit from markets and partners. Livelihood still out of reach.",
+    "text": "Namibia finances its development with markets and partners. In October 2015 it issued a US$750 million 10-year Eurobond at a coupon of 5.25%, to fund the development budget and support its foreign reserve position; on 31 October 2023 the African Development Bank approved a $196.43 million loan for 207 km of new rail track. Food stands at 46%: 54% of Namibians are moderately or severely food insecure (2024). Livelihood is furthest from reach of the BASE standards: 61.1% of Namibians lived below US$8.30 a day in 2015, the latest year measured. The Blueprint: finance built on Namibia’s sun and wind, its coast and its land can lift every Namibian above that line.",
+    "link": {
+      "text": "The Data Room for Namibia",
+      "url": "https://perfectnations.com/blueprints/namibia/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Government of Namibia, 2015 (the US$750 million 10-year Eurobond issued in October 2015 at a coupon of 5.25%; Republic of Namibia Funding Strategy 2016–2019, on the Bank of Namibia site)",
+        "url": "https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/62/62b6596e-dd5a-4cab-9b9e-a57e0e636d9d.pdf"
+      },
+      {
+        "text": "African Development Bank, 2023 (the $196.43 million railway loan approved on 31 October 2023, for 207 km of new rail track)",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/namibia-african-development-bank-approves-196-million-loan-modernize-railway-infrastructure-65439"
+      },
+      {
+        "text": "FAO, 2024 (share of people moderately or severely food insecure)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NA"
+      },
+      {
+        "text": "World Bank, 2015 (poverty headcount ratio at US$8.30 a day, 2021 PPP)",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=NA"
+      }
+    ],
+    "checked": "2026-12-18"
+  }
+}

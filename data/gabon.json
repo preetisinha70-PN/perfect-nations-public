@@ -1,0 +1,675 @@
+{
+ "nation": "Gabon",
+ "page_version": "1.0",
+ "updated": "2026-12-11",
+ "steward": {
+  "name": "Laure Ondo",
+  "role": "Nation Steward of Gabon"
+ },
+ "population": 2593130,
+ "hero": {
+  "lead": "A nation of 2.6 million with forest over nine tenths of its land, which returned to the Eurobond market in 2026 while it audits a public debt of 70% or more of GDP.",
+  "stats": [
+   {
+    "value": "$920M",
+    "label": "Seven-year Eurobond, July 2026"
+   },
+   {
+    "value": "91.4%",
+    "label": "Of the land under forest, 2024"
+   },
+   {
+    "value": "70.9%",
+    "label": "Public debt, share of GDP, 2024 (IMF)"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From forest carbon to piped water.",
+  "record": [
+   {
+    "value": "$920M",
+    "money": true,
+    "text": "Seven-year Eurobond: 9.375% amortising notes due 2033, priced 30 July 2026; final offering circular published 6 August 2026",
+    "source": "Gabonese Republic, 2026",
+    "url": "https://www.investegate.co.uk/announcement/rns/the-gabonese-republic--sx99/publication-of-the-final-offering-circular/9709353"
+   },
+   {
+    "value": "70.9%",
+    "money": false,
+    "text": "Public debt, share of GDP, 2024, projected by the IMF to reach 94.3% in 2027",
+    "source": "allAfrica, 2026",
+    "url": "https://allafrica.com/stories/202608040660.html"
+   },
+   {
+    "value": "$150M",
+    "money": true,
+    "text": "World Bank financing for piped water, electricity and safely managed sanitation for about 535,000 people, approved 5 February 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/05/world-bank-supports-gabon-s-water-supply-sanitation-and-electricity-services"
+   },
+   {
+    "value": "$580M",
+    "money": true,
+    "text": "A second Eurobond of 2026: 9.375% amortising notes due 21 October 2034, offering circular of 19 October 2026",
+    "source": "Gabonese Republic, 2026",
+    "url": "https://www.investegate.co.uk/announcement/rns/the-gabonese-republic--sx99/publication-of-offering-circular-/9829368"
+   },
+   {
+    "value": "$1bn",
+    "money": true,
+    "text": "Oil-backed prefinancing with Trafigura, April 2026, seven years",
+    "source": "World Bank, 2026",
+    "url": "https://documents1.worldbank.org/curated/en/099102526143532234/pdf/P512960-6681a191-8a38-41c7-b257-7f2ae412862a.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Eurobond due 2034",
+    "detail": "US$580 million · 9.375% amortising notes due 21 October 2034 · Offering circular published 19 October 2026",
+    "amount": "$580M",
+    "money": true,
+    "note": "Gabon’s second Eurobond of 2026, after the notes due 2033",
+    "text": "The Gabonese Republic’s second international bond of 2026: US$580 million of 9.375% amortising notes due 21 October 2034. It carries the same coupon as the notes due 2033.",
+    "by": [
+     "Gabonese Republic"
+    ],
+    "url": "https://www.investegate.co.uk/announcement/rns/the-gabonese-republic--sx99/publication-of-offering-circular-/9829368"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Eurobond due 2033",
+    "detail": "US$920 million · 9.375% amortising notes due 2033 · Pricing announced 30 July 2026 · Final offering circular published 6 August 2026",
+    "amount": "$920M",
+    "money": true,
+    "note": "Gabon’s return to the Eurobond market in 2026",
+    "text": "US$920 million of 9.375% amortising notes due 2033, with which the Gabonese Republic returned to the international bond market in 2026. Its coupon of 9.375% is the price of market borrowing for the nation in 2026.",
+    "by": [
+     "Gabonese Republic"
+    ],
+    "url": "https://www.investegate.co.uk/announcement/rns/the-gabonese-republic--sx99/publication-of-the-final-offering-circular/9709353"
+   },
+   {
+    "cat": "govt",
+    "status": "Listed",
+    "tone": "active",
+    "name": "CEMAC public bond, EOG 2025 à tranches multiples 2",
+    "detail": "First listed on the BVMAC 18 May 2026 · 10,647,876 bonds of FCFA 10,000 · Tranche A 5.6% net, 2025–2027 · Tranche B 6% net, 2025–2028",
+    "amount": "XAF 106.5bn",
+    "money": true,
+    "note": "8,521,635 bonds in tranche A and 2,126,241 in tranche B",
+    "text": "A bond of the Gabonese State sold by public offering in the Central African Economic and Monetary Community and listed on the regional stock exchange, the BVMAC, in Douala. Borrowing in CFA francs within the region avoids exchange-rate risk for the State, at 5.6% and 6% net, against 9.375% on its 2026 dollar bonds.",
+    "by": [
+     "Gabonese Republic"
+    ],
+    "url": "https://www.bvm-ac.org/?p=15832"
+   },
+   {
+    "cat": "govt",
+    "status": "Closed",
+    "tone": "active",
+    "name": "Debt conversion for ocean conservation (blue bond)",
+    "detail": "Announced 14 August 2023 · US$500 million of Eurobonds due 2025, February 2031 and November 2031 bought back · Blue loan funded by Gabon Blue Bond Master Trust notes · DFC political risk insurance of up to $500 million",
+    "amount": "$500M",
+    "money": true,
+    "note": "An expected $163 million of new funding for ocean conservation",
+    "text": "The first debt conversion for marine conservation in mainland Africa, according to The Nature Conservancy: US$500 million of Gabon’s bonds were refinanced with a blue loan funded by blue bonds arranged by Bank of America and insured by the DFC. It frees $5 million a year for 15 years for ocean conservation, builds an endowment expected to reach about $88 million by 2038, and supports a marine protected area network rising from 26% to 30% of Gabon’s ocean.",
+    "by": [
+     "Gabonese Republic",
+     "The Nature Conservancy",
+     "U.S. International Development Finance Corporation",
+     "Bank of America"
+    ],
+    "url": "https://www.nature.org/en-us/newsroom/tnc-announces-debt-conversion-for-ocean-conservation-in-gabon/"
+   },
+   {
+    "cat": "govt",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Food sovereignty investment conventions",
+    "detail": "Signed 4 May 2026, Libreville · Five conventions · Ministers of the Economy and of Agriculture",
+    "amount": "XOF 775bn+",
+    "money": true,
+    "note": "",
+    "text": "Five conventions worth more than XOF 775 billion, over €1.2 billion, for farms and food processing, so that more of what Gabon eats is grown and made at home.",
+    "by": [
+     "Government of Gabon"
+    ],
+    "url": "https://gouvernement.ga/2026/05/04/souverainete-alimentaire-signature-de-cinq-5-conventions-dun-montant-global-de-plus-de-775-milliards-de-fcfa-par-les-ministres-en-charge-de-leconomie-et-de-lagriculture/"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Access to Basic Services and Performance Improvement Project (PASBAP)",
+    "detail": "IBRD · Approved 5 February 2026 · Piped water, electricity and safely managed sanitation",
+    "amount": "$150M",
+    "money": true,
+    "note": "About 535,000 people to benefit",
+    "text": "World Bank financing from the IBRD to extend piped water and electricity services and to introduce safely managed sanitation, while improving the reliability and quality of existing services. It serves the water, shelter and energy standards for about 535,000 people.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/05/world-bank-supports-gabon-s-water-supply-sanitation-and-electricity-services"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Gabon Urban Development Project (PADIG)",
+    "detail": "World Bank · Approved 11 June 2025",
+    "amount": "$150M",
+    "money": true,
+    "note": "",
+    "text": "Climate-resilient streets, drainage and public facilities, and less flooding, in the secondary cities.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177372"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Trans-Gabon Railway Modernisation and Safety Programme (PMS)",
+    "detail": "Signed 24 November 2025, Libreville · AFD sovereign loan of €173 million · European Union grant of €30 million · €203 million in all",
+    "amount": "€173M",
+    "money": true,
+    "note": "With a €30 million European Union grant, €203 million in all",
+    "text": "A sovereign loan from the French Development Agency, with a European Union grant, to make the Trans-Gabon railway more reliable and safe: capacity of up to 16 train paths a day, repair of critical structures, and modernised stations and passenger services. The line opens up the interior, serving the livelihood standard.",
+    "by": [
+     "Agence française de développement",
+     "European Union"
+    ],
+    "url": "https://www.afd.fr/fr/commmuniques-de-presse/moderniser-le-rail-pour-relier-lavenir-signature-du-programme-de"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Trans-Gabon railway, Phase III financing (SETRAG)",
+    "detail": "Release of 20 July 2026 · Part of Phase III: €225 million of new financing and €87 million refinanced from earlier phases · 648 km, Owendo to Franceville",
+    "amount": "€312M",
+    "money": true,
+    "note": "The split between Proparco and IFC is not disclosed",
+    "text": "A financing agreement between Proparco, IFC and SETRAG, the concessionaire of the 648-kilometre Trans-Gabon railway from Owendo to Franceville, for the third phase of the line’s renewal. It complements the AFD sovereign loan and the European Union grant; the railway provides public transport to remote and landlocked communities and employs about 1,600 people, serving the livelihood standard.",
+    "by": [
+     "Proparco",
+     "IFC"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2026/proparco-ifc-and-setrag-sign-a-312-million-financing-agreement-to-modernize-the-tr"
+   },
+   {
+    "cat": "multi",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Kinguélé Aval hydropower plant (35 MW)",
+    "detail": "IFC release of 3 July 2021 · IFC €33 million · Canada-IFC up to €20 million · €98 million mobilised from the AfDB, EAIF and DBSA · Project cost estimated at €178 million",
+    "amount": "€151M",
+    "money": true,
+    "note": "IFC €33 million, Canada-IFC up to €20 million and €98 million mobilised",
+    "text": "A 35 MW hydropower plant on the Mbei River, developed by Meridiam under a 33-year concession and financed by IFC with the lenders it mobilised. It is expected to generate 203 GWh a year, about nine percent of the country’s output, and to serve 32,000 customers, for the energy standard; Meridiam still lists it as under construction.",
+    "by": [
+     "IFC",
+     "Canada-IFC Renewable Energy Program for Africa",
+     "African Development Bank",
+     "Emerging Africa Infrastructure Fund",
+     "Development Bank of Southern Africa"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2021/ifc-and-canada-invest-in-kinguele-aval-hydropower-plant-to-support-clean-power-generation-in-gabon"
+   },
+   {
+    "cat": "private",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Oil-backed prefinancing with Trafigura",
+    "detail": "Signed 15 April 2026 · Seven years · Repaid from oil deliveries",
+    "amount": "$1bn",
+    "money": true,
+    "note": "",
+    "text": "About XOF 610 billion to ease the budget; the World Bank notes it rests on oil deliveries, so it depends on output and prices.",
+    "by": [
+     "Government of Gabon",
+     "Trafigura"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099102526143532234/pdf/P512960-6681a191-8a38-41c7-b257-7f2ae412862a.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Invested",
+    "tone": "active",
+    "name": "Airtel Mobile Money Gabon",
+    "detail": "IFC · Gross exposure as of 31 July 2026",
+    "amount": "$27.6M",
+    "money": true,
+    "note": "",
+    "text": "IFC financing for mobile money, which brings payments and savings to people without a bank account.",
+    "by": [
+     "IFC",
+     "Airtel Money"
+    ],
+    "url": "https://financesone.worldbank.org/countries/gabon"
+   },
+   {
+    "cat": "impact",
+    "status": "Paid",
+    "tone": "granted",
+    "name": "Results-based payment for reduced forest emissions",
+    "detail": "First payment announced 22 June 2021 · Reductions in 2016 and 2017 · $5 a tonne · $150 million over ten years in all",
+    "amount": "$17M",
+    "money": true,
+    "note": "The first payment of a $150 million, ten-year agreement",
+    "text": "The first payment under an agreement through the Central African Forest Initiative, funded by Norway, that values Gabon’s reduced forest emissions at $5 a tonne, for a total of $150 million over ten years. It turns the standing forest into revenue for the State, the asset at the heart of Gabon’s capital.",
+    "by": [
+     "Central African Forest Initiative (CAFI)",
+     "Norway"
+    ],
+    "url": "https://www.undp.org/geneva/press-releases/gabon-receives-first-payment-reducing-co2-emissions-under-historic-cafi-agreement"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Afreximbank loan and memorandum of understanding",
+    "detail": "Signed 27 June 2025, Abuja, at the Afreximbank Annual Meetings · Loan to the Ministry of Economy and Finance",
+    "amount": "200M",
+    "money": false,
+    "note": "Reported as €200 million (EcoMatin) and as US$200 million (Financial Afrik); the currency is not confirmed",
+    "text": "A loan for economic reforms, signed with a memorandum for about US$3 billion to develop the manganese value chain, the railway and energy.",
+    "by": [
+     "Afreximbank"
+    ],
+    "url": "https://ecomatin.net/energie-minerais-infrastructures-afreximbank-et-le-gabon-signent-deux-accords-de-financement-a-hauteur-de-4-milliards"
+   },
+   {
+    "cat": "regional",
+    "status": "Agreed",
+    "tone": "active",
+    "name": "Afreximbank mobilisation agreement for priority investments",
+    "detail": "Agreed 17 September 2025, Libreville",
+    "amount": "XOF 1,800bn",
+    "money": true,
+    "note": "",
+    "text": "An agreement to mobilise about XOF 1,800 billion, close to US$3 billion, for the investments of the national development plan.",
+    "by": [
+     "Afreximbank"
+    ],
+    "url": "https://www.gabonreview.com/le-gabon-conclut-un-accord-de-3-milliards-de-dollars-avec-afreximbank-pour-soutenir-ses-investissements-prioritaires/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "SDR 464.4M",
+    "money": true,
+    "title": "Three years of IMF support",
+    "text": "An Extended Fund Facility arrangement approved on 19 June 2017, SDR 464.4 million (about US$642 million), for macroeconomic stability and debt sustainability.",
+    "source": "IMF, 2017",
+    "url": "https://www.imf.org/en/news/articles/2017/06/20/imf-executive-board-approves-us642-million-extended-arrangement-under-the-eff-for-gabon"
+   },
+   {
+    "year": "2020",
+    "figure": "SDR 108M",
+    "money": true,
+    "title": "Emergency finance against COVID-19",
+    "text": "Approved by the IMF Executive Board under the Rapid Financing Instrument: SDR 108 million, about US$147 million, for urgent balance of payments needs from the pandemic.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/news/articles/2020/04/09/pr20145-gabon-imf-executive-board-approves-us-million-disbursement-rfi-address-covid-19-pandemic"
+   },
+   {
+    "year": "2021",
+    "figure": "$17M",
+    "money": true,
+    "title": "Paid for reducing forest emissions",
+    "text": "The first country in Africa to receive results-based payments: $17 million for reductions in 2016 and 2017, under a CAFI agreement of $150 million over ten years.",
+    "source": "UNDP, 2021",
+    "url": "https://www.undp.org/geneva/press-releases/gabon-receives-first-payment-reducing-co2-emissions-under-historic-cafi-agreement"
+   },
+   {
+    "year": "2023",
+    "figure": "$500M",
+    "money": true,
+    "title": "A debt conversion for the ocean",
+    "text": "Political risk insurance from the U.S. DFC enabled a $500 million debt conversion, expected to generate $163 million for marine conservation over the next 15 years.",
+    "source": "U.S. International Development Finance Corporation, 2023",
+    "url": "https://www.dfc.gov/media/press-releases/dfc-political-risk-insurance-support-blue-bond-providing-500-million-ocean"
+   },
+   {
+    "year": "2025",
+    "figure": "$150M",
+    "money": true,
+    "title": "Resilient infrastructure for secondary cities",
+    "text": "World Bank approval for climate-resilient urban infrastructure, such as roads, schools and green spaces, and flood-risk reduction in cities such as Oyem and Franceville.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/11/new-project-improves-urban-infrastructure-and-reduces-flood-risk-in-gabon-s-secondary-cities"
+   },
+   {
+    "year": "2026",
+    "figure": "$150M",
+    "money": true,
+    "title": "Piped water, sanitation and electricity",
+    "text": "IBRD financing approved on 5 February 2026 to extend piped water and electricity and introduce safely managed sanitation, expected to benefit about 535,000 people.",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/05/world-bank-supports-gabon-s-water-supply-sanitation-and-electricity-services"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "91.4%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Nine tenths of the land under standing forest: carbon that can be priced into cheaper debt.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-gabon-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-gabon-300x225.jpg",
+    "alt": "An unbroken equatorial rainforest canopy with morning mist in the valleys, Gabon"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "67,469 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Among the most fresh water per person in Africa.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-gabon-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-gabon-300x225.jpg",
+    "alt": "The broad Ogooué River with sandbanks and wooded islands winding through rainforest, Gabon"
+   },
+   {
+    "name": "The Ground",
+    "figure": "18.5%",
+    "money": false,
+    "label": "Of GDP from natural resource rents, 2021",
+    "text": "Oil and manganese earn today; the task is to turn the rent into lasting assets.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-gabon-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-gabon-300x225.jpg",
+    "alt": "An open-pit manganese mine with terraced dark rock and red earth among green hills, Gabon"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "33%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-gabon-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-gabon-300x225.jpg",
+    "alt": "A hydroelectric dam spilling white water into a forested gorge, with power lines on the hillsides, Gabon"
+   },
+   {
+    "name": "The People",
+    "figure": "2.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "36.2% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-gabon-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-gabon-300x225.jpg",
+    "alt": "A palm-lined seafront promenade beside the estuary in Libreville in soft evening light, Gabon"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Gabon.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Agri-Vert",
+    "text": "A centre that processes and sells farm produce, opened in February 2026 at Bambouchine, Libreville.",
+    "source": "allAfrica, 2026",
+    "url": "https://fr.allafrica.com/stories/202602220064.html"
+   },
+   {
+    "standard": "Energy",
+    "name": "Solar Box Gabon",
+    "text": "A Libreville company, founded in 2016, that rents and sells solar equipment.",
+    "source": "Solar Impulse Foundation",
+    "url": "https://solarimpulse.com/companies/solar-box-gabon"
+   },
+   {
+    "standard": "Education",
+    "name": "Finance Solid’",
+    "text": "Financial education for vulnerable people, so families can plan, save and borrow safely.",
+    "source": "allAfrica, 2026",
+    "url": "https://fr.allafrica.com/stories/202606290206.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Gozem",
+    "text": "A ride-hailing and delivery app that IFC lists as operating in Gabon, Benin, Togo and Cameroon, and names among its investments in Gabon, at $11 million. In Benin and Togo its Gozem Money arm supplies motorbikes that drivers own after 15 to 24 months of payments.",
+    "source": "IFC, 2026",
+    "url": "https://www.ifc.org/fr/pressroom/2026/ifc-inaugure-un-nouveau-bureau-a-libreville-pour-renforcer-son-engagement-en-faveu"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Airtel Money Gabon",
+    "text": "Mobile money for payments and savings, backed by IFC financing of US$27.6 million.",
+    "source": "World Bank Group, 2026",
+    "url": "https://financesone.worldbank.org/countries/gabon"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "79.8%",
+  "gap_text": "Of young people in Gabon do not complete lower secondary school, on 1995 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Gabon",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GA"
+  },
+  {
+   "name": "Water",
+   "value": 88.6,
+   "display": "88.6%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=GA"
+  },
+  {
+   "name": "Shelter",
+   "value": 61.2,
+   "display": "61.2%",
+   "note": "City dwellers outside slums; 38.8% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=GA"
+  },
+  {
+   "name": "Energy",
+   "value": 93.0,
+   "display": "93%",
+   "note": "93% cook with clean fuels and technology; 95.1% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GA"
+  },
+  {
+   "name": "Education",
+   "value": 20.2,
+   "display": "20.2",
+   "note": "20.2% of young people complete lower secondary school; 1995, dated",
+   "source": "World Bank, 1995",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GA"
+  },
+  {
+   "name": "Health",
+   "value": 48.0,
+   "display": "48",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~GAB"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 66.6,
+   "display": "66.6%",
+   "note": "Above the national poverty line; 33.4% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GA"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "Assemblée nationale : 235,68 milliards de FCFA d’emprunts autorisés pour l’État gabonais",
+   "title_en": "National Assembly: FCFA 235.68 billion in loans authorised for the Gabonese State",
+   "lang": "fr",
+   "highlight": "235,68 milliards de FCFA",
+   "highlight_en": "FCFA 235.68 billion",
+   "url": "https://www.gabonreview.com/assemblee-nationale-23568-milliards-de-fcfa-demprunts-autorises-pour-letat-gabonais/",
+   "source": "Gabonreview"
+  },
+  {
+   "date": "2026-11-19",
+   "label": "19 Nov 2026",
+   "title": "Gabon : 26,8 milliards FCFA prêtés par la BEI pour assainir le Grand Libreville",
+   "title_en": "Gabon: FCFA 26.8 billion lent by the EIB to clean up Greater Libreville",
+   "lang": "fr",
+   "highlight": "26,8 milliards FCFA",
+   "highlight_en": "FCFA 26.8 billion",
+   "url": "https://gabonmediatime.com/gabon-268-milliards-fcfa-pretes-par-la-bei-pour-assainir-le-grand-libreville/",
+   "source": "Gabon Media Time"
+  },
+  {
+   "date": "2026-10-15",
+   "title": "Eurobond : le Gabon lève 336 milliards FCFA sur le marché international de la dette",
+   "title_en": "Eurobond: Gabon raises FCFA 336 billion on the international debt market",
+   "lang": "fr",
+   "highlight_en": "FCFA 336 billion",
+   "highlight": "336 milliards FCFA",
+   "url": "https://ecomatin.net/eurobond-le-gabon-leve-336-milliards-fcfa-sur-le-marche-international-de-la-dette",
+   "source": "EcoMatin",
+   "label": "15 Oct 2026"
+  },
+  {
+   "date": "2026-09-06",
+   "title": "Libreville cuts its IMF debt stock to CFAF 247 billion as of 31 August 2026",
+   "highlight": "CFAF 247 billion",
+   "url": "https://www.capmad.com/post/libreville-cuts-its-imf-debt-stock-to-cfaf-247-billion-as-of-31-august-2026",
+   "source": "Capmad",
+   "label": "6 Sep 2026"
+  },
+  {
+   "date": "2026-08-02",
+   "title": "Gabon Secures $920M in Seven-Year Eurobond Deal",
+   "highlight": "$920M",
+   "url": "https://dabafinance.com/en/news/gabon-raises-920-million-in-eurobond-return",
+   "source": "Daba Finance",
+   "label": "2 Aug 2026"
+  },
+  {
+   "date": "2026-07-20",
+   "label": "20 Jul 2026",
+   "title": "Proparco, IFC and SETRAG Sign a €312 Million Financing Agreement to Modernize the Trans-Gabon Railway",
+   "highlight": "€312 Million",
+   "url": "https://www.ifc.org/en/pressroom/2026/proparco-ifc-and-setrag-sign-a-312-million-financing-agreement-to-modernize-the-tr",
+   "source": "IFC"
+  },
+  {
+   "date": "2026-05-01",
+   "label": "1 May 2026",
+   "title": "Gabon : 150 millions de dollars supplémentaires de la Banque mondiale et audit généralisé de la dette publique",
+   "title_en": "Gabon: an additional US$150 million from the World Bank and a full audit of public debt",
+   "lang": "fr",
+   "highlight_en": "US$150 million",
+   "highlight": "150 millions de dollars",
+   "url": "https://www.financialafrik.com/2026/05/01/gabon-150-millions-de-dollars-supplementaires-de-la-banque-mondiale-et-audit-generalise-de-la-dette-publique/",
+   "source": "Financial Afrik"
+  },
+  {
+   "date": "2026-04-16",
+   "label": "16 Apr 2026",
+   "title": "Gabon : la banque Algest derrière le préfinancement pétrolier de 1 milliard de dollars avec Trafigura, sur fond d’appétit global de 3,3 milliards",
+   "title_en": "Gabon: Algest bank behind the US$1 billion oil prefinancing with Trafigura, against overall demand of 3.3 billion",
+   "lang": "fr",
+   "highlight_en": "US$1 billion",
+   "highlight": "1 milliard de dollars",
+   "url": "https://www.financialafrik.com/2026/04/16/gabon-la-banque-algest-derriere-le-prefinancement-petrolier-de-1-milliard-de-dollars-avec-trafigura-sur-fond-dappetit-global-de-33-milliards/",
+   "source": "Financial Afrik"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-12T04:28Z",
+ "reviewed": "2026-11-17T00:16Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ga.svg",
+   "alt": "The flag of Gabon: three equal horizontal bands of green, yellow and blue",
+   "flag": true
+  },
+  {
+   "kicker": "Seal of the Republic",
+   "title": "The nursing mother",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/gabon-mother.svg",
+   "alt": "A seated mother nursing her child, the seal of the Republic, engraved in gold on deep teal",
+   "source": "Constitution of Gabon, Article 1, Government of Gabon, 2024",
+   "url": "https://gouvernement.ga/wp-content/uploads/2025/11/Constitution-du-19-decembre-2024-de-la-Republique-Gabonaise_BON.pdf"
+  },
+  {
+   "kicker": "Union – Travail – Justice",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/gabon-motto.svg",
+   "alt": "A ribbon scroll in three folds for the motto of the Republic, engraved in gold on deep teal",
+   "source": "Constitution of Gabon, Article 1, Government of Gabon, 2024",
+   "url": "https://gouvernement.ga/wp-content/uploads/2025/11/Constitution-du-19-decembre-2024-de-la-Republique-Gabonaise_BON.pdf"
+  },
+  {
+   "kicker": "1960",
+   "title": "17 August",
+   "mark": "17"
+  }
+ ],
+ "brief": {
+  "about": "The Gabon Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Gabon Blueprint · In brief",
+  "heading": "Finance from forest and ocean. Shelter still out of reach.",
+  "text": "Gabon has turned its forest and ocean into finance: in 2021 it became the first country in Africa to receive results-based payments, $17 million for reduced forest emissions, and in 2023 a $500 million debt conversion was expected to generate $163 million for marine conservation. In 2026 the World Bank approved $150 million for piped water, electricity and sanitation. 95.1% have electricity, 93% cook with clean fuels and 88.6% have basic drinking water (2024). Shelter is furthest from reach: 38.8% of city dwellers live in slums (2022). Food is not measured; education and livelihood data date from 1995 and 2017. The Blueprint: finance built on Gabon’s forest, ocean, minerals and people can bring a safe home to every city family.",
+  "link": {
+   "text": "The Data Room for Gabon",
+   "url": "https://perfectnations.com/blueprints/gabon/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "UNDP, 2021 (the first results-based payment, $17 million, under the CAFI agreement)",
+    "url": "https://www.undp.org/geneva/press-releases/gabon-receives-first-payment-reducing-co2-emissions-under-historic-cafi-agreement"
+   },
+   {
+    "text": "U.S. International Development Finance Corporation, 2023 (the $500 million debt conversion and $163 million for marine conservation)",
+    "url": "https://www.dfc.gov/media/press-releases/dfc-political-risk-insurance-support-blue-bond-providing-500-million-ocean"
+   },
+   {
+    "text": "World Bank, 2026 (the $150 million IBRD financing for water, sanitation and electricity, PASBAP)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/02/05/world-bank-supports-gabon-s-water-supply-sanitation-and-electricity-services"
+   },
+   {
+    "text": "UN-Habitat, 2022 (share of city dwellers living in slums)",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=GA"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
+}

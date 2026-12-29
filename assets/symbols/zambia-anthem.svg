@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">A hanging scroll of music on its cord, its three staves carrying treble clefs and notes, for the National Anthem of Zambia, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+<path id="s" d="M0 0H86M0 6H86M0 12H86M0 18H86M0 24H86"/>
+<path id="c" d="M-1 31C-5 33-8 29-5 26C-3 24 1 26 0 28L3-5C4-11-2-12-2-5C-2 5 10 8 10 16C10 23 1 25-2 20C-4 16 0 12 4 14"/>
+<ellipse id="h" rx="4.3" ry="3.1" transform="rotate(-20)"/>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M70 52L120 29L170 52" fill="none" stroke="#E3C258" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="120" cy="28" r="4.5" fill="#E3C258" stroke="#0B3D45" stroke-width="1.4"/>
+<g fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M72 58H168V184H72Z"/>
+<rect x="62" y="48" width="116" height="11" rx="5"/>
+<path d="M62 182H178A7 7 0 0 1 178 196H62A7 7 0 0 1 62 182Z"/>
+<circle cx="57" cy="53.5" r="6"/><circle cx="183" cy="53.5" r="6"/>
+<circle cx="57" cy="189" r="6.5"/><circle cx="183" cy="189" r="6.5"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-width="1.4">
+<use href="#s" transform="translate(77 72)"/>
+<use href="#s" transform="translate(77 108)"/>
+<use href="#s" transform="translate(77 144)"/>
+<path d="M163 72V96M163 108V132M163 144V168"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-width="2.3" stroke-linecap="round">
+<use href="#c" transform="translate(87 75) scale(.74)"/>
+<use href="#c" transform="translate(87 111) scale(.74)"/>
+<use href="#c" transform="translate(87 147) scale(.74)"/>
+</g>
+<g fill="#0B3D45" stroke="#0B3D45" stroke-width="1.4">
+<use href="#h" x="107" y="93"/><use href="#h" x="122" y="87"/><use href="#h" x="137" y="81"/>
+<use href="#h" x="107" y="123"/><use href="#h" x="122" y="129"/><use href="#h" x="137" y="120"/><use href="#h" x="151" y="126"/>
+<use href="#h" x="107" y="159"/><use href="#h" x="122" y="153"/><use href="#h" x="151" y="156"/>
+<use href="#h" x="152" y="84" fill="#E3C258" stroke-width="1.8"/><use href="#h" x="137" y="162" fill="#E3C258" stroke-width="1.8"/>
+<path fill="none" d="M111 92V72M126 86V66L141 62V80M156 83V64M111 122V102M126 128V108M141 119V100L155 98V125M111 158V138L126 134V152M141 161V142M155 155V136"/>
+<path fill="none" stroke-width="3.4" d="M126 66L141 62M141 100L155 98M111 138L126 134"/>
+</g>
+</svg>

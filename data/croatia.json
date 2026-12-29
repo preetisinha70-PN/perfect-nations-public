@@ -1,0 +1,564 @@
+{
+ "nation": "Croatia",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Ivana Horvat",
+  "role": "Nation Steward of Croatia"
+ },
+ "population": 3876200,
+ "hero": {
+  "lead": "A nation of 3.9 million on the Adriatic with a €10 billion recovery and resilience plan and seven tenths of its power renewable.",
+  "stats": [
+   {
+    "value": "€10bn",
+    "label": "EU recovery and resilience plan"
+   },
+   {
+    "value": "56.3%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.2%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From earthquake aid to a citizens’ bond.",
+  "record": [
+   {
+    "value": "€10bn",
+    "money": true,
+    "text": "Recovery and resilience plan: €5.8 billion in EU grants and €4.2 billion in EU loans",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/croatias-recovery-and-resilience-plan_en"
+   },
+   {
+    "value": "56.3%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/HRV"
+   },
+   {
+    "value": "2.2%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/HRV"
+   },
+   {
+    "value": "€250M",
+    "money": true,
+    "text": "Council of Europe Development Bank loan to HBOR for municipal infrastructure, affordable and social housing and small firms, June 2025",
+    "source": "CEB, 2025",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-hbor-strengthen-partnership-with-landmark-250-million-euros-loan-agreement/"
+   },
+   {
+    "value": "€100M",
+    "money": true,
+    "text": "World Bank contingent loan for disaster preparedness and resilience, approved December 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/22/world-bank-supports-croatia-in-strengthening-disaster-preparedness-and-resilience"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Disaster Preparedness and Resilience Development Policy Loan with a Catastrophe Deferred Drawdown Option",
+    "detail": "World Bank · Approved 22 December 2025 · signed 28 January 2026 · contingent financing · P512660",
+    "amount": "€100M",
+    "money": true,
+    "note": "A source of immediate liquidity and bridge financing after a disaster",
+    "text": "A World Bank loan of €100 million with a Catastrophe Deferred Drawdown Option: contingent financing that gives the government immediate liquidity and bridge financing after a disaster. The reforms it supports cover institutional capacity and infrastructure management, energy, tourism and housing, and the uptake of disaster insurance with recovery support for vulnerable people, which serves the shelter standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/22/world-bank-supports-croatia-in-strengthening-disaster-preparedness-and-resilience"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · grants €5.8bn · loans €4.2bn · eighth grant instalment and fourth loan instalment: Commission decision 17 March 2026 · amended, Council document of 20 August 2026",
+    "amount": "€10bn",
+    "money": true,
+    "note": "Value of the plan as the Commission states it, which it notes includes the part financed with national resources",
+    "text": "EU support for Croatia’s reforms and investments under the Recovery and Resilience Facility: €5.8 billion in grants and €4.2 billion in loans, paid in instalments as agreed milestones and targets are met. The plan invests €1,978 million in energy efficiency and the post-earthquake reconstruction of buildings, which serves the shelter standard.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/croatias-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Varaždin sustainable urban development, framework loan",
+    "detail": "European Investment Bank · City of Varaždin · signed 10 July 2026 · investment programme 2025–2030 · total cost about €100M",
+    "amount": "€25M",
+    "money": true,
+    "note": "Social infrastructure in housing, education and culture, urban mobility, energy efficiency and civil protection",
+    "text": "An EIB framework loan of €25 million to the City of Varaždin for its investment programme for 2025 to 2030, of an approximate total cost of €100 million. It finances social infrastructure in housing, education and culture, transport and urban mobility, energy efficiency and civil protection, which serves the shelter and education standards.",
+    "by": [
+     "European Investment Bank",
+     "City of Varaždin"
+    ],
+    "url": "https://www.eib.org/en/projects/loans/all/20250061"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Loan to HBOR for companies and public projects",
+    "detail": "European Investment Bank · HBOR · finance contract announced 13 May 2026 · second tranche of a €350M framework loan · at least 30% for climate action",
+    "amount": "€200M",
+    "money": true,
+    "note": "On-lent by HBOR to mid-sized companies, larger firms and public-sector project promoters",
+    "text": "A €200 million EIB loan to the Croatian Bank for Reconstruction and Development (HBOR), the second tranche of a €350 million framework loan, channelled to mid-sized companies, larger firms and public-sector project promoters. At least 30% is expected to support climate action and environmentally sustainable projects, such as energy efficiency and renewable energy, which serves the energy and livelihood standards.",
+    "by": [
+     "European Investment Bank",
+     "HBOR"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-171-new-eur200-million-to-support-croatian-companies-and-public-projects-through-eib-hbor-partnership"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Loan to HBOR for municipal infrastructure, affordable housing and small firms",
+    "detail": "Council of Europe Development Bank · HBOR · loan agreement announced 10 June 2025 · the tenth CEB loan to HBOR",
+    "amount": "€250M",
+    "money": true,
+    "note": "Includes affordable and social housing, as municipalities face structural shortages",
+    "text": "A €250 million loan agreement between the Council of Europe Development Bank and HBOR, which brings CEB loans to HBOR to €1 billion. It finances local investments such as schools, healthcare facilities, utility networks and housing, affordable and social housing, and investment and working capital for micro, small and medium-sized enterprises, which serves the shelter, education, health and livelihood standards.",
+    "by": [
+     "Council of Europe Development Bank",
+     "HBOR"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-hbor-strengthen-partnership-with-landmark-250-million-euros-loan-agreement/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Wastewater system upgrade, Velika Gorica",
+    "detail": "European Commission · Cohesion Fund · Approved 19 March 2024 · completion scheduled for spring 2027",
+    "amount": "€39M",
+    "money": true,
+    "note": "Almost €39 million, as the Commission states it, with additional support of €11.3 million from the Cohesion Fund",
+    "text": "EU Cohesion Fund financing of almost €39 million, approved by the European Commission, to upgrade the wastewater system of Velika Gorica: 106 km of gravity sewer, 18 km of pressure sewer and 39 pumping stations, for close to 76,000 inhabitants. It serves the shelter standard, where safely managed sanitation is furthest from reach.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/19-03-2024-almost-eur39-million-in-cohesion-funds-to-upgrade-wastewater-treatment-in-velika-gorica-croatia_en"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "€683.7M",
+    "money": true,
+    "title": "EU solidarity after the Zagreb earthquake",
+    "text": "Disbursed on 17 December 2020 to rebuild schools, universities, hospitals and heritage; with €319 million after the Petrinja quake, Solidarity Fund aid passed €1 billion.",
+    "source": "European Commission, 2023",
+    "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/10-05-2023-over-eur-1-billion-of-eu-solidarity-fund-assistance-invested-in-reconstruction-after-the-earthquakes-in-croatia_en"
+   },
+   {
+    "year": "2021",
+    "figure": "",
+    "money": false,
+    "title": "A recovery plan with the EU",
+    "text": "Approved by the Council on 28 July 2021 and modified with a REPowerEU chapter in 2023: €5.8 billion in EU grants and €4.2 billion in EU loans.",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/croatias-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2023",
+    "figure": "€1,850M",
+    "money": true,
+    "title": "A state bond open to citizens",
+    "text": "A two-year bond due 8 March 2025, the first issue of its kind with citizens taking part; citizens subscribed €1,335 million in the first round.",
+    "source": "Government of Croatia, 2023",
+    "url": "https://vlada.gov.hr/vijesti/drzavne-obveznice-uvrstene-na-burzu-velik-odaziv-poruka-je-povjerenja-gradjana/37932"
+   },
+   {
+    "year": "2024",
+    "figure": "€39M",
+    "money": true,
+    "title": "New sewers for Velika Gorica",
+    "text": "Almost €39 million from the Cohesion Fund for 106 km of gravity sewer, 18 km of pressure sewer and 39 pumping stations, for close to 76,000 inhabitants.",
+    "source": "European Commission, 2024",
+    "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/19-03-2024-almost-eur39-million-in-cohesion-funds-to-upgrade-wastewater-treatment-in-velika-gorica-croatia_en"
+   },
+   {
+    "year": "2025",
+    "figure": "€100M",
+    "money": true,
+    "title": "Money ready before the next disaster",
+    "text": "Croatia’s first World Bank loan with a Catastrophe Deferred Drawdown Option, approved on 22 December 2025: immediate liquidity and bridge financing after a disaster.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/22/world-bank-supports-croatia-in-strengthening-disaster-preparedness-and-resilience"
+   },
+   {
+    "year": "2026",
+    "figure": "€200M",
+    "money": true,
+    "title": "EIB finance through HBOR",
+    "text": "An EIB loan to HBOR for mid-sized firms, larger companies and public projects, at least 30% expected for climate action; close to €4 billion through HBOR since 2001.",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-171-new-eur200-million-to-support-croatian-companies-and-public-projects-through-eib-hbor-partnership"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "23.4%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-croatia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-croatia-300x225.jpg",
+    "alt": "A walled old town with terracotta roofs on the Adriatic Sea, islands beyond, Croatia"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "69.9%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-croatia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-croatia-300x225.jpg",
+    "alt": "A hydroelectric dam in a limestone karst gorge with power lines and wind turbines on the ridge, Croatia"
+   },
+   {
+    "name": "The Forest",
+    "figure": "34.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-croatia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-croatia-300x225.jpg",
+    "alt": "Beech and fir forest on mountain ridges with mist in the valleys, Croatia"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "6.9%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-croatia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-croatia-300x225.jpg",
+    "alt": "A passenger ferry at the harbour of Split at dusk, with travellers far along the quay, Croatia"
+   },
+   {
+    "name": "The People",
+    "figure": "3.9m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "13.7% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-croatia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-croatia-300x225.jpg",
+    "alt": "A blue tram crossing a square of nineteenth-century facades in central Zagreb, hills beyond, Croatia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-08",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI in national lung cancer screening",
+    "who": "Ministry of Health, national screening programme",
+    "status": "At scale",
+    "text": "The EU’s first national lung cancer screening programme, set up by the Ministry of Health, uses low-dose CT with AI-assisted volumetric analysis.",
+    "source": "European Radiology, 17 December 2025",
+    "url": "https://scholars.mssm.edu/en/publications/design-of-the-first-national-lung-cancer-screening-program-in-the/"
+   },
+   {
+    "standard": "Education",
+    "name": "Lessons on how AI works",
+    "who": "CARNET (BrAIn project)",
+    "status": "Rolling out",
+    "text": "Optional lessons on how artificial intelligence works ran in 121 primary and 84 secondary schools in 2025/2026, and now cover grade 5 to the end of secondary school.",
+    "source": "CARNET, 1 September 2026",
+    "url": "https://www.carnet.hr/en/carnet-ov-projekt-brain-od-ove-skolske-godine-kurikuli-o-umjetnoj-inteligenciji-dostupni-od-5-razreda-osnovne-do-kraja-srednje-skole/"
+   },
+   {
+    "standard": "Enablers",
+    "name": "AI cameras that spot wildfires",
+    "who": "Odašiljači i veze (OIV)",
+    "status": "In use",
+    "text": "An artificial intelligence system automatically identifies smoke and flames, day and night, with live feeds to county firefighting operations centres.",
+    "figure": "282",
+    "label": "cameras at 143 sites, August 2026",
+    "source": "OIV, 31 August 2026",
+    "url": "https://oiv.hr/en/news/press-releases/oiv-expands-wildfire-detection-network-with-25-new-sites-and-50-additional-cameras"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Croatia.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Crumbs",
+    "text": "A Croatian app that links restaurants, bakeries and shops with consumers, who buy their surplus food in rescue packages at steep discounts, sometimes of 50% or more; businesses pay a small commission only on the packages sold. It raised €600,000 in May 2026, in a round led by AYMO Ventures.",
+    "source": "Total Croatia News, 2026",
+    "url": "https://total-croatia-news.com/news/croatian-startup-crumbs-investment/"
+   },
+   {
+    "standard": "Energy",
+    "name": "ZEZ Sunce energy cooperative",
+    "text": "A citizens’ energy cooperative that built Croatia’s first community-owned solar plant, 200 kilowatts on the roof of the City Market in Križevci, after raising €140,000 from 127 citizens in ten days; its profits go to a community fund against energy poverty. It won a SozialMarie prize for social innovation in 2025.",
+    "source": "SozialMarie, 2025",
+    "url": "https://www.sozialmarie.org/assets/media/sozialmarie_boschure_2025.pdf"
+   },
+   {
+    "standard": "Energy",
+    "name": "KLIK Energy Cooperative",
+    "text": "A cooperative in Koprivnica-Križevci County whose Energy-Climate Office gives energy-poor households free, continuous and independent help to reach subsidies and deal with administration, with no financial risk to them. It won a SozialMarie prize for social innovation in 2026.",
+    "source": "SozialMarie, 2026",
+    "url": "https://sozialmarie.org/assets/media/sozialmarie_boschure_2026.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Humana Nova",
+    "text": "A social cooperative that runs the whole textile value chain, from collection to sales, to give work to people excluded from the open labour market: of its 59 employees, 34 have a disability and 20 belong to other vulnerable groups. It won a SozialMarie prize for social innovation in 2026.",
+    "source": "SozialMarie, 2026",
+    "url": "https://sozialmarie.org/assets/media/sozialmarie_boschure_2026.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "ACT Grupa",
+    "text": "A group that has supported social entrepreneurs in Croatia since 2003 with programmes, partnerships with companies and direct help. It coordinates Croatia’s part of an EU-funded project to set up a national competence centre for social innovation.",
+    "source": "SEED EU project, 2025",
+    "url": "https://www.seedeuproject.eu/partners/act-group/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "25.3%",
+  "gap_text": "Of Croatians lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 94.0,
+   "display": "94%",
+   "note": "Not food insecure; 6% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=HR"
+  },
+  {
+   "name": "Water",
+   "value": 87.3,
+   "display": "87.3%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=HR"
+  },
+  {
+   "name": "Shelter",
+   "value": 74.7,
+   "display": "74.7%",
+   "note": "Safely managed sanitation; 0.5% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2021",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=HR"
+  },
+  {
+   "name": "Energy",
+   "value": 97.0,
+   "display": "97%",
+   "note": "97% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=HR"
+  },
+  {
+   "name": "Education",
+   "value": 96.1,
+   "display": "96.1",
+   "note": "96.1% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=HR"
+  },
+  {
+   "name": "Health",
+   "value": 76.0,
+   "display": "76",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~HRV"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 79.7,
+   "display": "79.7%",
+   "note": "Above the national poverty line; 20.3% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HR"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-28",
+   "label": "28 Oct 2026",
+   "title": "Varaždin to upgrade public services and quality of life with EIB financing of 25 million",
+   "highlight": "25 million",
+   "url": "https://www.eib.org/de/press/all/2026-358-varazdin-to-upgrade-public-services-and-quality-of-life-with-eib-financing-of-25-million",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-10-28",
+   "label": "28 Oct 2026",
+   "title": "Croatian businesses to get €300 million financing boost as EIB teams up with national development bank HBOR",
+   "highlight": "€300 million",
+   "url": "https://www.eib.org/de/press/all/2026-357-croatian-businesses-to-get-eur-300-million-financing-boost-as-eib-teams-up-with-national-development-bank-hbor",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-07-07",
+   "label": "7 Jul 2026",
+   "title": "Država izdala 1,25 milijardi eura novih obveznica: Što to znači za cijenu novca?",
+   "title_en": "The State issued €1.25 billion in new bonds: what does it mean for the price of money?",
+   "lang": "hr",
+   "highlight_en": "€1.25 billion",
+   "highlight": "1,25 milijardi eura",
+   "url": "https://www.fiskai.hr/vijesti/izdanje-obveznica-republike-hrvatske-dospijeca-2031-godine-u-nominalnom-iznosu-od-eur-1-25-mlrd/",
+   "source": "FiskAI"
+  },
+  {
+   "date": "2026-05-13",
+   "label": "13 May 2026",
+   "title": "Croatia: New €200 million to support companies and public projects through EIB, HBOR partnership",
+   "highlight": "€200 million",
+   "url": "https://www.eib.org/en/press/all/2026-171-new-eur200-million-to-support-croatian-companies-and-public-projects-through-eib-hbor-partnership",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-02-07",
+   "label": "7 Feb 2026",
+   "title": "Croatia secures new €897 million EU payment",
+   "highlight": "€897 million",
+   "url": "https://www.croatiaweek.com/eu-approves-896-million-recovery-payment-croatia/",
+   "source": "Croatia Week"
+  },
+  {
+   "date": "2026-01-28",
+   "label": "28 Jan 2026",
+   "title": "Croatia and World Bank to Strengthen Disaster Preparedness and Resilience",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/01/28/croatia-and-world-bank-to-strengthen-disaster-preparedness-and-resilience",
+   "source": "World Bank"
+  },
+  {
+   "date": "2025-12-02",
+   "label": "2 Dec 2025",
+   "title": "Croatia set to receive €1.1 billion in new recovery payment",
+   "highlight": "€1.1 billion",
+   "url": "https://www.croatiaweek.com/croatia-set-to-receive-e1-1-billion-in-new-recovery-payment/",
+   "source": "Croatia Week"
+  },
+  {
+   "date": "2025-02-05",
+   "label": "5 Feb 2025",
+   "title": "Croatia issues €2 billion Eurobond on international market",
+   "highlight": "€2 billion",
+   "url": "https://www.croatiaweek.com/croatia-issues-e2-billion-eurobond-on-international-market/",
+   "source": "Croatia Week"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-26T04:38Z",
+ "reviewed": "2026-11-18T00:15Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/hr.svg",
+   "alt": "The flag of Croatia: three horizontal bands of equal width, red, white and blue, with the coat of arms in the centre",
+   "flag": true
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The chequerboard",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/croatia-chequy.svg",
+   "alt": "The historic Croatian shield of twenty-five alternating red and white fields, the first field red, engraved in gold on deep teal",
+   "source": "Constitution, Article 11, Croatian Parliament, 2010",
+   "url": "https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The crown of five shields",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/croatia-crown.svg",
+   "alt": "A crown of five small shields bearing the oldest known arms of Croatia, a star over a crescent moon, and the arms of Dubrovnik, Dalmatia, Istria and Slavonia, engraved in gold on deep teal",
+   "source": "Law on the Coat of Arms, the Flag and the Anthem, Article 7, Narodne novine 55/1990",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_55_1067.html"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The goat of Istria",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/croatia-goat.svg",
+   "alt": "A horned goat walking to the left, from the arms of Istria in the crown of the coat of arms, engraved in gold on deep teal",
+   "source": "Law on the Coat of Arms, the Flag and the Anthem, Article 7, Narodne novine 55/1990",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_55_1067.html"
+  },
+  {
+   "kicker": "1990",
+   "title": "30 May",
+   "mark": "30"
+  }
+ ],
+ "brief": {
+  "about": "The Croatia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Croatia Blueprint · In brief",
+  "heading": "Rebuilding after the earthquakes. Shelter still out of reach.",
+  "text": "Croatia has financed its recovery with Europe and its own citizens: €683.7 million in EU Solidarity Fund aid after the 2020 Zagreb earthquake, a recovery and resilience plan of €5.8 billion in EU grants and €4.2 billion in EU loans, a state bond open to citizens in 2023, and in 2025 its first World Bank loan held ready for disasters. Everyone has electricity, 97% cook with clean fuels (2024), 96.1% of children read by the end of primary school (2021) and 87.3% have safely managed drinking water (2024). Shelter is furthest from reach: 74.7% have safely managed sanitation (2021). The Blueprint: finance built on Croatia’s visitors, clean grid and citizens’ savings can bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Croatia",
+   "url": "https://perfectnations.com/blueprints/croatia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "European Commission, 2023 (EU Solidarity Fund aid after the 2020 earthquakes)",
+    "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/10-05-2023-over-eur-1-billion-of-eu-solidarity-fund-assistance-invested-in-reconstruction-after-the-earthquakes-in-croatia_en"
+   },
+   {
+    "text": "European Commission, 2026 (the recovery and resilience plan: grants and loans)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/croatias-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "World Bank, 2025 (Croatia’s first loan with a Catastrophe Deferred Drawdown Option)",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/22/world-bank-supports-croatia-in-strengthening-disaster-preparedness-and-resilience"
+   },
+   {
+    "text": "WHO/UNICEF, 2021 (safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=HR"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

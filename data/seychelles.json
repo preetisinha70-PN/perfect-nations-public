@@ -1,0 +1,663 @@
+{
+ "nation": "Seychelles",
+ "page_version": "1.0",
+ "updated": "2026-12-09",
+ "steward": {
+  "name": "Marie-Claire Hoareau",
+  "role": "Nation Steward of Seychelles"
+ },
+ "population": 122730,
+ "hero": {
+  "lead": "An ocean nation of 123,000 people in the western Indian Ocean, a high-income economy built on tourism and fishing, and the issuer of the world’s first sovereign blue bond in 2018.",
+  "stats": [
+   {
+    "value": "18.4%",
+    "label": "Tourism, share of exports, 2020"
+   },
+   {
+    "value": "51.2%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "$30M",
+    "label": "World Bank reform financing, May 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Debt for the ocean, then a blue bond.",
+  "record": [
+   {
+    "value": "$30M",
+    "money": true,
+    "text": "Second Sustainable and Inclusive Growth Development Policy Operation, announced May 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/new-world-bank-group-support-for-seychelles-advances-reforms-to-strengthen-resilience-transparency-and-job-creation"
+   },
+   {
+    "value": "$35M",
+    "money": true,
+    "text": "Renewable Energy Acceleration Program, approved by the World Bank Board on 30 May 2025, with Green Climate Fund financing",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/30/seychelles-afe-launches-ambitious-renewable-energy-program-to-attract-private-investment-and-power-a-sustainable-future"
+   },
+   {
+    "value": "$15M",
+    "money": true,
+    "text": "The world’s first sovereign blue bond, October 2018, for marine protection and sustainable fisheries",
+    "source": "World Bank, 2018",
+    "url": "https://www.worldbank.org/en/news/press-release/2018/10/29/seychelles-launches-worlds-first-sovereign-blue-bond"
+   },
+   {
+    "value": "51.2%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SYC"
+   },
+   {
+    "value": "18.4%",
+    "money": false,
+    "text": "Tourism receipts, share of export earnings, 2020",
+    "source": "World Bank, 2020",
+    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=SC"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "Green Energy Incentive Scheme",
+    "detail": "Government of Seychelles · 2026 budget · Budget Speech of 12 February 2026",
+    "amount": "SCR 12M",
+    "money": true,
+    "note": "For households and small businesses installing grid-connected rooftop solar",
+    "text": "A government scheme in the 2026 budget to help households and small businesses install grid-connected rooftop solar systems. It serves the energy standard and the Clean Grid, in a country where imported fossil fuels supply over 95% of electricity.",
+    "by": [
+     "Government of Seychelles",
+     "Ministry of Finance, Economic Planning, Trade and Investment"
+    ],
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2026/02/2026-Budget-Speech-English-Version.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "Affordable houses and apartments for professionals, 2026",
+    "detail": "Government of Seychelles · 2026 budget · Budget Speech of 12 February 2026 · more than 200 affordable houses and over 120 apartments for professionals",
+    "amount": "SCR 489M",
+    "money": true,
+    "note": "The housing and land portfolio receives SR 854 million in 2026, 7.2% of the appropriation bill",
+    "text": "The Government’s 2026 budget allocation to deliver more than 200 affordable houses and over 120 apartments for professionals. It serves the shelter standard, the furthest from reach in Seychelles.",
+    "by": [
+     "Government of Seychelles",
+     "Ministry of Finance, Economic Planning, Trade and Investment"
+    ],
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2026/02/2026-Budget-Speech-English-Version.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "Agriculture Development Fund",
+    "detail": "Development Bank of Seychelles · 2026 budget · SR 76 million available at DBS, with an additional SR 30 million in the 2026 budget",
+    "amount": "SCR 106M",
+    "money": true,
+    "note": "A revised ADF agreement is to simplify and accelerate loan applications",
+    "text": "Credit for farmers through the Agriculture Development Fund, available at the Development Bank of Seychelles, with resources for 2026 raised to SR 106 million. It serves the food and livelihood standards in an economy that imports much of its food.",
+    "by": [
+     "Government of Seychelles",
+     "Development Bank of Seychelles"
+    ],
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2026/02/2026-Budget-Speech-English-Version.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sovereign Blue Bond",
+    "detail": "Republic of Seychelles · launched 2018 · Blue Bond - 6.5 % Fixed Rate Senior Partially Guaranteed Notes, under agreements dated 9 October 2018 · 6.5% per annum · repayable in three equal annual instalments, the second due 11 October 2027 and the third due 11 October 2028 · backed by a $5M World Bank (IBRD) guarantee · placement agent Standard Chartered Bank · a $5M concessional loan from the GEF partly covered its interest payments",
+    "amount": "$15M",
+    "money": true,
+    "note": "The world’s first sovereign blue bond; SeyCCAT manages its blue grants and the Development Bank of Seychelles its blue loans. Terms from the Blue Bond - 6.5 % Fixed Rate Senior Partially Guaranteed Notes Debt Order, 2019 (S.I. 56 of 2019, made 20 September 2019): https://commons.laws.africa/akn/sc/act/si/2019/56/media/publication/sc-act-si-2019-56-publication-document.pdf. The Order gives “Three equal annual installments beginning from 11th October 2026”; the dates of the second and third follow from it. No source read states the amount outstanding",
+    "text": "The world’s first sovereign blue bond, which raised $15 million from international investors for sustainable marine investments in the blue economy, through blue grants and blue loans. Its blue loans through the Development Bank of Seychelles serve the livelihood standard; it is repaid in three equal annual instalments from October 2026 to October 2028.",
+    "by": [
+     "Republic of Seychelles",
+     "World Bank",
+     "Global Environment Facility"
+    ],
+    "url": "https://thegef.org/newsroom/feature-stories/seychelles-financial-innovation-buoys-ocean-health"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Extended Fund Facility and Resilience and Sustainability Facility",
+    "detail": "IMF · approved 31 May 2023 · 36 months · EFF of SDR 42.365M (185% of quota) and RSF of SDR 34.350M (150% of quota) · fifth and sixth reviews completed 26 May 2026",
+    "amount": "SDR 76.7M",
+    "money": true,
+    "note": "The final reviews released about US$41 million; Directors welcomed the completion of both arrangements",
+    "text": "IMF arrangements that supported Seychelles through successive shocks over three years: the EFF for macroeconomic stability and the RSF for climate resilience, including a reform measure to scale up renewable energy. The IMF notes that Seychelles imports about 95 percent of its energy, which ties the energy standard to that reform.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/05/26/pr26171-seychelles-imf-concludes-2026-aiv-consultation-completes-5th-6th-rev-under-eff-and-rsf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Sustainable and Inclusive Growth Development Policy Operation",
+    "detail": "World Bank · IBRD · announced 6 May 2026 · second of a series that totals $45M",
+    "amount": "$30M",
+    "money": true,
+    "note": "Benefit levels rose across six social protection programmes under the first operation of the series",
+    "text": "A World Bank loan for reforms that expand private sector participation in renewable energy, strengthen financial sector supervision and cybercrime safeguards, improve the efficiency and transparency of public spending, reinforce climate action through improved waste management and support vulnerable youth. It serves the energy and livelihood standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/new-world-bank-group-support-for-seychelles-advances-reforms-to-strengthen-resilience-transparency-and-job-creation"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Enabling the Transition to a Blue and Green Economy in the Seychelles",
+    "detail": "Global Environment Facility (GEF-8) · with UNDP · signed 22 January 2026 · Blue and Green Islands Integrated Programme · implementation period of 7 years · launched 21 August 2026",
+    "amount": "$10.48M",
+    "money": true,
+    "note": "The single largest GEF project in Seychelles; it expects to reach about 10,000 people directly",
+    "text": "A Global Environment Facility project, signed by UNDP and the Government of Seychelles, for policy and governance reform, finance for nature-based solutions and capacity building across tourism, food systems and urban development. It names improved food security among its expected benefits and sustainable livelihoods among its aims, which serves the food and livelihood standards.",
+    "by": [
+     "Global Environment Facility",
+     "UNDP",
+     "Government of Seychelles"
+    ],
+    "url": "https://www.undp.org/mauritius-seychelles/news/undp-and-ministry-environment-sign-gef-8-project-advance-seychelles-blue-and-green-economy"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Renewable Energy Acceleration Program",
+    "detail": "World Bank · approved by the Board 30 May 2025 · first phase: $12.5M from the Green Climate Fund and $8M IBRD co-financing · Public Utilities Corporation",
+    "amount": "$35M",
+    "money": true,
+    "note": "Renewables gave 5% of electricity in 2023; the national target is 15% by 2030",
+    "text": "A World Bank programme to scale up renewable energy through grid modernisation, regulatory reform and technical assistance, and to unlock private investment, in a power system where imported fossil fuels supply over 95% of electricity. It serves the energy standard and the Clean Grid.",
+    "by": [
+     "World Bank",
+     "Green Climate Fund",
+     "Public Utilities Corporation"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/30/seychelles-afe-launches-ambitious-renewable-energy-program-to-attract-private-investment-and-power-a-sustainable-future"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "First Sustainable and Inclusive Growth Development Policy Operation",
+    "detail": "World Bank · approved by the Board 27 November 2024 · the first of two planned operations",
+    "amount": "$15M",
+    "money": true,
+    "note": "Benefit levels rose across six social protection programmes under this operation",
+    "text": "A World Bank loan backing reforms for renewable energy, waste management, better social protection and opportunities for youth. It serves the energy and livelihood standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/11/27/world-bank-backs-afe-seychelles-efforts-to-build-a-resilient-economy-and-a-sustainable-future-for-its-people"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Solid Waste Management Project",
+    "detail": "IBRD · Approved 14 May 2024",
+    "amount": "$5M",
+    "money": true,
+    "note": "Listed in the World Bank’s Seychelles portfolio",
+    "text": "A World Bank project for waste services on the main islands.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181243"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Third Fiscal Sustainability and Climate Resilience DPF",
+    "detail": "IBRD · Approved 11 January 2024 · the third of a series that totals $75M",
+    "amount": "$25M",
+    "money": true,
+    "note": "Followed by the Sustainable and Inclusive Growth series from November 2024",
+    "text": "Budget support for fiscal and climate reforms, to strengthen medium-term fiscal sustainability, build resilience and strengthen policies for inclusive and sustainable growth.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178210"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Economic Resilience and Green Recovery Support Programme, third phase (ERGRSP-III)",
+    "detail": "African Development Bank · approved 22 September 2026 · third and final phase · follows phases of $25M each in 2024 and 2025",
+    "amount": "$34M",
+    "money": true,
+    "note": "Brings the Bank Group’s total financing across the three phases to $84 million",
+    "text": "A loan for reforms in economic governance and public financial management, the business environment and climate resilience, which also advances employment and skills reforms. The series began with a first phase aimed at improving access to renewable energy and creating jobs, and serves the energy and livelihood standards.",
+    "by": [
+     "African Development Bank"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/seychelles-african-development-bank-approves-34-million-loan-strengthen-public-services-private-sector-growth-and-climate-resilience-96998"
+   },
+   {
+    "cat": "bilat",
+    "status": "Secured",
+    "tone": "active",
+    "name": "81 housing units at Barbarons",
+    "detail": "Abu Dhabi Fund for Development · funding secured, as announced in the Budget Speech of 12 February 2026 · SR 75 million allocated to the project in the 2026 budget",
+    "amount": "",
+    "money": false,
+    "note": "The amount of the Abu Dhabi Fund for Development financing is not stated",
+    "text": "Funding from the Abu Dhabi Fund for Development for the construction of 81 housing units at Barbarons. It serves the shelter standard, the furthest from reach in Seychelles.",
+    "by": [
+     "Abu Dhabi Fund for Development",
+     "Government of Seychelles"
+    ],
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2026/02/2026-Budget-Speech-English-Version.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Funded",
+    "tone": "active",
+    "name": "72 housing units at Beoliere",
+    "detail": "Government of China · Budget Speech of 12 February 2026 · SR 102 million for 72 units at Beoliere through Chinese Government funding",
+    "amount": "SCR 102M",
+    "money": true,
+    "note": "The same passage gives SR 102 million for 64 units at Cap Bonm Zan; it does not say whether the Chinese funding covers them too",
+    "text": "Housing at Beoliere built through funding from the Government of China, within the Government’s 2026 housing programme. It serves the shelter standard, the furthest from reach in Seychelles.",
+    "by": [
+     "Government of China",
+     "Government of Seychelles"
+    ],
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2026/02/2026-Budget-Speech-English-Version.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Announced",
+    "tone": "pipeline",
+    "name": "Special Economic Package",
+    "detail": "Government of India · Joint Vision of 9 February 2026 · $125M rupee-denominated line of credit and $50M in grant assistance",
+    "amount": "$175M",
+    "money": true,
+    "note": "India also agreed to work with Seychelles on a new hospital; the Joint Vision records donations of 1,000 tonnes of grains and 10 ambulances",
+    "text": "A package of a line of credit and grants for development cooperation projects, announced in the India–Seychelles Joint Vision for Sustainability, Economic Growth and Security through Enhanced Linkages. The two governments will work together to support the construction of a new hospital, which serves the health standard; the release does not list the projects the package will finance.",
+    "by": [
+     "Government of India"
+    ],
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225395"
+   },
+   {
+    "cat": "private",
+    "status": "Financed",
+    "tone": "active",
+    "name": "Seysun Lagoon floating solar plant, Qair",
+    "detail": "Facility for Energy Inclusion, managed by Cygnum Capital · senior debt announced 20 August 2025 · 5.8 MWp in the Providence Lagoon on Mahé · 25-year power purchase agreement with the Public Utilities Corporation",
+    "amount": "$5.7M",
+    "money": true,
+    "note": "Described by its lender as the first utility-scale independent power project in Seychelles",
+    "text": "Senior debt for a floating solar plant that Qair is developing on Mahé, which will sell its power to the Public Utilities Corporation for 25 years. It serves the energy standard and the Clean Grid, as the first private utility-scale solar plant in a grid that runs almost entirely on imported fuel.",
+    "by": [
+     "Qair",
+     "Facility for Energy Inclusion",
+     "Cygnum Capital"
+    ],
+    "url": "https://www.qair.energy/qair-secures-financing-from-the-fei-to-power-landmark-floating-solar-project-in-seychelles/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$21.4M",
+    "money": true,
+    "title": "Paris Club debt bought back",
+    "text": "Bought back at a discount in February 2016, with grants from marine conservation foundations and a concessional loan from The Nature Conservancy, through SeyCCAT.",
+    "source": "Ministry of Finance of Seychelles",
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2025/08/2017-debt-strategy-Final.pdf"
+   },
+   {
+    "year": "2018",
+    "figure": "$15M",
+    "money": true,
+    "title": "The world’s first sovereign blue bond",
+    "text": "Issued in October 2018 with World Bank support: a ten-year bond supported by a $5 million partial credit guarantee and $5 million of concessional finance from the GEF.",
+    "source": "World Bank",
+    "url": "https://thedocs.worldbank.org/en/doc/cbaf1cefc5164a7f340716ef0af6fd7e-0340012025/original/Case-Study-Blue-Bond-Seychelles.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "$105.63M",
+    "money": true,
+    "title": "IMF support after COVID-19",
+    "text": "Approved by the IMF on 29 July 2021: a 32-month Extended Fund Facility arrangement to restore macroeconomic stability and debt sustainability after the COVID-19 crisis.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2021/07/29/pr21234-seychelles-imf-executive-board-approves-us-million-extended-arrangement-under-eff"
+   },
+   {
+    "year": "2023",
+    "figure": "$46M",
+    "money": true,
+    "title": "IMF finance for climate resilience",
+    "text": "Approved on 31 May 2023: a three-year Resilience and Sustainability Facility arrangement to build resilience to climate change, beside a new US$56 million EFF.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2023/05/31/pr23189-seychelles-imf-executive-board-approves-extended-fund-facility-arrangement-for-seychelles"
+   },
+   {
+    "year": "2025",
+    "figure": "$35M",
+    "money": true,
+    "title": "Scaling up renewable energy",
+    "text": "Approved by the World Bank on 30 May 2025; its first phase includes $12.5 million from the Green Climate Fund. Imported fossil fuels supply over 95% of electricity.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/30/seychelles-afe-launches-ambitious-renewable-energy-program-to-attract-private-investment-and-power-a-sustainable-future"
+   },
+   {
+    "year": "2026",
+    "figure": "$34M",
+    "money": true,
+    "title": "Reforms for a green recovery",
+    "text": "Approved by the AfDB on 22 September 2026: the final phase of a programme for public finances, business and climate resilience, bringing its total to $84 million.",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/seychelles-african-development-bank-approves-34-million-loan-strengthen-public-services-private-sector-growth-and-climate-resilience-96998"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "18.4%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Granite islands, coral atolls and Aldabra: a visitor economy that pays for the ocean it shows.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-seychelles-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-seychelles-300x225.jpg",
+    "alt": "A white sand beach between smooth granite boulders, clear turquoise water and leaning palms, green granite hills beyond, Seychelles"
+   },
+   {
+    "name": "The Forest",
+    "figure": "58.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-seychelles-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-seychelles-300x225.jpg",
+    "alt": "Tall palms with great fan-shaped fronds, ferns and mossy granite in a misty valley forest, Seychelles"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "4.5%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Almost all power still comes from imported fuel; the 2025 renewable programme opens it to private solar.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-seychelles-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-seychelles-300x225.jpg",
+    "alt": "A solar park on flat coastal land beside a turquoise lagoon, steep green granite mountains behind, Seychelles"
+   },
+   {
+    "name": "The Land",
+    "figure": "457 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Small land, vast ocean: granite and coral islands across the western Indian Ocean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-seychelles-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-seychelles-300x225.jpg",
+    "alt": "An aerial view of small green granite islands and a coral atoll ringed by turquoise reef in the deep blue Indian Ocean, Seychelles"
+   },
+   {
+    "name": "The People",
+    "figure": "122,730",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "19.8% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-seychelles-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-seychelles-300x225.jpg",
+    "alt": "A quiet street of pastel houses with verandas and tin roofs among palms and flowers, a green granite mountain behind, Victoria, Seychelles"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-23",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI Teacher Coach and AI Student Tutor",
+    "who": "Ministry of Education, with the World Bank",
+    "status": "Pilot",
+    "text": "Launched in May 2026 and introduced at the Seychelles Institute for Teacher Education: two pilots that apply artificial intelligence to enhance teaching quality.",
+    "source": "Seychelles Nation, 7 May 2026",
+    "url": "https://www.nation.sc/articles/30564/seychelles-launches-ai-pilot-projects-to-transform-teaching-and-learning"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Seychelles.",
+  "items": []
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "48.7%",
+  "gap_text": "Of city dwellers in Seychelles live in slums.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 85.7,
+   "display": "85.7%",
+   "note": "Not food insecure; 14.3% are moderately or severely food insecure, dated",
+   "source": "FAO, 2017",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SC"
+  },
+  {
+   "name": "Water",
+   "value": 64.7,
+   "display": "64.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SC"
+  },
+  {
+   "name": "Shelter",
+   "value": 51.3,
+   "display": "51.3%",
+   "note": "City dwellers outside slums; 48.7% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=SC"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SC"
+  },
+  {
+   "name": "Education",
+   "value": 93.2,
+   "display": "93.2",
+   "note": "93.2% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SC"
+  },
+  {
+   "name": "Health",
+   "value": 80.0,
+   "display": "80",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SYC"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 74.7,
+   "display": "74.7%",
+   "note": "Above the national poverty line; 25.3% live below it, dated",
+   "source": "World Bank, 2018",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SC"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-09-23",
+   "label": "23 Sep 2026",
+   "title": "Seychelles: African Development Bank approves $34 million loan to strengthen public services, private sector growth and climate resilience",
+   "highlight": "$34 million",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/seychelles-african-development-bank-approves-34-million-loan-strengthen-public-services-private-sector-growth-and-climate-resilience-96998",
+   "source": "African Development Bank Group"
+  },
+  {
+   "date": "2026-08-04",
+   "label": "4 Aug 2026",
+   "title": "NBCC inks landmark housing agreement with Seychelles",
+   "highlight": "",
+   "url": "https://dailypioneer.com/news/nbcc-inks-landmark-housing-agreement-with-seychelles",
+   "source": "The Pioneer"
+  },
+  {
+   "date": "2026-05-26",
+   "label": "26 May 2026",
+   "title": "IMF Executive Board Concludes 2026 Article IV Consultation and Completes Fifth and Sixth Reviews Under the Extended Fund Facility and Resilience and Sustainability Facility with Seychelles",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/05/26/pr26171-seychelles-imf-concludes-2026-aiv-consultation-completes-5th-6th-rev-under-eff-and-rsf",
+   "source": "International Monetary Fund"
+  },
+  {
+   "date": "2026-05-06",
+   "title": "New World Bank Group Support for Seychelles Advances Reforms to Strengthen Resilience, Transparency, and Job Creation",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/05/06/new-world-bank-group-support-for-seychelles-advances-reforms-to-strengthen-resilience-transparency-and-job-creation",
+   "source": "World Bank",
+   "label": "6 May 2026"
+  },
+  {
+   "date": "2026-04-08",
+   "label": "8 Apr 2026",
+   "title": "World Bank approves US $30 million loan to support Seychelles’ sustainable, inclusive growth",
+   "highlight": "US $30 million",
+   "url": "https://nation.sc/articles/30169/world-bank-approves-us-30-million-loan-to-support-seychelles-sustainable-inclusive-growth",
+   "source": "Seychelles Nation"
+  },
+  {
+   "date": "2026-03-27",
+   "title": "Smart, Resilient Investments Key to Jobs and Growth in Seychelles, New World Bank Group Report Finds",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/03/27/smart-resilient-investments-key-to-jobs-and-growth-in-seychelles-new-world-bank-group-report-finds",
+   "source": "World Bank",
+   "label": "27 Mar 2026"
+  },
+  {
+   "date": "2026-02-04",
+   "label": "4 Feb 2026",
+   "title": "In the presence of the President of Seychelles ADFD Signs an Agreement to Finance Social Housing Project in Seychelles",
+   "highlight": "",
+   "url": "https://www.adfd.ae/en/media-center/news/seychelles-adfd-signs-an-agreement-to-finance-social-housing",
+   "source": "Abu Dhabi Fund for Development"
+  },
+  {
+   "date": "2025-07-18",
+   "label": "18 Jul 2025",
+   "title": "Seychelles: African Development Bank approves a $25 million loan to strengthen governance reforms for a resilient, inclusive, and green economic recovery",
+   "highlight": "$25 million",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/seychelles-african-development-bank-approves-25-million-loan-strengthen-governance-reforms-resilient-inclusive-and-green-economic-recovery-85479",
+   "source": "African Development Bank Group"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-21T04:26Z",
+ "reviewed": "2026-12-09T09:39Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/sc.svg",
+   "alt": "The flag of Seychelles: five oblique bands of blue, yellow, red, white and green, radiating from the lower hoist",
+   "flag": true
+  },
+  {
+   "kicker": "National bird",
+   "title": "The Seychelles black parrot",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/seychelles-parrot.svg",
+   "alt": "A Seychelles black parrot perched on a branch, seen in profile with its heavy hooked beak and ringed eye, engraved in gold on deep teal",
+   "source": "State House, Seychelles, 2023",
+   "url": "https://www.statehouse.gov.sc/news/5985/president-ramkalawan-officially-launched-the-vallee-de-mais-40th-unesco-inscription-anniversary-celebration-research-symposium"
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The giant tortoise",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/seychelles-tortoise.svg",
+   "alt": "An Aldabra giant tortoise beneath a coco de mer palm hung with its double nuts, as on the shield of the coat of arms, engraved in gold on deep teal",
+   "source": "National Assembly of Seychelles, Protocol Manual, 2025",
+   "url": "https://www.nationalassembly.sc/sites/default/files/2025-10/Protocol%20Manual.pdf"
+  },
+  {
+   "kicker": "Finis Coronat Opus",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/seychelles-tropicbird.svg",
+   "alt": "A white-tailed tropicbird flying over the waves, its long tail streamers trailing, from the crest of the coat of arms above the motto “Finis Coronat Opus” (“The End Crowns the Work”), engraved in gold on deep teal",
+   "source": "National Assembly of Seychelles, Protocol Manual, 2025",
+   "url": "https://www.nationalassembly.sc/sites/default/files/2025-10/Protocol%20Manual.pdf"
+  },
+  {
+   "kicker": "1976",
+   "title": "29 June",
+   "mark": "29"
+  }
+ ],
+ "brief": {
+  "about": "The Seychelles Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Seychelles Blueprint · In brief",
+  "heading": "Finance built on the ocean. Shelter still out of reach.",
+  "text": "Seychelles finances its development on its ocean. In February 2016 the Government bought back US$21.4 million of debt at a discount, with conservation grants and a concessional loan from The Nature Conservancy through SeyCCAT; in October 2018 Seychelles issued the world’s first sovereign blue bond, for $15 million, with World Bank support. Energy reaches nearly everyone: 100% of Seychellois have electricity and 99% cook with clean fuels and technology (2024). Shelter is furthest from reach of the BASE standards: 48.7% of city dwellers live in slums (2022), so shelter stands at 51.3%. The Blueprint: finance built on Seychelles’ visitors and its blue economy could bring a decent home within reach of every family in its towns.",
+  "link": {
+   "text": "The Data Room for Seychelles",
+   "url": "https://perfectnations.com/blueprints/seychelles/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Government of Seychelles, Debt Management Strategy 2017–2019, 2017 (debts of USD 21.4 million at face value bought back at a discount in February 2016, with grants from marine conservation foundations and a concessional loan from The Nature Conservancy through SeyCCAT)",
+    "url": "https://www.finance.gov.sc/wp-content/uploads/2025/08/2017-debt-strategy-Final.pdf"
+   },
+   {
+    "text": "World Bank, Seychelles blue bond case study, 2025 (in October 2018 the Government of Seychelles issued the world’s first sovereign blue bond, for $15 million)",
+    "url": "https://thedocs.worldbank.org/en/doc/cbaf1cefc5164a7f340716ef0af6fd7e-0340012025/original/Case-Study-Blue-Bond-Seychelles.pdf"
+   },
+   {
+    "text": "World Bank, 2024 (99% cook with clean fuels and technology; 100% have electricity)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SC"
+   },
+   {
+    "text": "UN-Habitat, 2022 (48.7% of city dwellers live in slums)",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=SC"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

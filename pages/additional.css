@@ -1,0 +1,1752 @@
+/* Perfect Nations - Additional CSS - v1.17 - 18 December 2026
+   v1.17 (18 Dec 2026): no angle bracket anywhere in this file. v1.15 wrote a Data Room address with a nation in angle
+   brackets in two comments; the Live Pages plugin refuses a file holding that character (it could hide markup), so
+   since 17 Dec the site kept serving its own copy, v1.14, and the fixes of v1.15 and v1.16 never reached a visitor,
+   among them section 31, which opens State of Nations at its top (Preeti Sinha, 18 Dec 2026: "State of nations still
+   jumping to perfect nations wire !! Can you please really fix it .. like thr homepage"). tools/check_page.py now
+   refuses an angle bracket in this file.
+   v1.16 (18 Dec 2026): section 31, every page opens at its top. The homepage's fix of 17 Dec (home-top v1.4) now
+   holds on every page: the body is a normal page, never a centred box one screen tall (the Coming soon page's style),
+   which pushed the top half of each long page above the top of the screen, where no one can scroll (Preeti Sinha,
+   18 Dec 2026: "The state of nations page jumps to this part of the page?").
+   v1.15 (17 Dec 2026): section 30, the pages Live Pages answers itself (the Data Rooms at /blueprints/[nation]/data-room/)
+   fill the width of the screen. On a laptop the theme laid them out as a column with an empty side area, so the room
+   sat off to the left, cut at its edge (Preeti Sinha, 17 Dec 2026: "Enter Perfect Peru is now skewed like this").
+   v1.14 (15 Dec 2026): section 28, the app's More is compact and grouped (You, The platform, then one row of small
+   links), Live Pages 1.20 (Preeti Sinha, Founder and Chief Designer: "Shld it show all these pages ?").
+   v1.13 (15 Dec 2026): section 29, My nations and the blueprint's Follow and Save for offline (Live Pages 1.19; Preeti
+   Sinha, Founder and Chief Designer: "Add these: Notifications ... My nations ... Offline blueprints"): the page the app
+   opens on, with a card for each nation followed, the nation picker, the notification choices and the blueprints saved
+   for offline reading; and the two buttons that float on every blueprint.
+   v1.12 (15 Dec 2026): section 28, the Perfect Nations app (Live Pages 1.18; Preeti Sinha, Founder and Chief Designer:
+   "Yes make installable perfect nations web app", then "I would like to see all on perfect nations on the app"): inside
+   the installed app only, a tab bar at the foot of every page (Home, Blueprints, Solutions, Studio, More) and the More
+   sheet; on a phone browser, the small card that offers the app. The website in a browser is unchanged.
+   v1.11 (15 Dec 2026): section 27, the Studio home in the manner of a social network (Live Pages 1.17; Preeti Sinha,
+   Founder and Chief Designer: "Hiw can I make the design studio more like Facebook", then "Yes please"): three columns
+   on a laptop (you and the Studio menu; the post box and the feed; events, People you may know, new Co-Designers and
+   the Design Points leaders), one column on a phone with People you may know as a strip and a bar fixed at the foot of
+   every Studio page, and a Like heart with its count on every post.
+   v1.10 (14 Dec 2026): section 26, the forums of the Nation Studios (bbPress, Live Pages 1.14) and the email options of
+   BuddyPress Group Email Subscription, in the Design Studio's look (Preeti Sinha, Founder and Chief Designer: "Yes" to
+   forums in the Nation Studios and email digests): paper-white topic lists with ink rules, the topic titles in the
+   heading face, gold only for the buttons, and the new-topic form on white with a gold edge.
+   v1.9 (7 Dec 2026): section 25, the Jetpack Subscribe buttons and forms in gold (Preeti Sinha, Founder and Chief
+   Designer: "Can you make the subscribe buttons more attractive? Maybe in gold. I've switched them on in Jetpack."):
+   the button at the foot of posts and blueprints, the floating button and the pop-up, a gold pill with ink capitals,
+   and the email field on white with a gold edge.
+   v1.8 (6 Dec 2026): the Design Studio in shades of gold (Preeti Sinha, Founder and Chief Designer: "I don't like these
+   multi colors.. use different shades of gold"): the accents of 24d and 24e run from deep gold to champagne; section 24f
+   keeps the photo in the feed in a round gold ring on phones.
+   v1.7 (6 Dec 2026): section 24e, a Co-Designer's page more striking (Live Pages 1.12; Preeti Sinha, Founder and
+   Chief Designer: "The name is not visible and I need more attractive design"): the name on the cover of Nation
+   Portraits, which pan slowly; a row of numbers; the nations being designed as a strip of portraits; a prompt to
+   complete one's own profile. The ring around each face is gold (Preeti Sinha: "Make the circle around the photo
+   gold instead of colorful"). Every field in the Studio types dark ink on white.
+   v1.6 (6 Dec 2026): section 24d, the Design Studio in colour (Live Pages 1.11; Preeti Sinha, Founder and Chief
+   Designer: "very attractive, colorful, and with imagery"): the band's drifting wall of Nation Portraits and its
+   spectrum, a colour for each place in the Studio menu, Nation Studios as a gallery of portraits, each nation's
+   studio and each Co-Designer under a cover of portraits, faces in a ring of the portraits' colours, chips, and
+   two cards a row on phones.
+   v1.5 (6 Dec 2026): the Design Studio band sits right under the site header, and its title and gold line read in
+   ivory and gold (the Studio's own ink rules for #buddypress had won over them).
+   v1.4 (6 Dec 2026): section 24 adds the Design Studio band (Live Pages 1.9.1: the Studio, the page title and the
+   Studio menu, since the theme shows no page title there) and keeps the post box white with ink text.
+   v1.3 (6 Dec 2026): section 24 styles the Perfect Nations Design Studio (BuddyPress, the community of Co-Designers):
+   the Studio feed, Co-Designers, the nation Design Studios, profiles, messages, invitations and the invitation sign-up.
+   v1.2 (6 Dec 2026): section 23 mends the Reset Password form (Preeti Sinha, Founder: "set password box is all messed up"):
+   the label and Show Password stay above the box, one field to a line, the button across the card.
+   v1.1 (2 Dec 2026): section 23 styles the membership pages (Paid Memberships Pro): Log In, Levels, Checkout,
+   Confirmation, Account, Orders, Billing, Cancel and Your Profile.
+   v1.0 - 7 November 2026
+   Served by the Live Pages plugin (1.3 and later) in place of Appearance > Customize > Additional CSS,
+   which stays in WordPress as the fallback (and wins if it is edited there).
+   Trimmed from the 148 KB copy (archive/additional-css/additional-css-original-2026-11-07.css): rules for
+   WooCommerce (switched off on 6 Nov 2026) and for page parts found on no live page were removed, after a
+   check of all 102 live pages at phone, tablet and laptop widths. Change this file through a pull request. */
+/* =========================================================================
+   1. DESIGN TOKENS
+   ========================================================================= */
+:root{/* Type families */
+  --pn-font-heading: "Barlow Condensed", sans-serif;
+  --pn-font-body:    "Barlow Semi Condensed", sans-serif;
+  --pn-font-button:  "Barlow Condensed", sans-serif;
+  --pn-font-quote:   Georgia, "Times New Roman", serif;
+
+  /* Type scale (steps down at 767px) */
+  --pn-kicker-size: 0.72rem; --pn-kicker-weight: 600; --pn-kicker-spacing: 0.16em; --pn-kicker-line: 1.2;
+  --pn-heading-primary-size: clamp(28px, 4vw, 52px); --pn-heading-primary-weight: 700;
+  --pn-heading-primary-line: 1.00; --pn-heading-primary-spacing: -0.015em;
+  --pn-heading-secondary-size: clamp(22px, 2.5vw, 34px); --pn-heading-secondary-weight: 600;
+  --pn-heading-secondary-line: 1.10; --pn-heading-secondary-spacing: -0.01em;
+  --pn-body-size: clamp(15px, 1.15vw, 19px); --pn-body-weight: 400; --pn-body-line: 1.8;
+  --pn-small-text-size: 12px; --pn-small-text-weight: 500; --pn-small-text-line: 1.5; --pn-small-text-spacing: 0.12em;
+  --pn-button-font-size: 14px; --pn-button-weight: 600; --pn-button-spacing: 0.14em;
+  --pn-button-height: 44px; --pn-button-radius: 999px;
+
+  /* WooCommerce interface controls (compact) */
+  --pn-ui-font-size: 14px; --pn-ui-font-weight: 600; --pn-ui-letter-spacing: 0.075em;
+  --pn-ui-control-height: 46px; --pn-ui-control-radius: 12px;
+  --pn-button-ink: #09101A;
+  --pn-woo-top: 40px;      /* space above WooCommerce page content. Raise if the header overlaps a title. */
+  --pn-woo-bottom: 40px;   /* space below WooCommerce page content */
+
+  /* THE ONE GOLD. Change both lines together and the whole site follows. */
+  --pn-brand-gold:     #E3C258;
+  --pn-brand-gold-rgb: 227,194,88;
+  --pn-gold:           var(--pn-brand-gold);
+  --pn-gold-rgb:       var(--pn-brand-gold-rgb);
+  --pn-accent-gold:       var(--pn-gold);
+  --pn-accent-gold-soft:  var(--pn-gold);
+  --pn-accent-gold-light: var(--pn-gold);
+  --pn-gold-bright:       var(--pn-gold);
+  --pn-gold-deep:         var(--pn-gold);
+  --pn-button-gold-top:   var(--pn-gold);
+  --pn-button-gold-mid:   var(--pn-gold);
+  --pn-button-gold-edge:  var(--pn-gold);
+  --pn-rule-gold:         rgba(var(--pn-gold-rgb),0.34);
+
+  /* Blue: reserved for live-signal moments and soft glows */
+  --pn-accent-blue: rgba(143,220,255,0.72);
+
+  /* Dark surfaces */
+  --pn-ground: #04070c;   /* the flat site background (non-commerce pages) */
+
+  /* EARTH TONES: the Perfect Nations "rooms" used on every WooCommerce page.
+     Shop and product pages are the green room, the cart is the ochre room and
+     the checkout is the laterite room. Gold stays the only actionable color. */
+  --pn-earth-green: #164A37;          --pn-earth-green-deep: #0A251C;
+  --pn-earth-ochre: #6E4A14;          --pn-earth-ochre-deep: #3E2A0B;   --pn-earth-ochre-night: #241806;
+  --pn-earth-ochre-rgb: 110,74,20;
+  --pn-earth-laterite: #8A3A22;       --pn-earth-laterite-deep: #4C1D12; --pn-earth-laterite-night: #2A100A;
+  --pn-earth-laterite-rgb: 138,58,34;
+  --pn-earth-teal: #143d40;           --pn-earth-teal-deep: #072b35;
+  --pn-earth-savanna: #F4ECD8;        --pn-earth-sand: #E2D2AE;
+  --pn-earth-umber: #241B14;          /* warm near-black for menus, plates and autofill */
+  --pn-earth-panel: rgba(4,20,14,0.42);   /* translucent deep panels */
+  --pn-earth-field: rgba(4,20,14,0.55);   /* form fields */
+  --pn-bg: #02040a; --pn-bg-2: #06101c;
+  --pn-navy: #081B2B; --pn-navy-deep: #04121D; --pn-navy-lift: #0D2739;
+  --pn-panel: rgba(255,255,255,0.060); --pn-panel-soft: rgba(255,255,255,0.034);
+
+  /* Light surfaces */
+  --pn-paper: #FFFCF2; --pn-paper-warm: #F6EFDD; --pn-paper-edge: #E4D9BE;
+
+  /* Text on dark */
+  --pn-text: #ffffff; --pn-text-strong: rgba(255,255,255,0.94); --pn-text-medium: rgba(255,255,255,0.80);
+  --pn-text-soft: rgba(255,255,255,0.76); --pn-text-faint: rgba(255,255,255,0.62);
+  --pn-muted: rgba(255,255,255,0.74); --pn-muted-2: rgba(255,255,255,0.58);
+
+  /* Text on light */
+  --pn-ink-strong: #081B2B; --pn-ink-medium: rgba(8,27,43,0.74); --pn-ink-faint: rgba(8,27,43,0.48);
+
+  /* Hairlines */
+  --pn-line: rgba(255,255,255,0.13); --pn-line-strong: rgba(255,255,255,0.20);
+  --pn-rule-on-navy: rgba(255,255,255,0.13); --pn-rule-on-paper: rgba(8,27,43,0.15);
+  --pn-line-color: rgba(255,255,255,0.58); --pn-line-width: 72px; --pn-line-height: 1px;
+
+  /* Shadow and radius */
+  --pn-shadow: 0 32px 90px rgba(0,0,0,0.44);
+  --pn-shadow-heading: 0 6px 20px rgba(0,0,0,0.24);
+  --pn-shadow-text: 0 4px 16px rgba(0,0,0,0.22);
+  --pn-radius-lg: 32px; --pn-radius-md: 22px;
+
+  /* Frame system. These six are the light and shade of one carved gilt
+     moulding, derived from the one gold. */
+  --pn-frame-cream: #F7EED0; --pn-frame-light: #EEDA9B; --pn-frame-mid: #E3C258;
+  --pn-frame-dark: #98813A; --pn-frame-deep: #4E401C; --pn-frame-black: #2D240E;
+  --pn-frame-width: 3px;
+
+  /* Layout rhythm */
+  --pn-section-y: clamp(56px, 7vw, 104px);
+  --pn-gutter: clamp(16px, 4vw, 40px);
+  --pn-measure: min(1240px, calc(100% - 2 * var(--pn-gutter)));
+
+  /* Block 00 namespace, pointed at the same gold (safety net) */
+  --png-gold: var(--pn-gold); --png-gold-soft: var(--pn-gold); --png-gold-light: var(--pn-gold);
+  --png-gold-bright: var(--pn-gold); --png-gold-deep: var(--pn-gold);}
+@media (max-width: 767px){
+:root{--pn-heading-primary-size: clamp(24px, 7vw, 40px);
+    --pn-heading-secondary-size: clamp(18px, 5vw, 26px);
+    --pn-body-size: 15px; --pn-small-text-size: 10px;
+    --pn-button-font-size: 13px; --pn-button-height: 42px;
+    --pn-woo-top: 32px; --pn-woo-bottom: 32px;}
+}
+/* =========================================================================
+   2. FOUNDATION
+   ========================================================================= */
+html,
+body{max-width: 100%; overflow-x: hidden; background: var(--pn-ground);}
+body{font-family: var(--pn-font-body); color: var(--pn-text); line-height: 1.6;}
+@media (prefers-reduced-motion: no-preference){
+html{scroll-behavior: smooth;}
+}
+/* Body font. No !important, so class or ID rules can override it. */
+body,
+p,
+li,
+blockquote,
+figcaption,
+small,
+input,
+textarea,
+select,
+label,
+table,
+td,
+th,
+a,
+span,
+div,
+.elementor-widget-text-editor,
+.elementor-widget-text-editor p,
+.elementor-post__excerpt,
+.entry-content,
+.entry-summary{font-family: var(--pn-font-body);}
+/* Heading font. Color is deliberately not !important so light sections can set their own. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.elementor-heading-title,
+.entry-title,
+.entry-title a,
+.elementor-post__title,
+.elementor-post__title a,
+body.category .entry-title,
+body.category .entry-title a,
+body.category .elementor-post__title,
+body.category .elementor-post__title a{font-family: var(--pn-font-heading) !important;
+  letter-spacing: 0.03em; line-height: 1.05; text-transform: uppercase; color: var(--pn-text);}
+/* Button, label and nav font. [class*="btn"] matches any class containing "btn",
+   so name non-button classes carefully. */
+.elementor-button,
+.elementor-button-text,
+.ast-button,
+.ast-custom-button,
+.wp-element-button,
+button,
+.menu-item a,
+.main-navigation a,
+.button,
+[class*="btn"]{font-family: var(--pn-font-button) !important;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  -webkit-font-smoothing: auto !important; -moz-osx-font-smoothing: auto !important;
+  text-rendering: auto !important; font-synthesis: none; text-shadow: none;}
+body.category .entry-meta,
+body.category .elementor-post__meta-data,
+body.category .posted-on{color: rgba(255,255,255,0.52); font-size: var(--pn-small-text-size); letter-spacing: 0.08em; text-transform: uppercase;}
+section [class*="btn"]{font-size: var(--pn-button-font-size); font-weight: var(--pn-button-weight);
+  letter-spacing: var(--pn-button-spacing); min-height: var(--pn-button-height); border-radius: var(--pn-button-radius);}
+/* =========================================================================
+   4. TYPOGRAPHY UTILITIES
+   ========================================================================= */
+section [class*="kicker"]{font-family: var(--pn-font-button) !important; color: var(--pn-gold); font-size: var(--pn-kicker-size);
+  font-weight: var(--pn-kicker-weight); letter-spacing: var(--pn-kicker-spacing); text-transform: uppercase; line-height: var(--pn-kicker-line);}
+section h3{font-family: var(--pn-font-heading) !important; font-size: var(--pn-heading-secondary-size); line-height: var(--pn-heading-secondary-line);
+  font-weight: var(--pn-heading-secondary-weight); letter-spacing: var(--pn-heading-secondary-spacing);
+  color: var(--pn-text-strong); text-shadow: var(--pn-shadow-heading);}
+.highlight{color: var(--pn-gold);}
+/* =========================================================================
+   5. HOMEPAGE FONT INHERITANCE AND SECTION OVERRIDES
+   Custom HTML sections do not inherit theme typography, so these force it.
+   Override with ID-scoped selectors (see the second half of this section).
+   ========================================================================= */
+.home section p,
+.home section li,
+.home section a,
+.home section span{font-family: var(--pn-font-body) !important;}
+.home section h1,
+.home section h2,
+.home section h3,
+.home section h4,
+.home section h5,
+.home section h6{font-family: var(--pn-font-heading) !important;}
+@media (max-width: 921px){
+.ast-header-break-point .main-navigation ul.sub-menu{display: none; padding-left: 18px; margin-top: 6px; border-left: 1px solid rgba(255,255,255,0.12);}
+.ast-header-break-point .main-navigation .menu-item-has-children.ast-submenu-expanded > ul.sub-menu,
+.ast-header-break-point .main-navigation .menu-item-has-children.focus > ul.sub-menu{display: block;}
+.ast-header-break-point .main-navigation .menu-item-has-children > a,
+.ast-header-break-point .main-navigation .menu-item-has-children > .menu-link{position: relative;}
+.ast-header-break-point .main-navigation .menu-item-has-children > a:after,
+.ast-header-break-point .main-navigation .menu-item-has-children > .menu-link:after{content: " \25BE "; font-size: 14px; opacity: 0.75; margin-left: 6px;}
+.ast-header-break-point .main-navigation ul.sub-menu li a{font-size: 16px; opacity: 0.95;}
+}
+/* Theme search widgets are hidden sitewide. If the box still shows, clear the
+   page cache first. This does not touch .pn-search-box (the nations search). */
+.ast-search-menu-icon,
+.ast-search-icon,
+.astra-search-icon,
+.elementor-search-form__toggle,
+.elementor-widget-search-form,
+.elementor-search-form,
+.search-form,
+form[role="search"],
+.ast-search-wrapper{display: none !important; visibility: hidden !important; opacity: 0 !important;
+  pointer-events: none !important; width: 0 !important; height: 0 !important;}
+/* The custom header's own search forms are immune to the rule above. Keep this after it. */
+.pn-hd form,
+.pn-hd__panel form,
+.pn-hd form input[type="search"],
+.pn-hd__panel form input[type="search"]{display: flex !important; visibility: visible !important; opacity: 1 !important;
+  pointer-events: auto !important; width: auto !important; height: auto !important;}
+.pn-hd form input[type="search"],
+.pn-hd__panel form input[type="search"]{display: block !important;}
+/* Astra swaps the page-builder background to white on mobile, which hides white text */
+.ast-plain-container.ast-page-builder-template,
+.ast-page-builder-template{background-color: #060d1c !important;}
+/* The site content container must never be switched off (blueprint pages depend on it) */
+#primary{display: block !important;}
+/* =========================================================================
+   7. SEARCH RESULTS TEMPLATE
+   Scoped to body.search so the header height elsewhere is unaffected.
+   Border, shadow and hover are owned by section 12.
+   ========================================================================= */
+body.search .site-header,
+body.search .ast-primary-header-bar,
+body.search .main-header-bar,
+body.search .elementor-location-header,
+body.search .elementor-location-header .elementor-section,
+body.search .elementor-location-header .elementor-container{min-height: 110px !important; height: auto !important; padding-top: 0 !important; padding-bottom: 0 !important;
+  margin-bottom: 0 !important; align-items: center !important;}
+body.search .site-header .ast-builder-grid-row,
+body.search .site-header .ast-container,
+body.search .main-header-container,
+body.search .elementor-location-header nav,
+body.search .elementor-location-header .elementor-nav-menu{min-height: 90px !important; padding-top: 0 !important; padding-bottom: 0 !important; align-items: center !important;}
+body.search .site-content,
+body.search .content-area,
+body.search .ast-container,
+body.search main.site-main{background: #050b16 !important;}
+body.search .site-content .ast-container,
+body.search .content-area .ast-container,
+body.search main.site-main{max-width: 1320px !important; padding: 48px 32px 80px !important; margin: 0 auto !important;}
+body.search .page-header,
+body.search .ast-archive-description,
+body.search main.site-main > header{width: 100% !important; margin: 0 0 34px 0 !important; padding: 0 0 20px 0 !important;
+  border-bottom: 1px solid rgba(var(--pn-gold-rgb),0.24) !important; background: transparent !important; position: relative !important; z-index: 2 !important;}
+body.search .page-title,
+body.search h1.page-title,
+body.search .ast-archive-title{color: var(--pn-gold) !important; font-family: var(--pn-font-heading) !important; font-size: clamp(34px, 3.6vw, 56px) !important;
+  line-height: 1 !important; letter-spacing: 0.05em !important; text-transform: uppercase !important; margin: 0 !important; padding: 0 !important;}
+body.search .ast-row,
+body.search .site-main .ast-row,
+body.search .site-main > .ast-row,
+body.search .elementor-posts-container,
+body.search .elementor-posts{display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 34px !important;
+  align-items: stretch !important; margin: 0 !important; padding: 0 !important;}
+body.search .ast-grid-common-col,
+body.search .ast-width-md-4,
+body.search .ast-width-md-6,
+body.search .ast-width-md-12,
+body.search .ast-col-sm-12,
+body.search .ast-col-md-4,
+body.search .ast-col-md-6,
+body.search .ast-col-md-12{width: auto !important; max-width: none !important; min-width: 0 !important; float: none !important; clear: none !important; padding: 0 !important; margin: 0 !important;}
+body.search article,
+body.search .post,
+body.search .ast-article-post,
+body.search .elementor-post{position: relative !important; display: flex !important; flex-direction: column !important; width: 100% !important;
+  min-height: 0 !important; height: auto !important; margin: 0 !important; padding: 18px !important; overflow: hidden !important;}
+/* ::before is left alone because section 12 uses it for the gold ring */
+body.search article::after,
+body.search .post::after,
+body.search .ast-article-post::after,
+body.search .elementor-post::after{content: none !important; display: none !important;}
+body.search .post-thumb,
+body.search .ast-blog-featured-section,
+body.search .post-thumb-img-content,
+body.search .elementor-post__thumbnail,
+body.search .elementor-post__thumbnail__link{position: relative !important; display: block !important; width: 100% !important; height: 165px !important; min-height: 165px !important;
+  max-height: 165px !important; margin: 0 0 18px 0 !important; padding: 0 !important; border-radius: 14px !important; overflow: hidden !important; background: rgba(255,255,255,0.04) !important;}
+body.search article img,
+body.search .post-thumb img,
+body.search .ast-blog-featured-section img,
+body.search .post-thumb-img-content img,
+body.search .wp-post-image,
+body.search .elementor-post__thumbnail img{position: static !important; display: block !important; width: 100% !important; height: 165px !important; min-height: 165px !important;
+  max-height: 165px !important; object-fit: cover !important; object-position: center center !important; margin: 0 !important;
+  padding: 0 !important; border-radius: 14px !important; transform: none !important; scale: 1 !important;}
+body.search .entry-header,
+body.search .entry-content,
+body.search .entry-summary,
+body.search .elementor-post__text{margin: 0 !important; padding: 0 !important; max-width: 100% !important;}
+body.search article .entry-title,
+body.search article .entry-title a,
+body.search .ast-article-post .entry-title,
+body.search .ast-article-post .entry-title a,
+body.search .elementor-post__title,
+body.search .elementor-post__title a{color: var(--pn-text) !important; font-family: var(--pn-font-heading) !important; font-size: clamp(22px, 1.75vw, 29px) !important;
+  line-height: 1.12 !important; letter-spacing: 0.04em !important; text-transform: uppercase !important; margin: 0 0 10px 0 !important;
+  padding: 0 !important; text-decoration: none !important; word-break: normal !important; overflow-wrap: normal !important;}
+body.search article .entry-title a:hover,
+body.search .elementor-post__title a:hover{color: var(--pn-gold) !important;}
+body.search .entry-meta,
+body.search .posted-on,
+body.search .cat-links,
+body.search .comments-link,
+body.search .elementor-post__meta-data{color: var(--pn-gold) !important; font-size: 11px !important; line-height: 1.3 !important; letter-spacing: 0.10em !important;
+  text-transform: uppercase !important; margin: 0 0 10px 0 !important; padding: 0 !important;}
+body.search .entry-summary,
+body.search .entry-summary p,
+body.search .entry-content,
+body.search .entry-content p,
+body.search .elementor-post__excerpt,
+body.search .elementor-post__excerpt p{color: var(--pn-text-soft) !important; font-size: 14px !important; line-height: 1.48 !important; margin: 0 0 12px 0 !important; padding: 0 !important;}
+body.search .entry-summary,
+body.search .entry-content,
+body.search .elementor-post__excerpt{max-height: 64px !important; overflow: hidden !important;}
+body.search .read-more,
+body.search .ast-button,
+body.search .elementor-post__read-more{display: inline-flex !important; color: var(--pn-gold) !important; background: transparent !important; border: none !important;
+  box-shadow: none !important; padding: 0 !important; min-height: 0 !important; font-size: 12px !important; line-height: 1.2 !important;
+  font-weight: 700 !important; letter-spacing: 0.10em !important; text-transform: uppercase !important; text-decoration: none !important;}
+body.search .navigation,
+body.search .pagination,
+body.search .nav-links{margin-top: 38px !important;}
+@media (max-width: 1100px){
+body.search .ast-row,
+body.search .site-main .ast-row,
+body.search .site-main > .ast-row,
+body.search .elementor-posts-container,
+body.search .elementor-posts{grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 26px !important;}
+}
+@media (max-width: 700px){
+body.search .site-content .ast-container,
+body.search .content-area .ast-container,
+body.search main.site-main{padding: 34px 16px 56px !important;}
+body.search .ast-row,
+body.search .site-main .ast-row,
+body.search .site-main > .ast-row,
+body.search .elementor-posts-container,
+body.search .elementor-posts{grid-template-columns: 1fr !important; gap: 22px !important;}
+body.search .post-thumb,
+body.search .ast-blog-featured-section,
+body.search .post-thumb-img-content,
+body.search .elementor-post__thumbnail,
+body.search .elementor-post__thumbnail__link,
+body.search article img,
+body.search .wp-post-image,
+body.search .elementor-post__thumbnail img{height: 170px !important; min-height: 170px !important; max-height: 170px !important;}
+}
+/* =========================================================================
+   8. CATEGORY ARCHIVE TEMPLATE
+   The hero image below is hotlinked. Host a real on-brand image when you can.
+   ========================================================================= */
+body.category{background: #04070c; color: #f4f7fb;}
+body.category .site-content,
+body.category .content-area,
+body.category .ast-container{max-width: 1420px; margin: 0 auto; padding-left: 24px; padding-right: 24px; background: transparent;}
+.elementor-widget-theme-archive-posts,
+.elementor-widget-posts{padding-bottom: 60px;}
+body.category article,
+body.category .post,
+body.category .elementor-post{position: relative; background: linear-gradient(180deg, rgba(14,18,28,0.97), rgba(8,11,17,0.99)); overflow: hidden;}
+body.category .elementor-post__thumbnail img,
+body.category .post-thumb img,
+body.category .ast-blog-featured-section img{width: 100%; height: auto; display: block;}
+body.category .entry-title,
+body.category .entry-title a,
+body.category .elementor-post__title,
+body.category .elementor-post__title a{text-decoration: none; font-size: clamp(22px, 2.2vw, 34px); line-height: 1.14;}
+body.category .entry-title a:hover,
+body.category .elementor-post__title a:hover{color: var(--pn-gold);}
+body.category .entry-content,
+body.category .entry-summary,
+body.category .elementor-post__excerpt{font-family: var(--pn-font-body); color: rgba(255,255,255,0.74); font-size: 16px; line-height: 1.72;}
+body.category .elementor-post__read-more,
+body.category .ast-more-link{color: var(--pn-gold); text-decoration: none; font-weight: 600; letter-spacing: 0.04em;}
+body.category .elementor-post__read-more:hover,
+body.category .ast-more-link:hover{color: var(--pn-text);}
+@media (max-width: 768px){
+body.category .site-content,
+body.category .content-area,
+body.category .ast-container{padding-left: 16px; padding-right: 16px;}
+}
+@keyframes pnTickerScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+/* =========================================================================
+   12. CARD FRAMES AND MUSEUM FRAME
+   12.1 is the ONLY place border, shadow and hover are declared for these
+   cards. It does not frame buttons, fields, notices or product cards.
+   ========================================================================= */
+body.category article,
+body.category .post,
+body.category .elementor-post,
+body.search article,
+body.search .post,
+body.search .ast-article-post,
+body.search .elementor-post{position: relative !important; border: none !important; border-radius: 24px !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,.32), 0 20px 50px rgba(0,0,0,.38) !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;}
+body.category article::before,
+body.category .post::before,
+body.category .elementor-post::before,
+body.search article::before,
+body.search .post::before,
+body.search .ast-article-post::before,
+body.search .elementor-post::before{content: "" !important; position: absolute !important; inset: 0 !important; z-index: 5 !important; border-radius: inherit !important;
+  padding: var(--pn-frame-width) !important;
+  background: linear-gradient(155deg, var(--pn-frame-light) 0%, var(--pn-frame-mid) 26%, var(--pn-frame-dark) 50%, var(--pn-frame-mid) 74%, var(--pn-frame-light) 100%) !important;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite: xor !important; mask-composite: exclude !important;
+  pointer-events: none !important; opacity: .92 !important; transition: opacity .3s ease !important;}
+body.category article:hover,
+body.category .post:hover,
+body.category .elementor-post:hover,
+body.search article:hover,
+body.search .post:hover,
+body.search .ast-article-post:hover,
+body.search .elementor-post:hover{transform: translateY(-6px) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18), inset 0 -1px 0 rgba(0,0,0,.28), 0 26px 64px rgba(0,0,0,.46), 0 0 30px rgba(var(--pn-gold-rgb),.16) !important;}
+body.category article:hover::before,
+body.category .post:hover::before,
+body.category .elementor-post:hover::before,
+body.search article:hover::before,
+body.search .post:hover::before,
+body.search .ast-article-post:hover::before,
+body.search .elementor-post:hover::before{opacity: 1 !important;}
+#africa,
+#asia{contain-intrinsic-size: 0 2600px;}
+/* Let each room reach the bottom of the screen on short pages */
+html:has(body.woocommerce-page),
+html:has(body.single-product),
+html:has(body.post-type-archive-product),
+html:has(body.tax-product_cat),
+html:has(body.woocommerce-account){background: none !important;}
+/* Universal WooCommerce button: one flat gold, one shape. No transform on hover (it blurs small type). */
+.wp-element-button{box-sizing: border-box !important; display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  min-height: var(--pn-ui-control-height) !important; padding: 0 22px !important;
+  border: 1px solid var(--pn-gold) !important; border-radius: var(--pn-button-radius) !important;
+  background: var(--pn-gold) !important; color: var(--pn-button-ink) !important; -webkit-text-fill-color: var(--pn-button-ink) !important;
+  font-family: var(--pn-font-body) !important; font-size: var(--pn-ui-font-size) !important; font-weight: var(--pn-ui-font-weight) !important;
+  font-style: normal !important; font-synthesis: none !important; line-height: 1 !important; letter-spacing: var(--pn-ui-letter-spacing) !important;
+  text-align: center !important; text-decoration: none !important; text-shadow: none !important; text-transform: uppercase !important; white-space: nowrap !important;
+  appearance: none !important; -webkit-appearance: none !important; transform: none !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.22) !important; transition: background 180ms ease, box-shadow 180ms ease !important;}
+.wp-element-button *{color: inherit !important; font: inherit !important; letter-spacing: inherit !important; line-height: inherit !important; text-transform: inherit !important;}
+.wp-element-button:hover{color: var(--pn-button-ink) !important; -webkit-text-fill-color: var(--pn-button-ink) !important;
+  background: var(--pn-gold) !important; background: color-mix(in srgb, var(--pn-gold) 86%, #fff) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.26), 0 0 22px rgba(var(--pn-gold-rgb),0.20) !important;}
+.wp-element-button:focus-visible{outline: 3px solid var(--pn-gold) !important; outline-offset: 3px !important;}
+textarea{box-sizing: border-box !important; width: 100% !important; min-height: 96px !important; padding: 12px 14px !important;
+  border: 1px solid rgba(var(--pn-gold-rgb),0.55) !important; border-radius: 16px !important; background: var(--pn-earth-field) !important;
+  color: var(--pn-text) !important; -webkit-text-fill-color: var(--pn-text) !important; caret-color: var(--pn-gold) !important;
+  font-family: var(--pn-font-body) !important; font-size: 15px !important; font-weight: 400 !important; line-height: 1.55 !important;
+  resize: vertical; box-shadow: none !important; outline: none !important;}
+input::placeholder,
+textarea::placeholder{color: rgba(var(--pn-gold-rgb),0.70) !important; -webkit-text-fill-color: rgba(var(--pn-gold-rgb),0.70) !important;}
+@media (prefers-reduced-motion: reduce){
+body.category article,
+body.category .post,
+body.category .elementor-post,
+body.search article,
+body.search .post,
+body.search .ast-article-post,
+body.search .elementor-post{transition: none !important;}
+}
+/* =========================================================================
+   22. COLLECTION PAGE COMPATIBILITY (#pn-gal)
+   The collection page carries its own styles. These lines stop sitewide
+   rules from leaking into it.
+   ========================================================================= */
+#pn-gal h1,
+#pn-gal h2,
+#pn-gal h3,
+#pn-gal p,
+#pn-gal li{text-shadow: none;}
+#pn-gal a{text-underline-offset: 3px;}
+/* =========================================================================
+   23. MEMBERSHIP PAGES (Paid Memberships Pro) - v1.0 - 2 December 2026
+   Log In, Membership Levels, Checkout, Confirmation, Membership Account, Orders,
+   Billing, Cancel and Your Profile. Each page opens in Earthrise with its title,
+   then ivory paper with paper-white cards. Ink on paper, so every line can be read
+   (the sitewide white text no longer leaks onto the white cards). Gold only for
+   prices and actions. Scoped to .pmpro, the wrapper Paid Memberships Pro prints, and to
+   pages whose content holds it.
+   ========================================================================= */
+body:has(.entry-content > .pmpro),
+.pmpro{--pm-er: #0B3D45; --pm-er2: #082A30; --pm-paper: #F4ECD8; --pm-card: #FFFCF2;
+  --pm-ink: #16252A; --pm-ink2: #4A585C; --pm-hair: rgba(22,37,42,0.13); --pm-hair2: rgba(22,37,42,0.22);
+  --pm-gold: var(--pn-gold, #E3C258); --pm-gold-hi: #EDD27C; --pm-gold-ink: #7A560A; --pm-grgb: 227,194,88;
+  --pm-hd: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  --pm-bd: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);
+  --pm-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 24px 54px -30px rgba(8,42,48,0.42);
+  --pmpro--color--accent: #0B3D45; --pmpro--color--base: #FFFCF2; --pmpro--color--contrast: #16252A;
+  --pmpro--color--border--variation: rgba(22,37,42,0.13);}
+
+/* the ground: Earthrise opening, ivory below */
+body:has(.entry-content > .pmpro) #content,
+body:has(.entry-content > .pmpro) .site-content{background: var(--pm-paper) !important;}
+body:has(.entry-content > .pmpro) #content > .ast-container,
+body:has(.entry-content > .pmpro) #primary,
+body:has(.entry-content > .pmpro) #main,
+body:has(.entry-content > .pmpro) article.page{margin: 0 !important; padding: 0 !important; max-width: none !important; background: transparent !important;}
+body:has(.entry-content > .pmpro) .entry-header{margin: 0 !important; padding: clamp(36px,7vh,80px) clamp(20px,4vw,48px) clamp(30px,5vh,52px) !important; text-align: center;
+  background: radial-gradient(60% 150% at 50% 0%, rgba(var(--pm-grgb),0.17) 0%, transparent 62%), linear-gradient(180deg, var(--pm-er) 0%, var(--pm-er2) 100%) !important;
+  border-bottom: 1px solid rgba(var(--pm-grgb),0.38);}
+body:has(.entry-content > .pmpro) .entry-header::before{content: "Perfect Nations Membership"; display: block; margin: 0 0 14px;
+  font-family: var(--pm-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.32em; line-height: 1.2; text-transform: uppercase; color: var(--pm-gold);}
+body:has(.entry-content > .pmpro) .entry-header .entry-title{margin: 0 auto !important; max-width: 20ch; font-family: var(--pm-hd) !important; font-weight: 600 !important;
+  font-size: clamp(2.3rem,5.2vw,4.1rem) !important; line-height: 0.95 !important; letter-spacing: -0.02em !important;
+  text-transform: none !important; text-shadow: none !important; color: #F5F1E8 !important; -webkit-text-fill-color: #F5F1E8 !important; text-wrap: balance;}
+body:has(.entry-content > .pmpro) .entry-content{margin: 0 !important; padding: clamp(26px,5vh,56px) clamp(16px,4vw,48px) clamp(48px,9vh,104px) !important;
+  color: var(--pm-ink); font-family: var(--pm-bd);}
+
+/* the column: narrow for a form, wide for the levels */
+.pmpro{box-sizing: border-box; max-width: 860px; margin: 0 auto !important; color: var(--pm-ink) !important;
+  font-family: var(--pm-bd); font-size: 1.02rem; line-height: 1.55;}
+.pmpro + .pmpro{margin-top: 20px !important;}
+.pmpro *,
+.pmpro *::before,
+.pmpro *::after{box-sizing: border-box;}
+body.pmpro-login .pmpro{max-width: 460px;}
+body.pmpro-checkout .pmpro,
+body.pmpro-billing .pmpro,
+body.pmpro-member_profile_edit .pmpro{max-width: 780px;}
+body.pmpro-levels .pmpro{max-width: 1180px;}
+
+/* ink on paper (the fix for the faint lines) */
+.pmpro :is(p,li,td,th,dt,dd,label,legend,span,strong,b,em,small,div,h1,h2,h3,h4,h5,caption){color: var(--pm-ink) !important;
+  -webkit-text-fill-color: currentColor; text-shadow: none !important;}
+.pmpro :is(.pmpro_font-small,.pmpro_list_item_label,.pmpro_card_actions,.pmpro_level_description_text,.pmpro_card_actions *){color: var(--pm-ink2) !important;}
+
+/* headings */
+.pmpro :is(h2,h3,.pmpro_section_title,.pmpro_card_title,.pmpro_form_heading){font-family: var(--pm-hd) !important; font-weight: 600 !important;
+  letter-spacing: -0.005em !important; text-transform: none !important; line-height: 1.08 !important;}
+.pmpro .pmpro_section{margin: 0 0 clamp(22px,3vh,34px) !important;}
+.pmpro .pmpro_section_title{margin: 0 0 14px !important; font-size: clamp(1.55rem,2.4vw,2.05rem) !important;}
+.pmpro .pmpro_card_title,
+.pmpro .pmpro_form_heading{margin: 0 !important; font-size: clamp(1.35rem,2vw,1.6rem) !important;}
+.pmpro legend.pmpro_form_legend{display: block; width: 100%; margin: 0 0 16px !important; padding: 0 !important; border: 0 !important;}
+.pmpro fieldset{margin: 0 !important; padding: 0 !important; border: 0 !important; min-width: 0;}
+
+/* cards */
+.pmpro .pmpro_card{position: relative; margin: 0 0 18px !important; padding: 0 !important; overflow: hidden;
+  background: var(--pm-card) !important; border: 1px solid var(--pm-hair) !important; border-radius: 18px !important; box-shadow: var(--pm-shadow) !important;}
+.pmpro .pmpro_card > .pmpro_card_title{padding: clamp(20px,2.4vw,26px) clamp(20px,2.6vw,30px) 0 !important;}
+.pmpro .pmpro_card_content{padding: clamp(18px,2.2vw,24px) clamp(20px,2.6vw,30px) !important;}
+.pmpro .pmpro_card_content > :first-child{margin-top: 0 !important;}
+.pmpro .pmpro_card_content > :last-child{margin-bottom: 0 !important;}
+.pmpro .pmpro_card_actions{display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 0 !important;
+  padding: 14px clamp(20px,2.6vw,30px) !important; border-top: 1px solid var(--pm-hair); background: rgba(244,236,216,0.55) !important; font-size: 0.95rem;}
+.pmpro .pmpro_card_action_separator{display: none !important;}
+.pmpro .pmpro_spacer{height: 12px;}
+
+/* links and plain buttons */
+.pmpro a:not(.pmpro_btn){color: var(--pm-er) !important; -webkit-text-fill-color: var(--pm-er); font-weight: 600;
+  text-decoration: underline !important; text-decoration-color: rgba(var(--pm-grgb),0.95) !important; text-decoration-thickness: 1.5px; text-underline-offset: 4px;}
+.pmpro a:not(.pmpro_btn):hover{color: var(--pm-er2) !important; text-decoration-thickness: 2.5px;}
+.pmpro :is(.pmpro_btn-plain,.pmpro_btn-print){appearance: none; -webkit-appearance: none; display: inline-flex; align-items: center; gap: 8px;
+  min-height: 0 !important; margin: 0 !important; padding: 6px 0 !important; border: 0 !important; border-radius: 0 !important;
+  background: none !important; box-shadow: none !important; cursor: pointer;
+  color: var(--pm-ink2) !important; -webkit-text-fill-color: var(--pm-ink2) !important; font-family: var(--pm-hd) !important; font-size: 0.8rem !important;
+  font-weight: 700 !important; letter-spacing: 0.14em !important; text-transform: uppercase !important; line-height: 1.2 !important;}
+.pmpro :is(.pmpro_btn-plain,.pmpro_btn-print):hover{color: var(--pm-er) !important; -webkit-text-fill-color: var(--pm-er) !important;}
+
+/* the action: one gold pill */
+.pmpro :is(.pmpro_btn:not(.pmpro_btn-plain):not(.pmpro_btn-print),input[type="submit"],button[type="submit"],.button-primary){appearance: none; -webkit-appearance: none;
+  box-sizing: border-box !important; display: inline-flex !important; align-items: center; justify-content: center; gap: 12px;
+  width: auto; height: auto !important; min-height: 50px !important; margin: 0 !important; padding: 15px 30px 13px !important;
+  border: 1px solid var(--pm-gold) !important; border-radius: 999px !important; background: var(--pm-gold) !important;
+  color: #1A140C !important; -webkit-text-fill-color: #1A140C !important; font-family: var(--pm-hd) !important; font-size: 0.9rem !important;
+  font-weight: 700 !important; letter-spacing: 0.2em !important; line-height: 1 !important; text-transform: uppercase !important;
+  text-decoration: none !important; text-shadow: none !important; white-space: nowrap; cursor: pointer;
+  box-shadow: 0 14px 30px -14px rgba(122,86,10,0.75) !important; transform: none; transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease !important;}
+.pmpro a.pmpro_btn:not(.pmpro_btn-plain)::after{content: "\2192"; letter-spacing: 0; transition: transform 0.2s ease;}
+.pmpro :is(.pmpro_btn:not(.pmpro_btn-plain):not(.pmpro_btn-print),input[type="submit"],button[type="submit"],.button-primary):hover{background: var(--pm-gold-hi) !important;
+  border-color: var(--pm-gold-hi) !important; transform: translateY(-1px); box-shadow: 0 18px 34px -14px rgba(122,86,10,0.85) !important;}
+.pmpro a.pmpro_btn:not(.pmpro_btn-plain):hover::after{transform: translateX(4px);}
+.pmpro :is(a,button,input,select,textarea):focus-visible{outline: 3px solid rgba(var(--pm-grgb),0.9) !important; outline-offset: 3px !important;}
+
+/* fields */
+.pmpro :is(label,.pmpro_form_label){display: block; margin: 0 0 7px !important; font-family: var(--pm-hd) !important; font-size: 0.78rem !important;
+  font-weight: 700 !important; letter-spacing: 0.16em !important; line-height: 1.2 !important; text-transform: uppercase !important; color: var(--pm-ink2) !important;}
+.pmpro :is(input[type="text"],input[type="email"],input[type="password"],input[type="tel"],input[type="number"],input[type="url"],input[type="search"],select,textarea){
+  box-sizing: border-box !important; display: block; width: 100% !important; max-width: none !important; height: auto !important; min-height: 50px !important;
+  margin: 0 !important; padding: 12px 16px !important; border: 1px solid var(--pm-hair2) !important; border-radius: 12px !important;
+  background: #FFFFFF !important; color: var(--pm-ink) !important; -webkit-text-fill-color: var(--pm-ink) !important; caret-color: var(--pm-er) !important;
+  font-family: var(--pm-bd) !important; font-size: 16px !important; font-weight: 500 !important; line-height: 1.3 !important; letter-spacing: 0 !important;
+  text-transform: none !important; box-shadow: 0 1px 2px rgba(22,37,42,0.06) inset !important; outline: none !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;}
+.pmpro textarea{min-height: 110px !important; resize: vertical;}
+.pmpro :is(input,select,textarea):focus{border-color: var(--pm-er) !important; box-shadow: 0 0 0 3px rgba(var(--pm-grgb),0.5) !important;}
+.pmpro :is(input,textarea)::placeholder{color: rgba(22,37,42,0.42) !important; -webkit-text-fill-color: rgba(22,37,42,0.42) !important;}
+.pmpro input[type="checkbox"],
+.pmpro input[type="radio"]{width: 18px !important; height: 18px !important; min-height: 0 !important; margin: 0 !important; accent-color: var(--pm-er);}
+.pmpro .pmpro_form_field,
+.pmpro #loginform p{margin: 0 0 16px !important;}
+.pmpro .pmpro_form_fields{display: flex !important; flex-direction: column; gap: 16px !important;}
+.pmpro .pmpro_form_fields .pmpro_form_field{margin: 0 !important;}
+.pmpro .pmpro_cols-2{display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px !important;}
+.pmpro .pmpro_cols-2 > *{margin-left: 0 !important; margin-right: 0 !important; width: auto !important;}
+.pmpro .pmpro_form_fields > .pmpro_cols-2{margin: 0 !important;}
+.pmpro .pmpro_form_field-password{position: relative; display: block !important;}
+.pmpro .pmpro_form_field-password > .pmpro_form_field-password-toggle{position: absolute; top: -6px; right: 0; margin: 0 !important;}
+/* v1.2 (6 Dec 2026): Reset Password and Change Password put the label inside the toggle row, before the box
+   (Paid Memberships Pro 3.x). That row stays in the flow: the label on the left, Show Password on the right, the box
+   below. Only the Checkout toggle (the button alone, after the box) is lifted onto the label line. */
+.pmpro #resetpassform .pmpro_form_field-password > .pmpro_form_field-password-toggle,
+.pmpro .pmpro_form_field-password-toggle:has(> label){position: static !important; display: flex !important; flex-wrap: wrap;
+  align-items: center; justify-content: space-between; gap: 2px 14px; margin: 0 0 7px !important;}
+.pmpro #resetpassform .pmpro_form_field-password-toggle > label,
+.pmpro .pmpro_form_field-password-toggle:has(> label) > label{flex: 1 1 auto; margin: 0 !important;}
+.pmpro .pmpro_form_field-password-toggle .pmpro_btn-password-toggle{flex: none; white-space: nowrap;}
+/* the reset form: one field to a line in the narrow Log In column, the button across the card */
+.pmpro #resetpassform .pmpro_cols-2{grid-template-columns: minmax(0,1fr);}
+.pmpro #resetpassform .pmpro_form_submit{justify-content: stretch;}
+.pmpro #resetpassform .pmpro_form_submit :is(input[type="submit"],button[type="submit"]){width: 100% !important;}
+.pmpro .pmpro_login_wrap > .pmpro_card_content{position: relative;}
+.pmpro .pmpro_login_wrap > .pmpro_card_content > .pmpro_form_field-password-toggle{position: absolute; top: calc(clamp(18px,2.2vw,24px) + 83px);
+  right: clamp(20px,2.6vw,30px); margin: 0 !important;}
+.pmpro .pmpro_hidden{display: none !important;}
+.pmpro :is(.login-remember,.pmpro_form_field-checkbox) label,
+.pmpro label:has(> input[type="checkbox"]){display: inline-flex !important; align-items: center; gap: 10px; margin: 0 !important;
+  font-family: var(--pm-bd) !important; font-size: 0.98rem !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--pm-ink) !important;}
+.pmpro :is(.login-submit,.pmpro_form_submit){display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px 18px; margin: 6px 0 0 !important;}
+.pmpro .login-submit :is(input[type="submit"]){width: 100% !important;}
+.pmpro #pmpro_processing_message{order: -1; font-family: var(--pm-hd); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem; color: var(--pm-ink2) !important;}
+
+/* lists and tables */
+.pmpro :is(ul,ol).pmpro_list{margin: 0 !important; padding: 0 !important; list-style: none !important;}
+.pmpro .pmpro_list_item{margin: 0 !important; padding: 0 0 12px !important;}
+.pmpro .pmpro_list-with-labels.pmpro_cols-2{gap: 4px 28px !important;}
+.pmpro .pmpro_list_item_label{display: block; margin: 0 0 4px; font-family: var(--pm-hd) !important; font-size: 0.74rem !important; font-weight: 700 !important;
+  letter-spacing: 0.16em !important; text-transform: uppercase !important; line-height: 1.2;}
+.pmpro table{width: 100% !important; margin: 0 !important; border: 0 !important; border-collapse: collapse !important; background: transparent !important;}
+.pmpro table :is(th,td){padding: 12px 10px !important; border: 0 !important; border-bottom: 1px solid var(--pm-hair) !important;
+  background: transparent !important; text-align: left; vertical-align: top; font-size: 1rem; font-weight: 500;}
+.pmpro table :is(th,td):first-child{padding-left: 0 !important;}
+.pmpro table :is(th,td):last-child{padding-right: 0 !important; text-align: right;}
+.pmpro table thead th{font-family: var(--pm-hd) !important; font-size: 0.74rem !important; font-weight: 700 !important; letter-spacing: 0.16em !important;
+  text-transform: uppercase !important; color: var(--pm-ink2) !important; border-bottom: 1px solid var(--pm-hair2) !important;}
+.pmpro table tfoot td{border-bottom: 0 !important; font-family: var(--pm-hd); font-size: 1.15rem; font-weight: 700;}
+.pmpro table tbody th p{margin: 4px 0 0 !important;}
+
+/* tags and messages */
+.pmpro .pmpro_tag{display: inline-flex; align-items: center; margin-left: 10px; padding: 4px 11px 3px !important; vertical-align: middle;
+  border-radius: 999px; font-family: var(--pm-hd) !important; font-size: 0.7rem !important; font-weight: 700 !important; letter-spacing: 0.18em !important;
+  line-height: 1.2; text-transform: uppercase; background: #E4F0E4 !important; border: 1px solid rgba(29,91,51,0.28); color: #1D5B33 !important; -webkit-text-fill-color: #1D5B33 !important;}
+.pmpro :is(.pmpro_tag-alert,.pmpro_tag-error){background: #F6E3DC !important; border-color: rgba(138,58,34,0.3); color: #8A3A22 !important; -webkit-text-fill-color: #8A3A22 !important;}
+.pmpro_message,
+.pmpro .pmpro_message{margin: 0 0 18px !important; padding: 14px 18px !important; border: 1px solid var(--pm-hair) !important; border-left: 4px solid var(--pm-er) !important;
+  border-radius: 12px !important; background: var(--pm-card) !important; color: var(--pm-ink) !important; font-size: 0.98rem; box-shadow: none !important;}
+body:has(.entry-content > .pmpro) :is(.pmpro_message,.pmpro_message *){color: var(--pm-ink) !important; -webkit-text-fill-color: var(--pm-ink) !important;}
+.pmpro_message.pmpro_error{border-left-color: #8A3A22 !important; background: #FBEDE7 !important;}
+.pmpro_message.pmpro_success{border-left-color: #1D5B33 !important; background: #EEF6EE !important;}
+.pmpro_message.pmpro_alert{border-left-color: #6E4A14 !important; background: #FBF3DF !important;}
+.pmpro .pmpro_actions_nav{display: flex !important; flex-wrap: wrap; flex-direction: row !important; justify-content: space-between !important;
+  align-items: center; gap: 10px 20px; margin: 6px 0 0 !important;}
+.pmpro .pmpro_actions_nav-left{order: 1;}
+.pmpro .pmpro_actions_nav-right{order: 2; margin-left: auto;}
+
+/* Log In: one card, the button across it */
+body.pmpro-login .pmpro .pmpro_card_actions{justify-content: center;}
+
+/* Levels: the table becomes cards, the Investor Portal stands out as on the Membership page */
+body.pmpro-levels .pmpro .pmpro_level_group{overflow: visible; background: transparent !important; border: 0 !important; box-shadow: none !important;}
+body.pmpro-levels .pmpro .pmpro_level_group > .pmpro_card_content{padding: 0 !important;}
+body.pmpro-levels .pmpro .pmpro_levels_table,
+body.pmpro-levels .pmpro .pmpro_levels_table :is(tbody,tr,th,td){display: block; width: auto !important;}
+body.pmpro-levels .pmpro .pmpro_levels_table thead{position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;}
+body.pmpro-levels .pmpro .pmpro_levels_table tbody{display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: clamp(14px,2vw,22px); counter-reset: pmlvl;}
+body.pmpro-levels .pmpro tr.pmpro_level{counter-increment: pmlvl; position: relative; display: flex; flex-direction: column; gap: 10px; margin: 0;
+  padding: clamp(24px,2.6vw,32px) clamp(22px,2.4vw,28px) clamp(22px,2.4vw,26px);
+  background: var(--pm-card); border: 1px solid var(--pm-hair); border-radius: 18px; box-shadow: var(--pm-shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;}
+body.pmpro-levels .pmpro tr.pmpro_level:hover{transform: translateY(-3px); box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 30px 60px -30px rgba(8,42,48,0.55);}
+body.pmpro-levels .pmpro tr.pmpro_level::before{content: "0" counter(pmlvl); font-family: var(--pm-hd); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.3em; color: var(--pm-ink2);}
+body.pmpro-levels .pmpro tr.pmpro_level :is(th,td){padding: 0 !important; border: 0 !important; text-align: left !important;}
+body.pmpro-levels .pmpro tr.pmpro_level :is(th,td)::before{content: none !important; display: none !important;}
+body.pmpro-levels .pmpro tr.pmpro_level th{font-family: var(--pm-hd) !important; font-size: clamp(1.75rem,2.4vw,2.15rem) !important; font-weight: 600 !important; line-height: 1 !important; letter-spacing: -0.01em;}
+body.pmpro-levels .pmpro .pmpro_level-price{margin: 2px 0 0 !important; padding: 12px 0 0 !important; border-top: 1px solid var(--pm-hair);
+  font-family: var(--pm-hd); font-size: 1.05rem; font-weight: 600; color: var(--pm-ink2) !important;}
+body.pmpro-levels .pmpro .pmpro_level-price strong{color: var(--pm-gold-ink) !important; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.005em;}
+body.pmpro-levels .pmpro tr.pmpro_level td:last-child{margin-top: auto; padding-top: 16px !important;}
+body.pmpro-levels .pmpro tr.pmpro_level .pmpro_btn{width: 100% !important;}
+body.pmpro-levels .pmpro tr#pmpro_level-2{border-color: rgba(var(--pm-grgb),0.85);
+  background: radial-gradient(90% 70% at 100% 0%, rgba(var(--pm-grgb),0.22) 0%, transparent 60%), linear-gradient(170deg, var(--pm-er) 0%, var(--pm-er2) 100%);
+  box-shadow: 0 30px 64px -28px rgba(8,42,48,0.75);}
+body.pmpro-levels .pmpro tr#pmpro_level-2 :is(th,td,p,span),
+body.pmpro-levels .pmpro tr#pmpro_level-2::before{color: #F5F1E8 !important; -webkit-text-fill-color: #F5F1E8;}
+body.pmpro-levels .pmpro tr#pmpro_level-2::before{color: var(--pm-gold) !important;}
+body.pmpro-levels .pmpro tr#pmpro_level-2 .pmpro_level-price{border-top-color: rgba(245,241,232,0.18); color: rgba(245,241,232,0.8) !important;}
+body.pmpro-levels .pmpro tr#pmpro_level-2 .pmpro_level-price strong{color: var(--pm-gold) !important; -webkit-text-fill-color: var(--pm-gold);}
+
+/* Checkout: the level in focus, the price in gold ink */
+body.pmpro-checkout .pmpro #pmpro_pricing_fields{border-top: 4px solid var(--pm-er) !important;}
+body.pmpro-checkout .pmpro .pmpro_level_name_text strong{font-family: var(--pm-hd); font-size: 1.25rem; font-weight: 700;}
+body.pmpro-checkout .pmpro .pmpro_level_description_text{margin: 10px 0 0; padding: 12px 0 0; border-top: 1px solid var(--pm-hair); font-size: 0.98rem; line-height: 1.55;}
+body.pmpro-checkout .pmpro #pmpro_level_cost{margin: 14px 0 0; padding: 14px 18px; border-radius: 12px; background: rgba(244,236,216,0.7);}
+body.pmpro-checkout .pmpro #pmpro_level_cost p{margin: 0 !important;}
+body.pmpro-checkout .pmpro #pmpro_level_cost strong{color: var(--pm-gold-ink) !important; font-family: var(--pm-hd); font-size: 1.4rem; font-weight: 700;}
+
+/* Confirmation and Orders: the thank-you note, then the receipt */
+body.pmpro-confirmation .pmpro section[id^="pmpro_confirmation"]{padding: clamp(18px,2.2vw,24px) clamp(20px,2.6vw,30px) !important; border: 1px solid var(--pm-hair);
+  border-left: 4px solid #1D5B33; border-radius: 18px; background: var(--pm-card); box-shadow: var(--pm-shadow);}
+body.pmpro-confirmation .pmpro section[id^="pmpro_confirmation"] p{margin: 0 0 10px !important;}
+body.pmpro-confirmation .pmpro section[id^="pmpro_confirmation"] p:last-child{margin: 0 !important;}
+.pmpro #pmpro_order_single .pmpro_card > .pmpro_card_actions{position: absolute; top: 0; right: 0; justify-content: flex-end; padding: 16px 22px !important;
+  border: 0 !important; background: transparent !important;}
+.pmpro #pmpro_order_single .pmpro_card_title{display: flex !important; flex-wrap: wrap; align-items: center; justify-content: flex-start !important;
+  gap: 8px 12px; padding-right: 210px !important;}
+.pmpro #pmpro_order_single .pmpro_card_title .pmpro_tag{margin: 0 !important;}
+.pmpro #pmpro_order_single-items > h3{margin: 6px 0 4px !important; font-size: clamp(1.25rem,1.8vw,1.45rem) !important;}
+
+/* Account: the welcome with the photo */
+.pmpro .pmpro_heading-with-avatar{display: flex !important; align-items: center; gap: 14px;}
+.pmpro .pmpro_heading-with-avatar img{width: 48px; height: 48px; border-radius: 50%; border: 2px solid rgba(var(--pm-grgb),0.85);}
+
+/* phones */
+@media (max-width: 640px){
+body:has(.entry-content > .pmpro) .entry-header{padding: 30px 18px 26px !important;}
+body:has(.entry-content > .pmpro) .entry-header::before{font-size: 0.66rem; letter-spacing: 0.26em; margin-bottom: 10px;}
+body:has(.entry-content > .pmpro) .entry-content{padding: 20px 14px 56px !important;}
+.pmpro{font-size: 1rem;}
+.pmpro .pmpro_cols-2,
+.pmpro .pmpro_list-with-labels.pmpro_cols-2{grid-template-columns: minmax(0,1fr);}
+.pmpro :is(.pmpro_form_submit,.login-submit) :is(input[type="submit"],button[type="submit"]),
+.pmpro .pmpro_btn:not(.pmpro_btn-plain):not(.pmpro_btn-print){width: 100% !important;}
+.pmpro :is(.pmpro_form_submit,.login-submit){justify-content: stretch;}
+.pmpro #pmpro_submit_span{display: block; flex: 1 1 100%;}
+.pmpro #pmpro_order_single .pmpro_card > .pmpro_card_actions{position: static; justify-content: flex-start; padding: 14px 20px 0 !important;}
+.pmpro #pmpro_order_single .pmpro_card_title{padding-right: 20px !important;}
+.pmpro .pmpro_actions_nav{flex-direction: column !important; align-items: flex-start;}
+.pmpro .pmpro_actions_nav-right{margin-left: 0;}
+body.pmpro-levels .pmpro .pmpro_levels_table tbody{gap: 12px;}
+}
+@media (prefers-reduced-motion: reduce){
+.pmpro *{transition: none !important;}
+body.pmpro-levels .pmpro tr.pmpro_level:hover{transform: none;}
+}
+
+/* =========================================================================
+   24. THE PERFECT NATIONS DESIGN STUDIO (BuddyPress) - v1.0 - 6 December 2026
+   The community of Co-Designers: the Studio feed, the Co-Designers, the nation
+   Design Studios, each profile, messages, invitations, and the sign-up an
+   invitation opens. Earthrise opening with the page title, ivory paper below,
+   paper-white cards and ink text. Gold only for actions. Scoped to body.buddypress,
+   the class BuddyPress sets on its own pages.
+   ========================================================================= */
+body.buddypress{--ds-er: #0B3D45; --ds-er2: #082A30; --ds-lg: #0F4C5C; --ds-paper: #F4ECD8; --ds-card: #FFFCF2;
+  --ds-ink: #16252A; --ds-ink2: #4A585C; --ds-hair: rgba(22,37,42,0.13); --ds-hair2: rgba(22,37,42,0.22);
+  --ds-gold: var(--pn-gold, #E3C258); --ds-gold-hi: #EDD27C; --ds-grgb: 227,194,88;
+  --ds-hd: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  --ds-bd: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);}
+body.buddypress #content,
+body.buddypress .site-content{background: var(--ds-paper) !important;}
+body.buddypress #content > .ast-container,
+body.buddypress #primary,
+body.buddypress #main,
+body.buddypress article.page{margin: 0 !important; padding: 0 !important; max-width: none !important; background: transparent !important;}
+body.buddypress .entry-header{margin: 0 !important; padding: clamp(32px,6vh,68px) clamp(20px,4vw,48px) clamp(26px,4vh,44px) !important; text-align: center;
+  background: radial-gradient(60% 150% at 50% 0%, rgba(var(--ds-grgb),0.16) 0%, transparent 62%), linear-gradient(180deg, var(--ds-er) 0%, var(--ds-er2) 100%) !important;
+  border-bottom: 1px solid rgba(var(--ds-grgb),0.38);}
+body.buddypress .entry-header::before{content: "The Perfect Nations Design Studio"; display: block; margin: 0 0 12px;
+  font-family: var(--ds-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.32em; line-height: 1.2; text-transform: uppercase; color: var(--ds-gold);}
+body.buddypress .entry-header .entry-title{margin: 0 auto !important; max-width: 22ch; font-family: var(--ds-hd) !important; font-weight: 600 !important;
+  font-size: clamp(2.2rem,5vw,4rem) !important; line-height: 0.95 !important; letter-spacing: -0.02em; color: #F5F1E8 !important; text-transform: none !important;}
+body.buddypress .entry-content{margin: 0 !important;}
+body.buddypress #buddypress{max-width: 1180px; margin: 0 auto !important; padding: clamp(20px,3.4vh,36px) clamp(16px,4vw,40px) clamp(40px,7vh,72px) !important;
+  font-family: var(--ds-bd); font-size: 1rem; line-height: 1.5; color: var(--ds-ink);}
+body.buddypress #buddypress p,
+body.buddypress #buddypress li,
+body.buddypress #buddypress label,
+body.buddypress #buddypress span,
+body.buddypress #buddypress td,
+body.buddypress #buddypress th{color: var(--ds-ink);}
+body.buddypress #buddypress h1,
+body.buddypress #buddypress h2,
+body.buddypress #buddypress h3,
+body.buddypress #buddypress h4{font-family: var(--ds-hd) !important; font-weight: 600; line-height: 1.05; color: var(--ds-er) !important; text-transform: none !important; text-shadow: none !important;}
+body.buddypress #buddypress a{color: var(--ds-er); text-decoration: none; border-bottom: 1px solid rgba(11,61,69,0.25);}
+body.buddypress #buddypress a:hover{border-bottom-color: var(--ds-er);}
+body.buddypress #buddypress .bp-navs a,
+body.buddypress #buddypress .item-avatar a,
+body.buddypress #buddypress .activity-avatar a,
+body.buddypress #buddypress a.button,
+body.buddypress #buddypress .button a{border-bottom: 0;}
+
+/* the tabs */
+body.buddypress #buddypress .bp-navs{background: transparent; border: 0;}
+body.buddypress #buddypress .bp-navs ul{display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 14px; border: 0;}
+body.buddypress #buddypress .bp-navs ul li{margin: 0; border: 0; background: transparent;}
+body.buddypress #buddypress .bp-navs ul li a{display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 9px 16px 8px !important; border-radius: 999px;
+  border: 1px solid var(--ds-hair2) !important; background: var(--ds-card); color: var(--ds-er) !important;
+  font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;}
+body.buddypress #buddypress .bp-navs ul li.selected a,
+body.buddypress #buddypress .bp-navs ul li.current a,
+body.buddypress #buddypress .bp-navs ul li a:hover{background: var(--ds-er) !important; border-color: var(--ds-er) !important; color: #F5F1E8 !important;}
+body.buddypress #buddypress .bp-navs ul li .count{background: rgba(var(--ds-grgb),0.9); color: #1A140C; border: 0; border-radius: 999px; padding: 1px 7px; font-size: 0.72rem;}
+
+/* the cards: the feed, the lists and each header */
+body.buddypress #buddypress .bp-list,
+body.buddypress #buddypress .activity-list{border: 0 !important; padding: 0; background: transparent;}
+body.buddypress #buddypress .bp-list > li,
+body.buddypress #buddypress .activity-list > li{margin: 0 0 12px !important; padding: 16px 18px !important; border: 1px solid var(--ds-hair) !important; border-radius: 14px;
+  background: var(--ds-card) !important; box-shadow: 0 14px 34px -24px rgba(8,42,48,0.4);}
+body.buddypress #buddypress #item-header,
+body.buddypress #buddypress #whats-new-form{padding: 18px 20px; margin-bottom: 16px; border: 1px solid var(--ds-hair); border-radius: 16px; background: var(--ds-card);}
+body.buddypress #buddypress .item-avatar img,
+body.buddypress #buddypress .activity-avatar img,
+body.buddypress #buddypress img.avatar{border-radius: 50% !important;}
+body.buddypress #buddypress .activity-header,
+body.buddypress #buddypress .activity-header p{font-size: 0.95rem; color: var(--ds-ink2);}
+body.buddypress #buddypress .activity-inner{font-size: 1.02rem; line-height: 1.5;}
+body.buddypress #buddypress .item-title,
+body.buddypress #buddypress .list-title{font-family: var(--ds-hd); font-size: 1.3rem; font-weight: 600;}
+body.buddypress #buddypress .item-meta,
+body.buddypress #buddypress .activity .time-since{font-size: 0.86rem; color: var(--ds-ink2);}
+body.buddypress #buddypress .pn-invited-by{margin: 4px 0 8px; font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ds-ink2);}
+
+/* the fields and the actions */
+body.buddypress #buddypress input[type="text"],
+body.buddypress #buddypress input[type="email"],
+body.buddypress #buddypress input[type="password"],
+body.buddypress #buddypress input[type="search"],
+body.buddypress #buddypress input[type="url"],
+body.buddypress #buddypress textarea,
+body.buddypress #buddypress select{min-height: 44px; padding: 10px 12px; border: 1px solid var(--ds-hair2) !important; border-radius: 10px; background: #FFFFFF; color: var(--ds-ink);
+  font-family: var(--ds-bd); font-size: 1rem; box-shadow: none;}
+body.buddypress #buddypress input:focus,
+body.buddypress #buddypress textarea:focus,
+body.buddypress #buddypress select:focus{outline: 2px solid rgba(11,61,69,0.45); outline-offset: 1px;}
+body.buddypress #buddypress .button,
+body.buddypress #buddypress a.button,
+body.buddypress #buddypress button,
+body.buddypress #buddypress input[type="submit"],
+body.buddypress #buddypress input[type="button"]{display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 10px 20px 9px !important;
+  border-radius: 999px !important; border: 1px solid var(--ds-gold) !important; background: var(--ds-gold) !important; color: #1A140C !important;
+  font-family: var(--ds-hd) !important; font-size: 0.8rem !important; font-weight: 700 !important; letter-spacing: 0.16em; text-transform: uppercase; line-height: 1; box-shadow: none !important;}
+body.buddypress #buddypress .button:hover,
+body.buddypress #buddypress button:hover,
+body.buddypress #buddypress input[type="submit"]:hover{background: var(--ds-gold-hi) !important;}
+body.buddypress #buddypress .bp-feedback{border-radius: 12px; border: 1px solid var(--ds-hair); background: var(--ds-card); color: var(--ds-ink);}
+
+@media (max-width: 600px){
+  body.buddypress .entry-header .entry-title{font-size: 2.3rem !important;}
+  body.buddypress #buddypress .bp-navs ul{flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px;}
+  body.buddypress #buddypress .bp-navs ul li a{white-space: nowrap;}
+  body.buddypress #buddypress .bp-list > li,
+  body.buddypress #buddypress .activity-list > li{padding: 13px 14px !important;}
+}
+
+/* 24b. the band that opens every page of the Design Studio (Live Pages 1.9.1), and the post box */
+body.buddypress .pn-ds-head{position: relative; box-sizing: border-box; width: 100vw; margin: 0 0 clamp(16px,3vh,28px) calc(50% - 50vw);
+  padding: clamp(28px,5vh,56px) clamp(16px,4vw,40px) 0; color: #F5F1E8; text-align: left;
+  background: radial-gradient(55% 140% at 85% 0%, rgba(var(--ds-grgb),0.16) 0%, transparent 62%), linear-gradient(180deg, var(--ds-er) 0%, var(--ds-er2) 100%);
+  border-bottom: 1px solid rgba(var(--ds-grgb),0.38);}
+body.buddypress .pn-ds-head__in{max-width: 1180px; margin: 0 auto;}
+body.buddypress .pn-ds-head .pn-ds-eb{display: flex; align-items: center; gap: 12px; margin: 0;
+  font-family: var(--ds-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.3em; line-height: 1.2; text-transform: uppercase;}
+body.buddypress .pn-ds-head .pn-ds-eb::before{content: ""; width: 26px; height: 1px; flex: none; background: rgba(var(--ds-grgb),0.7);}
+body.buddypress .pn-ds-head .pn-ds-eb a{color: var(--ds-gold); text-decoration: none; border: 0;}
+body.buddypress .pn-ds-head .pn-ds-title{margin: 10px 0 0 !important; max-width: 24ch; font-family: var(--ds-hd) !important; font-weight: 600 !important;
+  font-size: clamp(2.1rem,5vw,3.8rem) !important; line-height: 0.95 !important; letter-spacing: -0.02em; color: #F5F1E8 !important; text-transform: none !important; text-shadow: none !important;}
+body.buddypress .pn-ds-head .pn-ds-line{margin: 12px 0 0; max-width: 56ch; font-size: 1.05rem; line-height: 1.45; color: rgba(245,241,232,0.84);}
+body.buddypress .pn-ds-nav{display: flex; gap: 2px 6px; margin-top: clamp(16px,3vh,26px); overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;}
+body.buddypress .pn-ds-nav::-webkit-scrollbar{display: none;}
+body.buddypress .pn-ds-nav a{flex: none; padding: 12px 12px 11px; border-bottom: 2px solid transparent; color: rgba(245,241,232,0.76) !important; text-decoration: none;
+  font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap;}
+body.buddypress .pn-ds-nav a:hover,
+body.buddypress .pn-ds-nav a.is-on{color: #F5F1E8 !important; border-bottom-color: var(--ds-gold);}
+body.buddypress .pn-ds-head:not(:has(.pn-ds-nav)){padding-bottom: clamp(24px,4vh,40px);}
+body.buddypress #buddypress textarea,
+body.buddypress #buddypress #whats-new,
+body.buddypress #buddypress #whats-new-form textarea{background: #FFFFFF !important; color: var(--ds-ink) !important; border: 1px solid var(--ds-hair2) !important; border-radius: 12px !important;}
+body.buddypress #buddypress textarea::placeholder,
+body.buddypress #buddypress input::placeholder{color: var(--ds-ink2) !important; opacity: 1;}
+body.buddypress #buddypress .bp-navs ul li a{border-bottom: 1px solid var(--ds-hair2) !important;}
+
+/* 24c. the band right under the site header; its words in ivory and gold, over the Studio's ink rules (v1.5) */
+body.buddypress #content,
+body.buddypress .site-content{padding-top: 0 !important;}
+body.buddypress #buddypress:has(> .pn-ds-head){padding-top: 0 !important;}
+body.buddypress #buddypress .pn-ds-head .pn-ds-title{color: #F5F1E8 !important;}
+body.buddypress #buddypress .pn-ds-head .pn-ds-eb a{color: var(--ds-gold) !important; border-bottom: 0 !important;}
+body.buddypress #buddypress .pn-ds-head .pn-ds-line{color: rgba(245,241,232,0.84) !important;}
+body.buddypress #buddypress .pn-ds-nav a{border-bottom-width: 2px !important; border-bottom-style: solid !important; border-bottom-color: transparent !important;}
+body.buddypress #buddypress .pn-ds-nav a:hover,
+body.buddypress #buddypress .pn-ds-nav a.is-on{border-bottom-color: var(--ds-gold) !important;}
+
+/* =========================================================================
+   24d. THE DESIGN STUDIO IN COLOUR (Live Pages 1.11) - v1.6 - 6 December 2026
+   Preeti Sinha, Founder and Chief Designer: "very attractive, colorful, and with
+   imagery. You can use some of the nation's portraits". The colours are the Nation
+   Portraits' own: saffron, coral, rose, lilac, cobalt, sky, leaf. The band carries a
+   drifting wall of portraits; each nation's studio its portrait; each Co-Designer a
+   cover of portraits, a ring in the portraits' colours and chips.
+   ========================================================================= */
+body.buddypress{--ds-saffron: #E3C258; --ds-coral: #C9A13F; --ds-rose: #F0D68F; --ds-lilac: #B48A2C; --ds-cobalt: #8E6A14; --ds-sky: #EDD27C; --ds-leaf: #D4AF37;
+  --ds-gold-ink: #7E5A0C;
+  --ds-spectrum: linear-gradient(90deg, #7E5A0C 0%, #B48A2C 18%, #E3C258 38%, #FBE7A6 50%, #E3C258 62%, #B48A2C 82%, #7E5A0C 100%);
+  --ds-ring: conic-gradient(from 210deg, #B48A2C, #E3C258, #FBE7A6, #E3C258, #B48A2C, #E3C258, #FBE7A6, #E3C258, #B48A2C);
+  --ds-pad: clamp(16px,4vw,40px);}
+
+/* the band: colour light, the wall of Nation Portraits, the spectrum */
+body.buddypress .pn-ds-head{overflow: hidden; isolation: isolate; padding-bottom: 6px;
+  background: radial-gradient(48% 120% at 0% 100%, rgba(227,194,88,0.16) 0%, transparent 62%), radial-gradient(40% 110% at 38% 0%, rgba(227,194,88,0.12) 0%, transparent 60%),
+    radial-gradient(40% 120% at 100% 100%, rgba(180,138,44,0.22) 0%, transparent 60%), linear-gradient(180deg, var(--ds-er) 0%, var(--ds-er2) 100%);}
+body.buddypress .pn-ds-head .pn-ds-head__in{position: relative; z-index: 2;}
+body.buddypress .pn-ds-head--wall{min-height: clamp(300px,40vh,400px); display: flex; flex-direction: column; justify-content: flex-end; padding-top: clamp(48px,8vh,88px);}
+body.buddypress .pn-ds-head--wall .pn-ds-head__in{width: 100%;}
+body.buddypress .pn-ds-head--wall .pn-ds-title{font-size: clamp(2.4rem,5.6vw,4.6rem) !important; max-width: 13ch;}
+body.buddypress .pn-ds-head--wall .pn-ds-line{max-width: 40ch; font-size: clamp(1rem,1.3vw,1.18rem);}
+body.buddypress .pn-ds-wall{position: absolute; z-index: 1; top: 0; right: 0; bottom: 0; width: min(66%,980px); overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 30%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 30%, #000 100%);}
+body.buddypress .pn-ds-wall::after{content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,42,48,0) 55%, rgba(8,42,48,0.78) 100%);}
+body.buddypress .pn-ds-wall__tilt{position: absolute; top: -34%; bottom: -34%; left: -8%; right: -12%; display: flex; flex-direction: column; justify-content: center; gap: 14px; transform: rotate(-8deg);}
+body.buddypress .pn-ds-wall__run{display: flex; width: max-content; animation: pn-ds-drift 90s linear infinite; will-change: transform;}
+body.buddypress .pn-ds-wall__row--2 .pn-ds-wall__run{animation-direction: reverse; animation-duration: 110s; margin-left: -60px;}
+body.buddypress .pn-ds-wall__row--3 .pn-ds-wall__run{animation-duration: 76s; margin-left: -130px;}
+body.buddypress .pn-ds-wall img{display: block; flex: none; width: clamp(108px,10.5vw,150px) !important; height: clamp(108px,10.5vw,150px) !important; max-width: none !important; margin: 0 14px 0 0;
+  object-fit: cover; border-radius: 18px; border: 2px solid rgba(245,241,232,0.16); box-shadow: 0 22px 40px -22px rgba(0,0,0,0.7);}
+@keyframes pn-ds-drift{from{transform: translate3d(0,0,0);} to{transform: translate3d(-50%,0,0);}}
+body.buddypress .pn-ds-spectrum{position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: 5px; background: var(--ds-spectrum);}
+body.buddypress .pn-ds-head--item{padding-top: clamp(16px,2.6vh,26px);}
+body.buddypress .pn-ds-head--item .pn-ds-nav{margin-top: clamp(8px,1.4vh,14px);}
+
+/* the Studio's menu: a colour for each place */
+body.buddypress .pn-ds-nav{gap: 2px 4px;}
+body.buddypress .pn-ds-nav{box-shadow: none !important; border: 0 !important; background: transparent !important;}
+body.buddypress .pn-ds-nav a{--c: var(--ds-saffron); display: inline-flex; align-items: center; gap: 9px;}
+body.buddypress .pn-ds-nav a:nth-child(2){--c: var(--ds-coral);}
+body.buddypress .pn-ds-nav a:nth-child(3){--c: var(--ds-rose);}
+body.buddypress .pn-ds-nav a:nth-child(4){--c: var(--ds-sky);}
+body.buddypress .pn-ds-nav a:nth-child(5){--c: var(--ds-leaf);}
+body.buddypress .pn-ds-nav a:nth-child(6){--c: var(--ds-lilac);}
+body.buddypress .pn-ds-nav a::before{content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px rgba(245,241,232,0.08);}
+body.buddypress #buddypress .pn-ds-nav a:hover,
+body.buddypress #buddypress .pn-ds-nav a.is-on{border-bottom-color: var(--c) !important; color: #F5F1E8 !important;}
+body.buddypress #buddypress .pn-ds-nav a.is-on::before{box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 30%, transparent);}
+
+/* the head of a Co-Designer's page and of a nation's studio */
+body.buddypress #buddypress #item-header.users-header,
+body.buddypress #buddypress #item-header.groups-header{position: relative; padding: 0 !important; margin: 0 0 clamp(16px,2.6vh,26px) !important; border: 0 !important; background: transparent !important; box-shadow: none !important;}
+body.buddypress #buddypress #cover-image-container{position: relative !important; min-height: 0 !important; padding: 0 !important; border-radius: 24px; overflow: hidden; isolation: isolate;
+  background: var(--ds-card); border: 1px solid var(--ds-hair); box-shadow: 0 34px 70px -46px rgba(8,42,48,0.6);}
+body.buddypress #buddypress #header-cover-image{--h: clamp(150px,22vw,260px); position: relative !important; top: auto !important; left: auto !important; width: 100% !important; height: var(--h) !important;
+  margin: 0 !important; background-color: var(--ds-er); background-size: cover; background-position: center;}
+body.buddypress #buddypress #header-cover-image::after{content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(180deg, rgba(8,42,48,0) 50%, rgba(8,42,48,0.45) 100%);}
+body.buddypress #buddypress #item-header-cover-image{--ov: clamp(54px,6.4vw,92px); position: static !important; display: flex; align-items: flex-start; gap: clamp(16px,2.6vw,30px);
+  min-height: 0 !important; margin: calc(-1 * var(--ov)) 0 0 !important; padding: 0 clamp(16px,3vw,34px) clamp(18px,2.6vw,28px) !important;}
+body.buddypress #buddypress #item-header-avatar{position: relative !important; z-index: 4; flex: none; float: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; top: auto !important; left: auto !important;}
+body.buddypress #buddypress #item-header-avatar a{display: block; padding: 5px; border-radius: 50%; background: var(--ds-ring); box-shadow: 0 22px 44px -18px rgba(8,42,48,0.65); border: 0 !important;}
+body.buddypress #buddypress #item-header-avatar img{display: block; float: none !important; position: static !important; width: clamp(108px,12.6vw,170px) !important; height: clamp(108px,12.6vw,170px) !important; max-width: none !important; margin: 0 !important;
+  border: 5px solid var(--ds-card) !important; border-radius: 50% !important; background: var(--ds-card); object-fit: cover;}
+body.buddypress #buddypress .groups-header #item-header-avatar a,
+body.buddypress #buddypress .groups-header #item-header-avatar img{border-radius: 26px !important;}
+body.buddypress #buddypress #item-header-content{position: static !important; z-index: 3; flex: 1; min-width: 0; float: none !important; width: auto !important; margin: 0 !important;
+  padding: calc(var(--ov) + 14px) 0 0 !important; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left !important;}
+body.buddypress #buddypress #item-header-content > *{margin: 0 !important;}
+body.buddypress #buddypress #item-header-content .pn-mh,
+body.buddypress #buddypress #item-header-content .pn-gh{order: -2; width: 100%;}
+body.buddypress #buddypress #item-header-content .user-nicename{order: -1; font-family: var(--ds-bd) !important; font-size: 0.95rem !important; font-weight: 600 !important; letter-spacing: 0.02em; color: var(--ds-ink2) !important;}
+body.buddypress #buddypress #item-header-content .item-meta,
+body.buddypress #buddypress #item-header-content .activity{order: 1; display: inline-flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--ds-ink2);}
+body.buddypress #buddypress #item-header-content .item-meta::before,
+body.buddypress #buddypress #item-header-content > .activity::before{content: ""; width: 8px; height: 8px; border-radius: 50%; background: #D4AF37; box-shadow: 0 0 0 3px rgba(227,194,88,0.28);}
+body.buddypress #buddypress #item-header-content .member-header-actions,
+body.buddypress #buddypress #item-header-content .group-button,
+body.buddypress #buddypress #item-header-content .groups-header-actions{order: 2;}
+body.buddypress #buddypress #item-header-content .highlight.group-status{order: 0; display: inline-flex; padding: 4px 11px; border-radius: 999px; background: rgba(227,194,88,0.16); border: 1px solid rgba(180,138,44,0.45);}
+body.buddypress #buddypress #item-header-content .highlight.group-status strong{font-family: var(--ds-hd); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #6B4C0A;}
+body.buddypress #buddypress #item-header-content .member-header-actions{display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none;}
+body.buddypress #buddypress #item-header-content .member-header-actions .generic-button{margin: 0;}
+body.buddypress #buddypress #item-header-cover-image .header-item-actions,
+body.buddypress #buddypress #item-header .group-item-actions{order: 3; flex: none; align-self: flex-end; float: none !important; width: auto !important; margin: 0 !important; padding: 0 !important;}
+
+/* a Co-Designer: the cover of Nation Portraits, the name, the role, the chips, what they bring */
+body.buddypress #buddypress .pn-mh__cover{position: absolute; z-index: 1; top: 0; left: 0; right: 0; height: var(--h, clamp(150px,22vw,260px)); display: grid; grid-template-columns: repeat(6,1fr); gap: 4px;
+  background: var(--ds-er); pointer-events: none;}
+body.buddypress #buddypress .pn-mh__cover img{display: block; width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover; border-radius: 0 !important; margin: 0 !important;}
+body.buddypress #buddypress .users-header #cover-image-container{--h: clamp(150px,22vw,260px);}
+body.buddypress #buddypress .pn-mh__name,
+body.buddypress #buddypress .pn-gh__name{margin: 0 !important; font-family: var(--ds-hd) !important; font-size: clamp(2rem,4.2vw,3.3rem) !important; font-weight: 600 !important; line-height: 0.95 !important; letter-spacing: -0.02em; color: var(--ds-er) !important;}
+body.buddypress #buddypress .pn-mh__role{margin: 8px 0 0 !important; font-size: clamp(1rem,1.3vw,1.14rem); font-weight: 600; line-height: 1.35; color: var(--ds-ink);}
+body.buddypress #buddypress .pn-mh__chips{display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0 !important; padding: 0 !important; list-style: none;}
+body.buddypress #buddypress .pn-chip{--c: var(--ds-sky); display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 6px 12px 5px; border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 15%, #FFFFFF); border: 1px solid color-mix(in srgb, var(--c) 50%, transparent);
+  font-family: var(--ds-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.13em; line-height: 1.2; text-transform: uppercase; color: var(--ds-ink);}
+body.buddypress #buddypress .pn-chip--co{--c: var(--ds-saffron); background: linear-gradient(90deg, #FBE7A6, #E3C258); border-color: #B48A2C; color: #2A1E05;}
+body.buddypress #buddypress .pn-chip--home{--c: var(--ds-leaf);}
+body.buddypress #buddypress .pn-chip--by{--c: var(--ds-rose);}
+body.buddypress #buddypress .pn-chip a{color: inherit !important; border-bottom: 1px solid currentColor !important;}
+body.buddypress #buddypress .pn-mh__bring{position: relative; margin: 14px 0 0 !important; padding: 14px 18px 14px 20px; max-width: 66ch; border: 0; border-radius: 0 14px 14px 0;
+  background: linear-gradient(90deg, rgba(227,194,88,0.18), rgba(251,231,166,0.12)); border-left: 4px solid var(--ds-coral);}
+body.buddypress #buddypress .pn-mh__bring p{margin: 0 !important; font-size: 1.04rem; line-height: 1.5; font-style: italic; color: var(--ds-ink);}
+body.buddypress #buddypress .pn-gh__eb{display: flex; align-items: center; gap: 10px; margin: 0 0 8px !important; font-family: var(--ds-hd); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.26em; text-transform: uppercase; color: var(--ds-gold-ink) !important;}
+body.buddypress #buddypress .pn-gh__eb::before{content: ""; width: 26px; height: 3px; border-radius: 3px; background: var(--ds-spectrum);}
+body.buddypress #buddypress .pn-gh__go{display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0 !important;}
+body.buddypress #buddypress .pn-gh__link{display: inline-flex; align-items: center; min-height: 40px; padding: 9px 18px 8px; border-radius: 999px; border: 1px solid var(--ds-er) !important;
+  font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ds-er) !important; background: transparent;}
+body.buddypress #buddypress .pn-gh__link:hover{background: var(--ds-er); color: #F5F1E8 !important;}
+body.buddypress #buddypress .groups-header #item-header-content .pn-gh + *{margin-top: 4px !important;}
+body.buddypress #buddypress .desc-wrap{margin: 0 0 16px !important; padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none !important;}
+body.buddypress #buddypress .group-description,
+body.buddypress #buddypress #item-header .group-description{margin: 0 !important; padding: 14px 18px; border-radius: 14px; background: var(--ds-card); border: 1px solid var(--ds-hair); box-shadow: none; color: var(--ds-ink2);}
+body.buddypress #buddypress nav.bp-navs,
+body.buddypress #buddypress .bp-navs{box-shadow: none !important; border-top: 0 !important; border-bottom: 0 !important;}
+
+/* the tabs under a head: a colour for each */
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+1) a{--c: var(--ds-saffron);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+2) a{--c: var(--ds-coral);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+3) a{--c: var(--ds-rose);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+4) a{--c: var(--ds-lilac);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+5) a{--c: var(--ds-cobalt);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+6) a{--c: var(--ds-sky);}
+body.buddypress #buddypress #object-nav ul li:nth-child(7n+7) a{--c: var(--ds-leaf);}
+body.buddypress #buddypress #object-nav ul li a::before{content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--ds-saffron));}
+body.buddypress #buddypress #object-nav ul li.selected a::before,
+body.buddypress #buddypress #object-nav ul li.current a::before{box-shadow: 0 0 0 3px color-mix(in srgb, var(--c, #E3C258) 40%, transparent);}
+
+/* Nation Studios: a gallery of Nation Portraits */
+body.buddypress #buddypress #groups-list,
+body.buddypress #buddypress #members-list{display: grid !important; grid-template-columns: repeat(auto-fill, minmax(232px,1fr)); gap: 16px; margin: 0 !important; padding: 0 !important; list-style: none;}
+body.buddypress #buddypress #groups-list::before,
+body.buddypress #buddypress #groups-list::after,
+body.buddypress #buddypress #members-list::before,
+body.buddypress #buddypress #members-list::after{display: none !important;}
+body.buddypress #buddypress #groups-list > li,
+body.buddypress #buddypress #members-list > li{--c: var(--ds-saffron); position: relative; display: flex; flex-direction: column; float: none !important; width: auto !important; min-width: 0; margin: 0 !important; padding: 0 !important;
+  overflow: hidden; border-radius: 22px !important; border: 1px solid var(--ds-hair) !important; background: var(--ds-card) !important; box-shadow: 0 22px 44px -32px rgba(8,42,48,0.55) !important;
+  transition: transform .3s ease, box-shadow .3s ease;}
+body.buddypress #buddypress #groups-list > li:hover,
+body.buddypress #buddypress #members-list > li:hover{transform: translateY(-4px); box-shadow: 0 30px 54px -30px rgba(8,42,48,0.6) !important;}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+2),
+body.buddypress #buddypress #members-list > li:nth-child(7n+2){--c: var(--ds-coral);}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+3),
+body.buddypress #buddypress #members-list > li:nth-child(7n+3){--c: var(--ds-rose);}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+4),
+body.buddypress #buddypress #members-list > li:nth-child(7n+4){--c: var(--ds-lilac);}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+5),
+body.buddypress #buddypress #members-list > li:nth-child(7n+5){--c: var(--ds-cobalt);}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+6),
+body.buddypress #buddypress #members-list > li:nth-child(7n+6){--c: var(--ds-sky);}
+body.buddypress #buddypress #groups-list > li:nth-child(7n+7),
+body.buddypress #buddypress #members-list > li:nth-child(7n+7){--c: var(--ds-leaf);}
+body.buddypress #buddypress #groups-list .list-wrap,
+body.buddypress #buddypress #members-list .list-wrap{display: flex; flex-direction: column; flex: 1; min-height: 0; margin: 0 !important; padding: 0 !important; border: 0 !important; background: transparent !important;}
+body.buddypress #buddypress #groups-list .item-avatar{position: relative; float: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; overflow: hidden;}
+body.buddypress #buddypress #groups-list .item-avatar::after{content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--c);}
+body.buddypress #buddypress #groups-list .item-avatar a{display: block; aspect-ratio: 5 / 4; border: 0 !important;}
+body.buddypress #buddypress #groups-list .item-avatar img{display: block; float: none !important; position: static !important; width: 100% !important; height: 100% !important; max-width: none !important; margin: 0 !important; object-fit: cover;
+  border-radius: 0 !important; border: 0 !important; transition: transform .7s ease;}
+body.buddypress #buddypress #groups-list > li:hover .item-avatar img{transform: scale(1.06);}
+body.buddypress #buddypress #groups-list .item,
+body.buddypress #buddypress #members-list .item{display: flex; flex-direction: column; flex: 1; float: none !important; width: auto !important; margin: 0 !important; padding: 14px 16px 16px !important; text-align: left;}
+body.buddypress #buddypress #groups-list .item-block,
+body.buddypress #buddypress #members-list .item-block{display: flex; flex-direction: column; gap: 5px; flex: 1; width: auto !important; float: none !important; margin: 0 !important; padding: 0 !important;}
+body.buddypress #buddypress #groups-list .list-title,
+body.buddypress #buddypress #members-list .list-title{margin: 0 !important; font-size: 1.32rem !important; line-height: 1.02 !important;}
+body.buddypress #buddypress #groups-list .list-title a,
+body.buddypress #buddypress #members-list .list-title a{border: 0 !important; color: var(--ds-er) !important;}
+body.buddypress #buddypress #groups-list .item-meta,
+body.buddypress #buddypress #members-list .item-meta{margin: 0 !important; font-size: 0.84rem;}
+body.buddypress #buddypress #groups-list .group-desc{display: none;}
+body.buddypress #buddypress #groups-list .groups-loop-buttons,
+body.buddypress #buddypress #groups-list .group-button,
+body.buddypress #buddypress #members-list .members-action-buttons,
+body.buddypress #buddypress #members-list ul.member-buttons{margin: auto 0 0 !important; padding: 10px 0 0 !important; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; float: none !important; position: static !important;}
+
+/* Co-Designers: a portrait over each card, the face in a ring of colour */
+body.buddypress #buddypress #members-list > li{padding-top: 0 !important;}
+body.buddypress #buddypress #members-list .pn-mc__art{position: absolute; z-index: 0; top: 0; left: 0; right: 0; height: 92px; overflow: hidden; background: var(--c);}
+body.buddypress #buddypress #members-list .pn-mc__art img{display: block; width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover; object-position: center 40%; border-radius: 0 !important; margin: 0 !important;}
+body.buddypress #buddypress #members-list .pn-mc__art::after{content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--c);}
+body.buddypress #buddypress #members-list .item-avatar{position: relative; z-index: 1; float: none !important; width: auto !important; margin: 44px 0 0 16px !important; padding: 0 !important; align-self: flex-start;}
+body.buddypress #buddypress #members-list:not(:has(.pn-mc__art)) .item-avatar{margin-top: 18px !important;}
+body.buddypress #buddypress #members-list .item-avatar a{display: block; padding: 4px; border-radius: 50%; background: var(--ds-ring); border: 0 !important;}
+body.buddypress #buddypress #members-list .item-avatar img{display: block; float: none !important; position: static !important; width: 88px !important; height: 88px !important; max-width: none !important; margin: 0 !important; border: 4px solid var(--ds-card) !important; border-radius: 50% !important; object-fit: cover;}
+body.buddypress #buddypress #members-list .item-extra-content{display: flex; flex-direction: column; gap: 3px; margin: 2px 0 0 !important;}
+body.buddypress #buddypress #members-list .pn-mc__role{font-weight: 600; line-height: 1.3; color: var(--ds-ink);}
+body.buddypress #buddypress #members-list .pn-mc__home{font-size: 0.86rem; color: var(--ds-ink2);}
+body.buddypress #buddypress #members-list .pn-mc__home::before{content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 7px 1px 0; border-radius: 50%; background: var(--ds-leaf);}
+
+/* The Studio: each post a card with a stripe of colour, each face in a ring */
+body.buddypress #buddypress .activity-list > li{--c: var(--ds-saffron); position: relative; overflow: hidden; padding-left: 22px !important;}
+body.buddypress #buddypress .activity-list > li::before{content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 5px; background: var(--c);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+2){--c: var(--ds-coral);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+3){--c: var(--ds-rose);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+4){--c: var(--ds-lilac);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+5){--c: var(--ds-cobalt);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+6){--c: var(--ds-sky);}
+body.buddypress #buddypress .activity-list > li:nth-child(7n+7){--c: var(--ds-leaf);}
+body.buddypress #buddypress .activity-list .activity-avatar a,
+body.buddypress #buddypress #whats-new-avatar a{display: inline-block; padding: 3px; border-radius: 50%; background: var(--ds-ring);}
+body.buddypress #buddypress .activity-list .activity-avatar img,
+body.buddypress #buddypress #whats-new-avatar img{display: block; float: none !important; position: static !important; margin: 0 !important; border: 3px solid var(--ds-card) !important; border-radius: 50% !important;}
+body.buddypress #buddypress #bp-nouveau-activity-form{margin: 0 0 16px; padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none !important;}
+body.buddypress #buddypress #whats-new-form{position: relative; overflow: hidden; border-radius: 20px !important;}
+body.buddypress #buddypress #whats-new-form::before{content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--ds-spectrum);}
+
+/* phones: the wall above the title, the head stacked, two cards a row */
+@media (max-width: 720px){
+  body.buddypress .pn-ds-head--wall{min-height: 0; padding-top: 0;}
+  body.buddypress .pn-ds-wall{position: relative; top: auto; right: auto; bottom: auto; width: auto; height: 150px; margin: 0 calc(-1 * var(--ds-pad)) 4px;
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%); mask-image: linear-gradient(180deg, #000 60%, transparent 100%);}
+  body.buddypress .pn-ds-wall::after{display: none;}
+  body.buddypress .pn-ds-wall__tilt{top: -40%; bottom: -40%; left: -12%; right: -12%; gap: 10px;}
+  body.buddypress .pn-ds-wall img{width: 76px !important; height: 76px !important; margin-right: 10px; border-radius: 13px;}
+  body.buddypress .pn-ds-head--wall .pn-ds-title{font-size: 2.35rem !important;}
+  body.buddypress #buddypress #item-header-cover-image{flex-direction: column; gap: 10px;}
+  body.buddypress #buddypress #item-header-content{padding-top: 0 !important; width: 100% !important;}
+  body.buddypress #buddypress .pn-mh__cover{grid-template-columns: repeat(3,1fr);}
+  body.buddypress #buddypress .pn-mh__cover img:nth-child(n+4){display: none;}
+  body.buddypress #buddypress .pn-mh__name,
+  body.buddypress #buddypress .pn-gh__name{font-size: 2.1rem !important;}
+  body.buddypress #buddypress .pn-mh__bring{padding: 11px 14px 11px 16px;}
+  body.buddypress #buddypress .pn-mh__bring p{font-size: 0.97rem;}
+  body.buddypress #buddypress .pn-chip{font-size: 0.68rem; padding: 5px 10px 4px;}
+  body.buddypress #buddypress #groups-list,
+  body.buddypress #buddypress #members-list{grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px;}
+  body.buddypress #buddypress #groups-list > li,
+  body.buddypress #buddypress #members-list > li{border-radius: 16px !important;}
+  body.buddypress #buddypress #groups-list .item,
+  body.buddypress #buddypress #members-list .item{padding: 10px 11px 12px !important;}
+  body.buddypress #buddypress #groups-list .list-title,
+  body.buddypress #buddypress #members-list .list-title{font-size: 1.06rem !important;}
+  body.buddypress #buddypress #groups-list .item-meta,
+  body.buddypress #buddypress #members-list .item-meta{font-size: 0.76rem;}
+  body.buddypress #buddypress #groups-list .last-activity{display: none;}
+  body.buddypress #buddypress #members-list .pn-mc__art{height: 64px;}
+  body.buddypress #buddypress #members-list .item-avatar{margin: 26px 0 0 11px !important;}
+  body.buddypress #buddypress #members-list .item-avatar img{width: 64px !important; height: 64px !important; border-width: 3px !important;}
+  body.buddypress #buddypress #groups-list .button,
+  body.buddypress #buddypress #members-list .button{min-height: 36px; padding: 8px 12px 7px !important; font-size: 0.7rem !important;}
+}
+@media (max-width: 360px){
+  body.buddypress #buddypress #groups-list,
+  body.buddypress #buddypress #members-list{grid-template-columns: minmax(0,1fr);}
+}
+@media (prefers-reduced-motion: reduce){
+  body.buddypress .pn-ds-wall__run{animation: none;}
+  body.buddypress #buddypress #groups-list > li,
+  body.buddypress #buddypress #members-list > li,
+  body.buddypress #buddypress #groups-list .item-avatar img{transition: none;}
+}
+body.buddypress .pn-ds-head:hover .pn-ds-wall__run{animation-play-state: paused;}
+
+/* =========================================================================
+   24e. A CO-DESIGNER'S PAGE, MORE STRIKING (Live Pages 1.12) - v1.7 - 6 December 2026
+   Preeti Sinha, Founder and Chief Designer: "The name is not visible and I need more
+   attractive design". The name stands on the cover of Nation Portraits, which pan
+   slowly; a row of numbers; the nations being designed as a strip of portraits; and
+   a prompt to complete one's own profile.
+   ========================================================================= */
+body.buddypress #buddypress .users-header #cover-image-container{--hc: clamp(190px,26vw,330px); --av: clamp(108px,12.6vw,170px); --gap: clamp(16px,2.6vw,30px); --px: clamp(16px,3vw,34px);}
+body.buddypress #buddypress .users-header #header-cover-image{height: var(--hc) !important;}
+body.buddypress #buddypress .users-header .pn-mh__cover{height: var(--hc) !important;}
+body.buddypress #buddypress .users-header #item-header-cover-image{--ov: calc(var(--av) * 0.56);}
+body.buddypress #buddypress .users-header #header-cover-image::after{background: linear-gradient(180deg, rgba(8,42,48,0) 28%, rgba(8,42,48,0.55) 68%, rgba(8,42,48,0.9) 100%);}
+body.buddypress #buddypress .pn-mh__cover{overflow: hidden;}
+body.buddypress #buddypress .pn-mh__cover img{animation: pn-mh-pan 18s ease-in-out infinite alternate;}
+body.buddypress #buddypress .pn-mh__cover img:nth-child(2n){animation-duration: 23s; animation-direction: alternate-reverse;}
+body.buddypress #buddypress .pn-mh__cover img:nth-child(3n){animation-duration: 27s;}
+@keyframes pn-mh-pan{from{object-position: 20% 50%;} to{object-position: 80% 50%;}}
+body.buddypress #buddypress .users-header #item-header-content .pn-mh__plate{position: absolute; z-index: 3; left: calc(var(--px) + var(--av) + 10px + var(--gap)); right: var(--px); top: calc(var(--hc) - 20px);
+  transform: translateY(-100%); margin: 0 !important;}
+body.buddypress #buddypress .users-header .pn-mh__plate .pn-mh__name{color: #FFFCF2 !important; font-size: clamp(2.6rem,5.8vw,5rem) !important; line-height: 0.92 !important;
+  text-shadow: 0 6px 30px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.45);}
+body.buddypress #buddypress .pn-mh__eb{display: inline-flex; align-items: center; gap: 10px; margin: 0 0 10px !important; padding: 6px 12px 5px; border-radius: 999px;
+  background: rgba(8,42,48,0.82); font-family: var(--ds-hd); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.24em; line-height: 1.2; text-transform: uppercase; color: #F7D774 !important; text-shadow: none;}
+body.buddypress #buddypress .pn-mh__eb::before{content: ""; flex: none; width: 30px; height: 3px; border-radius: 3px; background: var(--ds-spectrum);}
+body.buddypress #buddypress .users-header .pn-mh__role{margin: 0 !important; font-size: clamp(1.05rem,1.4vw,1.24rem);}
+body.buddypress #buddypress .users-header .pn-mh__chips{margin: 10px 0 0 !important;}
+body.buddypress #buddypress .users-header .pn-mh > :first-child + *{margin-top: 0 !important;}
+
+/* the numbers */
+body.buddypress #buddypress .pn-mh__stats{display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0 !important; padding: 0 !important; list-style: none;}
+body.buddypress #buddypress .pn-stat{--c: var(--ds-saffron); display: flex; align-items: baseline; gap: 9px; margin: 0; padding: 10px 16px 9px; border-radius: 16px;
+  background: color-mix(in srgb, var(--c) 14%, #FFFFFF); border: 1px solid color-mix(in srgb, var(--c) 42%, transparent);}
+body.buddypress #buddypress .pn-stat--b{--c: var(--ds-coral);}
+body.buddypress #buddypress .pn-stat--c{--c: var(--ds-sky);}
+body.buddypress #buddypress .pn-stat strong{font-family: var(--ds-hd); font-size: 2rem; font-weight: 700; line-height: 1; letter-spacing: -0.01em; color: #7E5A0C;}
+body.buddypress #buddypress .pn-stat span{font-family: var(--ds-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-ink2);}
+
+/* across the whole card: the prompt, what they bring, the nations they design */
+body.buddypress #buddypress .users-header #item-header-content > .pn-mh-more{order: 5; display: flex; flex-direction: column; gap: 18px; width: calc(100% + var(--av) + 10px + var(--gap)) !important;
+  margin: 12px 0 0 calc(-1 * (var(--av) + 10px + var(--gap))) !important; padding: 18px 0 0; border-top: 1px solid var(--ds-hair);}
+body.buddypress #buddypress .pn-mh__ask{display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 16px 20px; border-radius: 18px;
+  background: linear-gradient(100deg, rgba(227,194,88,0.20), rgba(251,231,166,0.34) 50%, rgba(227,194,88,0.18)); border: 1px dashed color-mix(in srgb, var(--ds-coral) 55%, transparent);}
+body.buddypress #buddypress .pn-mh__ask p{margin: 0 !important; max-width: 70ch; font-size: 1rem; line-height: 1.45; color: var(--ds-ink);}
+body.buddypress #buddypress .pn-mh__ask strong{display: block; margin: 0 0 2px; font-family: var(--ds-hd); font-size: 1.3rem; font-weight: 600; line-height: 1.1; color: var(--ds-er);}
+body.buddypress #buddypress a.pn-mh__btn{flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 11px 22px 10px; border-radius: 999px; border: 0 !important;
+  background: var(--ds-gold); color: #1A140C !important; font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+  box-shadow: 0 12px 24px -14px rgba(126,90,12,0.7);}
+body.buddypress #buddypress a.pn-mh__btn:hover{background: var(--ds-gold-hi);}
+body.buddypress #buddypress .pn-mh-more .pn-mh__bring{margin: 0 !important; max-width: none;}
+body.buddypress #buddypress .pn-mh__q{margin: 0 0 4px !important; font-family: var(--ds-hd); font-size: 0.74rem !important; font-style: normal !important; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #7E5A0C !important;}
+body.buddypress #buddypress .pn-mh__nh{display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 12px;}
+body.buddypress #buddypress .pn-mh__h2{margin: 0 !important; font-size: clamp(1.6rem,2.6vw,2.2rem) !important;}
+body.buddypress #buddypress .pn-mh__h2 span{color: #9A6F12 !important;}
+body.buddypress #buddypress a.pn-mh__all{border: 0 !important; font-family: var(--ds-hd); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ds-er) !important;}
+body.buddypress #buddypress a.pn-mh__all::after{content: " \2192";}
+body.buddypress #buddypress .pn-mh__row{display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 14px;}
+body.buddypress #buddypress a.pn-mh__nation{--c: var(--ds-saffron); display: flex; flex-direction: column; gap: 8px; min-width: 0; border: 0 !important; color: var(--ds-er) !important;}
+body.buddypress #buddypress a.pn-mh__nation:nth-child(6n+2){--c: var(--ds-coral);}
+body.buddypress #buddypress a.pn-mh__nation:nth-child(6n+3){--c: var(--ds-rose);}
+body.buddypress #buddypress a.pn-mh__nation:nth-child(6n+4){--c: var(--ds-lilac);}
+body.buddypress #buddypress a.pn-mh__nation:nth-child(6n+5){--c: var(--ds-sky);}
+body.buddypress #buddypress a.pn-mh__nation:nth-child(6n+6){--c: var(--ds-leaf);}
+body.buddypress #buddypress a.pn-mh__nation img{display: block; width: 100% !important; height: auto !important; max-width: none !important; aspect-ratio: 1 / 1; object-fit: cover; margin: 0 !important;
+  border-radius: 18px !important; box-shadow: 0 0 0 3px var(--ds-card), 0 0 0 6px var(--c), 0 18px 30px -20px rgba(8,42,48,0.7); transition: transform .35s ease;}
+body.buddypress #buddypress a.pn-mh__nation:hover img{transform: translateY(-5px) rotate(-1.5deg);}
+body.buddypress #buddypress a.pn-mh__nation span{padding: 0 2px; font-family: var(--ds-hd); font-size: 1rem; font-weight: 600; line-height: 1.1; color: var(--ds-er);}
+@media (max-width: 1000px){
+  body.buddypress #buddypress .pn-mh__row{grid-template-columns: repeat(4, minmax(0,1fr));}
+  body.buddypress #buddypress a.pn-mh__nation:nth-child(n+9){display: none;}
+}
+@media (max-width: 720px){
+  body.buddypress #buddypress .users-header #item-header-content .pn-mh__plate{position: static; transform: none; margin: 0 !important;}
+  body.buddypress #buddypress .users-header .pn-mh__plate .pn-mh__name{color: var(--ds-er) !important; font-size: 2.4rem !important; text-shadow: none;}
+  body.buddypress #buddypress .pn-mh__eb{font-size: 0.68rem; letter-spacing: 0.18em;}
+  body.buddypress #buddypress .users-header .pn-mh__role{margin-top: 6px !important;}
+  body.buddypress #buddypress .users-header #item-header-content > .pn-mh-more{width: 100% !important; margin: 10px 0 0 !important; padding-top: 14px; gap: 14px;}
+  body.buddypress #buddypress .pn-mh__ask{flex-direction: column; align-items: flex-start; gap: 12px; padding: 14px 16px;}
+  body.buddypress #buddypress .pn-mh__ask strong{font-size: 1.15rem;}
+  body.buddypress #buddypress .pn-mh__ask p{font-size: 0.95rem;}
+  body.buddypress #buddypress .pn-stat{padding: 8px 12px 7px; gap: 7px;}
+  body.buddypress #buddypress .pn-stat strong{font-size: 1.55rem;}
+  body.buddypress #buddypress .pn-stat span{font-size: 0.66rem;}
+  body.buddypress #buddypress .pn-mh__row{display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 108px; gap: 12px;
+    overflow-x: auto; margin: 0 -4px; padding: 6px 4px 10px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none;}
+  body.buddypress #buddypress .pn-mh__row::-webkit-scrollbar{display: none;}
+  body.buddypress #buddypress a.pn-mh__nation{scroll-snap-align: start;}
+  body.buddypress #buddypress a.pn-mh__nation:nth-child(n+9){display: flex;}
+  body.buddypress #buddypress a.pn-mh__nation span{font-size: 0.88rem;}
+  body.buddypress #buddypress .pn-mh__h2{font-size: 1.5rem !important;}
+}
+@media (prefers-reduced-motion: reduce){
+  body.buddypress #buddypress .pn-mh__cover img{animation: none;}
+  body.buddypress #buddypress a.pn-mh__nation img{transition: none;}
+}
+
+/* the ring around each face: gold (Preeti Sinha, 6 Dec 2026: "Make the circle around the photo gold instead of colorful") */
+body.buddypress #buddypress #item-header-avatar a{box-shadow: 0 0 0 1px rgba(126,90,12,0.35), 0 22px 44px -18px rgba(8,42,48,0.65);}
+
+/* every field in the Design Studio: dark ink on white, as typed (Preeti Sinha, 6 Dec 2026: "Make sure all typing is
+   visible with dark font on white or vis a versa"; the sitewide rule for textareas paints typed text ivory for dark forms) */
+body.buddypress #buddypress textarea,
+body.buddypress #buddypress select,
+body.buddypress #buddypress input:is([type="text"],[type="email"],[type="password"],[type="search"],[type="url"],[type="number"],[type="tel"],:not([type])),
+body.buddypress #buddypress [contenteditable="true"]{background-color: #FFFFFF !important; color: #16252A !important; -webkit-text-fill-color: #16252A !important; caret-color: #0B3D45 !important;
+  border: 1px solid rgba(22,37,42,0.28) !important; opacity: 1 !important;}
+body.buddypress #buddypress textarea:focus,
+body.buddypress #buddypress select:focus,
+body.buddypress #buddypress input:focus{border-color: #0B3D45 !important; outline: 2px solid rgba(11,61,69,0.35) !important; outline-offset: 1px;}
+body.buddypress #buddypress textarea::placeholder,
+body.buddypress #buddypress input::placeholder{color: #5A676B !important; -webkit-text-fill-color: #5A676B !important; opacity: 1 !important;}
+body.buddypress #buddypress select option{background: #FFFFFF; color: #16252A;}
+body.buddypress #buddypress :is(textarea,input,select):disabled{background-color: #F1ECE0 !important; color: #4A585C !important; -webkit-text-fill-color: #4A585C !important;}
+body.buddypress #buddypress input#aw-whats-new-reset,
+body.buddypress #buddypress .text-button{color: #0B3D45 !important; -webkit-text-fill-color: #0B3D45 !important; background: transparent !important; border: 0 !important;}
+body.buddypress .atwho-view, body.buddypress .atwho-view li{background: #FFFFFF !important; color: #16252A !important; -webkit-text-fill-color: #16252A !important;}
+
+/* =========================================================================
+   24f. THE DESIGN STUDIO IN SHADES OF GOLD - v1.8 - 6 December 2026
+   Preeti Sinha, Founder and Chief Designer: "I don't like these multi colors.. use different
+   shades of gold." Every accent of 24d and 24e (the menu, the bars, the chips, the numbers, the
+   cards) now runs from deep gold to champagne; the Nation Portraits keep their own colours.
+   The photo in the feed sits in a round gold ring (it had stretched into an oval on phones).
+   ========================================================================= */
+body.buddypress #buddypress .activity-list .activity-avatar{flex: none; width: auto !important; max-width: none !important;}
+body.buddypress #buddypress .activity-list .activity-avatar a,
+body.buddypress #buddypress #whats-new-avatar a{display: inline-block !important; width: max-content !important; height: auto !important; max-width: none !important; line-height: 0;
+  align-self: flex-start; padding: 3px; border-radius: 50%; background: var(--ds-ring);}
+body.buddypress #buddypress .activity-list .activity-avatar img{width: 52px !important; height: 52px !important; max-width: none !important; object-fit: cover;}
+body.buddypress #buddypress #whats-new-avatar img{width: 56px !important; height: 56px !important; max-width: none !important; object-fit: cover;}
+@media (max-width: 720px){
+  body.buddypress #buddypress .activity-list .activity-avatar{margin: 0 auto 6px !important; text-align: center;}
+  body.buddypress #buddypress .activity-list .activity-avatar a{margin: 0 auto;}
+}
+
+/* =========================================================================
+   25. Jetpack Subscribe, in gold (v1.9, 7 Dec 2026): the form at the foot of posts and blueprints, the floating
+   button and the pop-up. !important wins over the colours Jetpack writes into each button's style attribute.
+   ========================================================================= */
+:is(.wp-block-jetpack-subscriptions, [class*="jetpack-subscribe"], [class*="jetpack-subscriptions"], .jetpack_subscription_widget, #subscribe-submit)
+  :is(button, .wp-block-button__link, input[type="submit"]){
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%) !important; color: #14110C !important;
+  border: 1px solid #7E5A0C !important; border-radius: 999px !important; min-height: 46px !important; padding: 12px 26px !important;
+  font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif) !important; font-size: 0.95rem !important; font-weight: 700 !important;
+  letter-spacing: 0.16em !important; text-transform: uppercase !important; line-height: 1.1 !important; text-shadow: none !important;
+  box-shadow: 0 6px 18px rgba(126,90,12,0.28), inset 0 1px 0 rgba(255,255,255,0.45) !important; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;}
+:is(.wp-block-jetpack-subscriptions, [class*="jetpack-subscribe"], [class*="jetpack-subscriptions"], .jetpack_subscription_widget, #subscribe-submit)
+  :is(button, .wp-block-button__link, input[type="submit"]):is(:hover, :focus-visible){
+  filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(126,90,12,0.34), inset 0 1px 0 rgba(255,255,255,0.5) !important;
+  outline: 2px solid #0B3D45; outline-offset: 2px;}
+:is(.wp-block-jetpack-subscriptions, [class*="jetpack-subscribe"], [class*="jetpack-subscriptions"], .jetpack_subscription_widget)
+  :is(input[type="email"], input[type="text"]){
+  background: #FFFCF2 !important; color: #14110C !important; border: 1.5px solid #C9A13F !important; border-radius: 999px !important;
+  min-height: 46px !important; padding: 10px 20px !important; font-size: 1rem !important; box-shadow: none !important;}
+:is(.wp-block-jetpack-subscriptions, [class*="jetpack-subscribe"], [class*="jetpack-subscriptions"], .jetpack_subscription_widget)
+  :is(input[type="email"], input[type="text"]):focus{border-color: #7E5A0C !important; outline: 2px solid rgba(227,194,88,0.55); outline-offset: 1px;}
+
+/* =========================================================================
+   26. The forums of the Nation Studios (bbPress, v1.10, 14 Dec 2026), inside a Nation Studio and on the forum pages,
+   and the email options of each studio (BuddyPress Group Email Subscription).
+   ========================================================================= */
+:is(body.buddypress, body.bbpress) #bbpress-forums{--fo-ink: #16252A; --fo-ink2: #4A585C; --fo-er: #0B3D45; --fo-card: #FFFCF2;
+  --fo-hair: rgba(22,37,42,0.13); --fo-gold: #E3C258; --fo-gold-d: #7E5A0C;
+  font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif); font-size: 1rem; line-height: 1.5; color: var(--fo-ink);}
+:is(body.buddypress, body.bbpress) #bbpress-forums ul.bbp-forums,
+:is(body.buddypress, body.bbpress) #bbpress-forums ul.bbp-topics,
+:is(body.buddypress, body.bbpress) #bbpress-forums ul.bbp-replies,
+:is(body.buddypress, body.bbpress) #bbpress-forums ul.bbp-search-results{background: var(--fo-card); border: 1px solid var(--fo-hair) !important;
+  border-radius: 14px; overflow: hidden; margin: 0 0 18px; box-shadow: 0 10px 30px -22px rgba(11,61,69,0.45);}
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-header{background: var(--fo-er) !important; color: #F4ECD8 !important; border: 0 !important;
+  padding: 10px 16px !important; font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif); font-size: 0.74rem;
+  font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;}
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-header *{color: #F4ECD8 !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-footer{background: transparent !important; border-top: 1px solid var(--fo-hair) !important; padding: 6px 16px !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-body ul.topic,
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-body ul.forum{background: transparent !important; border-top: 1px solid var(--fo-hair) !important; padding: 14px 16px !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-body ul.topic:hover{background: rgba(227,194,88,0.08) !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums a.bbp-topic-permalink,
+:is(body.buddypress, body.bbpress) #bbpress-forums a.bbp-forum-title{font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  font-size: 1.22rem; font-weight: 600; line-height: 1.15; color: var(--fo-er) !important; text-decoration: none;}
+:is(body.buddypress, body.bbpress) #bbpress-forums a.bbp-topic-permalink:hover{text-decoration: underline; text-underline-offset: 3px;}
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-topic-meta,
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-topic-freshness,
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-forum-freshness{font-size: 0.86rem; color: var(--fo-ink2) !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-reply-header,
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-topic-header{background: rgba(11,61,69,0.05) !important; border-top: 1px solid var(--fo-hair) !important;
+  font-size: 0.8rem; color: var(--fo-ink2);}
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-reply-content,
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-topic-content{font-size: 1.02rem; line-height: 1.6; color: var(--fo-ink);}
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-reply-author img.avatar,
+:is(body.buddypress, body.bbpress) #bbpress-forums div.bbp-topic-author img.avatar{border-radius: 50%; padding: 2px; background: var(--fo-gold);}
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-breadcrumb,
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-pagination{font-size: 0.86rem; color: var(--fo-ink2);}
+:is(body.buddypress, body.bbpress) #bbpress-forums fieldset.bbp-form{background: #FFFFFF; border: 1.5px solid #C9A13F !important; border-radius: 14px; padding: 16px 18px !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums fieldset.bbp-form legend{font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  font-size: 1.1rem; font-weight: 600; color: var(--fo-er); padding: 0 6px;}
+:is(body.buddypress, body.bbpress) #bbpress-forums :is(input[type="text"], textarea, select){border: 1px solid var(--fo-hair) !important; border-radius: 10px !important;
+  background: var(--fo-card) !important; color: var(--fo-ink) !important; font-size: 1rem !important; padding: 9px 12px !important;}
+:is(body.buddypress, body.bbpress) #bbpress-forums :is(button.button.submit, .bbp-submit-wrapper button, #bbp_topic_submit, #bbp_reply_submit){
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%) !important; color: #14110C !important; border: 1px solid var(--fo-gold-d) !important;
+  border-radius: 999px !important; min-height: 44px; padding: 10px 22px !important; font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif) !important;
+  font-size: 0.9rem !important; font-weight: 700 !important; letter-spacing: 0.14em !important; text-transform: uppercase !important; cursor: pointer;}
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-template-notice{border-radius: 12px; border: 1px solid rgba(227,194,88,0.5) !important;
+  background: rgba(227,194,88,0.12) !important; color: var(--fo-ink) !important; padding: 10px 14px;}
+:is(body.buddypress, body.bbpress) #bbpress-forums .bbp-template-notice p{margin: 0; font-size: 0.95rem;}
+/* the email options of each Nation Studio (BuddyPress Group Email Subscription) */
+body.buddypress #buddypress :is(.ass-settings, #ass-email-subscriptions-options-page, .group-subscription-options){background: #FFFCF2;
+  border: 1px solid rgba(22,37,42,0.13); border-radius: 14px; padding: 16px 18px;}
+@media (max-width: 720px){
+  :is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-body ul.topic,
+  :is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-body ul.forum{padding: 12px !important;}
+  :is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-topic-title{width: 100% !important; float: none !important;}
+  :is(body.buddypress, body.bbpress) #bbpress-forums :is(li.bbp-topic-voice-count, li.bbp-topic-reply-count, li.bbp-forum-topic-count, li.bbp-forum-reply-count){display: none !important;}
+  :is(body.buddypress, body.bbpress) #bbpress-forums li.bbp-topic-freshness{width: 100% !important; float: none !important; text-align: left !important; margin-top: 4px;}
+  :is(body.buddypress, body.bbpress) #bbpress-forums a.bbp-topic-permalink{font-size: 1.1rem;}
+}
+
+/* =========================================================================
+   27. The Studio home in the manner of a social network (v1.11, 15 Dec 2026; Live Pages 1.17), for Co-Designers.
+   Paper cards on ivory, ink text, gold for what one can act on, terracotta for unread counts.
+   ========================================================================= */
+body.buddypress .pn-fb{box-sizing: border-box; display: grid; grid-template-columns: 248px minmax(0,1fr) 300px; gap: 22px; align-items: start;
+  max-width: 1300px; margin: 0 auto; padding: 0 clamp(12px,2.4vw,28px) 48px;}
+body.buddypress .pn-fb-main{min-width: 0;}
+body.buddypress .pn-fb-main #buddypress{max-width: none !important; padding: 0 !important;}
+body.buddypress .pn-fb-left{position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; scrollbar-width: thin;
+  display: flex; flex-direction: column; gap: 6px;}
+body.buddypress .pn-fb-right{display: flex; flex-direction: column; gap: 14px;}
+body.buddypress .pn-fb-card{background: var(--ds-card); border: 1px solid var(--ds-hair); border-radius: 14px; padding: 14px 16px;
+  box-shadow: 0 10px 30px -24px rgba(11,61,69,0.5);}
+body.buddypress .pn-fb .pn-fb-h{margin: 0 0 10px !important; font-family: var(--ds-hd) !important; font-size: 0.78rem !important; font-weight: 700 !important;
+  letter-spacing: 0.18em; line-height: 1.2 !important; text-transform: uppercase; color: var(--ds-er) !important; text-shadow: none !important;}
+body.buddypress .pn-fb ul,
+body.buddypress .pn-fb ol{list-style: none; margin: 0; padding: 0;}
+body.buddypress .pn-fb img.avatar{border-radius: 50%; object-fit: cover; flex: none;}
+body.buddypress .pn-fb-more{display: inline-block; margin-top: 10px; font-size: 0.9rem; font-weight: 600; color: var(--ds-er) !important; text-decoration: none;}
+body.buddypress .pn-fb-more:hover{text-decoration: underline; text-underline-offset: 3px;}
+body.buddypress .pn-fb-empty{margin: 0; font-size: 0.92rem; line-height: 1.45; color: var(--ds-ink2) !important;}
+/* the left column: you, the menu, your Nation Studios */
+body.buddypress .pn-fb-me{display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; text-decoration: none; color: var(--ds-ink) !important;}
+body.buddypress .pn-fb-me:hover{background: rgba(11,61,69,0.06);}
+body.buddypress .pn-fb-me img.avatar{width: 52px; height: 52px; padding: 2px; background: linear-gradient(135deg, #EDD27C, #B48A2C);}
+body.buddypress .pn-fb-me span{display: flex; flex-direction: column; min-width: 0;}
+body.buddypress .pn-fb-me b{font-family: var(--ds-hd); font-size: 1.15rem; font-weight: 600; line-height: 1.1; color: var(--ds-er);}
+body.buddypress .pn-fb-me em{font-style: normal; font-size: 0.85rem; font-weight: 600; color: #7E5A0C;}
+body.buddypress .pn-fb-menu{display: flex; flex-direction: column; gap: 2px; margin: 4px 0 8px;}
+body.buddypress .pn-fb-menu a{position: relative; display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 10px; border-radius: 12px;
+  font-size: 1rem; font-weight: 600; color: var(--ds-ink) !important; text-decoration: none;}
+body.buddypress .pn-fb-menu a .pn-fb-ico{box-sizing: content-box; width: 20px; height: 20px; padding: 7px; border-radius: 50%; color: var(--ds-er);
+  background: rgba(11,61,69,0.08);}
+body.buddypress .pn-fb-menu a:hover{background: rgba(11,61,69,0.06);}
+body.buddypress .pn-fb-menu a.is-on{background: rgba(var(--ds-grgb),0.2);}
+body.buddypress .pn-fb-menu a.is-on .pn-fb-ico{background: var(--ds-gold); color: #14110C;}
+body.buddypress .pn-fb-n{display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+  margin-left: auto; background: #8A3A22; color: #FFFCF2 !important; font-size: 0.72rem; font-weight: 700; line-height: 1;}
+body.buddypress .pn-fb-left .pn-fb-h{margin: 8px 10px 6px !important;}
+body.buddypress .pn-fb-studios a{display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 10px; border-radius: 12px; text-decoration: none;
+  font-size: 0.95rem; color: var(--ds-ink) !important;}
+body.buddypress .pn-fb-studios a:hover{background: rgba(11,61,69,0.06);}
+body.buddypress .pn-fb-studios img.avatar{width: 36px; height: 36px; border-radius: 10px;}
+body.buddypress .pn-fb-left .pn-fb-more{margin: 2px 10px 0;}
+/* the header is lighter on the home: the left menu takes the place of its tabs on a laptop */
+body.buddypress .pn-ds-head--home{padding-top: clamp(18px,3vh,32px);}
+body.buddypress .pn-ds-head--home .pn-ds-title{font-size: clamp(1.9rem,3.6vw,2.8rem) !important;}
+@media (min-width: 1081px){ body.buddypress .pn-ds-head--home .pn-ds-nav{display: none;} body.buddypress .pn-ds-head--home{padding-bottom: clamp(18px,3vh,30px);} }
+/* the right column */
+body.buddypress .pn-fb-events li{display: flex; gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--ds-hair);}
+body.buddypress .pn-fb-events li:first-child{border-top: 0; padding-top: 0;}
+body.buddypress .pn-fb-date{display: flex; flex-direction: column; align-items: center; justify-content: center; width: 46px; height: 50px; flex: none;
+  border-radius: 10px; background: #FFFFFF; border: 1px solid var(--ds-hair2); line-height: 1;}
+body.buddypress .pn-fb-date i{font-style: normal; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #8A3A22;}
+body.buddypress .pn-fb-date b{font-family: var(--ds-hd); font-size: 1.4rem; font-weight: 600; color: var(--ds-er);}
+body.buddypress .pn-fb-events a{display: flex; flex-direction: column; font-weight: 600; line-height: 1.25; color: var(--ds-ink) !important; text-decoration: none;}
+body.buddypress .pn-fb-events a em{font-style: normal; font-weight: 400; font-size: 0.85rem; color: var(--ds-ink2);}
+body.buddypress .pn-fb-people li{display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--ds-hair);}
+body.buddypress .pn-fb-people li:first-child{border-top: 0; padding-top: 0;}
+body.buddypress .pn-fb-who{display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; text-decoration: none; color: var(--ds-ink) !important;}
+body.buddypress .pn-fb-who img.avatar{width: 44px; height: 44px;}
+body.buddypress .pn-fb-who span{display: flex; flex-direction: column; min-width: 0;}
+body.buddypress .pn-fb-who b{font-weight: 700; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+body.buddypress .pn-fb-who em{font-style: normal; font-size: 0.82rem; color: var(--ds-ink2);}
+body.buddypress .pn-fb-add{box-sizing: border-box; flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px; border-radius: 999px;
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); border: 1px solid #7E5A0C; color: #14110C !important; text-decoration: none;
+  font-family: var(--ds-hd); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap;}
+body.buddypress .pn-fb-add:hover{filter: brightness(1.05);}
+body.buddypress .pn-fb-people--card li{flex-wrap: wrap; row-gap: 6px;}
+body.buddypress .pn-fb-people--card .pn-fb-who{flex: 1 1 100%;}
+body.buddypress .pn-fb-people--card .pn-fb-add{margin-left: 54px; min-height: 34px; padding: 0 16px;}
+body.buddypress .pn-fb-faces{display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px;}
+body.buddypress .pn-fb-faces a{display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--ds-ink) !important; font-size: 0.78rem; text-align: center;}
+body.buddypress .pn-fb-faces img.avatar{width: 44px; height: 44px; padding: 2px; background: linear-gradient(135deg, #EDD27C, #B48A2C);}
+body.buddypress .pn-fb-faces span{max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+body.buddypress .pn-fb-leaders li{display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--ds-hair);}
+body.buddypress .pn-fb-leaders li:first-child{border-top: 0;}
+body.buddypress .pn-fb-rank{display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; flex: none;
+  background: rgba(var(--ds-grgb),0.3); font-size: 0.78rem; font-weight: 700; color: var(--ds-ink);}
+body.buddypress .pn-fb-leaders a{flex: 1; min-width: 0; font-weight: 600; color: var(--ds-ink) !important; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+body.buddypress .pn-fb-leaders b{font-family: var(--ds-hd); font-weight: 600; color: #7E5A0C;}
+/* People you may know as a strip above the feed: phones and narrow laptops only */
+body.buddypress .pn-fb-people--strip{display: none; margin-bottom: 16px; padding: 14px 0 14px 14px;}
+body.buddypress .pn-fb-people--strip ul{display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-right: 14px; scrollbar-width: none;}
+body.buddypress .pn-fb-people--strip ul::-webkit-scrollbar{display: none;}
+body.buddypress .pn-fb-people--strip li{box-sizing: border-box; flex: 0 0 140px; scroll-snap-align: start; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 10px !important;
+  border: 1px solid var(--ds-hair) !important; border-radius: 12px; background: #FFFFFF;}
+body.buddypress .pn-fb-people--strip .pn-fb-who{flex-direction: column; text-align: center;}
+body.buddypress .pn-fb-people--strip .pn-fb-who img.avatar{width: 84px; height: 84px; padding: 2px; background: linear-gradient(135deg, #EDD27C, #B48A2C);}
+body.buddypress .pn-fb-people--strip .pn-fb-who span{align-items: center; width: 100%;}
+body.buddypress .pn-fb-people--strip .pn-fb-who b{max-width: 100%;}
+body.buddypress .pn-fb-people--strip .pn-fb-add{min-height: 44px; width: 100%;}
+/* Likes: a heart and the count, in place of BuddyPress's favourite star */
+body.buddypress #buddypress .activity-meta .button.pn-like{display: inline-flex; align-items: center; gap: 4px;}
+body.buddypress #buddypress .activity-meta .button.pn-like::before{content: "\f487" !important; font-family: dashicons !important; font-size: 18px; color: var(--ds-ink2);}
+body.buddypress #buddypress .activity-meta .button.pn-like.unfav::before{color: #B3261E;}
+body.buddypress #buddypress .activity-meta .button.pn-like .pn-like-n{font-size: 0.85rem; font-weight: 700; color: var(--ds-ink2) !important;}
+body.buddypress #buddypress .activity-meta .button.pn-like.unfav .pn-like-n{color: #B3261E !important;}
+/* the bar at the foot of every Studio page, on phones */
+body.buddypress .pn-fb-bar{display: none;}
+@media (max-width: 1180px){
+  body.buddypress .pn-fb{grid-template-columns: 224px minmax(0,1fr);}
+  body.buddypress .pn-fb-right{display: none;}
+  body.buddypress .pn-fb-people--strip{display: block;}
+}
+@media (max-width: 820px){
+  body.buddypress .pn-fb{display: block; padding: 0 10px 24px;}
+  body.buddypress .pn-fb-left{display: none;}
+  body.buddypress .pn-ds-head--home .pn-ds-nav{display: none;}
+  body.buddypress .pn-ds-head--home{padding-bottom: 18px;}
+  body.buddypress .pn-fb-bar{position: fixed; left: 0; right: 0; bottom: 0; z-index: 9990; display: flex; justify-content: space-around;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: var(--ds-er2); border-top: 1px solid rgba(var(--ds-grgb),0.45);
+    box-shadow: 0 -8px 24px -12px rgba(0,0,0,0.5);}
+  body.buddypress .pn-fb-bar a{position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 48px; padding: 4px 2px;
+    color: rgba(245,241,232,0.78) !important; text-decoration: none; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em;}
+  body.buddypress .pn-fb-bar a.is-on{color: var(--ds-gold) !important;}
+  body.buddypress .pn-fb-bar .pn-fb-n{position: absolute; top: 0; left: calc(50% + 6px); margin: 0; min-width: 18px; height: 18px; font-size: 0.66rem;}
+  body.buddypress{padding-bottom: calc(64px + env(safe-area-inset-bottom));}
+}
+
+/* =========================================================================
+   28. The Perfect Nations app (v1.12, 15 Dec 2026; Live Pages 1.18). The tab bar shows only inside the installed app
+   (display-mode standalone); the offer card only on a phone browser, from the second page of a visit.
+   ========================================================================= */
+.pn-app-bar{display: none;}
+.pn-app-sheet[hidden],
+.pn-app-get[hidden]{display: none !important;}
+@media (display-mode: standalone){
+  .pn-app-bar{display: flex;}
+}
+html.pn-in-app .pn-app-bar{display: flex;}
+.pn-app-bar{position: fixed; left: 0; right: 0; bottom: 0; z-index: 99990; justify-content: space-around; gap: 2px;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: #082A30; border-top: 1px solid rgba(227,194,88,0.45);
+  box-shadow: 0 -10px 26px -14px rgba(0,0,0,0.6); font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);}
+.pn-app-bar a,
+.pn-app-bar .pn-app-more{flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 50px; padding: 4px 2px;
+  margin: 0; border: 0; background: none; border-radius: 12px; color: rgba(245,241,232,0.78) !important; text-decoration: none; cursor: pointer;
+  font: inherit; font-size: 0.7rem !important; font-weight: 600; letter-spacing: 0.04em; line-height: 1.1; text-transform: none !important; box-shadow: none;}
+.pn-app-bar a.is-on{color: #E3C258 !important;}
+.pn-app-bar a.is-on svg{filter: drop-shadow(0 0 6px rgba(227,194,88,0.45));}
+@media (display-mode: standalone){
+  body{padding-bottom: calc(68px + env(safe-area-inset-bottom)) !important;}
+  body.buddypress .pn-fb-bar{display: none !important;}
+  body.buddypress .pn-ds-head--home .pn-ds-nav{display: flex !important;}
+}
+html.pn-in-app body{padding-bottom: calc(68px + env(safe-area-inset-bottom)) !important;}
+html.pn-in-app body.buddypress .pn-fb-bar{display: none !important;}
+html.pn-in-app body.buddypress .pn-ds-head--home .pn-ds-nav{display: flex !important;}
+/* the More sheet */
+.pn-app-sheet{position: fixed; inset: 0; z-index: 99995; display: flex; align-items: flex-end; background: rgba(4,20,24,0.55);}
+.pn-app-sheet__in{box-sizing: border-box; width: 100%; max-height: 80vh; overflow-y: auto; padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+  background: #F4ECD8; border-radius: 20px 20px 0 0; border-top: 3px solid #E3C258; font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);}
+.pn-app-sheet__h{margin: 4px 0 8px; font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.2em; text-transform: uppercase; color: #8A3A22;}
+.pn-app-sheet ul{list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px;}
+.pn-app-sheet ul.is-three{grid-template-columns: repeat(3, 1fr);}
+.pn-app-sheet ul.is-small{grid-template-columns: repeat(4, 1fr); margin-bottom: 0;}
+.pn-app-sheet ul.is-small li a{justify-content: center; padding: 6px 4px; background: transparent; font-size: 0.86rem; font-weight: 600; text-align: center;}
+.pn-app-sheet li a{box-sizing: border-box; display: flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 12px; background: #FFFCF2;
+  border: 1px solid rgba(22,37,42,0.13); color: #0B3D45 !important; text-decoration: none; font-size: 0.95rem; font-weight: 600; line-height: 1.15;}
+.pn-app-sheet__close{display: block; width: 100%; min-height: 46px; margin-top: 12px; border: 1px solid #7E5A0C; border-radius: 999px; cursor: pointer;
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); color: #14110C; font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  font-size: 0.86rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;}
+/* the card that offers the app, on a phone browser */
+.pn-app-get{position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 99980; box-sizing: border-box;
+  display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 14px; border-radius: 16px; background: #082A30; color: #F5F1E8;
+  border: 1px solid rgba(227,194,88,0.5); box-shadow: 0 18px 40px -16px rgba(0,0,0,0.65); font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);}
+body.buddypress .pn-app-get{bottom: calc(76px + env(safe-area-inset-bottom));}
+.pn-app-get img{flex: none; width: 48px; height: 48px; border-radius: 12px;}
+.pn-app-get > div{flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 0.86rem; line-height: 1.35; color: rgba(245,241,232,0.86);}
+.pn-app-get > div > b{font-size: 1rem; color: #F5F1E8;}
+.pn-app-get .pn-app-get__ios,
+.pn-app-get .pn-app-get__and{display: none;}
+.pn-app-get.is-ios .pn-app-get__ios,
+.pn-app-get.is-and .pn-app-get__and{display: block;}
+.pn-app-get.is-ios .pn-app-get__go{display: none;}
+.pn-app-get__go{flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #7E5A0C; cursor: pointer;
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); color: #14110C; font-family: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;}
+.pn-app-get__x{flex: none; width: 44px; height: 44px; border: 0; background: none; color: rgba(245,241,232,0.7); font-size: 1.6rem; line-height: 1; cursor: pointer;}
+
+/* =========================================================================
+   29. My nations (v1.13, 15 Dec 2026; Live Pages 1.19) and Follow / Save for offline on every blueprint.
+   ========================================================================= */
+.pn-my{--my-er: #0B3D45; --my-er2: #082A30; --my-paper: #F4ECD8; --my-card: #FFFCF2; --my-ink: #16252A; --my-ink2: #4A585C; --my-hair: rgba(22,37,42,0.13);
+  --my-gold: #E3C258; --my-gold-d: #7E5A0C; --my-terra: #8A3A22; --my-hd: var(--pn-font-heading, "Barlow Condensed", Arial, sans-serif);
+  box-sizing: border-box; background: var(--my-paper); color: var(--my-ink); font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);
+  font-size: 1rem; line-height: 1.5; min-height: 70vh; padding-bottom: 40px;}
+.pn-my *{box-sizing: border-box;}
+.pn-my-head{padding: clamp(26px,5vh,52px) clamp(16px,4vw,40px) clamp(22px,3vh,32px); color: #F5F1E8;
+  background: radial-gradient(55% 140% at 85% 0%, rgba(227,194,88,0.16) 0%, transparent 62%), linear-gradient(180deg, var(--my-er) 0%, var(--my-er2) 100%);
+  border-bottom: 3px solid var(--my-gold);}
+.pn-my-head > *{max-width: 1100px; margin-left: auto !important; margin-right: auto !important;}
+.pn-my-eb{margin: 0; font-family: var(--my-hd); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--my-gold);}
+.pn-my-head h1{margin: 8px auto 0 !important; font-family: var(--my-hd) !important; font-size: clamp(2.1rem,5vw,3.4rem) !important; font-weight: 600 !important;
+  line-height: 0.95 !important; color: #F5F1E8 !important; text-shadow: none !important; text-transform: none !important;}
+.pn-my-line{margin: 10px auto 0 !important; max-width: 1100px; font-size: 1.05rem; color: rgba(245,241,232,0.84) !important;}
+.pn-my-body{max-width: 1100px; margin: 0 auto; padding: 20px clamp(12px,3vw,24px) 0; display: flex; flex-direction: column; gap: 18px;}
+.pn-my-wait,
+.pn-my-intro{margin: 0; font-size: 1.05rem; color: var(--my-ink2);}
+.pn-my h2{margin: 0 0 10px !important; font-family: var(--my-hd) !important; font-size: 1.35rem !important; font-weight: 600 !important; line-height: 1.1 !important;
+  color: var(--my-er) !important; text-shadow: none !important; text-transform: none !important;}
+.pn-my a{color: var(--my-er);}
+.pn-my-cards{display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px;}
+.pn-my-card{display: flex; flex-direction: column; gap: 8px; padding: 16px 16px 14px; background: var(--my-card); border: 1px solid var(--my-hair); border-radius: 16px;
+  border-top: 3px solid var(--my-gold); box-shadow: 0 12px 30px -24px rgba(11,61,69,0.55);}
+.pn-my-card header{display: flex; align-items: center; gap: 8px;}
+.pn-my-card header h2{flex: 1; margin: 0 !important; font-size: 1.6rem !important;}
+.pn-my-card header h2 a{text-decoration: none;}
+.pn-my-chip{padding: 3px 9px; border-radius: 999px; background: rgba(227,194,88,0.22); font-size: 0.74rem; font-weight: 700; color: var(--my-gold-d);}
+.pn-my-x{min-height: 36px; padding: 0 12px; border: 1px solid var(--my-hair); border-radius: 999px; background: none; color: var(--my-ink2); font-size: 0.82rem; cursor: pointer;}
+.pn-my-k{margin: 4px 0 0; font-family: var(--my-hd); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--my-terra);}
+.pn-my-sol h3{margin: 2px 0 4px !important; font-family: var(--my-hd) !important; font-size: 1.2rem !important; font-weight: 600 !important; line-height: 1.15 !important; color: var(--my-er) !important;}
+.pn-my-sol h3 a{text-decoration: none;}
+.pn-my-sol p,
+.pn-my-gap{margin: 0; font-size: 0.95rem; color: var(--my-ink);}
+.pn-my-gap{padding: 8px 10px; border-radius: 10px; background: rgba(11,61,69,0.05); color: var(--my-ink2);}
+.pn-my-wire{list-style: none; margin: 0; padding: 0;}
+.pn-my-wire li{display: flex; flex-direction: column; padding: 7px 0; border-top: 1px solid var(--my-hair);}
+.pn-my-wire li:first-child{border-top: 0;}
+.pn-my-wire a{font-weight: 600; line-height: 1.3; text-decoration: none;}
+.pn-my-wire span{font-size: 0.82rem; color: var(--my-ink2);}
+.pn-my-none{margin: 0; font-size: 0.92rem; color: var(--my-ink2);}
+.pn-my-open{align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; padding: 0 18px; border-radius: 999px; text-decoration: none;
+  background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); border: 1px solid var(--my-gold-d); color: #14110C !important;
+  font-family: var(--my-hd); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;}
+.pn-my-pick,
+.pn-my-notes,
+.pn-my-saved{padding: 16px; background: var(--my-card); border: 1px solid var(--my-hair); border-radius: 16px;}
+.pn-my-q{width: 100%; min-height: 46px; margin: 0 0 12px; padding: 10px 14px; border: 1px solid rgba(22,37,42,0.22) !important; border-radius: 12px !important;
+  background: #FFFFFF !important; color: var(--my-ink) !important; font-size: 1rem;}
+.pn-my-all{list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; max-height: 340px; overflow-y: auto;}
+.pn-my-all li[hidden]{display: none;}
+.pn-my-all button{min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--my-hair); background: #FFFFFF; color: var(--my-ink);
+  font-size: 0.95rem; cursor: pointer;}
+.pn-my-all button[aria-pressed="true"]{background: rgba(227,194,88,0.28); border-color: var(--my-gold-d); color: var(--my-er); font-weight: 700;}
+.pn-my-notes label{display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 1rem; color: var(--my-ink);}
+.pn-my-notes input[type="checkbox"]{width: 22px; height: 22px; accent-color: #C9A13F;}
+.pn-my-notes p{margin: 0 0 6px; color: var(--my-ink2);}
+.pn-my-nbtn{display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px;}
+.pn-my-on,
+.pn-my-off{min-height: 44px; padding: 0 20px; border-radius: 999px; cursor: pointer; font-family: var(--my-hd); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;}
+.pn-my-on{border: 1px solid var(--my-gold-d); background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); color: #14110C;}
+.pn-my-off{border: 1px solid var(--my-hair); background: #FFFFFF; color: var(--my-ink2);}
+.pn-my-ns{min-height: 1.4em; margin: 8px 0 0 !important; font-weight: 600; color: var(--my-er) !important;}
+.pn-my-saved ul{list-style: none; margin: 0; padding: 0;}
+.pn-my-saved li{display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; border-top: 1px solid var(--my-hair);}
+.pn-my-saved li:first-child{border-top: 0;}
+.pn-my-saved a{font-weight: 600;}
+.pn-my-saved button{min-height: 36px; padding: 0 12px; border: 1px solid var(--my-hair); border-radius: 999px; background: none; color: var(--my-ink2); cursor: pointer;}
+.pn-my-home{margin: 0; text-align: center;}
+.pn-my-sol h3,
+.pn-my-card header h2,
+.pn-my-all button,
+.pn-my-x,
+.pn-my-saved button{text-transform: none !important; letter-spacing: normal !important;}
+.pn-my-q::placeholder{color: #4A585C !important; opacity: 1;}
+/* Follow and Save as PDF, on every blueprint */
+.pn-bp-actions{position: fixed; right: 14px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 99970; display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+  font-family: var(--pn-font-body, "Barlow Semi Condensed", Arial, sans-serif);}
+.pn-bp-actions button{display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid rgba(227,194,88,0.6); background: #082A30; color: #F5F1E8; box-shadow: 0 12px 28px -12px rgba(0,0,0,0.6);
+  font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none;}
+.pn-bp-actions button[hidden]{display: none;}
+.pn-bp-actions .pn-bp-star{font-size: 1.15rem; line-height: 1; color: #E3C258;}
+.pn-bp-actions .pn-bp-follow[aria-pressed="true"],
+.pn-bp-actions .pn-bp-save.is-on{background: linear-gradient(180deg, #EBCB6A 0%, #E3C258 48%, #C9A13F 100%); color: #14110C; border-color: #7E5A0C;}
+.pn-bp-actions .pn-bp-follow[aria-pressed="true"] .pn-bp-star{color: #14110C;}
+@media (display-mode: standalone){ .pn-bp-actions{bottom: calc(80px + env(safe-area-inset-bottom));} }
+html.pn-in-app .pn-bp-actions{bottom: calc(80px + env(safe-area-inset-bottom));}
+@media (max-width: 600px){
+  .pn-bp-actions{flex-direction: row; right: 10px; left: 10px; justify-content: flex-end;}
+  .pn-bp-actions button{padding: 0 14px; font-size: 0.84rem;}
+}
+
+/* --------------------------------------------------------------------------------------------------------------
+   30. The pages Live Pages answers itself (v1.15, 17 Dec 2026): the Data Rooms at /blueprints/[nation]/data-room/.
+   They sit between the theme's own header and footer, with no WordPress page and so no Elementor full-width
+   layout. Here the theme's content area and any side area step aside, so each room fills the screen like every
+   other page, on laptops and phones alike.
+   -------------------------------------------------------------------------------------------------------------- */
+body.pn-virtual #secondary,
+body.pn-virtual .widget-area{display: none !important;}
+body.pn-virtual .site-content,
+body.pn-virtual .site-content > .ast-container,
+body.pn-virtual #primary{display: block !important; width: 100% !important; max-width: none !important; margin: 0 !important;
+  padding: 0 !important; float: none !important; border: 0 !important;}
+body.pn-virtual main.pn-virtual{display: block; width: 100% !important; max-width: none !important; margin: 0 !important;
+  padding: 0 !important; float: none !important;}
+body.pn-virtual main.pn-virtual > [id^="pn-dr-"]{width: 100% !important; margin-left: 0 !important; margin-right: 0 !important;}
+
+/* --------------------------------------------------------------------------------------------------------------
+   31. Every page opens at its top (v1.16, 18 Dec 2026). On a signed-in phone the body of the page was laid out in
+   the style of the Coming soon page: display flex, centred, one screen tall, text centred. A page much taller than
+   one screen then sits centred on that box, and its top half (on State of Nations, everything above the Wire) lies
+   above the top of the page, where no one can scroll, so the page seems to open half way down. The body of every
+   page that carries the Perfect Nations header or footer, and every page Live Pages answers itself, is a normal page:
+   block, its own height, text from the left. The Coming soon page itself carries neither, so it keeps its own layout.
+   -------------------------------------------------------------------------------------------------------------- */
+html body:has(#pn-hd),
+html body:has(#pn-ft),
+html body.pn-virtual{display: block !important; height: auto !important; min-height: 0 !important; max-height: none !important;
+  align-items: normal !important; justify-content: normal !important; text-align: left !important;}

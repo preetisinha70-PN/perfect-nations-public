@@ -1,0 +1,1285 @@
+<!-- ===========================================================================
+PERFECT NATIONS - SOVEREIGN ASSETS PAGE - THE WHOLE PAGE IN ONE FILE - v7.3 - built 2026-11-21
+Served live on perfectnations.com/sovereign-assets/ (page 15125) by the Perfect Nations Live Pages
+plugin, in place of the code pasted in its one Elementor Custom HTML widget (root id pn-sov).
+BUILT by tools/build_sovereign_assets.py from pages/sovereign-assets-src.html (the design) and
+data/sovereign-assets.json (the five assets and the ledger, which the page also reads live).
+Never edit this file by hand; kept by the Sovereign Assets Steward (skill steward-sovereign-assets).
+Palette: Earthrise and ivory grounds, gold only for what a visitor can act on; a fine gold line
+(pages/home-rule.html) marks each section break, in place of the painted botanical seams (v6.3).
+=========================================================================== -->
+<div id="pn-sov" class="pnsa" data-v="7.3">
+<style>
+#pn-sov{
+  --er:#0B3D45; --lg:#0F4C5C; --dp:#082A30; --plate:#0A3840;
+  --iv:#F4ECD8; --ivs:#FBF6EA; --ivd:#EDE2C8;
+  --g:#E3C258; --gs:#F0D68F; --gd:#7E5A0C; --grgb:227,194,88; --onacc:#1A140C;
+  --terra:#8A3A22; --ink:#1A140C; --ink2:rgba(26,20,12,.78); --ink3:rgba(26,20,12,.6); --ihair:rgba(26,20,12,.14);
+  --fg:#F4ECD8; --mut:rgba(244,236,216,.84); --dim:rgba(244,236,216,.62); --hair:rgba(244,236,216,.16);
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  --gut:clamp(18px,4vw,48px); --pt:clamp(22px,3.6vh,40px); --pb:clamp(20px,3.4vh,36px);
+  --headh:0px;
+  position:relative; width:100vw; margin-left:calc(50% - 50vw); box-sizing:border-box;
+  overflow-x:hidden; overflow-x:clip; color:var(--fg); background:var(--er);
+  font-family:var(--bd); line-height:1.5; text-align:left;
+}
+#pn-sov *,#pn-sov *::before,#pn-sov *::after{ box-sizing:border-box; }
+#pn-sov img{ display:block; max-width:100%; }
+#pn-sov [hidden]{ display:none !important; }
+#pn-sov h1,#pn-sov h2,#pn-sov h3{ text-shadow:none !important; text-transform:none !important; }
+#pn-sov a:focus-visible,#pn-sov button:focus-visible,#pn-sov summary:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+.elementor-widget-html:has(#pn-sov),.elementor-widget:has(#pn-sov),.elementor-widget-wrap:has(#pn-sov),
+.elementor-container:has(#pn-sov),.elementor-column:has(#pn-sov),.elementor-section:has(#pn-sov),
+.e-con-inner:has(#pn-sov),.e-con:has(#pn-sov),#content:has(#pn-sov),.site-content:has(#pn-sov),.ast-container:has(#pn-sov){
+  padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; margin-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+
+/* ---------- shared ---------- */
+#pn-sov .sa-band{ position:relative; isolation:isolate; padding:var(--pt) 0 var(--pb); }
+#pn-sov .sa-band::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+#pn-sov .sa-in{ position:relative; width:100%; max-width:1180px; margin:0 auto; padding:0 var(--gut); }
+#pn-sov .sa-eb{
+  display:flex; align-items:center; gap:10px; margin:0 0 12px;
+  font-family:var(--hd); font-size:.72rem; font-weight:700; line-height:1.2;
+  letter-spacing:.3em; text-transform:uppercase; color:var(--mut);
+}
+#pn-sov .sa-eb::before{ content:""; width:24px; height:1px; flex:none; background:currentColor; opacity:.7; }
+#pn-sov .sa-eb--ch::before{ display:none; }
+#pn-sov .sa-ch{
+  display:inline-flex; align-items:center; justify-content:center; flex:none; width:30px; height:30px; border-radius:50%;
+  border:1.5px solid var(--g); color:var(--g); text-decoration:none; letter-spacing:.02em;
+  font-family:var(--hd); font-size:.74rem; font-weight:700; line-height:1; transition:background .2s ease, color .2s ease;
+}
+#pn-sov .sa-ch:hover{ background:var(--g); color:var(--onacc); }
+#pn-sov h2.sa-h2{
+  margin:0; max-width:19ch; font-family:var(--hd); font-weight:600;
+  font-size:clamp(2.2rem,4.6vw,4.6rem); line-height:.94; letter-spacing:-.025em; color:inherit !important;
+}
+#pn-sov .sa-lead{ margin:12px 0 0; max-width:60ch; font-size:clamp(1rem,1.25vw,1.14rem); line-height:1.52; color:var(--mut); }
+/* the detail one click away: Read more, a small action */
+#pn-sov .sa-rm > summary{
+  display:inline-flex; align-items:center; gap:8px; min-height:32px; padding:4px 0 2px; list-style:none; cursor:pointer;
+  font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--g);
+}
+#pn-sov .sa-rm > summary::-webkit-details-marker{ display:none; }
+#pn-sov .sa-rm > summary::marker{ content:""; }
+#pn-sov .sa-rm > summary::before{ content:"+"; display:inline-grid; place-items:center; width:18px; height:18px; border-radius:50%; border:1px solid rgba(var(--grgb),.6); font-family:Arial,sans-serif; font-size:.8rem; letter-spacing:0; line-height:1; }
+#pn-sov .sa-rm[open] > summary::before{ content:"\2212"; }
+#pn-sov .sa-rm > summary:hover{ color:var(--gs); }
+#pn-sov .sa-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:14px; min-height:46px;
+  padding:14px 28px 12px; border-radius:999px; text-decoration:none; cursor:pointer;
+  border:1px solid var(--g); background:var(--g); color:var(--onacc);
+  font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.19em; text-transform:uppercase; line-height:1;
+  box-shadow:0 12px 30px rgba(var(--grgb),.24); transition:transform .22s ease, background .22s ease, border-color .22s ease;
+}
+#pn-sov .sa-btn::after{ content:"\2192"; font-family:Arial,sans-serif; font-size:1rem; letter-spacing:0; transition:transform .3s cubic-bezier(.22,1,.36,1); }
+#pn-sov .sa-btn:hover{ background:var(--gs); border-color:var(--gs); transform:translateY(-2px); }
+#pn-sov .sa-btn:hover::after{ transform:translateX(6px); }
+#pn-sov .sa-btn--line{ background:transparent; color:var(--g); border-color:rgba(var(--grgb),.62); box-shadow:none; }
+#pn-sov .sa-btn--line:hover{ background:rgba(var(--grgb),.12); border-color:var(--g); }
+#pn-sov .sa-ctas{ display:flex; flex-wrap:wrap; gap:10px; margin-top:clamp(16px,2.4vh,24px); }
+#pn-sov .sa-go{
+  display:inline-flex; align-items:center; gap:10px; color:var(--g); text-decoration:none;
+  font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+  border-bottom:1px solid currentColor; padding:6px 0 2px;
+}
+#pn-sov .sa-go::after{ content:"\2192"; font-family:Arial,sans-serif; letter-spacing:0; transition:transform .3s ease; }
+#pn-sov .sa-go:hover::after{ transform:translateX(5px); }
+/* reveal once, only when the script runs */
+#pn-sov.is-js .sa-rv{ opacity:0; transform:translateY(18px); transition:opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+#pn-sov.is-js .sa-rv.is-in{ opacity:1; transform:none; }
+
+/* ---------- 1 hero: Earthrise, the golden planet of the ledger ---------- */
+#pn-sov .sa-hero{
+  padding-top:calc(var(--headh) + clamp(18px,3.2vh,36px));
+  background:
+    radial-gradient(52% 62% at 78% 46%, rgba(20,64,160,.30) 0%, transparent 70%),
+    radial-gradient(60% 50% at 6% 0%, rgba(120,200,205,.12) 0%, transparent 64%),
+    linear-gradient(180deg,#0B3D45 0%,#0A3840 62%,#082F36 100%);
+}
+#pn-sov .sa-hero__grid{
+  display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); grid-template-areas:"copy planet" "facts planet";
+  column-gap:clamp(24px,4vw,64px); align-items:center;
+}
+#pn-sov .sa-copy{ grid-area:copy; align-self:end; }
+#pn-sov .sa-facts{ grid-area:facts; align-self:start; }
+#pn-sov svg.sa-cup{ display:block; width:auto; height:clamp(56px,5vw,82px); aspect-ratio:1/1; margin:0 0 6px -8px; overflow:visible; fill:url(#pnk-gold); filter:drop-shadow(0 0 12px rgba(227,194,88,.28)); }
+#pn-sov h1.sa-h1{
+  margin:0; max-width:15ch; font-family:var(--hd); font-weight:600;
+  font-size:clamp(2.5rem,4.9vw,5.4rem); line-height:.92; letter-spacing:-.025em; color:var(--fg) !important; text-wrap:balance;
+}
+#pn-sov h1.sa-h1 span{ color:rgba(244,236,216,.56); }
+#pn-sov h1.sa-h1 strong{ display:block; font-weight:600; color:var(--fg); }
+#pn-sov .sa-hero .sa-lead{ max-width:50ch; }
+#pn-sov .sa-figs{ display:flex; flex-wrap:wrap; margin:clamp(16px,2.6vh,26px) 0 0; padding:0; list-style:none; }
+#pn-sov .sa-figs li{ padding:2px clamp(16px,2.4vw,34px); border-left:1px solid var(--hair); }
+#pn-sov .sa-figs li:first-child{ padding-left:0; border-left:0; }
+#pn-sov .sa-figs b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(2.1rem,3.4vw,3.3rem); line-height:1; letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--fg); }
+#pn-sov .sa-figs span{ display:block; margin-top:6px; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--dim); }
+#pn-sov .sa-stamp{ margin:10px 0 0; font-size:.8rem; color:var(--dim); }
+#pn-sov .sa-planet{ grid-area:planet; position:relative; margin:0; justify-self:center; width:clamp(280px,32vw,460px); }
+#pn-sov .sa-planet__box{ position:relative; width:100%; aspect-ratio:1/1; }
+#pn-sov .sa-planet__disc{
+  position:absolute; inset:5%; border-radius:50%;
+  background:radial-gradient(circle at 34% 30%,#3A5FBF 0%,#1F45A3 46%,#0A1D5C 100%);
+  box-shadow:0 0 0 1.5px rgba(227,194,88,.9), 0 0 0 9px rgba(227,194,88,.08), 0 0 60px rgba(227,194,88,.18);
+}
+#pn-sov .sa-planet canvas{ position:absolute; inset:0; width:100%; height:100%; touch-action:pan-y; cursor:grab; }
+#pn-sov .sa-planet canvas:active{ cursor:grabbing; }
+#pn-sov .sa-pin{
+  position:absolute; z-index:3; width:min(250px,84%); padding:12px 14px 12px 16px; border-radius:16px; text-align:left;
+  background:var(--plate); border:1px solid rgba(var(--grgb),.6); box-shadow:0 18px 42px rgba(2,20,24,.55); color:var(--fg);
+}
+#pn-sov .sa-pin__k{ margin:0; padding-right:50px; font-family:var(--hd); font-size:.6rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--dim); }
+#pn-sov .sa-pin__h{ margin:3px 0 0; padding-right:50px; font-family:var(--hd); font-weight:600; font-size:1.5rem; line-height:1; letter-spacing:-.01em; color:var(--fg); }
+#pn-sov .sa-pin__a{ margin:8px 0 0; font-size:.84rem; line-height:1.35; color:var(--mut); }
+#pn-sov .sa-pin__a b{ display:block; margin-bottom:2px; font-family:var(--hd); font-weight:700; font-size:1.6rem; line-height:1; letter-spacing:-.02em; color:var(--fg); }
+#pn-sov .sa-pin__a b.is-money{ color:var(--g); }
+#pn-sov .sa-pin .sa-go{ margin-top:6px; }
+#pn-sov .sa-pin__x{
+  position:absolute; top:6px; right:6px; display:flex; align-items:center; justify-content:center; width:46px; height:46px; padding:0;
+  border-radius:50%; border:1.5px solid var(--g); background:transparent; color:var(--g); cursor:pointer;
+  font-family:Arial,sans-serif; font-size:1.25rem; line-height:1;
+}
+#pn-sov .sa-pin__x:hover{ background:var(--g); color:var(--onacc); }
+#pn-sov .sa-planet figcaption{ margin:6px auto 0; max-width:34ch; text-align:center; font-size:.8rem; line-height:1.4; color:var(--dim); }
+#pn-sov .sa-planet figcaption b{ color:var(--fg); font-weight:600; }
+
+/* ---------- 2 the rationale: ivory ---------- */
+#pn-sov .sa-sheet{ color:var(--ink); background:linear-gradient(180deg,#F4ECD8 0%,#EFE4CB 100%); }
+#pn-sov .sa-sheet .sa-eb{ color:var(--terra); }
+#pn-sov .sa-sheet .sa-lead{ color:var(--ink2); }
+#pn-sov .sa-book{
+  display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); margin-top:clamp(16px,2.6vh,26px);
+  background:var(--ivs); border-radius:20px; overflow:hidden; box-shadow:0 22px 50px rgba(90,60,20,.16);
+}
+#pn-sov .sa-col{ padding:clamp(16px,2.2vw,28px) clamp(18px,2.4vw,32px); }
+#pn-sov .sa-col--owe{ background:var(--ivd); border-right:1px solid var(--ihair); }
+#pn-sov .sa-col__k{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:10px; margin-bottom:2px; border-bottom:2px solid var(--ink); }
+#pn-sov .sa-col__k b{ font-family:var(--hd); font-weight:600; font-size:clamp(1.35rem,2vw,1.8rem); letter-spacing:-.01em; line-height:1; }
+#pn-sov .sa-col__k span{ font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--ink3); }
+#pn-sov .sa-rows{ margin:0; padding:0; list-style:none; }
+#pn-sov .sa-rows li{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 0; border-bottom:1px solid var(--ihair); font-size:1rem; line-height:1.3; }
+#pn-sov .sa-rows li:last-child{ border-bottom:0; }
+#pn-sov .sa-rows em{ font-style:normal; font-family:var(--hd); font-size:.6rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--er); white-space:nowrap; }
+#pn-sov .sa-rows em::before{ content:"\2713"; margin-right:6px; }
+#pn-sov .sa-col--own .sa-rows{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:24px; }
+#pn-sov .sa-col--own .sa-rows li{ justify-content:flex-start; }
+#pn-sov .sa-col--own .sa-rows li:nth-last-child(2){ border-bottom:0; }
+#pn-sov .sa-col--own .sa-rows li::before{ content:""; flex:none; width:12px; height:12px; border-radius:50%; background:var(--c); box-shadow:0 0 0 2px var(--ivs), 0 0 0 3px rgba(26,20,12,.22); }
+#pn-sov .sa-total{ grid-column:1 / -1; display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); background:var(--er); color:var(--fg); }
+#pn-sov .sa-total div{ padding:12px clamp(18px,2.4vw,32px); display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
+#pn-sov .sa-total div + div{ border-left:1px solid var(--hair); }
+#pn-sov .sa-total span{ font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--dim); }
+#pn-sov .sa-total b{ font-family:var(--hd); font-weight:600; font-size:clamp(1.25rem,1.8vw,1.6rem); line-height:1; }
+#pn-sov .sa-ratio{
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin:clamp(14px,2.2vh,22px) 0 0; padding:12px 0 0;
+  border-top:1px solid var(--ihair); font-family:var(--hd); color:var(--ink);
+}
+#pn-sov .sa-ratio__k{ font-size:.66rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--terra); }
+#pn-sov .sa-ratio__f{ display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; font-size:clamp(1.15rem,1.8vw,1.5rem); font-weight:600; letter-spacing:-.005em; line-height:1.1; }
+#pn-sov .sa-ratio__f i{ font-style:normal; color:var(--terra); }
+#pn-sov .sa-ratio a{ margin-left:auto; color:var(--gd); }
+
+/* ---------- 3 five assets: Lagoon falling to Depth ---------- */
+#pn-sov .sa-five{
+  background:
+    radial-gradient(70% 55% at 86% 0%, rgba(120,200,205,.14) 0%, transparent 64%),
+    linear-gradient(180deg,var(--lg) 0%,var(--dp) 100%);
+}
+#pn-sov .sa-stage{ margin-top:clamp(14px,2.4vh,24px); }
+#pn-sov .sa-tabs{ display:none; }
+/* without the script, and on phones and tablets: cards, the first across the full width */
+#pn-sov .sa-scenes{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+#pn-sov .sa-sc{ position:relative; display:flex; flex-direction:column; min-width:0; border-radius:16px; overflow:hidden; background:var(--plate); box-shadow:0 14px 30px rgba(2,20,24,.34); }
+#pn-sov .sa-sc:first-child{ grid-column:1 / -1; }
+#pn-sov .sa-sc__ph{ position:relative; flex:none; aspect-ratio:16/10; overflow:hidden; background:linear-gradient(160deg,#1F6A78,#0A3840); }
+#pn-sov .sa-sc__img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:saturate(1.15) contrast(1.04); }
+#pn-sov .sa-sc__n{ position:absolute; left:12px; top:10px; z-index:2; font-family:var(--hd); font-weight:700; font-size:1.6rem; line-height:.8; color:#FFFFFF; letter-spacing:-.03em; text-shadow:0 2px 14px rgba(0,0,0,.35); }
+#pn-sov .sa-sc__plate{ display:flex; flex-direction:column; flex:1 1 auto; padding:12px 13px 13px; border-top:2px solid var(--iv); }
+#pn-sov .sa-sc__cls{ display:inline-flex; align-items:center; gap:7px; align-self:flex-start; font-family:var(--hd); font-size:.6rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--mut); }
+#pn-sov .sa-sc__cls::before{ content:""; width:9px; height:9px; border-radius:50%; background:var(--c,#E3C258); }
+#pn-sov .sa-sc__fig{ margin:6px 0 0; font-family:var(--hd); font-weight:700; line-height:.86; letter-spacing:-.04em; color:var(--fg); font-variant-numeric:tabular-nums; }
+#pn-sov .sa-sc__fig b{ font-weight:700; font-size:2.3rem; }
+#pn-sov .sa-sc__fig small{ margin-left:.1em; font-size:1.15rem; letter-spacing:-.01em; color:var(--mut); }
+#pn-sov .sa-sc__line{ margin:4px 0 0; font-size:.84rem; line-height:1.3; color:var(--mut); }
+#pn-sov .sa-sc__h{ margin:8px 0 0; font-family:var(--hd); font-weight:600; font-size:1.25rem; line-height:1; letter-spacing:-.01em; }
+#pn-sov .sa-sc__h a{ color:var(--fg); text-decoration:none; }
+#pn-sov .sa-sc__h a:hover{ color:var(--gs); }
+#pn-sov .sa-sc__who{ display:flex; align-items:center; gap:8px; margin:7px 0 0; font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; line-height:1.25; color:var(--dim); }
+#pn-sov .sa-flags{ display:flex; flex:none; }
+#pn-sov .sa-flags img{ width:20px; height:20px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 1.5px rgba(244,236,216,.85); background:#0A3840; }
+#pn-sov .sa-flags img + img{ margin-left:-5px; }
+#pn-sov .sa-sc__more{ display:none; margin:8px 0 0; }
+#pn-sov .sa-sc__p{ margin:2px 0 0; font-size:.95rem; line-height:1.5; color:var(--mut); }
+#pn-sov .sa-sc__act{ display:none; margin:10px 0 0; }
+#pn-sov .sa-sc__src{ display:block; margin-top:auto; padding-top:8px; font-size:.66rem; line-height:1.35; color:var(--dim); }
+#pn-sov .sa-sc__src a{ color:var(--dim); text-decoration:underline; text-underline-offset:2px; }
+@media (max-width:899px){
+  #pn-sov .sa-sc:first-child .sa-sc__fig b{ font-size:3.4rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__fig small{ font-size:1.6rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__h{ font-size:1.6rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__more,#pn-sov .sa-sc:first-child .sa-sc__act{ display:block; }
+  #pn-sov .sa-sc:first-child .sa-flags img{ width:24px; height:24px; }
+}
+@media (min-width:641px) and (max-width:899px){
+  #pn-sov .sa-scenes{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  #pn-sov .sa-sc:first-child{ grid-column:1 / -1; flex-direction:row; }
+  #pn-sov .sa-sc:first-child .sa-sc__ph{ width:56%; aspect-ratio:auto; }
+  #pn-sov .sa-sc:first-child .sa-sc__plate{ border-top:0; border-left:2px solid var(--iv); }
+}
+/* laptops, with the script: one stage, five tabs */
+@media (min-width:900px){
+  #pn-sov.is-js .sa-stage{ display:grid; grid-template-columns:minmax(0,1fr) clamp(236px,21vw,290px); gap:12px; }
+  #pn-sov.is-js .sa-scenes{ display:grid; grid-template-columns:minmax(0,1fr); position:relative; min-height:clamp(400px,61vh,570px); border-radius:22px; overflow:hidden; background:var(--dp); box-shadow:0 24px 60px rgba(2,20,24,.42); }
+  #pn-sov.is-js .sa-sc{ grid-area:1 / 1; position:relative; display:flex; flex-direction:row; align-items:flex-end; border-radius:0; box-shadow:none; background:transparent; opacity:0; visibility:hidden; transition:opacity .7s ease, visibility 0s linear .7s; }
+  #pn-sov.is-js .sa-sc.is-on{ opacity:1; visibility:visible; transition:opacity .7s ease; }
+  #pn-sov.is-js .sa-sc{ z-index:0; }
+  #pn-sov.is-js .sa-sc.is-on{ z-index:1; }
+  #pn-sov.is-js .sa-sc__ph{ position:absolute; inset:0; aspect-ratio:auto; }
+  #pn-sov.is-js .sa-sc__img{ transform:scale(1.08); transform-origin:62% 55%; transition:transform 9s cubic-bezier(.2,.6,.3,1); }
+  #pn-sov.is-js .sa-sc.is-on .sa-sc__img{ transform:scale(1); }
+  #pn-sov.is-js .sa-sc__n{ display:none; }
+  #pn-sov.is-js .sa-sc__plate{
+    position:relative; z-index:2; flex:none; margin:16px; width:min(450px,47%); justify-content:flex-end;
+    padding:clamp(18px,2vw,30px); border-radius:18px; border-top:3px solid var(--iv); background:var(--plate);
+    box-shadow:0 24px 54px rgba(2,20,24,.5);
+  }
+  #pn-sov.is-js .sa-sc__fig b{ font-size:clamp(3.4rem,min(6.2vw,10.5vh),6.6rem); }
+  #pn-sov.is-js .sa-sc__fig small{ font-size:clamp(1.5rem,min(2.6vw,4.4vh),2.8rem); }
+  #pn-sov.is-js .sa-sc__line{ margin-top:8px; font-family:var(--hd); font-weight:600; font-size:clamp(1rem,1.3vw,1.2rem); letter-spacing:.01em; line-height:1.2; color:var(--fg); }
+  #pn-sov.is-js .sa-sc__h{ margin-top:clamp(12px,2vh,20px); font-size:clamp(1.7rem,2.6vw,2.4rem); }
+  #pn-sov.is-js .sa-sc__more,#pn-sov.is-js .sa-sc__act{ display:block; }
+  #pn-sov.is-js .sa-sc__src{ margin-top:10px; padding-top:0; font-size:.7rem; }
+  #pn-sov.is-js .sa-flags img{ width:24px; height:24px; }
+  #pn-sov.is-js .sa-sc__plate > *{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s cubic-bezier(.22,1,.36,1); }
+  #pn-sov.is-js .sa-sc.is-on .sa-sc__plate > *{ opacity:1; transform:none; }
+  #pn-sov.is-js .sa-sc.is-on .sa-sc__plate > *:nth-child(2){ transition-delay:.06s; }
+  #pn-sov.is-js .sa-sc.is-on .sa-sc__plate > *:nth-child(3){ transition-delay:.12s; }
+  #pn-sov.is-js .sa-sc.is-on .sa-sc__plate > *:nth-child(n+4){ transition-delay:.18s; }
+  #pn-sov.is-js .sa-tabs{ display:flex; flex-direction:column; gap:8px; margin:0; padding:0; }
+  #pn-sov .sa-tab{
+    position:relative; flex:1 1 0; display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap:4px 14px;
+    width:100%; min-height:62px; padding:10px 16px 10px 14px; overflow:hidden; text-align:left; cursor:pointer;
+    border-radius:14px; border:1px solid var(--hair); background:rgba(244,236,216,.05); color:var(--fg);
+    font-family:var(--bd); transition:background .25s ease, border-color .25s ease;
+  }
+  #pn-sov .sa-tab:hover{ background:rgba(244,236,216,.1); }
+  #pn-sov .sa-tab[aria-selected="true"]{ background:var(--plate); border-color:rgba(var(--grgb),.7); }
+  #pn-sov .sa-tab i{ grid-row:1 / span 2; font-style:normal; font-family:var(--hd); font-weight:700; font-size:1.6rem; line-height:1; letter-spacing:-.02em; color:var(--dim); }
+  #pn-sov .sa-tab[aria-selected="true"] i{ color:var(--g); }
+  #pn-sov .sa-tab b{ font-family:var(--hd); font-weight:600; font-size:1.18rem; line-height:1; letter-spacing:-.005em; }
+  #pn-sov .sa-tab small{ display:flex; align-items:center; gap:7px; font-family:var(--hd); font-size:.6rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--dim); }
+  #pn-sov .sa-tab small::before{ content:""; width:8px; height:8px; border-radius:50%; background:var(--c,#E3C258); }
+  #pn-sov .sa-tab u{ position:absolute; left:0; bottom:0; height:2px; width:0; background:var(--g); text-decoration:none; }
+  #pn-sov .sa-tab[aria-selected="true"] u{ width:calc(var(--p,0) * 100%); }
+}
+
+/* ---------- 4 from asset to capital: Earthrise ---------- */
+#pn-sov .sa-path{
+  background:
+    radial-gradient(60% 50% at 90% 0%, rgba(120,200,205,.12) 0%, transparent 66%),
+    radial-gradient(50% 45% at 4% 100%, rgba(227,194,88,.06) 0%, transparent 62%),
+    linear-gradient(180deg,#0B3D45 0%,#0A3840 100%);
+}
+#pn-sov .sa-wd{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:clamp(14px,2.4vh,24px) 0 0; padding:0; list-style:none; }
+#pn-sov .sa-wd li{ display:flex; min-width:0; }
+#pn-sov .sa-wd__t{
+  position:relative; display:flex; flex-direction:column; align-items:center; width:100%; padding:clamp(16px,1.8vw,24px) clamp(14px,1.6vw,22px) clamp(14px,1.6vw,20px);
+  border-radius:18px; border:1px solid var(--hair); background:rgba(244,236,216,.05); color:var(--fg); text-align:center; text-decoration:none;
+  transition:background .25s ease, border-color .25s ease, transform .25s ease;
+}
+#pn-sov a.sa-wd__t:hover{ background:rgba(244,236,216,.1); border-color:rgba(var(--grgb),.6); transform:translateY(-2px); }
+#pn-sov .sa-wd li.is-here .sa-wd__t{ border-color:rgba(var(--grgb),.75); background:rgba(227,194,88,.08); }
+#pn-sov svg.sa-wd__art{ display:block; width:auto; height:clamp(84px,8vw,118px); margin:0 0 8px; overflow:visible; fill:url(#pnk-gold); filter:drop-shadow(0 0 10px rgba(227,194,88,.3)); }
+#pn-sov .sa-wd__top{ display:flex; align-items:baseline; justify-content:center; gap:10px; }
+#pn-sov .sa-wd__n{ font-family:var(--hd); font-weight:700; font-size:.9rem; letter-spacing:.08em; color:var(--g); }
+#pn-sov .sa-wd__v{ font-family:var(--hd); font-weight:600; font-size:clamp(1.6rem,2.3vw,2.1rem); line-height:1; letter-spacing:-.01em; }
+#pn-sov .sa-wd__part{ margin-top:4px; font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--dim); }
+#pn-sov .sa-wd__q{ margin:8px 0 0; max-width:34ch; font-size:.98rem; line-height:1.45; color:var(--mut); }
+#pn-sov .sa-wd__go{ margin-top:auto; padding-top:10px; }
+#pn-sov .sa-wd__here{ display:inline-flex; align-items:center; gap:7px; margin-top:auto; padding-top:12px; font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--g); }
+#pn-sov .sa-wd__here::before{ content:""; width:8px; height:8px; border-radius:50%; background:var(--g); box-shadow:0 0 0 4px rgba(227,194,88,.18); }
+
+/* ---------- 5 the full ledger: Earthrise Depth ---------- */
+#pn-sov .sa-ledger{
+  padding-bottom:clamp(26px,4.2vh,46px);
+  background:
+    radial-gradient(60% 50% at 50% 0%, rgba(20,64,160,.20) 0%, transparent 66%),
+    linear-gradient(180deg,#082A30 0%,#061F24 100%);
+}
+#pn-sov .sa-nl{ display:flex; flex-wrap:wrap; gap:8px; margin:clamp(14px,2.4vh,22px) 0 0; padding:0; list-style:none; }
+#pn-sov .sa-nl a{
+  display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:8px 14px; border-radius:999px; text-decoration:none;
+  border:1px solid rgba(var(--grgb),.42); background:rgba(244,236,216,.04); color:var(--fg);
+  font-family:var(--hd); font-size:.98rem; font-weight:600; line-height:1; letter-spacing:.01em; transition:background .2s ease, border-color .2s ease;
+}
+#pn-sov .sa-nl a:hover{ background:rgba(var(--grgb),.14); border-color:var(--g); }
+#pn-sov .sa-nl a::after{ content:"\2192"; font-family:Arial,sans-serif; font-size:.8rem; color:var(--g); transition:transform .25s ease; }
+#pn-sov .sa-nl a:hover::after{ transform:translateX(3px); }
+#pn-sov .sa-all{ display:none; background:none; border:0; border-bottom:1px solid currentColor; border-radius:0; cursor:pointer; min-height:44px; }
+/* 195 blueprints: forty-eight names first on laptops and tablets, twelve on phones, then Show all */
+#pn-sov.is-js .sa-nl:not(.is-all) li:nth-child(n+49){ display:none; }
+#pn-sov.is-js .sa-all{ display:inline-flex; margin-top:10px; }
+
+/* ---------- phones: layouts of their own ---------- */
+@media (max-width:760px){
+  #pn-sov .sa-hero__grid{ grid-template-columns:minmax(0,1fr); grid-template-areas:"copy" "planet" "facts"; text-align:center; }
+  #pn-sov .sa-copy,#pn-sov .sa-facts{ align-self:auto; }
+  #pn-sov svg.sa-cup{ height:56px; margin:0 auto 4px; }
+  #pn-sov .sa-hero .sa-eb{ justify-content:center; }
+  #pn-sov h1.sa-h1{ margin:0 auto; font-size:clamp(2.3rem,11.2vw,3rem); }
+  #pn-sov .sa-hero .sa-lead{ margin-left:auto; margin-right:auto; }
+  #pn-sov .sa-planet{ width:min(70vw,272px); margin-top:8px; }
+  #pn-sov .sa-figs{ justify-content:center; flex-wrap:nowrap; margin-top:10px; }
+  #pn-sov .sa-figs li{ padding:2px 14px; }
+  #pn-sov .sa-figs li:first-child{ padding-left:14px; }
+  #pn-sov .sa-figs b{ font-size:2rem; }
+  #pn-sov .sa-figs span{ font-size:.56rem; letter-spacing:.14em; }
+}
+@media (max-width:640px){
+  #pn-sov .sa-in{ padding:0 18px; }
+  #pn-sov .sa-eb{ font-size:.66rem; letter-spacing:.24em; margin-bottom:8px; }
+  #pn-sov h2.sa-h2{ font-size:clamp(2.1rem,9.6vw,2.7rem); }
+  #pn-sov .sa-lead{ font-size:1rem; }
+  #pn-sov .sa-ctas{ flex-direction:column; align-items:stretch; }
+  #pn-sov .sa-btn{ width:100%; }
+  #pn-sov .sa-book{ grid-template-columns:minmax(0,1fr); border-radius:16px; }
+  #pn-sov .sa-col--owe{ border-right:0; border-bottom:1px solid var(--ihair); }
+  #pn-sov .sa-col--owe .sa-rows{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:16px; }
+  #pn-sov .sa-col--owe .sa-rows li{ flex-direction:column; align-items:flex-start; gap:2px; }
+  #pn-sov .sa-col--owe .sa-rows li:nth-last-child(2){ border-bottom:0; }
+  #pn-sov .sa-col--own .sa-rows{ column-gap:12px; }
+  #pn-sov .sa-rows li{ font-size:.92rem; padding:8px 0; }
+  #pn-sov .sa-total{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #pn-sov .sa-total div{ flex-direction:column; gap:4px; padding:10px 16px; }
+  #pn-sov .sa-ratio a{ margin-left:0; }
+  #pn-sov .sa-scenes{ gap:8px; }
+  #pn-sov .sa-sc{ border-radius:14px; }
+  #pn-sov .sa-sc__plate{ padding:10px 11px 11px; }
+  #pn-sov .sa-sc__fig b{ font-size:1.9rem; }
+  #pn-sov .sa-sc__fig small{ font-size:.95rem; }
+  #pn-sov .sa-sc__line{ font-size:.76rem; }
+  #pn-sov .sa-sc__h{ font-size:1.1rem; }
+  #pn-sov .sa-sc__who{ font-size:.54rem; letter-spacing:.1em; }
+  #pn-sov .sa-sc:not(:first-child) .sa-sc__cls{ gap:6px; font-size:.54rem; letter-spacing:.09em; white-space:nowrap; }
+  #pn-sov .sa-sc:not(:first-child) .sa-sc__cls::before{ width:8px; height:8px; }
+  #pn-sov .sa-sc__src{ font-size:.6rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__fig b{ font-size:2.9rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__h{ font-size:1.5rem; }
+  #pn-sov .sa-sc:first-child .sa-sc__p{ font-size:.9rem; line-height:1.45; }
+  #pn-sov .sa-wd{ grid-template-columns:minmax(0,1fr); gap:8px; }
+  #pn-sov .sa-wd__t{ display:grid; grid-template-columns:64px minmax(0,1fr); grid-template-areas:"art top" "art part" "art q" "art go"; column-gap:12px; align-items:start; padding:12px 14px; border-radius:14px; text-align:left; }
+  #pn-sov svg.sa-wd__art{ grid-area:art; align-self:center; width:64px; height:64px; margin:0; }
+  #pn-sov .sa-wd__top{ grid-area:top; justify-content:flex-start; }
+  #pn-sov .sa-wd__v{ font-size:1.4rem; }
+  #pn-sov .sa-wd__part{ grid-area:part; margin-top:2px; font-size:.56rem; }
+  #pn-sov .sa-wd__q{ grid-area:q; margin-top:4px; font-size:.9rem; }
+  #pn-sov .sa-wd__go,#pn-sov .sa-wd__here{ grid-area:go; justify-self:start; margin-top:0; padding-top:6px; }
+  #pn-sov .sa-nl{ gap:6px; }
+  #pn-sov .sa-nl a{ min-height:38px; padding:7px 12px; font-size:.92rem; }
+  #pn-sov.is-js .sa-nl:not(.is-all) li:nth-child(n+13){ display:none; }
+  #pn-sov.is-js .sa-all{ display:inline-flex; margin-top:6px; }
+}
+@media (prefers-reduced-motion:reduce){
+  #pn-sov *{ transition:none !important; animation:none !important; }
+  #pn-sov.is-js .sa-rv{ opacity:1; transform:none; }
+  #pn-sov.is-js .sa-sc__img{ transform:none !important; }
+}
+/* the close button, one design sitewide (the Steward-General, 9 Nov 2026): a gold X drawn as two strokes,
+   centred in a circle, so no font or theme style can push it off centre */
+#pn-sov .sa-pin__x{ display:grid !important; place-items:center; box-sizing:border-box !important; width:44px !important; height:44px !important;
+  min-width:44px !important; min-height:44px !important; max-width:none !important; padding:0 !important; border-radius:50% !important;
+  border:1.5px solid rgba(227,194,88,.85) !important; background:rgba(8,42,48,.55) !important; color:#E3C258 !important; font-size:0 !important; line-height:0 !important; letter-spacing:0 !important; text-transform:none !important;
+  text-indent:0 !important; box-shadow:0 2px 10px rgba(0,0,0,.18); -webkit-appearance:none; appearance:none; cursor:pointer;
+  transition:background-color .2s ease, border-color .2s ease, color .2s ease, transform .35s cubic-bezier(.22,1,.36,1); }
+#pn-sov .sa-pin__x::before, #pn-sov .sa-pin__x::after{ content:none !important; display:none !important; }
+#pn-sov .sa-pin__x svg{ display:block; width:18px; height:18px; margin:0; pointer-events:none; }
+#pn-sov .sa-pin__x:hover, #pn-sov .sa-pin__x:focus-visible{ background:#E3C258 !important; border-color:#E3C258 !important; color:#1A140C !important; transform:rotate(90deg); }
+#pn-sov .sa-pin__x:focus-visible{ outline:2px solid #F0D68F !important; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce){ #pn-sov .sa-pin__x{ transition:none; } #pn-sov .sa-pin__x:hover, #pn-sov .sa-pin__x:focus-visible{ transform:none; } }
+/* ---------- v7.1 LIGHT (the Steward-General, 10 Nov 2026: "the site is a little dark and heavy to read ... make
+   sections the lighter colour with the Earthrise for the accents"). The hero keeps its Earthrise ground, for the
+   golden planet needs it; every band below it is a reading band and goes light, ivory and paper in turn: the
+   rationale on ivory, the five assets on paper, What we do on ivory, the full ledger on paper. Earthrise is the
+   accent: the total row of the balance sheet, the stage and the plates of the five assets, the chosen tab, and the
+   three tiles of What we do, which carry the cup, the laurels and the stars in gold (the logo is never drawn in gold
+   straight onto ivory). Headlines Earthrise, eyebrows terracotta, body ink; gold only for the buttons. */
+#pn-sov{ background:#F4ECD8; }
+#pn-sov .sa-sheet,#pn-sov .sa-five,#pn-sov .sa-path,#pn-sov .sa-ledger{
+  --fg:#0B3D45; --mut:#34464A; --dim:#5C696C; --hair:rgba(16,38,43,.13); --ink:#10262B; --ink2:#34464A; --ink3:#5C696C; --ihair:rgba(16,38,43,.13);
+  color:#10262B;
+}
+#pn-sov .sa-sheet,#pn-sov .sa-path{
+  background:
+    radial-gradient(50% 60% at 92% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(138,58,34,.06) 0%, rgba(138,58,34,0) 70%),
+    linear-gradient(180deg,#F7F0DF 0%,#F4ECD8 60%,#F1E7D0 100%);
+}
+#pn-sov .sa-five,#pn-sov .sa-ledger{
+  background:
+    radial-gradient(48% 60% at 96% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(11,61,69,.06) 0%, rgba(11,61,69,0) 70%),
+    linear-gradient(180deg,#FBF8F1 0%,#F6EFE0 100%);
+}
+#pn-sov .sa-sheet::before,#pn-sov .sa-five::before,#pn-sov .sa-path::before,#pn-sov .sa-ledger::before{ opacity:.045; }
+#pn-sov .sa-sheet .sa-eb,#pn-sov .sa-five .sa-eb,#pn-sov .sa-path .sa-eb,#pn-sov .sa-ledger .sa-eb{ color:#8A3A22; }
+#pn-sov .sa-sheet .sa-eb::before,#pn-sov .sa-five .sa-eb::before,#pn-sov .sa-path .sa-eb::before,#pn-sov .sa-ledger .sa-eb::before{ background:rgba(138,58,34,.55); opacity:1; }
+#pn-sov .sa-sheet h2.sa-h2,#pn-sov .sa-five h2.sa-h2,#pn-sov .sa-path h2.sa-h2,#pn-sov .sa-ledger h2.sa-h2{ color:#0B3D45 !important; }
+#pn-sov .sa-sheet .sa-lead,#pn-sov .sa-five .sa-lead,#pn-sov .sa-path .sa-lead,#pn-sov .sa-ledger .sa-lead{ color:#34464A; }
+#pn-sov .sa-sheet a:focus-visible,#pn-sov .sa-five .sa-tab:focus-visible,#pn-sov .sa-path a:focus-visible,#pn-sov .sa-ledger a:focus-visible,#pn-sov .sa-ledger button:focus-visible{ outline-color:#0B3D45; }
+/* actions on light: Earthrise links and outline buttons; gold fills with ink type */
+#pn-sov .sa-sheet .sa-go,#pn-sov .sa-ledger .sa-go{ color:#0B3D45; }
+#pn-sov .sa-sheet .sa-go:hover,#pn-sov .sa-ledger .sa-go:hover{ color:#8A3A22; }
+#pn-sov .sa-ledger .sa-btn{ box-shadow:0 10px 24px rgba(140,106,18,.22); }
+#pn-sov .sa-ledger .sa-btn--line{ background:transparent; color:#0B3D45; border-color:rgba(11,61,69,.45); box-shadow:none; }
+#pn-sov .sa-ledger .sa-btn--line:hover{ background:rgba(11,61,69,.07); border-color:#0B3D45; }
+
+/* 2 the rationale on ivory: a white ledger book, its total row an Earthrise strip */
+#pn-sov .sa-book{ background:#FFFDF8; border:1px solid rgba(16,38,43,.1); box-shadow:0 18px 40px rgba(16,38,43,.1); }
+#pn-sov .sa-col--owe{ background:#F3EBD8; }
+#pn-sov .sa-col__k{ border-bottom-color:#0B3D45; }
+#pn-sov .sa-col__k b{ color:#0B3D45; }
+#pn-sov .sa-rows li{ color:#34464A; }
+#pn-sov .sa-col--own .sa-rows li::before{ box-shadow:0 0 0 2px #FFFDF8, 0 0 0 3px rgba(16,38,43,.22); }
+#pn-sov .sa-total{
+  --fg:#F4ECD8; --dim:rgba(244,236,216,.66); --hair:rgba(244,236,216,.16);
+  color:#F4ECD8; background:linear-gradient(165deg,#10505F 0%,#0B3D45 55%,#09313A 100%);
+}
+#pn-sov .sa-ratio{ color:#0B3D45; }
+
+/* 3 the five assets on paper: the stage and its plates stay Earthrise; the tabs are white, the chosen one Earthrise */
+#pn-sov .sa-sc,#pn-sov .sa-tab[aria-selected="true"]{
+  --fg:#F4ECD8; --mut:rgba(244,236,216,.84); --dim:rgba(244,236,216,.62); --hair:rgba(244,236,216,.16);
+  color:#F4ECD8;
+}
+#pn-sov .sa-sc{ box-shadow:0 14px 30px rgba(11,61,69,.22); }
+@media (min-width:900px){
+  #pn-sov.is-js .sa-scenes{ box-shadow:0 22px 50px rgba(11,61,69,.26); }
+  #pn-sov.is-js .sa-sc{ box-shadow:none; }
+  #pn-sov .sa-tab{ background:#FFFDF8; border-color:rgba(16,38,43,.12); color:#0B3D45; box-shadow:0 6px 18px rgba(16,38,43,.06); }
+  #pn-sov .sa-tab:hover{ background:#fff; border-color:rgba(11,61,69,.4); }
+  #pn-sov .sa-tab i{ color:#0B3D45; }
+  #pn-sov .sa-tab[aria-selected="true"]{
+    color:#F4ECD8; border-color:rgba(227,194,88,.6);
+    background:radial-gradient(80% 90% at 0% 0%, rgba(227,194,88,.14) 0%, rgba(227,194,88,0) 62%), linear-gradient(165deg,#10505F 0%,#0B3D45 50%,#09313A 100%);
+    box-shadow:0 14px 30px rgba(11,61,69,.24);
+  }
+  #pn-sov .sa-tab[aria-selected="true"] i{ color:#E3C258; }
+}
+
+/* 4 What we do on ivory: three Earthrise tiles carry the cup, the laurels and the stars */
+#pn-sov .sa-wd__t{
+  --fg:#F5F1E8; --mut:rgba(245,241,232,.84); --dim:rgba(245,241,232,.64); --hair:rgba(245,241,232,.16);
+  color:#F5F1E8; border-color:rgba(227,194,88,.26);
+  background:
+    radial-gradient(90% 60% at 50% 0%, rgba(227,194,88,.14) 0%, rgba(227,194,88,0) 64%),
+    linear-gradient(170deg,#12586A 0%,#0B3D45 46%,#082A30 100%);
+  box-shadow:0 18px 40px rgba(8,42,48,.18);
+}
+#pn-sov a.sa-wd__t:hover{ border-color:rgba(227,194,88,.66); box-shadow:0 26px 52px rgba(8,42,48,.26);
+  background:
+    radial-gradient(90% 60% at 50% 0%, rgba(227,194,88,.2) 0%, rgba(227,194,88,0) 64%),
+    linear-gradient(170deg,#12586A 0%,#0B3D45 46%,#082A30 100%);
+}
+#pn-sov .sa-wd li.is-here .sa-wd__t{
+  border-color:rgba(227,194,88,.8);
+  background:
+    radial-gradient(90% 60% at 50% 0%, rgba(227,194,88,.22) 0%, rgba(227,194,88,0) 64%),
+    linear-gradient(170deg,#12586A 0%,#0B3D45 46%,#082A30 100%);
+}
+
+/* 5 the full ledger on paper: white chips with Earthrise names and arrows */
+#pn-sov .sa-nl a{ background:#FFFDF8; border-color:rgba(11,61,69,.22); color:#0B3D45; box-shadow:0 4px 12px rgba(16,38,43,.05); }
+#pn-sov .sa-nl a::after{ color:#0B3D45; }
+#pn-sov .sa-nl a:hover{ background:#0B3D45; border-color:#0B3D45; color:#F5F1E8; }
+#pn-sov .sa-nl a:hover::after{ color:#E3C258; }
+</style>
+<style>
+.pn-rule{
+  position:relative; z-index:6; display:block; box-sizing:border-box;
+  width:100vw; height:1px; margin:0 0 -1px calc(50% - 50vw); padding:0; pointer-events:none; overflow:visible;
+  background:linear-gradient(90deg, rgba(227,194,88,0) 0%, rgba(227,194,88,.45) 16%, #E3C258 40%, #FBE7A6 50%, #E3C258 60%, rgba(227,194,88,.45) 84%, rgba(227,194,88,0) 100%);
+  box-shadow:0 0 10px rgba(227,194,88,.35);
+}
+.pn-rule::before,.pn-rule::after{
+  content:""; position:absolute; left:50%; top:50%; box-sizing:border-box; transform:translate(-50%,-50%) rotate(45deg);
+}
+.pn-rule::before{
+  width:8px; height:8px; z-index:2;
+  background:linear-gradient(135deg,#FFF1C2 0%,#E3C258 55%,#B48A2C 100%);
+  box-shadow:0 0 10px rgba(227,194,88,.7);
+}
+.pn-rule::after{
+  width:20px; height:20px; z-index:1;
+  border:1px solid rgba(227,194,88,.85); background:#0B3D45;
+}
+@media (max-width:760px){
+  .pn-rule::before{ width:7px; height:7px; }
+  .pn-rule::after{ width:17px; height:17px; }
+}
+</style>
+<svg class="pnk-kit" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none"><defs><linearGradient id="pnk-gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="512" y2="0"><stop offset="0" stop-color="#E3C258"/><stop offset="1" stop-color="#E3C258"/></linearGradient><clipPath id="pnk-cc" clipPathUnits="userSpaceOnUse"><polygon points="120,150 392,150 392,260 365,300 330,345 318,368 300,368 300,447 293,447 293,500 231,500 231,447 215,447 215,368 194,368 180,345 145,300 120,260"/></clipPath><clipPath id="pnk-lc" clipPathUnits="userSpaceOnUse"><path clip-rule="evenodd" d="M-60 -60H580V580H-60Z M120 150 L392 150 L392 260 L365 300 L330 345 L318 368 L300 368 L300 447 L293 447 L293 500 L231 500 L231 447 L215 447 L215 368 L194 368 L180 345 L145 300 L120 260 Z"/></clipPath><path id="pnk-cl" fill-rule="evenodd" d="M199.2 493.8c-.1-.2-.3-17.5-.2-20.3c0-.5 2.5-2.6 6-5.3c1-.8 2-1.6 2.1-1.7c.3-.3-.3-1.2-1-1.4c-.4-.1-1-.3-1.3-.6c-.3-.3-.7-.5-.9-.5c-.1 0-1.6-.7-3.3-1.5c-1.6-.8-3.7-1.7-4.6-2.1c-.9-.4-2-.8-2.4-1c-.5-.2-1.2-.6-1.7-.8c-2.3-1-5.6-2.4-6.5-2.7c-1.6-.5-4.9-1.9-6.8-2.8c-1-.5-1.9-.9-2-.9c-.4 0-14.2-6.8-17.5-8.6c-1.1-.6-2.3-1.3-2.7-1.5c-.4-.2-1.2-.7-1.8-1c-.5-.3-1.4-.8-1.8-1.1c-.5-.3-1.6-1-2.4-1.5c-.8-.5-1.9-1.2-2.4-1.5c-.5-.3-1.2-.7-1.5-.9c-.7-.5-1-.7-5.5-3.6c-1.4-1-2.8-1.9-3.1-2.1c-.2-.1-1.1-.8-1.9-1.4c-.8-.6-2.1-1.6-2.9-2.1c-1.4-1-5.6-4.2-7.5-5.7c-.5-.5-1.7-1.4-2.7-2.2c-1-.7-1.8-1.4-1.9-1.5c-.1-.1-1.1-.9-2.2-1.9c-7.6-6.1-18.7-17.1-25.3-24.8c-1-1.2-2.2-2.6-2.6-3c-.7-.8-2.3-2.8-4.5-5.6c-.3-.4-.8-1.1-1.2-1.5c-.7-1-3.6-4.8-4.3-5.7c-2-2.9-6.7-10.2-7.5-11.5c-1.1-2-1.3-2.3-2.3-3.9c-.4-.7-1.4-2.4-2.1-3.7c-.7-1.4-1.8-3.4-2.4-4.5c-1.8-3.3-4.6-9.2-6-12.3c-.7-1.6-1.3-3-1.9-4.4c-.4-.8-.7-1.6-.7-1.7c0-.2-.2-.7-.4-1.1c-.2-.4-.5-1.1-.6-1.4c-.1-.3-.6-1.6-1-2.7c-.4-1.2-.9-2.6-1-3c-.2-.5-.4-1-.5-1.2c-.1-.1-.5-1.2-.9-2.5c-.3-1.2-.8-2.7-1-3.3c-.2-.7-.5-1.6-.6-2c-.1-.5-.3-1.2-.4-1.4c-.2-.3-.4-1.3-.6-2.2c-.2-.8-.4-1.8-.6-2.1c-.1-.2-.3-.9-.4-1.3c-.1-.5-.5-2.2-.9-3.8c-.3-1.6-.8-4-1.1-5.3c-.3-1.4-.6-2.9-.7-3.4c-.2-.5-.5-2.5-.8-4.4c-.3-2-.6-4.1-.8-4.9c-.3-1.9-1.1-9.5-1.5-14.2c-.2-2.5-.3-7.9-.3-14.8c0-11.2 .5-19.4 1.7-26.6c.2-1.3 .5-3.2 .6-4.3c.3-1.9 .5-3.3 1.4-7.6c.6-2.9 2.3-10.5 2.9-12.5c.7-2.5 1.5-5.3 1.9-6.4c.2-.5 .6-2 1-3.2c.4-1.3 1-3.2 1.5-4.4c.4-1.2 .9-2.5 1-2.9c.2-.8 .9-2.7 1.6-4.3c.3-.5 .5-1.1 .5-1.2c0 0 .2-.6 .5-1.2c.2-.6 .7-1.8 1.1-2.8c.4-.9 .8-1.9 .9-2.1c.1-.2 .7-1.4 1.3-2.6c2.3-5.1 5.5-11.3 7-13.8c.4-.7 1.2-2 1.6-2.9c.5-.8 1.2-2 1.6-2.5c.8-1.4 .8-1.3 3.2-4.9c1.1-1.8 2.4-3.8 2.9-4.6c.6-.7 1.2-1.6 1.4-2c.3-.4 .5-1.3 .6-3.3c.2-4.2 1.2-6.6 4.1-10.1c1.9-2.2 7.1-5.2 10.4-5.9c.9-.2 1.7-.4 1.9-.5c.2-.1 1.4-.3 2.7-.4c3.1-.3 3.5 0 2.2 1.4c-1.1 1.1-2.1 3.2-3 6c-1.5 4.8-3.2 7.5-6.2 9.8c-2.9 2.4-5.6 3.4-8.5 3.3c-.9 0-1.7 0-1.9 0c-.5 0-3.2 3.7-6.2 8.6c-.3 .5-.9 1.3-1.2 1.8c-1.7 2.7-2.4 3.9-2.4 4c0 .1-.4 .7-.8 1.4c-2.2 3.3-9.6 18.1-10.2 20.4c-.1 .6-.4 1.1-.5 1.2c-.1 .1-.3 .5-.5 .9c-.1 .5-.6 1.7-1 2.7c-1 2.3-1.4 3.5-1.9 5c-.2 .6-.6 1.9-1 2.9c-.6 1.5-2.1 6.4-3.3 10.5c-.6 2.4-1.5 5.7-1.7 6.7c-.1 .6-.3 1.7-.6 2.5c-.3 .8-.7 2.9-1 4.7c-.3 1.7-.7 3.7-.9 4.4c-.2 .8-.4 2.5-.6 3.8c-.1 1.3-.4 3.4-.6 4.6c-2 12.6-2.1 35.6-.3 49.2c.2 1.4 .5 3.5 .6 4.7c.2 1.2 .4 2.6 .5 3.3c.2 .6 .4 1.9 .6 2.8c.1 1 .4 2.5 .6 3.4c.2 .9 .5 2.5 .7 3.5c.8 3.6 1.4 6.4 1.9 8.1c.3 1 .7 2.6 1 3.6c.5 2.2 3.8 12.5 4.5 13.9c.2 .6 .6 1.4 .7 1.9c.2 .5 .5 1.3 .7 1.9c.2 .5 .5 1.3 .7 1.6c.2 .4 .4 .9 .4 1.1c0 .2 .2 .8 .5 1.4c.2 .5 .6 1.3 .8 1.8c.2 .4 .7 1.4 1 2.2c.4 .8 .8 1.9 1.1 2.5c1.3 3 6.9 13.7 8.9 17c1.1 1.9 2.1 3.6 2.5 4.2c.2 .4 .6 1 .8 1.4c.3 .4 .9 1.4 1.4 2.1c2.4 3.9 4 6.4 5.4 8.4c2.1 2.8 7.2 9.6 8.3 10.9c.7 .9 1.8 2.1 2.3 2.7c3.7 4.5 6.4 7.5 12 13c6.3 6.4 8.5 8.5 13.7 12.8c.9 .8 2.4 2 3.4 2.7c1 .8 2.4 1.8 3.1 2.4c.7 .6 1.5 1.2 1.8 1.4c.3 .2 1.1 .8 1.8 1.3c1.7 1.4 3.4 2.6 4.4 3.2c1.1 .6 1.9 1.1 3.4 2.2c.7 .4 1.3 .8 1.4 .8c.1 0 .3 .2 .5 .4c.2 .2 1.3 .9 2.5 1.7c1.3 .7 3.1 1.8 4.1 2.3c1 .6 2.6 1.5 3.5 2c1 .5 2.2 1.2 2.8 1.5c.5 .3 1.7 .9 2.6 1.4c.9 .4 1.8 .9 2 1c.2 .1 .7 .3 1 .5c.3 .1 1.9 .9 3.4 1.6c1.6 .7 2.9 1.4 3 1.4c.1 0 .8 .2 1.6 .6c.7 .4 1.8 .9 2.4 1.1c2.2 1 4.7 2 8 3.2c1.9 .8 4 1.6 4.6 1.8c.7 .3 1.4 .5 1.6 .5c.3 0 .8 .2 1.2 .4c.5 .2 4 1.4 7.8 2.7c3.9 1.3 8.2 2.8 9.6 3.4c1.5 .5 3.5 1.2 4.6 1.6c1.9 .7 2.8 1.1 7 3.1c2.4 1.1 2.7 1.3 4.8 2.4c1.5 .8 2.1 .8 4.3-.2c.8-.4 1.7-.8 2-.9c.7-.3 5.3-1.5 5.8-1.5c.2 0 1-.3 1.7-.6l1.4-.6 0-1.9c0-2.2 .3-3.2 1.4-4.3c.8-.7 .9-.7 4.1-.8l3.3-.2 .2-24.2l.1-24.3 1.4-1.7c4.3-5.4 5.6-11.6 3.9-19.9c-.3-1.6-1.3-4.6-1.8-5.6c-.2-.4-.4-1-.4-1.2c0-.6-1.2-1.9-2.3-2.4c-.6-.3-1.7-1-2.5-1.6c-.7-.5-1.8-1.2-2.3-1.6c-2.8-1.8-10.4-10.3-13-14.4c-.2-.2-.8-1.2-1.5-2.2c-.7-1-1.4-2.2-1.6-2.5c-.2-.3-.6-1-.9-1.6c-.3-.5-.9-1.6-1.4-2.5c-.4-.8-.9-1.7-1-1.8c-.5-.6-3.5-6.7-3.5-7c0-.5-.7-1.1-1.1-.9c-.2 0-.5 .5-.7 1c-1 3-3.8 5.4-7 6.1c-5.3 1-13.2-2.9-13.2-6.5c0-3.2 3.5-4.8 6.4-2.8c1.2 .8 3.8 1.7 4.9 1.7c.7 .1 1.5-.7 2.1-2.1c.7-1.6 .1-4.7-1.3-7.3c-1-1.9-1.2-2.2-1.7-2.8c-.2-.2-.4-.5-.4-.6c0-.1-.4-.6-.8-1.3c-.5-.6-1-1.4-1.2-1.7c-.2-.3-.7-1-1.2-1.5c-.4-.6-1.2-1.5-1.6-2.1c-1-1.2-4.8-5.4-7.2-7.9c-.9-1-2.3-2.5-3.1-3.4c-.8-.9-7.4-7.6-14.6-14.9c-7.3-7.3-14.1-14.2-15.3-15.5c-1.2-1.2-2.9-3-3.8-4c-1.6-1.7-4.1-4.5-5.7-6.5c-.5-.6-1.9-2.2-3.1-3.6c-5.8-6.7-13-17.4-16.1-23.7c-1.7-3.6-2.3-5-2.3-5.4c0-.1-.2-.5-.4-.9c-.4-.5-1.4-3.5-1.7-5c-.1-.5-.3-1-.4-1.2c-.2-.1-.4-1.3-.7-2.6c-1.9-11.6-.4-19.6 5.1-27.8c2.4-3.5 2.8-4 5.1-6.4c3.9-3.9 6.3-5.7 11.1-7.9c4.3-2.1 13.7-2 17.6 0c.4 .2 .8 .4 1.1 .4c.2 0 1.7 .8 3.5 1.7c4.8 2.6 6.7 3.7 9.8 5.9c.2 .1 .8 .6 1.3 .9c.5 .3 1.7 1.3 2.8 2.1c1 .8 2.2 1.8 2.6 2.1c1 .7 1.1 .7 2.6 1.9c.7 .6 2.7 2.1 4.6 3.3c1.9 1.2 3.7 2.4 4 2.6c.7 .4 2.2 1.1 4.5 2c2.8 1 5.7 .6 7.6-1.2c.9-.9 .8-1.1-.6-2.8c-1.9-2.4-1.9-3.8-.1-5.6c1.8-2 4.1-1.7 6.3 .7c2 2.3 2.9 4.9 2.7 7.6c-.2 1.5-.2 1.6 .4 1.6c.3-.1 .7-.2 .8-.3c.2-.1 2.3-1.2 4.8-2.5c4.6-2.4 5.9-3.3 7-5.1c1.6-2.8 1.4-7.1-.5-9.5c-1.1-1.4-2.8-2.8-4.3-3.6c-.5-.2-2.1-1.1-3.5-1.8c-1.3-.7-3.7-2-5.2-2.8c-1.5-.8-3.3-1.7-3.9-2c-.6-.4-1.5-.9-2-1.2c-2.1-1.1-2.8-2.7-2.9-7.5l-.2-3.6 .7-.8l.7-.9 4.9 .1l4.8 .1 .1 4.8c0 6.3 .2 6.6 5.4 10c1.6 1 3.2 2.1 3.6 2.3c.3 .3 .7 .5 .9 .5c.1 0 .4 .2 .6 .5c.3 .3 .6 .5 .8 .5c.1 0 .5 .2 .7 .5c.3 .3 .6 .5 .7 .5c.4 0 2.3 1.5 3.2 2.4c2.3 2.4 3 7 1.6 10.4c-1 2.6-2.2 3.8-5.8 5.8c-.7 .4-1.9 1-2.5 1.5c-.7 .4-1.5 .9-1.8 1.1c-.3 .2-1.4 .8-2.4 1.4c-.9 .6-2.1 1.3-2.5 1.5c-.4 .2-1.5 .9-2.5 1.5c-.9 .6-2.3 1.5-3.1 1.9c-6.2 3.7-8.4 5.5-10.6 8.6c-2.5 3.9-4 11.3-2.9 15.7c.1 .6 .3 2.1 .5 3.3c.3 2.4 .8 5.7 1.4 9c.2 1.1 .5 3.1 .7 4.5c.6 3.5 1 6.1 1.9 11.2c.4 2.4 .9 4.9 1 5.6c.5 2.7 2.1 11.1 3.2 16.2c.5 2.1 .9 4.1 1 4.4c.3 1.8 3 13.1 3.4 14.5c.2 .6 .6 2 .9 3.1c1.7 6.7 4.4 15.9 5.2 17.6c.1 .4 .3 .9 .3 1.2c0 .2 .2 .8 .4 1.3c.2 .5 .5 1.4 .7 2.1c.5 1.4 1.1 3.1 1.5 4.1c.2 .4 .7 1.6 1.1 2.6c.3 1 .8 2.1 .9 2.4c.2 .2 .4 .8 .5 1.2c.1 .4 .6 1.6 1 2.5c.5 1 .9 1.9 .9 2.2c0 .2 .2 .7 .5 1c.3 .4 .5 .8 .5 .9c0 .3 1 2.4 1.7 3.5c.1 .3 .4 .7 .5 1c1 2.3 5.2 9.3 6.4 10.6c.2 .2 .8 1 1.4 1.8c2.3 3.1 6.9 7.7 7.9 7.6c.4 0 .3-.8-.3-1.4c-.3-.4-1.2-2.2-2.2-4.7c-.2-.5-.6-1.2-.8-1.7c-1.2-2.7-2.9-7.6-4.1-12c-.3-1.1-.8-2.7-1-3.5c-.3-.8-.5-2-.6-2.5c-.1-.6-.3-1.5-.5-2c-.2-.6-.6-2.1-.9-3.4c-.3-1.3-.8-3.8-1.2-5.5c-.8-3.2-1.1-4.9-2.2-10.8c-.3-1.9-.7-3.6-.7-3.7c-.1-.2-.8-4.1-1.1-7c-.2-.9-.4-2.6-.7-3.9c-.5-3-1-6.1-1.5-10.1c-.2-1.9-.4-3.5-.5-3.8c-.1-.2-.4-2.1-.6-4.2c-.3-2.1-.7-5.7-1-7.9c-.3-2.2-.7-5.9-1-8.3c-.3-2.5-.7-6.6-1-9.2c-.6-5.4-.6-5.6-1-10c-.2-1.8-.4-3.8-.5-4.5c-.2-.7-.4-3.4-.6-6.1c-.2-2.7-.5-5.3-.6-5.9c-.3-2.4-.2-10.7 .3-12.8c1.6-7.5 2-8.2 14-20.2c5.7-5.8 6.1-6.3 6.8-9.6c.4-2.1 .3-4.4-.3-7.2c-.5-2.4-1.1-3.2-7.6-10.2c-1.9-2-2.4-2.9-2.9-5.2c-.5-2.5-.5-7.9 .1-9l.3-.7 36.9 0c36.4 0 36.9 .1 37.3 .5c.8 .8 .9 1.5 .8 5.1c-.2 4.9-1.1 6.6-4.6 8.2c-.6 .3-1.9 1-3 1.6c-2.6 1.4-6.7 3.6-8.2 4.3c-5.4 2.9-7 4.6-7.4 8.4c-.4 3 .5 5.4 2.6 7.5c1 1 10.2 5.9 11.1 5.9c.2 .1 .3-.4 .1-1.6c-.5-5.9 5.4-11.8 8.8-8.8c.7 .7 1.6 2.4 1.6 3.1c0 .8-1.1 2.9-2 3.7c-.9 .9-.9 1.4-.1 2.2c3.6 3.2 8.1 2.2 16.8-3.8c2.9-2 5.9-4.2 7.4-5.6c1.3-1.1 6.1-4.6 7.4-5.4c.6-.3 1.2-.8 1.4-.9c.1-.2 .6-.5 1-.7c.4-.2 1.2-.7 1.7-1c1.4-.8 6.8-3.5 8.3-4.1c4.1-1.7 10.5-2.3 14.5-1.3c8.5 2.1 17.4 9.9 21.9 19.2c.5 1.2 1.1 2.4 1.2 2.6c.8 1.6 1.6 4.7 2.3 8.8c.4 2.5 .1 9.2-.5 12c-.7 3.2-2.2 8.3-2.8 9.3c-.3 .6-.5 1.1-.5 1.3c0 .4-3.5 7.4-4.7 9.5c-1.4 2.6-4.4 7.1-5.8 8.9c-.6 .8-1.5 2.1-2 2.8c-.4 .7-1.9 2.6-3.2 4.2c-1.3 1.6-2.8 3.4-3.2 3.9c-1 1.3-3.4 4.1-3.6 4.2c-.1 .1-.7 .9-1.5 1.8c-.8 .9-2.2 2.5-3.1 3.5c-1 1-2.9 3.1-4.3 4.5c-1.3 1.4-8 8.2-14.7 15c-6.8 6.8-13.2 13.3-14.3 14.5c-1.1 1.2-2.8 3-3.8 4c-.9 1-2.2 2.4-2.7 3c-.5 .6-1.7 1.8-2.5 2.7c-2.9 3.2-5.2 6.3-8 10.7c-2 3.2-2.6 6-1.9 8.3c.9 3.2 2.7 3.4 7.2 .7c1.8-1.1 2.7-1.1 4.2-.3c1.6 .9 2 1.9 1.9 4.1c-.1 3.2-8.9 6.7-13.7 5.4c-3-.7-5.9-3.4-6.4-5.8c-.3-1.4-1.5-1.7-1.8-.4c-.2 .7-3.1 6.7-3.6 7.2c-.1 .1-.6 1-1 1.8c-.5 .9-1.1 2-1.4 2.5c-.3 .6-.8 1.3-1 1.7c-.2 .5-.5 1-.7 1.1c-.2 .2-.4 .5-.4 .6c0 .3-2.6 3.9-5.8 7.9c-4.1 5.2-7.6 8.4-12.9 11.9c-2.5 1.7-2.6 1.7-3.4 3.5c-.5 1-.9 2.2-1 2.7c-.1 .5-.3 1.2-.5 1.6c-.8 1.5-1.5 6.8-1.3 9.6c.3 5.1 2.5 10.5 5.5 13.8l.6 .6 .1 24.1l.1 24.1 3.3 .2c4.7 .2 5.5 .9 5.8 4.9c.1 1.8 .1 2.1 .6 2.3c.6 .2 5.9 1.9 6.9 2.1c.7 .2 .9 .3 3 1.2c2.6 1.2 1.6 1.5 11.4-3.3c2.3-1.2 9.8-4 13.4-5.1c.6-.2 2-.7 3.1-1.1c1.1-.4 3-1.1 4.2-1.5c1.3-.4 4.4-1.5 7-2.4c2.6-.9 5.2-1.8 5.7-1.9c.4-.2 .9-.4 1.1-.5c.1-.1 1-.5 2-.9c.9-.4 2.1-.8 2.5-1c.4-.2 1.6-.7 2.6-1.1c2.1-.9 2.6-1.1 5.3-2.4c1.1-.4 2-.9 2.1-.9c.4 0 12.1-5.9 14.6-7.5c.2-.1 1.1-.6 2-1.1c.9-.5 1.9-1.1 2.2-1.4c.4-.2 2.8-1.8 5.4-3.5c2.6-1.8 5.3-3.6 5.9-4c.6-.4 1.5-1 1.9-1.3c2.3-1.6 10.5-8.2 14.2-11.5c3.8-3.3 4.3-3.8 8.9-8.4c6.3-6.3 8.8-9 11.5-12.3c.5-.6 1.5-1.7 2.1-2.4c1.2-1.5 5.3-6.7 5.9-7.6c.2-.3 1.3-1.9 2.5-3.5c2.1-2.7 2.8-3.8 5.9-8.6c.8-1.2 1.7-2.6 2-3.1c.6-1 2.6-4.4 3.6-6.2c1.4-2.5 1.7-3 3.4-6.3c1-1.9 2-3.7 2.2-4.1c.4-.9 2.3-5 2.8-6c.2-.4 .8-1.9 1.5-3.2c.6-1.4 1.1-2.7 1.1-2.9c0-.2 .1-.7 .3-.9c.2-.3 .7-1.4 1.1-2.4c.3-1 .9-2.4 1.1-3c.3-.7 .5-1.4 .5-1.5c0-.2 .2-.7 .4-1.1c.2-.4 .7-1.8 1.1-3.2c.4-1.3 1-3.3 1.5-4.6c.4-1.2 .9-2.7 1-3.2c.1-.6 .2-1.2 .4-1.4c.1-.2 .4-1.2 .6-2.2c.2-1.1 .7-2.7 .9-3.7c.3-.9 .7-2.5 .8-3.5c.2-.9 .5-2.2 .7-2.9c.2-.6 .5-2.1 .7-3.3c.2-1.2 .4-2.3 .5-2.4c.1-.1 .2-1.2 .4-2.4c.2-1.2 .4-2.6 .5-3c.1-.4 .4-2.3 .6-4.2c.2-2 .5-4.1 .6-4.8c.1-.7 .3-2.7 .4-4.5c.1-1.8 .2-3.3 .3-3.4c0-.1 .2-3.4 .4-7.3c.4-12.9-.7-28.4-2.9-40.5c-.2-1-.5-2.8-.8-4c-.2-1.3-.7-3.6-1.1-5.3c-.5-1.6-.9-3.4-1-4c-.2-.9-1-3.8-1.9-6.8c-1.6-5.5-1.8-6.2-2.6-8.4c-.3-.7-1-2.8-1.7-4.8c-1.2-3.2-1.7-4.7-2.3-6c-.1-.3-.5-1.2-.9-2.1c-.7-1.9-1.1-2.7-2.7-6c-3.1-6.7-4.7-9.6-7.5-14.4c-1-1.7-2-3.4-2.2-3.9c-.2-.4-1-1.6-1.7-2.8c-.8-1.1-1.7-2.6-2.1-3.2c-1-1.6-3.4-5-3.8-5.5c-.4-.4-.8-.4-2.5-.5c-4.5 0-8.2-1.9-11.4-6c-1.7-2.2-3.7-6.7-3.7-8.3c0-.6-2-4.3-2.6-4.8c-.4-.4-.6-.8-.5-1c.2-.5 3.5-.3 5.1 .2c.5 .1 1.6 .4 2.5 .6c2.2 .5 4.3 1.5 7.1 3.3c4.5 3 7.1 7.9 7.2 13.1l0 2.1 1.2 1.8c.7 1.1 1.6 2.4 2 2.9c3.4 5 7.8 12.3 10.6 17.8c.9 1.6 1.7 3.2 1.8 3.5c.9 1.6 4.6 9.6 4.6 9.8c0 .1 .2 .5 .3 .8c.2 .4 .5 1.1 .7 1.7c.2 .5 .5 1.1 .7 1.4c.1 .3 .3 .7 .3 .9c0 .1 .2 .7 .4 1.1c.5 1.2 1.5 3.8 2.3 6.3c.4 1.2 1 2.8 1.3 3.6c.3 .8 .7 2.2 1 3.1c.3 1 1 3.5 1.6 5.6c.6 2.1 1.3 4.6 1.4 5.4c.2 .8 .4 1.7 .6 2c.1 .2 .3 1 .4 1.6c.1 .6 .4 1.9 .6 2.8c.2 .9 .4 2.2 .5 3c.1 .8 .3 1.6 .4 2c.2 .5 1.2 6.1 1.4 8.3c.1 .4 .3 1.8 .5 3c2.2 12.7 2.2 37.5 0 52.2c-1.2 7.6-1.5 9.5-1.8 11.1c-.2 1-.6 2.8-.8 4.1c-.3 1.4-.7 3.1-.9 3.9c-1.6 6.6-2.4 9.4-2.6 10.1c-.2 .4-.5 1.5-.8 2.6c-1 3.2-2.8 8.5-3.1 9.4c-.2 .4-.4 .9-.4 1.1c0 .2-.4 1.3-.9 2.5c-.5 1.1-1 2.4-1.1 2.8c-.1 .4-.4 1.2-.6 1.6c-1.2 2.4-1.4 2.8-1.4 3.1c0 .2-.4 1.2-.9 2.1c-.4 1-1.1 2.3-1.4 3c-.7 1.5-3.9 8.1-5.3 10.7c-3 5.7-3.5 6.6-3.8 6.9c-.1 .2-.8 1.3-1.4 2.4c-1.2 2.1-1.8 3.1-3.2 5.1c-.4 .6-1.4 2-2.1 3.1c-1.8 2.8-5.2 7.6-9.1 12.8c-1.1 1.4-4.5 5.4-5.1 6.1c-.3 .3-1.6 1.7-2.7 3c-5.3 6.1-10.1 11-15.1 15.5c-1.4 1.3-2.6 2.4-2.7 2.5c-.2 .3-3.4 3.1-6.2 5.5c-.9 .8-1.8 1.6-2.1 1.9c-.3 .2-1.4 1.1-2.4 1.9c-1 .7-2.9 2.2-4.2 3.2c-1.3 1-2.7 2.1-3.1 2.3c-.3 .2-1.2 .9-2 1.4c-3 2.2-4.5 3.3-7.7 5.4c-.6 .4-2.5 1.6-4.3 2.8c-1.7 1.1-3.8 2.4-4.6 3c-.8 .5-2.4 1.5-3.6 2.2c-1.2 .8-3.2 2-4.6 2.7c-1.4 .7-2.7 1.4-2.9 1.6c-.4 .2-7.3 3.7-10.7 5.3c-.9 .4-2.9 1.3-4.3 2c-1.5 .7-2.8 1.3-2.9 1.3c-.1 0-.6 .2-1 .4c-.4 .2-1.4 .7-2.3 1c-.9 .4-2 .9-2.4 1.1c-.4 .3-.9 .5-1.1 .5c-.2 0-.8 .2-1.4 .5c-.6 .3-2.3 1-3.8 1.6c-1.5 .7-3.4 1.5-4.2 1.9c-.8 .4-2.9 1.3-4.5 2c-3.1 1.3-7.3 3.4-7.8 3.8c-.5 .4-.4 .9 .1 1.1c.2 .1 .9 .5 1.4 1c.6 .4 1.3 .9 1.6 1.1c.7 .4 1.9 1.3 3.7 3.1l1.3 1.3-.1 10.1c0 8-.1 10.1-.4 10.3c-.2 .1-17.8 .2-39.1 .2c-35 0-38.8 0-39.2-.4c-.4-.3-.4-1.6-.4-9.8c0-11.8 0-12 4.2-18.3c1.6-2.3 7-8 8.7-9.1c1.6-.9 1.5-1.4-.3-1.4c-1.5 0-4.9 1-5.6 1.6c-.2 .2-.6 .4-.8 .4c-.2 0-.7 .2-1 .4c-.3 .3-.9 .6-1.2 .8c-.3 .2-1 .5-1.4 .8c-.4 .3-1 .7-1.4 .9c-2 1.1-7.3 5.4-10.5 8.6c-3.9 3.9-4.2 5-4.2 17.5c.1 6.8 0 7.4-.4 7.7c-.5 .4-19.7 .5-19.9 .1zM125.5 465.8c-2.6-.2-8.7-1.6-10-2.3c-.2-.1-1.2-.6-2.2-1c-4.9-2-11.5-6.3-11.5-7.4c0-.5 .2-.6 1.5-.8c3.1-.6 5.7-2.4 10.9-7.3c4.4-4.1 6.8-5.7 11.2-7.6c3.8-1.7 11-2 14.8-.8c4.1 1.3 6.6 2.9 9.7 6.1c2.5 2.5 2.5 2.5 .9 5.7c-5 10.6-14.4 16.3-25.3 15.4zM381.1 465.8c-1.7-.2-5.9-1.1-6.5-1.4c-.4-.2-1-.4-1.4-.5c-1.2-.3-4.9-2.7-7-4.7c-2.8-2.5-6.8-9-7.1-11.5c-.2-1-.1-1.1 2.2-3.3c3-3 5.9-4.7 9.9-5.9c2.7-.8 9.1-.8 11.4 0c.8 .3 1.7 .5 1.9 .5c.2 0 .8 .2 1.4 .5c.5 .3 1.1 .5 1.2 .5c.3 0 3.9 2.2 5.3 3.2c.7 .5 2.6 2.2 4.1 3.7c4.9 4.7 7.7 6.5 11 7.2c3.1 .6 3 .7-2.6 4.5c-1.6 1.2-7.7 4.4-8.2 4.4c-.1 0-.6 .2-1 .4c-3.1 1.4-11.1 2.8-14.6 2.4zM98.8 443.1c-1.4-.2-2.7-.4-2.8-.5c-.1-.1-.9-.3-1.7-.5c-1.7-.4-1.6-.4-5.2-2.1c-4.1-2-8-4.7-11.3-8.1c-3.9-3.8-4.1-4.4-1.7-4.4c2.9 0 5.8-1 9.9-3.5c5.4-3.3 7.2-4.2 10.2-5.3c6.7-2.2 15.7-.7 20.4 3.3c3.1 2.6 4.4 4.2 5.9 6.9l.9 1.5-.8 1.1c-1.5 2.3-3.4 4.4-5.2 6c-2.6 2.3-2.7 2.3-5.2 3.6c-4.2 2.1-8.3 2.7-13.4 2zM404.8 443.1c-6.4-1.3-10.4-3.9-14.8-9.4c-2.4-2.9-2.5-3.3-1.7-4.8c.6-1.3 3.6-5.1 4.7-6.1c1.3-1.1 3.1-2.3 4-2.7c.5-.2 1.2-.5 1.6-.7c2.3-1 2.9-1.2 5-1.4c6.1-.7 10.9 .1 15.8 2.7c1.2 .6 1.7 .9 5.1 3.1c4.1 2.6 7.2 3.7 10.6 3.7c1.2 0 1.4 .1 1.4 .5c0 .5-5.3 6.2-6.8 7.2c-4 2.8-5.3 3.6-5.7 3.7c-.2 .1-.5 .3-.8 .5c-.2 .2-1.2 .6-2.2 1.1c-1 .4-2.1 .9-2.4 1c-3.9 1.6-10.2 2.4-13.8 1.6zM147.3 427.6c-1.1-1-2.1-2.2-2.3-2.6c-.2-.4-.4-.8-.5-.8c-.3 0-2.3-4-2.9-6c-1.7-5.6-1.3-15.4 .9-19.4c.1-.2 .6-1.2 1-2c1-2 1.4-2.7 3.5-5.9c3.2-4.9 4.8-8.7 4.8-11.8c0-1.1 .8-.7 2 1c1.3 1.7 2.7 4 3.2 4.9c1.1 2 2.3 4.5 2.7 5.9c.4 .8 .7 1.7 .8 1.9c.7 1.3 1.6 4.8 2.3 8.8c.3 1.8 .3 7.2 .1 9.2c-.5 3.6-2 7.5-4.2 10.8c-1.2 1.9-4.9 5.6-6.2 6.3c-.4 .2-1.1 .6-1.7 1c-1.2 .9-1.3 .8-3.5-1.3zM359.6 428.7c-8.6-5.5-12.4-13.9-11.6-25.1c.2-3 .3-3.7 1.4-7.7c1.2-4.3 3.9-10.1 6.5-14.1c2.5-3.7 3.3-4.3 3.3-2.3c0 2.5 1.5 6.5 3.7 9.8c.7 1 1.6 2.4 2 3.2c.5 .8 1.1 1.7 1.3 2c.4 .5 1.3 2.4 2.3 4.6c1.1 2.4 2 7.6 2 11c0 7.4-2.4 13.1-7.3 17.9c-1.8 1.7-1.9 1.8-3.6 .7zM76.2 416.2c-2.1-.4-5.1-1.3-5.7-1.6c-.3-.2-1.2-.6-1.8-.9c-3.7-1.6-11.3-8.1-12.7-10.7c-.2-.3-.4-.7-.5-.8c-.2-.1-1.3-1.7-2.6-3.8c-1-1.5-1.1-2.4-.1-2c.3 .1 1.5 .2 2.7 .3c2.7 .1 5.1-.5 10.9-2.7c9.5-3.7 17.8-2.8 24.5 2.5c2.7 2.2 6.3 7.6 6.3 9.6c0 .2 .2 .4 .3 .5c.6 .4 .1 1.2-2 3.1c-2 1.9-2.6 2.4-4.4 3.5c-.9 .5-3.6 1.8-3.9 1.8c-.1 0-.6 .2-1 .4c-1.7 .9-7.3 1.4-10 .8zM427.5 416.1c-1-.1-2.6-.5-3.4-.8c-4.9-1.7-12.3-7.9-10.6-8.9c.1-.1 .3-.7 .5-1.3c.6-2.6 3.9-7 6.9-9.2c5.3-3.9 13.5-5.3 19.5-3.3c.5 .2 1.9 .7 3.1 1c1.2 .4 2.2 .8 2.4 .9c.1 .1 .7 .3 1.2 .5c.6 .2 1.4 .5 1.8 .6c.4 .2 1 .4 1.3 .4c.2 0 1 .2 1.7 .4c1.4 .4 5.2 .5 5.8 .1c.5-.3 1.3-.2 1.3 .2c0 .3-2.1 3.5-3.9 6c-1.7 2.3-5.6 6.3-7.3 7.4c-.5 .4-1.5 1.1-2.3 1.6c-5.2 3.8-12 5.4-18 4.4zM124.2 412.8c-2-2.2-3.6-5.3-4.6-8.6c-.7-2.4-.7-9.3 .1-12c1.6-5.8 2.8-8.2 6.1-11.8c.7-.9 2-2.3 2.8-3.2c.8-1 1.8-2.1 2.2-2.5c1-1.1 2.9-4.7 3.3-6.2c.2-.7 .4-1.3 .5-1.5c.3-.4 1.1 .2 1.4 .9c.2 .4 .7 1.4 1.1 2.4c.5 .9 .9 1.9 .9 2.2c0 .2 .2 .6 .3 .9c.4 .6 1.5 4 2.2 7.1c.6 2.6 1.1 8.5 .9 10.7c-.3 3.1-.7 5.7-.9 5.9c-.1 .2-.3 .6-.4 1c-1.2 5.5-5.9 11.2-11.6 14.1c-1.2 .6-2.2 1.2-2.4 1.3c-.4 .5-1 .2-1.9-.7zM383.1 412.7c-4-2.1-6.2-4-8.6-7.2c-1.7-2.3-3.5-5.6-3.5-6.5c0-.1-.2-.9-.5-1.7c-1.2-3.9-1.2-11.7 0-17.1c.6-2.4 1.7-6.3 2-7c.1-.2 .5-1 .9-1.8c2.3-5.3 2.7-5.7 3.4-3.1c.1 .7 .6 1.9 1 2.6c.4 .7 .9 1.6 1.1 2c.5 .9 1.9 2.6 3.5 4.3c.7 .8 1.7 1.9 2.1 2.4c.5 .6 1 1.2 1.2 1.4c2.4 2.8 4.4 6.8 5.6 11.2c.6 2.3 .9 7.9 .5 9.7c-.6 2.8-1 4.3-1.2 4.7c-.2 .3-.7 1.3-1.1 2.2c-1.3 2.5-3.4 5.1-4.2 4.9c-.1 0-1.1-.5-2.2-1zM102.1 391.7c-.8-1.2-2.1-3.8-2.1-4.2c0-.1-.2-.9-.5-1.8c-.5-1.6-.8-7.1-.4-8.9c.7-2.8 1.1-4 2.9-7.7c1.3-2.6 1.5-2.9 4.5-5.9c1.7-1.7 3.9-3.6 4.8-4.3c2.6-1.9 5.3-5.2 5.9-7.3c.3-.8 1.1-1.2 1.4-.6c.6 .9 2 6.5 2.5 9.8c2.1 12.8-1.6 23.3-10.1 28.8c-1.7 1.1-2.5 1.5-5.2 2.4c-.7 .2-1.4 .5-1.5 .6c-.5 .5-1.5 .1-2.2-.9zM406.6 392.5c0-.1-.5-.3-.9-.3c-5.1-1.1-11.1-6-13.5-11.2c-.3-.6-.6-1.3-.7-1.6c-1.2-2.3-2.3-8.1-2.3-12.5c0-4.2 1.2-11.3 2.3-13.5c.1-.3 .4-1 .6-1.5c.4-1.4 1.2-1.5 1.7-.2c.7 2.4 3 5 7.4 8.7c6 4.9 8 7.7 10 14.2c1.3 4.6 1.1 10-.7 14.1c-.3 .5-.5 1.1-.5 1.2c0 .1-.4 .8-.9 1.5c-.7 1.1-1 1.4-1.6 1.4c-.4 0-.8-.1-.9-.3zM58.2 385.1c-2.5-.4-4.5-1-5.6-1.6c-.4-.3-.9-.5-1.1-.5c-.5 0-3.2-1.8-5.2-3.5c-4.6-3.8-7.7-8-10.8-14.9c-1.1-2.3-.8-3.1 .8-2.3c.5 .2 1 .5 1.3 .6c1 .3 6 .1 7.8-.3c6-1.3 9.9-1.6 12.8-1c6 1.3 9.3 3.1 12.7 6.7c1.7 1.8 4.1 6 4.1 7c0 .2 .2 1.1 .5 2c.6 2 .5 2.4-.9 3.5c-4.5 3.3-11.2 5.1-16.4 4.3zM447.4 385.2c-1.8-.2-4.9-1.1-6.3-1.8c-.4-.2-1-.5-1.3-.6c-1.2-.6-2.2-1.2-3.5-2.2l-1.3-.9 .1-1.2c.1-.6 .3-1.6 .5-2.2c.2-.6 .4-1.2 .4-1.4c0-.7 2.2-4.5 3.5-6c4.3-4.9 11-7.8 17.3-7.6c2.6 .1 7.2 .8 7.9 1.2c1.3 .6 7.5 .7 9.1 .1c3.1-1.1 3.1-1 .3 4.8c-2 4.1-4.3 7.2-7.3 10.1c-5 4.8-9.6 7.2-14.3 7.6c-1 .1-2.2 .2-2.6 .3c-.4 0-1.6-.1-2.5-.2zM83.9 367.5c-1.1-.7-2.7-5.8-2.7-8.9c0-2.2 .6-6.1 1.2-7.1c.5-.9 1.6-3.4 1.6-3.6c0-.1 .6-1 1.3-2.1c1.6-2.3 4.4-5.1 6.4-6.3c.8-.5 2.2-1.4 3.1-2c1-.6 2.1-1.3 2.4-1.6c1.3-.8 4-3.7 4.5-4.8c.9-1.9 1.3-1.5 2 2.4c1.1 5.1 .9 14.5-.3 17.4c-.2 .5-.4 1.1-.4 1.3c0 .9-2.2 5.2-3.7 7.2c-3 4.1-7.2 6.8-12.1 7.7c-1 .2-2 .4-2.3 .5c-.3 .1-.7 0-1-.1zM425.2 367.5c-.2-.1-.8-.3-1.5-.4c-8.4-1.2-15.4-9.3-16.8-19.6c-.9-6.1 .1-16.9 1.5-17.4c.2-.1 .6 .5 1 1.3c1 1.9 3.6 4.3 7.2 6.5c2.9 1.7 4.5 2.9 6.2 4.6c2.5 2.6 3.5 4 5.6 8.6c1.2 2.6 1.6 8.4 .8 11.7c-1 4-2.4 5.6-4 4.7zM45.4 351.5c-2.7-.4-4.3-.7-5-1.1c-4.1-2-6.1-3.3-8.5-5.8c-.9-.9-2-2.2-2.4-2.8c-.4-.7-1-1.6-1.4-2.2c-.9-1.2-3.1-5.6-3.1-6c0-.2-.2-.8-.5-1.4c-.5-1.2-1.4-4.1-1.6-5.5c-.2-1.3 .2-1.4 1.6-.6c1.8 1 3.1 1.2 9.6 1.4c8.4 .3 10.1 .6 14 2.6c3.4 1.8 7 5.3 8.4 8c.4 1 .9 2 1.1 2.3c.4 .8 1.2 4.9 1.2 6.5l0 1.6-1.6 .7c-4 1.9-8.5 2.7-11.8 2.3zM462.5 351.6c-.2 0-1.2-.2-2.3-.4c-3.8-.6-7.8-2.3-8-3.4c-.3-1.2 .6-6.6 1.2-7.7c.2-.2 .5-.9 .7-1.3c.9-2 1.4-2.7 3.2-4.5c5.1-5.2 10-6.8 20.4-6.8c5 0 6.5-.2 8.7-1.4c1.7-.9 2-.7 1.5 1.3c-.2 .8-.5 1.8-.6 2.2c-.2 .4-.3 .9-.3 1.2c0 .3-.2 1-.5 1.6c-.3 .6-.7 1.6-1 2.2c-.3 .6-.5 1.2-.5 1.3c0 .7-4 6.7-5.8 8.6c-1.6 1.6-5.3 4.3-7.4 5.3c-2.3 1.1-7.8 2.2-9.3 1.8zM68.3 338.7c-1.5-1.9-2-9.5-.8-12c.3-.6 .5-1.3 .5-1.4c0-.4 1.9-4 2.6-4.9c2-2.6 4.2-4.7 6.2-6c1.6-.9 4.4-2.4 4.7-2.4c.8 0 4.6-2.6 6.2-4.2c1.1-1.1 1.9-1.8 2-1.7c.3 .4 .8 4.7 .8 6.9c0 2.3-.6 6.9-1.1 8.7c-.2 .8-.4 1.6-.4 1.8c0 .3-.4 1.2-1.7 4c-1.6 3.3-1.8 3.5-3.6 5.3c-1.6 1.7-2.2 2.3-4.3 3.6c-1 .6-3.3 1.5-4.3 1.7c-.4 .1-1.2 .4-1.8 .5c-1.3 .5-4.6 .5-5 .1zM437.8 338.7c-5-1.1-8.1-2.9-11.1-6.4c-1.6-1.9-4.2-6.8-4.7-8.9c-.1-.7-.4-1.4-.5-1.7c-1.1-2-1.2-15.3-.1-15.6c.2-.1 .8 .5 1.4 1.2c1.7 2.1 3.5 3.4 8.2 5.6c8.9 4.1 14 12.3 13 20.9c-.2 2.3-1 4.6-1.6 5c-.4 .2-3.5 .2-4.6-.1zM37.2 315.6c-5.6-.9-7.3-1.6-10.6-4.2c-4.7-3.6-8.2-9.8-9.7-16.9c-.2-1.1-.4-2.1-.5-2.3c-.1-.2-.2-1.3-.3-2.4c-.2-2.4 .1-2.8 1.5-1.8c2.2 1.7 4.6 2.6 8 3c6.6 .8 10.2 2.1 13.8 4.9c5.2 4.1 7.4 8.4 7.4 14.7c0 3.5-.3 3.9-3.6 4.5c-2.7 .4-5 .6-6 .5zM471 315.6c-3.5-.4-5.5-.9-6.1-1.6c-.7-.8-.8-.8-.8-3.7c0-3.6 .6-5.8 2.2-8.5c1.5-2.8 5.3-6.5 7.7-7.6c.3-.2 .8-.4 1-.6c1-.8 5.2-1.9 9.6-2.5c4.2-.6 6.6-1.4 8.8-3c1.4-1 1.7-.7 1.5 1.6c-.1 1.1-.3 2.2-.4 2.5c-.1 .4-.3 1.2-.4 1.8c-.1 1.1-1.2 5-1.6 5.9c-.4 .9-2.1 4.4-2.5 5.1c-1.1 2.1-4.9 6-7.4 7.7c-2.9 1.9-8.3 3.3-11.6 2.9zM57.3 307.7c-.4-.4-.8-2.2-1-4.1c-.9-6.9 3.7-14.4 10.9-17.8c1.2-.6 2.5-1.3 2.8-1.4c.4-.2 .9-.4 1.2-.4c.4 0 .9-.2 1.3-.3c.3-.2 1.4-.8 2.3-1.2c1-.5 2.3-1.4 3.1-2.2c2-2 2.1-1.9 2.1 2.9c-.1 2.9-.2 4.5-.5 6c-.6 2.6-1.4 5.2-1.9 6.2c-.2 .4-.5 1-.6 1.4c-.5 1.4-2.6 4.4-4.4 6.1c-3.5 3.4-7.4 5.1-12.1 5.1c-2.1 0-3-.1-3.2-.3zM446 307.5c-5.3-1.7-9.2-5.1-11.8-10.4c-2.4-4.6-3.1-8.2-3.2-14.3c0-4.3 .1-4.4 1.9-2.6c.7 .7 1.7 1.5 2.3 1.8c.6 .3 1.1 .6 1.2 .7c.1 .2 .3 .3 .5 .3c.2 0 .9 .2 1.4 .5c.6 .2 1.9 .8 2.9 1.2c3.5 1.3 6.5 3.2 8.7 5.5c1.2 1.4 2.8 3.6 2.8 4c0 .1 .3 .7 .6 1.3c.8 1.5 1.5 4.3 1.5 6.5c0 1.8-.7 5.1-1.1 5.7c-.4 .5-5.7 .4-7.7-.2zM203 307.1c0-.4-.1-.9-.2-1c-.3-.3-2.4-6.6-3.3-9.7c-.3-1.1-.9-3.2-1.4-4.6c-.4-1.5-.9-3.3-1.1-4c-.2-.8-.5-1.9-.6-2.4c-.2-.6-.6-1.9-.9-3c-.3-1.1-.7-2.6-.9-3.3c-.2-.7-.4-1.8-.6-2.5c-.1-.7-.6-2.5-1-4c-1.3-5.1-3.4-13.9-4.6-20.1c-.4-1.7-.8-3.8-1-4.6c-.2-.8-.5-2.1-.6-2.9c-.1-.8-.4-2.3-.7-3.4c-2.4-12.3-2.4-12.2-2.3-15.6c.4-7.4 4.3-13.1 11.7-16.9c2.6-1.4 2.9-1.8 1.5-2.1c-3.3-.8-7.4-2.9-12.5-6.6c-1-.7-2-1.4-2.3-1.5c-.8-.6-1.9-1.3-4.2-3.1c-1.4-1.1-2.7-2.1-3-2.3c-.3-.2-.9-.6-1.2-.9c-.4-.3-1-.7-1.3-.9c-.3-.2-1.2-.9-2-1.4c-.8-.6-1.9-1.3-2.5-1.7c-.6-.4-1.7-1-2.4-1.5c-8-5.1-15.6-5.7-21.9-1.7c-2 1.2-8 7.1-8.6 8.5c-.2 .4-.7 1.1-1.1 1.6c-3.1 4-4.7 10.7-4.2 17.3c.2 3.4 .2 3.1 2.1 9.8c.2 .8 .5 1.7 .7 2c.2 .3 .4 .9 .5 1.3c.3 1 1.8 4 3.6 7.3c.9 1.5 1.8 3.1 2.1 3.5c.2 .4 .9 1.5 1.6 2.5c.7 1 1.3 2 1.5 2.3c1 1.7 8.2 11 9.4 12.3c.2 .2 1 1.1 1.8 2.1c1.7 2 4.2 4.8 6.8 7.6c1 1 2.4 2.6 3.1 3.4c.7 .8 8 8.2 16.1 16.3c14.7 14.8 20 20.3 22.2 23.1c1.2 1.6 1.7 1.8 1.7 .8zM309.5 306.6c1.6-2.3 5.4-6.2 19-20c12.3-12.4 18.6-18.9 22.9-23.6c.8-.9 2.2-2.4 3-3.2c.8-.9 2.1-2.4 2.7-3.2c.7-.8 1.5-1.7 1.7-2c.8-.8 6-7.4 7.2-9c.6-.8 1.2-1.6 1.4-1.8c.5-.6 2-2.8 2.5-3.7c.2-.4 .7-1.1 1.1-1.6c.4-.5 1-1.5 1.5-2.3c.5-.8 1.1-1.9 1.4-2.4c.3-.5 1.2-2.2 2-3.8c.8-1.6 1.5-3.1 1.6-3.3c.7-1.3 2.4-6.5 3-9.2c1.3-6 .9-13-1.1-17.4c-.2-.4-.5-1-.6-1.3c-2.5-5.7-9.8-13.3-14.4-14.9c-2.3-.9-2.9-1-5.8-1c-5.3 0-9.6 1.5-15.8 5.8c-.7 .5-1.5 1-1.8 1.2c-.3 .2-1.5 1-3 2c-.3 .3-1.9 1.4-3.4 2.6c-1.5 1.2-3 2.3-3.4 2.6c-.3 .2-1.2 .8-2 1.4c-6.9 5.1-12 7.9-15.1 8.5c-1.4 .2-1.2 .7 .8 1.7c6.2 3.3 9.5 6.9 11.5 12.7c.9 2.6 1 8 .3 11.1c-.3 1-.6 2.4-.7 3.1c-.5 2.9-1.2 6.9-1.6 8.3c-.2 .8-.4 1.7-.4 1.9c0 .5-.6 3.4-1.3 6.1c-.1 .5-.4 1.8-.6 2.7c-.2 1-.5 2.5-.7 3.3c-.2 .8-.5 2.3-.7 3.2c-1.3 5.5-3.7 15.3-5.1 20.5c-.5 1.8-1.2 4.5-1.6 5.9c-.4 1.4-.9 3.3-1.2 4.1c-.3 .8-.6 2.1-.8 2.9c-.2 .8-.4 1.5-.5 1.6c-.1 .2-.3 .6-.4 1.1c-.1 .7-2.2 7.1-2.9 9.2c-.7 1.8 .1 1.9 1.3 .2zM30.6 278.3c-.8-.3-1.9-.7-2.4-.9c-.5-.2-1-.4-1.1-.4c-.4 0-3.5-2.3-4.7-3.4c-4.7-4.8-7.3-11.9-7.4-20.4c0-4.7 .1-4.9 1.8-3.3c1.9 1.8 3.7 2.7 8.1 4.2c1.9 .7 3.6 1.3 3.7 1.4c.2 .1 .6 .3 1.1 .4c3 1.1 7.6 5.5 9.5 9.3c2.3 4.4 2.1 12.4-.2 13.2c-1.3 .5-6.6 .4-8.4-.1zM472 278.4c-.6-.2-.9-.5-1.1-1c-.1-.4-.3-1.1-.4-1.6c-1.2-3.8-.1-9.1 2.8-13.1c3-4.2 7.2-7 12.8-8.6c3.2-.9 7-2.9 8-4.2c.5-.7 .9-.9 1.2-.9c.9 .2 .8 7.2 0 11c-.6 2.6-1.4 5.2-1.8 6c-.1 .2-.4 .8-.6 1.2c-2.3 5.2-6.9 9.4-12.1 10.9c-1.9 .6-7.6 .8-8.8 .3zM52.3 275.3c-1.3-.2-1.3-.3-1.6-1.7c-.7-2.9-.1-7.3 1.1-9.6c.4-.6 .9-1.5 1.1-1.9c1.2-2 5.2-5.7 6.9-6.2c.3-.1 .7-.3 .9-.4c.4-.4 3.8-1.5 7.2-2.4c1.8-.5 4-1.8 4.9-2.9c1-1.1 1.3-.7 1.2 2.1c-.1 6.2-2.1 12.3-5.7 16.9c-3.8 4.7-9.9 7.1-16 6.1zM452 275.2c-3.9-.7-9.1-4.6-11.1-8.3c-1.6-3-2.5-5.4-3-7.9c-.2-.8-.5-1.6-.5-1.8c-.2-.3-.6-6.7-.5-7.1c.2-.5 .7-.4 1.4 .3c.9 1 3.3 2.3 4.7 2.6c.7 .2 1.6 .5 2 .6c.3 .2 .8 .4 1 .4c1.8 0 7 2.7 9.1 4.7c4.4 4.2 6.3 9.7 5.1 15.1c-.1 .7-.4 1.2-.7 1.3c-.7 .3-6.1 .4-7.5 .1zM52.8 246.4c-2.8-.5-2.9-.6-3-3.5c-.2-5.1 1.8-9.2 6.2-12.5c2.4-1.8 6.5-3.4 8.9-3.4c1.8 0 5.5-1.4 6.9-2.7c.4-.4 .8-.6 1.1-.5c.8 .4-.2 7.2-1.5 10.1c-2.9 6.3-5.4 9.3-9.5 11.3c-1.9 .9-5.3 1.7-6.8 1.5c-.1 0-1.2-.2-2.3-.3zM452 246.3c-7.1-1.4-13-9.5-14-19.5c-.3-2.9-.2-3.4 .8-2.7c1.7 1.2 2.6 1.7 4.4 2.3c1.2 .3 2.5 .6 2.9 .6c4.4 0 11.4 4.4 13.3 8.3c1.7 3.5 1.7 3.4 1.7 6.8c0 3.9 .1 3.8-3.2 4.3c-2.9 .4-3.5 .4-5.9-.1zM34.8 245.7c-3.5-.7-6.7-2.3-8.8-4.3c-1.2-1.1-4-5-4-5.5c0-.1-.2-.7-.5-1.2c-1.7-3.7-2.4-9.3-1.7-14.9c.4-4.3 1.4-6 2.2-4.1c.5 1.3 3.1 3.5 5 4.4c7 3.2 11.1 7.4 13.4 13.5c.7 1.9 .7 7.5-.1 9.5c-1 2.6-1.3 2.9-3.1 2.9c-.9 0-2-.1-2.4-.3zM471.8 245.5c-.3-.3-.7-1.1-.8-1.6c-.2-.6-.4-1.2-.6-1.4c-.2-.2-.3-1.6-.4-3.6c-.1-3.7 .3-5.3 1.9-8.3c2.6-4.8 4.9-6.9 11.9-10.4c2-1 4.6-3.3 5.1-4.4c.5-1 1.3-1.1 1.5-.1c.1 .4 .2 1 .4 1.4c.8 3 .7 10.9-.2 13.8c-.1 .5-.4 1.5-.6 2.2c-.9 3.4-4.1 7.9-7.2 9.9c-2.3 1.6-5.5 2.7-8.3 2.9c-2 .2-2.2 .1-2.7-.4zM57.5 217.1c-3.3-.5-3.7-1.1-3.4-4.3c.3-3.6 1.5-6 4.2-8.9c2.8-2.8 6.1-4.2 12.5-4.9c2.3-.2 4.3-.9 4.9-1.6c.4-.5 1.5-.5 1.5 0c0 3.5-2 9.5-4.6 13.2c-1 1.5-4.5 4.9-5.4 5.3c-.3 .1-.9 .3-1.3 .5c-2.2 1.1-5 1.3-8.4 .7zM447 217.1c-5.7-1.5-10-6.5-12.3-14.2c-.5-1.7-1.2-5.4-1-5.7c.2-.3 1.3-.2 1.5 .1c.5 .9 2.7 1.5 7.3 2c2.7 .4 4.1 .8 7.2 2.3c2.4 1.1 5.7 5.2 6.4 7.8c1.3 4.4 1.2 6-.1 7.1c-1.1 .8-6.9 1.2-9 .6zM42 212.9c-2.7-.8-3.9-1.5-6.7-3.6c-2.6-2-4.9-6.5-5.5-10.5c-.5-3.3-.1-10.4 .6-11.9c.2-.3 .4-1.1 .6-1.8c.8-3.3 1.5-3.8 2.5-1.8c.6 1.4 3.6 4.5 5.3 5.6c1.4 .9 4.4 3.8 5.3 5.2c1.5 2.4 1.7 2.7 2.2 4.1c1.8 5.2 1.4 10.2-1.2 13.9c-.8 1.3-1.1 1.4-3.1 .8zM466.3 212.9c-2.7-3.3-3.6-10.6-1.8-14.2c.3-.5 .5-1.1 .5-1.4c0-1.4 3.5-5.5 7.6-8.8c2.9-2.3 4.3-3.9 5.1-5.5c.4-1 1.3-1.4 1.3-.7c0 .2 .2 .6 .4 1c.5 1.1 1.3 4 1.8 6.8c.6 3.5 .2 9.6-.8 11.8c-.2 .4-.4 .9-.4 1.1c0 1.1-3 5-5.2 6.8c-3.1 2.5-7.7 4.2-8.5 3.1zM68.9 189.7c-4.7-.8-5.7-1.4-5.7-3.2c0-6.2 4-11.3 10.4-13.3c.4-.1 1.7-.3 2.8-.3c4-.3 7.2-.9 8-1.6c1.5-1.1 2.1-.2 1.3 2.2c-.1 .5-.4 1.5-.6 2.3c-1.2 4.4-4.7 9.5-8.4 11.9c-2.2 1.5-5.7 2.4-7.8 2zM440.1 189.8c-5.8-.6-10.5-4.7-13.6-11.8c-.3-.7-.5-1.3-.5-1.5c0-.1-.2-.8-.4-1.4c-.5-1.4-.8-3.6-.7-4c.2-.5 .9-.4 1.5 .1c.7 .7 2.1 1 6.4 1.4c2.2 .2 4.5 .6 5 .8c.6 .2 1.4 .5 1.7 .6c1 .3 2.9 1.7 4.5 3.3c1.9 1.8 2.9 4 3.4 7.4l.5 2.6-.9 .8c-.7 .6-1.3 .9-2.1 1c-.7 .1-1.4 .3-1.7 .4c-.4 .2-2.1 .4-3.1 .3zM53.4 182.3c-4.7-2.6-7.2-5.4-8.7-10.1c-.5-1.3-.6-2.2-.6-5.4c0-5.2 .5-7.4 3.1-12.5c1.4-2.8 1.8-3 2.5-.7c.2 .6 .5 1.2 .7 1.4c.1 .2 .5 .7 .7 1.1c.2 .5 1.3 1.8 2.5 3.1c3.5 3.9 5.1 7 5.6 11.3c.6 4.3-.6 8.4-3.3 11.2c-1.1 1.1-1.4 1.2-2.5 .6zM454.6 181.3c-.6-.8-1.3-1.8-1.5-2.3c-.2-.5-.5-1.2-.7-1.5c-.6-1.2-1-4.8-.7-7.1c.7-4.4 2-7 6-11.6c2.5-2.9 3.1-3.8 3.7-5.5c.6-1.9 1-1.7 2.3 .8c4.4 8.6 4.4 17.2 .1 23c-1.6 2.1-3.1 3.4-5.6 4.7c-2.2 1.2-2.2 1.2-3.6-.5zM82.1 164.1c-4.1-.5-5.3-1.3-5.3-3.3c0-5 2.7-9.1 7.7-11.6l2.1-1 4.5-.2c4.6-.2 5.9-.5 7-1.4c.6-.6 1.2-.3 1 .7c-1.4 7-5.6 13.4-10.4 15.8c-.9 .5-3.9 1.5-4.2 1.4c-.1 0-1.1-.2-2.4-.4zM424.9 164.1c-5.2-1.3-9.3-5.7-11.7-12.3c-1.6-4.4-1.8-6.3-.5-5.4c1.5 1.2 2.6 1.4 7.2 1.6c2.4 .1 4.7 .3 5 .4c.2 .2 1.3 .7 2.2 1.1c3.7 1.8 6.7 6 7 10c.1 1.1 .1 2.2 0 2.5c-.2 .8-2.8 1.9-5 2.1c-.9 .1-2 .2-2.3 .3c-.4 0-1.2-.1-1.9-.3zM68.7 153.9c-2.1-1.5-4.1-4.3-5.1-6.8c-1.4-3.7-1-10.5 .9-14.1c.1-.2 .6-1.1 1-2c.4-.9 1.1-2 1.5-2.5c.4-.5 .9-1.2 1.1-1.7c.8-1.5 1.9-1.3 1.9 .4c0 1 1 3.5 2 5c2.7 3.9 3.7 6.8 3.9 10.6c.3 4.4-.9 7.4-3.8 10.6c-1.5 1.6-1.8 1.6-3.4 .5zM438.8 153.3c-2.6-2.7-3.8-5.7-3.8-9.8c0-4.2 1.2-7.4 4.5-12.3c.3-.4 .5-.8 .5-.9c0-.1 .2-.7 .5-1.3c.3-.6 .5-1.5 .5-2c0-1.3 .6-1.7 1.3-1c1.6 1.9 4 6.3 5.1 9.6c.6 1.8 .6 2.5 .7 5.6c0 3.6-.1 4.1-.9 6.5c-1 2.5-5.2 7.1-6.6 7.1c-.2 0-1-.7-1.8-1.5z"/><path id="pnk-s0" d="M111.2 109.2C111.1 109 111.2 108.4 111.4 107.8C111.6 106.9 112 105.4 113 100.4C113.2 99.7 112.7 99.2 107.2 94.1C106.5 93.4 105.9 92.7 106 92.6C106 92.4 107 92.2 108.2 92.1C110 92 112.5 91.7 115.1 91.2C115.8 91.2 116 90.9 116.4 90C116.7 89.3 117.5 87.7 118 86.5C118.7 85.2 119.2 84 119.2 83.8C119.2 83.3 119.9 82.4 120.3 82.4C120.5 82.4 120.8 82.7 120.9 83.1C121.1 83.5 121.4 84.2 121.7 84.8C121.9 85.4 122.2 85.9 122.2 86C122.2 86.5 124.5 91 124.9 91.2C125.2 91.3 125.8 91.4 126.2 91.4C126.7 91.4 127.7 91.5 128.3 91.7C129 91.8 130.6 92 131.9 92.1C133.7 92.2 134.3 92.4 134.3 92.7C134.4 92.9 132.9 94.4 130.9 96.2C127 99.8 127.1 99.7 127.8 102.3C128.4 105 129.2 108.4 129.2 108.9C129.2 109.6 128.4 109.5 127.2 108.7C126.7 108.4 125.8 107.8 125.1 107.4C124.5 107.1 123.2 106.3 122.3 105.8C121.4 105.3 120.4 104.9 120.1 104.9C119.8 104.9 118.8 105.3 118 105.9C117.2 106.4 115.9 107.2 115.2 107.6C114.4 108 113.3 108.6 112.8 109C111.6 109.8 111.4 109.8 111.2 109.2Z"/><path id="pnk-s1" d="M148.5 78.5C148.4 78.3 148.5 77.6 148.7 77C148.9 76.2 149.3 74.7 150.4 69.6C150.5 69 150 68.5 144.5 63.3C143.8 62.6 143.2 62 143.3 61.8C143.3 61.6 144.3 61.5 145.5 61.4C147.3 61.2 149.8 60.9 152.4 60.5C153.1 60.4 153.3 60.2 153.7 59.2C154 58.5 154.8 57 155.4 55.7C156 54.4 156.5 53.2 156.5 53.1C156.5 52.6 157.2 51.6 157.6 51.6C157.8 51.6 158.1 52 158.2 52.3C158.4 52.7 158.7 53.5 159 54C159.2 54.6 159.5 55.1 159.5 55.2C159.5 55.7 161.8 60.2 162.2 60.4C162.5 60.5 163.1 60.6 163.6 60.6C164 60.6 165 60.8 165.6 60.9C166.3 61 167.9 61.2 169.2 61.3C171 61.5 171.6 61.6 171.7 61.9C171.7 62.1 170.2 63.6 168.2 65.5C164.3 69 164.4 68.9 165.1 71.6C165.7 74.2 166.5 77.6 166.5 78.1C166.5 78.8 165.8 78.8 164.6 78C164 77.6 163.1 77 162.4 76.7C161.8 76.3 160.5 75.6 159.6 75.1C158.7 74.6 157.7 74.2 157.4 74.2C157.1 74.2 156.1 74.6 155.3 75.1C154.5 75.7 153.2 76.4 152.5 76.8C151.7 77.2 150.6 77.8 150.1 78.2C148.9 79 148.8 79 148.5 78.5Z"/><path id="pnk-s2" d="M192.5 58.4C192.4 58.2 192.5 57.6 192.7 57C192.9 56.1 193.2 54.6 194.3 49.6C194.5 48.9 194 48.4 188.5 43.3C187.8 42.6 187.2 41.9 187.3 41.8C187.3 41.6 188.3 41.4 189.5 41.3C191.3 41.1 193.8 40.9 196.4 40.5C197.1 40.4 197.3 40.1 197.7 39.1C198 38.5 198.8 36.9 199.3 35.6C200 34.4 200.4 33.2 200.4 33C200.4 32.5 201.2 31.6 201.6 31.6C201.8 31.6 202.1 31.9 202.2 32.3C202.4 32.7 202.7 33.4 203 34C203.2 34.6 203.4 35.1 203.4 35.2C203.4 35.7 205.8 40.2 206.2 40.4C206.5 40.5 207.1 40.6 207.6 40.6C208 40.6 209 40.7 209.6 40.9C210.3 41 211.9 41.2 213.2 41.3C215 41.4 215.6 41.6 215.6 41.9C215.7 42.1 214.2 43.6 212.2 45.4C208.3 49 208.4 48.9 209.1 51.5C209.7 54.2 210.4 57.6 210.4 58.1C210.4 58.8 209.7 58.8 208.6 57.9C208 57.6 207.1 57 206.4 56.6C205.8 56.3 204.5 55.5 203.6 55C202.7 54.5 201.7 54.1 201.4 54.1C201.1 54.1 200.1 54.5 199.3 55.1C198.5 55.6 197.2 56.4 196.4 56.8C195.7 57.2 194.6 57.8 194.1 58.2C192.9 59 192.7 59 192.5 58.4Z"/><path id="pnk-s3" d="M239.4 69C239.3 68.8 239.3 68.6 239.4 68.5C239.4 68.4 239.9 66.2 240.5 63.7C241 61.2 241.6 58.1 241.9 56.9C242.8 52.6 243 51.6 242.9 51.2C242.8 51 242.3 50.4 241.6 49.9C240.2 48.7 232.2 41.4 230.2 39.4C229.3 38.6 229.6 38.3 231.5 38.1C232.3 38.1 233.8 38 234.8 37.9C235.7 37.8 237.7 37.5 239.2 37.4C243.5 36.9 247.4 36.4 247.9 36.1C248.1 36 248.3 35.8 248.3 35.6C248.3 35.5 248.6 34.8 248.9 34.2C249.2 33.5 250.1 31.5 250.9 29.6C251.7 27.8 252.5 26.2 252.6 26C252.7 25.8 252.9 25.4 253.1 25C253.2 24.7 253.5 24.1 253.6 23.7C254.9 20.9 255.4 19.8 255.7 19.8C255.8 19.8 256.1 20.3 256.4 20.9C256.6 21.6 257.1 22.6 257.4 23.2C257.8 23.8 258 24.5 258 24.6C258 24.7 258.5 25.7 259 26.9C259.5 28 260.1 29.3 260.3 29.6C260.4 30.1 260.9 30.9 261.2 31.7C261.5 32.4 262 33.6 262.3 34.3C262.6 35 263.1 35.8 263.3 36C263.9 36.5 268.7 37.2 277.4 37.9C280.5 38.1 281.5 38.4 281.5 38.8C281.5 39 280.8 39.8 279.6 40.8C278.6 41.7 274.3 45.6 271.1 48.5C269.7 49.8 268.5 51 268.4 51.2C268.2 51.6 268.3 52.4 269.6 58.1C269.9 59.7 270.3 61.7 270.5 62.5C270.9 64.3 271.7 68.2 271.8 68.7C272 69.4 271.1 69.2 269.5 68.2C267.5 67 266.2 66.2 265.3 65.7C264.9 65.5 264.2 65.1 263.7 64.8C263.2 64.6 261.7 63.7 260.4 62.9C259 62.1 257.5 61.2 256.9 60.9C256.4 60.5 255.8 60.2 255.7 60.2C255.5 60.2 254.7 60.6 252.4 62C251.9 62.3 251 62.8 250.3 63.1C249.7 63.5 248.4 64.2 247.6 64.7C245.2 66.2 244.9 66.4 243.8 67C243.2 67.3 242.2 68 241.5 68.4C240.2 69.2 239.7 69.4 239.4 69Z"/><path id="pnk-s4" d="M300.8 58.4C300.7 58.2 300.8 57.6 301 57C301.2 56.1 301.6 54.6 302.6 49.6C302.8 48.9 302.3 48.4 296.8 43.3C296.1 42.6 295.5 41.9 295.6 41.8C295.6 41.6 296.6 41.4 297.8 41.3C299.6 41.1 302.1 40.9 304.7 40.5C305.4 40.4 305.6 40.1 306 39.1C306.3 38.5 307.1 36.9 307.6 35.6C308.3 34.4 308.8 33.2 308.8 33C308.8 32.5 309.5 31.6 309.9 31.6C310.1 31.6 310.4 31.9 310.5 32.3C310.7 32.7 311 33.4 311.3 34C311.5 34.6 311.8 35.1 311.8 35.2C311.8 35.7 314.1 40.2 314.5 40.4C314.8 40.5 315.4 40.6 315.9 40.6C316.3 40.6 317.3 40.7 317.9 40.9C318.6 41 320.2 41.2 321.5 41.3C323.3 41.4 323.9 41.6 323.9 41.9C324 42.1 322.5 43.6 320.5 45.4C316.6 49 316.7 48.9 317.4 51.5C318 54.2 318.8 57.6 318.8 58.1C318.8 58.8 318 58.8 316.9 57.9C316.3 57.6 315.4 57 314.7 56.6C314.1 56.3 312.8 55.5 311.9 55C311 54.5 310 54.1 309.7 54.1C309.4 54.1 308.4 54.5 307.6 55.1C306.8 55.6 305.5 56.4 304.8 56.8C304 57.2 302.9 57.8 302.4 58.2C301.2 59 301 59 300.8 58.4Z"/><path id="pnk-s5" d="M344.8 78.5C344.7 78.3 344.8 77.6 344.9 77C345.2 76.2 345.5 74.7 346.6 69.6C346.8 69 346.3 68.5 340.8 63.3C340.1 62.6 339.5 62 339.6 61.8C339.6 61.6 340.6 61.5 341.8 61.4C343.6 61.2 346.1 60.9 348.7 60.5C349.4 60.4 349.6 60.2 350 59.2C350.3 58.5 351 57 351.6 55.7C352.2 54.4 352.7 53.2 352.7 53.1C352.7 52.6 353.5 51.6 353.9 51.6C354.1 51.6 354.4 52 354.5 52.3C354.7 52.7 355 53.5 355.3 54C355.5 54.6 355.7 55.1 355.7 55.2C355.7 55.7 358.1 60.2 358.5 60.4C358.8 60.5 359.4 60.6 359.8 60.6C360.3 60.6 361.3 60.8 361.9 60.9C362.6 61 364.2 61.2 365.5 61.3C367.3 61.5 367.9 61.6 367.9 61.9C368 62.1 366.5 63.6 364.5 65.5C360.6 69 360.7 68.9 361.4 71.6C362 74.2 362.7 77.6 362.7 78.1C362.7 78.8 362 78.8 360.8 78C360.3 77.6 359.3 77 358.7 76.7C358.1 76.3 356.8 75.6 355.9 75.1C355 74.6 354 74.2 353.7 74.2C353.4 74.2 352.4 74.6 351.6 75.1C350.8 75.7 349.5 76.4 348.7 76.8C348 77.2 346.9 77.8 346.4 78.2C345.2 79 345 79 344.8 78.5Z"/><path id="pnk-s6" d="M382.1 109.2C382 109 382.1 108.4 382.3 107.8C382.5 106.9 382.9 105.4 383.9 100.4C384.1 99.7 383.6 99.2 378.1 94.1C377.4 93.4 376.8 92.7 376.9 92.6C376.9 92.4 377.9 92.2 379.1 92.1C380.9 92 383.4 91.7 386 91.2C386.7 91.2 386.9 90.9 387.3 90C387.6 89.3 388.4 87.7 388.9 86.5C389.6 85.2 390.1 84 390.1 83.8C390.1 83.3 390.8 82.4 391.2 82.4C391.4 82.4 391.7 82.7 391.8 83.1C392 83.5 392.3 84.2 392.6 84.8C392.8 85.4 393.1 85.9 393.1 86C393.1 86.5 395.4 91 395.8 91.2C396.1 91.3 396.7 91.4 397.1 91.4C397.6 91.4 398.6 91.5 399.2 91.7C399.9 91.8 401.5 92 402.8 92.1C404.6 92.2 405.2 92.4 405.2 92.7C405.3 92.9 403.8 94.4 401.8 96.2C397.9 99.8 398 99.7 398.7 102.3C399.3 105 400.1 108.4 400.1 108.9C400.1 109.6 399.3 109.5 398.1 108.7C397.6 108.4 396.6 107.8 396 107.4C395.4 107.1 394.1 106.3 393.2 105.8C392.3 105.3 391.3 104.9 391 104.9C390.7 104.9 389.7 105.3 388.9 105.9C388.1 106.4 386.8 107.2 386.1 107.6C385.3 108 384.2 108.6 383.7 109C382.5 109.8 382.3 109.8 382.1 109.2Z"/></defs></svg>
+
+  <section class="sa-band sa-hero" aria-labelledby="sa-h1">
+    <div class="sa-in sa-hero__grid">
+      <div class="sa-copy">
+        <svg class="sa-cup" viewBox="82.5 153 346 346" role="img" aria-label="The cup of the Perfect Nations logo: Assets" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-cc)"/></svg>
+        <p class="sa-eb sa-eb--ch"><a class="sa-ch" href="https://perfectnations.com/#pn-steps" aria-label="Step 01 of 03, Assets. See What we do on the homepage">01</a><span>Sovereign Assets &middot; What Nations Own</span></p>
+        <h1 class="sa-h1" id="sa-h1"><span>Everyone measures what a nation owes.</span> <strong>We measure what it owns.</strong></h1>
+        <p class="sa-lead">We value each nation&#8217;s five greatest assets, so that what it owns can finance the BASE standards for every citizen.</p>
+      </div>
+      <figure class="sa-planet" aria-label="The golden planet of the asset ledger: one gold light for each recorded asset">
+        <div class="sa-planet__box"><span class="sa-planet__disc" aria-hidden="true"></span><canvas id="saPlanet" aria-hidden="true"></canvas>
+          <div class="sa-pin" id="saPin" role="dialog" aria-labelledby="saPinH" hidden>
+            <button class="sa-pin__x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            <p class="sa-pin__k"><span id="saPinN">5</span> recorded assets</p>
+            <h3 class="sa-pin__h" id="saPinH">Nation</h3>
+            <p class="sa-pin__a" id="saPinA"></p>
+            <a class="sa-go" id="saPinGo" href="https://perfectnations.com/blueprints/">See its five assets</a>
+          </div>
+        </div>
+        <figcaption>Each gold light is one recorded asset: tap a nation to open it.</figcaption>
+      </figure>
+      <div class="sa-facts">
+        <ul class="sa-figs" aria-label="The asset ledger so far">
+          <li><b data-sa="assets" data-count="1">973</b><span>Assets recorded</span></li>
+          <li><b data-sa="nations" data-count="1">195</b><span>Nations</span></li>
+          <li><b data-sa="classes" data-count="1">8</b><span>Asset classes</span></li>
+        </ul>
+        <p class="sa-stamp">Updated <span data-sa="updated">21 November 2026</span>, from every open blueprint.</p>
+        <div class="sa-ctas">
+          <a class="sa-btn" href="https://perfectnations.com/blueprints/">Explore the blueprints</a>
+          <a class="sa-btn sa-btn--line" href="#sa-path">How it works</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sa-band sa-sheet" aria-labelledby="sa-sheet-h">
+    <div class="sa-in">
+      <p class="sa-eb sa-rv">The rationale</p>
+      <h2 class="sa-h2 sa-rv" id="sa-sheet-h">A balance sheet with one side missing</h2>
+      <p class="sa-lead sa-rv">Every nation publishes what it owes; almost none records what it owns, so Perfect Nations writes the second column.</p>
+      <div class="sa-book sa-rv" role="group" aria-label="A sovereign balance sheet">
+        <div class="sa-col sa-col--owe">
+          <div class="sa-col__k"><b>What it owes</b><span>Published</span></div>
+          <ul class="sa-rows">
+            <li>Public debt<em>Reported</em></li>
+            <li>Interest payments<em>Reported</em></li>
+            <li>Budget deficit<em>Reported</em></li>
+            <li>Credit rating<em>Reported</em></li>
+          </ul>
+        </div>
+        <div class="sa-col sa-col--own">
+          <div class="sa-col__k"><b>What it owns</b><span>Rarely recorded</span></div>
+          <ul class="sa-rows">
+            <li style="--c:#5DB5E8;">Water &amp; Rivers</li>
+            <li style="--c:#2350D8;">Ocean &amp; Coast</li>
+            <li style="--c:#A9C8F5;">Position &amp; Institutions</li>
+            <li style="--c:#E0352B;">Beneath the Ground</li>
+            <li style="--c:#F2836B;">People</li>
+            <li style="--c:#F2C230;">Sun, Wind &amp; Power</li>
+            <li style="--c:#6FA83C;">Land &amp; Harvest</li>
+            <li style="--c:#2FB58C;">Forest &amp; Wild</li>
+          </ul>
+        </div>
+        <div class="sa-total">
+          <div><span>Counted</span><b>Every year</b></div>
+          <div><span>Counted</span><b>Almost never</b></div>
+        </div>
+      </div>
+      <div class="sa-ratio sa-rv">
+        <span class="sa-ratio__k">The Perfect Nations Ratio</span>
+        <span class="sa-ratio__f"><b>Financeable assets</b><i>&divide;</i><b>the yearly price of the BASE standards</b></span>
+        <a class="sa-go" href="https://perfectnations.com/perfect-capita/">Perfect Capita</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sa-band sa-five" aria-labelledby="sa-five-h">
+    <div class="sa-in">
+      <p class="sa-eb sa-rv">Five assets</p>
+      <h2 class="sa-h2 sa-rv" id="sa-five-h">Assets no national account has counted</h2>
+      <p class="sa-lead sa-rv">River, sea, ground, route and sun: five kinds of national wealth, each from an open blueprint.</p>
+      <div class="sa-stage" id="saStage">
+        <div class="sa-scenes" id="saScenes">
+          <article class="sa-sc" id="sa-sc-1" style="--c:#5DB5E8;" aria-labelledby="sa-sc-1-h">
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-1536x960.jpg 1536w" sizes="(min-width:900px) 820px, (min-width:641px) 92vw, 92vw" width="1536" height="960" alt="White water and mist on the lower Congo River at Inga" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">01</span></div>
+            <div class="sa-sc__plate">
+              <span class="sa-sc__cls">Water &amp; Rivers</span>
+              <p class="sa-sc__fig"><b>42</b><small>GW</small></p>
+              <p class="sa-sc__line">of hydropower potential at one site, on one river</p>
+              <h3 class="sa-sc__h" id="sa-sc-1-h"><a href="https://perfectnations.com/blueprints/dr-congo/#bp-assets">Inga Falls</a></h3>
+              <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cd.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>DR Congo</span></p>
+              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">The Congo carries the second-largest flow of any river on Earth. Inga 1 and Inga 2 use about 1.8 GW of it; the rest still runs to the sea.</p></details>
+              <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/dr-congo/#bp-assets">See its five assets</a></p>
+              <small class="sa-sc__src">Source: <a href="https://www.worldbank.org/en/news/factsheet/2024/10/09/questions-and-answers-on-world-bank-support-for-the-democratic-republic-of-congos-afe-drc-grand-inga-development-program" target="_blank" rel="noopener noreferrer">World Bank, October 2024</a></small>
+            </div>
+          </article>
+          <article class="sa-sc" id="sa-sc-2" style="--c:#2350D8;" aria-labelledby="sa-sc-2-h">
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-1536x960.jpg 1536w" sizes="(min-width:900px) 820px, (min-width:641px) 23vw, 46vw" width="1536" height="960" alt="Turquoise shallows falling into deep blue water off Barbados" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">02</span></div>
+            <div class="sa-sc__plate">
+              <span class="sa-sc__cls">Ocean &amp; Coast</span>
+              <p class="sa-sc__fig"><b>&#215;430</b></p>
+              <p class="sa-sc__line">the size of the island: the sea Barbados governs</p>
+              <h3 class="sa-sc__h" id="sa-sc-2-h"><a href="https://perfectnations.com/blueprints/barbados/#bp-assets">The Barbados Sea</a></h3>
+              <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bb.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Barbados</span></p>
+              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">An exclusive economic zone of more than 185,000 km&#178; around an island of about 430 km&#178;. Fisheries, tourism, blue carbon and blue bonds draw on the same water.</p></details>
+              <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/barbados/#bp-assets">See its five assets</a></p>
+              <small class="sa-sc__src">Source: <a href="https://beknowledge.crfm.int/portal/documents/document/34" target="_blank" rel="noopener noreferrer">CRFM, Barbados Marine Spatial Planning Profile</a></small>
+            </div>
+          </article>
+          <article class="sa-sc" id="sa-sc-3" style="--c:#E0352B;" aria-labelledby="sa-sc-3-h">
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-1536x960.jpg 1536w" sizes="(min-width:900px) 820px, (min-width:641px) 23vw, 46vw" width="1536" height="960" alt="The terraced open pit of a diamond mine in the Kalahari at sunset" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">03</span></div>
+            <div class="sa-sc__plate">
+              <span class="sa-sc__cls">Beneath the Ground</span>
+              <p class="sa-sc__fig"><b>80%</b></p>
+              <p class="sa-sc__line">of Botswana&#8217;s exports were diamonds in 2023</p>
+              <h3 class="sa-sc__h" id="sa-sc-3-h"><a href="https://perfectnations.com/blueprints/botswana/#bp-assets">The Diamonds</a></h3>
+              <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bw.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Botswana</span></p>
+              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">Mined by Debswana, owned in equal shares by the Government of Botswana and De Beers. The 2025 agreement raises the state&#8217;s share of Debswana&#8217;s sales to 30%, then 40%.</p></details>
+              <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/botswana/#bp-assets">See its five assets</a></p>
+              <small class="sa-sc__src">Source: <a href="https://www.imf.org/en/publications/selected-issues-papers/issues/2025/12/30/addressing-growth-bottlenecks-in-botswana-572957" target="_blank" rel="noopener noreferrer">IMF, Selected Issues Paper, December 2025</a></small>
+            </div>
+          </article>
+          <article class="sa-sc" id="sa-sc-4" style="--c:#A9C8F5;" aria-labelledby="sa-sc-4-h">
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-1024x747.png 1024w" sizes="(min-width:900px) 820px, (min-width:641px) 23vw, 46vw" width="1536" height="960" alt="The Lobito Atlantic Railway in Angola" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">04</span></div>
+            <div class="sa-sc__plate">
+              <span class="sa-sc__cls">Position &amp; Institutions</span>
+              <p class="sa-sc__fig"><b>1,289</b><small>km</small></p>
+              <p class="sa-sc__line">of railway from the Atlantic to the Congo border</p>
+              <h3 class="sa-sc__h" id="sa-sc-4-h"><a href="https://perfectnations.com/blueprints/angola/#bp-assets">The Lobito Corridor</a></h3>
+              <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ao.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cd.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/zm.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Angola, DR Congo and Zambia</span></p>
+              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">The Benguela line runs from the port of Lobito to Luau, the shortest route from the mineral belts of the Congo and Zambia to the sea. A route earns every time something moves along it.</p></details>
+              <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/angola/#bp-assets">See its five assets</a></p>
+              <small class="sa-sc__src">Source: <a href="https://www.miga.org/project/lobito-luau-railway-corridor-project-0" target="_blank" rel="noopener noreferrer">MIGA, Lobito-Luau Railway Corridor Project</a></small>
+            </div>
+          </article>
+          <article class="sa-sc" id="sa-sc-5" style="--c:#F2C230;" aria-labelledby="sa-sc-5-h">
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-1024x747.png 1024w" sizes="(min-width:900px) 820px, (min-width:641px) 23vw, 46vw" width="1536" height="960" alt="A solar park in India" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">05</span></div>
+            <div class="sa-sc__plate">
+              <span class="sa-sc__cls">Sun, Wind &amp; Power</span>
+              <p class="sa-sc__fig"><b>171</b><small>GW</small></p>
+              <p class="sa-sc__line">of solar power installed, 30 September 2026</p>
+              <h3 class="sa-sc__h" id="sa-sc-5-h"><a href="https://perfectnations.com/blueprints/india/#bp-assets">The Sun</a></h3>
+              <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/in.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>India</span></p>
+              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">Now the largest part of 299 GW of renewable capacity.</p></details>
+              <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/india/#bp-assets">See its five assets</a></p>
+              <small class="sa-sc__src">Source: <a href="https://mnre.gov.in/en/physical-progress/" target="_blank" rel="noopener noreferrer">Ministry of New and Renewable Energy, physical progress, 30 September 2026</a></small>
+            </div>
+          </article>
+        </div>
+        <div class="sa-tabs" id="saTabs" role="tablist" aria-label="Five assets"></div>
+      </div>
+    </div>
+  </section>
+<div class="pn-rule" aria-hidden="true"></div>
+  <section class="sa-band sa-path" id="sa-path" aria-labelledby="sa-path-h">
+    <div class="sa-in">
+      <p class="sa-eb sa-rv">What we do</p>
+      <h2 class="sa-h2 sa-rv" id="sa-path-h">Assets. Capital. Solutions.</h2>
+      <p class="sa-lead sa-rv">Three steps, from what a nation owns to the BASE standards for every citizen.</p>
+      <ol class="sa-wd sa-rv">
+        <li class="is-here"><div class="sa-wd__t" aria-current="page"><svg class="sa-wd__art" viewBox="82.5 153 346 346" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-cc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">01</span><span class="sa-wd__v">Assets</span></span><span class="sa-wd__part">The cup</span><p class="sa-wd__q">We value what a nation owns: its sovereign assets, from its people to its coast.</p><span class="sa-wd__here">You are here</span></div></li>
+        <li><a class="sa-wd__t" href="https://perfectnations.com/capital-architecture/"><svg class="sa-wd__art" viewBox="10 63.75 491 491" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-lc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">02</span><span class="sa-wd__v">Capital</span></span><span class="sa-wd__part">The laurels</span><p class="sa-wd__q">We design the instruments that raise capital against those assets, from every source.</p><span class="sa-go sa-wd__go">Capital Architecture</span></a></li>
+        <li><a class="sa-wd__t" href="https://perfectnations.com/perfect-capita/"><svg class="sa-wd__art" viewBox="96 -45 320 220" aria-hidden="true" focusable="false"><use href="#pnk-s0"/><use href="#pnk-s1"/><use href="#pnk-s2"/><use href="#pnk-s3"/><use href="#pnk-s4"/><use href="#pnk-s5"/><use href="#pnk-s6"/></svg><span class="sa-wd__top"><span class="sa-wd__n">03</span><span class="sa-wd__v">Solutions</span></span><span class="sa-wd__part">The stars</span><p class="sa-wd__q">Perfect Capita: the BASE standards for every citizen, Food the crown.</p><span class="sa-go sa-wd__go">Perfect Capita</span></a></li>
+      </ol>
+    </div>
+  </section>
+<div class="pn-rule" aria-hidden="true"></div>
+  <section class="sa-band sa-ledger" aria-labelledby="sa-ledger-h">
+    <div class="sa-in">
+      <p class="sa-eb sa-rv">The full asset ledger</p>
+      <h2 class="sa-h2 sa-rv" id="sa-ledger-h">Every nation&#8217;s assets live on its blueprint</h2>
+      <p class="sa-lead sa-rv"><span data-sa="assets">973</span> assets across <span data-sa="nations">195</span> nations, each kept current on its blueprint, every figure sourced.</p>
+      <ul class="sa-nl" id="saNations" aria-label="Nations with an open blueprint">
+        <li><a href="https://perfectnations.com/blueprints/afghanistan/#bp-assets"><span>Afghanistan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/albania/#bp-assets"><span>Albania</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/algeria/#bp-assets"><span>Algeria</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/andorra/#bp-assets"><span>Andorra</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/angola/#bp-assets"><span>Angola</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/antigua-and-barbuda/#bp-assets"><span>Antigua and Barbuda</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/argentina/#bp-assets"><span>Argentina</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/armenia/#bp-assets"><span>Armenia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/australia/#bp-assets"><span>Australia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/austria/#bp-assets"><span>Austria</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/azerbaijan/#bp-assets"><span>Azerbaijan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bahamas/#bp-assets"><span>Bahamas</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bahrain/#bp-assets"><span>Bahrain</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bangladesh/#bp-assets"><span>Bangladesh</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/barbados/#bp-assets"><span>Barbados</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/belarus/#bp-assets"><span>Belarus</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/belgium/#bp-assets"><span>Belgium</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/belize/#bp-assets"><span>Belize</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/benin/#bp-assets"><span>Benin</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bhutan/#bp-assets"><span>Bhutan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bolivia/#bp-assets"><span>Bolivia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bosnia-and-herzegovina/#bp-assets"><span>Bosnia and Herzegovina</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/botswana/#bp-assets"><span>Botswana</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/brazil/#bp-assets"><span>Brazil</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/brunei/#bp-assets"><span>Brunei</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/bulgaria/#bp-assets"><span>Bulgaria</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/burkina-faso/#bp-assets"><span>Burkina Faso</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/burundi/#bp-assets"><span>Burundi</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cabo-verde/#bp-assets"><span>Cabo Verde</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cambodia/#bp-assets"><span>Cambodia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cameroon/#bp-assets"><span>Cameroon</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/canada/#bp-assets"><span>Canada</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/central-african-republic/#bp-assets"><span>Central African Republic</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/chad/#bp-assets"><span>Chad</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/chile/#bp-assets"><span>Chile</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/china/#bp-assets"><span>China</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/colombia/#bp-assets"><span>Colombia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/comoros/#bp-assets"><span>Comoros</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/costa-rica/#bp-assets"><span>Costa Rica</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cote-d-ivoire/#bp-assets"><span>C&#244;te d&#8217;Ivoire</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/croatia/#bp-assets"><span>Croatia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cuba/#bp-assets"><span>Cuba</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/cyprus/#bp-assets"><span>Cyprus</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/czechia/#bp-assets"><span>Czechia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/denmark/#bp-assets"><span>Denmark</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/djibouti/#bp-assets"><span>Djibouti</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/dominica/#bp-assets"><span>Dominica</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/dominican-republic/#bp-assets"><span>Dominican Republic</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/dr-congo/#bp-assets"><span>DR Congo</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/ecuador/#bp-assets"><span>Ecuador</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/egypt/#bp-assets"><span>Egypt</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/el-salvador/#bp-assets"><span>El Salvador</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/equatorial-guinea/#bp-assets"><span>Equatorial Guinea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/eritrea/#bp-assets"><span>Eritrea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/estonia/#bp-assets"><span>Estonia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/eswatini/#bp-assets"><span>Eswatini</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/ethiopia/#bp-assets"><span>Ethiopia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/fiji/#bp-assets"><span>Fiji</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/finland/#bp-assets"><span>Finland</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/france/#bp-assets"><span>France</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/gabon/#bp-assets"><span>Gabon</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/georgia/#bp-assets"><span>Georgia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/germany/#bp-assets"><span>Germany</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/ghana/#bp-assets"><span>Ghana</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/greece/#bp-assets"><span>Greece</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/grenada/#bp-assets"><span>Grenada</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/guatemala/#bp-assets"><span>Guatemala</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/guinea/#bp-assets"><span>Guinea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/guinea-bissau/#bp-assets"><span>Guinea-Bissau</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/guyana/#bp-assets"><span>Guyana</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/haiti/#bp-assets"><span>Haiti</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/holy-see/#bp-assets"><span>Holy See</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/honduras/#bp-assets"><span>Honduras</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/hungary/#bp-assets"><span>Hungary</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/iceland/#bp-assets"><span>Iceland</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/india/#bp-assets"><span>India</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/indonesia/#bp-assets"><span>Indonesia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/iran/#bp-assets"><span>Iran</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/iraq/#bp-assets"><span>Iraq</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/ireland/#bp-assets"><span>Ireland</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/israel/#bp-assets"><span>Israel</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/italy/#bp-assets"><span>Italy</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/jamaica/#bp-assets"><span>Jamaica</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/japan/#bp-assets"><span>Japan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/jordan/#bp-assets"><span>Jordan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/kazakhstan/#bp-assets"><span>Kazakhstan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/kenya/#bp-assets"><span>Kenya</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/kiribati/#bp-assets"><span>Kiribati</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/kuwait/#bp-assets"><span>Kuwait</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/kyrgyzstan/#bp-assets"><span>Kyrgyzstan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/laos/#bp-assets"><span>Laos</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/latvia/#bp-assets"><span>Latvia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/lebanon/#bp-assets"><span>Lebanon</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/lesotho/#bp-assets"><span>Lesotho</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/liberia/#bp-assets"><span>Liberia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/libya/#bp-assets"><span>Libya</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/liechtenstein/#bp-assets"><span>Liechtenstein</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/lithuania/#bp-assets"><span>Lithuania</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/luxembourg/#bp-assets"><span>Luxembourg</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/madagascar/#bp-assets"><span>Madagascar</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/malawi/#bp-assets"><span>Malawi</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/malaysia/#bp-assets"><span>Malaysia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/maldives/#bp-assets"><span>Maldives</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mali/#bp-assets"><span>Mali</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/malta/#bp-assets"><span>Malta</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/marshall-islands/#bp-assets"><span>Marshall Islands</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mauritania/#bp-assets"><span>Mauritania</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mauritius/#bp-assets"><span>Mauritius</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mexico/#bp-assets"><span>Mexico</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/micronesia/#bp-assets"><span>Micronesia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/moldova/#bp-assets"><span>Moldova</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/monaco/#bp-assets"><span>Monaco</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mongolia/#bp-assets"><span>Mongolia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/montenegro/#bp-assets"><span>Montenegro</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/morocco/#bp-assets"><span>Morocco</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/mozambique/#bp-assets"><span>Mozambique</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/myanmar/#bp-assets"><span>Myanmar</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/namibia/#bp-assets"><span>Namibia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/nauru/#bp-assets"><span>Nauru</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/nepal/#bp-assets"><span>Nepal</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/netherlands/#bp-assets"><span>Netherlands</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/new-zealand/#bp-assets"><span>New Zealand</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/nicaragua/#bp-assets"><span>Nicaragua</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/niger/#bp-assets"><span>Niger</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/nigeria/#bp-assets"><span>Nigeria</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/north-korea/#bp-assets"><span>North Korea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/north-macedonia/#bp-assets"><span>North Macedonia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/norway/#bp-assets"><span>Norway</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/oman/#bp-assets"><span>Oman</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/pakistan/#bp-assets"><span>Pakistan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/palau/#bp-assets"><span>Palau</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/state-of-palestine/#bp-assets"><span>Palestine</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/panama/#bp-assets"><span>Panama</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/papua-new-guinea/#bp-assets"><span>Papua New Guinea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/paraguay/#bp-assets"><span>Paraguay</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/peru/#bp-assets"><span>Peru</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/philippines/#bp-assets"><span>Philippines</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/poland/#bp-assets"><span>Poland</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/portugal/#bp-assets"><span>Portugal</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/qatar/#bp-assets"><span>Qatar</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/republic-of-congo/#bp-assets"><span>Republic of the Congo</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/romania/#bp-assets"><span>Romania</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/russia/#bp-assets"><span>Russia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/rwanda/#bp-assets"><span>Rwanda</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/saint-kitts-and-nevis/#bp-assets"><span>Saint Kitts and Nevis</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/saint-lucia/#bp-assets"><span>Saint Lucia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/#bp-assets"><span>Saint Vincent and the Grenadines</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/samoa/#bp-assets"><span>Samoa</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/san-marino/#bp-assets"><span>San Marino</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/sao-tome-and-principe/#bp-assets"><span>S&#227;o Tom&#233; and Pr&#237;ncipe</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/saudi-arabia/#bp-assets"><span>Saudi Arabia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/senegal/#bp-assets"><span>Senegal</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/serbia/#bp-assets"><span>Serbia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/seychelles/#bp-assets"><span>Seychelles</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/sierra-leone/#bp-assets"><span>Sierra Leone</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/singapore/#bp-assets"><span>Singapore</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/slovakia/#bp-assets"><span>Slovakia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/slovenia/#bp-assets"><span>Slovenia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/solomon-islands/#bp-assets"><span>Solomon Islands</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/somalia/#bp-assets"><span>Somalia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/south-africa/#bp-assets"><span>South Africa</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/south-korea/#bp-assets"><span>South Korea</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/south-sudan/#bp-assets"><span>South Sudan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/spain/#bp-assets"><span>Spain</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/sri-lanka/#bp-assets"><span>Sri Lanka</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/sudan/#bp-assets"><span>Sudan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/suriname/#bp-assets"><span>Suriname</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/sweden/#bp-assets"><span>Sweden</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/switzerland/#bp-assets"><span>Switzerland</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/syria/#bp-assets"><span>Syria</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/tajikistan/#bp-assets"><span>Tajikistan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/tanzania/#bp-assets"><span>Tanzania</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/thailand/#bp-assets"><span>Thailand</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/gambia/#bp-assets"><span>The Gambia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/timor-leste/#bp-assets"><span>Timor-Leste</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/togo/#bp-assets"><span>Togo</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/tonga/#bp-assets"><span>Tonga</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/trinidad-and-tobago/#bp-assets"><span>Trinidad and Tobago</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/tunisia/#bp-assets"><span>Tunisia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/turkiye/#bp-assets"><span>T&#252;rkiye</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/turkmenistan/#bp-assets"><span>Turkmenistan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/tuvalu/#bp-assets"><span>Tuvalu</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/uganda/#bp-assets"><span>Uganda</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/ukraine/#bp-assets"><span>Ukraine</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/united-arab-emirates/#bp-assets"><span>United Arab Emirates</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/united-kingdom/#bp-assets"><span>United Kingdom</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/united-states/#bp-assets"><span>United States</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/uruguay/#bp-assets"><span>Uruguay</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/uzbekistan/#bp-assets"><span>Uzbekistan</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/vanuatu/#bp-assets"><span>Vanuatu</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/venezuela/#bp-assets"><span>Venezuela</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/vietnam/#bp-assets"><span>Vietnam</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/yemen/#bp-assets"><span>Yemen</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/zambia/#bp-assets"><span>Zambia</span></a></li>
+        <li><a href="https://perfectnations.com/blueprints/zimbabwe/#bp-assets"><span>Zimbabwe</span></a></li>
+      </ul>
+      <button class="sa-go sa-all" type="button" id="saAll" aria-controls="saNations" aria-expanded="false"><span>Show all <span data-sa="nations">195</span> nations</span></button>
+      <div class="sa-ctas">
+        <a class="sa-btn" href="https://perfectnations.com/blueprints/">Explore the blueprints</a>
+        <a class="sa-btn sa-btn--line" href="https://perfectnations.com/capital-architecture/">Next: Capital</a>
+      </div>
+    </div>
+  </section>
+
+<script type="application/json" id="saSeed">{"nations":[{"name":"Afghanistan","url":"https://perfectnations.com/blueprints/afghanistan/","assets":5,"lat":33.9,"lon":67.7,"top":{"name":"The Land","figure":"58.4%","label":"Of land in agriculture, 2024","money":false}},{"name":"Albania","url":"https://perfectnations.com/blueprints/albania/","assets":5,"lat":41,"lon":20,"top":{"name":"The Clean Grid","figure":"98.6%","label":"Of electricity from renewable sources, 2011","money":false}},{"name":"Algeria","url":"https://perfectnations.com/blueprints/algeria/","assets":5,"lat":28,"lon":3,"top":{"name":"The Reserves","figure":"$51.0bn","label":"Gross official reserves, 2025","money":true}},{"name":"Andorra","url":"https://perfectnations.com/blueprints/andorra/","assets":5,"lat":42.5,"lon":1.5,"top":{"name":"The Visitors","figure":"81.8%","label":"Of export earnings from visitors, 2019","money":false}},{"name":"Angola","url":"https://perfectnations.com/blueprints/angola/","assets":5,"lat":-11.2,"lon":17.9,"top":{"name":"The Oil","figure":"28.3%","label":"Oil rents, share of GDP, 2021","money":false}},{"name":"Antigua and Barbuda","url":"https://perfectnations.com/blueprints/antigua-and-barbuda/","assets":5,"lat":17.1,"lon":-61.8,"top":{"name":"The Visitors","figure":"70%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Argentina","url":"https://perfectnations.com/blueprints/argentina/","assets":5,"lat":-34,"lon":-64,"top":{"name":"The Farmland","figure":"42.4%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Armenia","url":"https://perfectnations.com/blueprints/armenia/","assets":5,"lat":40,"lon":45,"top":{"name":"The Minerals","figure":"6.8%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"Australia","url":"https://perfectnations.com/blueprints/australia/","assets":5,"lat":-27,"lon":133,"top":{"name":"The Minerals","figure":"10.5%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"Austria","url":"https://perfectnations.com/blueprints/austria/","assets":5,"lat":47.3,"lon":13.3,"top":{"name":"The Forest","figure":"47.3%","label":"Of the land under forest, 2024","money":false}},{"name":"Azerbaijan","url":"https://perfectnations.com/blueprints/azerbaijan/","assets":5,"lat":40.5,"lon":47.5,"top":{"name":"The Oil and Gas","figure":"29.6%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Bahamas","url":"https://perfectnations.com/blueprints/bahamas/","assets":5,"lat":24.2,"lon":-76,"top":{"name":"The Visitors","figure":"59.6%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Bahrain","url":"https://perfectnations.com/blueprints/bahrain/","assets":5,"lat":26,"lon":50.5,"top":{"name":"The Oil and Gas","figure":"16.6%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Bangladesh","url":"https://perfectnations.com/blueprints/bangladesh/","assets":5,"lat":23.7,"lon":90.4,"top":{"name":"The People","figure":"175.7m","label":"Citizens, 2025","money":false}},{"name":"Barbados","url":"https://perfectnations.com/blueprints/barbados/","assets":5,"lat":13.2,"lon":-59.5,"top":{"name":"The Sea","figure":"185,000+ km\u00b2","label":"Exclusive economic zone","money":false}},{"name":"Belarus","url":"https://perfectnations.com/blueprints/belarus/","assets":5,"lat":53,"lon":28,"top":{"name":"The Forest","figure":"44.1%","label":"Of the land under forest, 2024","money":false}},{"name":"Belgium","url":"https://perfectnations.com/blueprints/belgium/","assets":5,"lat":50.8,"lon":4,"top":{"name":"The Farmland","figure":"44.4%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Belize","url":"https://perfectnations.com/blueprints/belize/","assets":5,"lat":17.2,"lon":-88.8,"top":{"name":"The Forest","figure":"58%","label":"Of the land under forest, 2024","money":false}},{"name":"Benin","url":"https://perfectnations.com/blueprints/benin/","assets":5,"lat":9.5,"lon":2.2,"top":{"name":"The Farmland","figure":"43.1%","label":"Of the land in agriculture, 2024","money":false}},{"name":"Bhutan","url":"https://perfectnations.com/blueprints/bhutan/","assets":5,"lat":27.5,"lon":90.5,"top":{"name":"The Clean Grid","figure":"100%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Bolivia","url":"https://perfectnations.com/blueprints/bolivia/","assets":5,"lat":-17,"lon":-65,"top":{"name":"The Minerals","figure":"5.9%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"Bosnia and Herzegovina","url":"https://perfectnations.com/blueprints/bosnia-and-herzegovina/","assets":5,"lat":44,"lon":18,"top":{"name":"The Forest","figure":"42.2%","label":"Of the land under forest, 2024","money":false}},{"name":"Botswana","url":"https://perfectnations.com/blueprints/botswana/","assets":5,"lat":-22.3,"lon":24.7,"top":{"name":"The Diamonds","figure":"80%","label":"Of exports, IMF, 2025","money":false}},{"name":"Brazil","url":"https://perfectnations.com/blueprints/brazil/","assets":5,"lat":-10.3,"lon":-53.2,"top":{"name":"The Forest","figure":"58.5%","label":"Of land under forest, 2024","money":false}},{"name":"Brunei","url":"https://perfectnations.com/blueprints/brunei/","assets":5,"lat":4.5,"lon":114.7,"top":{"name":"The Oil and Gas","figure":"24.3%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Bulgaria","url":"https://perfectnations.com/blueprints/bulgaria/","assets":5,"lat":43,"lon":25,"top":{"name":"The Farmland","figure":"46.1%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Burkina Faso","url":"https://perfectnations.com/blueprints/burkina-faso/","assets":5,"lat":13,"lon":-2,"top":{"name":"The Gold","figure":"43.2%","label":"Rise in gold exports, 2025","money":false}},{"name":"Burundi","url":"https://perfectnations.com/blueprints/burundi/","assets":5,"lat":-3.4,"lon":29.9,"top":{"name":"The Lake","figure":"18,880 km\u00b3","label":"Volume of Lake Tanganyika","money":false}},{"name":"Cabo Verde","url":"https://perfectnations.com/blueprints/cabo-verde/","assets":5,"lat":16,"lon":-24,"top":{"name":"The Visitors","figure":"6.3%","label":"Growth in 2025, led by record tourism","money":false}},{"name":"Cambodia","url":"https://perfectnations.com/blueprints/cambodia/","assets":5,"lat":13,"lon":105,"top":{"name":"The Clean Grid","figure":"56.4%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Cameroon","url":"https://perfectnations.com/blueprints/cameroon/","assets":5,"lat":6,"lon":12,"top":{"name":"The Forest","figure":"40.7%","label":"Of the land under forest, 2024","money":false}},{"name":"Canada","url":"https://perfectnations.com/blueprints/canada/","assets":5,"lat":60,"lon":-95,"top":{"name":"The Forest","figure":"42%","label":"Of the land under forest, 2024","money":false}},{"name":"Central African Republic","url":"https://perfectnations.com/blueprints/central-african-republic/","assets":5,"lat":7,"lon":21,"top":{"name":"The Forest","figure":"72.5%","label":"Of the land under forest, 2024","money":false}},{"name":"Chad","url":"https://perfectnations.com/blueprints/chad/","assets":5,"lat":15,"lon":19,"top":{"name":"The Oil","figure":"65.3%","label":"Of exports from oil, 2024","money":false}},{"name":"Chile","url":"https://perfectnations.com/blueprints/chile/","assets":5,"lat":-30,"lon":-71,"top":{"name":"The Minerals","figure":"16.2%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"China","url":"https://perfectnations.com/blueprints/china/","assets":5,"lat":35,"lon":105,"top":{"name":"The People","figure":"1406.6m","label":"Citizens, 2025","money":false}},{"name":"Colombia","url":"https://perfectnations.com/blueprints/colombia/","assets":5,"lat":4.6,"lon":-74.3,"top":{"name":"The People","figure":"53.4m","label":"Citizens, 2025","money":false}},{"name":"Comoros","url":"https://perfectnations.com/blueprints/comoros/","assets":5,"lat":-12.2,"lon":44.2,"top":{"name":"The Diaspora","figure":"20.8%","label":"Of GDP sent home by citizens abroad, 2023","money":false}},{"name":"Costa Rica","url":"https://perfectnations.com/blueprints/costa-rica/","assets":5,"lat":10,"lon":-84,"top":{"name":"The Clean Grid","figure":"99.4%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"C\u00f4te d\u2019Ivoire","url":"https://perfectnations.com/blueprints/cote-d-ivoire/","assets":5,"lat":7.5,"lon":-5.5,"top":{"name":"The People","figure":"32.7m","label":"Citizens, 2025","money":false}},{"name":"Croatia","url":"https://perfectnations.com/blueprints/croatia/","assets":5,"lat":45.2,"lon":15.5,"top":{"name":"The Visitors","figure":"23.4%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Cuba","url":"https://perfectnations.com/blueprints/cuba/","assets":5,"lat":21.5,"lon":-80,"top":{"name":"The Farmland","figure":"61.7%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Cyprus","url":"https://perfectnations.com/blueprints/cyprus/","assets":5,"lat":35,"lon":33,"top":{"name":"The People","figure":"1.4m","label":"Citizens, 2025","money":false}},{"name":"Czechia","url":"https://perfectnations.com/blueprints/czechia/","assets":5,"lat":49.8,"lon":15.5,"top":{"name":"The Farmland","figure":"45.8%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Denmark","url":"https://perfectnations.com/blueprints/denmark/","assets":5,"lat":56,"lon":10,"top":{"name":"The Farmland","figure":"65.5%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Djibouti","url":"https://perfectnations.com/blueprints/djibouti/","assets":5,"lat":11.5,"lon":43,"top":{"name":"The Corridor","figure":"$205M","label":"World Bank financing for the corridor to Addis Ababa","money":true}},{"name":"Dominica","url":"https://perfectnations.com/blueprints/dominica/","assets":5,"lat":15.4,"lon":-61.3,"top":{"name":"The Forest","figure":"76.4%","label":"Of the land under forest, 2024","money":false}},{"name":"Dominican Republic","url":"https://perfectnations.com/blueprints/dominican-republic/","assets":5,"lat":19,"lon":-70.7,"top":{"name":"The Visitors","figure":"37.7%","label":"Of export earnings from visitors, 2018","money":false}},{"name":"DR Congo","url":"https://perfectnations.com/blueprints/dr-congo/","assets":5,"lat":-2.9,"lon":23.7,"top":{"name":"The Cobalt","figure":"230,000 t","label":"Mined in 2025, of 310,000 t worldwide","money":false}},{"name":"Ecuador","url":"https://perfectnations.com/blueprints/ecuador/","assets":5,"lat":-1.8,"lon":-78.2,"top":{"name":"The People","figure":"18.3m","label":"Citizens, 2025","money":false}},{"name":"Egypt","url":"https://perfectnations.com/blueprints/egypt/","assets":5,"lat":26.8,"lon":30.8,"top":{"name":"The People","figure":"118.4m","label":"Citizens, 2025","money":false}},{"name":"El Salvador","url":"https://perfectnations.com/blueprints/el-salvador/","assets":5,"lat":13.8,"lon":-88.9,"top":{"name":"The Diaspora","figure":"27.5%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"Equatorial Guinea","url":"https://perfectnations.com/blueprints/equatorial-guinea/","assets":5,"lat":2,"lon":10,"top":{"name":"The Oil and Gas","figure":"21.5%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Eritrea","url":"https://perfectnations.com/blueprints/eritrea/","assets":5,"lat":15,"lon":39,"top":{"name":"The Farmland","figure":"62.7%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Estonia","url":"https://perfectnations.com/blueprints/estonia/","assets":5,"lat":59,"lon":26,"top":{"name":"The Forest","figure":"57.2%","label":"Of the land under forest, 2024","money":false}},{"name":"Eswatini","url":"https://perfectnations.com/blueprints/eswatini/","assets":5,"lat":-26.5,"lon":31.5,"top":{"name":"The Health System","figure":"95-95-95","label":"HIV targets met, a decade early","money":false}},{"name":"Ethiopia","url":"https://perfectnations.com/blueprints/ethiopia/","assets":5,"lat":9.1,"lon":40.5,"top":{"name":"The People","figure":"135.5m","label":"Citizens, 2025","money":false}},{"name":"Fiji","url":"https://perfectnations.com/blueprints/fiji/","assets":5,"lat":-17.7,"lon":178.1,"top":{"name":"The People","figure":"933,000","label":"Citizens, 2025","money":false}},{"name":"Finland","url":"https://perfectnations.com/blueprints/finland/","assets":5,"lat":64,"lon":26,"top":{"name":"The Forest","figure":"74.2%","label":"Of the land under forest, 2024","money":false}},{"name":"France","url":"https://perfectnations.com/blueprints/france/","assets":5,"lat":46,"lon":2,"top":{"name":"The Farmland","figure":"52.5%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Gabon","url":"https://perfectnations.com/blueprints/gabon/","assets":5,"lat":-1,"lon":11.8,"top":{"name":"The Forest","figure":"91.4%","label":"Of the land under forest, 2024","money":false}},{"name":"Georgia","url":"https://perfectnations.com/blueprints/georgia/","assets":5,"lat":42,"lon":43.5,"top":{"name":"The Clean Grid","figure":"81.4%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Germany","url":"https://perfectnations.com/blueprints/germany/","assets":5,"lat":51,"lon":9,"top":{"name":"The Farmland","figure":"47.5%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Ghana","url":"https://perfectnations.com/blueprints/ghana/","assets":5,"lat":7.9,"lon":-1.0,"top":{"name":"The People","figure":"35.1m","label":"Citizens, 2025","money":false}},{"name":"Greece","url":"https://perfectnations.com/blueprints/greece/","assets":5,"lat":39,"lon":22,"top":{"name":"The People","figure":"10.4m","label":"Citizens, 2025","money":false}},{"name":"Grenada","url":"https://perfectnations.com/blueprints/grenada/","assets":5,"lat":12.1,"lon":-61.7,"top":{"name":"The Visitors","figure":"88.2%","label":"Of export earnings from visitors, 2018","money":false}},{"name":"Guatemala","url":"https://perfectnations.com/blueprints/guatemala/","assets":5,"lat":15.5,"lon":-90.2,"top":{"name":"The Diaspora","figure":"20.8%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"Guinea","url":"https://perfectnations.com/blueprints/guinea/","assets":5,"lat":11,"lon":-10,"top":{"name":"The Iron Mountain","figure":"4bn t","label":"High-grade iron ore at Simandou","money":false}},{"name":"Guinea-Bissau","url":"https://perfectnations.com/blueprints/guinea-bissau/","assets":5,"lat":12,"lon":-15,"top":{"name":"The Forest","figure":"74.8%","label":"Of the land under forest, 2024","money":false}},{"name":"Guyana","url":"https://perfectnations.com/blueprints/guyana/","assets":5,"lat":5,"lon":-59,"top":{"name":"The Oil and Gas","figure":"22.1%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Haiti","url":"https://perfectnations.com/blueprints/haiti/","assets":5,"lat":19,"lon":-72.4,"top":{"name":"The Diaspora","figure":"16.9%","label":"Of GDP sent home by citizens abroad, 2024","money":false}},{"name":"Holy See","url":"https://perfectnations.com/blueprints/holy-see/","assets":5,"lat":41.9,"lon":12.5,"top":{"name":"The Patrimony","figure":"\u20ac2.69bn","label":"Net equity of APSA, end of 2025","money":true}},{"name":"Honduras","url":"https://perfectnations.com/blueprints/honduras/","assets":5,"lat":15,"lon":-86.5,"top":{"name":"The Diaspora","figure":"30.1%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"Hungary","url":"https://perfectnations.com/blueprints/hungary/","assets":5,"lat":47,"lon":20,"top":{"name":"The Farmland","figure":"55.7%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Iceland","url":"https://perfectnations.com/blueprints/iceland/","assets":5,"lat":65,"lon":-18,"top":{"name":"The Fresh Water","figure":"445,023 m\u00b3","label":"Renewable fresh water a person, 2022","money":false}},{"name":"India","url":"https://perfectnations.com/blueprints/india/","assets":5,"lat":21.0,"lon":78.0,"top":{"name":"The Sun","figure":"171 GW","label":"Solar installed, 30 Sept 2026","money":false}},{"name":"Indonesia","url":"https://perfectnations.com/blueprints/indonesia/","assets":5,"lat":-2.5,"lon":118.0,"top":{"name":"The People","figure":"285.7m","label":"Citizens, 2025","money":false}},{"name":"Iran","url":"https://perfectnations.com/blueprints/iran/","assets":5,"lat":32,"lon":53,"top":{"name":"The Oil and Gas","figure":"27.1%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Iraq","url":"https://perfectnations.com/blueprints/iraq/","assets":5,"lat":33,"lon":44,"top":{"name":"The Oil and Gas","figure":"43.5%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Ireland","url":"https://perfectnations.com/blueprints/ireland/","assets":5,"lat":53,"lon":-8,"top":{"name":"The Farmland","figure":"60.8%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Israel","url":"https://perfectnations.com/blueprints/israel/","assets":5,"lat":31.5,"lon":34.8,"top":{"name":"The People","figure":"10.1m","label":"Citizens, 2025","money":false}},{"name":"Italy","url":"https://perfectnations.com/blueprints/italy/","assets":5,"lat":42.8,"lon":12.8,"top":{"name":"The People","figure":"58.9m","label":"Citizens, 2025","money":false}},{"name":"Jamaica","url":"https://perfectnations.com/blueprints/jamaica/","assets":5,"lat":18.1,"lon":-77.3,"top":{"name":"The People","figure":"2.8m","label":"Citizens, 2025","money":false}},{"name":"Japan","url":"https://perfectnations.com/blueprints/japan/","assets":5,"lat":36,"lon":138,"top":{"name":"The Forest","figure":"68.3%","label":"Of the land under forest, 2024","money":false}},{"name":"Jordan","url":"https://perfectnations.com/blueprints/jordan/","assets":5,"lat":31.2,"lon":36.5,"top":{"name":"The People","figure":"11.5m","label":"Citizens, 2025","money":false}},{"name":"Kazakhstan","url":"https://perfectnations.com/blueprints/kazakhstan/","assets":5,"lat":48,"lon":68,"top":{"name":"The Oil and Gas","figure":"16.8%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Kenya","url":"https://perfectnations.com/blueprints/kenya/","assets":5,"lat":0.0,"lon":37.9,"top":{"name":"The Rift Heat","figure":"943.7 MW","label":"Geothermal capacity, FY 2024/25","money":false}},{"name":"Kiribati","url":"https://perfectnations.com/blueprints/kiribati/","assets":5,"lat":1.4,"lon":173,"top":{"name":"The People","figure":"136,488","label":"Citizens, 2025","money":false}},{"name":"Kuwait","url":"https://perfectnations.com/blueprints/kuwait/","assets":5,"lat":29.5,"lon":45.8,"top":{"name":"The Oil and Gas","figure":"29.3%","label":"Of GDP from oil and gas rents, 2020","money":false}},{"name":"Kyrgyzstan","url":"https://perfectnations.com/blueprints/kyrgyzstan/","assets":5,"lat":41,"lon":75,"top":{"name":"The Clean Grid","figure":"85.6%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Laos","url":"https://perfectnations.com/blueprints/laos/","assets":5,"lat":18,"lon":105,"top":{"name":"The Clean Grid","figure":"63.3%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Latvia","url":"https://perfectnations.com/blueprints/latvia/","assets":5,"lat":57,"lon":25,"top":{"name":"The Forest","figure":"55.6%","label":"Of the land under forest, 2024","money":false}},{"name":"Lebanon","url":"https://perfectnations.com/blueprints/lebanon/","assets":5,"lat":33.8,"lon":35.8,"top":{"name":"The Diaspora","figure":"33.3%","label":"Of GDP sent home by citizens abroad, 2023","money":false}},{"name":"Lesotho","url":"https://perfectnations.com/blueprints/lesotho/","assets":5,"lat":-29.6,"lon":28.2,"top":{"name":"The Highland Water","figure":"780M m\u00b3","label":"Supplied to South Africa a year","money":false}},{"name":"Liberia","url":"https://perfectnations.com/blueprints/liberia/","assets":5,"lat":6.5,"lon":-9.5,"top":{"name":"The Forest","figure":"66.1%","label":"Of the land under forest, 2024","money":false}},{"name":"Libya","url":"https://perfectnations.com/blueprints/libya/","assets":5,"lat":25,"lon":17,"top":{"name":"The Oil","figure":"1.49M bpd","label":"Output on 21 June 2026, highest since 2013","money":false}},{"name":"Liechtenstein","url":"https://perfectnations.com/blueprints/liechtenstein/","assets":5,"lat":47.3,"lon":9.5,"top":{"name":"The People","figure":"41,024","label":"Citizens, 2025","money":false}},{"name":"Lithuania","url":"https://perfectnations.com/blueprints/lithuania/","assets":5,"lat":56,"lon":24,"top":{"name":"The Clean Grid","figure":"65.6%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Luxembourg","url":"https://perfectnations.com/blueprints/luxembourg/","assets":5,"lat":49.8,"lon":6.2,"top":{"name":"The People","figure":"686,970","label":"Citizens, 2025","money":false}},{"name":"Madagascar","url":"https://perfectnations.com/blueprints/madagascar/","assets":5,"lat":-18.8,"lon":46.9,"top":{"name":"The Vanilla","figure":"42%","label":"Of world production, 2018 to 2023, FAO","money":false}},{"name":"Malawi","url":"https://perfectnations.com/blueprints/malawi/","assets":5,"lat":-13.3,"lon":34.3,"top":{"name":"The Lake","figure":"350+","label":"Mbuna species, all but five endemic","money":false}},{"name":"Malaysia","url":"https://perfectnations.com/blueprints/malaysia/","assets":5,"lat":2.5,"lon":112.5,"top":{"name":"The Forest","figure":"57.7%","label":"Of the land under forest, 2024","money":false}},{"name":"Maldives","url":"https://perfectnations.com/blueprints/maldives/","assets":5,"lat":3.2,"lon":73,"top":{"name":"The Visitors","figure":"78.9%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Mali","url":"https://perfectnations.com/blueprints/mali/","assets":5,"lat":17,"lon":-4,"top":{"name":"The Gold","figure":"35%","label":"State stake allowed under the 2023 mining code","money":false}},{"name":"Malta","url":"https://perfectnations.com/blueprints/malta/","assets":5,"lat":35.8,"lon":14.6,"top":{"name":"The People","figure":"579,704","label":"Citizens, 2025","money":false}},{"name":"Marshall Islands","url":"https://perfectnations.com/blueprints/marshall-islands/","assets":5,"lat":9,"lon":168,"top":{"name":"The Diaspora","figure":"23.5%","label":"Of GDP sent home by citizens abroad, 2024","money":false}},{"name":"Mauritania","url":"https://perfectnations.com/blueprints/mauritania/","assets":5,"lat":20,"lon":-12,"top":{"name":"The Coast","figure":"$240M","label":"Committed to the coast with Benin, 2026","money":false}},{"name":"Mauritius","url":"https://perfectnations.com/blueprints/mauritius/","assets":5,"lat":-20.3,"lon":57.5,"top":{"name":"The Reserves","figure":"$10.3bn","label":"Gross international reserves, 2025","money":true}},{"name":"Mexico","url":"https://perfectnations.com/blueprints/mexico/","assets":5,"lat":23.6,"lon":-102.5,"top":{"name":"The People","figure":"131.9m","label":"Citizens, 2025","money":false}},{"name":"Micronesia","url":"https://perfectnations.com/blueprints/micronesia/","assets":5,"lat":6.9,"lon":158.2,"top":{"name":"The Forest","figure":"92.1%","label":"Of the land under forest, 2024","money":false}},{"name":"Moldova","url":"https://perfectnations.com/blueprints/moldova/","assets":5,"lat":47,"lon":29,"top":{"name":"The Farmland","figure":"74.1%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Monaco","url":"https://perfectnations.com/blueprints/monaco/","assets":3,"lat":43.7,"lon":7.4,"top":{"name":"The People","figure":"38,341","label":"Citizens, 2025","money":false}},{"name":"Mongolia","url":"https://perfectnations.com/blueprints/mongolia/","assets":5,"lat":46,"lon":105,"top":{"name":"The Minerals","figure":"26.6%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"Montenegro","url":"https://perfectnations.com/blueprints/montenegro/","assets":5,"lat":42.7,"lon":19.4,"top":{"name":"The Forest","figure":"61.5%","label":"Of the land under forest, 2024","money":false}},{"name":"Morocco","url":"https://perfectnations.com/blueprints/morocco/","assets":5,"lat":31.8,"lon":-7.1,"top":{"name":"The People","figure":"38.4m","label":"Citizens, 2025","money":false}},{"name":"Mozambique","url":"https://perfectnations.com/blueprints/mozambique/","assets":5,"lat":-18.7,"lon":35.5,"top":{"name":"The Gas","figure":"$20B","label":"Mozambique LNG, first gas expected 2029","money":false}},{"name":"Myanmar","url":"https://perfectnations.com/blueprints/myanmar/","assets":5,"lat":22,"lon":98,"top":{"name":"The Forest","figure":"42%","label":"Of the land under forest, 2024","money":false}},{"name":"Namibia","url":"https://perfectnations.com/blueprints/namibia/","assets":5,"lat":-22.9,"lon":18.5,"top":{"name":"The Sun and Wind","figure":"$10B","label":"Green hydrogen agreement, May 2023","money":false}},{"name":"Nauru","url":"https://perfectnations.com/blueprints/nauru/","assets":5,"lat":-0.5,"lon":166.9,"top":{"name":"The People","figure":"12,025","label":"Citizens, 2025","money":false}},{"name":"Nepal","url":"https://perfectnations.com/blueprints/nepal/","assets":5,"lat":28,"lon":84,"top":{"name":"The Diaspora","figure":"32.3%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"Netherlands","url":"https://perfectnations.com/blueprints/netherlands/","assets":5,"lat":52.5,"lon":5.8,"top":{"name":"The Farmland","figure":"53.5%","label":"Of the land in agriculture, 2023","money":false}},{"name":"New Zealand","url":"https://perfectnations.com/blueprints/new-zealand/","assets":5,"lat":-41,"lon":174,"top":{"name":"The Clean Grid","figure":"81.5%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Nicaragua","url":"https://perfectnations.com/blueprints/nicaragua/","assets":5,"lat":13,"lon":-85,"top":{"name":"The Diaspora","figure":"26.6%","label":"Of GDP sent home by citizens abroad, 2024","money":false}},{"name":"Niger","url":"https://perfectnations.com/blueprints/niger/","assets":5,"lat":16,"lon":8,"top":{"name":"The Oil Line","figure":"$15","label":"Pipeline tariff a barrel to the Atlantic, 2026","money":true}},{"name":"Nigeria","url":"https://perfectnations.com/blueprints/nigeria/","assets":5,"lat":9.1,"lon":8.7,"top":{"name":"The People","figure":"237.5m","label":"Citizens, 2025","money":false}},{"name":"North Korea","url":"https://perfectnations.com/blueprints/north-korea/","assets":5,"lat":40,"lon":127,"top":{"name":"The Forest","figure":"64.1%","label":"Of the land under forest, 2024","money":false}},{"name":"North Macedonia","url":"https://perfectnations.com/blueprints/north-macedonia/","assets":5,"lat":41.8,"lon":22,"top":{"name":"The Farmland","figure":"49.6%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Norway","url":"https://perfectnations.com/blueprints/norway/","assets":5,"lat":62,"lon":10,"top":{"name":"The Oil and Gas","figure":"10%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Oman","url":"https://perfectnations.com/blueprints/oman/","assets":5,"lat":21,"lon":57,"top":{"name":"The Oil and Gas","figure":"29.2%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Pakistan","url":"https://perfectnations.com/blueprints/pakistan/","assets":5,"lat":30.4,"lon":69.3,"top":{"name":"The People","figure":"255.2m","label":"Citizens, 2025","money":false}},{"name":"Palau","url":"https://perfectnations.com/blueprints/palau/","assets":5,"lat":7.5,"lon":134.5,"top":{"name":"The Visitors","figure":"93.5%","label":"Of export earnings from visitors, 2017","money":false}},{"name":"Palestine","url":"https://perfectnations.com/blueprints/state-of-palestine/","assets":5,"lat":31.9,"lon":35.2,"top":{"name":"The People","figure":"5.4m","label":"Citizens, 2025","money":false}},{"name":"Panama","url":"https://perfectnations.com/blueprints/panama/","assets":5,"lat":9,"lon":-80,"top":{"name":"The Forest","figure":"62.2%","label":"Of the land under forest, 2024","money":false}},{"name":"Papua New Guinea","url":"https://perfectnations.com/blueprints/papua-new-guinea/","assets":5,"lat":-6,"lon":147,"top":{"name":"The Forest","figure":"75.2%","label":"Of the land under forest, 2024","money":false}},{"name":"Paraguay","url":"https://perfectnations.com/blueprints/paraguay/","assets":5,"lat":-23,"lon":-58,"top":{"name":"The Clean Grid","figure":"100%","label":"Of electricity from renewable sources, 2012","money":false}},{"name":"Peru","url":"https://perfectnations.com/blueprints/peru/","assets":5,"lat":-10,"lon":-76,"top":{"name":"The Minerals","figure":"12.1%","label":"Of GDP from mineral rents, 2021","money":false}},{"name":"Philippines","url":"https://perfectnations.com/blueprints/philippines/","assets":5,"lat":12.9,"lon":121.8,"top":{"name":"The People","figure":"116.8m","label":"Citizens, 2025","money":false}},{"name":"Poland","url":"https://perfectnations.com/blueprints/poland/","assets":5,"lat":52,"lon":20,"top":{"name":"The Farmland","figure":"47.6%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Portugal","url":"https://perfectnations.com/blueprints/portugal/","assets":5,"lat":39.5,"lon":-8,"top":{"name":"The Clean Grid","figure":"64.9%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Qatar","url":"https://perfectnations.com/blueprints/qatar/","assets":5,"lat":25.5,"lon":51.2,"top":{"name":"The Oil and Gas","figure":"27.3%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Republic of the Congo","url":"https://perfectnations.com/blueprints/republic-of-congo/","assets":5,"lat":-0.2,"lon":15.8,"top":{"name":"The Forest","figure":"64.0%","label":"Of land under forest, 2024","money":false}},{"name":"Romania","url":"https://perfectnations.com/blueprints/romania/","assets":5,"lat":46,"lon":25,"top":{"name":"The Farmland","figure":"55.3%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Russia","url":"https://perfectnations.com/blueprints/russia/","assets":5,"lat":60,"lon":100,"top":{"name":"The Oil and Gas","figure":"15.6%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Rwanda","url":"https://perfectnations.com/blueprints/rwanda/","assets":5,"lat":-1.9,"lon":29.9,"top":{"name":"The Hills","figure":"75.7%","label":"Of land in agriculture, 2024","money":false}},{"name":"Saint Kitts and Nevis","url":"https://perfectnations.com/blueprints/saint-kitts-and-nevis/","assets":5,"lat":17.3,"lon":-62.8,"top":{"name":"The Visitors","figure":"61.8%","label":"Of export earnings from visitors, 2018","money":false}},{"name":"Saint Lucia","url":"https://perfectnations.com/blueprints/saint-lucia/","assets":5,"lat":13.9,"lon":-61.0,"top":{"name":"The Visitors","figure":"88.8%","label":"Of export earnings from visitors, 2018","money":false}},{"name":"Saint Vincent and the Grenadines","url":"https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/","assets":5,"lat":13.2,"lon":-61.2,"top":{"name":"The Forest","figure":"73.4%","label":"Of the land under forest, 2024","money":false}},{"name":"Samoa","url":"https://perfectnations.com/blueprints/samoa/","assets":5,"lat":-13.6,"lon":-172.3,"top":{"name":"The Diaspora","figure":"22.4%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"San Marino","url":"https://perfectnations.com/blueprints/san-marino/","assets":5,"lat":43.8,"lon":12.4,"top":{"name":"The People","figure":"34,109","label":"Citizens, 2025","money":false}},{"name":"S\u00e3o Tom\u00e9 and Pr\u00edncipe","url":"https://perfectnations.com/blueprints/sao-tome-and-principe/","assets":5,"lat":1,"lon":7,"top":{"name":"The Visitors","figure":"73.2%","label":"Of export earnings from visitors, 2018","money":false}},{"name":"Saudi Arabia","url":"https://perfectnations.com/blueprints/saudi-arabia/","assets":5,"lat":25,"lon":45,"top":{"name":"The Oil and Gas","figure":"25.4%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Senegal","url":"https://perfectnations.com/blueprints/senegal/","assets":5,"lat":14.5,"lon":-14.5,"top":{"name":"The People","figure":"18.9m","label":"Citizens, 2025","money":false}},{"name":"Serbia","url":"https://perfectnations.com/blueprints/serbia/","assets":5,"lat":44.0,"lon":21.0,"top":{"name":"The Farmland","figure":"40.4%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Seychelles","url":"https://perfectnations.com/blueprints/seychelles/","assets":5,"lat":-4.6,"lon":55.7,"top":{"name":"The Visitors","figure":"18.4%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Sierra Leone","url":"https://perfectnations.com/blueprints/sierra-leone/","assets":5,"lat":8.5,"lon":-11.5,"top":{"name":"The Clean Grid","figure":"75.3%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Singapore","url":"https://perfectnations.com/blueprints/singapore/","assets":5,"lat":1.4,"lon":103.8,"top":{"name":"The People","figure":"6.1m","label":"Citizens, 2025","money":false}},{"name":"Slovakia","url":"https://perfectnations.com/blueprints/slovakia/","assets":5,"lat":48.7,"lon":19.5,"top":{"name":"The Forest","figure":"40.3%","label":"Of the land under forest, 2024","money":false}},{"name":"Slovenia","url":"https://perfectnations.com/blueprints/slovenia/","assets":5,"lat":46.1,"lon":14.8,"top":{"name":"The Forest","figure":"61.8%","label":"Of the land under forest, 2024","money":false}},{"name":"Solomon Islands","url":"https://perfectnations.com/blueprints/solomon-islands/","assets":5,"lat":-8,"lon":159,"top":{"name":"The Forest","figure":"89.8%","label":"Of the land under forest, 2024","money":false}},{"name":"Somalia","url":"https://perfectnations.com/blueprints/somalia/","assets":5,"lat":5.2,"lon":46.2,"top":{"name":"The Clean Ledger","figure":"<6%","label":"External debt to GDP, end-2023, from 64%","money":false}},{"name":"South Africa","url":"https://perfectnations.com/blueprints/south-africa/","assets":5,"lat":-30.6,"lon":22.9,"top":{"name":"The Wildlife","figure":"$150M","label":"Wildlife Conservation Bond, March 2022","money":false}},{"name":"South Korea","url":"https://perfectnations.com/blueprints/south-korea/","assets":5,"lat":37,"lon":127.5,"top":{"name":"The People","figure":"51.7m","label":"Citizens, 2025","money":false}},{"name":"South Sudan","url":"https://perfectnations.com/blueprints/south-sudan/","assets":5,"lat":6.9,"lon":31.3,"top":{"name":"The Oil","figure":"Nearly 90%","label":"Of fiscal revenue, IMF, 2024","money":false}},{"name":"Spain","url":"https://perfectnations.com/blueprints/spain/","assets":5,"lat":40,"lon":-4,"top":{"name":"The Clean Grid","figure":"47%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Sri Lanka","url":"https://perfectnations.com/blueprints/sri-lanka/","assets":5,"lat":7.9,"lon":80.8,"top":{"name":"The People","figure":"21.8m","label":"Citizens, 2025","money":false}},{"name":"Sudan","url":"https://perfectnations.com/blueprints/sudan/","assets":5,"lat":15,"lon":30,"top":{"name":"The Farmland","figure":"60.3%","label":"Of the land in agriculture, 2024","money":false}},{"name":"Suriname","url":"https://perfectnations.com/blueprints/suriname/","assets":5,"lat":4,"lon":-56,"top":{"name":"The Forest","figure":"91.5%","label":"Of the land under forest, 2024","money":false}},{"name":"Sweden","url":"https://perfectnations.com/blueprints/sweden/","assets":5,"lat":62,"lon":15,"top":{"name":"The Forest","figure":"68.6%","label":"Of the land under forest, 2024","money":false}},{"name":"Switzerland","url":"https://perfectnations.com/blueprints/switzerland/","assets":5,"lat":47,"lon":8,"top":{"name":"The Fresh Water","figure":"4,603 m\u00b3","label":"Renewable fresh water a person, 2022","money":false}},{"name":"Syria","url":"https://perfectnations.com/blueprints/syria/","assets":5,"lat":35,"lon":38,"top":{"name":"The Farmland","figure":"74.1%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Tajikistan","url":"https://perfectnations.com/blueprints/tajikistan/","assets":5,"lat":39,"lon":71,"top":{"name":"The Clean Grid","figure":"93.4%","label":"Of electricity from renewable sources, 2021","money":false}},{"name":"Tanzania","url":"https://perfectnations.com/blueprints/tanzania/","assets":5,"lat":-6.4,"lon":34.9,"top":{"name":"The Rufiji","figure":"2,115 MW","label":"Julius Nyerere Hydropower Station, 2026","money":false}},{"name":"Thailand","url":"https://perfectnations.com/blueprints/thailand/","assets":5,"lat":15,"lon":100,"top":{"name":"The Farmland","figure":"43.8%","label":"Of the land in agriculture, 2023","money":false}},{"name":"The Gambia","url":"https://perfectnations.com/blueprints/gambia/","assets":5,"lat":13.5,"lon":-16.6,"top":{"name":"The Farmland","figure":"76.1%","label":"Of the land in agriculture, 2024","money":false}},{"name":"Timor-Leste","url":"https://perfectnations.com/blueprints/timor-leste/","assets":5,"lat":-8.8,"lon":125.9,"top":{"name":"The Petroleum Fund","figure":"$18.43bn","label":"Savings from oil and gas, 30 June 2026","money":true}},{"name":"Togo","url":"https://perfectnations.com/blueprints/togo/","assets":5,"lat":8,"lon":1.2,"top":{"name":"The Port","figure":"2.2m","label":"Greater Lom\u00e9 residents served by the transport programme","money":false}},{"name":"Tonga","url":"https://perfectnations.com/blueprints/tonga/","assets":5,"lat":-20,"lon":-175,"top":{"name":"The Diaspora","figure":"39.3%","label":"Of GDP sent home by citizens abroad, 2025","money":false}},{"name":"Trinidad and Tobago","url":"https://perfectnations.com/blueprints/trinidad-and-tobago/","assets":5,"lat":11,"lon":-61,"top":{"name":"The Oil and Gas","figure":"7.8%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"Tunisia","url":"https://perfectnations.com/blueprints/tunisia/","assets":5,"lat":34,"lon":9,"top":{"name":"The Farmland","figure":"62.1%","label":"Of the land in agriculture, 2024","money":false}},{"name":"T\u00fcrkiye","url":"https://perfectnations.com/blueprints/turkiye/","assets":5,"lat":39,"lon":35,"top":{"name":"The People","figure":"85.9m","label":"Citizens, 2025","money":false}},{"name":"Turkmenistan","url":"https://perfectnations.com/blueprints/turkmenistan/","assets":5,"lat":40,"lon":60,"top":{"name":"The Oil and Gas","figure":"13.4%","label":"Of GDP from oil and gas rents, 2019","money":false}},{"name":"Tuvalu","url":"https://perfectnations.com/blueprints/tuvalu/","assets":5,"lat":-8,"lon":178,"top":{"name":"The People","figure":"9,492","label":"Citizens, 2025","money":false}},{"name":"Uganda","url":"https://perfectnations.com/blueprints/uganda/","assets":5,"lat":1.4,"lon":32.3,"top":{"name":"The Nile","figure":"600 MW","label":"Karuma hydropower, commissioned September 2024","money":false}},{"name":"Ukraine","url":"https://perfectnations.com/blueprints/ukraine/","assets":5,"lat":48.4,"lon":31.2,"top":{"name":"The People","figure":"39m","label":"Citizens, 2025","money":false}},{"name":"United Arab Emirates","url":"https://perfectnations.com/blueprints/united-arab-emirates/","assets":5,"lat":24,"lon":54,"top":{"name":"The Oil and Gas","figure":"17.7%","label":"Of GDP from oil and gas rents, 2021","money":false}},{"name":"United Kingdom","url":"https://perfectnations.com/blueprints/united-kingdom/","assets":5,"lat":54,"lon":-2,"top":{"name":"The Farmland","figure":"70.3%","label":"Of the land in agriculture, 2023","money":false}},{"name":"United States","url":"https://perfectnations.com/blueprints/united-states/","assets":5,"lat":38,"lon":-97,"top":{"name":"The Farmland","figure":"46.1%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Uruguay","url":"https://perfectnations.com/blueprints/uruguay/","assets":5,"lat":-33,"lon":-56,"top":{"name":"The Farmland","figure":"81.4%","label":"Of the land in agriculture, 2023","money":false}},{"name":"Uzbekistan","url":"https://perfectnations.com/blueprints/uzbekistan/","assets":5,"lat":41,"lon":64,"top":{"name":"The People","figure":"37.1m","label":"Citizens, 2025","money":false}},{"name":"Vanuatu","url":"https://perfectnations.com/blueprints/vanuatu/","assets":5,"lat":-16,"lon":167,"top":{"name":"The Visitors","figure":"50.4%","label":"Of export earnings from visitors, 2020","money":false}},{"name":"Venezuela","url":"https://perfectnations.com/blueprints/venezuela/","assets":5,"lat":8,"lon":-66,"top":{"name":"The Oil and Gas","figure":"11.7%","label":"Of GDP from oil and gas rents, 2014","money":false}},{"name":"Vietnam","url":"https://perfectnations.com/blueprints/vietnam/","assets":5,"lat":14.1,"lon":108.3,"top":{"name":"The People","figure":"101.6m","label":"Citizens, 2025","money":false}},{"name":"Yemen","url":"https://perfectnations.com/blueprints/yemen/","assets":5,"lat":15,"lon":48,"top":{"name":"The People","figure":"41.8m","label":"Citizens, 2025","money":false}},{"name":"Zambia","url":"https://perfectnations.com/blueprints/zambia/","assets":5,"lat":-13.1,"lon":27.8,"top":{"name":"The Copper","figure":"35.3%","label":"Natural resource rents, share of GDP, 2021","money":false}},{"name":"Zimbabwe","url":"https://perfectnations.com/blueprints/zimbabwe/","assets":5,"lat":-19.0,"lon":29.2,"top":{"name":"The Lithium","figure":"$782M","label":"Exports of lithium products, first half of 2026, up from $237M","money":true}}]}</script>
+<script type="application/json" id="saLand">{"lat0":88.75,"step":2.5,"rows":[3,9,16,22,28,34,40,46,52,58,64,69,75,80,85,90,95,100,104,108,112,116,120,123,126,129,132,134,136,138,140,141,142,143,144,144,144,144,143,142,141,140,138,136,134,132,129,126,123,120,116,112,108,104,100,95,90,85,80,75,69,64,58,52,46,40,34,28,22,16,9,3],"bits":"AAAAADwgAPxAABR4AMACY8AHgADM8AD/wP4kcDj////vm4hz///x//2Yg/////H/eIQB0///8wY+4wAAX///8ACB/4wAAH///+EAAP/vgAj/////EAAD//4ABf////+AAAA/7lAAf/////8AAAA//8AAD/Xf///QAAAD/+wAADXHf///kAAAAf/8AAB4vu///+AAAAAP/+AAAcC/n//+QAAAAAf/8AAADgb////kgAAAAB//AAAB/AP////GAAAAAAf/AAAA/7v////wAAAAAAB8EAAAD//vv///4AAAAAAB+CAAAD//94///8AAAAAAAFwAAAAP//7+H//6AAAAAAAA4iAAAH//+/h+fgAAAAAAAAHYEAAA///z8Hw9AAAAAAAAAHgAAAB///3gHB8EAAAAAAAAAYAAAA///9gBgPhAAAAAAAAABFAAAH///0AMAYIAAAAAAAAAG/AAAf///wAwAAQAAAAAAAAAD/AAA+///AAgIAAAAAAAAAAAH/wAAAP/+AAAYYAAAAAAAAAAP/wAAAP/8AAAI+AAAAAAAAAAP/0AAAP/4AAAM4MAAAAAAAAAP//gAAP/wAAAEIDwAAAAAAAAf//wAAP/gAAAAABwAAAAAAAAf//AAAfvAAAAAUGhAAAAAAAB//4AAB/4AAAAAMAAAAAAAAAP/+AAAf7EAAAADkAAAAAAAABf/AAAP/MAAAAP2AAAAAAAAB/+AAAf8YAAAA/4AAAAAAAAH/wAAD/GAAAA//ggAAAAAAD/gAAB/iAAAA//gAAAAAAAH+AAAD8AAAAH/+AAAAAAAB/gAAA+AAAAD//AAAAAAAD+AAAB4AAAAP/4AAAAAAA/AAAA4AAAAMDwAAAAAAB8AAAAAAAAAAcAAAAAAB4AAAAAAAAAAACAAAAAMAAAAAAAAAAYAAAAAAYAAAAAAAAAABAAAAAYAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAgAAQMIAAAIAA//8AACA///+AHg///wf8///P////////////w"}</script>
+<script><!--
+(function(){
+  var root = document.getElementById('pn-sov');
+  if (!root || root.getAttribute('data-sa') === '1') { return; }
+  root.setAttribute('data-sa', '1');
+  root.classList.add('is-js');
+  var D = Math.PI / 180;
+  var still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var URLS = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/data/sovereign-assets.json',
+              'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/data/sovereign-assets.json'];
+  var CLS = { 'Water & Rivers':'#5DB5E8', 'Ocean & Coast':'#2350D8', 'Position & Institutions':'#A9C8F5', 'Beneath the Ground':'#E0352B',
+              'People':'#F2836B', 'Sun, Wind & Power':'#F2C230', 'Land & Harvest':'#6FA83C', 'Forest & Wild':'#2FB58C' };
+  function q(s, el){ return (el || root).querySelector(s); }
+  function qa(s, el){ return Array.prototype.slice.call((el || root).querySelectorAll(s)); }
+  function mk(tag, cls, txt){ var e = document.createElement(tag); if (cls) { e.className = cls; } if (txt != null) { e.textContent = txt; } return e; }
+  function json(id){ try { var n = document.getElementById(id); return n ? JSON.parse(n.textContent) : null; } catch (e) { return null; } }
+  function n0(v){ return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function longDate(iso){ var p = String(iso || '').split('-'); if (p.length !== 3 || !MONTHS[(+p[1]) - 1]) { return ''; } return (+p[2]) + ' ' + MONTHS[(+p[1]) - 1] + ' ' + p[0]; }
+  function okUrl(u, host){ return typeof u === 'string' && /^https:\/\/[^\s"'<>()]+$/.test(u) && (!host || u.indexOf(host) === 0); }
+  function int(v){ return typeof v === 'number' && isFinite(v) && v >= 0 && v === Math.floor(v); }
+
+  /* the header bar: clear it when it lies over the page */
+  function measure(){
+    var bar = document.querySelector('.pn-hd') || document.querySelector('.elementor-location-header') || document.querySelector('header.site-header');
+    var h = 0;
+    if (bar){
+      var cs = window.getComputedStyle(bar), r = bar.getBoundingClientRect();
+      if ((cs.position === 'fixed' || cs.position === 'absolute') && r.height > 20 && r.height < 260){
+        var hb = cs.position === 'fixed' ? r.bottom : r.bottom + window.pageYOffset;
+        h = Math.max(0, Math.round(hb - (root.getBoundingClientRect().top + window.pageYOffset)));
+      }
+    }
+    root.style.setProperty('--headh', h + 'px');
+  }
+  measure();
+  window.addEventListener('load', measure);
+  var mt = null;
+  window.addEventListener('resize', function(){ if (mt) { clearTimeout(mt); } mt = setTimeout(measure, 200); });
+
+  /* reveal once on scroll */
+  var rv = qa('.sa-rv');
+  if (still || !('IntersectionObserver' in window)){ rv.forEach(function(e){ e.classList.add('is-in'); }); }
+  else {
+    var rio = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('is-in'); rio.unobserve(en.target); } }); }, { threshold:0.12 });
+    rv.forEach(function(e){ rio.observe(e); });
+  }
+
+  /* the ledger figures count up once, from the real value written in the page */
+  function countUp(){
+    if (still) { return; }
+    qa('[data-count]').forEach(function(b){
+      var end = parseInt(String(b.textContent).replace(/,/g, ''), 10);
+      if (!(end > 0)) { return; }
+      var t0 = null;
+      function step(t){
+        if (t0 === null) { t0 = t; }
+        var k = Math.min(1, (t - t0) / 1300), fin = parseInt(b.getAttribute('data-end') || end, 10);
+        b.textContent = n0(k < 1 ? Math.round(fin * (1 - Math.pow(1 - k, 3))) : fin);
+        if (k < 1) { window.requestAnimationFrame(step); }
+      }
+      window.requestAnimationFrame(step);
+    });
+  }
+
+  /* ---------- the golden planet: the land in antique gold, one bright light per recorded asset.
+     A tap or click on a nation opens its card (lead asset and blueprint); a hover names it. ---------- */
+  var planet = (function(){
+    var cv = document.getElementById('saPlanet');
+    var land = json('saLand');
+    if (!cv || !cv.getContext || !land || !land.rows) { return null; }
+    var ctx = cv.getContext('2d');
+    if (!ctx) { return null; }
+    var bits = atob(land.bits), L = [], k = 0;
+    for (var r = 0; r < land.rows.length; r++){
+      var lat = land.lat0 - r * land.step, n = land.rows[r];
+      for (var i = 0; i < n; i++, k++){
+        if (bits.charCodeAt(k >> 3) & (128 >> (k & 7))){ L.push([lat * D, (-180 + (i + 0.5) * 360 / n) * D]); }
+      }
+    }
+    var P = [], NAT = [], lon0 = 22 * D, tilt = 14 * D, dpr = 1, W = 0, R = 0, cx = 0, cy = 0, run = false, seen = true, last = 0, raf = 0;
+    var hover = -1, picked = -1, mouse = null, held = false;
+    var pin = document.getElementById('saPin'), box = cv.parentNode;
+    var glow = document.createElement('canvas'); glow.width = glow.height = 64;
+    var gx = glow.getContext('2d'), gg = gx.createRadialGradient(32, 32, 0, 32, 32, 32);
+    gg.addColorStop(0, 'rgba(255,240,190,1)'); gg.addColorStop(0.18, 'rgba(255,212,92,.95)'); gg.addColorStop(0.5, 'rgba(255,212,92,.28)'); gg.addColorStop(1, 'rgba(255,212,92,0)');
+    gx.fillStyle = gg; gx.fillRect(0, 0, 64, 64);
+    function setNations(list){
+      P = []; NAT = [];
+      (list || []).forEach(function(nt, j){
+        if (typeof nt.lat !== 'number' || typeof nt.lon !== 'number') { return; }
+        NAT.push({ lat:nt.lat * D, lon:nt.lon * D, d:nt });
+        var c = Math.max(1, Math.min(12, int(nt.assets) ? nt.assets : 1)), cl = Math.max(0.3, Math.cos(nt.lat * D));
+        for (var a = 0; a < c; a++){
+          var ang = a === 0 ? 0 : (a - 1) / Math.max(1, c - 1) * 2 * Math.PI + j, rr = a === 0 ? 0 : 1.5;
+          P.push([(nt.lat + rr * Math.sin(ang)) * D, (nt.lon + rr * Math.cos(ang) / cl) * D, (j * 1.7 + a) % 6.28]);
+        }
+      });
+      closePin(); redraw();
+    }
+    function size(){
+      var w = cv.clientWidth; if (!w) { return; }
+      var phone = window.innerWidth < 761;
+      dpr = Math.min(window.devicePixelRatio || 1, phone ? 1.25 : 1.5);
+      W = Math.round(w * dpr); cv.width = W; cv.height = W;
+      R = W * 0.45; cx = cy = W / 2;
+    }
+    function proj(lat, lon){
+      var cl = Math.cos(lat), x = cl * Math.sin(lon - lon0), y = Math.sin(lat), z = cl * Math.cos(lon - lon0);
+      var y2 = y * Math.cos(tilt) - z * Math.sin(tilt), z2 = y * Math.sin(tilt) + z * Math.cos(tilt);
+      return [cx + R * x, cy - R * y2, z2];
+    }
+    /* the nation under a point given in CSS pixels of the canvas, or -1 */
+    function hit(x, y){
+      var best = -1, bd = Math.max(16 * dpr, R * 0.075), px2 = x * W / cv.clientWidth, py2 = y * W / cv.clientWidth;
+      for (var i = 0; i < NAT.length; i++){
+        var p = proj(NAT[i].lat, NAT[i].lon);
+        if (p[2] < 0.12) { continue; }
+        var dd = Math.sqrt((p[0] - px2) * (p[0] - px2) + (p[1] - py2) * (p[1] - py2));
+        if (dd < bd){ bd = dd; best = i; }
+      }
+      return best;
+    }
+    function ring(i, label){
+      if (i < 0 || !NAT[i]) { return; }
+      var p = proj(NAT[i].lat, NAT[i].lon);
+      if (p[2] < 0.05) { return; }
+      var rr = Math.max(14 * dpr, R * 0.07);
+      ctx.beginPath(); ctx.arc(p[0], p[1], rr, 0, 2 * Math.PI); ctx.lineWidth = 1.6 * dpr; ctx.strokeStyle = 'rgba(255,212,92,.95)'; ctx.stroke();
+      if (!label) { return; }
+      var t = NAT[i].d.name, fs = 13 * dpr;
+      ctx.font = '600 ' + fs + 'px "Barlow Condensed", "Arial Narrow", Arial, sans-serif';
+      var tw = ctx.measureText(t).width, bw = tw + 16 * dpr, bh = fs + 10 * dpr;
+      var bx = Math.max(2, Math.min(W - bw - 2, p[0] - bw / 2)), by = p[1] - rr - bh - 4 * dpr;
+      if (by < 2) { by = p[1] + rr + 4 * dpr; }
+      ctx.fillStyle = 'rgba(10,56,64,.94)'; ctx.strokeStyle = 'rgba(227,194,88,.7)'; ctx.lineWidth = 1 * dpr;
+      ctx.beginPath();
+      if (ctx.roundRect) { ctx.roundRect(bx, by, bw, bh, bh / 2); } else { ctx.rect(bx, by, bw, bh); }
+      ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#F4ECD8'; ctx.textBaseline = 'middle'; ctx.fillText(t, bx + 8 * dpr, by + bh / 2 + 0.5 * dpr);
+    }
+    function draw(t){
+      if (!W) { return; }
+      ctx.clearRect(0, 0, W, W);
+      var halo = ctx.createRadialGradient(cx, cy, R * 0.96, cx, cy, R * 1.11);
+      halo.addColorStop(0, 'rgba(227,194,88,.22)'); halo.addColorStop(1, 'rgba(227,194,88,0)');
+      ctx.fillStyle = halo; ctx.fillRect(0, 0, W, W);
+      var sea = ctx.createRadialGradient(cx - R * 0.34, cy - R * 0.4, R * 0.08, cx, cy, R);
+      sea.addColorStop(0, '#3A5FBF'); sea.addColorStop(0.46, '#1F45A3'); sea.addColorStop(1, '#0A1D5C');   /* lapis lazuli, as the homepage planet */
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.fillStyle = sea; ctx.fill();
+      var buckets = [[], [], [], [], [], []], s0 = Math.max(1.1, R / 120);
+      for (var i = 0; i < L.length; i++){
+        var p = proj(L[i][0], L[i][1]);
+        if (p[2] <= 0.03) { continue; }
+        buckets[Math.min(5, Math.floor(p[2] * 6))].push(p);
+      }
+      for (var b = 0; b < 6; b++){
+        var a = 0.34 + 0.12 * b, s = s0 * (0.9 + 0.08 * b);
+        ctx.fillStyle = 'rgba(205,172,96,' + a.toFixed(2) + ')';
+        for (var m = 0; m < buckets[b].length; m++){ var q2 = buckets[b][m]; ctx.fillRect(q2[0] - s / 2, q2[1] - s / 2, s, s); }
+      }
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.lineWidth = 1.5 * dpr; ctx.strokeStyle = 'rgba(227,194,88,.92)'; ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, R * 1.055, 0, 2 * Math.PI); ctx.lineWidth = 1 * dpr; ctx.strokeStyle = 'rgba(227,194,88,.22)'; ctx.stroke();
+      var gs = Math.max(10, R / 13);
+      for (var j = 0; j < P.length; j++){
+        var pp = proj(P[j][0], P[j][1]);
+        if (pp[2] <= 0.02) { continue; }
+        var tw = still ? 1 : 0.78 + 0.22 * Math.sin(t / 650 + P[j][2]);
+        ctx.globalAlpha = Math.min(1, (0.45 + 0.55 * pp[2]) * tw);
+        var sz = gs * (0.75 + 0.35 * pp[2]);
+        ctx.drawImage(glow, pp[0] - sz / 2, pp[1] - sz / 2, sz, sz);
+      }
+      ctx.globalAlpha = 1;
+      var lit = ctx.createRadialGradient(cx - R * 0.45, cy - R * 0.5, 0, cx - R * 0.45, cy - R * 0.5, R * 1.2);
+      lit.addColorStop(0, 'rgba(255,255,255,.07)'); lit.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.fillStyle = lit; ctx.fill();
+      if (mouse && !drag){ hover = hit(mouse[0], mouse[1]); cv.style.cursor = hover >= 0 ? 'pointer' : ''; }
+      ring(picked, false);
+      if (hover !== picked) { ring(hover, true); }
+    }
+    function redraw(){ if (!run) { draw(performance.now()); } }
+    function frame(t){
+      raf = 0;
+      if (!run) { return; }
+      if (t - last > 32){
+        if (last && !drag && !held && hover < 0) { lon0 += Math.min(64, t - last) * 0.0045 * D; }
+        last = t; draw(t);
+      }
+      raf = window.requestAnimationFrame(frame);
+    }
+    function go(){ var want = seen && !document.hidden && !still; if (want && !run){ run = true; last = 0; if (!raf) { raf = window.requestAnimationFrame(frame); } } else if (!want){ run = false; } }
+    function openPin(i, x, y){
+      var nt = NAT[i] && NAT[i].d;
+      if (!pin || !nt || !okUrl(nt.url, 'https://perfectnations.com/')) { return; }
+      picked = i; held = true;
+      document.getElementById('saPinN').textContent = int(nt.assets) ? nt.assets : '';
+      document.getElementById('saPinH').textContent = nt.name;
+      var a = document.getElementById('saPinA'), go2 = document.getElementById('saPinGo');
+      a.textContent = '';
+      if (nt.top && nt.top.figure && nt.top.name){
+        var fb = mk('b', nt.top.money ? 'is-money' : '', nt.top.figure);
+        a.appendChild(fb); a.appendChild(mk('span', '', nt.top.name + (nt.top.label ? ' \u00b7 ' + nt.top.label : '')));
+        a.hidden = false;
+      } else { a.hidden = true; }
+      go2.href = nt.url + '#bp-assets'; go2.setAttribute('aria-label', 'See the five assets of ' + nt.name + ' on its blueprint');
+      pin.hidden = false;
+      var bw = box.clientWidth, cw = pin.offsetWidth, ch = pin.offsetHeight;
+      var left = Math.max(4, Math.min(bw - cw - 4, x - cw / 2));
+      var top = y < bw * 0.5 ? y + 22 : y - ch - 22;
+      pin.style.left = left + 'px'; pin.style.top = Math.max(0, Math.min(bw - ch, top)) + 'px';
+      redraw();
+    }
+    function closePin(){ if (pin) { pin.hidden = true; } picked = -1; held = false; redraw(); }
+    var drag = false, px = 0, dx0 = 0, dy0 = 0, moved = 0;
+    cv.addEventListener('pointerdown', function(e){ drag = true; px = e.clientX; dx0 = e.clientX; dy0 = e.clientY; moved = 0; });
+    window.addEventListener('pointermove', function(e){
+      if (!drag) { return; }
+      moved = Math.max(moved, Math.abs(e.clientX - dx0) + Math.abs(e.clientY - dy0));
+      if (moved < 6) { return; }
+      if (picked >= 0) { closePin(); }
+      lon0 -= (e.clientX - px) * 0.45 * D; px = e.clientX; redraw();
+    });
+    window.addEventListener('pointerup', function(e){
+      if (!drag) { return; }
+      drag = false;
+      if (moved >= 6) { return; }
+      var rc = cv.getBoundingClientRect(), x = e.clientX - rc.left, y = e.clientY - rc.top, i = hit(x, y);
+      if (i >= 0) { openPin(i, x, y); } else if (picked >= 0) { closePin(); }
+    });
+    window.addEventListener('pointercancel', function(){ drag = false; });
+    cv.addEventListener('pointermove', function(e){ if (e.pointerType === 'mouse'){ var rc = cv.getBoundingClientRect(); mouse = [e.clientX - rc.left, e.clientY - rc.top]; redraw(); } });
+    cv.addEventListener('pointerleave', function(){ mouse = null; hover = -1; cv.style.cursor = ''; redraw(); });
+    if (pin){
+      q('.sa-pin__x', pin).addEventListener('click', closePin);
+      document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !pin.hidden) { closePin(); } });
+      document.addEventListener('pointerdown', function(e){ if (!pin.hidden && !pin.contains(e.target) && e.target !== cv) { closePin(); } });
+    }
+    size();
+    var rt = null;
+    window.addEventListener('resize', function(){ if (rt) { clearTimeout(rt); } rt = setTimeout(function(){ size(); closePin(); }, 150); });
+    if ('IntersectionObserver' in window){ new IntersectionObserver(function(es){ seen = es[0].isIntersecting; go(); }, { threshold:0.05 }).observe(cv); }
+    document.addEventListener('visibilitychange', go);
+    var seed = json('saSeed');
+    setNations(seed && seed.nations);
+    go();
+    return { set:setNations };
+  })();
+
+  /* ---------- five assets: one stage and five tabs on laptops ---------- */
+  var tabsBox = document.getElementById('saTabs'), stage = document.getElementById('saStage');
+  var wide = window.matchMedia ? window.matchMedia('(min-width:900px)') : { matches:false };
+  var at = 0, auto = !still, t0 = 0, rafA = 0, hover = false, inView = false, DUR = 7000;
+  function scenes(){ return qa('.sa-sc'); }
+  function tabs(){ return qa('.sa-tab'); }
+  function buildTabs(){
+    if (!tabsBox) { return; }
+    tabsBox.textContent = '';
+    scenes().forEach(function(sc, i){
+      var b = mk('button', 'sa-tab'); b.type = 'button'; b.setAttribute('role', 'tab'); b.id = 'sa-tab-' + (i + 1);
+      b.setAttribute('aria-controls', sc.id); b.setAttribute('aria-selected', i === at ? 'true' : 'false'); b.tabIndex = i === at ? 0 : -1;
+      b.style.setProperty('--c', sc.style.getPropertyValue('--c') || '#E3C258');
+      var h = q('.sa-sc__h', sc), w = q('.sa-sc__who span:last-child', sc);
+      b.appendChild(mk('i', '', (i < 9 ? '0' : '') + (i + 1)));
+      b.appendChild(mk('b', '', h ? h.textContent : 'Asset ' + (i + 1)));
+      b.appendChild(mk('small', '', w ? w.textContent : ''));
+      b.appendChild(mk('u'));
+      b.addEventListener('click', function(){ auto = false; show(i); });
+      b.addEventListener('keydown', function(e){
+        var n = scenes().length;
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight'){ e.preventDefault(); auto = false; show((at + 1) % n, true); }
+        if (e.key === 'ArrowUp' || e.key === 'ArrowLeft'){ e.preventDefault(); auto = false; show((at + n - 1) % n, true); }
+      });
+      tabsBox.appendChild(b);
+    });
+  }
+  function warm(i){ var sc = scenes()[i]; var im = sc && q('img', sc); if (im && im.loading === 'lazy') { im.loading = 'eager'; } }
+  function show(i, focus){
+    var sc = scenes(), tb = tabs();
+    at = i;
+    sc.forEach(function(s, k){
+      var on = k === i; s.classList.toggle('is-on', on);
+      if (wide.matches) { if (on) { s.removeAttribute('aria-hidden'); } else { s.setAttribute('aria-hidden', 'true'); } } else { s.removeAttribute('aria-hidden'); }
+    });
+    tb.forEach(function(b, k){ var on = k === i; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; b.style.setProperty('--p', '0'); if (on && focus) { b.focus(); } });
+    warm((i + 1) % sc.length);
+    t0 = 0;
+  }
+  function tick(t){
+    rafA = 0;
+    if (!(auto && inView && !hover && wide.matches && !document.hidden)) { t0 = 0; return; }
+    if (!t0) { t0 = t; }
+    var k = (t - t0) / DUR, b = tabs()[at];
+    if (b) { b.style.setProperty('--p', Math.min(1, k).toFixed(3)); }
+    if (k >= 1) { show((at + 1) % scenes().length); }
+    rafA = window.requestAnimationFrame(tick);
+  }
+  function kick(){ if (!rafA) { rafA = window.requestAnimationFrame(tick); } }
+  buildTabs(); show(0);
+  if (stage){
+    stage.addEventListener('mouseenter', function(){ hover = true; });
+    stage.addEventListener('mouseleave', function(){ hover = false; kick(); });
+    stage.addEventListener('focusin', function(){ hover = true; });
+    stage.addEventListener('focusout', function(){ hover = false; kick(); });
+    if ('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ inView = es[0].isIntersecting; if (inView) { scenes().forEach(function(s, k){ if (k < 2) { warm(k); } }); kick(); } }, { threshold:0.35 }).observe(stage);
+    }
+  }
+  if (wide.addEventListener) { wide.addEventListener('change', function(){ show(at); kick(); }); }
+  document.addEventListener('visibilitychange', kick);
+
+  /* ---------- the full ledger: forty-eight nations first (twelve on phones), then Show all ---------- */
+  var allBtn = document.getElementById('saAll'), nl = document.getElementById('saNations');
+  if (allBtn && nl){
+    allBtn.addEventListener('click', function(){
+      var open = nl.classList.toggle('is-all');
+      allBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      allBtn.hidden = open;
+    });
+  }
+
+  /* ---------- live: the ledger file kept by the Sovereign Assets Steward ---------- */
+  function setText(key, val){ qa('[data-sa="' + key + '"]').forEach(function(e){ if (e.hasAttribute('data-count')) { e.setAttribute('data-end', String(val).replace(/,/g, '')); } e.textContent = val; }); }
+  function flag(code){ var im = mk('img'); im.src = 'https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/' + code + '.svg'; im.alt = ''; im.width = 24; im.height = 24; im.loading = 'lazy'; im.decoding = 'async'; return im; }
+  function applyFeatured(list){
+    var sc = scenes();
+    if (!list || list.length !== sc.length) { return; }
+    for (var c = 0; c < list.length; c++){
+      var f = list[c];
+      if (!f || !f.name || !f.figure || !okUrl(f.url) || !okUrl(f.link, 'https://perfectnations.com/')) { return; }
+    }
+    list.forEach(function(f, i){
+      var s = sc[i], e;
+      if (CLS[f.cls]) { s.style.setProperty('--c', CLS[f.cls]); }
+      if ((e = q('.sa-sc__cls', s))) { e.textContent = f.cls || ''; }
+      if ((e = q('.sa-sc__fig', s))){ e.textContent = ''; e.appendChild(mk('b', '', f.figure)); if (f.unit) { e.appendChild(mk('small', '', f.unit)); } }
+      if ((e = q('.sa-sc__line', s))) { e.textContent = f.line || ''; }
+      if ((e = q('.sa-sc__h a', s))) { e.textContent = f.name; e.href = f.link; }
+      if ((e = q('.sa-sc__who span:last-child', s))) { e.textContent = f.nation || ''; }
+      if ((e = q('.sa-flags', s)) && f.flags && f.flags.length){ e.textContent = ''; f.flags.forEach(function(cd){ if (/^[a-z]{2}$/.test(cd)) { e.appendChild(flag(cd)); } }); }
+      if ((e = q('.sa-sc__p', s))) { e.textContent = f.text || ''; }
+      if ((e = q('.sa-go', s))) { e.href = f.link; }
+      if ((e = q('.sa-sc__src a', s))) { e.textContent = f.source || 'Source'; e.href = f.url; }
+      var im = q('img.sa-sc__img', s);
+      if (im && okUrl(f.image, 'https://perfectnations.com/wp-content/uploads/') && okUrl(f.image_small, 'https://perfectnations.com/wp-content/uploads/') && im.getAttribute('src') !== f.image_small){
+        im.src = f.image_small; im.srcset = f.image_small + ' 768w, ' + f.image + ' ' + (int(f.image_w) && f.image_w > 768 ? f.image_w : 1536) + 'w'; if (f.alt) { im.alt = f.alt; }
+      }
+    });
+    buildTabs(); show(at);
+  }
+  function applyNations(list){
+    if (!nl || !list || !list.length) { return; }
+    var ok = list.every(function(nt){ return nt && typeof nt.name === 'string' && okUrl(nt.url, 'https://perfectnations.com/'); });
+    if (!ok) { return; }
+    nl.textContent = '';
+    list.forEach(function(nt){
+      var li = mk('li'), a = mk('a'); a.href = nt.url + '#bp-assets';
+      a.appendChild(mk('span', '', nt.name));
+      li.appendChild(a); nl.appendChild(li);
+    });
+    if (planet) { planet.set(list); }
+  }
+  function apply(d){
+    if (!d || !d.ledger || !int(d.ledger.assets) || !int(d.ledger.nations) || !int(d.ledger.classes)) { return; }
+    setText('assets', n0(d.ledger.assets)); setText('nations', n0(d.ledger.nations)); setText('classes', n0(d.ledger.classes));
+    var ld = longDate(d.updated); if (ld) { setText('updated', ld); }
+    applyNations(d.nations);
+    applyFeatured(d.featured);
+  }
+  function load(i){
+    if (i >= URLS.length || !window.fetch) { return; }
+    fetch(URLS[i], { cache:'no-cache' }).then(function(r){ if (!r.ok) { throw 0; } return r.json(); }).then(apply).catch(function(){ load(i + 1); });
+  }
+  countUp();
+  load(0);
+})();
+//--></script>
+</div>

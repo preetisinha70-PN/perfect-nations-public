@@ -1,0 +1,595 @@
+{
+  "nation": "Antigua and Barbuda",
+  "page_version": "1.0",
+  "updated": "2026-12-16",
+  "steward": {
+    "name": "Shermaine Henry",
+    "role": "Nation Steward of Antigua and Barbuda"
+  },
+  "population": 94209,
+  "hero": {
+    "lead": "Twin islands of 94,000 people in the eastern Caribbean, where visitors earned seven tenths of export income in 2020 and almost every home has water, power and clean fuel.",
+    "stats": [
+      {
+        "value": "70%",
+        "label": "Tourism, share of exports, 2020"
+      },
+      {
+        "value": "70.2%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "2.4%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Climate finance, reached directly.",
+    "record": [
+      {
+        "value": "70%",
+        "money": false,
+        "text": "Tourism receipts, share of export earnings, 2020",
+        "source": "World Bank, 2020",
+        "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=AG"
+      },
+      {
+        "value": "70.2%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/ATG"
+      },
+      {
+        "value": "2.4%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/ATG"
+      },
+      {
+        "value": "0.9%",
+        "money": false,
+        "text": "Remittances received from citizens abroad, share of GDP, 2025",
+        "source": "World Bank, 2025",
+        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=AG"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Multi-country Project Advancing Early Warnings for All (FP258)",
+        "detail": "Green Climate Fund · grant · accredited entity UNDP · approved 20 February 2025 · seven nations · effective 8 December 2025 · completion estimated 8 December 2030 · 21% disbursed (24 April 2026)",
+        "amount": "",
+        "money": false,
+        "note": "US$103.2 million of GCF financing for seven nations together; no share for Antigua and Barbuda is stated",
+        "text": "A Green Climate Fund grant, with the United Nations Development Programme as accredited entity, to improve how multi-hazard early warnings are produced, shared and used in Antigua and Barbuda, Cambodia, Chad, Ecuador, Ethiopia, Fiji and Somalia, implemented by national governments. Early warning of hurricanes, floods and droughts protects homes, water supplies and health, and so serves the shelter, water and health standards.",
+        "by": [
+          "Green Climate Fund",
+          "United Nations Development Programme"
+        ],
+        "url": "https://greenclimate.fund/project/fp258"
+      },
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Resilience to hurricanes in the building sector (FP133)",
+        "detail": "Green Climate Fund · grant · approved 21 August 2020 · effective 21 July 2021 · completion estimated 21 July 2027 · 18% disbursed",
+        "amount": "$32.7M",
+        "money": true,
+        "note": "Total project value $46.1 million, with $13.4 million of co-financing",
+        "text": "A Green Climate Fund grant, managed by the Department of Environment of Antigua and Barbuda, to make critical public service and community buildings more resilient to extreme climate events, with climate information systems and support for post-disaster response. It serves the shelter standard; about 73,200 people are expected to gain resilience.",
+        "by": [
+          "Green Climate Fund",
+          "Department of Environment, Antigua and Barbuda"
+        ],
+        "url": "https://www.greenclimate.fund/project/fp133"
+      },
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Enhanced direct access pilot for physical adaptation and community resilience (FP061)",
+        "detail": "Green Climate Fund · grant · approved 1 March 2018 · Antigua and Barbuda, Dominica and Grenada · effective 16 July 2019 · completion estimated 16 June 2027 · 99% disbursed",
+        "amount": "$20M",
+        "money": true,
+        "note": "Shared by three nations; total project value $22.6 million",
+        "text": "A Green Climate Fund grant, led by the Department of Environment of Antigua and Barbuda, that pays for small grants to community organisations and revolving loans to households and businesses to make buildings more resilient to Category 5 hurricanes. It also funds drainage, irrigation and soil and water conservation, and serves the shelter and water standards.",
+        "by": [
+          "Green Climate Fund",
+          "Department of Environment, Antigua and Barbuda"
+        ],
+        "url": "https://www.greenclimate.fund/project/FP061"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Education Enhancement and Quality Improvement Project (E-EQUIP)",
+        "detail": "Caribbean Development Bank · loan · approved at the Board’s 315th meeting · news release of 21 October 2026 · Government US$23.565M · total about US$79.8M · implementation 2027 to 2031",
+        "amount": "$56.2M",
+        "money": true,
+        "note": "Loan to the Government; total project cost about US$79.8 million",
+        "text": "A Caribbean Development Bank loan to the Government of Antigua and Barbuda to rehabilitate and expand four schools: Sir Novelle Richards Academy, Antigua Girls’ High School, Ottos Comprehensive School and Golden Grove Primary School. The schools are also to serve as community shelters during emergencies, and the project is expected to benefit more than 10,000 students, which serves the education and shelter standards.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us562-million-transform-education-antigua-and-barbuda"
+      },
+      {
+        "cat": "regional",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Covid-19 Response Health Project",
+        "detail": "Caribbean Development Bank · approved 31 March 2022 · approved total $4,996,034 · part of Strengthening resilience and supporting recovery in Antigua and Barbuda",
+        "amount": "$5.0M",
+        "money": true,
+        "note": "Shown as under implementation on the CDB project map",
+        "text": "A Caribbean Development Bank project to strengthen Antigua and Barbuda’s ability to respond to pandemics and to deliver healthcare, approved in March 2022 and still under implementation. It serves the health standard.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/our-work/projects-map/anu-strengthening-resilience-and-supporting-recovery-antigua-and-barbuda-covid-19-response-health-0"
+      },
+      {
+        "cat": "regional",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Enhancing Learning Continuity and Resiliency",
+        "detail": "Caribbean Development Bank · approved 9 December 2021 · approved total $1,236,000 · executing agency the Ministry of Education and Sports",
+        "amount": "$1.2M",
+        "money": true,
+        "note": "Shown as under implementation on the CDB project map",
+        "text": "A Caribbean Development Bank project, approved in December 2021, to keep learning going in Antigua and Barbuda through disruptions such as Covid-19 and to make the education sector more resilient, including a digital access needs assessment for vulnerable students in public primary schools. It serves the education standard.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/our-work/projects-map/enhancing-learning-continuity-and-resiliency-0"
+      },
+      {
+        "cat": "regional",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Street Lighting Retrofitting",
+        "detail": "Caribbean Development Bank · approved 21 July 2016 · approved total $7,898,000 · Antigua Public Utilities Authority",
+        "amount": "$7.9M",
+        "money": true,
+        "note": "Shown as under implementation on the CDB project map",
+        "text": "A Caribbean Development Bank project to retrofit street lighting in Antigua and Barbuda, reducing the energy it consumes and the greenhouse gases it emits, and to strengthen the climate change planning of the Antigua Public Utilities Authority. It serves the energy standard.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/our-work/projects-map/street-lighting-retrofitting-1"
+      },
+      {
+        "cat": "regional",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Second Road Infrastructure Rehabilitation",
+        "detail": "Caribbean Development Bank · approved 16 March 2016 · approved total $65,627,000",
+        "amount": "$65.6M",
+        "money": true,
+        "note": "Shown as under implementation on the CDB project map",
+        "text": "A Caribbean Development Bank project to improve the efficiency, safety and climate resilience of the road network in Antigua. Roads that stay open through storms keep people connected to work, markets, schools and clinics, which serves the livelihood standard.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/our-work/projects-map/second-road-infrastructure-rehabilitation-0"
+      },
+      {
+        "cat": "regional",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Basic Education Project II",
+        "detail": "Caribbean Development Bank · approved 17 October 2013 · approved total $19,259,000",
+        "amount": "$19.3M",
+        "money": true,
+        "note": "Shown as under implementation on the CDB project map",
+        "text": "A Caribbean Development Bank project to improve access to, and the quality and effectiveness of, early childhood development and basic education in Antigua and Barbuda. It serves the education standard.",
+        "by": [
+          "Caribbean Development Bank"
+        ],
+        "url": "https://www.caribank.org/our-work/projects-map/basic-education-project-ii-1"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "University of the West Indies Five Islands expansion",
+        "detail": "Saudi Fund for Development · financing agreement · release of 18 January 2023 · seven energy-efficient buildings · nearly 95,160 m²",
+        "amount": "$80M",
+        "money": true,
+        "note": "Designed to serve 5,000 students a year",
+        "text": "A financing agreement between the Saudi Fund for Development and the Government of Antigua and Barbuda to expand the Five Islands campus of the University of the West Indies with seven energy-efficient buildings on nearly 95,160 square metres. The campus is designed to serve 5,000 students a year, which serves the education standard.",
+        "by": [
+          "Saudi Fund for Development",
+          "Government of Antigua and Barbuda"
+        ],
+        "url": "https://www.businesswire.com/news/home/20230118005742/en/Saudi-Fund-for-Development-Expands-Operations-in-the-Caribbean-Countries-With-Agreement-to-Fund-Expansion-Project-of-University-of-the-West-Indies-at-Five-Islands-in-Antigua-and-Barbuda"
+      },
+      {
+        "cat": "bilat",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Barbuda Energy Resilience Project",
+        "detail": "UK Caribbean Infrastructure Fund grant, administered by the CDB · approved 12 December 2019 · Government of Antigua and Barbuda US$6.4M · construction completion March 2027",
+        "amount": "£2.9M",
+        "money": true,
+        "note": "US$3.9 million; the CDB project map shows an approved total of $2,516,535",
+        "text": "A grant from the UK Government, administered by the Caribbean Development Bank, for a 2.9 km underground electricity network serving Codrington, hybrid solar backup for the Hanna Thomas Hospital, the Barbuda Community Centre and the Barbuda Council Building, and the reconnection of 45 households after Hurricane Irma. It serves the energy standard on Barbuda.",
+        "by": [
+          "UK Caribbean Infrastructure Fund",
+          "Caribbean Development Bank",
+          "Government of Antigua and Barbuda"
+        ],
+        "url": "https://www.caribank.org/sites/default/files/publication-resources/CDB%20Briefs%20%20July%202026%20Antigua%20and%20Barbuda%20Energy.pdf"
+      },
+      {
+        "cat": "bilat",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Road Infrastructure Rehabilitation Project",
+        "detail": "UK Caribbean Infrastructure Fund grant, administered by the CDB · approved 8 December 2016 · CDB loan US$4.4M · Government of Antigua and Barbuda US$11.6M · 8.7 km · construction completion March 2027",
+        "amount": "£13.9M",
+        "money": true,
+        "note": "US$16.9 million; a CDB brief of June 2023 gave £13.8 million (US$18 million)",
+        "text": "A grant from the UK Government, administered by the Caribbean Development Bank, with a CDB loan and Government funds, to upgrade 8.7 km of the Sir George Walter Highway and Friars Hill Road, which connect the airport, St John’s and the tourism hubs and are used by 75% of the population. Roads that stay open keep people connected to work, schools and clinics, so the line serves the livelihood standard indirectly.",
+        "by": [
+          "UK Caribbean Infrastructure Fund",
+          "Caribbean Development Bank",
+          "Government of Antigua and Barbuda"
+        ],
+        "url": "https://www.caribank.org/sites/default/files/publication-resources/CDB%20Briefs%20%20July%202026%20Antigua%20and%20Barbuda%20Road.pdf"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2017",
+        "figure": "",
+        "money": false,
+        "title": "Solar power for storm shelters",
+        "text": "After Hurricane Irma, the Caribbean Development Bank approved solar systems for up to 13 rural schools and clinics that shelter people and give care in disasters.",
+        "source": "Caribbean Development Bank",
+        "url": "https://www.caribank.org/news/cdb-approves-funding-improve-disaster-resilience-health-education-antigua-barbuda"
+      },
+      {
+        "year": "2018",
+        "figure": "$20M",
+        "money": true,
+        "title": "Climate finance, accessed directly",
+        "text": "A Green Climate Fund grant shared with Dominica and Grenada, run by the nation’s own Department of Environment as an enhanced direct access pilot.",
+        "source": "Green Climate Fund",
+        "url": "https://www.greenclimate.fund/project/fp061"
+      },
+      {
+        "year": "2020",
+        "figure": "$32.7M",
+        "money": true,
+        "title": "Public buildings, hurricane-proofed",
+        "text": "A Green Climate Fund grant, within a $46.1 million project, to climate-proof critical public service and community buildings for about 73,200 people.",
+        "source": "Green Climate Fund",
+        "url": "https://www.greenclimate.fund/project/fp133"
+      },
+      {
+        "year": "2023",
+        "figure": "$80M",
+        "money": true,
+        "title": "A campus for 5,000 students",
+        "text": "A Saudi Fund for Development agreement to expand the University of the West Indies Five Islands campus with seven energy-efficient buildings.",
+        "source": "Saudi Fund for Development",
+        "url": "https://www.sfd.gov.sa/en/n446"
+      },
+      {
+        "year": "2026",
+        "figure": "$56.2M",
+        "money": true,
+        "title": "Four schools rebuilt for storms",
+        "text": "A Caribbean Development Bank loan to make four schools climate-resilient and accessible, able to serve as shelters, for more than 10,000 students.",
+        "source": "Caribbean Development Bank",
+        "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us562-million-transform-education-antigua-and-barbuda"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Visitors",
+        "figure": "70%",
+        "money": false,
+        "label": "Of export earnings from visitors, 2020",
+        "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Antigua-and-Barbuda-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Antigua-and-Barbuda-300x224.jpg",
+        "alt": "Sheltered harbour with sailing boats, stone dockyard buildings and green hills in Antigua and Barbuda"
+      },
+      {
+        "name": "The Farmland",
+        "figure": "21.1%",
+        "money": false,
+        "label": "Of the land in agriculture, 2024",
+        "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Antigua-and-Barbuda-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Antigua-and-Barbuda-300x224.jpg",
+        "alt": "Small farm fields and pineapple plants on the slopes of Antigua and Barbuda"
+      },
+      {
+        "name": "The Forest",
+        "figure": "17.9%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Antigua-and-Barbuda-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Antigua-and-Barbuda-300x224.jpg",
+        "alt": "Forested green hills above the sea in Antigua and Barbuda"
+      },
+      {
+        "name": "The People",
+        "figure": "94,209",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "17.5% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Antigua-and-Barbuda-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Antigua-and-Barbuda-300x224.jpg",
+        "alt": "Colourful wooden buildings on a street in St John’s, Antigua and Barbuda"
+      },
+      {
+        "name": "The Land",
+        "figure": "440 km²",
+        "money": false,
+        "label": "Land area, 2024",
+        "text": "Territory to farm, power and protect.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Antigua-and-Barbuda-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Antigua-and-Barbuda-300x224.jpg",
+        "alt": "Low island with a lagoon and a pink sand beach on Barbuda, Antigua and Barbuda"
+      }
+    ],
+    "pictures": true
+  },
+  "enterprises": {
+    "heading": "Already working in Antigua and Barbuda.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Granma Aki",
+        "text": "A local agro-processing company that turns lemongrass, soursop, mango, tamarind, starfruit and other fruits into teas, sauces, jams and sweets, and now supplies major supermarkets and hotels in Antigua and Barbuda. In 2025 its founder, Novella Payne, was named a Leader of Rurality of the Americas by the Inter-American Institute for Cooperation on Agriculture.",
+        "source": "Antigua.news, 2025",
+        "url": "https://antigua.news/2025/10/04/antiguan-entrepreneur-novella-payne-honoured-as-leader-of-rurality-by-iica"
+      },
+      {
+        "standard": "Health",
+        "name": "Needful Thingz (Brusch Services)",
+        "text": "A women-led business that operates feminine hygiene vending units in high-traffic bathrooms to provide an essential service for women, conceived as a sustainable income stream for a campaign supporting the Sunshine Home for Girls. A grant from the CIWiL Fempreneur Fund helped it scale, with new units being installed at the AUA pre-med campus.",
+        "source": "Caribbean Focus, 2026",
+        "url": "https://www.caribbeanfocus.com/?p=42303"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "GARD Center",
+        "text": "The Gilbert Agricultural and Rural Development Center in Mercers Creek, a non-profit whose Business Development Unit is a one-stop training centre and business services provider for new and existing entrepreneurs. Its mission is to improve the income-generating capacities of vulnerable young women in Antigua and Barbuda.",
+        "source": "GARD Center",
+        "url": "https://www.gardc.org/?p=77"
+      },
+      {
+        "standard": "Food",
+        "name": "Antigua and Barbuda Beekeepers Cooperative",
+        "text": "A farmers’ cooperative established in 1993 that produces Antigua and Barbuda Wild Flower Honey and Barbuda Logwood Honey; in 2024, with support from WIPO, the nation’s first collective trademarks were registered to protect its honeys.",
+        "source": "WIPO, 2024",
+        "url": "https://www.wipo.int/en/web/innovation-creativity-and-development-acceleration-program/w/news/2024/protecting-the-liquid-gold-of-antigua-and-barbuda"
+      },
+      {
+        "standard": "Water",
+        "name": "WOTA Corporation",
+        "text": "A Japanese company whose WOTA Unit purifies up to 97% of household wastewater; it runs a WOTA Lab in Antigua and Barbuda, where pilot testing achieved 95%, and in 2026 it signed a grant agreement with UNIDO for a demonstration focused on Antigua and Barbuda and Barbados.",
+        "source": "WOTA, 2026",
+        "url": "https://wota.co.jp/en/wota-unit/caribbean"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Food",
+    "gap": "13.5%",
+    "gap_text": "Of people in Antigua and Barbuda are moderately or severely food insecure.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 86.5,
+      "display": "86.5%",
+      "note": "Not food insecure; 13.5% are moderately or severely food insecure",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AG"
+    },
+    {
+      "name": "Water",
+      "value": 98.9,
+      "display": "98.9%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=AG"
+    },
+    {
+      "name": "Shelter",
+      "value": 97.4,
+      "display": "97.4%",
+      "note": "City dwellers outside slums; 2.6% live in slums; safely managed sanitation is not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AG"
+    },
+    {
+      "name": "Energy",
+      "value": 99.0,
+      "display": "99%",
+      "note": "99% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AG"
+    },
+    {
+      "name": "Education",
+      "value": 100.0,
+      "display": "100",
+      "note": "100% of young people complete lower secondary school",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AG"
+    },
+    {
+      "name": "Health",
+      "value": 81.0,
+      "display": "81",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~ATG"
+    },
+    {
+      "name": "Livelihoods",
+      "value": null,
+      "display": "Not measured",
+      "note": "No poverty survey for Antigua and Barbuda is published by the World Bank",
+      "source": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AG"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec 2026",
+      "title": "US$9 Million Grant Secured to Expand Farm Water Storage and Improve Access Roads",
+      "highlight": "US$9 Million",
+      "url": "https://antigua.news/2026/12/15/ususd9-million-grant-secured-to-expand-farm-water-storage-and-improve-access-roads",
+      "source": "Antigua News"
+    },
+    {
+      "date": "2026-10-23",
+      "label": "23 Oct 2026",
+      "title": "CDB Approves US$56.2 Million Loan for Education Upgrades in Antigua and Barbuda",
+      "highlight": "US$56.2 Million",
+      "url": "https://www.caribpulse.com/2026/10/23/cdb-approves-us56-2-million-loan-for-education-upgrades-in-antigua-and-barbuda",
+      "source": "CARIBPULSE (Antigua News Room)"
+    },
+    {
+      "date": "2026-09-30",
+      "label": "30 Sep 2026",
+      "title": "Parliament Approves EC$87 Million Government Guarantee for Transport Board Loan",
+      "highlight": "EC$87 Million",
+      "url": "https://www.caribpulse.com/2026/09/30/parliament-approves-ec87-million-government-guarantee-for-transport-board-loan",
+      "source": "CARIBPULSE (Antigua News Room)"
+    },
+    {
+      "date": "2026-05-15",
+      "label": "15 May 2026",
+      "title": "Antigua and Barbuda Launches National Initiative to Boost Disaster Preparedness with Early Warnings for All",
+      "highlight": "",
+      "url": "https://www.undp.org/barbados/press-releases/antigua-and-barbuda-launches-national-initiative-boost-disaster-preparedness-early-warnings-all",
+      "source": "UNDP Barbados and the Eastern Caribbean"
+    },
+    {
+      "date": "2025-09-01",
+      "label": "1 Sep 2025",
+      "title": "ACB Approves $100 Million Loan for Antigua and Barbuda's Roadworks Project",
+      "highlight": "$100 Million",
+      "url": "https://antigua.news/2025/09/01/acb-approves-100-million-loan-for-antigua-and-barbudas-roadworks-project",
+      "source": "Antigua News"
+    },
+    {
+      "date": "2025-08-04",
+      "label": "4 Aug 2025",
+      "title": "China provides US$14 million grant to Antigua and Barbuda",
+      "highlight": "US$14 million",
+      "url": "https://www.jamaicaobserver.com/2025/08/04/china-provides-us14-million-grant-antigua-barbuda/",
+      "source": "Jamaica Observer (CMC)"
+    },
+    {
+      "date": "2025-04-14",
+      "title": "Antigua and Barbuda: 2025 Article IV Consultation",
+      "highlight": "",
+      "url": "https://www.imf.org/en/publications/cr/issues/2025/04/14/antigua-and-barbuda-2025-article-iv-consultation-press-release-and-staff-report-566167",
+      "source": "IMF",
+      "label": "14 Apr 2025"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-17T04:25Z",
+  "reviewed": "2026-12-16T08:42Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ag.svg",
+      "alt": "The flag of Antigua and Barbuda: red, with an inverted triangle, the “V” for victory, in bands of black, blue and white, and a seven-pointed golden sun rising from the black",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The dagger log",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/antigua-and-barbuda-dagger-log.svg",
+      "alt": "A dagger log, an agave rosette of sword-shaped leaves with its tall stem of yellow flower clusters, engraved in gold on deep teal",
+      "source": "Government of Antigua and Barbuda, 2026",
+      "url": "https://ab.gov.ag/detail_template.php?page=aboutAB%2Four_national_symbols"
+    },
+    {
+      "kicker": "National bird",
+      "title": "The frigate bird",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/antigua-and-barbuda-frigate.svg",
+      "alt": "A frigate bird soaring over the sea on long crooked wings, with its forked tail, hooked bill and throat pouch, engraved in gold on deep teal",
+      "source": "Government of Antigua and Barbuda, 2026",
+      "url": "https://ab.gov.ag/detail_template.php?page=aboutAB%2Four_national_symbols"
+    },
+    {
+      "kicker": "National fruit",
+      "title": "The black pineapple",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/antigua-and-barbuda-pineapple.svg",
+      "alt": "An Antiguan black pineapple with its crown of spiked leaves, engraved in gold on deep teal",
+      "source": "Government of Antigua and Barbuda, 2026",
+      "url": "https://ab.gov.ag/detail_template.php?page=aboutAB%2Four_national_symbols"
+    },
+    {
+      "kicker": "1981",
+      "title": "1 November",
+      "mark": "1"
+    }
+  ],
+  "brief": {
+    "about": "The Antigua and Barbuda Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Antigua and Barbuda Blueprint · In brief",
+    "heading": "Schools and power for everyone. Food still out of reach.",
+    "text": "Antigua and Barbuda reaches climate finance directly: its own Department of Environment is accredited to the Green Climate Fund, whose financing for the nation totals $53.9 million, including $32.7 million to hurricane-proof public buildings. In 2026 the Caribbean Development Bank lent $56.2 million to rebuild four schools that can serve as storm shelters. Every young person completes lower secondary school, everyone has electricity, 99% cook with clean fuels and 98.9% have basic drinking water. Food is furthest from reach: 13.5% are moderately or severely food insecure. No poverty survey is published. The Blueprint: finance built on the islands’ own land and sea, so that every family eats well.",
+    "link": {
+      "text": "The Data Room for Antigua and Barbuda",
+      "url": "https://perfectnations.com/blueprints/antigua-and-barbuda/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Green Climate Fund, 2026 (financing for Antigua and Barbuda)",
+        "url": "https://www.greenclimate.fund/countries/antigua-barbuda"
+      },
+      {
+        "text": "Caribbean Development Bank, 2026 (the school loan)",
+        "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us562-million-transform-education-antigua-and-barbuda"
+      },
+      {
+        "text": "FAO, 2023 (food insecurity)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AG"
+      },
+      {
+        "text": "World Bank, 2022 (lower secondary completion)",
+        "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AG"
+      }
+    ],
+    "checked": "2026-12-03"
+  }
+}

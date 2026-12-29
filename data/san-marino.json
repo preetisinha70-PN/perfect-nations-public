@@ -1,0 +1,301 @@
+{
+ "nation": "San Marino",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Francesca Gasperoni",
+  "role": "Nation Steward of San Marino"
+ },
+ "population": 34109,
+ "hero": {
+  "lead": "A republic of 34,000 on the slopes of Monte Titano, with public debt of 59.8% of GDP and growth of 1.3% projected this year.",
+  "stats": [
+   {
+    "value": "59.8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "$59,871",
+    "label": "Income a person, 2023"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "The last mile of sanitation.",
+  "record": [
+   {
+    "value": "€350M",
+    "money": true,
+    "text": "Eurobond at 3.625%, issued 30 April 2026 and due 30 April 2031; it refinances a 6.50% Eurobond due January 2027",
+    "source": "Secretariat for Finance, 2026",
+    "url": "https://finanze.sm/pub2/dam/jcr:656e2b2f-015c-4062-b94b-c2edcfb22979/TABELLA%20emissioni%20su%20Mercato%20Domestico%20e%20Internazionale%20al%2021%20maggio%202026%20EN.pdf"
+   },
+   {
+    "value": "59.8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SMR"
+   },
+   {
+    "value": "1.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SMR"
+   },
+   {
+    "value": "1.1%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2023",
+    "source": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=SM"
+   }
+  ],
+  "register": []
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "34,109",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "11.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-san-marino-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-san-marino-300x225.jpg",
+    "alt": "Terracotta rooftops, stone houses and towers of the old town at sunset, with green hills rolling away below, San Marino"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "42.3%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-san-marino-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-san-marino-300x225.jpg",
+    "alt": "Vineyards, olive groves and golden fields on rolling hills, with the rocky ridge of Monte Titano in the distance, San Marino"
+   },
+   {
+    "name": "The Forest",
+    "figure": "16.3%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-san-marino-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-san-marino-300x225.jpg",
+    "alt": "Oak and chestnut woodland in autumn gold above a mossy limestone outcrop, the wooded valley falling away below, San Marino"
+   },
+   {
+    "name": "The Land",
+    "figure": "61 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-san-marino-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-san-marino-300x225.jpg",
+    "alt": "The limestone ridge of Monte Titano rising above green fields, olive trees and small villages, with the plain and sea on the horizon, San Marino"
+   },
+   {
+    "name": "The Income",
+    "figure": "$59,871",
+    "money": true,
+    "label": "GDP a person, 2023",
+    "text": "Output a person on a scale that can finance far beyond the nation’s own borders.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-income-san-marino-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-income-san-marino-300x225.jpg",
+    "alt": "The walled old city lit at dusk on the crest of Monte Titano, towers against a deep blue sky and the lights of the plain below, San Marino"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-23",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "An AI-based CT scanner",
+    "who": "Istituto per la Sicurezza Sociale, State Hospital",
+    "status": "In use",
+    "text": "In service at the State Hospital since 25 July 2022: a spiral CT scanner with better, faster hardware and software based on an AI system of artificial neural networks.",
+    "source": "Istituto per la Sicurezza Sociale, 5 August 2022",
+    "url": "https://www.iss.sm/on-line/home/articolo49015992.html"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in San Marino.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Cooperativa Sociale In Volo",
+    "text": "A social cooperative that runs the Barbò ceramics workshop and a rehabilitative day programme, brings people with disabilities and disadvantaged people into work and, under a 2026 agreement with the Office for Labour and Active Policies, reaches young people aged 16 to 29 who neither study nor work.",
+    "source": "San Marino RTV, 2026",
+    "url": "https://www.sanmarinortv.sm/news/comunicati-c9/inclusione-e-autonomia-rinnovata-la-collaborazione-con-la-cooperativa-sociale-involo-ribadito-inoltre-il-pieno-sostegno-alle-associazioni-di-volontariato-a288906"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "9.8%",
+  "gap_text": "Of people in San Marino lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for San Marino",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SM"
+  },
+  {
+   "name": "Water",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SM"
+  },
+  {
+   "name": "Shelter",
+   "value": 90.2,
+   "display": "90.2%",
+   "note": "Safely managed sanitation",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SM"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SM"
+  },
+  {
+   "name": "Education",
+   "value": 92.5,
+   "display": "92.5",
+   "note": "92.5% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SM"
+  },
+  {
+   "name": "Health",
+   "value": 74.0,
+   "display": "74",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SMR"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for San Marino is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SM"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-04-23",
+   "label": "23 Apr 2026",
+   "title": "San Marino convince i mercati internazionali: per il nuovo titolo di Stato richieste venti volte superiori all’offerta",
+   "title_en": "San Marino wins over international markets: demand for the new government bond twenty times the amount offered",
+   "lang": "it",
+   "highlight": "",
+   "url": "https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-convince-i-mercati-internazionali-per-il-nuovo-titolo-di-stato-richieste-venti-volte-superiori-all-offerta-a289509",
+   "source": "Congresso di Stato (San Marino RTV)"
+  },
+  {
+   "date": "2026-02-02",
+   "label": "2 Feb 2026",
+   "title": "San Marino. 5 milioni di euro per infrastrutture e sanità. Ecco i progetti finanziati dal surplus IGR",
+   "title_en": "San Marino: €5 million for infrastructure and health, and the projects financed by the IGR surplus",
+   "lang": "it",
+   "highlight_en": "€5 million",
+   "highlight": "5 milioni di euro",
+   "url": "https://giornalesm.com/san-marino-5-milioni-di-euro-per-infrastrutture-e-sanita-ecco-i-progetti-finanziati-dal-surplus-igr/",
+   "source": "GiornaleSM"
+  },
+  {
+   "date": "2025-12-19",
+   "label": "19 Dec 2025",
+   "title": "Bilancio approvato con 36 sì e 14 contrari: Gatti si aspetta un ulteriore miglioramento del rating",
+   "title_en": "Budget approved with 36 in favor and 14 against: Gatti expects a further improvement in the rating",
+   "lang": "it",
+   "highlight": "",
+   "url": "https://www.sanmarinortv.sm/news/politica-c2/bilancio-approvato-con-36-si-e-14-contrari-gatti-si-aspetta-un-ulteriore-miglioramento-del-rating-a284377",
+   "source": "San Marino RTV"
+  },
+  {
+   "date": "2025-11-25",
+   "title": "Republic of San Marino: 2025 Article IV Consultation",
+   "highlight": "",
+   "url": "https://www.imf.org/en/publications/cr/issues/2025/11/24/republic-of-san-marino-2025-article-iv-consultation-press-release-staff-report-and-572046",
+   "source": "IMF",
+   "label": "25 Nov 2025"
+  },
+  {
+   "date": "2025-06-10",
+   "label": "10 Jun 2025",
+   "title": "San Marino, Consiglio Grande e Generale: via libera ai nuovi “bond” per ridurre il titolo irredimibile emesso per “tappare” la voragine Carisp",
+   "title_en": "San Marino, Great and General Council: green light for new bonds to reduce the irredeemable security issued to plug the Carisp hole",
+   "lang": "it",
+   "highlight": "",
+   "url": "https://giornalesm.com/san-marino-consiglio-grande-e-generale-via-libera-ai-nuovi-bond-per-ridurre-il-titolo-irredimibile-emesso-per-tappare-la-voragine-carisp/",
+   "source": "GiornaleSM"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T20:32Z",
+ "reviewed": "2026-12-09T09:03Z",
+ "brief": {
+  "about": "The San Marino Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The San Marino Blueprint · In brief",
+  "heading": "Safe water and energy for all. Shelter furthest from reach.",
+  "text": "On 3 July 2020 the Council of Europe Development Bank approved a €10 million loan to San Marino, “COVID-19 Pandemic Support”, to part-finance the extraordinary expenditures to carry out the reorganisation of San Marino Hospital and to isolate wards. Water and energy reach everyone: 100% have safely managed drinking water and 100% cook with clean fuels and technology (2024). Food and livelihood are not measured: neither an FAO measure of food insecurity nor a World Bank poverty survey is published for San Marino. Shelter is furthest from reach of the BASE standards: 90.2% have safely managed sanitation (2024). The Blueprint: finance built on San Marino’s own income, land and people could carry safely managed sanitation to every resident.",
+  "link": {
+   "text": "The Data Room for San Marino",
+   "url": "https://perfectnations.com/blueprints/san-marino/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Council of Europe Development Bank, 2020 (COVID-19 Pandemic Support, San Marino: a loan of €10 million to the Republic of San Marino, approved on 3 July 2020, to part-finance the extraordinary expenditures to carry out the reorganisation of San Marino Hospital and to isolate wards)",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/covid-19-pandemic-support-san-marino/"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (90.2% have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SM"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (100% have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SM"
+   },
+   {
+    "text": "World Bank, 2024 (100% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SM"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

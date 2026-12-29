@@ -1,0 +1,828 @@
+{
+ "nation": "Montenegro",
+ "page_version": "1.0",
+ "updated": "2026-12-29",
+ "steward": {
+  "name": "Jelena Vuković",
+  "role": "Nation Steward of Montenegro"
+ },
+ "population": 623129,
+ "hero": {
+  "lead": "A nation of 623,000 between the mountains and the Adriatic, with forest across six tenths of its land and €383.5 million earmarked under the EU Growth Plan.",
+  "stats": [
+   {
+    "value": "€383.5M",
+    "label": "EU Growth Plan allocation, 2024-2027"
+   },
+   {
+    "value": "63.5%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "3%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From IMF credit to a hospital in Pljevlja.",
+  "record": [
+   {
+    "value": "€383.5M",
+    "money": true,
+    "text": "Preliminary allocation under the EU Reform and Growth Facility for the Western Balkans, 2024-2027",
+    "source": "WeBalkans (EU), 2026",
+    "url": "https://webalkans.eu/en/growth-plan-for-the-western-balkans-progress-is-being-made-but-at-different-speeds/"
+   },
+   {
+    "value": "€91.2M",
+    "money": true,
+    "text": "Received under the Growth Plan by August 2026",
+    "source": "WeBalkans (EU), 2026",
+    "url": "https://webalkans.eu/en/growth-plan-for-the-western-balkans-progress-is-being-made-but-at-different-speeds/"
+   },
+   {
+    "value": "$86.6M",
+    "money": true,
+    "text": "First Resilient Fiscal and Sustainable Development DPF, October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178646"
+   },
+   {
+    "value": "63.5%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/MNE"
+   },
+   {
+    "value": "€4.76bn",
+    "money": true,
+    "text": "Gross public debt at the end of September 2025, 58.59% of estimated GDP",
+    "source": "Central Bank of Montenegro, 2025",
+    "url": "https://cbcg.me/slike_i_fajlovi/eng/fajlovi/fajlovi_publikacije/polugod_makro/2-2025/public_debt.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven-year Eurobond (4.875%)",
+    "detail": "Ministry of Finance · issued at the beginning of April 2025 · seven-year maturity · coupon 4.875%",
+    "amount": "€850M",
+    "money": true,
+    "note": "Raised to repay obligations incurred earlier, not to finance current spending",
+    "text": "An €850 million seven-year bond of Montenegro on international markets at a coupon of 4.875%, used to repay debt falling due. It refinances the public finances as a whole; its proceeds are not earmarked to any one of the BASE standards.",
+    "by": [
+     "Government of Montenegro",
+     "Ministry of Finance"
+    ],
+    "url": "https://cbcg.me/slike_i_fajlovi/eng/fajlovi/fajlovi_publikacije/polugod_makro/2-2025/public_debt.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Waste Management Reform Project",
+    "detail": "World Bank · P510187 · approved 27 March 2026 · Regional Waste Management Center in Nikšić · remediation of about 11 hectares at the former KAP site",
+    "amount": "€40M",
+    "money": true,
+    "note": "The Nikšić center will serve more than 75,000 people",
+    "text": "A World Bank loan to strengthen solid waste management, financing a regional center in Nikšić for recycling, composting and modern waste treatment, so that less waste goes to landfill, and the clean-up of contaminated land at the former KAP site. Cleaner waste services serve the shelter and health standards, where sanitation is furthest from reach.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/28/world-bank-supports-waste-management-reform-in-montenegro"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Forests for Shared Prosperity Project",
+    "detail": "World Bank · P507869 · approved 18 March 2026 · sustainable forest management, wildfire risk and wood processing",
+    "amount": "€18M",
+    "money": true,
+    "note": "Expected outcomes include job creation and a better quality of life",
+    "text": "A World Bank loan for more sustainable forest management, a lower risk of wildfires and the growth of wood-processing businesses and their jobs. Forests support rural incomes, so the project serves the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/19/world-bank-helps-montenegro-protect-forests-and-strengthen-local-livelihoods"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Climate Resilient Fisheries and Agrifood Sector Development Project",
+    "detail": "World Bank · P507698 · approved 17 December 2025 · €33 million ($38.76 million) · port services for fishers and a Paying Agency closer to farmers",
+    "amount": "€33M",
+    "money": true,
+    "note": "Helps fishers reach higher-value markets and aligns the sector with EU rules",
+    "text": "A World Bank loan to strengthen fisheries and the agrifood sector, key pillars of the economy, by improving services, modernising infrastructure and ensuring EU compliance. It serves the food and livelihood standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-to-strengthen-montenegro-fisheries-and-agrifood-sector"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Financial Infrastructure Modernization and SEPA Alignment",
+    "detail": "World Bank · P509405 · approved 28 July 2025 · fast payments through the TIPS clone solution",
+    "amount": "€8M",
+    "money": true,
+    "note": "Aims to reach an additional 110,000 people, 70,000 of them women; about 15% of the population is unbanked",
+    "text": "A World Bank loan to modernise the digital payments infrastructure, lower the cost of domestic and international transactions and align Montenegro with the Single Euro Payments Area. Wider access to accounts and cheaper payments serve the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/07/28/world-bank-supports-montenegro-in-expanding-access-to-digital-financial-services"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Energy Sector Decarbonization Project",
+    "detail": "World Bank · Approved 4 December 2024",
+    "amount": "$20.2M",
+    "money": true,
+    "text": "Cleaner power and energy efficiency.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P505964",
+    "note": "World Bank project P505964"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "First Resilient Fiscal and Sustainable Development DPF",
+    "detail": "World Bank · Approved 4 October 2024",
+    "amount": "$86.6M",
+    "money": true,
+    "text": "Budget support for fiscal and sustainable development reforms.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178646",
+    "note": "World Bank project P178646"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Reform and Growth Facility (EU Growth Plan)",
+    "detail": "European Commission · Reform Agenda approved October 2024 · pre-financing of €26.8 million · €44.2 million released on 20 May 2026",
+    "amount": "€383.5M",
+    "money": true,
+    "text": "Grants and concessional loans from the EU paid against reform steps completed under Montenegro’s Reform Agenda, up to €383 million by 2027. Of the €44.2 million released on 20 May 2026, €20.6 million went to the state budget and the rest to investment projects through the Western Balkans Investment Framework, which also carried the energy infrastructure part of the pre-financing. It supports the public finances as a whole and the energy standard.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/montenegro/montenegro-receives-pre-financing-eu-growth-plan_en",
+    "note": "The Facility has an envelope of €6 billion for the Western Balkans; Montenegro had received €89.3 million by 20 May 2026"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Credit lines for SMEs in renewable energy and energy efficiency",
+    "detail": "European Investment Bank · signed 11 May 2026 · loan to the Development Bank of Montenegro",
+    "amount": "€50M",
+    "money": true,
+    "note": "One of the operations signed on 11 May 2026, worth more than €250 million in all",
+    "text": "An EIB loan to the Development Bank of Montenegro for new credit lines to small and medium-sized enterprises that carry out renewable energy and energy efficiency projects. It serves the energy and livelihood standards and the energy security of the country.",
+    "by": [
+     "European Investment Bank",
+     "Development Bank of Montenegro"
+    ],
+    "url": "https://www.gov.me/en/article/spajic-calvino-launch-of-investments-worth-more-than-eur250-million-for-healthcare-rail-transport-energy-security-and-support-for-montenegros-european-path"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Equipping healthcare facilities in Montenegro",
+    "detail": "European Investment Bank · project 20250290 · signed 22 April 2026 · total cost €115 million · loan to the Ministry of Health, launched on 11 May 2026",
+    "amount": "€27M",
+    "money": true,
+    "note": "New medical technology for more than 30 public hospitals and clinics",
+    "text": "An EIB loan within a €115 million programme that includes a new general hospital in Pljevlja, a new health centre in Podgorica, a haematology clinic at the Clinical Center of Montenegro and upgraded medical equipment for more than 30 public healthcare institutions. It serves the health standard.",
+    "by": [
+     "European Investment Bank",
+     "Ministry of Health"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250290"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "220 kV transmission line to Albania and Bosnia and Herzegovina",
+    "detail": "EBRD · EBRD news, 2026 · loan to Crnogorski elektroprenosni sistem (CGES) · guarantee from the Ministry of Finance",
+    "amount": "€15M",
+    "money": true,
+    "note": "Up to €15 million; expected to roughly double the corridor’s capacity to about 600 MW",
+    "text": "An EBRD loan to the national transmission operator to upgrade a 220 kV overhead line linking Montenegro with Albania and Bosnia and Herzegovina. A stronger grid serves the energy standard and the integration of renewable power.",
+    "by": [
+     "EBRD",
+     "CGES"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-upgrade-of-montenegro-s-electricity-transmission-netw.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Healthcare system loan",
+    "detail": "Council of Europe Development Bank · approved 5 April 2025 · signed 17 October 2025 · in support of the Health Strategy 2023–2027",
+    "amount": "€83M",
+    "money": true,
+    "note": "Expected to meet the needs of 250,000 patients",
+    "text": "A CEB loan to Montenegro for a new general hospital in Pljevlja, a health centre in the City Quart area of Podgorica, a haematology clinic at the Clinical Centre of Montenegro and MRI, CT and PET-CT scanners. It targets vulnerable and underserved groups, among them low-income households, rural communities, displaced persons and persons with disabilities, and serves the health standard.",
+    "by": [
+     "Council of Europe Development Bank"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-montenegro-sign-83-million-euros-loan-to-strengthen-the-countrys-healthcare-system/"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Gvozd wind farm expansion",
+    "detail": "EBRD · committed in 2025 · additional loan for three turbines · developed by Elektroprivreda Crne Gore (EPCG) and its subsidiaries · first loan signed in 2023",
+    "amount": "€26M",
+    "money": true,
+    "note": "Capacity rises from 55 MW to 75 MW, enough for more than 35,000 households",
+    "text": "An additional EBRD loan for three more wind turbines at Gvozd, the wind farm of the national power utility, with full commissioning expected by the end of 2026. It adds clean generation and serves the energy standard.",
+    "by": [
+     "EBRD",
+     "Elektroprivreda Crne Gore"
+    ],
+    "url": "https://ebrd.com/home/news-and-events/news/2025/ebrd-backs-expansion-of-montenegro-wind-farm-with-additional--26.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Digitalisation of the electricity distribution system",
+    "detail": "EBRD · committed in 2025 · national electricity distribution system",
+    "amount": "€35M",
+    "money": true,
+    "note": "One of 18 EBRD projects in Montenegro in 2025, worth €215 million in all",
+    "text": "An EBRD loan for the digitalisation of the national electricity distribution system, for greater reliability and safety and the integration of renewable energy. It serves the energy standard.",
+    "by": [
+     "EBRD"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-investment-in-montenegro.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Water supply and wastewater in Kolašin, Rožaje and Mojkovac",
+    "detail": "EIB Global · EU grant through the Western Balkans Investment Framework · signed 10 March 2025 in Podgorica · with a €10 million EIB loan signed earlier",
+    "amount": "€23.5M",
+    "money": true,
+    "note": "For about 30,000 people; the same page also gives the grant as €22.5 million",
+    "text": "An EU grant agreement, signed with EIB Global and the Ministry of Ecology, Sustainable Development and Northern Region Development, for sustainable water supply and wastewater systems in three northern municipalities. It serves the water and shelter standards; shelter, measured by safely managed sanitation, is the standard furthest from reach.",
+    "by": [
+     "European Union",
+     "European Investment Bank"
+    ],
+    "url": "https://wbif.eu/news-details/montenegro-receives-23-million-grant-enhance-sustainable-water-use-and-climate-resilience"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Modernisation of the Perućica and Pljevlja 2 substations",
+    "detail": "Agence Française de Développement · signed 28 July 2026 · sovereign-guaranteed loan to CGES · guarantee agreement signed by the Minister of Finance",
+    "amount": "€25M",
+    "money": true,
+    "note": "A planned €8.5 million grant from the Western Balkans Investment Framework is part of the financing plan",
+    "text": "An AFD loan to the national transmission operator to modernise two substations; the Perućica upgrade will allow up to 350 MW of hydropower into the grid and Pljevlja 2 reinforces trans-Balkan links. It serves the energy standard and the gradual move away from coal.",
+    "by": [
+     "Agence Française de Développement",
+     "CGES"
+    ],
+    "url": "https://cges.me/en/vijest-i-dogadjaj/afd-odobrio-kredit-crnogorskom-elektroprenosnom-sistemu-cges-za-podrsku-modernizaciji-elektroenergetske-mreze-i-energetskoj-tranziciji/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Development Policy Loan, second tranche",
+    "detail": "Agence Française de Développement · signed 4 June 2026 in Cetinje by the Minister of Finance · structured in partnership with the World Bank",
+    "amount": "€100M",
+    "money": true,
+    "note": "An AFD grant of up to €290,000 for the distribution operator CEDIS was signed the same day",
+    "text": "Budget support from France for reforms in waste management, renewable energy, sustainable forestry, pollution reduction and climate resilience, linked to Chapter 27 of the EU accession negotiations. It supports the public finances as a whole and reforms that serve the energy standard.",
+    "by": [
+     "France",
+     "Agence Française de Développement"
+    ],
+    "url": "https://www.gov.me/en/article/spajic-and-macron-france-stands-with-montenegro-cooperation-brings-projects-worth-more-than-eur1-billion"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Ulcinj wastewater treatment plant",
+    "detail": "KfW and the European Union · WBIF grant agreement signed 16 October 2025 · works began 17 October 2025 · EU grant of €31 million · KfW loan of over €26 million · national contributions",
+    "amount": "€61.8M",
+    "money": true,
+    "note": "Capacity of 60,000 population equivalent; it will end the discharge of untreated effluent into the Adriatic Sea",
+    "text": "The total estimated investment in a wastewater treatment plant for Ulcinj, financed by an EU grant through the Western Balkans Investment Framework, a KfW loan and national contributions. It serves the shelter standard, measured by safely managed sanitation, the standard furthest from reach.",
+    "by": [
+     "KfW",
+     "European Union",
+     "Municipality of Ulcinj"
+    ],
+    "url": "https://wbif.eu/news-details/ulcinj-wastewater-treatment-plant-project-breaks-ground"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Energy efficiency in public buildings",
+    "detail": "KfW and the European Union · WBIF news of 11 September 2025 · KfW loan of €45 million · EU grant of nearly €4.8 million · elementary schools in Berane and Bijelo Polje",
+    "amount": "€45M",
+    "money": true,
+    "note": "Part of the Promotion of Energy Efficiency in Public Buildings programme",
+    "text": "A KfW loan, with an EU grant through the Western Balkans Investment Framework, for energy efficiency upgrades to public buildings, among them three elementary schools in Berane and Bijelo Polje. Energy-efficient schools serve the education and energy standards.",
+    "by": [
+     "KfW",
+     "European Union"
+    ],
+    "url": "https://wbif.eu/news-details/eu-supported-investments-energy-efficient-schools-montenegro"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Development Policy Loan for environment and climate reforms, 2024",
+    "detail": "Agence Française de Développement · concluded with the Ministry of Finance in 2024",
+    "amount": "€50M",
+    "money": true,
+    "note": "Complemented by the €100 million second tranche of June 2026",
+    "text": "Budget support from France concluded in 2024 for reforms in environmental protection and climate change. It supports the public finances as a whole.",
+    "by": [
+     "France",
+     "Agence Française de Développement"
+    ],
+    "url": "https://www.gov.me/en/article/spajic-and-macron-france-stands-with-montenegro-cooperation-brings-projects-worth-more-than-eur1-billion"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Loans for SMEs, women, youth and homes, NLB Banka Podgorica",
+    "detail": "EBRD · 3 June 2026 · four senior unsecured loans: SMEs €7 million, Women in Business €2 million, Youth in Business €2 million, mortgages €7 million · EU support through EFSD+",
+    "amount": "€18M",
+    "money": true,
+    "note": "A share is expected to fund energy-efficient investments and green mortgages",
+    "text": "An EBRD package to NLB Banka Podgorica for loans to small businesses, to women- and youth-led businesses and for long-term residential mortgages, partly backed by EU risk-sharing instruments. It serves the livelihood and shelter standards.",
+    "by": [
+     "EBRD",
+     "European Union",
+     "NLB Banka Podgorica"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-boost-access-to-finance-in-montenegro.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Go Digital loan, Addiko Bank Podgorica",
+    "detail": "EBRD · 26 February 2026 · Go Digital in the Western Balkans · EU grant incentives of 10% of sub-loans and technical assistance through the WBIF",
+    "amount": "€2M",
+    "money": true,
+    "note": "Up to €2 million; open to women-led businesses",
+    "text": "An EBRD loan to Addiko Bank Podgorica for small and medium-sized enterprises investing in digitalisation, green technologies and competitiveness. It serves the livelihood standard.",
+    "by": [
+     "EBRD",
+     "European Union",
+     "Addiko Bank Podgorica"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-expand-sme-support-in-montenegro.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Loan to MFI Alter Modus for micro-enterprises",
+    "detail": "Council of Europe Development Bank · approved 5 April 2025 · co-finances the loan portfolio of the borrower · supporting jobs and economic and financial inclusion",
+    "amount": "€10M",
+    "money": true,
+    "note": "For micro-entrepreneurs, micro-enterprises and farmers",
+    "text": "A CEB loan to Alter Modus, a microfinance institution, to co-finance its lending to entrepreneurs, micro-enterprises and farmers in Montenegro. It serves the livelihood standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Alter Modus"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/supporting-micro-enterprises-in-montenegro/"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Green loans for SMEs and homes, CKB",
+    "detail": "EBRD · 13 March 2025 · up to €7 million for SMEs and up to €5 million for homeowners · grant incentives from the EU and Japan",
+    "amount": "€12M",
+    "money": true,
+    "note": "Homeowners can receive cashback grants of up to 20% of the loan value",
+    "text": "An EBRD loan to Crnogorska Komercijalna Banka, the largest bank in the country, for green investments by small businesses and for thermal insulation and other green technologies in homes. It serves the energy, shelter and livelihood standards.",
+    "by": [
+     "EBRD",
+     "European Union",
+     "Crnogorska Komercijalna Banka"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2025/ebrd-and-donors-support-greener-businesses-and-homes-in-monteneg.html"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "SDR 60.5M",
+    "money": true,
+    "title": "IMF emergency support for COVID-19",
+    "text": "Announced on 24 June 2020: the IMF Executive Board approved SDR 60.5 million (about US$83.7 million or €74 million) under the Rapid Financing Instrument.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/News/Articles/2020/06/24/pr20246-montenegro-imf-executive-board-approves-us-83-7m-emergency-support-combat-covid19"
+   },
+   {
+    "year": "2024",
+    "figure": "$750M",
+    "money": true,
+    "title": "A bond on the international market",
+    "text": "The State issued a $750 million bond on the international market in 2024, equivalent to €687.76 million after a hedging arrangement, as the Report on Public Debt records.",
+    "source": "Government of Montenegro",
+    "url": "https://www.gov.me/en/article/press-release-from-the-74th-cabinet-session"
+   },
+   {
+    "year": "2024",
+    "figure": "€80M",
+    "money": true,
+    "title": "Budget support for fiscal resilience",
+    "text": "Approved on 4 October 2024: the First Resilient Fiscal and Sustainable Development Policy Financing, for enhanced revenues, spending oversight and reduced fiscal risks.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/04/world-bank-s-new-project-will-support-fiscal-stability-and-sustainable-development-of-montenegro"
+   },
+   {
+    "year": "2025",
+    "figure": "€83M",
+    "money": true,
+    "title": "A new hospital for Pljevlja",
+    "text": "Signed on 17 October 2025 for the 2023–2027 Health Strategy, including a new General Hospital in Pljevlja, a Health Centre in Podgorica and a Haematology Clinic.",
+    "source": "Council of Europe Development Bank",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-montenegro-sign-83-million-euros-loan-to-strengthen-the-countrys-healthcare-system/"
+   },
+   {
+    "year": "2026",
+    "figure": "€40M",
+    "money": true,
+    "title": "A waste centre for Nikšić",
+    "text": "Approved on 27 March 2026: a Regional Waste Management Center in Nikšić for more than 75,000 people and remediation of approximately 11 hectares at the former KAP site.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/28/world-bank-supports-waste-management-reform-in-montenegro"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "61.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-montenegro-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-montenegro-300x225.jpg",
+    "alt": "Beech and pine forest around a still mountain lake below misty limestone peaks in northern Montenegro"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "61.8%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-montenegro-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-montenegro-300x225.jpg",
+    "alt": "A concrete arch hydroelectric dam in a limestone canyon with a turquoise reservoir and power lines on the slopes, Montenegro"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "14.4%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-montenegro-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-montenegro-300x225.jpg",
+    "alt": "The walled old town of Kotor with terracotta roofs on the Bay of Kotor between steep mountains, Montenegro"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "9.7%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-montenegro-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-montenegro-300x225.jpg",
+    "alt": "A lit ferry moored at a stone quay at dusk on the Montenegrin coast, travellers walking in the distance below the mountains"
+   },
+   {
+    "name": "The People",
+    "figure": "623,129",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-montenegro-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-montenegro-300x225.jpg",
+    "alt": "A tree-lined pedestrian street with café terraces in Podgorica at dusk, mountains on the horizon, Montenegro"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-18",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "AI chatbot on social protection rights",
+    "who": "Centres for Social Work",
+    "status": "In use",
+    "text": "An AI chatbot on the portal of the Centres for Social Work answers frequent questions on social and child protection rights and material benefits, 24 hours a day.",
+    "source": "Government of Montenegro, 31 December 2024",
+    "url": "https://www.gov.me/clanak/na-portalu-ju-centara-za-socijalni-rad-uveden-virtuelni-asistent"
+   },
+   {
+    "standard": "Enablers",
+    "name": "Superslužbenik, the city’s AI assistant",
+    "who": "Capital City of Podgorica",
+    "status": "Pilot",
+    "text": "In testing on the ePodgorica portal, the Capital City’s AI assistant answers questions on city services, shows where a bus is on a map and replies by voice.",
+    "source": "Capital City of Podgorica, 31 July 2026",
+    "url": "https://podgorica.me/ai-asistent-glavnog-grada-dobio-nove-funkcionalnosti/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Montenegro.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Seljak.me",
+    "text": "A web and mobile e-marketplace that links Montenegrin farmers with consumers, free to list on and funded by advertising rather than commissions on sales, with about 20,000 registered farmers and some 692,000 users between June 2025 and June 2026.",
+    "source": "FAO, 2026",
+    "url": "https://agritechobservatory.review.fao.org/ar/seljakme"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Alter Modus",
+    "text": "A microfinance institution that lends to entrepreneurs, micro-enterprises and farmers in Montenegro, for which the Council of Europe Development Bank approved a €10 million loan in April 2025 to co-finance its loan portfolio.",
+    "source": "CEB, 2025",
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/supporting-micro-enterprises-in-montenegro/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Mondo Bianco",
+    "text": "A laundry founded as a social enterprise by Caritas Bar, alongside its Script print shop and Most toy workshop, that trains and employs people with disabilities.",
+    "source": "CGO, 2024",
+    "url": "https://media.cgo-cce.org/2024/11/Social-entrepreneurship.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Nova šansa",
+    "text": "A non-profit in Herceg Novi that runs a digital printing business with vocational training, financed partly by its own service income.",
+    "source": "COSV, 2024",
+    "url": "https://www.cosv.org/wp-content/uploads/2025/07/FS_SSE_ENG.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Zračak Nade",
+    "text": "An association of parents of children with developmental disabilities in Pljevlja that runs a printing service to train and employ people with disabilities.",
+    "source": "COSV, 2024",
+    "url": "https://www.cosv.org/wp-content/uploads/2025/07/FS_SSE_ENG.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Association for Assistance to Persons with Mental and Physical Disabilities, Nikšić",
+    "text": "An association in Nikšić that earns income for its work with people with mental and physical disabilities by selling decorative items and souvenirs and through its hair salon, Status.",
+    "source": "COSV, 2024",
+    "url": "https://www.cosv.org/wp-content/uploads/2025/07/FS_SSE_ENG.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "49.1%",
+  "gap_text": "Of Montenegrins lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 89.6,
+   "display": "89.6%",
+   "note": "Not food insecure; 10.4% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ME"
+  },
+  {
+   "name": "Water",
+   "value": 85.5,
+   "display": "85.5%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=ME"
+  },
+  {
+   "name": "Shelter",
+   "value": 50.9,
+   "display": "50.9%",
+   "note": "Safely managed sanitation; 8.8% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ME"
+  },
+  {
+   "name": "Energy",
+   "value": 73.0,
+   "display": "73%",
+   "note": "73% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ME"
+  },
+  {
+   "name": "Education",
+   "value": 84.2,
+   "display": "84.2",
+   "note": "84.2% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=ME"
+  },
+  {
+   "name": "Health",
+   "value": 70.0,
+   "display": "70",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MNE"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 80.0,
+   "display": "80%",
+   "note": "Above the national poverty line; 20% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ME"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-18",
+   "label": "18 Dec 2026",
+   "title": "€30 million in EU grants to support water network upgrades in three Montenegrin municipalities",
+   "highlight": "€30 million",
+   "url": "https://www.eib.org/en/press/all/2026-525-eur30-million-in-eu-grants-to-support-water-network-upgrades-in-three-montenegrin-municipalities",
+   "source": "European Investment Bank",
+   "dn": 247,
+   "dn_title": "EU grants €30 million, with EIB loans, for water networks in three Montenegrin towns",
+   "dn_figure": "€30m"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "World Bank approves 35 million euro loan for Montenegro water and sewerage",
+   "highlight": "35 million euro",
+   "url": "https://monte.business/world-bank-approves-35-million-euro-loan-for-montenegro-water-and-sewerage/",
+   "source": "Montenegro Business",
+   "dn": 153,
+   "dn_title": "World Bank approves €35 million for Montenegro’s water and wastewater services",
+   "dn_figure": "EUR 35m"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+   "highlight": "US$1.85 billion+",
+   "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+   "source": "OPEC Fund",
+   "dn": 270,
+   "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+   "dn_figure": "US$1.85bn+"
+  },
+  {
+   "date": "2026-12-04",
+   "label": "4 Dec 2026",
+   "title": "EU releases almost 338 million euros to Albania, Montenegro and North Macedonia",
+   "highlight": "338 million euros",
+   "url": "https://europeanwesternbalkans.com/2026/12/04/eu-releases-almost-338-million-euros-to-albania-montenegro-and-north-macedonia/",
+   "source": "European Western Balkans",
+   "dn": 144,
+   "dn_title": "EU releases €337.2 million to Albania, Montenegro and North Macedonia for reforms",
+   "dn_figure": "EUR 337.2m"
+  },
+  {
+   "date": "2026-07-28",
+   "label": "28 Jul 2026",
+   "title": "AFD grants a loan to Montenegro’s Transmission System Operator CGES to support grid modernization and energy transition",
+   "highlight": "",
+   "url": "https://cges.me/en/vijest-i-dogadjaj/afd-odobrio-kredit-crnogorskom-elektroprenosnom-sistemu-cges-za-podrsku-modernizaciji-elektroenergetske-mreze-i-energetskoj-tranziciji/",
+   "source": "CGES"
+  },
+  {
+   "date": "2026-07-09",
+   "label": "9 Jul 2026",
+   "title": "EBRD backs safer roads in Montenegro with €30 million loan",
+   "highlight": "€30 million",
+   "url": "https://www.developmentaid.org/news-stream/post/208607/ebrd-backs-safer-roads-in-montenegro-with-e30-million-loan",
+   "source": "DevelopmentAid"
+  },
+  {
+   "date": "2026-06-05",
+   "label": "5 Jun 2026",
+   "title": "France continues to support Montenegro’s Green Transition: €100 million financing signed to support EU reforms and convergence",
+   "highlight": "€100 million",
+   "url": "https://capvert.afd.fr/en/press-releases/france-continues-support-montenegros-green-transition-eur100-million-financing",
+   "source": "AFD"
+  },
+  {
+   "date": "2026-05-20",
+   "title": "Commission releases 158.9 million euros to Albania, Montenegro and North Macedonia",
+   "highlight": "",
+   "url": "https://europeanwesternbalkans.com/2026/05/20/commission-releases-158-9-million-euros-to-albania-montenegro-and-north-macedonia/",
+   "source": "European Western Balkans",
+   "label": "20 May 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T11:44Z",
+ "reviewed": "2026-11-19T07:35Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/me.svg",
+   "alt": "The flag of Montenegro: red with a golden border, and at its centre the coat of arms, a golden double-headed eagle with a lion on its chest",
+   "flag": true
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The lion",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/montenegro-lion.svg",
+   "alt": "A lion passant, walking with one forepaw raised and its tufted tail held high, the lion on the eagle’s chest in the coat of arms, engraved in gold on deep teal",
+   "source": "Constitution of Montenegro, Article 4, WIPO Lex, 2007",
+   "url": "https://www.wipo.int/wipolex/en/text/187544"
+  },
+  {
+   "kicker": "1878",
+   "title": "13 July",
+   "mark": "13"
+  }
+ ],
+ "brief": {
+  "about": "The Montenegro Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Montenegro Blueprint · In brief",
+  "heading": "Credit from markets and partners. Shelter still out of reach.",
+  "text": "Montenegro finances its development with markets and partners. In 2024 the State issued a $750 million bond on the international market; on 4 October 2024 the World Bank approved an €80 million loan to support fiscal stability and sustainable development; and on 17 October 2025 Montenegro signed an €83 million loan with the Council of Europe Development Bank for its 2023–2027 Health Strategy, including a new General Hospital in Pljevlja. Of the BASE standards, food is closest to reach: 89.6% of Montenegrins are not moderately or severely food insecure (2023). Shelter is furthest from reach: 50.9% use safely managed sanitation (2024). The Blueprint: finance built on Montenegro’s forests, clean grid and visitors can bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Montenegro",
+   "url": "https://perfectnations.com/blueprints/montenegro/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Government of Montenegro, 2025 (Report on Public Debt as of 31 December 2024, adopted at the Cabinet session of 27 March 2025: a $750 million bond issued on the international market in 2024)",
+    "url": "https://www.gov.me/en/article/press-release-from-the-74th-cabinet-session"
+   },
+   {
+    "text": "World Bank, 2024 (Board approval on 4 October 2024 of an €80 million loan, the First Resilient Fiscal and Sustainable Development Policy Financing)",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/04/world-bank-s-new-project-will-support-fiscal-stability-and-sustainable-development-of-montenegro"
+   },
+   {
+    "text": "Council of Europe Development Bank, 2025 (€83 million loan signed on 17 October 2025 for the 2023–2027 Health Strategy, including a new General Hospital in Pljevlja)",
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-and-montenegro-sign-83-million-euros-loan-to-strengthen-the-countrys-healthcare-system/"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ME"
+   }
+  ],
+  "checked": "2026-12-18"
+ }
+}

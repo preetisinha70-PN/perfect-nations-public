@@ -1,0 +1,758 @@
+{
+ "nation": "Kiribati",
+ "page_version": "1.0",
+ "updated": "2026-12-24",
+ "steward": {
+  "name": "Teretia Tabwena",
+  "role": "Nation Steward of Kiribati"
+ },
+ "population": 136488,
+ "hero": {
+  "lead": "A nation of 136,000 on coral atolls spread across the central Pacific, where only one in seven has safely managed drinking water and the World Bank finances transport and resilience.",
+  "stats": [
+   {
+    "value": "8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "136,488",
+    "label": "People, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From desalinated water to Betio Hospital.",
+  "record": [
+   {
+    "value": "310%",
+    "money": false,
+    "text": "Revenue Equalization Reserve Fund closing balance, share of GDP, 2025: A$1,677 million, IMF staff, March 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/03/04/pr26070-kiribati-imf-staff-completes-2026-article-iv-consultation-to-kiribati"
+   },
+   {
+    "value": "38%",
+    "money": false,
+    "text": "Fishing revenue, share of GDP, 2025; 40% in 2024, IMF staff, March 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/03/04/pr26070-kiribati-imf-staff-completes-2026-article-iv-consultation-to-kiribati"
+   },
+   {
+    "value": "8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/KIR"
+   },
+   {
+    "value": "$110M",
+    "money": true,
+    "text": "IDA grant for the Kiritimati Infrastructure Project, airport and roads, approved December 2024",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/12/world-bank-supports-kiribati-in-transforming-kiritimati-island-into-new-center-of-growth"
+   },
+   {
+    "value": "$15M",
+    "money": true,
+    "text": "Second Resilient Growth Development Policy Operation with a catastrophe drawdown option, December 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-backs-kiribati-reforms-to-boost-financial-transparency-ensure-resilient-infrastructure-and-create-jobs"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Held",
+    "tone": "active",
+    "name": "Revenue Equalization Reserve Fund",
+    "detail": "Government of Kiribati · Closing balance A$1,600M in 2024 and A$1,677M in 2025 · 310% of GDP in 2025 · IMF staff, 4 March 2026",
+    "amount": "A$1,677M",
+    "money": true,
+    "note": "Withdrawals from the fund were 6% of GDP in 2025 and 7% in 2024, according to IMF staff",
+    "text": "Kiribati’s reserve fund, whose withdrawals helped finance an overall deficit of 14 percent of GDP in 2025. IMF staff recommend a withdrawal rule based on the fund’s balance and its integration into a strengthened medium-term fiscal framework. It is the buffer of the public finances on which the BASE standards depend.",
+    "by": [
+     "Government of Kiribati"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/03/04/pr26070-kiribati-imf-staff-completes-2026-article-iv-consultation-to-kiribati"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "South Tarawa Sanitation Project, financing approved in 2026",
+    "detail": "World Bank · IDA · Approved 9 November 2026 · Principal US$16,500,000 · Project P176478",
+    "amount": "$16.5M",
+    "money": true,
+    "note": "The World Bank lists the amount without its grant or credit terms; the project’s 2022 financing was US$19.49 million",
+    "text": "A World Bank financing of US$16.5 million, approved on 9 November 2026, for the South Tarawa Sanitation Project, which aims to increase access to improved sanitation in selected areas of South Tarawa and to strengthen the institutions that run it. Only 24.7% of people in Kiribati have safely managed sanitation (2024), and the project serves the shelter standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/Kiribati"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Regional Programmatic Approach on Climate Action (FP318)",
+    "detail": "Green Climate Fund · Asian Development Bank · Approved 29 October 2026 · GCF grant $250M of $1.06B in all, for 14 Pacific nations, Kiribati among them · Ten-year programme",
+    "amount": "",
+    "money": false,
+    "note": "No share for Kiribati is published; the GCF grant covers all 14 nations",
+    "text": "A ten-year regional programme, led by the Asian Development Bank, that combines a $250 million GCF grant with ADB grants, low-interest loans and other financing, $1.06 billion in all for 14 Pacific island economies. It finances climate-resilient roads, water supplies, power systems, coastal defences and urban infrastructure, with stronger financial management and long-term planning for vulnerable communities, which serve the water and energy standards and protect homes and livelihoods on the atolls.",
+    "by": [
+     "Green Climate Fund",
+     "Asian Development Bank"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp318"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Resilient Growth DPO with a Cat DDO",
+    "detail": "World Bank · IDA grant · Approved 16 December 2025 · $10M budget support and $5M contingent financing for disaster response",
+    "amount": "$15M",
+    "money": true,
+    "note": "About 5 percent of Kiribati’s 2025 GDP, according to the World Bank",
+    "text": "Budget support from the International Development Association for reforms that cut the time to publish audited government accounts from almost two years to six months, apply VAT fairly to imports, remove VAT from menstrual health products, strengthen the rules for state-owned enterprises and require elevated, cyclone-resistant foundations for new homes. Its catastrophe drawdown option releases funds quickly when disaster strikes, protecting public spending on the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-backs-kiribati-reforms-to-boost-financial-transparency-ensure-resilient-infrastructure-and-create-jobs"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Pacific Healthy Islands Transformation Project",
+    "detail": "World Bank · IDA grant for Kiribati $19.6M (national allocation $7.0M, GROW $12.6M) · Approved 9 September 2025 · With Fiji, Tonga and Tuvalu · Closing 28 August 2031",
+    "amount": "$19.6M",
+    "money": true,
+    "note": "Kiribati shares with Tuvalu a Centre of Excellence for Continuity of Care in Disparate Geographies",
+    "text": "A regional project to increase access to quality health services in participating Pacific Island countries, with a focus on the management of non-communicable diseases. In Kiribati it finances health workforce training, digital health and telehealth, and screening and follow-up for non-communicable diseases and cancer across the outer islands, which serves the health standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099081925133531738/pdf/BOSIB-d9529be1-d954-4d46-a0ff-c0bc15cfe0b7.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Adapting tuna-dependent Pacific Island communities and economies to climate change (FP259)",
+    "detail": "Green Climate Fund · Conservation International · Approved 20 February 2025 · Effective 9 May 2025 · GCF grant $107.4M of $157M for 14 Pacific nations, Kiribati among them · Completion 9 November 2031",
+    "amount": "",
+    "money": false,
+    "note": "No share for Kiribati is published; the GCF financing covers all 14 nations",
+    "text": "A regional programme to build the resilience of tuna-dependent economies and communities by improving access to tuna for coastal and urban communities, through fish aggregating devices, fisher training, better post-harvest handling, market opportunities and science-based tuna forecasting. It addresses food insecurity and the economic risks of climate change, which serves the food and livelihood standards.",
+    "by": [
+     "Green Climate Fund",
+     "Conservation International"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp259"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Kiritimati Infrastructure Project",
+    "detail": "World Bank · IDA grant E391-KI · Approved 13 December 2024 · First restructuring requested 25 November 2025, adding equipment for Bonriki International Airport within the same budget · Closing 31 March 2031",
+    "amount": "$110M",
+    "money": true,
+    "note": "USD 110 million (AUD 175 million), the World Bank’s grant for Kiritimati Island",
+    "text": "A grant from the International Development Association for runway repairs and safety works at Cassidy International Airport and upgrades to the road network of Kiritimati Island, with a contingent emergency response component for disaster response and recovery. Safer, climate-resilient connections link the island to markets, work and services, which serves the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P506425"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Outer Islands Transport Infrastructure, additional financing",
+    "detail": "World Bank · Approved 8 April 2024",
+    "amount": "$10M",
+    "money": true,
+    "text": "Wharves and roads for the outer islands.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181658"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "First Resilient Growth DPO with a Cat DDO",
+    "detail": "World Bank · Approved 30 November 2023",
+    "amount": "$10M",
+    "money": true,
+    "note": "Followed by the Second Resilient Growth DPO with a Cat DDO, approved in December 2025",
+    "text": "Budget support with funds that release when disaster strikes.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177794"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "South Tarawa Sanitation Project",
+    "detail": "World Bank · SDR 14.1M · Signed 13 June 2022 · Effective 6 September 2022 · Closing 31 May 2028 · Mid-term review September 2025",
+    "amount": "$19.49M",
+    "money": true,
+    "note": "Valued at US$19.36 million on 17 September 2025, according to the World Bank",
+    "text": "A World Bank project to increase access to improved sanitation in selected areas of South Tarawa and strengthen the institutions that run it, through household sewer connections, onsite sanitation, communal toilets and the rehabilitation of 13.76 kilometres of sewer pipeline and 20 pumping stations. At the mid-term review in September 2025 its target was safely managed sanitation for 14,542 people, which serves the shelter standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099101825082550593/pdf/P176478-df402d58-58ba-4ffa-999a-8d25361a6bfc.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Kiribati Outer Islands Resilience and Adaptation Project",
+    "detail": "World Bank · IDA · Approved 13 May 2022 · Effective 15 August 2022 · Closing 31 August 2028",
+    "amount": "$20M",
+    "money": true,
+    "note": "11,744 people, 5,906 of them women, benefited from its climate resilience subprojects by 21 May 2026",
+    "text": "A World Bank project that expands basic infrastructure and services on the outer islands and strengthens risk-informed spatial planning and asset management. Its climate resilience subprojects reached 11,744 people by May 2026, against a target of 14,000, protecting the services on which the BASE standards depend beyond South Tarawa.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099061726024039984/pdf/P176702-2db64063-d782-4bb6-8f91-26a4b18ffbbf.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Pacific Regional Energy Security Emergency Assistance Project",
+    "detail": "Asian Development Bank · Grant to Kiribati · Announced 12 October 2026 · $40.1M in all for Kiribati, Tonga and Tuvalu",
+    "amount": "$12.77M",
+    "money": true,
+    "note": "Tonga receives $15.39M and Tuvalu $11.94M",
+    "text": "Emergency grant financing to help Kiribati manage its exposure to fuel price volatility amid the crisis in the Middle East. It protects the energy standard when fuel prices rise.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/amid-middle-east-crisis-adb-supports-energy-security-pacific-40-1-million"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Climate-Resilient Health Infrastructure and Systems Project, additional financing",
+    "detail": "Asian Development Bank · Asian Development Fund grant · Approved with effect from 29 June 2026 · Announced 30 June 2026",
+    "amount": "$11M",
+    "money": true,
+    "note": "Complements New Zealand’s financing for the hospital’s initial construction",
+    "text": "Grant financing to complete the construction of the new Betio Hospital, which will offer modern diagnostic, surgical and specialist services to the people of South Tarawa and to patients from the outer islands. It serves the health standard.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-11-million-grant-boost-health-services-kiribati"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Sustainable and Inclusive Economic Recovery Program, subprogram 2",
+    "detail": "Asian Development Bank · Policy-based grant from the Asian Development Fund · Announced 2 December 2025 · Parallel cofinancing from the European Union, Australia, New Zealand and the World Bank",
+    "amount": "$10M",
+    "money": true,
+    "note": "Policy-based grants go to countries facing a financing gap in their annual budget",
+    "text": "Budget support for reforms that modernise public financial management, broaden the tax base, strengthen oversight of state-owned enterprises, update the legal framework of the digital economy and raise budget transparency, with a fisheries and ocean resource management policy and a SafeNet database on gender-based violence. Sounder public finances sustain spending on the BASE standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-10-million-grant-boost-sustainable-growth-and-ocean-conservation-kiribati"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Equitable Access to Quality Education Project",
+    "detail": "Asian Development Bank · Asian Development Fund grant · Announced 29 October 2025 · With $5M from the Global Partnership for Education",
+    "amount": "$30M",
+    "money": true,
+    "note": "Supplemented by $5 million in cofinancing from the Global Partnership for Education",
+    "text": "Grant financing for modern, disaster-resilient classrooms, recreational facilities and dormitories, vehicles for student transport, digital technology in the curriculum and teacher training, so that more children, especially in outer island communities, finish school. It serves the education standard.",
+    "by": [
+     "Asian Development Bank",
+     "Global Partnership for Education"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-30-million-grant-transform-education-access-kiribati"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "South Tarawa Renewable Energy Project (Phase 2)",
+    "detail": "Asian Development Bank · Grant 1010-KIR $24.9M · Approved 10 December 2024 · Signed 11 December 2024 · Effective 31 March 2025 · $0.5M from the Ireland Trust Fund",
+    "amount": "$24.9M",
+    "money": true,
+    "note": "Indicatively 4 MW of floating solar in Betio and a 3 MVA / 3 MWh battery in Bonriki",
+    "text": "Grant financing for climate-adapted floating solar power in Betio and battery energy storage in Bonriki, adding renewable electricity to the South Tarawa grid. It serves the energy standard.",
+    "by": [
+     "Asian Development Bank",
+     "Ireland Trust Fund"
+    ],
+    "url": "https://www.adb.org/projects/49450-030/main"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "South Tarawa Water Supply Project",
+    "detail": "Asian Development Bank · ADF $13M and GCF $28.63M approved 30 August 2019 · World Bank $12.96M · Additional financing ADF $20M and GEF LDCF $4.59M approved 13 December 2022 · McKenzie desalination plant commissioned 14 April 2025 · Closing 30 December 2029",
+    "amount": "$79.2M",
+    "money": true,
+    "note": "The sum of the five active grants on the ADB project page; ADB expects the Betio desalination plant to be commissioned by 2028",
+    "text": "Grants for a climate-resilient, low-carbon water supply for South Tarawa, sourced from seawater desalination, with a solar photovoltaic facility. The McKenzie desalination plant, commissioned on 14 April 2025, now supplies potable water to residents of South Tarawa. It serves the water standard, the furthest from reach in Kiribati.",
+    "by": [
+     "Asian Development Bank",
+     "Green Climate Fund",
+     "World Bank",
+     "Global Environment Facility"
+    ],
+    "url": "https://www.adb.org/projects/49453-002/main"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Virgin coconut oil processing plants, Nonouti and Teraina",
+    "detail": "Government of India · India-UN Development Partnership Fund · Implemented by UNDP · Launched 1 September 2026 · Technical assistance 2026–2027",
+    "amount": "$900K",
+    "money": true,
+    "note": "Local farmers, women’s cooperatives and rural enterprises are the direct beneficiaries, according to the High Commission of India",
+    "text": "A contribution from India through the India-UN Development Partnership Fund, carried out by UNDP, that establishes two virgin coconut oil processing plants on the outer islands of Nonouti and Teraina, with training and capacity building. It adds value to the coconut harvest of outer-island farmers and women’s cooperatives, which serves the livelihood standard.",
+    "by": [
+     "Government of India",
+     "UNDP"
+    ],
+    "url": "https://www.indiainfiji.gov.in/section/press-releases/launch-of-the-virgin-coconut-oil-vco-project-in-the-outer-islands-of-kiribati/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Australian development assistance, 2026–27",
+    "detail": "Australian Government · Total ODA budget estimate 2026–27 · A$39.5M in 2025–26 · Country program A$26.1M in each year",
+    "amount": "A$39.3M",
+    "money": true,
+    "note": "Australia is Kiribati’s largest bilateral aid donor, according to DFAT",
+    "text": "Australia’s total official development assistance to Kiribati in its 2026–27 development budget. Its programme invests up to A$50 million over 2024 to 2034 in teacher training and learning environments, strengthens the health system and supplies water tanks within a food security initiative, which serve the education, health, water and food standards.",
+    "by": [
+     "Australia",
+     "Department of Foreign Affairs and Trade"
+    ],
+    "url": "https://www.dfat.gov.au/sites/default/files/oda-development-budget-summary-2026-27.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Economic and Social Development Programme (Road Maintenance Equipment)",
+    "detail": "Government of Japan · Exchange of Notes signed in Tarawa 17 December 2025 · Grant aid up to ¥400 million",
+    "amount": "¥400M",
+    "money": true,
+    "note": "Road rollers, compressors and asphalt spreaders",
+    "text": "Grant aid for equipment to repair road surfaces damaged by frequent flooding from heavy rain and seawater inundation linked to rising sea levels, strengthening roads and extending their lifespan. Roads that stay open keep people connected to work, markets and services, which serves the livelihood standard.",
+    "by": [
+     "Japan"
+    ],
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_01933.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Economic and Social Development Programme (Infrastructure Development Equipment)",
+    "detail": "Government of Japan · Exchange of Notes signed in Tarawa 28 January 2025 · Grant aid up to ¥236 million",
+    "amount": "¥236M",
+    "money": true,
+    "note": "Motor graders and wheel rollers for Kiritimati (Christmas Island), Teraina and Tabuaeran",
+    "text": "Grant aid for infrastructure development equipment for the Line Islands, to support development beyond the Gilbert Islands, where population and resources are concentrated, and to correct regional disparities. It serves the livelihood standard in the outer islands.",
+    "by": [
+     "Japan"
+    ],
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_00950.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Approved",
+    "tone": "active",
+    "name": "New Zealand International Development Cooperation, 2024–27",
+    "detail": "Ministry of Foreign Affairs and Trade · Approved funding for 1 July 2024 to 30 June 2027 · Plan target for Kiribati",
+    "amount": "NZ$100.13M",
+    "money": true,
+    "note": "New Zealand financed the initial construction of the new Betio Hospital",
+    "text": "New Zealand’s approved development cooperation for Kiribati over the three years to June 2027. It financed the initial construction of the new Betio Hospital, which ADB financing now completes, and cofinances ADB’s Sustainable and Inclusive Economic Recovery Program, which serve the health standard and the public finances.",
+    "by": [
+     "New Zealand",
+     "Ministry of Foreign Affairs and Trade"
+    ],
+    "url": "https://www.mfat.govt.nz/en/aid-and-development/our-approach-to-aid/where-our-funding-goes/our-planned-idc-expenditure"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Kiribati Threshold Program (labour mobility)",
+    "detail": "Millennium Challenge Corporation · Signed and in force 25 September 2023 · MANIM Project $25.9M · Amendment 1 dated 1 September 2026",
+    "amount": "$29.1M",
+    "money": true,
+    "note": "Financial figures on the MCC page are as of 30 June 2025",
+    "text": "A United States grant for labour mobility: youth skills camps and scholarships that equip young I-Kiribati with work-readiness skills, capacity building for the responsible ministry, and the protection of workers employed overseas. Safe, well-prepared work abroad brings income home, which serves the livelihood standard.",
+    "by": [
+     "Millennium Challenge Corporation",
+     "United States"
+    ],
+    "url": "https://www.mcc.gov/where-we-work/program/kiribati-threshold-program/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$13M",
+    "money": true,
+    "title": "Desalinated water for South Tarawa",
+    "text": "ADB’s grant and $28.63M from the Green Climate Fund, both approved on 30 August 2019; the McKenzie desalination plant was commissioned on 14 April 2025.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/projects/49453-002/main"
+   },
+   {
+    "year": "2020",
+    "figure": "$8M",
+    "money": true,
+    "title": "Solar power for South Tarawa",
+    "text": "An ADB grant approved on 26 November 2020, with $2M from New Zealand and $3.7M from the Strategic Climate Fund, to scale up solar power generation in Kiribati.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/projects/49450-021/main"
+   },
+   {
+    "year": "2023",
+    "figure": "$10M",
+    "money": true,
+    "title": "Resilient growth, ready for disaster",
+    "text": "Approved by the World Bank’s Board in November 2023: a US$8 million development policy grant and US$2 million available immediately in a major crisis or natural disaster.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/11/30/world-bank-boost-for-kiribati-s-economic-and-climate-resilience"
+   },
+   {
+    "year": "2024",
+    "figure": "$110M",
+    "money": true,
+    "title": "A safer runway for Kiritimati",
+    "text": "An IDA grant approved on 13 December 2024 to remediate the runway of Cassidy International Airport and rehabilitate the road linking London and Tabwakea.",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/099121525011519679/pdf/P506425-70aaa24b-f18f-4111-9c09-e0a666bff1f1.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$30M",
+    "money": true,
+    "title": "Disaster-resilient classrooms and dormitories",
+    "text": "An Asian Development Fund grant approved in October 2025, with $5M from the Global Partnership for Education, for classrooms, dormitories and teacher training.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-30-million-grant-transform-education-access-kiribati"
+   },
+   {
+    "year": "2026",
+    "figure": "$11M",
+    "money": true,
+    "title": "Completing the new Betio Hospital",
+    "text": "An ADB grant approved in June 2026 to help complete the new Betio Hospital, complementing New Zealand’s financing for its initial construction.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-11-million-grant-boost-health-services-kiribati"
+   }
+  ],
+  "lead": "Six landmarks in how grants finance Kiribati’s development, from 2019 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "136,488",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "34.4% are under fifteen: a young nation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-kiribati-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-kiribati-300x225.jpg",
+    "alt": "A palm-lined coastal road beside the lagoon on South Tarawa, Kiribati, in late-afternoon light"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "5.9%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-kiribati-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-kiribati-300x225.jpg",
+    "alt": "A small harbour on Tarawa lagoon, Kiribati, at dusk, with a passenger boat at the quay and outrigger canoes on the sand"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "17.6%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2017",
+    "text": "Kiritimati’s lagoons and the Phoenix Islands: a small, distinctive visitor economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-kiribati-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-kiribati-300x225.jpg",
+    "alt": "The shallow turquoise lagoon and palm-fringed beach of Kiritimati, Kiribati, in bright tropical light"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "42%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Coconut and copra on four tenths of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-kiribati-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-kiribati-300x225.jpg",
+    "alt": "A coconut palm grove on a coral atoll in Kiribati, with copra drying on wooden racks and the lagoon beyond"
+   },
+   {
+    "name": "The Land",
+    "figure": "811 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Some 800 square kilometres of land across a vast ocean territory.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-kiribati-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-kiribati-300x225.jpg",
+    "alt": "An aerial view of a narrow palm-covered coral atoll in Kiribati curving around a turquoise lagoon in the deep blue Pacific"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Kiribati.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Kindling Kiribati",
+    "text": "A non-profit founded in 2018 that gives I-Kiribati women ten entrepreneurship classes and small business loans averaging about A$350, repaid in weekly group meetings with interest refunded in full when every payment is on time; in 2025 it made 195 loans worth A$53,913.60, it reports a repayment rate of 95.55%, and it has funded more than 350 small business loans since 2019.",
+    "source": "Kindling Kiribati, annual report 2025",
+    "url": "https://kindlingkiribati.org/wp-content/uploads/2026/02/2025-Annual-Report.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Teitoiningaina",
+    "text": "A Catholic women’s organisation that trains women in handicraft skills and runs a facility to which women from around Kiribati supply their handicraft products, giving them a steady source of income and preserving traditional crafts.",
+    "source": "Government of Kiribati, Beijing+30 report, 2024",
+    "url": "https://www.unwomen.org/sites/default/files/2024-09/b30_report_kiribati_en.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Water",
+  "gap": "84.9%",
+  "gap_text": "Of people in Kiribati lack safely managed drinking water.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 56.1,
+   "display": "56.1%",
+   "note": "Not food insecure; 43.9% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KI"
+  },
+  {
+   "name": "Water",
+   "value": 15.1,
+   "display": "15.1%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=KI"
+  },
+  {
+   "name": "Shelter",
+   "value": 24.7,
+   "display": "24.7%",
+   "note": "Safely managed sanitation; 5.9% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KI"
+  },
+  {
+   "name": "Energy",
+   "value": 24.0,
+   "display": "24%",
+   "note": "24% cook with clean fuels and technology; 97.7% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KI"
+  },
+  {
+   "name": "Education",
+   "value": 96.0,
+   "display": "96",
+   "note": "96% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=KI"
+  },
+  {
+   "name": "Health",
+   "value": 51.0,
+   "display": "51",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~KIR"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 94.3,
+   "display": "94.3%",
+   "note": "Above US$4.20 a day; 5.7% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KI"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-12",
+   "label": "12 Oct 2026",
+   "title": "Amid Middle East Crisis, ADB Supports Energy Security in the Pacific with $40.1 Million",
+   "highlight": "$40.1 Million",
+   "url": "https://www.adb.org/news/amid-middle-east-crisis-adb-supports-energy-security-pacific-40-1-million",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2026-06-30",
+   "label": "30 Jun 2026",
+   "title": "ADB Approves $11 Million Grant to Boost Health Services In Kiribati",
+   "highlight": "$11 Million",
+   "url": "https://www.adb.org/news/adb-approves-11-million-grant-boost-health-services-kiribati",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2025-12-17",
+   "label": "17 Dec 2025",
+   "title": "World Bank Backs Kiribati Reforms to Boost Financial Transparency, Ensure Resilient Infrastructure and Create Jobs",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-backs-kiribati-reforms-to-boost-financial-transparency-ensure-resilient-infrastructure-and-create-jobs",
+   "source": "World Bank"
+  },
+  {
+   "date": "2025-12-17",
+   "label": "17 Dec 2025",
+   "title": "Signing and Exchange of Notes Concerning Grant Aid to the Republic of Kiribati: the Economic and Social Development Programme (Installation of Road Maintenance Equipment)",
+   "highlight": "",
+   "url": "https://www.mofa.go.jp/press/release/pressite_000001_01933.html",
+   "source": "Ministry of Foreign Affairs of Japan"
+  },
+  {
+   "date": "2025-12-02",
+   "label": "2 Dec 2025",
+   "title": "ADB Approves $10 Million Grant to Boost Sustainable Growth and Ocean Conservation in Kiribati",
+   "highlight": "$10 Million",
+   "url": "https://www.adb.org/news/adb-approves-10-million-grant-boost-sustainable-growth-and-ocean-conservation-kiribati",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2025-10-29",
+   "label": "29 Oct 2025",
+   "title": "ADB Approves $30 Million Grant to Transform Education Access in Kiribati",
+   "highlight": "$30 Million",
+   "url": "https://www.adb.org/news/adb-approves-30-million-grant-transform-education-access-kiribati",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2025-02-12",
+   "label": "12 Feb 2025",
+   "title": "World Bank Supports Kiribati in Transforming Kiritimati Island into New Center of Growth",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/02/12/world-bank-supports-kiribati-in-transforming-kiritimati-island-into-new-center-of-growth",
+   "source": "World Bank"
+  },
+  {
+   "date": "2025-01-28",
+   "label": "28 Jan 2025",
+   "title": "Grant Assistance to the Republic of Kiribati: Signing and Exchange of Notes on the Economic and Social Development Programme (Infrastructure Development Equipment)",
+   "highlight": "",
+   "url": "https://www.mofa.go.jp/press/release/pressite_000001_00950.html",
+   "source": "Ministry of Foreign Affairs of Japan"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T04:33Z",
+ "reviewed": "2026-12-24T09:25Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ki.svg",
+   "alt": "The flag of Kiribati: a gold frigatebird flying over a gold rising sun on red, above wavy bands of blue and white",
+   "flag": true
+  },
+  {
+   "kicker": "National bird",
+   "title": "The frigatebird",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/kiribati-frigatebird.svg",
+   "alt": "A frigatebird in flight, with angular raised wings, a hooked bill, a throat pouch and a long forked tail, engraved in gold on deep teal",
+   "source": "Tourism Authority of Kiribati, 2026",
+   "url": "https://kiribatitourism.gov.ki/birdwatch-with-us"
+  },
+  {
+   "kicker": "National symbol",
+   "title": "The rising sun",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/kiribati-sun.svg",
+   "alt": "The rising sun with its 17 rays, straight and wavy in turn, over the waves of the Pacific, engraved in gold on deep teal",
+   "source": "Tourism Authority of Kiribati, 2026",
+   "url": "https://kiribatitourism.gov.ki/facts-at-a-glance"
+  },
+  {
+   "kicker": "1979",
+   "title": "12 July",
+   "mark": "12"
+  }
+ ],
+ "brief": {
+  "about": "The Kiribati Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Kiribati Blueprint · In brief",
+  "heading": "Grants and a reserve fund. Water still out of reach.",
+  "text": "Kiribati finances its development with grants and its own savings: the Asian Development Bank and the Green Climate Fund approved US$13 million and US$28.63 million for desalinated water in South Tarawa (2019), the World Bank a US$110 million grant for Kiritimati Island (2024), and the IMF puts its Revenue Equalization Reserve Fund at A$1,677 million for 2025, 310% of GDP. 97.7% have electricity and 96% of young people complete lower secondary school (2024). Water is furthest from reach: 15.1% have safely managed drinking water (2024). The Blueprint: finance built on Kiribati’s fishing grounds and its reserve fund can bring safe water to every island.",
+  "link": {
+   "text": "The Data Room for Kiribati",
+   "url": "https://perfectnations.com/blueprints/kiribati/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Asian Development Bank, 2019 (the US$13 million ADB grant and the US$28.63 million Green Climate Fund grant for the South Tarawa Water Supply Project, both approved 30 August 2019)",
+    "url": "https://www.adb.org/projects/49453-002/main"
+   },
+   {
+    "text": "World Bank, 2024 (IDA Grant E391-KI, US$110 million equivalent, for the Kiritimati Infrastructure Project, approved 13 December 2024, in the project’s restructuring paper)",
+    "url": "https://documents1.worldbank.org/curated/en/099121525011519679/pdf/P506425-70aaa24b-f18f-4111-9c09-e0a666bff1f1.pdf"
+   },
+   {
+    "text": "IMF, 2026 (Revenue Equalization Reserve Fund closing balance, A$1,677 million and 310% of GDP in 2025, in the Executive Board’s 2026 Article IV press release)",
+    "url": "https://www.imf.org/en/news/articles/2026/05/14/pr26153-kiribati-imf-executive-board-concludes-2026-article-iv-consultation"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed drinking water, via the World Bank)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=KI"
+   }
+  ],
+  "checked": "2026-12-13"
+ }
+}

@@ -1,0 +1,780 @@
+{
+  "nation": "Jamaica",
+  "page_version": "9.0",
+  "updated": "2026-12-27",
+  "steward": {
+    "name": "Marcus Campbell",
+    "role": "Nation Steward of Jamaica"
+  },
+  "population": 2837077,
+  "hero": {
+    "lead": "An island of 2.8 million whose catastrophe bond paid out $150 million in full after Hurricane Melissa, and which priced a new $200 million bond in May 2026.",
+    "stats": [
+      {
+        "value": "2.8m",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "$150M",
+        "label": "Catastrophe bond paid out in full, 2025"
+      },
+      {
+        "value": "$200M",
+        "label": "New catastrophe bond, 2026"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From IMF backing to storm bonds that pay.",
+    "record": [
+      {
+        "value": "$200M",
+        "money": true,
+        "text": "Catastrophe bond, 2026: hurricane cover to May 2030, replacing the cover Melissa triggered",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/18/world-bank-prices-catastrophe-bond-for-disaster-protection-for-jamaica"
+      },
+      {
+        "value": "$150M",
+        "money": true,
+        "text": "Catastrophe bond, 2024: 100 percent payout after Hurricane Melissa",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/hurricane-melissa-triggers-100-payout-of-150-million-world-bank-catastrophe-bond-for-jamaica"
+      },
+      {
+        "value": "$6.7B",
+        "money": true,
+        "text": "International support over three years, announced 1 December 2025: up to $3.6 billion of new public financing, $662 million for the early response and about $2.4 billion of private investment (initial estimate)",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/01/jamaica-secures-a-package-of-us-6-7-billion-over-three-years-in-international-support-for-recovery-and-reconstruction-af"
+      },
+      {
+        "value": "$1B",
+        "money": true,
+        "text": "International bond due 2037, September 2026: coupon 6.25%",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.mof.gov.jm/government-of-jamaica-issues-us1-0-billion-in-international-capital-markets-35131/"
+      },
+      {
+        "value": "62.4%",
+        "money": false,
+        "text": "Public debt, fiscal year 2024/25, Fiscal Responsibility Law definition (IMF Country Report 26/8, January 2026)",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1jamea2026001-source-pdf.pdf"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "International bond due 2037",
+        "detail": "Priced 10 September 2026 · Closed 17 September 2026 · Coupon 6.25% · Repaid in three instalments",
+        "amount": "$1B",
+        "money": true,
+        "note": "Record-low coupon for Jamaica; orders of about two and a half times the amount",
+        "text": "A US$1 billion bond sold in the international capital markets less than a year after Hurricane Melissa, at the lowest coupon in Jamaica’s history of international borrowing. Holders tendered US$491.1 million of notes due 2028, 2036 and 2039 for repurchase, and the rest of the proceeds supports the 2026/27 budget. Cheaper, longer debt leaves more of the budget for the BASE standards.",
+        "by": [
+          "Government of Jamaica"
+        ],
+        "url": "https://www.mof.gov.jm/government-of-jamaica-issues-us1-0-billion-in-international-capital-markets-35131/"
+      },
+      {
+        "cat": "humanitarian",
+        "status": "Granted",
+        "tone": "granted",
+        "name": "UN Central Emergency Response Fund, Hurricane Melissa",
+        "detail": "Additional allocation confirmed 26 November 2025 · UNICEF, IOM, PAHO/WHO and WFP",
+        "amount": "$4M",
+        "money": true,
+        "note": "Water for more than 220,000 people; health care for 600,000",
+        "text": "An additional US$4 million from the UN Central Emergency Response Fund for the hardest-hit parishes. It pays for emergency shelter for 8,800 people, cash for food for 10,756, safe water and sanitation for more than 220,000, and essential health care for 600,000. It reaches food, water, shelter and health at once.",
+        "by": [
+          "UN Central Emergency Response Fund",
+          "UNICEF",
+          "IOM",
+          "PAHO/WHO",
+          "WFP"
+        ],
+        "url": "https://caribbean.un.org/en/node/306366"
+      },
+      {
+        "cat": "humanitarian",
+        "status": "Granted",
+        "tone": "granted",
+        "name": "CAF emergency grant, Hurricane Melissa",
+        "detail": "Approved 2 November 2025 · Grant",
+        "amount": "$670K",
+        "money": true,
+        "note": "Humanitarian relief and recovery",
+        "text": "An emergency grant from CAF, the Development Bank of Latin America and the Caribbean, approved five days after the storm. It supports the Government’s relief work alongside other partners.",
+        "by": [
+          "CAF"
+        ],
+        "url": "https://www.caf.com/en/currently/news/caf-approves-usd-670-000-for-humanitarian-relief-efforts-in-jamaica-following-hurricane-melissa"
+      },
+      {
+        "cat": "humanitarian",
+        "status": "Appeal",
+        "tone": "appeal",
+        "name": "IFRC emergency appeal, Hurricane Melissa",
+        "detail": "Launched 30 October 2025 · 24 months · CHF 19 million (about $23 million)",
+        "amount": "CHF 19M",
+        "money": true,
+        "note": "180,000 people, relief and recovery over two years",
+        "text": "The International Federation of Red Cross and Red Crescent Societies appeal for 180,000 people in ten of the most affected parishes. It pays for shelter repair and reconstruction, safe drinking water, hygiene, medical care and the recovery of livelihoods.",
+        "by": [
+          "IFRC"
+        ],
+        "url": "https://www.ifrc.org/press-release/jamaica-ifrc-launches-emergency-appeal-response-hurricane-melissa-aid-distribution"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Hurricane Melissa Reconstruction Implementation Support Project",
+        "detail": "Signed 22 September 2026 · Grant funded by the European Union, carried out by the World Bank with NaRRA",
+        "amount": "$5M",
+        "money": true,
+        "note": "Planning and managing the reconstruction programme",
+        "text": "A US$5 million grant from the European Union, carried out by the World Bank with the National Reconstruction and Resilience Authority. It pays for monitoring and quality assurance, risk-informed planning and engineering designs, costings, procurement and contract management, and the engineers and project managers who run them; it does not itself finance reconstruction. It builds the capacity of the authority that manages Jamaica’s rebuilding after Hurricane Melissa.",
+        "by": [
+          "World Bank",
+          "European Union",
+          "Government of Jamaica"
+        ],
+        "url": "https://jis.gov.jm/govt-receives-us5-million-grant-to-support-national-reconstruction-programme/"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Catastrophe bond, 2026",
+        "detail": "Priced 18 May 2026 · Settled 26 May 2026 · Matures 23 May 2030 · Risk margin 6.75% a year",
+        "amount": "$200M",
+        "money": true,
+        "note": "Pays out when a severe hurricane meets the trigger",
+        "text": "A World Bank catastrophe bond that gives Jamaica $200 million of parametric cover against named storms until May 2030, replacing the $150 million of cover Hurricane Melissa triggered. Investors in Europe, North America and Bermuda oversubscribed it, so the target was raised. Money that arrives within weeks of a storm protects food, shelter and livelihoods while the country rebuilds.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/18/world-bank-prices-catastrophe-bond-for-disaster-protection-for-jamaica"
+      },
+      {
+        "cat": "multi",
+        "status": "Disbursing",
+        "tone": "active",
+        "name": "ADAPT Jamaica (FP299)",
+        "detail": "Approved at the 44th meeting of the GCF Board · Agreement signed 28 March 2026, effective 8 October 2026 · GCF grant $40.6 million through FAO · $8.2 million disbursed 10 October 2026",
+        "amount": "$50M",
+        "money": true,
+        "note": "More than 700,000 people in six central parishes",
+        "text": "A $50 million Green Climate Fund project, with the Food and Agriculture Organization, that helps smallholders in central Jamaica withstand climate shocks. It pays for farmer field schools, solar-powered irrigation, cold storage, water harvesting and hurricane-resilient protected agriculture. It serves the food and livelihood standards.",
+        "by": [
+          "Green Climate Fund",
+          "FAO"
+        ],
+        "url": "https://www.greenclimate.fund/project/FP299"
+      },
+      {
+        "cat": "multi",
+        "status": "Disbursed",
+        "tone": "active",
+        "name": "Rapid Financing Instrument, large natural disaster window",
+        "detail": "Approved 16 January 2026 · SDR 306.32 million · 80 percent of quota",
+        "amount": "$415M",
+        "money": true,
+        "note": "Urgent balance-of-payments needs after Hurricane Melissa",
+        "text": "An IMF disbursement of about US$415 million to meet the urgent balance-of-payments needs caused by Hurricane Melissa. It complements Jamaica’s layered disaster risk financing, which the IMF found insufficient on its own for a storm of this size.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/01/16/pr-26008-jamaica-imf-approves-a-usd-415-million-disburse-to-address-hurricane-melissa"
+      },
+      {
+        "cat": "multi",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Catastrophe bond, 2024",
+        "detail": "Renewed May 2024 · Triggered by Hurricane Melissa, October 2025 · Paid out in full",
+        "amount": "$150M",
+        "money": true,
+        "note": "100 percent payout",
+        "text": "The $150 million World Bank catastrophe bond renewed in May 2024 was fully triggered by Hurricane Melissa, which struck on 28 October 2025. Investors paid Jamaica the whole principal within weeks of the storm.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/hurricane-melissa-triggers-100-payout-of-150-million-world-bank-catastrophe-bond-for-jamaica"
+      },
+      {
+        "cat": "multi",
+        "status": "Paid",
+        "tone": "completed",
+        "name": "CCRIF parametric insurance payouts, Hurricane Melissa",
+        "detail": "Tropical cyclone $70.8 million, 31 October 2025 · Excess rainfall $21.1 million, 6 November 2025",
+        "amount": "$91.9M",
+        "money": true,
+        "note": "The largest single payout CCRIF has made",
+        "text": "Two payouts from the Caribbean Catastrophe Risk Insurance Facility, both made within 14 days of the storm: J$14.8 billion in all. The tropical cyclone payout is the largest in CCRIF’s history.",
+        "by": [
+          "CCRIF SPC"
+        ],
+        "url": "https://www.ccrif.org/ccrif-provides-us919-million-payouts-jamaica-following-hurricane-melissa-strengthening-recovery-and"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sustainable and Resilient Recovery Development Policy Financing",
+        "detail": "Approved 3 March 2025 · IBRD · $150 million budget support and a $42 million Cat DDO",
+        "amount": "$192M",
+        "money": true,
+        "note": "Budget support and a contingent credit line for disasters",
+        "text": "World Bank budget support for reforms in trade, digital services and the financial sector, with a Catastrophe Deferred Drawdown Option that Jamaica can draw quickly after a disaster. The reforms set up a National Natural Disaster Reserve Fund, raise building codes for hospitals and shelters, and encourage household solar panels.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/03/03/world-bank-supports-jamaica-s-efforts-to-promote-private-sector-development-and-improve-disaster-preparedness"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Jamaica Rural Water Supply Programme",
+        "detail": "Signed 16 September 2026 · Concessional loan, Special Development Fund · About J$5.7 billion · Five years",
+        "amount": "$36M",
+        "money": true,
+        "note": "Six water schemes in five parishes, for more than 40,000 residents",
+        "text": "A Caribbean Development Bank loan for six rural water supply schemes in St Mary, Trelawny, St Elizabeth, St Thomas and St Ann. It pays for upgraded treatment plants, transmission and distribution lines, three community tanks of about 800,000 gallons in all, and lift stations. It serves the water standard.",
+        "by": [
+          "Caribbean Development Bank",
+          "Government of Jamaica"
+        ],
+        "url": "https://jis.gov.jm/govt-signs-cdb-loan-agreement-for-rural-water-programme/"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Contingent Loan for Natural Disaster Emergencies, Hurricane Melissa (JA-L1099)",
+        "detail": "Approved 1 July 2026 · Sovereign-guaranteed investment loan · In implementation",
+        "amount": "$260M",
+        "money": true,
+        "note": "Fast contingent finance for emergency public spending",
+        "text": "An Inter-American Development Bank loan that finances the Government’s response to Hurricane Melissa from contingent resources, so that emergency spending does not strain the budget. In November 2025 the IDB had expanded Jamaica’s contingent credit line to up to US$300 million.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/JA-L1099"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Southern Plains Agricultural Development Project, additional financing",
+        "detail": "Announced 9 April 2026 · Concessional loan, Special Development Fund · Completion by 2028",
+        "amount": "$12M",
+        "money": true,
+        "note": "Irrigation and packhouses at Amity Hall and Parnassus",
+        "text": "Caribbean Development Bank financing to finish a UK Caribbean Infrastructure Fund project that replaces flood irrigation with climate-resilient water systems in the southern plains. It pays for irrigation at Amity Hall, packhouses in St Catherine and Clarendon, and support for farmers. It serves the food and livelihood standards.",
+        "by": [
+          "Caribbean Development Bank",
+          "UK Caribbean Infrastructure Fund"
+        ],
+        "url": "https://www.caribank.org/node/11930"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Continued Public Sector Transformation Programme",
+        "detail": "Approved 19 November 2025 · Signed 13 February 2026 · 23.5 years, 7 years’ grace · Programme $78.5 million",
+        "amount": "$70M",
+        "money": true,
+        "note": "Shared services, payroll and procurement across government",
+        "text": "An IDB loan, with $8.5 million from the Government, that brings shared corporate services, digital human resources and payroll, and simpler procurement to the public service over about six years. Savings are to be moved to priority areas.",
+        "by": [
+          "Inter-American Development Bank",
+          "Government of Jamaica"
+        ],
+        "url": "https://www.iadb.org/en/news/jamaica-strengthen-public-sector-efficiency-idb-support"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Strengthening Cybersecurity in Jamaica (JA-L1093)",
+        "detail": "Approved 24 September 2025 · Sovereign-guaranteed investment loan · Total cost $10 million, with $3.5 million from the Government · In implementation",
+        "amount": "$6.5M",
+        "money": true,
+        "note": "Protection for public institutions and critical infrastructure",
+        "text": "An Inter-American Development Bank loan to reduce Jamaica’s exposure to cyberattacks. It expands cybersecurity protection for public institutions and critical infrastructure and trains more specialised professionals. Protected public systems and critical infrastructure keep services running for citizens.",
+        "by": [
+          "Inter-American Development Bank",
+          "Government of Jamaica"
+        ],
+        "url": "https://www.iadb.org/en/project/JA-L1093"
+      },
+      {
+        "cat": "bilat",
+        "status": "Disbursing",
+        "tone": "active",
+        "name": "Digital Jamaica Programme",
+        "detail": "Signed 21 May 2026 · Budget support in three fixed and three variable tranches · 48 months · J$613.5 million disbursed",
+        "amount": "J$1.7B",
+        "money": true,
+        "note": "Broadband for schools, digital skills for teachers, technology for small firms",
+        "text": "A European Union financing agreement, delivered as budget support, for Jamaica’s digital transition. It pays for broadband in schools and children’s places of safety, digital skills training for early childhood and primary teachers, and technology for micro, small and medium-sized enterprises. It serves the education and livelihood standards.",
+        "by": [
+          "European Union"
+        ],
+        "url": "https://www.mof.gov.jm/goj-signs-j1-7-billion-financing-agreement-with-the-eu-for-the-digital-jamaica-programme/"
+      },
+      {
+        "cat": "regional",
+        "status": "Under construction",
+        "tone": "active",
+        "name": "Rio Cobre Water Treatment Plant",
+        "detail": "Signed 13 December 2024 · Up to 20 years · 15 million imperial gallons a day · Completion due May 2027",
+        "amount": "$79M",
+        "money": true,
+        "note": "Water for more than 600,000 people in Kingston and St Catherine",
+        "text": "A public-private partnership between the National Water Commission and Rio Cobre Water Limited, financed by a $30 million IDB Invest loan and $49 million from Proparco, Sagicor Bank Jamaica and the Development Bank of Jamaica. The plant will treat 15 million imperial gallons a day for Kingston, Portmore and Spanish Town. It serves the water standard.",
+        "by": [
+          "IDB Invest",
+          "Proparco",
+          "Sagicor Bank Jamaica",
+          "Development Bank of Jamaica",
+          "Rio Cobre Water Limited"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-proparco-sagicor-and-development-bank-jamaica-finance-rio-cobre-water-treatment"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$1.64B",
+        "money": true,
+        "title": "IMF backing, held in reserve",
+        "text": "A three-year IMF Stand-By Arrangement of about US$1.64 billion, to be treated as precautionary: Jamaica did not intend to draw on it without a balance of payments need.",
+        "source": "International Monetary Fund",
+        "url": "https://www.imf.org/en/News/Articles/2016/11/11/pr16503-IMF-Executive-Board-Approves-US164-billion-Stand-By-Arrangement-for-Jamaica"
+      },
+      {
+        "year": "2021",
+        "figure": "$185M",
+        "money": true,
+        "title": "A Caribbean first in catastrophe bonds",
+        "text": "Storm cover of up to US$185 million over three Atlantic seasons; Jamaica was the first government in the Caribbean region to independently sponsor a catastrophe bond.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2021/07/19/world-bank-catastrophe-bond-provides-jamaica-185-million-in-storm-protection"
+      },
+      {
+        "year": "2023",
+        "figure": "$968M",
+        "money": true,
+        "title": "IMF lines for shocks and climate",
+        "text": "The IMF Executive Board approved US$968 million under a 24-month Precautionary and Liquidity Line and US$764 million under the Resilience and Sustainability Facility.",
+        "source": "International Monetary Fund",
+        "url": "https://www.imf.org/en/news/articles/2023/03/02/pr2357-jamaica-imf-executive-board-approves-usd-million-pll-usd-million-rsf"
+      },
+      {
+        "year": "2023",
+        "figure": "J$46.6B",
+        "money": true,
+        "title": "The first J$-linked international bond",
+        "text": "Issued on 3 November 2023, the first ever Jamaican Dollar (J$) linked international bond: J$46.6 billion, equivalent to USD 300 million, oversubscribed 1.4 times.",
+        "source": "Ministry of Finance and the Public Service",
+        "url": "https://www.mof.gov.jm/jamaica-launches-first-ever-jamaican-dollar-linked-instrument-in-international-capital-markets/"
+      },
+      {
+        "year": "2025",
+        "figure": "$150M",
+        "money": true,
+        "title": "A full payout after Melissa",
+        "text": "Hurricane Melissa triggered a 100% payout: $150 million of catastrophe insurance coverage, backed by a catastrophe bond issued in 2024 by the World Bank.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/hurricane-melissa-triggers-100-payout-of-150-million-world-bank-catastrophe-bond-for-jamaica"
+      },
+      {
+        "year": "2026",
+        "figure": "$200M",
+        "money": true,
+        "title": "Storm cover renewed and upsized",
+        "text": "Priced 18 May 2026, scheduled to mature May 2030: USD 200 million of insurance coverage against hurricanes; oversubscribed, which supported upsizing its initial target.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/18/world-bank-prices-catastrophe-bond-for-disaster-protection-for-jamaica"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "2.8m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "59 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A busy street in Kingston, Jamaica",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Jamaica-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Jamaica-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "39%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Farmland in the hills of the Jamaican interior",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Jamaica-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Jamaica-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "56.5%",
+        "money": false,
+        "label": "Of land under forest",
+        "text": "Standing forest holds the water, soil and carbon that the world will pay to keep.",
+        "alt": "Forest on the slopes of the Blue Mountains, Jamaica",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Jamaica-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Jamaica-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "3,812 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Enough to supply every home, once it is stored, treated and piped.",
+        "alt": "A waterfall on a river in Jamaica",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Jamaica-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Jamaica-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "12%",
+        "money": false,
+        "label": "Of electricity from renewables, 2022",
+        "text": "Wind, sun and water already make 12% of Jamaica’s electricity; the rest is the opportunity.",
+        "alt": "Wind turbines on a ridge in Jamaica",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Jamaica-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Jamaica-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-12",
+    "items": [
+      {
+        "standard": "Shelter",
+        "name": "GeoAI damage assessment",
+        "who": "Reported by ODPEM’s Director General",
+        "status": "In use",
+        "text": "After Hurricane Melissa, some 1.6 million buildings were assessed by GeoAI, and 215,000 were found to have some level of damage.",
+        "figure": "1.6 million",
+        "label": "Buildings assessed by GeoAI",
+        "source": "Jamaica Information Service, 4 December 2025",
+        "url": "https://jis.gov.jm/hurricane-melissa-damaged-215000-buildings/"
+      },
+      {
+        "standard": "Education",
+        "name": "AI marking in schools",
+        "who": "Ministry of Education, Skills, Youth and Information",
+        "status": "Pilot",
+        "text": "In a pilot in several schools, AI helps teachers mark papers, and the Ministry sees the results in real time.",
+        "source": "Jamaica Information Service, 4 April 2025",
+        "url": "https://jis.gov.jm/ai-pilot-in-several-schools-to-mark-papers/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Jamaica.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Derrimon Trading Company",
+        "text": "A Jamaican distributor, retailer and manufacturer of food and consumer goods, founded in 1998, with about 1,300 employees. IDB Invest lent it US$13 million to modernise its warehouses, import more staples from Guyana and Suriname and buy about a quarter more from small local suppliers.",
+        "source": "IDB Invest, 2024",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-partners-derrimon-support-food-security-through-sustainable-operations-jamaica"
+      },
+      {
+        "standard": "Water",
+        "name": "National Water Commission",
+        "text": "The island’s main provider of drinking water, set up under the National Water Commission Act of 1980. It supplies 190 million gallons a day to more than 400,000 registered accounts, about 2 million people.",
+        "source": "National Water Commission",
+        "url": "https://nwcjamaica.com/about.php"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Food For The Poor",
+        "text": "A charity that has built more than 35,000 wooden homes in Jamaica over four decades. After Hurricane Melissa it set out to rebuild as many homes as resources allow, for the most vulnerable families first.",
+        "source": "Food For The Poor, 2025",
+        "url": "https://foodforthepoor.org/press/fftp-marks-one-month-since-hurricane-melissa/"
+      },
+      {
+        "standard": "Energy",
+        "name": "Jamaica Public Service Company (JPS)",
+        "text": "The island’s electricity utility, which spent more than US$300 million restoring generation, transmission and distribution after Hurricane Melissa. IDB Invest is considering up to US$80 million for its recovery and grid hardening.",
+        "source": "IDB Invest, 2026",
+        "url": "https://idbinvest.org/en/projects/jps-hurricane-melissa-recovery-program"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "JMMB Bank",
+        "text": "A Jamaican bank lending to small and medium enterprises and to low- and middle-income home buyers. IDB Invest lent it up to US$35 million, with technical help for women-led businesses.",
+        "source": "IDB Invest, 2020",
+        "url": "https://idbinvest.org/en/projects/jmmb-bank-partnership"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 44.2,
+    "set_by": "Food",
+    "gap": "~1.6m",
+    "gap_text": "Jamaicans who cannot always count on enough good food: 56 in every hundred.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 44.2,
+      "display": "44.2%",
+      "note": "Not food insecure; 55.8% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=JM"
+    },
+    {
+      "name": "Water",
+      "value": 87.6,
+      "display": "87.6%",
+      "note": "Basic water; safely managed water is not measured",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=JM"
+    },
+    {
+      "name": "Shelter",
+      "value": 73.6,
+      "display": "73.6%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=JM"
+    },
+    {
+      "name": "Energy",
+      "value": 93.0,
+      "display": "93",
+      "note": "93% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=JM"
+    },
+    {
+      "name": "Education",
+      "value": 85.6,
+      "display": "85.6",
+      "note": "Lower-secondary completion; reading data not published",
+      "source": "UNESCO, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=JM"
+    },
+    {
+      "name": "Health",
+      "value": 74.0,
+      "display": "74",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~JAM"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 77.1,
+      "display": "77.1%",
+      "note": "Above US$8.30 a day; 22.9% live below it",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=JM"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "Loss and Damage Fund approves first 5 beneficiaries in Manila meeting",
+      "highlight": "",
+      "url": "https://www.pna.gov.ph/article/loss-and-damage-fund-approves-first-5-beneficiaries-in-manila-meeting",
+      "source": "Philippine News Agency",
+      "dn": 263,
+      "dn_title": "Fund for responding to Loss and Damage approves first US$83.6 million for five nations",
+      "dn_figure": "USD 83.6m"
+    },
+    {
+      "date": "2026-12-12",
+      "label": "12 Dec 2026",
+      "title": "IDB Invest approves JPS loan",
+      "highlight": "",
+      "url": "https://www.jamaicaobserver.com/2026/12/12/idb-invest-approves-jps-loan/",
+      "source": "Jamaica Observer",
+      "dn": 187,
+      "dn_title": "IDB Invest approves US$80 million for JPS’s Hurricane Melissa recovery",
+      "dn_figure": "US$80m"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "VM Group Has Signed IDB Invest Financing for Mortgages. JN Bank Is Waiting on a Board Vote",
+      "highlight": "",
+      "url": "https://news.jamaica-homes.com/2026/12/11/vm-group-has-signed-idb-invest-financing-for-mortgages-jn-bank-is-waiting-on-a-board-vote/",
+      "source": "Jamaica Homes",
+      "dn": 190,
+      "dn_title": "IDB Invest signs up to US$60 million with Jamaica’s VM Group for mortgages",
+      "dn_figure": "US$60m"
+    },
+    {
+      "date": "2026-10-29",
+      "label": "29 Oct 2026",
+      "title": "Climate Actions for Building Resilience in Coastal Communities (CABRIC) in the Caribbean",
+      "highlight": "",
+      "url": "https://www.greenclimate.fund/portfolio/projects/fp325",
+      "source": "Green Climate Fund",
+      "dn": 146,
+      "dn_title": "Green Climate Fund grants US$42.0 million for coastal resilience in five Caribbean nations",
+      "dn_figure": "US$42.0m"
+    },
+    {
+      "date": "2026-10-20",
+      "label": "20 Oct 2026",
+      "title": "Jamaica’s parametric cat bond payout funded electricity restoration: Chief Fiscal Economist, Francis",
+      "highlight": "",
+      "url": "https://www.artemis.bm/news/jamaicas-parametric-cat-bond-payout-funded-electricity-restoration-chief-fiscal-economist-francis/",
+      "source": "Artemis"
+    },
+    {
+      "date": "2026-09-18",
+      "label": "18 Sep 2026",
+      "title": "Government of Jamaica Issues US$1.0 Billion in International Capital Markets",
+      "highlight": "US$1.0 Billion",
+      "url": "https://www.mof.gov.jm/government-of-jamaica-issues-us1-0-billion-in-international-capital-markets-35131/",
+      "source": "Ministry of Finance and the Public Service"
+    },
+    {
+      "date": "2026-09-17",
+      "label": "17 Sep 2026",
+      "title": "Gov’t Signs CDB Loan Agreement for Rural Water Programme",
+      "highlight": "",
+      "url": "https://jis.gov.jm/govt-signs-cdb-loan-agreement-for-rural-water-programme/",
+      "source": "Jamaica Information Service"
+    },
+    {
+      "date": "2026-09-04",
+      "label": "4 Sep 2026",
+      "title": "Jamaica offers premiums to buy back US$2.3b in bonds",
+      "highlight": "US$2.3b",
+      "url": "https://jamaica-gleaner.com/article/business/20260904/jamaica-offers-premiums-buy-back-us23b-bonds",
+      "source": "The Gleaner"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-01T04:19Z",
+  "reviewed": "2026-11-15T00:01Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/jm.svg",
+      "alt": "The flag of Jamaica: a gold diagonal cross, with green triangles at the top and bottom and black triangles at the hoist and the fly",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "Lignum vitae",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/jamaica-lignum-vitae.svg",
+      "alt": "A spray of lignum vitae, three five-petalled flowers among paired leaflets, with a heart-shaped fruit, engraved in gold on deep teal",
+      "source": "Jamaica Information Service, 2014",
+      "url": "https://jis.gov.jm/jamaicans-urged-adhere-guidelines-use-national-symbols/"
+    },
+    {
+      "kicker": "National bird",
+      "title": "The doctor bird",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/jamaica-doctor-bird.svg",
+      "alt": "A doctor bird hovering, with its long bill and two long streamer tail feathers, engraved in gold on deep teal",
+      "source": "Jamaica Information Service, 2014",
+      "url": "https://jis.gov.jm/jamaicans-urged-adhere-guidelines-use-national-symbols/"
+    },
+    {
+      "kicker": "National fruit",
+      "title": "The ackee",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/jamaica-ackee.svg",
+      "alt": "An ackee pod split open into three lobes, showing its cream arils and three black seeds, engraved in gold on deep teal",
+      "source": "Jamaica Information Service, 2026",
+      "url": "https://jis.gov.jm/information/symbols/jamaican-national-fruit-ackee/"
+    },
+    {
+      "kicker": "1962",
+      "title": "6 August",
+      "mark": "6"
+    }
+  ],
+  "brief": {
+    "about": "The Jamaica Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Jamaica Blueprint · In brief",
+    "heading": "Storm cover that pays. Food still out of reach.",
+    "text": "Jamaica pays for its storms before they arrive: in 2021 it was the first government in the Caribbean region to independently sponsor a catastrophe bond, with storm cover of up to US$185 million; after Hurricane Melissa in 2025, its $150 million cover paid out in full; and in May 2026 a new USD 200 million bond was oversubscribed. 93% cook with clean fuels and technology and 87.6% have basic drinking water (2024). Food is furthest from reach: 44.2% of Jamaicans are not food insecure, and 55.8% are moderately or severely food insecure (2024). The Blueprint: finance built on Jamaica’s farmland, forest, water and people can put a full table in every home.",
+    "link": {
+      "text": "The Data Room for Jamaica",
+      "url": "https://perfectnations.com/blueprints/jamaica/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2021 (the first government in the Caribbean region to independently sponsor a catastrophe bond, up to US$185 million)",
+        "url": "https://www.worldbank.org/en/news/press-release/2021/07/19/world-bank-catastrophe-bond-provides-jamaica-185-million-in-storm-protection"
+      },
+      {
+        "text": "World Bank, 2025 (Hurricane Melissa triggers a 100% payout of $150 million)",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/hurricane-melissa-triggers-100-payout-of-150-million-world-bank-catastrophe-bond-for-jamaica"
+      },
+      {
+        "text": "World Bank, 2026 (a USD 200 million catastrophe bond priced on 18 May 2026, oversubscribed by investors)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/18/world-bank-prices-catastrophe-bond-for-disaster-protection-for-jamaica"
+      },
+      {
+        "text": "FAO, 2024 (moderate or severe food insecurity)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=JM"
+      }
+    ],
+    "checked": "2026-12-12"
+  }
+}

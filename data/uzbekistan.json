@@ -1,0 +1,886 @@
+{
+  "nation": "Uzbekistan",
+  "page_version": "1.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Dilnoza Karimova",
+    "role": "Nation Steward of Uzbekistan"
+  },
+  "population": 37053428,
+  "hero": {
+    "lead": "Central Asia’s most populous nation, 37 million strong and growing 7.8% in 2026 on IMF projections, where the World Bank financed $1.1 billion of reforms in 2023 and 2024 and $150 million for rural infrastructure in June 2026.",
+    "stats": [
+      {
+        "value": "7.8%",
+        "label": "Growth projected for 2026, IMF"
+      },
+      {
+        "value": "14.4%",
+        "label": "Remittances, share of GDP, 2025"
+      },
+      {
+        "value": "$150M",
+        "label": "World Bank rural infrastructure, June 2026"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Rated Not Free, with green bonds and loans.",
+    "landmarks": [
+      {
+        "year": "2020",
+        "figure": "$239M",
+        "money": true,
+        "title": "Water and sanitation in three regions",
+        "text": "Approved on 12 March 2020: an IDA credit to improve water supply and sanitation services for over 500,000 people in Karakalpakstan, Syrdarya and Kattakurgan.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2020/03/12/uzbekistan-water-services-and-institutional-support-project"
+      },
+      {
+        "year": "2021",
+        "figure": "UZS 2.5tn",
+        "money": true,
+        "title": "A sovereign SDG bond in soum",
+        "text": "Issued on 12 July 2021 for three years at 14.0%: proceeds allocated to the Tashkent metro, healthcare, education, water and sanitation, and irrigation.",
+        "source": "Ministry of Economy and Finance and UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2025-07/report_on_uzbekistan_2021_sdg_bond_20_aug_2024_4.pdf"
+      },
+      {
+        "year": "2023",
+        "figure": "UZS 4.25tn",
+        "money": true,
+        "title": "Green sovereign Eurobonds in soum",
+        "text": "Announced on 9 October 2023: green bonds on the London Stock Exchange, for projects the Ministry is selecting with UNDP, such as water-saving technologies and sanitation.",
+        "source": "UNDP",
+        "url": "https://www.undp.org/uzbekistan/press-releases/uzbekistan-issues-first-ever-green-sovereign-eurobonds-worth-425-trillion-uzs-london-stock-exchange"
+      },
+      {
+        "year": "2024",
+        "figure": "$100M",
+        "money": true,
+        "title": "Social services for vulnerable people",
+        "text": "Approved on 24 May 2024: a concessional loan to improve social services for vulnerable people, including older people, persons with disabilities and vulnerable children.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/05/24/uzbekistan-to-improve-access-and-quality-of-social-services-for-vulnerable-people-with-world-bank-support"
+      },
+      {
+        "year": "2025",
+        "figure": "€500M",
+        "money": true,
+        "title": "A green bond in euros",
+        "text": "Announced on 25 February 2025: four-year bonds at 5.1% under the SDG financing program, for projects such as water-saving technologies, selected with UNDP.",
+        "source": "Ministry of Economy and Finance",
+        "url": "https://gov.uz/en/imv/news/view/37768"
+      },
+      {
+        "year": "2026",
+        "figure": "$100M",
+        "money": true,
+        "title": "Primary education for 2 million children",
+        "text": "Announced on 30 June 2026: IDA concessional financing approved by the World Bank, with a $5 million IFFEd grant, for about 2 million children in Grades 1 to 4.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/uzbekistan-to-improve-the-quality-of-primary-education-for-2-million-children-and-future-jobs-access"
+      }
+    ],
+    "lead": "Six landmarks in how development partners and investors in SDG and green bonds finance Uzbekistan’s development, from 2020 to 2026, each with its source.",
+    "record": [
+      {
+        "value": "$1bn",
+        "money": true,
+        "text": "Largest sovereign international bonds in soum, UZS 12.2 trillion over three years at 12.25%, placed 1 April 2026",
+        "source": "Ministry of Economy and Finance, 2026",
+        "url": "https://gov.uz/en/imv/news/view/148946"
+      },
+      {
+        "value": "$1.1bn",
+        "money": true,
+        "text": "Two Inclusive and Resilient Market Economy Development Policy Operations, December 2023 and October 2024",
+        "source": "World Bank, 2024",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P501037"
+      },
+      {
+        "value": "$150M",
+        "money": true,
+        "text": "Second phase of the Rural Infrastructure Development Program, June 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/17/uzbekistan-second-phase-of-the-rural-infrastructure-development-program"
+      },
+      {
+        "value": "14.4%",
+        "money": false,
+        "text": "Remittances received from citizens abroad, share of GDP, 2025",
+        "source": "World Bank, 2025",
+        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=UZ"
+      },
+      {
+        "value": "28.6%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/UZB"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign international bonds in soum (three years, 12.25%)",
+        "detail": "Ministry of Economy and Finance · placed 1 April 2026 · UZS 12.2 trillion, about $1bn equivalent · three years · 12.25%, against an indicative 12.5% · orders of UZS 23.4 trillion from nearly 50 foreign investors",
+        "amount": "UZS 12.2tn",
+        "money": true,
+        "note": "Budget-wide; the largest sovereign international bonds Uzbekistan has placed in its national currency, the Ministry says",
+        "text": "Three-year bonds of the Republic of Uzbekistan in soum, sold to foreign investors at about four times the volume first announced and on average 14 basis points below yields in the domestic market, the Ministry says. The proceeds finance the state budget deficit under the State Budget law for 2026, so they fund the budget as a whole and are not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Uzbekistan",
+          "Ministry of Economy and Finance"
+        ],
+        "url": "https://gov.uz/en/imv/news/view/148946"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign international bonds in dollars, euros and soum",
+        "detail": "Ministry of Economy and Finance · orders taken in London on 18 and 20 February 2025 · $500M, seven years, 6.95% · €500M, four years, 5.1%, green · UZS 6 trillion, three years, 15.5% · orders of $4.2bn",
+        "amount": "$1.5bn",
+        "money": true,
+        "note": "Budget-wide; the euro tranche is a green bond under the SDG financing program",
+        "text": "Three tranches of sovereign international bonds, about $1.5 billion equivalent in all, that finance the state budget deficit for 2025 and resources for commercial banks’ mortgage programs. The Ministry directs the dollar and soum proceeds to housing programs and to building, repairing and rebuilding public schools, preschools and other social infrastructure, and the green euro tranche to projects such as water-saving technologies and waste management, which bear on the shelter, education and water standards.",
+        "by": [
+          "Republic of Uzbekistan",
+          "Ministry of Economy and Finance"
+        ],
+        "url": "https://gov.uz/en/imv/news/view/37768"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign green Eurobond in euros due 2029",
+        "detail": "issued 25 February 2025 · the euro tranche of the sovereign international bonds of the Republic of Uzbekistan, issued under its Sustainable Development Goals (SDG) financing program as a green bond · coupon 5.100% · four-year · due 25 February 2029 · ISIN XS3008639810 · issuer: Ministry of Economy and Finance of the Republic of Uzbekistan · on the official list of the Kazakhstan Stock Exchange (government securities) since 16 June 2026 · no lead managers named on a primary page",
+        "amount": "EUR 500 000 000",
+        "money": true,
+        "note": "Issue volume, coupon, start of circulation, maturity and ISIN from the Kazakhstan Stock Exchange page of the bond, which prints no label. The green label, the four-year tenor and the SDG financing program from the Ministry of Economy and Finance release of 25 February 2025 (https://gov.uz/en/imv/news/view/37768), which names UNDP as the project-selection partner and Sustainalytics as the independent assessor. The tranche is also inside the combined line of the three tranches on record. Found during the wall build",
+        "text": "The euro tranche of Uzbekistan’s sovereign international bonds of February 2025, issued as a green bond under the SDG financing program and falling due on 25 February 2029. A refinancing need of the sovereign, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Ministry of Economy and Finance of the Republic of Uzbekistan"
+        ],
+        "url": "https://kase.kz/en/investors/gsecs/UZ_07_2902"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Second Advancing Global Integration and Market Transition DPO",
+        "detail": "World Bank · approved by the Board of Executive Directors on 25 November 2026 · second of a programmatic series · P511921",
+        "amount": "$800M",
+        "money": true,
+        "note": "Budget-wide; reforms that could generate the equivalent of 275,000 additional and better-quality jobs in 2029 to 2031, the World Bank Group says",
+        "text": "Budget support for reforms that open markets to private investment, among them competition, digital connectivity, energy markets, trade facilitation and economic opportunities for women. It follows the first operation of October 2025 and funds the budget as a whole, with measures that bear on the livelihood and energy standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-uzbekistan-s-reforms-for-jobs-and-greener-private-sector"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Systematic Primary Health Care Improvement for Outcomes in Samarkand Program (SHIFO-1)",
+        "detail": "World Bank · approved 17 November 2026 · IDA concessional credit · a $525M program, $425M from the government · through December 2028 · P512882",
+        "amount": "$100M",
+        "money": true,
+        "note": "A region of about 4.3 million people; more than 400 family polyclinics to be upgraded",
+        "text": "Concessional financing to upgrade more than 400 family polyclinics in the Samarkand region, train and certify more than 6,400 health workers, among them 1,250 family medicine doctors and 5,000 nurses, and expand D-MED, the national digital health platform, with a digital patient registry. It supports screening for cardiovascular disease risks among 330,000 adults and tracking of treatment for 250,000 patients, which carries the health standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/uzbekistan-and-the-world-bank-partner-to-strengthen-primary-health-care-for-4-3-m"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Transforming Public Education for Economic Growth Program (BILIM)",
+        "detail": "World Bank · approved 30 June 2026 · $100M of IDA concessional financing and a $5M IFFEd grant · a $378M program, $273M from the government · P513205",
+        "amount": "$100M",
+        "money": true,
+        "note": "About 2 million children in Grades 1 to 4, half of them girls, and 27,000 new school seats by 2030",
+        "text": "Concessional financing to improve learning in primary schools across six regions, through better teaching and school leadership, new and expanded schools and education data systems, reaching 50,000 teachers, school leaders and administrators. It carries the education standard, the one furthest from reach in Uzbekistan.",
+        "by": [
+          "World Bank",
+          "International Finance Facility for Education"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/uzbekistan-to-improve-the-quality-of-primary-education-for-2-million-children-and-future-jobs-access"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Rural Infrastructure Development Program, second phase",
+        "detail": "World Bank · approved 17 June 2026 · IDA concessional financing · P509427 · six regions",
+        "amount": "$150M",
+        "money": true,
+        "note": "About 1.2 million rural residents, among them 600,000 women and 300,000 young people",
+        "text": "Concessional financing for public infrastructure and services in rural communities across six regions, including transport, drinking water and electricity, with Common Facility Centers for local entrepreneurs in 15 pilot mahallas. It carries the water, energy and livelihood standards for about 1.2 million rural residents.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/17/uzbekistan-second-phase-of-the-rural-infrastructure-development-program"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Access to Finance for Jobs and Growth Project (FINGROW)",
+        "detail": "World Bank · approved 15 December 2025 · $100M IBRD loan and a $5M grant · P511700",
+        "amount": "$105M",
+        "money": true,
+        "note": "About 7,000 small firms expected to gain credit by 2030, 4,500 of them led by women and youth",
+        "text": "Loan guarantees and equity for financially constrained small firms through subsidiaries of the Entrepreneurship Development Company of the Ministry of Economy and Finance, alongside banks, microfinance organisations and private investors. It is expected to lead to 100,000 additional, better-paid jobs, more than half of them for women and young workers, which carries the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/improved-access-to-finance-to-help-7000-businesses-in-uzbekistan-grow-and-create-jobs"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "EduImkon student financing program",
+        "detail": "World Bank · approved 11 December 2025 · IBRD loan · P513279 · implemented by the Ministry of Economy and Finance, 2026 to 2028 · about $30M of private capital expected",
+        "amount": "$250M",
+        "money": true,
+        "note": "Around 80% of the funds go to loans for low-income students and women",
+        "text": "A loan to strengthen Uzbekistan’s student financing system: wider access to tuition loans, one digital loan platform, closer links between study and the labour market, and a pilot of income-contingent loans. About 600,000 students in higher education and technical and vocational training are expected to be served through 12 commercial banks, which carries the education and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/11/modernized-student-financing-system-to-expand-access-to-education-for-600000-young-people-in-uzbekistan"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "First Advancing Global Integration and Market Transition DPO",
+        "detail": "World Bank · approved October 2025, press release of 16 October 2025 · highly concessional loans · first of a programmatic series",
+        "amount": "$800M",
+        "money": true,
+        "note": "Budget-wide",
+        "text": "Budget support for reforms in nine areas, among them higher compensation payments to low-income households to offset rising electricity, heating and gas tariffs, protection for women at work, social services opened to accredited private and non-governmental providers, agricultural risk insurance and a National Energy Efficiency Agency. It funds the budget as a whole, with measures that bear on the livelihood and energy standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/10/16/first-advancing-global-integration-and-market-transition-uzbekistan-programmatic-development-policy-operation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Electricity Distribution Improvement and Strengthening through Commercialization and Transformation",
+        "detail": "World Bank · approved 15 May 2025 · concessional credit · Program-for-Results · P504630 · with $50M from Regional Electric Power Networks, $150M in all",
+        "amount": "$100M",
+        "money": true,
+        "note": "The World Bank’s first Program-for-Results financing in Uzbekistan",
+        "text": "Financing for Regional Electric Power Networks to modernise and expand distribution over five years: 6,000 km of low-voltage lines, 1,200 transformers and 150,000 smart meters, with the Republic of Karakalpakstan and Surkhandarya among the priority regions. It integrates renewable energy and makes supply more reliable, which carries the energy standard.",
+        "by": [
+          "World Bank",
+          "Regional Electric Power Networks"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/15/uzbekistan-to-invest-in-modernizing-electricity-distribution-networks-with-world-bank-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Second Inclusive and Resilient Market Economy DPO",
+        "detail": "World Bank · Approved 3 October 2024",
+        "amount": "$300M",
+        "money": true,
+        "note": "Budget-wide",
+        "text": "Budget support for market reforms.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P501037"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Innovative Social Protection System for Inclusion of Vulnerable People",
+        "detail": "World Bank · Approved 24 May 2024",
+        "amount": "$100M",
+        "money": true,
+        "text": "Social protection for vulnerable families.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P504420"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "First Inclusive and Resilient Market Economy DPO",
+        "detail": "World Bank · Approved 7 December 2023",
+        "amount": "$800M",
+        "money": true,
+        "note": "Budget-wide",
+        "text": "Budget support for market reforms.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180470"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Financial Sector Reform Program, Subprogram 1",
+        "detail": "Asian Development Bank · approved 4 December 2026 · policy-based loan · first of three subprograms · project 59203-001",
+        "amount": "$300M",
+        "money": true,
+        "note": "Budget-wide; a separate program from the Inclusive Finance Sector Development Program",
+        "text": "A policy-based loan for reforms that enhance banking governance, stability and competition and expand capital market infrastructure and instruments, among them residential mortgage-backed securities and an international custodian bank. It aims to expand access to credit for underserved borrowers and to improve women’s participation in finance and capital markets, which bears on the livelihood standard; it funds the budget as a whole.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-300-million-loan-strengthen-and-diversify-uzbekistan-finance-sector"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating the Climate Transition for Green, Inclusive, and Resilient Economic Growth Program, Subprogram 2",
+        "detail": "Asian Development Bank · approved 3 December 2026 · financing package · second subprogram · project 58125-002",
+        "amount": "$500M",
+        "money": true,
+        "note": "Water, land, agriculture and social protection systems, energy efficiency and cleaner transport",
+        "text": "A financing package for the second stage of reforms that bring environmental concerns into economic planning and public investment and support the shift to clean energy: better management of water, land, agriculture and social protection systems, energy efficiency, cleaner transport and stronger sustainability standards for state-owned enterprises. It aims to strengthen assistance for vulnerable households and resilience to droughts and floods, which bears on the water, food, energy and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-supports-sustainable-and-green-economic-growth-uzbekistan"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Resilient Livestock Development Project",
+        "detail": "Asian Development Bank · approved 11 November 2026 · concessional loan · project 57079-002 · with $5M of Green Climate Fund grants and $3M from the Japan Fund for Prosperous and Resilient Asia and the Pacific",
+        "amount": "$60M",
+        "money": true,
+        "note": "About 29,000 smallholder farmers in five major livestock-producing regions",
+        "text": "A concessional loan to strengthen food security and rural livelihoods in Bukhara, Kashkadarya, Navoi, the Republic of Karakalpakstan and Samarkand. It improves access to feed and to drought- and salt-tolerant fodder crops, pasture management and livestock watering points, and veterinary and advisory services with AI-supported pasture monitoring, with training for women livestock farmers, which carries the food and livelihood standards.",
+        "by": [
+          "Asian Development Bank",
+          "Green Climate Fund",
+          "Japan Fund for Prosperous and Resilient Asia and the Pacific"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-60-million-loan-boost-livestock-productivity-and-resilience-uzbekistan"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Supplemental Financing to the Green and Resilient Market Economy Climate Policy-Based Financing",
+        "detail": "AIIB · approved 29 October 2026 · sovereign · project 001243 · supplements the program approved on 19 November 2025 · the World Bank co-finances the program",
+        "amount": "$350M",
+        "money": true,
+        "note": "Budget-wide; listed by AIIB under energy",
+        "text": "Supplemental budget support from the Asian Infrastructure Investment Bank “to help the Government of Uzbekistan sustain the reform momentum in its ongoing transition to a green economy”. It funds the budget as a whole and is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Asian Infrastructure Investment Bank",
+          "World Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/uzbekistan-supplemental-financing-to-uzbekistan-green-and-resilient-market-economy-climate-policy-based-financing.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Modernization of Electricity Distribution Systems Program",
+        "detail": "Asian Development Bank · signed 15 October 2026, Bangkok · results-based lending · 60 distribution substations · JSC National Electric Grid of Uzbekistan",
+        "amount": "$200M",
+        "money": true,
+        "note": "ADB’s first energy operation under its Full Mutual Reliance Framework with the World Bank, which planned a further $100 million",
+        "text": "A loan to upgrade 60 critical distribution substations, add digital network management systems and strengthen the operations of JSC National Electric Grid of Uzbekistan, with training that aims to bring more women into the energy industry. It is expected to lower losses and overloading, make supply more reliable and help enable at least 3.3 gigawatts of renewable capacity, which carries the energy standard for households, businesses and public institutions.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-uzbekistan-sign-200-million-power-modernization-loan"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Low Carbon Energy Sector Development Project",
+        "detail": "New Development Bank · approved 27 July 2026 · sovereign sector loan to the Republic of Uzbekistan · implemented by the Ministry of Economy and Finance · 2026 to 2037",
+        "amount": "$300M",
+        "money": true,
+        "note": "Solar, wind, hydro and nuclear power projects funded by the government",
+        "text": "A sector loan from the New Development Bank to finance low-carbon energy projects funded by the Government of Uzbekistan: solar, wind, hydro and nuclear power. It aims to increase the installed capacity of low-carbon energy sources, which carries the energy standard.",
+        "by": [
+          "New Development Bank"
+        ],
+        "url": "https://www.ndb.int/project/low-carbon-energy-sector-development-project/"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "SmartEd Project",
+        "detail": "Islamic Development Bank · signed 8 February 2026, AlUla · a phase of the IsDB’s total contribution of $160.25M",
+        "amount": "$94.06M",
+        "money": true,
+        "note": "A road agreement of $70 million was signed the same day",
+        "text": "The education phase of the financing agreements the Islamic Development Bank and Uzbekistan signed in AlUla. It builds and equips 58 new educational institutions and adds 2,431 classrooms to existing schools, benefiting 72,930 students a year and training more than 36,115 teachers and staff, which carries the education standard.",
+        "by": [
+          "Islamic Development Bank"
+        ],
+        "url": "https://www.isdb.org/presidents-corner/isdb-and-uzbekistan-sign-financing-agreements-in-alula-to-transform-transport-and-education-sector"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Inclusive Finance Sector Development Program, Subprogram 2",
+        "detail": "Asian Development Bank · approved 12 November 2025 · policy-based · $100M of it concessional",
+        "amount": "$300M",
+        "money": true,
+        "note": "Budget-wide",
+        "text": "Policy-based financing for reforms that widen credit to underserved small businesses, especially those led by women, and modernise microfinance: a higher maximum microloan, revised microfinance and new Islamic microfinance rules, stronger consumer protection and deposit-taking microfinance banks, two of which have preliminary licences. It carries the livelihood standard for the self-employed and microentrepreneurs.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-support-expand-inclusive-finance-strengthen-microfinance-sector-uzbekistan"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Project for Promotion of Energy Efficiency in Public Buildings",
+        "detail": "JICA · signed 18 June 2026, Tashkent · ¥21,788M · 2.40%, consulting 0.80% · 25 years with 7 years’ grace · completion October 2032",
+        "amount": "¥21.8bn",
+        "money": true,
+        "note": "A second loan of ¥14,969 million for energy efficiency in industry was signed the same day",
+        "text": "A JICA loan, executed by the National Agency for Energy Efficiency, for energy-efficient equipment and works in schools, preschools and health facilities across Uzbekistan, with consulting services. Lower energy use in public buildings bears on the energy, education and health standards.",
+        "by": [
+          "JICA"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2026/20260619_11.html"
+      },
+      {
+        "cat": "multi",
+        "status": "Committed",
+        "tone": "active",
+        "name": "First-loss guarantee for small business loans, Ipak Yuli Bank",
+        "detail": "IFC · 20 July 2026 · Catalytic First Loss Guarantee · $9M first-loss and $9M senior tranches · about $100M equivalent of loans in local currency · expected to mobilise $82M of lending",
+        "amount": "$18M",
+        "money": true,
+        "note": "The first investment under IFC’s Catalytic First Loss Guarantee Program; the first-loss tranche is counter-guaranteed by the IDA Private Sector Window",
+        "text": "A two-tranche risk-sharing guarantee from IFC behind Ipak Yuli Bank’s loans to microenterprises, climate-related businesses and women-owned enterprises with limited access to finance, with advisory support for the bank. It carries the livelihood standard.",
+        "by": [
+          "IFC",
+          "IDA Private Sector Window",
+          "Ipak Yuli Bank"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-helps-expand-financing-for-uzbekistan-s-small-businesses-under-first-investmen"
+      },
+      {
+        "cat": "regional",
+        "status": "Committed",
+        "tone": "active",
+        "name": "Mortgage finance, Mortgage Refinancing Company of Uzbekistan",
+        "detail": "EBRD · 18 June 2026 · loan disbursed in synthetic local currency · about €42.7M · medium-term funding",
+        "amount": "$50M",
+        "money": true,
+        "note": "At least 20% of the funds are expected to support mortgage loans to women",
+        "text": "A loan to the Mortgage Refinancing Company of Uzbekistan, the country’s only mortgage refinancing institution, founded in 2019 with support from state and local banks. It provides medium-term local-currency funding for standardised residential mortgages and affordable housing finance, which carries the shelter standard.",
+        "by": [
+          "EBRD",
+          "Mortgage Refinancing Company of Uzbekistan"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-deepens-cooperation-with-mortgage-refinancing-company-of-uz.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Bash 2 wind power plant (300 MW), Bukhara",
+        "detail": "Asian Development Bank · signed 6 May 2026, Samarkand · $50M of ADB loans, $41M from commercial lenders arranged by ADB, $25M from LEAP 2 · AIIB and Standard Chartered parallel lenders",
+        "amount": "$116M",
+        "money": true,
+        "note": "A follow-on to the Bash wind project that ADB cofinanced in 2023",
+        "text": "Financing for a 300-megawatt wind power plant of Acwa in the Bukhara region, with 39 wind turbines of up to 8 megawatts each. It adds renewable power to the grid that serves Uzbekistan’s households and businesses, which carries the energy standard.",
+        "by": [
+          "Asian Development Bank",
+          "Leading Asia’s Private Infrastructure Fund 2",
+          "Acwa"
+        ],
+        "url": "https://www.adb.org/ru/news/adb-acwa-sign-116-million-financing-expand-wind-power-boost-clean-energy-and-resilience-uzbekistan"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Nukus 2 wind and battery storage (200 MW, 100 MWh), Karakalpakstan",
+        "detail": "Asian Development Bank · signed 8 September 2025, Tashkent · $25.4M of ADB ordinary capital and $25.4M from LEAP 2 · a $7.5M ADB credit guarantee backed by the Government of Uzbekistan · AIIB, FMO, Standard Chartered and Saudi EXIM parallel lenders",
+        "amount": "$51M",
+        "money": true,
+        "note": "Central Asia’s first wind power facility with a utility-scale battery energy storage system, ADB says",
+        "text": "Financing for a 200-megawatt wind power plant with a 100-megawatt-hour battery storage system in the Qoraozak district of the Republic of Karakalpakstan, built by ACWA Power. It is expected to reduce 406,170 tons of CO₂ equivalent emissions a year and brings stored renewable power to the grid, which carries the energy standard.",
+        "by": [
+          "Asian Development Bank",
+          "Leading Asia’s Private Infrastructure Fund 2",
+          "ACWA Power"
+        ],
+        "url": "https://www.adb.org/news/adb-acwa-power-build-central-asia-first-wind-power-plant-battery-energy-storage"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "SQB sustainability notes due 2029, in US dollars",
+        "detail": "closing date 24 July 2024 · U.S.$400,000,000 8.950% Notes due 2029 of Joint-Stock Commercial Bank “Uzbek Industrial and Construction Bank” (SQB), part of its Sustainability Bond · 8.950% · due 24 July 2029 · ISINs XS2849506402 and US917935AA60 · joint bookrunners and joint lead managers BancTrust Investment Bank Limited, Citigroup Global Markets Limited, J.P. Morgan Securities plc, Raiffeisen Bank International AG and Société Générale",
+        "amount": "U.S.$400,000,000",
+        "money": true,
+        "note": "Terms, ISINs and banks from the prospectus dated 22 July 2024 (https://www.sqb.uz/upload/files/Project%20Navruz-%20Final%20USD%20Prospectus_22%20July%202024.pdf): “The Notes mature on 24 July 2029”. The label is on SQB’s Allocation and Impact Report of 25 July 2025, which lists “US917935AA60 USD 400M 8.95% 25 JULY 2024 24 JULY 2029” and says SQB “issued an internationally verified Sustainability Bond on the London Stock Exchange”, under its Sustainability financing framework aligned with ICMA. The report gives 25 July 2024 as the issue date; the prospectus gives 24 July 2024 as the closing date. A GSS+ bond of a bank with no development bank named. Found during the wall build, not on record",
+        "text": "Sustainability notes in US dollars of SQB, the Uzbek Industrial and Construction Bank, falling due on 24 July 2029. A refinancing need of the bank, they are not earmarked to any one of the BASE standards.",
+        "by": [
+          "SQB"
+        ],
+        "url": "https://sqb.uz/upload/files2025/Allocation%20and%20Impact%20Report,%20Sustainable%20bond%202025.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "SQB sustainability notes due 2027, in soum",
+        "detail": "closing date 24 July 2024 · UZS2,250,000,000,000 21.00% Notes due 2027 of Joint-Stock Commercial Bank “Uzbek Industrial and Construction Bank” (SQB), part of its Sustainability Bond · 21.00% · due 24 July 2027 · ISINs XS2855478496 and US917935AB44 · joint bookrunners and joint lead managers BancTrust Investment Bank Limited, Citigroup Global Markets Limited, J.P. Morgan Securities plc, Raiffeisen Bank International AG and Société Générale",
+        "amount": "UZS2,250,000,000,000",
+        "money": true,
+        "note": "Terms, ISINs and banks from the UZS prospectus dated 22 July 2024 (https://sqb.uz/upload/files/Project%20Navruz-%20Final%20UZS%20Prospectus_22%20July%202024.pdf): “The Notes mature on 24 July 2027”. The label is on SQB’s Allocation and Impact Report of 25 July 2025, which lists “US917935AB44 UZS 2.25TRN 21% 25 JULY 2024 24 JULY 2027”. The report gives 25 July 2024 as the issue date; the prospectus gives 24 July 2024 as the closing date. A GSS+ bond of a bank with no development bank named. Found during the wall build, not on record",
+        "text": "Sustainability notes in soum of SQB, the Uzbek Industrial and Construction Bank, falling due on 24 July 2027. A refinancing need of the bank, they are not earmarked to any one of the BASE standards.",
+        "by": [
+          "SQB"
+        ],
+        "url": "https://sqb.uz/upload/files2025/Allocation%20and%20Impact%20Report,%20Sustainable%20bond%202025.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Uzpromstroybank sustainable Eurobonds, with IFC, DEG, OeEB and AIIB",
+        "detail": "placement completed 4 August 2023 · five-year sustainable Eurobonds of JSCB “Uzpromstroybank” (SQB), privately placed, the first Sustainable Bond under its Sustainable Finance Framework · $100 million · investors IFC, the German development finance institution DEG, the Austrian Development Bank (OeEB) and AIIB (USD25 million; the others’ amounts not given) · Société Générale organized the transaction · no coupon or maturity date given",
+        "amount": "$100 million",
+        "money": true,
+        "note": "SQB release of 6 August 2023. AIIB’s release of 5 September 2023 gives “USD100 million, five-year sustainable Eurobonds” and AIIB’s USD25 million: https://www.aiib.org/en/news-events/news/2023/AIIB-Invests-USD25-Million-into-JSCB-UzPromStroyBank-Sustainable-Bonds.html. No page read prints a maturity date, so the bonds are not on the wall. Found during the wall build, not on record",
+        "text": "Sustainable Eurobonds of Uzpromstroybank (SQB), bought by four development finance institutions, for climate-related projects (energy efficiency, renewable energy, green buildings and water conservation) and loans to small businesses, among them women-owned firms.",
+        "by": [
+          "IFC",
+          "DEG",
+          "OeEB",
+          "AIIB",
+          "SQB"
+        ],
+        "url": "https://sqb.uz/press-center/news-en/jscb-uzpromstroybank-issued-100-million-eurobonds-through-private-placement-to-finance-climate-relat/"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "37.1m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "31.3% are under fifteen: the largest young workforce in Central Asia.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/12/the-people-uzbekistan-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-uzbekistan-300x225.jpg",
+        "alt": "The square before a great turquoise-domed bazaar hall in Tashkent, with stalls of melons, bread and spices and shoppers far off, Uzbekistan"
+      },
+      {
+        "name": "The Diaspora",
+        "figure": "14.4%",
+        "money": false,
+        "label": "Of GDP sent home by citizens abroad, 2025",
+        "text": "Uzbeks working abroad send home a seventh of the economy.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-uzbekistan-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-uzbekistan-300x225.jpg",
+        "alt": "An airport arrivals hall at dusk with tall windows onto an orange evening sky and travellers with suitcases far off, Uzbekistan"
+      },
+      {
+        "name": "The Minerals",
+        "figure": "8.5%",
+        "money": false,
+        "label": "Of GDP from mineral rents, 2021",
+        "text": "Gold, copper and uranium: mineral rents worth 8.5% of the economy.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-uzbekistan-2-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-uzbekistan-2-300x225.jpg",
+        "alt": "A vast terraced open-pit mine of ochre and grey rock in the Kyzylkum desert, with small haul trucks far below, Uzbekistan"
+      },
+      {
+        "name": "The Oil and Gas",
+        "figure": "11.9%",
+        "money": false,
+        "label": "Of GDP from oil and gas rents, 2021",
+        "text": "Gas that heats the nation and feeds its chemicals industry.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-uzbekistan-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-uzbekistan-300x225.jpg",
+        "alt": "A natural gas processing plant with steel columns, tanks and long pipelines across the desert steppe at golden hour, Uzbekistan"
+      },
+      {
+        "name": "The Farmland",
+        "figure": "58.9%",
+        "money": false,
+        "label": "Of the land in agriculture, 2024",
+        "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-uzbekistan-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-uzbekistan-300x225.jpg",
+        "alt": "Irrigated green fields and poplar-lined canals in the Fergana Valley, with snow-capped mountains on the horizon, Uzbekistan"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-26",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "AI-driven maths lessons in Tashkent",
+        "who": "Ministry of Preschool and School Education, with Eduten and UNICEF",
+        "status": "Pilot",
+        "text": "From 13 November 2023, for 12 weeks, Eduten, an AI-driven maths platform, replaced one weekly maths lesson for Grade 5 classes in 17 schools in the Tashkent area.",
+        "figure": "1,046",
+        "label": "Grade 5 students in 17 schools",
+        "source": "UNICEF, June 2025",
+        "url": "https://www.unicef.org/innovation/media/24166/file/Uzbekistan%20Eduten%20Piloting%20Implementation%20Repor25June2025.pdf.pdf"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Uzbekistan.",
+    "items": [
+      {
+        "standard": "Livelihood",
+        "name": "Imkon Finans",
+        "text": "A microfinance organisation founded in 2011 in Andijan, in the Fergana Valley, that lends for working capital and small investments mainly in rural areas and small towns and was one of the first in the region to offer loans specifically to women entrepreneurs; 53.69% of its loans on Kiva, where it has been an active lending partner since 2024, go to women.",
+        "source": "Kiva, 2026",
+        "url": "https://www.kiva.org/partners/675"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Fortuna Biznes",
+        "text": "A privately owned microfinance organisation in Fergana, operating since 2018 with eleven branches across six regions, that lends to individual entrepreneurs and small private firms in underserved regions; in 2024 it took the EBRD’s first loan to a microfinance organisation in Uzbekistan, $4 million with up to 35% for businesses led by women.",
+        "source": "Daryo, 2024",
+        "url": "https://daryo.uz/en/2024/04/15/ebrd-to-provide-4mn-msme-loan-to-fortuna-biznes"
+      },
+      {
+        "standard": "Food",
+        "name": "Ayap Jeri",
+        "text": "A fish farm in Kegeyli district, Karakalpakstan, that raises snakehead and Artemia in saline water too salty for irrigation, supplied by a community purification system, and sells its fish at local markets; its ponds produce about 300 kilograms of Artemia a month.",
+        "source": "UNDP, 2026",
+        "url": "https://www.undp.org/uzbekistan/stories/bringing-fish-back-land-water-left-behind"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Education",
+    "gap": "32.4%",
+    "gap_text": "Of children in Uzbekistan cannot read a simple text by the end of primary school.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 75.6,
+      "display": "75.6%",
+      "note": "Not food insecure; 24.4% are moderately or severely food insecure",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=UZ"
+    },
+    {
+      "name": "Water",
+      "value": 81.9,
+      "display": "81.9%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=UZ"
+    },
+    {
+      "name": "Shelter",
+      "value": 74.6,
+      "display": "74.6%",
+      "note": "Safely managed sanitation; 7.1% of city dwellers live in slums",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=UZ"
+    },
+    {
+      "name": "Energy",
+      "value": 94.0,
+      "display": "94%",
+      "note": "94% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=UZ"
+    },
+    {
+      "name": "Education",
+      "value": 67.6,
+      "display": "67.6",
+      "note": "67.6% of children read a simple text by the end of primary school",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=UZ"
+    },
+    {
+      "name": "Health",
+      "value": 79.0,
+      "display": "79",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~UZB"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 94.2,
+      "display": "94.2%",
+      "note": "Above the national poverty line; 5.8% live below it",
+      "source": "World Bank, 2025",
+      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UZ"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-12",
+      "label": "12 Dec 2026",
+      "title": "US DFC approves $3.7 billion in new investments in developing markets",
+      "highlight": "$3.7 billion",
+      "url": "https://www.devdiscourse.com/article/international/4020245-us-dfc-approves-37-billion-in-new-investments-in-developing-markets",
+      "source": "Devdiscourse",
+      "dn": 204,
+      "dn_title": "DFC approves US$3.7 billion, led by US$500 million of cover for Ukraine gas",
+      "dn_figure": "$3.7bn"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+      "highlight": "US$1.85 billion+",
+      "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+      "source": "OPEC Fund",
+      "dn": 270,
+      "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+      "dn_figure": "US$1.85bn+"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "EIB Group and Export credit agency EGAP launch a groundbreaking €500 million risk-sharing partnership for sustainable investments in Central Asia",
+      "highlight": "€500 million",
+      "url": "https://www.eib.org/en/press/all/2026-474-eib-group-and-export-credit-agency-egap-launch-a-groundbreaking-eur500-million-risk-sharing-partnership-for-sustainable-investments-in-central-asia",
+      "source": "European Investment Bank",
+      "dn": 130,
+      "dn_title": "EIB Group backs Czech export credit for Central Asia with up to €500 million",
+      "dn_figure": "EUR 500m"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "ADB approves $300M loan for Uzbekistan’s financial sector reform",
+      "highlight": "$300M",
+      "url": "https://www.trend.az/casia/uzbekistan/4254112.html",
+      "source": "Trend",
+      "dn": 115,
+      "dn_title": "ADB approves a US$300 million policy-based loan for Uzbekistan’s financial sector reforms",
+      "dn_figure": "US$300m"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "ADB approves $500M package to support Uzbekistan’s green transition",
+      "highlight": "$500M",
+      "url": "https://www.trend.az/casia/uzbekistan/4253481.html",
+      "source": "Trend",
+      "dn": 116,
+      "dn_title": "ADB approves US$500 million for the second stage of Uzbekistan’s green transition programme",
+      "dn_figure": "US$500m"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "25 Nov 2026",
+      "title": "World Bank Group Supports Uzbekistan’s Reforms for Jobs and Greener, Private Sector-led Growth",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-uzbekistan-s-reforms-for-jobs-and-greener-private-sector",
+      "source": "World Bank",
+      "dn": 68,
+      "dn_title": "World Bank approves US$800 million for Uzbekistan’s jobs and greener growth reforms",
+      "dn_figure": "US$800m"
+    },
+    {
+      "date": "2026-11-18",
+      "label": "18 Nov 2026",
+      "title": "World Bank Approves US$100m Loan for Samarkand Healthcare",
+      "highlight": "US$100m",
+      "url": "https://www.uzdaily.uz/en/world-bank-approves-us100m-loan-for-samarkand-healthcare/",
+      "source": "UzDaily"
+    },
+    {
+      "date": "2026-11-18",
+      "label": "18 Nov 2026",
+      "title": "NDB provides $300M loan to Uzbekistan for low-carbon energy projects",
+      "highlight": "$300M",
+      "url": "https://www.trend.az/casia/uzbekistan/4248046.html",
+      "source": "Trend"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-26T04:20Z",
+  "reviewed": "2026-12-09T10:49Z",
+  "brief": {
+    "about": "The Uzbekistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Uzbekistan Blueprint · In brief",
+    "heading": "Rated Not Free, with financing committed. Education is furthest from reach.",
+    "text": "Freedom House rates Uzbekistan Not Free, 12 out of 100 (2026). For water and schooling, the World Bank approved a $239 million IDA credit in 2020 to improve water supply and sanitation for over 500,000 people in three regions, and on 30 June 2026 it approved $100 million in IDA concessional financing to improve primary education for about 2 million children. 81.9% have safely managed drinking water (2024). Education is furthest from reach of the BASE standards: 32.4% of children at the end of primary school age are below minimum reading proficiency (2021). The Blueprint: through independent, monitored channels, finance built on the minerals, the farmland and the diaspora could bring every child to read with proficiency.",
+    "link": {
+      "text": "The Data Room for Uzbekistan",
+      "url": "https://perfectnations.com/blueprints/uzbekistan/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Uzbekistan rated Not Free, with a global score of 12 out of 100)",
+        "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2026"
+      },
+      {
+        "text": "World Bank, 2020 (a $239 million IDA credit, approved on 12 March 2020, for better water supply and sanitation services for over 500,000 people in three regions of Uzbekistan)",
+        "url": "https://www.worldbank.org/en/news/press-release/2020/03/12/uzbekistan-water-services-and-institutional-support-project"
+      },
+      {
+        "text": "World Bank, 2026 ($100 million in IDA concessional financing, approved on 30 June 2026, to improve the quality of primary education for about 2 million children in Grades 1 to 4)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/uzbekistan-to-improve-the-quality-of-primary-education-for-2-million-children-and-future-jobs-access"
+      },
+      {
+        "text": "WHO/UNICEF, via the World Bank, 2024 (81.9% of people in Uzbekistan use safely managed drinking water services)",
+        "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=UZ"
+      },
+      {
+        "text": "World Bank, 2021 (learning poverty: 32.4% of children at the end of primary school age in Uzbekistan are below minimum reading proficiency)",
+        "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=UZ"
+      }
+    ],
+    "checked": "2026-12-26"
+  }
+}

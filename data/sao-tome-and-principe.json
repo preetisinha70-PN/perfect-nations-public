@@ -1,0 +1,626 @@
+{
+ "nation": "São Tomé and Príncipe",
+ "page_version": "1.0",
+ "updated": "2026-12-09",
+ "steward": {
+  "name": "Leonor Ceita",
+  "role": "Nation Steward of São Tomé and Príncipe"
+ },
+ "population": 240254,
+ "hero": {
+  "lead": "Two islands on the equator in the Gulf of Guinea, home to 240,000 people, where visitors earn most of the export income and forests cover more than half the land.",
+  "stats": [
+   {
+    "value": "73.2%",
+    "label": "Tourism, share of exports, 2018"
+   },
+   {
+    "value": "59.1%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "0.4%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From IMF support to solar on Príncipe.",
+  "lead": "Six landmarks in how development partners finance São Tomé and Príncipe’s development, from 2019 to 2026, each with its source.",
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$18.2M",
+    "money": true,
+    "title": "An IMF programme to restore stability",
+    "text": "Announced on 2 October 2019: SDR 13.32 million for 40 months, approved by the IMF Executive Board, to restore macroeconomic stability and rehabilitate the energy sector.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/news/articles/2019/10/02/pr19363-sao-tome-and-principe-imf-executive-board-approves-new-ecf-arrangement"
+   },
+   {
+    "year": "2021",
+    "figure": "$8M",
+    "money": true,
+    "title": "Cash transfers to 16,000 additional households",
+    "text": "Announced on 3 March 2021: a grant of additional financing approved by the World Bank Board, for cash transfers to an additional 16,000 households over nine months.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/03/03/world-bank-scales-up-the-social-protection-and-skills-development-project-in-sao-tome-and-principe-with-8-million"
+   },
+   {
+    "year": "2023",
+    "figure": "$38M",
+    "money": true,
+    "title": "Access to sustainable and clean energy",
+    "text": "Approved by the World Bank Board on 28 November 2023: IDA financing for clean energy, with common infrastructure to enable 15MWp of solar PV in Água Casada.",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/099041625040520612/pdf/P177099-361f89b4-33db-4f5f-9c57-649cb4a2600d.pdf"
+   },
+   {
+    "year": "2024",
+    "figure": "$24M",
+    "money": true,
+    "title": "School services through a fiscal crisis",
+    "text": "Announced on 31 July 2024: an IDA grant approved by the World Bank Board for the continued provision of services in schools and the timely payment of salaries.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/07/31/new-world-bank-grant-to-benefit-80-000-students-afe-stp"
+   },
+   {
+    "year": "2025",
+    "figure": "$21.9M",
+    "money": true,
+    "title": "Fishing ports and fiberglass vessels",
+    "text": "Announced on 19 December 2025: a grant approved by the Bank Group’s Board to rehabilitate three multipurpose fishing ports, with 400 climate-resilient fiberglass vessels.",
+    "source": "African Development Bank Group",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-banks-219-million-grant-boost-sao-tome-and-principes-blue-economy-and-strengthen-food-security-89910"
+   },
+   {
+    "year": "2026",
+    "figure": "$24.5M",
+    "money": true,
+    "title": "Solar and storage for Príncipe",
+    "text": "Announced on 23 April 2026: a grant package approved by the African Development Fund, including a 4-megawatt peak solar plant with 2 MWh of battery storage on Príncipe.",
+    "source": "African Development Bank Group",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/sao-tome-and-principe-african-development-bank-group-approves-245-million-grant-power-clean-energy-future-92667"
+   }
+  ],
+  "record": [
+   {
+    "value": "73.2%",
+    "money": false,
+    "text": "Tourism receipts, share of export earnings, 2018",
+    "source": "World Bank, 2018",
+    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=ST"
+   },
+   {
+    "value": "59.1%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/STP"
+   },
+   {
+    "value": "$24.5M",
+    "money": true,
+    "text": "Grant for solar power, battery storage and electricity connections, approved April 2026",
+    "source": "AfDB, 2026",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/sao-tome-and-principe-african-development-bank-group-approves-245-million-grant-power-clean-energy-future-92667"
+   },
+   {
+    "value": "$38M",
+    "money": true,
+    "text": "Clean, resilient electricity under the regional ASCENT programme, approved November 2023",
+    "source": "World Bank, 2023",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177099"
+   },
+   {
+    "value": "$14.4M",
+    "money": true,
+    "text": "Coastal Resilience and Sustainable Tourism Project, approved April 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180982"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Youth Employment Opportunities Project",
+    "detail": "World Bank · IDA · approved 7 July 2026 · executed through the Ministry of Labour, Solidarity and Social Security",
+    "amount": "$21M",
+    "money": true,
+    "note": "About 22,000 young people aged 16 to 35 to benefit directly, at least half of them women",
+    "text": "A World Bank project to strengthen employment support systems and expand pathways to more and better jobs for young people, with grants for start-ups and small firms and a training centre on Príncipe. It serves the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099082426130015364/pdf/P512332-5cd0615d-5307-4742-9b8a-c3fc9bc4715e.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Fiscal Sustainability, Energy Access and Digital Connectivity Development Policy Operation",
+    "detail": "World Bank · IDA grant of SDR 7.3M · approved 7 April 2026 · budget support · first of a series of two",
+    "amount": "$10M",
+    "money": true,
+    "note": "Prior actions include a decree law on self-generation of renewable energy and a revenue-sharing formula for the electricity sector",
+    "text": "A World Bank budget support grant tied to reforms that strengthen state-owned enterprises and their oversight, improve fiscal transparency, strengthen energy supply and improve digital connectivity. Its rules letting individuals, businesses and communities produce and consume their own renewable energy serve the energy standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099031726142522373/pdf/BOSIB-c542db32-f347-47c2-8615-eddffe81caa8.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Transition Towards Sustainable and Nutritious Food Systems (SIAS)",
+    "detail": "IFAD · grant agreement signed 13 February 2026 · total cost above €15M, co-financed by the Adaptation Fund and the Global Environment Facility · six years",
+    "amount": "€4.6M",
+    "money": true,
+    "note": "About 5,500 rural households (around 22,000 people) in 69 communities on São Tomé Island and in the Autonomous Region of Príncipe",
+    "text": "An IFAD grant for climate-resilient farming: rehabilitated irrigation, restored soils and landscapes, agroforestry on 550 hectares and stronger producer organisations, with nutrition education and access to diverse, healthy foods. It serves the food standard, where 54.6% are moderately or severely food insecure.",
+    "by": [
+     "IFAD",
+     "Adaptation Fund",
+     "Global Environment Facility"
+    ],
+    "url": "https://www.ifad.org/fr/w/news/ifad-and-sao-tome-and-principe-sign-eur-4.6-million-grant-agreement-to-accelerate-the-shift-towards-sustainable-food-systems"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Extended Credit Facility",
+    "detail": "IMF · originally approved for SDR 18.5M · second review completed 19 December 2025, with a 12-month extension to April 2029 and an augmentation of SDR 4.44M · staff-level agreement on the third review, 22 June 2026",
+    "amount": "SDR 22.94M",
+    "money": true,
+    "note": "Disbursements of about US$13.7 million by December 2025; outstanding IMF credit of SDR 31.36 million on 31 March 2026",
+    "text": "An IMF arrangement, now 155 percent of quota, that supports the budget and the balance of payments while the government reforms public finances and the energy sector. The IMF says reforming the energy sector remains essential to unlock growth and ease pressure on public debt and reserves; the floor on pro-poor spending was among the targets met at the second review.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/22/pr26217-sao-tome-and-principe-imf-reaches-staff-level-agreement-on-the-third-review-ecf-arrangement"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Social Protection, Resilience and Recovery Project, additional financing",
+    "detail": "World Bank · additional IDA grant of SDR 4.5M · approved 12 September 2025 · closing date extended to 30 June 2028",
+    "amount": "$6M",
+    "money": true,
+    "note": "Beneficiary households rise from 5,000 to 6,000, about 27,600 people; the monthly transfer of the Vulnerable Family Program rises from 650 to 750 dobras",
+    "text": "Additional World Bank financing for a project that strengthens the social protection system and expands the coverage of its programmes. Cash transfers to poor families serve the food and livelihood standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099091725161547918/pdf/BOSIB-92986af7-9307-44ac-b3b9-5f75cb4949c8.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Safeguarding Access to Fiscal and Educational Resources Project (SAFER)",
+    "detail": "World Bank · IDA grant · announced 31 July 2024 · emergency project",
+    "amount": "$24M",
+    "money": true,
+    "note": "Over 80,000 students and about 4,200 teachers and school administrators",
+    "text": "An emergency World Bank grant that helps the government through a fiscal crisis linked to the energy sector and keeps schools running, including timely pay for teachers and administrators. It also finances energy reforms such as a decarbonisation plan, serving the education and energy standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/07/31/new-world-bank-grant-to-benefit-80-000-students-afe-stp"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Coastal Resilience and Sustainable Tourism Project",
+    "detail": "IDA · Approved 12 April 2024",
+    "amount": "$14.4M",
+    "money": true,
+    "text": "Protects the coast and the visitor economy built on it.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180982"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Access to Clean Resilient Electricity (ASCENT)",
+    "detail": "IDA · approved 28 November 2023 · grant agreement of SDR 28.9M signed February 2024 · closes 31 December 2028",
+    "amount": "$38M",
+    "money": true,
+    "text": "An IDA grant, under the regional ASCENT programme, to increase access to sustainable and clean electricity: solar and battery systems for health and education facilities, off-grid solar home systems for remote households, a utility-scale solar park at Água Casada and last-mile grid connections. It serves the energy standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177099",
+    "note": "Includes a solar park at Água Casada, 4 MWh of battery storage and solar home systems for remote households"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Third COVID-19 Recovery and Resilience Development Policy Financing",
+    "detail": "IDA · Approved 29 August 2023",
+    "amount": "$15M",
+    "money": true,
+    "text": "Budget support to restore macroeconomic stability.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174275"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Energy Transition, Efficiency, and Expansion Project (ETREEP)",
+    "detail": "African Development Fund · approved 7 April 2026, announced 23 April 2026 · $19.02M from ADF-16 and $5.43M from the Transition Support Facility · total investment $30M",
+    "amount": "$24.5M",
+    "money": true,
+    "note": "More than 200,000 people and 50,000 households to benefit; 2,000 new connections and over 40,000 prepaid meters",
+    "text": "A grant package for a 4 MWp solar plant with 2 MWh of battery storage on Príncipe, low-voltage network upgrades, 1,000 LED streetlights on São Tomé, a modernised national dispatch centre and green skills training for 200 young people. It serves the energy standard.",
+    "by": [
+     "African Development Fund"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/sao-tome-and-principe-african-development-bank-group-approves-245-million-grant-power-clean-energy-future-92667"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Blue Economy and Fisheries Infrastructure Rehabilitation and Maintenance Project (BEFIRM)",
+    "detail": "African Development Bank Group · approved December 2025 · Transition Support Facility Prevention Window and African Development Fund · 2026 to 2030",
+    "amount": "$21.9M",
+    "money": true,
+    "note": "30,000 people along the fish value chain to benefit directly and about 100,000 more indirectly",
+    "text": "A grant to rehabilitate three multipurpose fishing ports, replace aging wooden dugout canoes with 400 climate-resilient fibreglass vessels, refurbish six cold stores and supply four refrigerated trucks. It serves the food and livelihood standards for small-scale fishers, processors and traders.",
+    "by": [
+     "African Development Bank Group",
+     "African Development Fund"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-banks-219-million-grant-boost-sao-tome-and-principes-blue-economy-and-strengthen-food-security-89910"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Fiscal Sustainability and Economic Resilience Program, supplementary grant",
+    "detail": "African Development Bank Group · Nigeria Trust Fund · announced 9 December 2025 · follows a second phase of $7.9M from the Transition Support Facility, announced 31 March 2025",
+    "amount": "$7.5M",
+    "money": true,
+    "note": "Total Bank support of about $20 million over two years",
+    "text": "Budget support that closes a financing gap in the 2025 budget, tied to revenue reforms such as VAT and customs modernisation and to energy reforms: utility governance, cost-recovery tariffs, a shift to renewables and prepaid electricity meters. It serves the energy standard and, by the Bank’s account, creates fiscal space for investment in human capital.",
+    "by": [
+     "African Development Bank Group",
+     "Nigeria Trust Fund"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-strengthen-sao-tome-and-principes-economic-resilience-75-million-nigeria-trust-fund-grant-89496"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Co-Management of Climate Extremes for Agriculture and Fisheries Resilience Project (PRIASA III)",
+    "detail": "African Development Bank Group · $10.05M from the African Development Fund and $8.9M from the GEF’s Least Developed Countries Fund · GEF share approved by the Bank’s Board, announced 7 October 2025 · agreements signed December 2025 in Brussels · February 2024 to December 2029",
+    "amount": "$18.9M",
+    "money": true,
+    "note": "The government and beneficiaries add $700,000 in kind; women and young people are the focus",
+    "text": "A grant-financed project, executed by the Ministry of Agriculture and Rural Development, to strengthen farming and fisheries against climate shocks such as droughts, floods and water depletion, with innovative technologies for irrigation and training for officials in water, agriculture and energy. It serves the food and livelihood standards.",
+    "by": [
+     "African Development Bank Group",
+     "African Development Fund",
+     "Global Environment Facility"
+    ],
+    "url": "https://thegef.org/projects-operations/projects/10883"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "73.2%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Volcanic peaks, cocoa plantations and beaches on the equator: visitors already earn most of the export income.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-sao-tome-and-principe-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-sao-tome-and-principe-300x225.jpg",
+    "alt": "A sheer volcanic spire rising above unbroken green rainforest, with palms and the Atlantic coast below, São Tomé and Príncipe"
+   },
+   {
+    "name": "The Forest",
+    "figure": "57.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-sao-tome-and-principe-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-sao-tome-and-principe-300x225.jpg",
+    "alt": "Moss-draped trees and giant tree ferns in misty highland rainforest above steep green ridges, São Tomé and Príncipe"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "46.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Cocoa and coffee plantations: fine harvests that can earn a premium.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-sao-tome-and-principe-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-sao-tome-and-principe-300x225.jpg",
+    "alt": "Cocoa trees heavy with ripe yellow and red pods under shade trees, with misty volcanic hills beyond, São Tomé and Príncipe"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "9,633 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-sao-tome-and-principe-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-sao-tome-and-principe-300x225.jpg",
+    "alt": "A tall waterfall pouring down a forested cliff into a clear pool, a rocky river flowing away between ferns, São Tomé and Príncipe"
+   },
+   {
+    "name": "The People",
+    "figure": "240,254",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "37.5% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-sao-tome-and-principe-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-sao-tome-and-principe-300x225.jpg",
+    "alt": "Pastel houses with red roofs among palms above a calm bay, with green hills behind at dusk, São Tomé and Príncipe"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in São Tomé and Príncipe.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "CECAQ-11",
+    "text": "A cocoa export cooperative founded in 2009 that unites 1,127 small-scale producers in 21 associations on more than 2,000 hectares, whose organic and fair trade certified cocoa is used in chocolate such as Tierra Madre, and which in June 2026 helped design a cocoa route for visitors in Água Izé.",
+    "source": "Oxfam Ireland, 2025",
+    "url": "https://www.oxfamireland.org/impact/how-sao-tomes-cocoa-farmers-are-growing-more-than-chocolate"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Associação dos Produtores de Cacau de Qualidade de Água Izé",
+    "text": "A cocoa producers’ association with more than ten years in the technical and financial management of cocoa production and processing, which since June 2026 runs the Rota do Cacau do Sul, a 2.5 km guided route through its processing centre and members’ plots, with the income shared with local guides.",
+    "source": "IMVF, 2026",
+    "url": "https://www.imvf.org/wp-content/uploads/2026/06/20260625-nota-de-imprensa-inauguracao-da-rota-de-cacau-do-sul.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "CECAB",
+    "text": "The organic cocoa production and export cooperative of smallholder farmers’ associations, which sells to the French chocolate maker Kaoka and whose technical team keeps a field of selected cocoa plants for its members’ farms.",
+    "source": "IMVF, 2025",
+    "url": "https://www.imvf.org/wp-content/uploads/2025/05/manual-de-boas-praticas-agroecologicas-stp-digital.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "CECAFEB",
+    "text": "The organic coffee export cooperative at Monte Café, whose values and objectives guide smallholder organic coffee associations such as Nova Riqueza of Água Sampaio.",
+    "source": "IMVF, 2026",
+    "url": "https://www.imvf.org/wp-content/uploads/2026/06/20260604-nota-de-imprensa-intercambio-associacoes-produtoras-de-cafe.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "93%",
+  "gap_text": "Of Santomeans still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 45.4,
+   "display": "45.4%",
+   "note": "Not food insecure; 54.6% are moderately or severely food insecure",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ST"
+  },
+  {
+   "name": "Water",
+   "value": 36.7,
+   "display": "36.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=ST"
+  },
+  {
+   "name": "Shelter",
+   "value": 17.6,
+   "display": "17.6%",
+   "note": "City dwellers outside slums; 82.4% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ST"
+  },
+  {
+   "name": "Energy",
+   "value": 7.0,
+   "display": "7%",
+   "note": "7% cook with clean fuels and technology; 77.7% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ST"
+  },
+  {
+   "name": "Education",
+   "value": 74.9,
+   "display": "74.9",
+   "note": "74.9% of young people complete lower secondary school; 2017, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=ST"
+  },
+  {
+   "name": "Health",
+   "value": 60.0,
+   "display": "60",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~STP"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 44.5,
+   "display": "44.5%",
+   "note": "Above the national poverty line; 55.5% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ST"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-04-23",
+   "title": "São Tomé and Príncipe: African Development Bank Group Approves $24.5 Million Grant to Power Clean Energy Future",
+   "highlight": "$24.5 Million",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/sao-tome-and-principe-african-development-bank-group-approves-245-million-grant-power-clean-energy-future-92667",
+   "source": "African Development Bank Group",
+   "label": "23 Apr 2026"
+  },
+  {
+   "date": "2026-04-22",
+   "title": "São Tomé e Príncipe: Governo assegura financiamento para construção do novo Hospital Nacional",
+   "title_en": "São Tomé and Príncipe: Government secures financing to build the new National Hospital",
+   "lang": "pt",
+   "highlight": "",
+   "url": "https://e-global.pt/noticias/lusofonia/sao-tome-e-principe/sao-tome-e-principe-governo-assegura-financiamento-para-construcao-do-novo-hospital-nacional/amp/",
+   "source": "e-Global",
+   "label": "22 Apr 2026"
+  },
+  {
+   "date": "2026-02-14",
+   "title": "IFAD Signs €4.6M Grant to Support Sustainable Food Systems in São Tomé and Príncipe",
+   "highlight": "€4.6M",
+   "url": "https://www.devdiscourse.com/article/other/3804917-ifad-signs-46m-grant-to-support-sustainable-food-systems-in-so-tom-and-prncipe",
+   "source": "Devdiscourse",
+   "label": "14 Feb 2026"
+  },
+  {
+   "date": "2025-12-19",
+   "title": "IMF Executive Board Completes the Second Review Under the Extended Credit Facility Arrangement for the Democratic Republic of São Tomé and Príncipe and Approves the Requests for Extension and Augmentation of the Arrangement",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2025/12/19/pr-25438-dem-rep-of-stp-imf-completes-2nd-rev-under-ecf-arrange-appr-req-ext-and-aug-of-arrange",
+   "source": "IMF",
+   "label": "19 Dec 2025"
+  },
+  {
+   "date": "2025-12-19",
+   "title": "African Development Bank’s $21.9 Million Grant to Boost São Tomé and Príncipe’s Blue Economy and Strengthen Food Security",
+   "highlight": "$21.9 Million",
+   "url": "https://allafrica.com/stories/202512220043.html",
+   "source": "African Development Bank (via allAfrica)",
+   "label": "19 Dec 2025"
+  },
+  {
+   "date": "2025-12-15",
+   "title": "African Development Bank and São Tomé and Príncipe Sign Three New Grant Financing Agreements",
+   "highlight": "",
+   "url": "https://allafrica.com/stories/202512150477.html",
+   "source": "African Development Bank (via allAfrica)",
+   "label": "15 Dec 2025"
+  },
+  {
+   "date": "2025-12-09",
+   "title": "African Development Bank to Strengthen São Tomé and Príncipe’s economic resilience with $7.5 Million Nigeria Trust Fund Grant",
+   "highlight": "$7.5 Million",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-strengthen-sao-tome-and-principes-economic-resilience-75-million-nigeria-trust-fund-grant-89496",
+   "source": "African Development Bank Group",
+   "label": "9 Dec 2025"
+  },
+  {
+   "date": "2025-10-14",
+   "title": "São Tomé and Príncipe: World Bank Boosts Social Protection and Resilience for 27,500 People",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/10/14/sao-tome-and-principe-world-bank-boosts-social-protection-and-resilience-for-27500-people",
+   "source": "World Bank",
+   "label": "14 Oct 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T20:32Z",
+ "reviewed": "2026-12-09T09:16Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/st.svg",
+   "alt": "The flag of São Tomé and Príncipe: three horizontal bands, green, a wider yellow and green, with a red triangle at the hoist and two black five-pointed stars on the yellow",
+   "flag": true
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The falcon",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sao-tome-and-principe-falcon.svg",
+   "alt": "A falcon perched on a branch, its pointed wings raised, with a hooked beak, a dark cap and moustache stripe and a barred breast, engraved in gold on deep teal",
+   "source": "Presidency of the Republic of São Tomé and Príncipe, 2018",
+   "url": "https://presidencia.st/index.php/pt/presidencia-da-republica/simbolos-nacionais/brasao-de-armas"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The parrot",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sao-tome-and-principe-parrot.svg",
+   "alt": "A parrot perched on a branch, with its heavy curved beak, the bare patch around its eye, a scalloped breast and a short square tail, engraved in gold on deep teal",
+   "source": "Presidency of the Republic of São Tomé and Príncipe, 2018",
+   "url": "https://presidencia.st/index.php/pt/presidencia-da-republica/simbolos-nacionais/brasao-de-armas"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Independência total",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sao-tome-and-principe-anthem.svg",
+   "alt": "An unrolled scroll of music, its staves carrying a treble clef and notes, under two five-pointed stars, for “Independência total”, the national anthem, engraved in gold on deep teal",
+   "source": "Presidency of the Republic of São Tomé and Príncipe, 2018",
+   "url": "https://presidencia.st/index.php/pt/presidencia-da-republica/simbolos-nacionais/hino-nacional"
+  },
+  {
+   "kicker": "1975",
+   "title": "12 July",
+   "mark": "12"
+  }
+ ],
+ "brief": {
+  "about": "The São Tomé and Príncipe Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The São Tomé and Príncipe Blueprint · In brief",
+  "heading": "Partners finance solar power. Energy still out of reach.",
+  "text": "São Tomé and Príncipe builds its power supply with its partners’ grants. On 28 November 2023 the World Bank Board approved US$38 million of IDA financing for sustainable and clean energy, with common infrastructure to enable 15MWp of solar PV in Água Casada, and on 23 April 2026 the African Development Bank Group announced a $24.5 million grant package, including a 4-megawatt peak solar plant with battery storage on Príncipe. Food is far from reach: 54.6% are moderately or severely food insecure (2022). Energy is furthest from reach of the BASE standards: only 7% cook with clean fuels and technology (2024). The Blueprint: finance built on the islands’ sun, forests, sea and visitors could bring clean cooking to every home.",
+  "link": {
+   "text": "The Data Room for São Tomé and Príncipe",
+   "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, Restructuring Paper, Access to Clean Resilient Electricity under the ASCENT Regional Program, April 2025 (approved by the World Bank Board of Directors on 28 November 2023; US$38 million equivalent from IDA; to increase access to sustainable and clean energy; common infrastructure and risk mitigation instruments to enable 15MWp of grid-connected solar PV in Agua Casada)",
+    "url": "https://documents1.worldbank.org/curated/en/099041625040520612/pdf/P177099-361f89b4-33db-4f5f-9c57-649cb4a2600d.pdf"
+   },
+   {
+    "text": "African Development Bank Group, 23 April 2026 (the African Development Fund has approved a $24.5 million grant package; a 4-megawatt peak solar photovoltaic plant with a 2 MWh Battery Energy Storage System on Príncipe Island)",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/sao-tome-and-principe-african-development-bank-group-approves-245-million-grant-power-clean-energy-future-92667"
+   },
+   {
+    "text": "FAO, 2022 (54.6% are moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ST"
+   },
+   {
+    "text": "World Bank, 2024 (7% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ST"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

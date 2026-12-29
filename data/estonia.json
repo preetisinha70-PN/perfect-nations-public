@@ -1,0 +1,638 @@
+{
+ "nation": "Estonia",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Liis Tamm",
+  "role": "Nation Steward of Estonia"
+ },
+ "population": 1366475,
+ "hero": {
+  "lead": "A nation of 1.4 million on the Baltic with forest across almost six tenths of its land and public debt of 24.0% of GDP.",
+  "stats": [
+   {
+    "value": "24%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.1%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "€953M",
+    "label": "EU recovery and resilience grants"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a gas pipeline to grid batteries.",
+  "record": [
+   {
+    "value": "€953M",
+    "money": true,
+    "text": "EU recovery and resilience grants under the plan approved in October 2021, with a REPowerEU chapter added in June 2023; the Commission authorised an instalment on 21 September 2026",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/estonias-recovery-and-resilience-plan_en"
+   },
+   {
+    "value": "€1bn",
+    "money": true,
+    "text": "Ten-year government bond issued on 7 May 2026, due 14 May 2036, with a coupon of 3.5% and orders of more than €2.2 billion from 90 investors",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://fin.ee/sites/default/files/documents/2026-05/Republic%20of%20Estonia%202036_kodulehele%20est.pdf"
+   },
+   {
+    "value": "24%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/EST"
+   },
+   {
+    "value": "2.1%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/EST"
+   }
+  ],
+  "register": [
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · Recovery and Resilience Facility · grants €953M, no loans · Council implementing decision of 29 October 2021 · REPowerEU chapter added 16 June 2023 · Commission decision of 21 September 2026 authorising an instalment",
+    "amount": "€953M",
+    "money": true,
+    "note": "The final payment request, of €190.6 million, was positively assessed on 10 November 2026, as The Brussels Times reports; all milestones and targets were due by August 2026",
+    "text": "EU grants under NextGenerationEU for reforms and investments agreed with Estonia, paid in instalments against milestones and targets; 59% of the plan supports climate objectives. Its measures include €72 million to improve access to health care, the energy-efficient renovation of 3,500 dwellings (€75 million) and €10 million to strengthen social resilience, which serve the health, shelter, energy and livelihood standards.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/estonias-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Agreed",
+    "tone": "active",
+    "name": "Green investment programme of the City of Tartu",
+    "detail": "European Investment Bank · announced by the City of Tartu, 9 September 2026 · programme to 2030 · energy-efficient renovation of schools, kindergartens and municipal buildings · cycling and pedestrian routes",
+    "amount": "€25M",
+    "money": true,
+    "note": "The city’s announcement does not give the date of signature or the term of the loan",
+    "text": "An EIB loan to the City of Tartu for an investment programme that runs to 2030. It finances the energy-efficient renovation of schools, kindergartens and other municipal buildings and the upgrade of cycling and pedestrian routes; the schools serve the education standard and the renovation the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "City of Tartu"
+    ],
+    "url": "https://tartu.ee/en/news/city-tartu-take-green-leap-eib-financing-public-buildings-bike-paths-and-walkways"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Tallinn Sustainable Infrastructure II (framework loan)",
+    "detail": "European Investment Bank · project 20240050 · approved 19 December 2025 · signed 18 June 2026 · announced 22 June 2026 · investment programme to 2030 · total cost about €278M",
+    "amount": "€125M",
+    "money": true,
+    "note": "The loan covers 45% of the programme; about 58% of the investment is projected to serve climate and environmental goals",
+    "text": "A framework loan to the City of Tallinn, home to about 460,000 people, which the city allocates across projects as they are prepared. It focuses on the rehabilitation and upgrade of public buildings, notably schools and social housing, with energy efficiency, parks, streets and cycling paths; the schools serve the education standard and the social housing the shelter standard.",
+    "by": [
+     "European Investment Bank",
+     "City of Tallinn"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-215-estonian-capital-tallinn-to-upgrade-schools-transport-and-green-spaces-with-eib-financing-of-eur125-million"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "InvestEU risk sharing with Enterprise Estonia",
+    "detail": "European Investment Fund · InvestEU programme · announced 20 June 2025 · loans and guarantees of the Estonian Business and Innovation Agency (EIS)",
+    "amount": "€109M",
+    "money": true,
+    "note": "Financing unlocked for SMEs and microbusinesses, including green investments",
+    "text": "An agreement under the InvestEU programme in which the EIF shares the risk of the loans and guarantees offered by Enterprise Estonia (EIS), unlocking €109 million in financing for Estonian small and micro businesses. Affordable credit for small firms serves the livelihood standard, the one furthest from reach.",
+    "by": [
+     "European Investment Fund",
+     "Enterprise Estonia (EIS)"
+    ],
+    "url": "https://www.eif.org/press/all/eif-and-enterprise-estonia-unlock-eur109-million-to-support-local-businesses-with-affordable-financing"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Cohesion policy, 2021–2027",
+    "detail": "European Commission · Partnership Agreement adopted 18 July 2022 · European Social Fund Plus €534M · Just Transition Fund €354M",
+    "amount": "€3.5bn",
+    "money": true,
+    "note": "The European Social Fund Plus money also addresses child poverty and supports long-term care reform",
+    "text": "EU cohesion policy funding for Estonia’s economic, social and territorial cohesion in 2021–2027. The European Social Fund Plus share addresses social, health, lifelong learning and labour market needs and child poverty, and the Just Transition Fund helps Estonia’s transition; they serve the livelihood, education and health standards.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://european-social-fund-plus.ec.europa.eu/cs/node/757"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Inaugural green bond of Eesti Energia",
+    "detail": "European Investment Bank · announced 1 June 2026 · €300M five-year green bond · fixed coupon · the EIB’s first investment in a green senior bond in the Baltic region",
+    "amount": "€20M",
+    "money": true,
+    "note": "The EIB’s share of the €300 million issue",
+    "text": "The EIB committed €20 million to the first green bond of Eesti Energia, a €300 million five-year issue. Its proceeds finance renewable energy generation, electricity networks that integrate more renewables, battery storage and electric vehicle charging, which serve the energy standard with clean power.",
+    "by": [
+     "European Investment Bank",
+     "Eesti Energia"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-186-eib-invests-eur20-million-in-landmark-green-bond-of-estonian-energy-company-eesti-energia"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Gren Group energy infrastructure in the Baltics",
+    "detail": "Nordic Investment Bank · 7-year loan · announced 5 May 2026 · option to increase by €15M · Estonia, Latvia and Lithuania",
+    "amount": "€60M",
+    "money": true,
+    "note": "Shared across the three Baltic states; the share for Estonia is not given",
+    "text": "A seven-year NIB loan to Gren Group, an energy infrastructure platform in Northern Europe, for district heating and cooling networks, combined heat and power, renewable heat and battery storage in Estonia, Latvia and Lithuania. It serves the energy standard with heat for homes.",
+    "by": [
+     "Nordic Investment Bank",
+     "Gren Group"
+    ],
+    "url": "https://www.nib.int/news/nib-supports-energy-resilience-in-the-baltics"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Synthetic securitisation with Coop Pank",
+    "detail": "European Investment Bank and European Investment Fund · announced December 2025 · frees capital for lending to SMEs and mid-caps through 2028",
+    "amount": "€249M",
+    "money": true,
+    "note": "New lending capacity of up to €249 million, not a loan of that amount",
+    "text": "A synthetic securitisation supported by the EIB and the EIF that frees capital at Coop Pank, an Estonian bank, for up to €249 million of new lending to small and medium-sized firms and mid-caps through 2028. Credit for small firms serves the livelihood standard, the one furthest from reach.",
+    "by": [
+     "European Investment Bank",
+     "European Investment Fund",
+     "Coop Pank"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-028-estonia-receives-eur336-million-in-eib-group-financing-in-2025-for-energy-rail-and-business-development"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Tallinn wastewater modernisation (AS Tallinna Vesi)",
+    "detail": "Nordic Investment Bank · loan dated 27 November 2025 · announced 11 December 2025 · extends the 2023–2025 project financing through 2026",
+    "amount": "€25M",
+    "money": true,
+    "note": "About 18 km of outdated wastewater networks to be renovated",
+    "text": "A NIB loan to AS Tallinna Vesi, the utility that serves around 500,000 people in Tallinn and its surrounding areas, to replace wastewater assets, renovate about 18 km of outdated networks, upgrade the treatment plant and expand the stormwater system. It serves the water and shelter standards with safe wastewater treatment.",
+    "by": [
+     "Nordic Investment Bank",
+     "AS Tallinna Vesi"
+    ],
+    "url": "https://www.nib.int/news/nib-finances-modernisation-of-tallinns-wastewater-system"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Battery energy storage parks Hertz 1 and Hertz 2",
+    "detail": "Nordic Investment Bank · 10-year loan · announced 30 October 2025 · Kiisa and Aruküla, about 25 km from Tallinn · 200 MW and 400 MWh · InvestEU",
+    "amount": "€27.7M",
+    "money": true,
+    "note": "To Baltic Storage Platform OÜ, a joint venture of Evecon, Corsica Sole and Mirova; the EBRD also finances the project",
+    "text": "A ten-year NIB loan to Baltic Storage Platform OÜ for two battery energy storage parks near Tallinn, together 200 MW of power and 400 MWh of storage, supported by the InvestEU programme. Storage steadies a grid that takes more wind and solar power, which serves the energy standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Baltic Storage Platform OÜ"
+    ],
+    "url": "https://www.nib.int/news/nib-finances-two-large-scale-battery-energy-storage-parks-in-estonia/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Risti solar park (244 MW)",
+    "detail": "European Investment Bank · loan to Sunly in 2025 · in the EIB Group’s results for Estonia, 29 January 2026",
+    "amount": "€31M",
+    "money": true,
+    "note": "The release does not give the date of signature or the term",
+    "text": "An EIB loan to Sunly for the 244 MW Risti solar park, part of the €336 million of EIB Group financing in Estonia in 2025. It serves the energy standard with clean power.",
+    "by": [
+     "European Investment Bank",
+     "Sunly"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-028-estonia-receives-eur336-million-in-eib-group-financing-in-2025-for-energy-rail-and-business-development"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "€187.5M",
+    "money": true,
+    "title": "A gas pipeline to Finland",
+    "text": "A Connecting Europe Facility grant for works, awarded in August 2016, covering 75% of the construction costs of the first gas pipeline between Finland and Estonia.",
+    "source": "European Commission, 2020",
+    "url": "https://commission.europa.eu/news-and-media/news/balticconnector-gas-pipeline-and-running-1-january-2020-2020-01-08_en"
+   },
+   {
+    "year": "2020",
+    "figure": "€1.5bn",
+    "money": true,
+    "title": "The first benchmark euro bond",
+    "text": "Estonia’s first benchmark ten-year euro bond, launched on 3 June 2020 after an 18-year pause, drew a final order book of over €7.7 billion from 280 investors.",
+    "source": "Ministry of Finance, 2020",
+    "url": "https://www.fin.ee/sites/default/files/documents/2024-03/Republic%20of%20Estonia%202030_kodulehele%20eng.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "€953M",
+    "money": true,
+    "title": "A recovery plan with the EU",
+    "text": "EU recovery and resilience grants, with no loans, under the plan approved by the Council on 29 October 2021 and updated on 16 June 2023.",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/estonias-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2023",
+    "figure": "€300M",
+    "money": true,
+    "title": "The state’s share of EU projects",
+    "text": "The first tranche of an EIB structural programme loan, signed in June 2023, for Estonia’s share of EU-funded projects, including a just transition in Ida-Virumaa.",
+    "source": "European Investment Bank, 2023",
+    "url": "https://www.eib.org/en/press/all/2023-248-eib-to-support-public-sector-investments-in-estonia-with-eur300-million-loan-to-finance-green-and-digital-transitions"
+   },
+   {
+    "year": "2025",
+    "figure": "€27.7M",
+    "money": true,
+    "title": "Batteries for a newly synchronised grid",
+    "text": "A ten-year NIB loan for the Hertz 1 and Hertz 2 parks, roughly 25 km from Tallinn: 200 MW and 400 MWh, one of the largest battery complexes in continental Europe.",
+    "source": "Nordic Investment Bank, 2025",
+    "url": "https://www.nib.int/news/nib-finances-two-large-scale-battery-energy-storage-parks-in-estonia"
+   },
+   {
+    "year": "2026",
+    "figure": "€1bn",
+    "money": true,
+    "title": "A government bond to 2036",
+    "text": "A government bond priced on 7 May 2026 and due 14 May 2036, at an average yield of 3.609%.",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://fin.ee/en/government-long-term-debt"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "57.2%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-estonia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-estonia-300x225.jpg",
+    "alt": "Pine and birch forest in Estonia at sunrise, with a mossy floor and a bog pool beyond the trees."
+   },
+   {
+    "name": "The People",
+    "figure": "1.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "15.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-estonia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-estonia-300x225.jpg",
+    "alt": "The cobbled square of Tallinn’s medieval Old Town in Estonia at sunset, with colourful gabled houses, café terraces and people seen only at a distance."
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "40%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-estonia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-estonia-300x225.jpg",
+    "alt": "Wind turbines and power lines across flat coastal grassland and pine woods in western Estonia, with the Baltic Sea on the horizon."
+   },
+   {
+    "name": "The Farmland",
+    "figure": "23.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-estonia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-estonia-300x225.jpg",
+    "alt": "Yellow rapeseed and golden barley fields around a wooden farmstead in Estonia at sunset, with forest beyond."
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "9,423 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-estonia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-estonia-300x225.jpg",
+    "alt": "A calm forest lake in Estonia with reeds, pine and birch on the shore and a small wooden jetty."
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-09",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "The AI Leap learning app",
+    "who": "AI Leap (TI-Hüpe), with the Ministry of Education and Research",
+    "status": "Rolling out",
+    "text": "A ChatGPT-based app guides students’ thinking in Estonian instead of giving ready-made answers; teachers use ChatGPT and Gemini with peer support.",
+    "figure": "154",
+    "label": "upper secondary schools in Estonia, all included",
+    "source": "AI Leap (TI-Hüpe), 9 March 2026",
+    "url": "https://tihupe.ee/en/estonia-launches-nationwide-ai-leap-education-program-and-introduces-learning-supportive-ai-in-upper-secondary-schools/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "AI decision support for job counsellors",
+    "who": "Estonian Unemployment Insurance Fund (Töötukassa)",
+    "status": "In use",
+    "text": "Machine learning gauges each jobseeker’s prospects from public registry data, so counsellors can focus on those most at risk of long-term unemployment.",
+    "figure": "95%+",
+    "label": "prediction accuracy of the first model, introduced in 2020",
+    "source": "OECD.AI, 20 July 2026",
+    "url": "https://oecd.ai/en/dashboards/policy-initiatives/ott2-dynamic-data-driven-personalisation-of-employment-services-and-counsellor-decision-support"
+   },
+   {
+    "standard": "Enablers",
+    "name": "Bürokratt, the state’s virtual assistant",
+    "who": "Information System Authority (RIA)",
+    "status": "In use",
+    "text": "A virtual assistant that understands everyday Estonian helps people find information about public services, and hands them to staff when it cannot help.",
+    "source": "Information System Authority, 20 May 2026",
+    "url": "https://www.ria.ee/en/state-information-system/artificial-intelligence/burokratt"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Estonia.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Maarja Küla",
+    "text": "A community in Kiidjärve, Põlva County, run by the Maarja Küla foundation, where adults with intellectual disabilities live, work and grow together, with daily workshops in wood, clay, gardening and art; it has hosted volunteers from more than fifteen countries since 2004.",
+    "source": "European Solidarity Corps, 2026",
+    "url": "https://youth.europa.eu/solidarity/opportunity/51005_en"
+   },
+   {
+    "standard": "Food",
+    "name": "Eesti Toidupank (Estonian Food Bank)",
+    "text": "A food bank with the longest history and the largest network for passing donated edible food to people in need in Estonia: in 2025 it distributed about four million kilograms of food, and its food aid reaches more than 15,000 people every week.",
+    "source": "ERR, 2026",
+    "url": "https://www.err.ee/1610103313/katarina-papp-toidu-annetamine-voiks-muutuda-tavaparaseks-praktikaks"
+   },
+   {
+    "standard": "Food",
+    "name": "FudLoop",
+    "text": "A venture that recovers surplus food from shops and wholesalers before it is thrown away and stocks food lockers in Tallinn, which its users open for a monthly fee.",
+    "source": "ERR, 2026",
+    "url": "https://www.err.ee/1610103313/katarina-papp-toidu-annetamine-voiks-muutuda-tavaparaseks-praktikaks"
+   },
+   {
+    "standard": "Health",
+    "name": "Peaasjad (Peaasi.ee)",
+    "text": "A non-profit that runs Peaasi.ee, a mental health portal for young people with e-counselling and youth counselling, and teaches mental health first aid in trainings, including for companies.",
+    "source": "Peaasi.ee, 2026",
+    "url": "https://peaasi.ee/en"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Uuskasutuskeskus (Reuse Centre)",
+    "text": "An independent social enterprise founded in 2004 that puts used clothes, furniture, household appliances and other goods back into circulation through its reuse shops, and with charity partners donates to people in need the things they ask for.",
+    "source": "RREUSE, 2026",
+    "url": "https://www.rreuse.org/organisations/uuskasutuskeskus-sopruse-puiestee"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Livelihood",
+  "gap": "19.5%",
+  "gap_text": "Of Estonians live below the at-risk-of-poverty threshold.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 89.2,
+   "display": "89.2%",
+   "note": "Not food insecure; 10.8% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=EE"
+  },
+  {
+   "name": "Water",
+   "value": 98.9,
+   "display": "98.9%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=EE"
+  },
+  {
+   "name": "Shelter",
+   "value": 90.6,
+   "display": "90.6%",
+   "note": "Safely managed sanitation; 0.4% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=EE"
+  },
+  {
+   "name": "Energy",
+   "value": 96.0,
+   "display": "96%",
+   "note": "96% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=EE"
+  },
+  {
+   "name": "Education",
+   "value": 98.2,
+   "display": "98.2",
+   "note": "98.2% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=EE"
+  },
+  {
+   "name": "Health",
+   "value": 79.0,
+   "display": "79",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~EST"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 80.5,
+   "display": "80.5%",
+   "note": "Above the at-risk-of-poverty threshold; 19.5% live below it",
+   "source": "Statistics Estonia, 2024",
+   "url": "https://www.stat.ee/en/find-statistics/statistics-theme/well-being/social-exclusion-and-poverty"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-01",
+   "label": "1 Oct 2026",
+   "title": "Estonia secures €135m EU funding, hitting major recovery plan milestones",
+   "highlight": "€135m",
+   "url": "https://www.brusselstimes.com/2342222/estonia-secures-e135m-eu-funding-hitting-major-recovery-plan-milestones",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-08-05",
+   "label": "5 Aug 2026",
+   "title": "Estonia to use EU SAFE loan to strengthen defence capabilities",
+   "highlight": "",
+   "url": "https://fin.ee/en/news/estonia-to-use-eu-safe-loan-strengthen-defence-capabilities",
+   "source": "Ministry of Finance of Estonia"
+  },
+  {
+   "date": "2026-06-22",
+   "label": "22 Jun 2026",
+   "title": "Estonia: Capital Tallinn to upgrade schools, transport and green spaces with EIB financing of €125 million",
+   "highlight": "€125 million",
+   "url": "https://www.eib.org/en/press/all/2026-215-estonian-capital-tallinn-to-upgrade-schools-transport-and-green-spaces-with-eib-financing-of-eur125-million",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-06-02",
+   "label": "2 Jun 2026",
+   "title": "Baltic energy shift gains momentum with €20m EIB green bond backing",
+   "highlight": "€20m",
+   "url": "https://www.brusselstimes.com/2168287/baltic-energy-shift-gains-momentum-with-e20m-eib-green-bond-backing",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-05-05",
+   "label": "5 May 2026",
+   "title": "NIB supports energy resilience in the Baltics",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-supports-energy-resilience-in-the-baltics",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-02-06",
+   "label": "6 Feb 2026",
+   "title": "NIB finances Estonian Drone Technology Infrastructure",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-estonian-drone-technology-infrastructure",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2025-12-16",
+   "label": "16 Dec 2025",
+   "title": "Estonian companies to get new financing of €249 million under EIB Group pact with Coop Pank",
+   "highlight": "€249 million",
+   "url": "https://www.eif.org/press/all/estonian-companies-to-get-new-financing-of-eur249-million-under-eib-group-pact-with-coop-pank",
+   "source": "European Investment Fund"
+  },
+  {
+   "date": "2025-12-11",
+   "label": "11 Dec 2025",
+   "title": "NIB finances modernisation of Tallinn’s wastewater system",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-modernisation-of-tallinns-wastewater-system",
+   "source": "Nordic Investment Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-29T04:32Z",
+ "reviewed": "2026-11-18T07:16Z",
+ "symbols": [
+  {
+   "kicker": "The sinimustvalge",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ee.svg",
+   "alt": "The flag of Estonia: three equal horizontal bands of blue, black and white",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The cornflower",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/estonia-cornflower.svg",
+   "alt": "A cornflower, its ring of ragged-edged ray florets open around the centre, on a leafy stem with a bud, engraved in gold on deep teal",
+   "source": "Government Office of Estonia, 2026",
+   "url": "https://www.eesti.ee/en/artikkel/republic-of-estonia/republic-of-estonia/state-insignia"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The barn swallow",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/estonia-swallow.svg",
+   "alt": "A barn swallow in flight, its wings swept back and its tail forked into two long streamers, engraved in gold on deep teal",
+   "source": "Government Office of Estonia, 2026",
+   "url": "https://www.eesti.ee/en/artikkel/republic-of-estonia/republic-of-estonia/state-insignia"
+  },
+  {
+   "kicker": "National stone",
+   "title": "Limestone",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/estonia-limestone.svg",
+   "alt": "A cliff of layered limestone rising from the sea, with spruce trees along its top, engraved in gold on deep teal",
+   "source": "Government Office of Estonia, 2026",
+   "url": "https://www.eesti.ee/en/artikkel/republic-of-estonia/republic-of-estonia/state-insignia"
+  },
+  {
+   "kicker": "1918",
+   "title": "24 February",
+   "mark": "24"
+  }
+ ],
+ "brief": {
+  "about": "The Estonia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Estonia Blueprint · In brief",
+  "heading": "Very high investor demand. Livelihood still out of reach.",
+  "text": "Estonia returned to the bond market in 2020 after an 18-year pause: its first benchmark euro bond, €1.5 billion, drew orders of over €7.7 billion, and its EU recovery and resilience plan, approved in 2021, carries €953 million in grants. Everyone has electricity and 96% cook with clean fuels, 98.9% have safely managed drinking water, 98.2% of young people complete lower secondary school and 90.6% have safely managed sanitation (all 2024); 89.2% are free of moderate or severe food insecurity (2023). Livelihood is furthest from reach: 19.3% of people in Estonia live below the at-risk-of-poverty threshold (2025). The Blueprint: finance built on Estonia’s forests, clean grid and standing with investors can bring a living income within every household’s reach.",
+  "link": {
+   "text": "The Data Room for Estonia",
+   "url": "https://perfectnations.com/blueprints/estonia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance, 2020 (the €1.5 billion first benchmark bond after an 18-year pause, orders of over €7.7 billion)",
+    "url": "https://www.fin.ee/sites/default/files/documents/2024-03/Republic%20of%20Estonia%202030_kodulehele%20eng.pdf"
+   },
+   {
+    "text": "Ministry of Finance, 3 June 2020 (“very high demand from investors” for the €1.5 billion bond)",
+    "url": "https://www.fin.ee/en/news/high-demand-international-investors-estonias-government-bond-issue"
+   },
+   {
+    "text": "European Commission, 2026 (the recovery and resilience plan: €953 million in grants; approved by the Council on 29 October 2021, updated on 16 June 2023)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/estonias-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "Statistics Estonia, 2026 (at-risk-of-poverty rate, 2025: 19.3%)",
+    "url": "https://www.stat.ee/en/find-statistics/statistics-theme/well-being/social-exclusion-and-poverty"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
+}

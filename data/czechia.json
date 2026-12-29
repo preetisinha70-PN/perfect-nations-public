@@ -1,0 +1,615 @@
+{
+ "nation": "Czechia",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Tereza Novotná",
+  "role": "Nation Steward of Czechia"
+ },
+ "population": 10886878,
+ "hero": {
+  "lead": "A nation of 10.9 million at the centre of Europe, with farmland across almost half its land and €8.67 billion of EU recovery and resilience funding.",
+  "stats": [
+   {
+    "value": "€8.67bn",
+    "label": "EU recovery and resilience plan"
+   },
+   {
+    "value": "44.2%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.8%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From regional trains to citizens’ bonds.",
+  "record": [
+   {
+    "value": "€8.67bn",
+    "money": true,
+    "text": "Recovery and resilience plan: €8.41 billion in grants and €0.26 billion in loans, as amended (Council of the EU, document of 20 July 2026)",
+    "source": "Council of the EU, 2026",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-11889-2026-INIT/en/pdf"
+   },
+   {
+    "value": "CZK 74bn",
+    "money": true,
+    "text": "Government bonds bought by citizens in one subscription period, the highest since direct sales began in 2011 (issued 15 July 2026)",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://mf.gov.cz/assets/attachments/2026-07-17_Debt-Portfolio-Management-Quarterly-Report-2026-Q2.pdf"
+   },
+   {
+    "value": "€1.93bn",
+    "money": true,
+    "text": "EIB Group financing in Czechia in 2025, nearly CZK 47 billion",
+    "source": "EIB, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-055-czechia-gets-eib-group-financing-of-close-to-eur2-billion-in-2025-for-railways-power-grids-businesses-and-housing"
+   },
+   {
+    "value": "44.2%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+   },
+   {
+    "value": "1.8%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/CZE"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Social government bonds, first issue",
+    "detail": "Ministry of Finance · auction by the Czech National Bank 1 October 2025 · issued 3 October 2025 · CZK 7.0bn five-year at a yield of 3.914% · CZK 6.925bn ten-year at 4.448% · demand almost CZK 19bn",
+    "amount": "CZK 13.9bn",
+    "money": true,
+    "note": "Proceeds allocated to 2024 state budget spending: CZK 11.284 billion on social inclusion and CZK 2.641 billion on education and vocational training",
+    "text": "The Czech Republic’s first social bonds, issued under its Social Finance Framework of September 2025, priced about 15 and 10 basis points below comparable conventional government bonds. The allocation report of November 2025 assigns the net proceeds to eligible state budget spending of 2024, CZK 2.641 billion of it on education and vocational training, which serves the education standard.",
+    "by": [
+     "Ministry of Finance of the Czech Republic"
+    ],
+    "url": "https://mf.gov.cz/en/about-ministry/media-room/news-and-press-releases/2025/successful-issuance-of-the-czech-republics-first-s-61471"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · grants €8.41bn, loans €0.26bn (amended, Council document of 20 July 2026) · eighth instalment 3 August 2026",
+    "amount": "€8.67bn",
+    "money": true,
+    "note": "Loans reduced in 2026 from €343.1 million to €260.2 million; the plan modified in 2024 stood at €9.2 billion",
+    "text": "EU support for Czechia’s reforms and investments under the Recovery and Resilience Facility: €8,409,179,142 in grants and €260,167,635 in loans, paid in instalments against agreed milestones and targets, with 43% of the funds for climate objectives. The eighth instalment was paid on 3 August 2026.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/czechias-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "North Bohemian water infrastructure (Severočeská vodárenská společnost)",
+    "detail": "EIB · Just Transition Mechanism, Public Sector Loan Facility · signed 16 June 2026 · announced 14 July 2026 · with a €14M EU grant · total budget about €77M",
+    "amount": "€56M",
+    "money": true,
+    "note": "Safer drinking water for about 300,000 inhabitants of the Ústí nad Labem Region",
+    "text": "An EIB loan, with a €14 million EU grant under the Public Sector Loan Facility of the Just Transition Mechanism, to the water company SVS to rebuild water and wastewater treatment plants, upgrade distribution networks, mains and reservoirs, and eliminate untreated sewer outfalls. It serves the water standard, and sanitation within the shelter standard, for about 300,000 inhabitants.",
+    "by": [
+     "European Investment Bank",
+     "European Union",
+     "Severočeská vodárenská společnost"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-251-eu-supports-modernisation-of-water-infrastructure-in-the-czech-usti-nad-labem-region-with-eur-14-million-grant-and-eur-56-million-eib-loan-under-the-just-transition-mechanism"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursed",
+    "tone": "active",
+    "name": "Modernisation Fund, disbursement of July 2026",
+    "detail": "European Commission and EIB · announced 2 July 2026 · €2.5bn for 51 projects in 11 Member States · €23.2bn made available by the Fund since January 2021",
+    "amount": "€516.8M",
+    "money": true,
+    "note": "Czechia’s share of the disbursement; its projects include the decarbonisation of heat production in district heating systems",
+    "text": "Czechia’s share of a €2.5 billion disbursement from the Modernisation Fund, which invests revenues from the EU Emissions Trading System in cleaner energy systems. Czech projects include the decarbonisation of heat production in district heating systems; it serves the energy standard.",
+    "by": [
+     "European Commission",
+     "European Investment Bank"
+    ],
+    "url": "https://mondovisione.com/media-and-resources/news/25-billion-of-eu-ets-revenues-invested-in-cleaner-energy-systems-in-11-eu-coun-202672/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Modernisation of public infrastructure (Komerční banka)",
+    "detail": "Council of Europe Development Bank · approved 30 January 2026 · programme loan · 20% earmarked for the Karlovy Vary, Ústí nad Labem and Moravian-Silesian regions · in progress",
+    "amount": "€200M",
+    "money": true,
+    "note": "For small municipalities and Just Transition regions, especially lower-income communities and older people",
+    "text": "A CEB programme loan to Komerční banka to finance the upgrade of municipal and regional infrastructure and public services, including healthcare establishments, with a focus on Just Transition regions under economic and social strain. It serves the health standard and the people of small municipalities, especially lower-income communities and older people.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Komerční banka"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/modernisation-of-public-infrastructure-in-the-czech-republic/"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Power grid reinforcement and digitalisation (ČEZ)",
+    "detail": "EIB · 2025 · in the EIB Group’s 2025 figures for Czechia, 12 February 2026",
+    "amount": "€400M",
+    "money": true,
+    "note": "To integrate up to 5.5 gigawatts of renewable energy",
+    "text": "An EIB loan to the electricity supplier ČEZ for grid reinforcements and digitalisation, which will enable the integration of up to 5.5 GW of renewable energy. It serves the energy standard with cleaner power.",
+    "by": [
+     "European Investment Bank",
+     "ČEZ"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-055-czechia-gets-eib-group-financing-of-close-to-eur2-billion-in-2025-for-railways-power-grids-businesses-and-housing"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "High-voltage lines (ČEPS)",
+    "detail": "EIB · 2025 · in the EIB Group’s 2025 figures for Czechia, 12 February 2026",
+    "amount": "€100M",
+    "money": true,
+    "note": "To refurbish and extend more than 500 km of high-voltage lines",
+    "text": "An EIB loan to the transmission system operator ČEPS to refurbish and extend high-voltage lines. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "ČEPS"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-055-czechia-gets-eib-group-financing-of-close-to-eur2-billion-in-2025-for-railways-power-grids-businesses-and-housing"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursed",
+    "tone": "active",
+    "name": "EIB loans to the Czech Republic, drawn in 2025",
+    "detail": "Ministry of Finance · Government Debt Management Annual Report for 2025, 27 February 2026 · water management CZK 7.2bn in four tranches · transport infrastructure CZK 13.0bn · railway corridor CZK 3.0bn",
+    "amount": "CZK 23.2bn",
+    "money": true,
+    "note": "No new tranche was drawn in the second or third quarter of 2026",
+    "text": "Tranches of EIB loans drawn by the state in 2025: CZK 7.2 billion for water management projects, CZK 13.0 billion to co-finance transport infrastructure and CZK 3.0 billion to modernise eight sections of the railway corridor to the Polish border. The water management tranches serve the water standard.",
+    "by": [
+     "European Investment Bank",
+     "Ministry of Finance of the Czech Republic"
+    ],
+    "url": "https://mf.gov.cz/assets/attachments/2025-12-31_The-Czech-Republic-Government-Debt-Management-Annual-Report-for-2025.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Equipment finance for small businesses and mid-caps (SG Equipment Finance Czech Republic)",
+    "detail": "EIB · signed 31 July 2026 · announced 24 September 2026 · matched by SGEF · at least 20% for climate and environmental investments",
+    "amount": "€150M",
+    "money": true,
+    "note": "€300 million in all with SGEF’s match, mainly in Czechia and Slovakia; 88% projected for EU cohesion regions",
+    "text": "An EIB loan to SG Equipment Finance Czech Republic, a Komerční banka subsidiary, matched by the company, to finance investments by small and medium-sized enterprises and mid-caps in modern equipment, technology and transport. It serves the livelihood standard through smaller businesses.",
+    "by": [
+     "European Investment Bank",
+     "SG Equipment Finance Czech Republic"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-314-czech-and-slovak-businesses-to-get-eur300-million-financing-boost-under-eib-accord-with-sg-equipment-finance"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Guarantee for mid-cap lending (UniCredit Bank Czech Republic and Slovakia)",
+    "detail": "EIB · signed 19 December 2025 (project 20250050, UniCredit CZ SK G4M Enhanced Support; released 30 July 2025) · announced 17 March 2026 · Growth4MidCaps Lending Envelope · fully delegated guarantee · signed €160,000,000 for Czechia and €40,000,000 for Slovakia · loans may be denominated in Czech koruna",
+    "amount": "€200M",
+    "money": true,
+    "note": "Lets the bank offer up to €400 million in new loans to Czech and Slovak mid-caps. EIB project page: https://www.eib.org/en/projects/all/20250050",
+    "text": "An EIB guarantee to the local subsidiary of UniCredit that lets the bank lend up to twice the amount, €400 million, to manufacturing and export-oriented mid-caps in Czechia and Slovakia, with longer maturities and larger loans. It serves the livelihood standard.",
+    "by": [
+     "European Investment Bank",
+     "UniCredit Bank Czech Republic and Slovakia"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-098-czech-and-slovak-mid-caps-to-get-eur400-million-financing-boost-under-eib-accord-with-unicredit-subsidiary"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Affordable rental housing in Prague (Česká spořitelna)",
+    "detail": "EIB · project 20230895 · approved 26 March 2025 · signed 21 May 2025 · framework loan · total cost about €188M",
+    "amount": "€60M",
+    "money": true,
+    "note": "More than 700 new homes let long term below market prices to key workers",
+    "text": "An EIB framework loan to Česká spořitelna for its subsidiary Dostupné bydlení České spořitelny to build more than 700 homes in four districts of Prague, let long term below market prices to key workers such as nurses, teachers and public sector workers. The EIB describes it as the first project of its type in the country; it serves the shelter standard.",
+    "by": [
+     "European Investment Bank",
+     "Česká spořitelna"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20230895"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "CZK 2.57bn",
+    "money": true,
+    "title": "New electric trains for South Moravia",
+    "text": "An EIB loan signed in December 2020 for 37 electric trainsets on Brno’s regional lines, which the region’s governor called its largest-ever investment.",
+    "source": "EIB, 2020",
+    "url": "https://www.eib.org/en/press/all/2020-348-czech-republic-eib-signs-a-czk-2-57-billion-loan-with-the-south-moravia-region-to-modernise-passenger-trains-and-increase-the-efficiency-of-railway-services"
+   },
+   {
+    "year": "2021",
+    "figure": "€915M",
+    "money": true,
+    "title": "EU recovery funds paid in advance",
+    "text": "Paid on 28 September 2021 as pre-financing: 13% of the €7 billion in EU grants for Czechia’s recovery and resilience plan as first approved.",
+    "source": "European Commission, 2023",
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_643/IP_23_643_EN.pdf"
+   },
+   {
+    "year": "2022",
+    "figure": "€2.5bn",
+    "money": true,
+    "title": "EU loans under the SURE instrument",
+    "text": "EU loans under SURE, drawn in 2022 and due in 2037, which with a new euro bond covered the redemption of a €2.75 billion euro bond in May 2022.",
+    "source": "Ministry of Finance, 2023",
+    "url": "https://mf.gov.cz/assets/attachments/2022-12-31_The-Czech-Republic-Government-Debt-Management-Annual-Report-2022_v02.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "CZK 13.925bn",
+    "money": true,
+    "title": "The first social government bonds",
+    "text": "The Czech Republic’s first-ever social government bonds, auctioned on 1 October 2025 in two maturities, with investor demand of almost CZK 19 billion.",
+    "source": "Ministry of Finance, 2025",
+    "url": "https://mf.gov.cz/en/about-ministry/media-room/news-and-press-releases/2025/successful-issuance-of-the-czech-republics-first-s-61471"
+   },
+   {
+    "year": "2026",
+    "figure": "CZK 74bn",
+    "money": true,
+    "title": "A record for citizens’ savings bonds",
+    "text": "Almost 92,000 savers bought government bonds directly, more than 69% for the first time: by far the highest value for a single subscription period.",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/obcane-koupili-dluhopisy-republiky-v-hodnote-74-mi-64586"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "45.8%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-czechia-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-czechia-1-300x225.jpg",
+    "alt": "Rolling fields of wheat and yellow rapeseed with vineyards and a distant village, South Moravia, Czechia"
+   },
+   {
+    "name": "The Forest",
+    "figure": "38.4%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-czechia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-czechia-300x225.jpg",
+    "alt": "Misty spruce and beech forest with a rocky stream in the Šumava mountains, Czechia"
+   },
+   {
+    "name": "The People",
+    "figure": "10.9m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "15.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-czechia-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-czechia-1-300x225.jpg",
+    "alt": "A cobbled street of pastel baroque facades in Prague’s Old Town, with Gothic spires beyond, Czechia"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "14%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-czechia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-czechia-300x225.jpg",
+    "alt": "A solar park among green hills with power lines and a hydroelectric weir on a river, Bohemia, Czechia"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "1,232 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-czechia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-czechia-300x225.jpg",
+    "alt": "The Vltava river bending through a deep forested valley in morning mist, South Bohemia, Czechia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-08",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI check of risky moles",
+    "who": "National Screening Centre (ÚZIS), Ministry of Health",
+    "status": "Pilot",
+    "text": "In a one-afternoon pilot in Prague on 5 May 2026, a doctor rated the risk of moles with AI software and a dermatologist reviewed them remotely, for people over 50.",
+    "source": "Ministry of Health, 4 May 2026",
+    "url": "https://mzd.gov.cz/tiskove-centrum-mz/ministerstvo-zdravotnictvi-a-narodni-screeningove-centrum-predstavuje-novy-pristup-v-casnem-zachytu-koznich-nadoru/"
+   },
+   {
+    "standard": "Health",
+    "name": "AI third reading of mammograms",
+    "who": "EUC, Mamodiagnostické centrum Waltrovka, Prague",
+    "status": "Pilot",
+    "text": "Piloted from 1 April 2023: after two radiologists read each mammogram, AI software marked suspicious spots and scored their risk, paid in full by OZP for its clients.",
+    "source": "EUC, 6 April 2023",
+    "url": "https://euc.cz/clanky-a-novinky/clanky/ozp-klientkam-jako-prvni-hradi-unikatni-mamograficke-cteni-snimku-pomoci-umele-inteligence/"
+   },
+   {
+    "standard": "Enablers",
+    "name": "AI help with tax returns",
+    "who": "Financial Administration of the Czech Republic",
+    "status": "Pilot",
+    "text": "In a 2026 beta, an AI tool recognised the relevant data and filled it into the matching fields of employees’ 2025 tax returns, filed through the MOJE daně portal.",
+    "source": "Financial Administration, 9 April 2026",
+    "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/lidem-s-danemi-nove-pomuze-i-umela-inteligence"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Czechia.",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "Včelka",
+    "text": "A Czech company whose online reading programme, created by experts in reading and learning difficulties, trains children’s reading technique, comprehension and early writing, and now also English and Spanish. More than 350 schools across the country use it in regular teaching, through a paid school licence.",
+    "source": "Včelka",
+    "url": "https://media.vcelka.cz/Vcelka-Brozura-Tipy-A-Triky.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Czech Federation of Food Banks",
+    "text": "A federation of food banks that rescues about 10,000 tonnes of food a year from retail chains and producers and passes it to more than 1,500 non-profit organisations and to its own 261 distribution points. In 2025 its network supported 430,000 people, with food valued at CZK 721 million.",
+    "source": "Statistika&My, 2026",
+    "url": "https://www.kurzy.cz/tema/10080561.html"
+   },
+   {
+    "standard": "Food",
+    "name": "Zachraň jídlo",
+    "text": "An association whose Zachraň oběd service collects surplus warm lunches from company and school canteens and delivers them, through charities, to shelters, single mothers, seniors and people experiencing homelessness. By November 2024 it had saved more than 88,000 portions on 27 routes, and in 2025 it piloted the service in Prague schools.",
+    "source": "Zachraň jídlo, Darujme, 2025",
+    "url": "https://www.darujme.cz/savethelunch?locale=en"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kuchařky bez domova (Jako doma)",
+    "text": "A vegan catering social enterprise of the non-profit Jako doma that gives work to women who have experienced homelessness; more than eighty women without a home or in another difficult situation have worked with it. Catering is its main income, and a 2025 campaign funded wages and support for ten women after it lost a key grant.",
+    "source": "CzechCrunch, 2025",
+    "url": "https://cc.cz/vari-vegansky-a-davaji-praci-zenam-se-zkusenosti-s-bezdomovectvim-ted-spustily-sbirku-na-svou-zachranu/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Teamium",
+    "text": "A social enterprise that runs Bistro Teamcaffe in Brno, which provides work for eight people. It was featured in March 2026 with the Centre for Social Entrepreneurship in Brno, which supports social enterprises with consulting, mentoring and business connections.",
+    "source": "CNN Prima News, 2026",
+    "url": "https://cnn.iprima.cz/prace-jako-sance-pribeh-gabriely-z-teamcafe-ktera-diky-centru-socialniho-podnikani-nasla-sve-misto-507024"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "14.2%",
+  "gap_text": "Of children in Czechia cannot read a simple text by the end of primary school.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 90.0,
+   "display": "90%",
+   "note": "Not food insecure; 10% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CZ"
+  },
+  {
+   "name": "Water",
+   "value": 98.1,
+   "display": "98.1%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CZ"
+  },
+  {
+   "name": "Shelter",
+   "value": 91.4,
+   "display": "91.4%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CZ"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CZ"
+  },
+  {
+   "name": "Education",
+   "value": 85.8,
+   "display": "85.8",
+   "note": "85.8% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CZ"
+  },
+  {
+   "name": "Health",
+   "value": 83.0,
+   "display": "83",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~CZE"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 89.8,
+   "display": "89.8%",
+   "note": "Above the national poverty line; 10.2% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CZ"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-30",
+   "label": "30 Oct 2026",
+   "title": "Czechia secures €951m EU funding for housing, energy, and medical upgrades",
+   "highlight": "€951m",
+   "url": "https://www.brusselstimes.com/2384938/czechia-secures-e951m-eu-funding-for-housing-energy-and-medical-upgrades",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-09-24",
+   "label": "24 Sep 2026",
+   "title": "€300m EU boost to Czech and Slovak firms targets greener investments",
+   "highlight": "€300m",
+   "url": "https://www.brusselstimes.com/2331930/e300m-eu-boost-to-czech-and-slovak-firms-targets-greener-investments",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-08-11",
+   "label": "11 Aug 2026",
+   "title": "EU releases €897m to Czechia as pandemic aid programme enters final stretch",
+   "highlight": "€897m",
+   "url": "https://www.brusselstimes.com/2266965/eu-releases-e897m-to-czechia-as-pandemic-aid-programme-enters-final-stretch",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-07-14",
+   "label": "14 Jul 2026",
+   "title": "EU supports modernisation of water infrastructure in the Czech Ústí nad Labem Region with € 14 million grant and € 56 million EIB loan under the Just Transition Mechanism",
+   "highlight": "€ 56 million",
+   "url": "https://www.eib.org/en/press/all/2026-251-eu-supports-modernisation-of-water-infrastructure-in-the-czech-usti-nad-labem-region-with-eur-14-million-grant-and-eur-56-million-eib-loan-under-the-just-transition-mechanism",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-03-17",
+   "label": "17 Mar 2026",
+   "title": "Czech and Slovak Mid-Caps to get €400 million financing boost under EIB accord with UniCredit subsidiary",
+   "highlight": "€400 million",
+   "url": "https://www.eib.org/en/press/all/2026-098-czech-and-slovak-mid-caps-to-get-eur400-million-financing-boost-under-eib-accord-with-unicredit-subsidiary",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-02-12",
+   "label": "12 Feb 2026",
+   "title": "Czechia gets EIB Group financing of close to €2 billion in 2025 for railways, power grids, businesses and housing",
+   "highlight": "€2 billion",
+   "url": "https://mf.gov.cz/en/about-ministry/media-room/news-and-press-releases/2026/czechia-gets-eib-group-financing-of-close-to--8364-62854",
+   "source": "Ministry of Finance of the Czech Republic"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-26T04:38Z",
+ "reviewed": "2026-11-18T00:18Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cz.svg",
+   "alt": "The flag of Czechia: a white band over a red band, with a blue wedge from the hoist reaching to the middle of the flag",
+   "flag": true
+  },
+  {
+   "kicker": "National emblem",
+   "title": "The linden",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/czechia-linden.svg",
+   "alt": "A linden branch with three leaves, a bract and a cluster of flowers, engraved in gold on deep teal",
+   "source": "Office of the President of the Republic, 2026",
+   "url": "https://www.hrad.cz/cs/ceska-republika/statni-symboly"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The lion of Bohemia",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/czechia-lion.svg",
+   "alt": "The crowned double-tailed lion of Bohemia, rampant, with its two tails crossed, engraved in gold on deep teal",
+   "source": "Office of the President of the Republic, 2026",
+   "url": "https://www.hrad.cz/cs/ceska-republika/statni-symboly"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The eagle of Moravia",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/czechia-moravia.svg",
+   "alt": "The crowned eagle of Moravia with its wings spread, chequered across its body and wings, engraved in gold on deep teal",
+   "source": "Office of the President of the Republic, 2026",
+   "url": "https://www.hrad.cz/cs/ceska-republika/statni-symboly"
+  },
+  {
+   "kicker": "1918",
+   "title": "28 October",
+   "mark": "28"
+  }
+ ],
+ "brief": {
+  "about": "The Czechia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Czechia Blueprint · In brief",
+  "heading": "Citizens who invest in their state. Education still out of reach.",
+  "text": "Czechia has financed its development with Europe and its own citizens: €915 million of EU recovery funds paid in advance in 2021, its first-ever social government bonds of CZK 13.925 billion in 2025, and CZK 74 billion of government bonds bought by almost 92,000 savers in 2026. Everyone has electricity, 99% cook with clean fuels (2024), 98.1% have safely managed drinking water (2024) and 91.4% safely managed sanitation (2024). Education is furthest from reach: 14.2% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). The Blueprint: finance built on Czechia’s farmland, forests and citizens’ savings can keep every child in school and reading.",
+  "link": {
+   "text": "The Data Room for Czechia",
+   "url": "https://perfectnations.com/blueprints/czechia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "European Commission, 2023 (EU recovery funds paid as pre-financing in 2021)",
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_643/IP_23_643_EN.pdf"
+   },
+   {
+    "text": "Ministry of Finance, 2025 (the first social government bonds)",
+    "url": "https://mf.gov.cz/en/about-ministry/media-room/news-and-press-releases/2025/successful-issuance-of-the-czech-republics-first-s-61471"
+   },
+   {
+    "text": "Ministry of Finance, 2026 (government bonds bought by citizens in the first subscription period of 2026)",
+    "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/obcane-koupili-dluhopisy-republiky-v-hodnote-74-mi-64586"
+   },
+   {
+    "text": "World Bank, 2021 (learning poverty at the end of primary school)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CZ"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

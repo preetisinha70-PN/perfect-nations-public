@@ -1,0 +1,561 @@
+{
+ "nation": "Venezuela",
+ "page_version": "1.0",
+ "updated": "2026-12-10",
+ "steward": {
+  "name": "Mariana Briceño",
+  "role": "Nation Steward of Venezuela"
+ },
+ "population": 28516896,
+ "hero": {
+  "lead": "A nation of 28.5 million with oil and gas rents of 11.7% of GDP, forest across half its land and eight tenths of its power renewable, where the IMF projects growth of 5.0% this year.",
+  "stats": [
+   {
+    "value": "5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "$19.6bn",
+    "label": "Earthquake damage, World Bank estimate, 2026"
+   },
+   {
+    "value": "$4.9bn",
+    "label": "Reserve tranche and SDR holdings at the IMF, 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Under sanctions, finance through partners.",
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$10M",
+    "money": true,
+    "title": "UN emergency funds through four agencies",
+    "text": "Allocated in October 2019: US$10 million from CERF, through UNICEF, WHO, UNFPA and UNHCR, for health, nutrition, WASH and protection services in priority states.",
+    "source": "UN CERF",
+    "url": "https://cerf.un.org/sites/default/files/resources/19-UF-VEN-38565_Venezuela_CERF_Report.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "$8M",
+    "money": true,
+    "title": "Life-saving assistance through six agencies",
+    "text": "Allocated on 10 and 23 June 2021: US$8 million from CERF’s Underfunded Emergencies window, through six UN agencies; the projects reached 441,386 people.",
+    "source": "UN CERF",
+    "url": "https://cerf.un.org/sites/default/files/resources/21-UF-VEN-48704_Venezuela_CERF_Report.pdf"
+   },
+   {
+    "year": "2026",
+    "figure": "$15M",
+    "money": true,
+    "title": "Emergency funds after the earthquakes",
+    "text": "Announced on 26 June 2026: $15 million from the UN’s CERF, allocated the day before for life-saving assistance including health care, shelter, food and water.",
+    "source": "United Nations",
+    "url": "https://media.un.org/unifeed/en/asset/d359/d3597662"
+   },
+   {
+    "year": "2026",
+    "figure": "$800K",
+    "money": true,
+    "title": "Grants for earthquake relief and assessments",
+    "text": "Approved on 1 July 2026: four IDB non-reimbursable operations to support the Government in humanitarian assistance and damage assessments after the earthquakes.",
+    "source": "Inter-American Development Bank",
+    "url": "https://www.iadb.org/en/project/VE-T1117"
+   },
+   {
+    "year": "2026",
+    "figure": "Up to $35M",
+    "money": true,
+    "title": "Credit for the productive sector",
+    "text": "Announced on 8 December 2026: CAF approved a credit line of up to USD 35 million to Mercantil Banco, for companies in agribusiness, transport, tourism and other sectors.",
+    "source": "CAF",
+    "url": "https://www.caf.com/es/actualidad/noticias/caf-y-mercantil-banco-abren-un-nuevo-capitulo-en-el-financiamiento-al-sector-productivo-venezolano-con-una-linea-de-credito-de-usd-35-millones/"
+   }
+  ],
+  "lead": "Five landmarks in how UN agencies, the IDB and CAF finance relief and credit in Venezuela, from 2019 to 2026, each with its source.",
+  "record": [
+   {
+    "value": "$4.9bn",
+    "money": true,
+    "text": "Venezuela’s reserve tranche and SDR holdings at the IMF, about SDR 3.6 billion, April 2026, after the IMF resumed dealings with the Government on 16 April 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/countries/ven/faq-imf-reengagement-with-venezuela"
+   },
+   {
+    "value": "$19.6bn",
+    "money": true,
+    "text": "Direct physical damage from the earthquakes of 24 June 2026, World Bank Group estimate of 23 July 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/07/23/world-bank-group-estimates-venezuela-earthquakes-damage"
+   },
+   {
+    "value": "$606M",
+    "money": true,
+    "text": "Required by the Humanitarian Response Plan for 2026, launched in December 2025, to reach 5.4 million people",
+    "source": "UN OCHA, 2025",
+    "url": "https://humanitarianaction.info/article/venezuela-4"
+   },
+   {
+    "value": "5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/VEN"
+   },
+   {
+    "value": "4.3%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=VE"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Restructuring",
+    "tone": "pipeline",
+    "name": "External bonds of the Republic and PDVSA: comprehensive debt restructuring",
+    "detail": "Announced by the Bolivarian Republic of Venezuela, Caracas, 13 May 2026 · Eurobonds of the Republic and PDVSA in one unified process · in default since 2017 · Centerview Partners appointed financial advisor · official debt to be addressed through institutional normalization",
+    "amount": "",
+    "money": false,
+    "note": "Budget-wide; the Republic said it expected to present its macroeconomic framework and debt sustainability analysis in June 2026",
+    "text": "The Republic’s process to restructure all relevant external public sector obligations, including the Eurobonds of the Republic and of PDVSA, the state oil company, after a protracted default since 2017. It is not earmarked to any one of the BASE standards; it bears on the budget as a whole.",
+    "by": [
+     "Bolivarian Republic of Venezuela",
+     "PDVSA"
+    ],
+    "url": "https://www.businesswire.com/news/home/20260513151766/en/The-Bolivarian-Republic-of-Venezuela-Announces-the-Initiation-of-a-Comprehensive-Public-Debt-Restructuring-Process"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "UNICEF Humanitarian Action for Children 2026, revised after the earthquakes",
+    "detail": "Original appeal US$137.6 million for 2.3 million people · revision of August 2026 adds US$65.7 million for 470,000 people affected by the earthquakes, 169,000 of them children",
+    "amount": "$203.3M",
+    "money": true,
+    "note": "Targets: 2 million people with water, sanitation and hygiene; 437,941 children with nutrition; 174,851 children with education",
+    "text": "UNICEF’s appeal for children in Venezuela in 2026, revised in August after the earthquakes of 24 June. It funds nutrition, water, sanitation and hygiene and education, which reach the food, water, shelter and education standards.",
+    "by": [
+     "UNICEF"
+    ],
+    "url": "https://www.unicef.org/appeals/venezuela"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "EU humanitarian aid for Venezuela, 2026",
+    "detail": "€52 million allocated earlier in 2026 for the socio-economic crisis · €5 million in emergency aid after the earthquakes, 29 June 2026 · a Humanitarian Air Bridge flight from Copenhagen with about 50 tonnes of supplies",
+    "amount": "€57M",
+    "money": true,
+    "note": "On 15 July 2026 the Commission announced €20 million more, €10 million of it subject to approval by the budgetary authority",
+    "text": "The European Commission’s humanitarian funding for Venezuela in 2026, for the humanitarian consequences of the socio-economic crisis and, from June, for people affected by the earthquakes. The emergency aid provides shelter and health care, and the flight carried shelter material, water and sanitation equipment and education supplies, which reach the shelter, water, health and education standards.",
+    "by": [
+     "European Commission"
+    ],
+    "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/eu-delivers-emergency-aid-and-organises-humanitarian-flight-response-earthquakes-venezuela-2026-06-29_fr"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Released",
+    "tone": "granted",
+    "name": "UN Central Emergency Response Fund, earthquake response",
+    "detail": "Released by the Emergency Relief Coordinator on 25 June 2026, the day after the earthquakes of 24 June · an earlier rapid-response allocation of US$2 million, 29 April 2026",
+    "amount": "$15M",
+    "money": true,
+    "note": "25 search-and-rescue and medical teams with over 1,000 personnel were deploying, OCHA said on 26 June",
+    "text": "Rapid-response funds from the UN’s emergency fund for the first relief after the earthquakes on Venezuela’s central coast, beside the Venezuela Humanitarian Fund, which the UN also activated. Life-saving relief of this kind bears on the food, water, shelter and health standards.",
+    "by": [
+     "UN CERF",
+     "UN OCHA"
+    ],
+    "url": "https://www.unognewsroom.org/teleprompter/en/3175/un-geneva-press-briefing-26-june-2026"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Humanitarian Response Plan 2026",
+    "detail": "Launched December 2025 · 7.9 million people in need · 5.4 million targeted · US$184 million for prioritised activities · after the earthquakes, the UN sought US$296 million more for 1.3 million people through an addendum (8 July 2026)",
+    "amount": "$606M",
+    "money": true,
+    "note": "About US$300 million received by 8 July 2026, US$115 million of it before the earthquakes; a gap of US$627 million",
+    "text": "The appeal of the United Nations and humanitarian partners for Venezuela in 2026, with national and local organisations, the Venezuela Humanitarian Fund, the IFRC and the Venezuelan Red Cross. The addendum after the earthquakes covers shelter, health, water, food security, protection, education and early recovery, which reach the food, water, shelter, education and health standards.",
+    "by": [
+     "UN OCHA",
+     "UN agencies and humanitarian partners"
+    ],
+    "url": "https://humanitarianaction.info/article/venezuela-4"
+   },
+   {
+    "cat": "regional",
+    "status": "Established",
+    "tone": "active",
+    "name": "CAF Fund for the Recovery and Reconstruction of Venezuela",
+    "detail": "Established by CAF on 26 June 2026 · the Caribbean Development Bank approved a USD 1 million contribution, 10 August 2026 · open to governments, institutions and development partners",
+    "amount": "",
+    "money": false,
+    "note": "The fund works toward priorities identified by the Government of Venezuela",
+    "text": "A fund set up by CAF, the development bank of Latin America and the Caribbean, after the earthquakes of 24 June 2026, as a transparent and accountable mechanism for contributions. It supports emergency and humanitarian response, the rehabilitation of essential services and infrastructure, and recovery, reconstruction and resilience, which bear on shelter and the essential services behind the BASE standards.",
+    "by": [
+     "CAF",
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/node/12179"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "IDB emergency assistance after the earthquakes (VE-T1117)",
+    "detail": "Approved 1 July 2026 · in implementation · four non-reimbursable operations from Ordinary Capital, the Spanish general cooperation framework and the Korea Poverty Reduction Fund · humanitarian aid with Cáritas Venezuela",
+    "amount": "$800K",
+    "money": true,
+    "note": "The project page shows a total cost of US$500,000; the IDB Group says its grants come to at least US$1 million with member contributions",
+    "text": "Non-reimbursable emergency technical cooperation from the Inter-American Development Bank to support the Government in meeting the immediate needs of people affected by the earthquakes of 24 June 2026, with damage and loss assessments to guide rehabilitation and early recovery. It carries immediate relief to affected households and prepares the restoration of the essential public services behind the BASE standards.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/en/project/VE-T1117"
+   },
+   {
+    "cat": "bilat",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Australian humanitarian assistance after the earthquakes",
+    "detail": "Department of Foreign Affairs and Trade, 2 July 2026 · through the IFRC and the World Food Programme",
+    "amount": "A$2M",
+    "money": true,
+    "note": "Also funds transport, storage, coordination and logistics for first responders, local authorities and humanitarian partners",
+    "text": "Australia’s humanitarian assistance for people affected by the earthquakes in Venezuela, delivered by the International Federation of Red Cross and Red Crescent Societies and the World Food Programme. It provides emergency food, shelter, water, sanitation, hygiene and psychosocial support, which reach the food, shelter, water and health standards.",
+    "by": [
+     "Australia, DFAT",
+     "IFRC",
+     "World Food Programme"
+    ],
+    "url": "https://www.dfat.gov.au/crisis-hub/earthquakes-venezuela"
+   },
+   {
+    "cat": "bilat",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Canadian humanitarian assistance after the earthquakes",
+    "detail": "Global Affairs Canada, 25 June 2026 · C$2 million to the World Food Programme, C$2 million to the Pan American Health Organization, C$1 million to the International Rescue Committee · a matching fund of up to C$4 million, 30 June 2026",
+    "amount": "C$5M",
+    "money": true,
+    "note": "With the matching fund, Canada’s humanitarian funding for the earthquakes reaches C$9 million; almost C$4.5 million was allocated earlier in 2026",
+    "text": "Canada’s initial humanitarian funding for the earthquakes in Venezuela, through the World Food Programme, the Pan American Health Organization and the International Rescue Committee, with donations matched through the Canadian Red Cross and the Humanitarian Coalition. It provides emergency food, water, sanitation and health services, protection and logistics, which reach the food, water and health standards.",
+    "by": [
+     "Global Affairs Canada",
+     "World Food Programme",
+     "PAHO",
+     "International Rescue Committee"
+    ],
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/06/canada-provides-humanitarian-assistance-in-response-to-earthquakes-in-venezuela.html"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "11.7%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2014",
+    "text": "Oil and gas already earn; the task is to turn the rent into assets that outlast it.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-venezuela-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-venezuela-300x225.jpg",
+    "alt": "Steel oil derricks standing in the calm waters of Lake Maracaibo at sunset, reflected on the still lake, Venezuela"
+   },
+   {
+    "name": "The Forest",
+    "figure": "53.4%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-venezuela-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-venezuela-300x225.jpg",
+    "alt": "A flat-topped tepui with waterfalls rising above unbroken rainforest, with mist and a winding river below, Venezuela"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "81.7%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-venezuela-2-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-venezuela-2-300x225.jpg",
+    "alt": "A large curved hydroelectric dam holding back a blue reservoir among forested hills, with pylons and power lines on the ridge, Venezuela"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "28,533 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-venezuela-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-venezuela-300x225.jpg",
+    "alt": "The wide Orinoco River at golden hour, flowing past sandbars and granite boulders between green forest and plains, Venezuela"
+   },
+   {
+    "name": "The People",
+    "figure": "28.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "24.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-venezuela-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-venezuela-300x225.jpg",
+    "alt": "A tree-lined pedestrian boulevard in Caracas with café tables and people far off, and a green mountain rising behind the city, Venezuela"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Venezuela.",
+  "items": [
+   {
+    "standard": "Water",
+    "name": "Lata de Agua (Arqbiental LSB)",
+    "text": "A rainwater harvesting and treatment system for schools and clinics, developed by the Caracas architecture firm Arqbiental LSB, which UNDP and its partners recognised in October 2025 among seven initiatives of the Premio Nacional Venezuela Productiva 2030 for its work on safe water access and water resilience.",
+    "source": "UNDP, 2025",
+    "url": "https://www.undp.org/es/node/553191"
+   },
+   {
+    "standard": "Education",
+    "name": "Fe y Alegría",
+    "text": "An education network that works with 350 education centres across Venezuela, serving more than 100,000 students and participants with more than 10,000 workers, and is seeking support to repair at least 31 of its centres after the earthquakes of June 2026.",
+    "source": "elDiario, 2026",
+    "url": "https://eldiario.com/2026/08/10/fe-y-alegria-recuperacion-escuelas/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Bangente (Banco de la Gente Emprendedora)",
+    "text": "A microfinance bank, set up in 1998 with CAF taking part in its share capital, that lends to micro-entrepreneurs, small businesses and start-ups that struggle to borrow from larger banks; its loan portfolio grew from about US$42,000 to nearly US$11 million within a year, and it plans six new branches.",
+    "source": "Curaçao Chronicle, 2026",
+    "url": "https://www.curacaochronicle.com/post/unknown/a-new-financial-engine-for-venezuela-how-bangente-is-betting-on-entrepreneurs-and-youth"
+   },
+   {
+    "standard": "Health",
+    "name": "Centro de Salud Santa Inés (Parque Social Manuel Aguirre, UCAB)",
+    "text": "A self-sustaining popular health centre of the Universidad Católica Andrés Bello in western Caracas that charges very low prices for 47 services, mostly to patients of limited means from Antímano, Carapita, La Vega, Macarao and Caricuao, and provided 119,605 medical services in 2023.",
+    "source": "El Ucabista, 2026",
+    "url": "https://elucabista.com/2026/11/25/dinorah-figuera-conocio-el-parque-social-de-la-ucab-y-expreso-su-interes-en-que-la-educacion-y-la-salud-sean-un-pilar-fundamental-en-la-transicion/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Bancrecer (Banco Microfinanciero)",
+    "text": "A microfinance bank that lends to Venezuelan micro-entrepreneurs with personalised support and digital tools, including its CrecerMóvil app; between March 2025 and March 2026 its loan portfolio grew from US$19.9 million to US$46.8 million and its client base by 44.9%.",
+    "source": "Banca y Negocios, 2026",
+    "url": "https://www.bancaynegocios.com/bancrecer-consolida-solido-crecimiento-al-cierre-del-primer-trimestre-de-2026/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "74%",
+  "gap_text": "Of Venezuelans lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Venezuela",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=VE"
+  },
+  {
+   "name": "Water",
+   "value": 93.3,
+   "display": "93.3%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=VE"
+  },
+  {
+   "name": "Shelter",
+   "value": 26.0,
+   "display": "26%",
+   "note": "Safely managed sanitation; 25.7% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=VE"
+  },
+  {
+   "name": "Energy",
+   "value": 92.0,
+   "display": "92%",
+   "note": "92% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=VE"
+  },
+  {
+   "name": "Education",
+   "value": 83.2,
+   "display": "83.2",
+   "note": "83.2% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=VE"
+  },
+  {
+   "name": "Health",
+   "value": 75.0,
+   "display": "75",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~VEN"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 66.9,
+   "display": "66.9%",
+   "note": "Above the national poverty line; 33.1% live below it, dated",
+   "source": "World Bank, 2015",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=VE"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-08",
+   "label": "8 Dec 2026",
+   "title": "IDB approved $2.87 billion loan for Venezuela on Dec 4, bank’s website shows",
+   "highlight": "$2.87 billion",
+   "url": "https://www.investing.com/news/economy-news/idb-approved-287-billion-loan-for-venezuela-on-dec-4-banks-website-shows-5075092",
+   "source": "Investing.com (Reuters)",
+   "dn": 158,
+   "dn_title": "IDB register shows a US$2.87 billion loan approved for Venezuela’s public finances",
+   "dn_figure": "US$2.87bn"
+  },
+  {
+   "date": "2026-07-15",
+   "label": "15 Jul 2026",
+   "title": "EU provides extra €20 million in aid for Venezuela after earthquake",
+   "highlight": "€20 million",
+   "url": "https://whbl.com/2026/07/15/eu-provides-extra-e20-million-in-aid-for-venezuela-after-earthquake/",
+   "source": "Reuters (via WHBL)"
+  },
+  {
+   "date": "2026-06-29",
+   "label": "29 Jun 2026",
+   "title": "EU delivers emergency aid and organises a humanitarian flight in response to earthquakes in Venezuela",
+   "highlight": "",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-delivers-emergency-aid-and-organises-humanitarian-flight-response-earthquakes-venezuela-2026-06-29_en",
+   "source": "European Commission (ECHO)"
+  },
+  {
+   "date": "2026-06-29",
+   "label": "29 Jun 2026",
+   "title": "CAF anuncia fondo de hasta 200 millones de dólares para atender la emergencia en Venezuela",
+   "title_en": "CAF announces a fund of up to US$200 million to respond to the emergency in Venezuela",
+   "lang": "es",
+   "highlight_en": "US$200 million",
+   "highlight": "200 millones de dólares",
+   "url": "https://confirmado.com.ve/caf-anuncia-fondo-de-hasta-200-millones-de-dolares-para-atender-la-emergencia-en-venezuela/",
+   "source": "Confirmado (EFE)"
+  },
+  {
+   "date": "2026-06-26",
+   "label": "26 Jun 2026",
+   "title": "U.S. pledges generous earthquake relief to Venezuela",
+   "highlight": "",
+   "url": "https://www.wfae.org/united-states-world/2026-06-26/u-s-pledges-generous-earthquake-relief-to-venezuela",
+   "source": "NPR (via WFAE)"
+  },
+  {
+   "date": "2026-05-13",
+   "label": "13 May 2026",
+   "title": "Venezuela Kickstarts $170 Billion Debt Restructuring Process (1)",
+   "highlight": "$170 Billion",
+   "url": "https://news.bloomberglaw.com/bankruptcy-law/venezuela-government-announces-debt-restructuring-process",
+   "source": "Bloomberg Law"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T20:30Z",
+ "reviewed": "2026-12-10T08:58Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ve.svg",
+   "alt": "The flag of Venezuela: yellow, blue and red in equal horizontal bands joined together, with eight white five-pointed stars set in an arc in the middle of the blue, curving upward",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The orchid",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/venezuela-orchid.svg",
+   "alt": "A Cattleya mossiae orchid, its ruffled lip below two broad petals and three narrow sepals, engraved in gold on deep teal",
+   "source": "Ministry of People’s Power for University Education, Science and Technology, Venezuela, 2026",
+   "url": "https://www.mppeuct.gob.ve/actualidad/reportajes/la-orquidea-y-el-turpial-emblemas-de-identidad-nacional"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The turpial",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/venezuela-turpial.svg",
+   "alt": "A turpial perched on a branch, its hood and wing in a darker gold with a bar across the wing, engraved in gold on deep teal",
+   "source": "Ministry of People’s Power for University Education, Science and Technology, Venezuela, 2026",
+   "url": "https://www.mppeuct.gob.ve/actualidad/reportajes/la-orquidea-y-el-turpial-emblemas-de-identidad-nacional"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The araguaney",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/venezuela-araguaney.svg",
+   "alt": "An araguaney in full bloom, its rounded crown of blossom clusters above a branching trunk, with petals falling, engraved in gold on deep teal",
+   "source": "Centro Nacional de Artesanía, Red de Arte, Venezuela, 2026",
+   "url": "https://reddearte.gob.ve/calendario-artesanal/declaracion-del-araguaney-como-arbol-nacional/"
+  },
+  {
+   "kicker": "1811",
+   "title": "5 July",
+   "mark": "5"
+  }
+ ],
+ "brief": {
+  "about": "The Venezuela Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Venezuela Blueprint · In brief",
+  "heading": "Rated Not Free. Shelter is furthest from reach.",
+  "text": "Freedom House rates Venezuela Not Free, 13 out of 100 (2026). US Treasury sanctions block Government of Venezuela property in, or coming within, the United States or held or controlled by US persons, unless exempt or authorised. In December 2025, UN OCHA counted 7.9 million people needing humanitarian assistance. After the earthquakes, the UN announced $15 million from CERF on 26 June 2026 for life-saving assistance, including health care, shelter, food and water. Shelter is furthest from reach of the BASE standards: only 26% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the fresh water, the clean grid and the forest could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Venezuela",
+   "url": "https://perfectnations.com/blueprints/venezuela/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Venezuela rated Not Free, with a global score of 13 out of 100)",
+    "url": "https://freedomhouse.org/country/venezuela/freedom-world/2026"
+   },
+   {
+    "text": "US Treasury, OFAC, Venezuela sanctions FAQ 680, updated 9 January 2023 (unless exempt or authorized by OFAC, all property and interests in property of persons meeting the definition of the Government of Venezuela that are in, or come within, the United States or the possession or control of a United States person are blocked)",
+    "url": "https://ofac.treasury.gov/faqs/topic/1581"
+   },
+   {
+    "text": "UN OCHA, Global Humanitarian Overview 2026 (7.9 million people within Venezuela need humanitarian assistance, at launch in December 2025)",
+    "url": "https://humanitarianaction.info/article/venezuela-4"
+   },
+   {
+    "text": "United Nations, UN Unifeed, 26 June 2026 (the Emergency Relief Coordinator, Tom Fletcher, allocated 15 million dollars from the Central Emergency Response Fund the day before, to support life-saving assistance including health care, shelter, food and water)",
+    "url": "https://media.un.org/unifeed/en/asset/d359/d3597662"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (26% of people in Venezuela use safely managed sanitation services)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=VE"
+   }
+  ],
+  "checked": "2026-12-26"
+ }
+}

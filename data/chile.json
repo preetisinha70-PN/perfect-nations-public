@@ -1,0 +1,758 @@
+{
+  "nation": "Chile",
+  "page_version": "1.0",
+  "updated": "2026-12-25",
+  "steward": {
+    "name": "Catalina Rojas",
+    "role": "Nation Steward of Chile"
+  },
+  "population": 19859921,
+  "hero": {
+    "lead": "A nation of 19.9 million between the Andes and the Pacific, where minerals earn a sixth of the economy and the Treasury sold €3.1 billion of euro bonds in July 2026.",
+    "stats": [
+      {
+        "value": "€3.1bn",
+        "label": "Euro bonds sold, July 2026"
+      },
+      {
+        "value": "41.5%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "0.6%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "A nation that ties its debt to its goals.",
+    "record": [
+      {
+        "value": "€3.1bn",
+        "money": true,
+        "text": "Three euro bonds, the first international placement under Law 21,831, July 2026",
+        "source": "Ministry of Finance of Chile, 2026",
+        "url": "https://www.hacienda.cl/english/news-and-events/news/571342a9f76a6"
+      },
+      {
+        "value": "US$23.6bn",
+        "money": true,
+        "text": "Bonds planned for 2026 in the updated financing plan of July 2026 (from US$17.4 billion)",
+        "source": "Ministry of Finance of Chile, 2026",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/975743fd515a6"
+      },
+      {
+        "value": "$250M",
+        "money": true,
+        "text": "Chile’s Water Transition, a World Bank loan, June 2024",
+        "source": "World Bank, 2024",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179117"
+      },
+      {
+        "value": "41.5%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CHL"
+      },
+      {
+        "value": "0.6%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/CHL"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Swiss franc bonds, two tranches",
+        "detail": "Ministry of Finance · 28 September 2026 · CHF 210M due 2031 at 1.5275% · CHF 170M due 2036 at 1.865%",
+        "amount": "CHF 380M",
+        "money": true,
+        "note": "Chile’s first sovereign issuance in Swiss francs, equivalent to US$458 million",
+        "text": "Chile’s first sovereign bonds denominated in Swiss francs: a five-year bond of CHF 210 million and a ten-year bond of CHF 170 million, equivalent to US$458 million in all. The placement is part of the 2026 financing plan and widens the Republic’s sources of funding and its base of investors.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://www.hacienda.cl/english/news-and-events/news/chile-completes-its-first-sovereign-bond-issuance-in-swiss-francs-for-chf-380"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Euro bonds, three tranches",
+        "detail": "Ministry of Finance · 27 July 2026 · €1.25bn due 2034 at 4.101% · €1.1bn due 2038 at 4.424% · €750M due 2046 at 4.759%",
+        "amount": "€3.1bn",
+        "money": true,
+        "note": "The first international placement under Law 21,831; orders of €8.7 billion, 2.8 times the amount placed",
+        "text": "Three euro bonds of eight, twelve and twenty years, the first international placement under Law 21,831, which authorises up to US$6.2 billion of additional central government borrowing in 2026. Orders reached €8.7 billion, 2.8 times the amount placed.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://www.hacienda.cl/english/news-and-events/news/571342a9f76a6"
+      },
+      {
+        "cat": "govt",
+        "status": "Plan",
+        "tone": "active",
+        "name": "Bond issuance programme, 2026",
+        "detail": "Ministry of Finance · updated financing plan, 10 July 2026 · local market US$14bn (60%) · external markets US$9.6bn (40%)",
+        "amount": "US$23.6bn",
+        "money": true,
+        "note": "Raised from US$17.4 billion; about US$4.4 billion of external bonds already issued in January",
+        "text": "The Ministry of Finance raised its bond issuance programme for 2026 to US$23.6 billion, from US$17.4 billion, in line with a bill passed by Congress that authorises additional borrowing of up to US$6.2 billion. Sixty per cent is to be issued in the local market and forty per cent in external markets.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/975743fd515a6"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Euro and dollar bonds, with a sustainability-linked bond",
+        "detail": "Ministry of Finance · 7 January 2026 · US$850M due 2031 at 4.372% · €1.5bn due 2032 at 3.460% · €1.5bn sustainability-linked due 2036 at 3.928%",
+        "amount": "US$4.375bn",
+        "money": true,
+        "note": "The sustainability-linked bond lowers its interest rate if biodiversity targets are met by 2030",
+        "text": "Bonds equivalent to US$4,375 million: US$850 million due 2031, €1.5 billion due 2032 and a €1.5 billion sustainability-linked bond due 2036. The sustainability-linked bond, a first for Chile, carries a step-down in its interest rate if at least 30% of Chile’s land territory is protected and at least 10% meets criteria of protection and effective management by 2030.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-emite-bonos-en-euros-y-dolares-por-us-4-375-millones-equivalentes-e"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Social bond in euros, 0.100% Notes due 2027",
+        "detail": "issued 26 July 2021 (delivery date in the prospectus supplement of 21 July 2021) · 0.100% · due 26 January 2027 · issue price 98.932% · an amount equal to the net proceeds for eligible social expenditures under the Sustainable Bond Framework · to be admitted to the International Securities Market of the London Stock Exchange · joint lead managers and bookrunners BNP Paribas, Citigroup, Goldman Sachs & Co. LLC, J.P. Morgan, Santander and Scotiabank",
+        "amount": "€1,000,000,000",
+        "money": true,
+        "note": "Amount at issue; €1,000,000,000 was still outstanding at 31 December 2023 (Description of the Republic of Chile, 30 September 2024: https://www.sec.gov/Archives/edgar/data/19957/000110465924104194/tm2424310d1_ex99-d.htm). Issued with €750,000,000 1.300% Notes due 26 July 2036. The Ministry of Finance’s 2021 allocation and impact report gives a yield of 0.296% and the maturity as July 26, 2027; the prospectus supplement and the Description both give January 26, 2027, which the line uses: https://biblio.hacienda.cl/green-social-and-sustainable-bonds-allocation-eligibility-environmental-impact/2-background-of-the-report",
+        "text": "A euro social bond of the Republic of Chile, falling due on 26 January 2027. Chile intends to spend an amount equal to its proceeds on eligible social expenditures under its Sustainable Bond Framework; a refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/19957/000110465921094856/tm2122593d6_424b5.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sustainable bond, 2.750% Notes due 2027",
+        "detail": "issued 31 January 2022 (delivery date in the prospectus supplement of 27 January 2022) · 2.750% · due 31 January 2027 · issue price 99.940% · an amount equal to the proceeds for eligible green and social expenditures under the Sustainable Bond Framework · application to the International Securities Market of the London Stock Exchange · joint lead managers and bookrunners Citigroup, HSBC, Santander and Scotiabank",
+        "amount": "US$1,500,000,000",
+        "money": true,
+        "note": "Amount at issue; US$1,500,000,000 was still outstanding at 31 December 2023 (Description of the Republic of Chile, 30 September 2024: https://www.sec.gov/Archives/edgar/data/19957/000110465924104194/tm2424310d1_ex99-d.htm). Issued with US$1,500,000,000 3.500% Notes due 31 January 2034 and US$1,000,000,000 4.000% Notes due 31 January 2052. The Ministry of Finance lists it as a sustainable bond, USD-2027, in Experiencia Chilena en Bonos Temáticos (May 2022): https://cms.hacienda.cl/hacienda/assets/documento/descargar/98765df0f3726/1651765552",
+        "text": "A dollar sustainable bond of the Republic of Chile, falling due on 31 January 2027. Chile intends to spend an amount equal to its proceeds on eligible green and social expenditures under its Sustainable Bond Framework; a refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://cms.hacienda.cl/hacienda/assets/documento/descargar/b55a09861cf16/1643907239"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Social bond in pesos, 5.00% due 2028",
+        "detail": "announced 1 July 2021 · priced 30 June 2021, settled 2 July 2021 · local currency peso-denominated social bonds under the Sustainable Bond Framework · coupon 5.00%, yield 4.60% · due 1 October 2028 · coordinating banks Itau BBA and Scotia Capital (USA) Inc.",
+        "amount": "CLP$1.500.000 million",
+        "money": true,
+        "note": "US$2.04 billion in the Ministry of Finance’s release of 1 July 2021, which gives the year of maturity, 2028. Coupon, maturity date and settlement date from the Ministry’s 2021 allocation and impact report: https://biblio.hacienda.cl/green-social-and-sustainable-bonds-allocation-eligibility-environmental-impact/2-background-of-the-report. The Description of the Republic of Chile (30 September 2024) lists 5.0% Ps.1,500,000 million treasury bonds due October 1, 2028 outstanding at 31 December 2023: https://www.sec.gov/Archives/edgar/data/19957/000110465924104194/tm2424310d1_ex99-d.htm",
+        "text": "A peso social bond of the Republic of Chile, falling due on 1 October 2028. Its proceeds are for eligible social expenditures under the Sustainable Bond Framework; a refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://cms.hacienda.cl/hacienda/assets/documento/descargar/629138cfbdd06/1625148985"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Social bond in euros, 0.555% Notes due 2029",
+        "detail": "issued 21 September 2021 (settlement) · priced 14 September 2021 · 0.555%, yield 0.555% · due 21 January 2029 · social bond under the Sustainable Bond Framework",
+        "amount": "€918,000,000",
+        "money": true,
+        "note": "Outstanding at 31 December 2023 (Description of the Republic of Chile, 30 September 2024: https://www.sec.gov/Archives/edgar/data/19957/000110465924104194/tm2424310d1_ex99-d.htm). The Ministry of Finance’s 2021 allocation and impact report writes € 918 in a column headed Amount (USD million). The Ministry lists it as a social bond, EUR-2029, in Experiencia Chilena en Bonos Temáticos (May 2022): https://cms.hacienda.cl/hacienda/assets/documento/descargar/98765df0f3726/1651765552. No bank is named in the sources read",
+        "text": "A euro social bond of the Republic of Chile, falling due on 21 January 2029. Its proceeds are for eligible social expenditures under the Sustainable Bond Framework; a refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Chile"
+        ],
+        "url": "https://biblio.hacienda.cl/green-social-and-sustainable-bonds-allocation-eligibility-environmental-impact/2-background-of-the-report"
+      },
+      {
+        "cat": "multi",
+        "status": "Renewed",
+        "tone": "active",
+        "name": "Flexible Credit Line",
+        "detail": "IMF · Central Bank of Chile · 26 August 2026 · two years · SDR 8,721.5M",
+        "amount": "US$11.8bn",
+        "money": true,
+        "note": "Precautionary; the Central Bank has never drawn on the line",
+        "text": "A precautionary and temporary IMF credit line held by the Central Bank of Chile, renewed by the IMF Executive Board for two more years with access reduced to US$11.8 billion (SDR 8,721.5 million). It replaces the line of August 2024; the Central Bank has never used it.",
+        "by": [
+          "IMF",
+          "Central Bank of Chile"
+        ],
+        "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/bcch-renovo-linea-de-credito-flexible-del-fondo-monetario-internacional"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Cross-sectoral social protection",
+        "detail": "World Bank · Approved 22 May 2025 · Ministry of Social Development and Family · Ministry of Women and Gender Equality",
+        "amount": "$150M",
+        "money": true,
+        "note": "To make social protection more inclusive, effective and efficient",
+        "text": "A World Bank loan to improve the quality of cross-sectoral social protection in Chile, implemented by the Ministry of Social Development and Family and the Ministry of Women and Gender Equality. One of its areas covers persons with different levels of dependency and unpaid caregivers, which serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/05/22/chile-moves-toward-greater-social-equity-with-world-bank-group-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Chile’s Water Transition",
+        "detail": "World Bank (IBRD) · Program-for-Results · Approved 10 June 2024",
+        "amount": "$250M",
+        "money": true,
+        "note": "To strengthen Chile’s capacity for water resource management and water-related services",
+        "text": "A Program-for-Results loan of US$250 million to strengthen the capacity of Chile for water resource management and water-related services. It serves the water standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179117"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Program for Universal Primary Healthcare Coverage and Resilience",
+        "detail": "World Bank · Approved 6 December 2023",
+        "amount": "$200M",
+        "money": true,
+        "note": "Primary care, telemedicine and rural clinics",
+        "text": "A World Bank loan to support Chile’s universal primary care programme and improve the population’s access to quality health services. It expands access to primary care, including telemedicine and rural clinics, prepares the health system for climate change and public health emergencies, and improves efficiency and transparency through a virtual platform for managing demand.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2023/12/06/chile-moves-towards-universal-and-resilient-primary-health-coverage-with-support-from-the-world-bank"
+      },
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "REDD-plus results-based payments, 2014–2016",
+        "detail": "Green Climate Fund · FAO · Approved 14 November 2019 · completion date 7 August 2026",
+        "amount": "$63.6M",
+        "money": true,
+        "note": "Results-based payment, reinvested in the National Strategy on Climate Change and Vegetation Resources",
+        "text": "A results-based payment of US$63,607,552 from the Green Climate Fund for Chile’s reduced emissions from deforestation and forest degradation in the results period 2014 to 2016, with FAO as the accredited entity. The payment is reinvested to deepen Chile’s National Strategy on Climate Change and Vegetation Resources.",
+        "by": [
+          "Green Climate Fund",
+          "FAO"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp120"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "National Cancer Institute hospital concession, OHLA Chile, standby letter of credit facility",
+        "detail": "disclosed by IDB Invest 30 June 2026 (project 16070-01) · status Proposed · stand-by letter of credit (SBLC) facility of up to US$45 million for the construction and operation of the National Cancer Institute in Santiago, a 249-bed, high-complexity hospital · long-term concession agreement awarded to OHLA S.A. (Obrascon Huarte Lain) through its subsidiary, OHLA Chile",
+        "amount": "US$45 million",
+        "money": true,
+        "note": "IDB Invest gives a projected board date of 15 December 2026. Two figures on the same page differ: the description gives up to US$45 million; the Financing amount field reads USD $ 22,500,000. The page gives no tenor and does not name the grantor of the concession",
+        "text": "IDB Invest would back the building and running of the National Cancer Institute in Santiago, a 249-bed hospital under a long-term concession held by OHLA Chile. It serves the health standard.",
+        "by": [
+          "IDB Invest",
+          "OHLA"
+        ],
+        "url": "https://idbinvest.org/en/projects/ohla-chile-national-cancer-hospital-guarantee"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Housing finance loan to Banco Consorcio",
+        "detail": "IFC · 24 August 2026 · mortgages for women",
+        "amount": "$100M",
+        "money": true,
+        "note": "Chile’s housing shortfall is put at 927,000 homes, 14% of households",
+        "text": "An IFC loan to Banco Consorcio to expand access to housing finance in Chile and enable more women to obtain mortgage loans. The release puts the housing shortfall at 927,000 homes, equal to 14% of households; the loan serves the shelter standard.",
+        "by": [
+          "IFC",
+          "Banco Consorcio"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/world-bank-group-and-banco-consorcio-mobilize-financing-to-expand-access-to-housin"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "MIGA guarantee for Metro de Santiago loans, Lines 8 and 9",
+        "detail": "disclosed by MIGA 1 July 2026 (project 15689) · status Proposed · Non-Honoring of Financial Obligations by a State-Owned Enterprise guarantee for commercial loans to Empresa de Transporte de Pasajeros Metro S.A. (Metro de Santiago) with an aggregate principal amount of up to USD 850 million, plus interest, premium and eligible costs · tenor of up to 15 years · guarantee holders: lenders yet to be identified · for the construction of Lines 8 and 9 (two new underground lines of about 46 km and 33 stations), rolling stock and the modernization of the existing network",
+        "amount": "$1,282.50 million",
+        "money": true,
+        "note": "MIGA gave an estimated board approval date of 1 December 2026; the page still reads Proposed, environmental category A",
+        "text": "MIGA would guarantee commercial loans to Metro de Santiago, the state-owned metro company, against its not honoring its financial obligations, for two new underground lines serving the southern and southeastern corridors of Santiago that have no metro today. The lenders are yet to be identified.",
+        "by": [
+          "MIGA",
+          "Metro de Santiago"
+        ],
+        "url": "https://www.miga.org/project/metro-de-santiago"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Risk-sharing facility V, Banco Santander Chile",
+        "detail": "signed 22 December 2025 (approved 19 December 2025; IFC project 52065, invested 22 December 2025) · unfunded risk-sharing facility on a trade finance credit portfolio of at least US$500 million · IFC gross exposure of up to US$400 million · frees capital for Santander to redeploy into MSME loans in Chile, at least 50% to MSMEs investing in energy efficiency, waste management and low-carbon transportation",
+        "amount": "up to US$400 million",
+        "money": true,
+        "note": "IFC’s investment field gives an indicative guarantee of 436.0 million (USD); the line uses the description, gross exposure of up to US$400 million. Read in a stored copy of 3 November 2026",
+        "text": "An IFC risk-sharing facility on Santander Chile’s trade finance portfolio that frees capital for loans to small businesses, at least half of them for energy efficiency, waste management and low-carbon transport. It serves the energy and livelihood standards.",
+        "by": [
+          "IFC",
+          "Banco Santander Chile"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/52065/sanchile-rsf-v"
+      },
+      {
+        "cat": "multi",
+        "status": "Issued",
+        "tone": "active",
+        "name": "MIGA guarantee for a US$500 million loan to BancoEstado",
+        "detail": "issued 23 December 2025 · MIGA 15-year guarantee of up to US$758 million under its Non-Honoring of Financial Obligations by a State-Owned Enterprise (NHFO-SOE) coverage · covers a US$500 million non-shareholder loan to Banco del Estado de Chile (BancoEstado) · lenders JPMorgan Chase Bank, N.A. (J.P. Morgan), HSBC Bank plc (HSBC) and Standard Chartered",
+        "amount": "up to US$758 million",
+        "money": true,
+        "note": "The release gives no loan tenor or pricing. Found during the watch, not on record",
+        "text": "MIGA guarantees the lenders against BancoEstado, the state-owned bank, not honoring its obligations, so that it can expand lending to climate finance, micro and small enterprises, subsidized mortgages for low- and middle-income households, and financial inclusion and women’s economic empowerment. It serves the shelter and livelihood standards.",
+        "by": [
+          "MIGA",
+          "BancoEstado",
+          "J.P. Morgan",
+          "HSBC",
+          "Standard Chartered"
+        ],
+        "url": "https://www.miga.org/press-release/miga-guarantees-support-chiles-bancoestado-further-financial-inclusion-and-climate"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2019",
+        "figure": "$1,418M",
+        "money": true,
+        "title": "The Americas’ first sovereign green bond",
+        "text": "A dollar green bond due 2050 at 3.53%, the lowest rate Chile had obtained at a similar term; initial demand reached $6.7 billion, 12.8 times the amount offered.",
+        "source": "Ministry of Finance of Chile, 2019",
+        "url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/noticias/chile-obtiene-tasa-historicamente-baja-en-exitosa-emision-de-su-primer-bono-306763"
+      },
+      {
+        "year": "2020",
+        "figure": "$2,111M",
+        "money": true,
+        "title": "Chile’s first social bonds",
+        "text": "Peso bonds for households, education and essential health services during the COVID crisis; foreign investors took about 48% of the allocation.",
+        "source": "Ministry of Finance of Chile, 2020",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/hacienda-emite-bonos-sociales-por-primera-vez-alcanzando-record-de"
+      },
+      {
+        "year": "2022",
+        "figure": "$2,000M",
+        "money": true,
+        "title": "The world’s first sustainability-linked sovereign bond",
+        "text": "A bond due 2042 at 4.346%, tied to targets for emissions by 2030 and for non-conventional renewables to reach 60% of power by 2032; demand reached $8.1 billion.",
+        "source": "Ministry of Finance of Chile, 2022",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-realiza-historica-emision-por-us-2-000-millones-y-se-convierte-en-el"
+      },
+      {
+        "year": "2023",
+        "figure": "$2,250M",
+        "money": true,
+        "title": "A world first for gender equality",
+        "text": "Sustainability-linked bonds due 2036 and 2054, the first with gender commitments: the aim is women in 40% of board seats at CMF-supervised companies by 2031.",
+        "source": "Ministry of Finance of Chile, 2023",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/ministerio-de-hacienda-realiza-colocacion-de-bonos-vinculados-a-la"
+      },
+      {
+        "year": "2024",
+        "figure": "$250M",
+        "money": true,
+        "title": "A just water transition",
+        "text": "A World Bank loan for water managed by watershed, run by the Ministry of Public Works with the Ministry of Environment; it aims at safe water for 100,000 rural people.",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/10/chile-avanza-hacia-una-gesti-n-m-s-sostenible-y-equitativa-de-los-recursos-h-dricos-con-apoyo-del-banco-mundial"
+      },
+      {
+        "year": "2026",
+        "figure": "€1,500M",
+        "money": true,
+        "title": "The first sovereign biodiversity-linked bond",
+        "text": "A 10-year euro bond at 3.928%; its interest rate steps down if, by 2030, at least 30% of Chile’s land is protected and 10% is effectively protected and managed.",
+        "source": "Ministry of Finance of Chile, 2026",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-emite-bonos-en-euros-y-dolares-por-us-4-375-millones-equivalentes-e"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Minerals",
+        "figure": "16.2%",
+        "money": false,
+        "label": "Of GDP from mineral rents, 2021",
+        "text": "Copper and lithium: mineral rents worth a sixth of the economy.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Minerals-Chile-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Minerals-Chile-300x224.jpg",
+        "alt": "A terraced open-pit copper mine in the Atacama Desert below the Andes, Chile"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "48.1%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Chile-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Chile-300x224.jpg",
+        "alt": "A large solar park and power lines in the Atacama Desert, Chile"
+      },
+      {
+        "name": "The Forest",
+        "figure": "24.5%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Chile-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Chile-300x224.jpg",
+        "alt": "Araucaria trees and native forest below a snow-capped volcano, Chile"
+      },
+      {
+        "name": "The Land",
+        "figure": "742,832 km²",
+        "money": false,
+        "label": "Land area, 2023",
+        "text": "Territory to farm, power and protect.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Chile-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Chile-300x224.jpg",
+        "alt": "Granite peaks of Patagonia above a lake and the open steppe, Chile"
+      },
+      {
+        "name": "The People",
+        "figure": "19.9m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "16.5% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Chile-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Chile-300x224.jpg",
+        "alt": "A tree-lined street in Santiago with the Andes behind and people in the distance, Chile"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-07",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "AI screening for diabetic eye disease",
+        "who": "Ministry of Health, public health system",
+        "status": "At scale",
+        "text": "DART, an AI system, screens retinal photographs of people with diabetes in 170 public health centres, halving the need for an ophthalmologist’s report.",
+        "figure": "150,000",
+        "label": "screening exams in 2023",
+        "source": "Ministry of Health, February 2026",
+        "url": "https://www.minsal.cl/wp-content/uploads/2026/02/2022-2026-SEIS-PRIORIDADES-ESTRATEGICAS.pdf"
+      },
+      {
+        "standard": "Enablers",
+        "name": "AI cameras that spot forest fires",
+        "who": "CONAF, with the National Centre for Artificial Intelligence (CENIA)",
+        "status": "In use",
+        "text": "Cameras with artificial intelligence detect outbreaks of fire at four points in Magallanes, among them Torres del Paine, watched from CONAF’s coordination centre.",
+        "source": "CONAF, 10 March 2026",
+        "url": "https://www.conaf.cl/conaf-instala-camaras-de-teledeteccion-con-inteligencia-artificial-para-la-prevencion-de-incendios-forestales/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Chile.",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "Conectado Aprendo",
+        "text": "An organisation that tackles learning lag with personalised one-to-one online tutoring and continuous monitoring, bringing families and schools together to level learning and strengthen social and emotional skills. It won the education category of Chile’s Avonni national innovation awards in October 2025.",
+        "source": "Premios Avonni, Emol, 2025",
+        "url": "https://www.emol.com/noticias/Tendencias/2025/10/30/1181907/premios-avonni-2025-ganadores.html"
+      },
+      {
+        "standard": "Education",
+        "name": "Fundación Reimagina",
+        "text": "A Chilean foundation working to close education gaps in Latin America, where half of 15-year-olds struggle with basic reading; over 1.2 million teachers in the region have received its professional development, and Chile, Ecuador and Paraguay have incorporated its methods into national policy. It was a finalist for the Schwab Foundation social innovation awards of 2026.",
+        "source": "World Economic Forum, 2025",
+        "url": "https://www.weforum.org/stories/2025/09/meet-the-finalists-schwab-foundation-2026-social-innovation-awards"
+      },
+      {
+        "standard": "Education",
+        "name": "Lirmi",
+        "text": "A school platform founded in La Araucanía that brings planning, assessment and real-time data analysis together for teachers, with more than 2,700 schools in Latin America and 4 million users. In 2025 it renewed its alliance with Enseña Chile, whose teachers use the platform free of charge.",
+        "source": "Descubre, 2025",
+        "url": "https://www.descubre.vc/noticia/lirmi-y-ense-a-chile-renuevan-alianza-para-fortalecer-la-gesti-n-docente-2025-04-30"
+      },
+      {
+        "standard": "Shelter",
+        "name": "TECHO-Chile",
+        "text": "An organisation that builds transitional homes for families in extreme vulnerability who lack basic services, while they move towards a definitive home. In 2025 it completed one in El Monte, in the Metropolitan Region, the first of two planned that year with Porsche in Chile.",
+        "source": "Porsche Newsroom, 2025",
+        "url": "https://newsroom.porsche.com/es/2025/compania/pla-porsche-en-chile-y-techo-construyen-hogares-y-llevan-esperanza-a-familias-chilenas.html"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "ÑAM (Fundación Gastronomía Social)",
+        "text": "A gastronomy platform that combines hybrid training, access to employment and motivational tools to tackle unemployment, informality and youth mental health, in a country where close to a million young people face barriers to work. It won the social innovation category of Chile’s Avonni national innovation awards in October 2025.",
+        "source": "24 Horas, 2026",
+        "url": "https://www.24horas.cl/programas/noticias-24/premios-avonni-plataforma-gastronomica-conecta-empleo-y-bienestar"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Education",
+    "gap": "27.2%",
+    "gap_text": "Of children in Chile cannot read a simple text by the end of primary school, on 2019 data.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 80.8,
+      "display": "80.8%",
+      "note": "Not food insecure; 19.2% are moderately or severely food insecure",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL"
+    },
+    {
+      "name": "Water",
+      "value": 97.8,
+      "display": "97.8%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CL"
+    },
+    {
+      "name": "Shelter",
+      "value": 92.7,
+      "display": "92.7%",
+      "note": "City dwellers outside slums; 7.3% live in slums",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CL"
+    },
+    {
+      "name": "Energy",
+      "value": 96.0,
+      "display": "96%",
+      "note": "96% cook with clean fuels and technology; 99% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CL"
+    },
+    {
+      "name": "Education",
+      "value": 72.8,
+      "display": "72.8",
+      "note": "72.8% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CL"
+    },
+    {
+      "name": "Health",
+      "value": 84.0,
+      "display": "84",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~CHL"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 93.5,
+      "display": "93.5%",
+      "note": "Above the national poverty line; 6.5% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CL"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-18",
+      "label": "18 Dec 2026",
+      "title": "IDB Invest and Coval Expand SME Financing in Chile, Peru, and Colombia",
+      "highlight": "",
+      "url": "https://idbinvest.org/en/news-media/idb-invest-and-coval-expand-sme-financing-chile-peru-and-colombia",
+      "source": "IDB Invest",
+      "dn": 249,
+      "dn_title": "IDB Invest lends Coval US$10 million and COP 15 billion for small-firm factoring",
+      "dn_figure": "$10m"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "17 Dec 2026",
+      "title": "Chile to Boost Private Investment with $200 Million in Financing from the IDB",
+      "highlight": "$200 Million",
+      "url": "https://www.iadb.org/en/news/chile-boost-private-investment-200-million-financing-idb",
+      "source": "Inter-American Development Bank",
+      "dn": 252,
+      "dn_title": "IDB approves a US$200 million policy-based loan to speed Chile’s investment permits",
+      "dn_figure": "$200m"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "EIB signs $200 million loan with Enel Chile for battery storage and Santiago grid upgrades",
+      "highlight": "$200 million",
+      "url": "https://www.eib.org/en/press/all/2026-499-eib-signs-usd200-million-loan-with-enel-chile-for-battery-storage-and-santiago-grid-upgrades",
+      "source": "European Investment Bank",
+      "dn": 225,
+      "dn_title": "EIB lends Enel Chile US$200 million for batteries and Santiago grid upgrades",
+      "dn_figure": "$200m"
+    },
+    {
+      "date": "2026-10-01",
+      "label": "1 Oct 2026",
+      "title": "CAF amplía financiamiento hasta 400 millones a Banco Estado para impulsar a las pymes y la vivienda sostenible en Chile",
+      "highlight": "400 millones",
+      "url": "https://www.caf.com/es/actualidad/noticias/caf-amplia-financiamiento-hasta-400-millones-a-banco-estado-para-impulsar-a-las-pymes-y-la-vivienda-sostenible-en-chile/",
+      "source": "CAF"
+    },
+    {
+      "date": "2026-09-28",
+      "label": "28 Sep 2026",
+      "title": "Chile realiza su primera emisión de bonos soberanos en francos suizos por CHF 380 millones",
+      "title_en": "Chile makes its first sovereign bond issue in Swiss francs, for CHF 380 million",
+      "lang": "es",
+      "highlight_en": "CHF 380 million",
+      "highlight": "CHF 380 millones",
+      "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-realiza-su-primera-emision-de-bonos-soberanos-en-francos-suizos-por-chf",
+      "source": "Ministerio de Hacienda"
+    },
+    {
+      "date": "2026-08-26",
+      "label": "26 Aug 2026",
+      "title": "Banco Central de Chile renovó Línea de Crédito Flexible del Fondo Monetario Internacional",
+      "title_en": "The Central Bank of Chile renewed its Flexible Credit Line with the International Monetary Fund",
+      "lang": "es",
+      "highlight": "",
+      "url": "https://www.bcentral.cl/web/banco-central/content/-/details/prensa/nota-de-prensa/bcch-renovo-linea-de-credito-flexible-del-fondo-monetario-internacional",
+      "source": "Banco Central de Chile"
+    },
+    {
+      "date": "2026-08-24",
+      "label": "24 Aug 2026",
+      "title": "World Bank Group and Banco Consorcio Mobilize Financing to Expand Access to Housing and Create Jobs",
+      "highlight": "",
+      "url": "https://www.ifc.org/en/pressroom/2026/world-bank-group-and-banco-consorcio-mobilize-financing-to-expand-access-to-housin",
+      "source": "IFC"
+    },
+    {
+      "date": "2026-08-11",
+      "label": "11 Aug 2026",
+      "title": "Banco Santander Chile retorna al mercado suizo con emisión de bono verde por US$ 123 millones",
+      "title_en": "Banco Santander Chile returns to the Swiss market with a US$123 million green bond",
+      "lang": "es",
+      "highlight_en": "US$123 million",
+      "highlight": "US$ 123 millones",
+      "url": "https://www.df.cl/mercados/banca-fintech/banco-santander-chile-retorna-al-mercado-suizo-con-emision-de-bono-verde",
+      "source": "Diario Financiero"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-26T04:38Z",
+  "reviewed": "2026-11-17T19:53Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cl.svg",
+      "alt": "The flag of Chile: two horizontal bands of equal width, white over red, with a blue square at the hoist of the white band bearing a white five-pointed star",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The copihue",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/chile-copihue.svg",
+      "alt": "Copihue flowers, long waxy bells hanging from a twining stem with leaves and a bud, engraved in gold on deep teal",
+      "source": "Servicio Agrícola y Ganadero, 2010",
+      "url": "https://www.sag.gob.cl/noticias/sag-fiscaliza-comercializacion-y-transporte-de-flores-de-copihue-por-el-dia-de-la-madre"
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The condor",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/chile-condor.svg",
+      "alt": "An Andean condor with its wings spread wide, its ruff and its hooked beak, a supporter of the coat of arms, engraved in gold on deep teal",
+      "source": "Supreme Decree 1534, Ministry of the Interior, 1967",
+      "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/7986394.pdf"
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The huemul",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/chile-huemul.svg",
+      "alt": "A huemul, the south Andean deer, standing with its forked antlers, a supporter of the coat of arms, engraved in gold on deep teal",
+      "source": "Supreme Decree 1534, Ministry of the Interior, 1967",
+      "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/7986394.pdf"
+    },
+    {
+      "kicker": "1810",
+      "title": "18 September",
+      "mark": "18"
+    }
+  ],
+  "brief": {
+    "about": "The Chile Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Chile Blueprint · In brief",
+    "heading": "Debt tied to climate, gender and nature. Education still out of reach.",
+    "text": "Chile has tied its borrowing to its goals: the first sovereign green bond in the Americas in 2019, the world’s first sustainability-linked sovereign bond in 2022, the first with gender commitments in 2023, and in 2026 a €1,500 million bond whose interest rate steps down if Chile meets its targets for protected land by 2030. Safely managed drinking water reaches 97.8% (2024), electricity 99%, and 93.5% live above the national poverty line (2022). Education is furthest from reach: on 2019 data, 72.8% of children read a simple text by the end of primary school. The Blueprint: finance built on Chile’s copper, lithium and clean grid, tied to results as its bonds are, can make every child a reader.",
+    "link": {
+      "text": "The Data Room for Chile",
+      "url": "https://perfectnations.com/blueprints/chile/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Ministry of Finance of Chile, 2019 (the first sovereign green bond in the Americas)",
+        "url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/noticias/chile-obtiene-tasa-historicamente-baja-en-exitosa-emision-de-su-primer-bono-306763"
+      },
+      {
+        "text": "Ministry of Finance of Chile, 2022 (the first sustainability-linked sovereign bond)",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-realiza-historica-emision-por-us-2-000-millones-y-se-convierte-en-el"
+      },
+      {
+        "text": "Ministry of Finance of Chile, 2023 (the sustainability-linked bonds with gender commitments)",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/ministerio-de-hacienda-realiza-colocacion-de-bonos-vinculados-a-la"
+      },
+      {
+        "text": "Ministry of Finance of Chile, 2026 (the bond linked to protecting land and biodiversity)",
+        "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/chile-emite-bonos-en-euros-y-dolares-por-us-4-375-millones-equivalentes-e"
+      },
+      {
+        "text": "World Bank, Chile Learning Poverty Brief, April 2024 (reading by the end of primary school)",
+        "url": "https://documents1.worldbank.org/curated/en/099090524103550934/pdf/P17920914a03690e41bde215117403aca75.pdf"
+      }
+    ],
+    "checked": "2026-12-07"
+  }
+}

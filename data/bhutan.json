@@ -1,0 +1,841 @@
+{
+  "nation": "Bhutan",
+  "page_version": "1.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Pema Choden",
+    "role": "Nation Steward of Bhutan"
+  },
+  "population": 796682,
+  "hero": {
+    "lead": "A Himalayan kingdom of 800,000 whose electricity comes entirely from water and whose forest covers 70% of the land, where the World Bank signed $515 million for the Dorjilung hydropower project in May 2026.",
+    "stats": [
+      {
+        "value": "$515M",
+        "label": "World Bank financing for Dorjilung hydropower, May 2026"
+      },
+      {
+        "value": "100%",
+        "label": "Of electricity from renewable sources, 2021"
+      },
+      {
+        "value": "7%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From forests for life to river power.",
+    "record": [
+      {
+        "value": "$515M",
+        "money": true,
+        "text": "Financing agreements signed for the Dorjilung Hydroelectric Power Project, May 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/05/the-royal-government-of-bhutan-and-the-world-bank-sign-financing-agreements-for-the-dorjilung-hydroelectric-power-projec"
+      },
+      {
+        "value": "$815M",
+        "money": true,
+        "text": "World Bank Group financing approved for the Dorjilung Hydroelectric Power Project, January 2026, to mobilise about $900 million from private investors",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/22/world-bank-group-supports-sustainable-hydropower-development-in-bhutan-with-innovative-financing-package"
+      },
+      {
+        "value": "$50M",
+        "money": true,
+        "text": "Second Green and Resilient Growth Development Policy Credit, August 2023",
+        "source": "World Bank, 2023",
+        "url": "https://www.worldbank.org/en/news/press-release/2023/08/23/world-bank-helps-bhutan-achieve-resilient-and-green-development"
+      },
+      {
+        "value": "102.6%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/BTN"
+      },
+      {
+        "value": "7%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/BTN"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Bhutan Livable and Resilient Cities Project (FP315)",
+        "detail": "Green Climate Fund · approved 27 October 2026 (Board meeting B.46) · loan $5.6 million and grant $22.4 million · total value $48 million · accredited entity: the World Bank (IBRD and IDA)",
+        "amount": "$28M",
+        "money": true,
+        "note": "Co-financing of $20 million, half loan and half grant; about 376,000 people expected to gain resilience",
+        "text": "Green Climate Fund financing for resilient cities, with the World Bank as accredited entity. It is to climate-proof the water system, create a ring-fenced water services division within Thimphu Thromde and build Bhutan’s first bus priority system, an 18.9-kilometre corridor served by 50 battery electric buses. It serves the water standard.",
+        "by": [
+          "Green Climate Fund",
+          "World Bank"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp315"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Gamri-II 55 MW Hydropower Project",
+        "detail": "OPEC Fund · approved 11 December 2025 · loan agreement signed in Vienna, 24 June 2026 · total project cost $61.76 million · executing agency DGPC",
+        "amount": "$47.33M",
+        "money": true,
+        "note": "Signed on the same day as a Framework Agreement for Private Sector Operations between Bhutan and the OPEC Fund",
+        "text": "An OPEC Fund loan to the Royal Government of Bhutan for a 55 MW run-of-river hydropower plant, with Druk Green Power Corporation as executing agency. It adds clean generation to the grid and serves the energy standard.",
+        "by": [
+          "OPEC Fund for International Development"
+        ],
+        "url": "https://mof.gov.bt/wp-content/uploads/2026/06/Press-Release-OPEC-Fund-Forum.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Dorjilung Hydroelectric Power Project",
+        "detail": "World Bank · Boards approved 22 January 2026 · IDA $300 million ($150 million grant, $150 million credit) and IBRD $215 million, signed 5 May 2026 · 1,125 MW · estimated cost $1.7 billion",
+        "amount": "$515M",
+        "money": true,
+        "note": "Project company owned 60% by Druk Green Power Corporation and 40% by Tata Power; IFC adds up to $300 million (separate line)",
+        "text": "World Bank financing for the 1,125 MW Dorjilung hydropower plant, an estimated $1.7 billion public-private partnership that is to generate more than 4,500 GWh of clean electricity a year. It is designed to close the winter energy gap at home and export surplus summer power to India, and serves the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/05/the-royal-government-of-bhutan-and-the-world-bank-sign-financing-agreements-for-the-dorjilung-hydroelectric-power-projec"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "First Growth and Jobs Development Policy Financing",
+        "detail": "World Bank · approved 1 April 2026 · $12.5 million grant and $12.5 million concessional financing (40 years, 10 years’ grace) · first in a series of three",
+        "amount": "$25M",
+        "money": true,
+        "note": "Reforms to tax, foreign investment, external commercial borrowing, public investment, pensions and farmer cooperatives",
+        "text": "Budget support from the World Bank, half grant and half concessional financing, for reforms that aim to create jobs. It backs fiscal and debt management, a modernised tax system, a better framework for foreign investment, stronger farmer cooperatives and better working conditions for women, youth and vulnerable groups. It serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/world-bank-supports-bhutan-s-reform-efforts-to-create-jobs"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerate Bhutan’s Job Transformation through Renewable Natural Resource Value Chains Project",
+        "detail": "World Bank · Board approved 12 June 2025 · $29.8 million IDA financing and $4.7 million PROGREEN grant",
+        "amount": "$34.5M",
+        "money": true,
+        "note": "About 42,000 people expected to benefit, 65 percent of them women",
+        "text": "World Bank financing for high-potential farm value chains such as dairy, citrus and potato, to create jobs in renewable natural resources. It serves the food and livelihood standards.",
+        "by": [
+          "World Bank",
+          "PROGREEN"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/12/world-bank-helps-bhutan-create-jobs-transform-renewable-natural-resource-value-chains"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate and Disaster Resilience DPF with a Cat DDO",
+        "detail": "World Bank (IDA) · Program Document of 12 November 2024 · approved 11 December 2024 · IDA credit $20 million and IDA grant $20 million",
+        "amount": "$40M",
+        "money": true,
+        "note": "A Catastrophe Deferred Drawdown Option within the operation; no separate drawdown amount is stated",
+        "text": "Budget support with a contingent credit line that can be drawn when disaster strikes. It backs reforms that integrate climate and disaster resilience into critical infrastructure and buildings and strengthen natural disaster early warning and the financial resilience of property. It serves the shelter standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099111824131041229/pdf/BOSIB-e36ff68c-e8a6-4fd5-8b75-aa0094eccc34.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Climate Adaptation, Resilience and Engagement in Local Governments (CARE-LG, SAP038)",
+        "detail": "Green Climate Fund · approved 18 July 2024 · grant $10 million · funded activity agreement effective 18 July 2024 · estimated completion 18 July 2029 · accredited entity: Bhutan Trust Fund for Environmental Conservation",
+        "amount": "$10M",
+        "money": true,
+        "note": "Under implementation; about 215,000 people expected to gain resilience",
+        "text": "A Green Climate Fund grant, through Bhutan’s own environmental trust fund, that helps local governments and communities adapt to climate hazards. It finances a grant facility covering at least 60 gewogs, with nature-based solutions and farm mechanisation. It serves the food and livelihood standards.",
+        "by": [
+          "Green Climate Fund",
+          "Bhutan Trust Fund for Environmental Conservation"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/sap038"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Second Green and Resilient Growth DPC",
+        "detail": "World Bank · approval announced 23 August 2023",
+        "amount": "$50M",
+        "money": true,
+        "note": "A development policy credit: budget support tied to policy reforms",
+        "text": "Budget support from the World Bank for policies that strengthen private sector-led growth through fiscal sustainability and better access to finance and markets, and that promote green growth in renewable natural resources. It serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2023/08/23/world-bank-helps-bhutan-achieve-resilient-and-green-development"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Human Capital Recovery and Resilience Program (P174399)",
+        "detail": "World Bank (IDA) · approved 3 February 2022 · effective 30 March 2022 · additional financing package approved 26 June 2023 · additional IDA financing effective 27 June 2025, closing 30 June 2029 · Implementation Status and Results Report of 3 February 2026",
+        "amount": "",
+        "money": false,
+        "note": "Implementation progress rated Moderately Satisfactory, February 2026",
+        "text": "World Bank financing to support building, protecting and using human capital in Bhutan, with additional IDA financing that runs to June 2029. It serves the education and health standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099020326182021856/pdf/P174399-d2dba87a-891f-4fe0-a526-d5bf1fdd70fc.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Bhutan for Life (FP050)",
+        "detail": "Green Climate Fund · approved 2 October 2017 · grant $26.56 million · funded activity agreement effective 5 October 2018 · estimated completion 5 October 2032 · total value $118 million · accredited entity: World Wildlife Fund",
+        "amount": "$26.56M",
+        "money": true,
+        "note": "Under implementation; about 145,000 people expected to gain resilience",
+        "text": "A Green Climate Fund grant to Bhutan for Life, a programme with an estimated lifespan of 14 years that secures Bhutan’s protected areas, which cover 51% of the country, preventing deforestation and preserving resources. It serves the water and livelihood standards.",
+        "by": [
+          "Green Climate Fund",
+          "World Wildlife Fund"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp050"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Enhancing Resilience with Countercyclical Expenditures Program",
+        "detail": "ADB · approved 23 October 2026 · signed 27 October 2026 · $13.45 million Asian Development Fund grant and $3.97 million ordinary capital resources loan",
+        "amount": "$17.42M",
+        "money": true,
+        "note": "Supports the Government’s $267.88 million Anti-Crisis Action Plan; signing of the USD 17.419 million package announced by the Ministry of Finance, 27 October 2026",
+        "text": "ADB support to protect vulnerable families from rising food and energy costs, in response to the impacts of the Middle East conflict. It backs the Government’s Anti-Crisis Action Plan, which includes monthly assistance of up to 10,000 ngultrum for women in eligible large families, energy bill subsidies for rural households, expanded school feeding and tax exemptions on basic foods. It serves the food, energy and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-17-4-million-protect-bhutan-families-middle-east-impacts"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Solar Farm Expansion Project",
+        "detail": "ADB · approved 30 June 2026 · signed 31 July 2026 · ordinary capital resources loan $160 million, with a $0.5 million grant · at least 310 MW",
+        "amount": "$160M",
+        "money": true,
+        "note": "Signing announced by the Ministry of Finance, 31 July 2026; expected to catalyse about $68.7 million of private equity and commercial debt",
+        "text": "An ADB loan for at least 310 MW of new solar generation in three solar farm subprojects, one of them a public-private partnership; the loan finances most expenditures, including Druk Green Power Corporation’s equity in the joint venture. It adds solar power to Bhutan’s grid and serves the energy standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-160-million-loan-scale-bhutan-solar-power-and-attract-private-investment"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Inclusive and Resilient Urban Development Project",
+        "detail": "ADB · approved 27 June 2026 · signed 31 July 2026 · $5 million concessional loan, $5 million Asian Development Fund grant and $3 million Japan Fund for Prosperous and Resilient Asia and the Pacific grant",
+        "amount": "$13M",
+        "money": true,
+        "note": "Signing announced by the Ministry of Finance, 31 July 2026; at least 30% of the affordable homes for women-headed households",
+        "text": "ADB financing for drainage, water supply, sewerage, roads, walkways and flood protection in the Ammochhu local area of Phuentsholing, and 56 affordable rental homes for vulnerable households in Thimphu and Phuentsholing. It serves shelter, the standard furthest from reach, and water.",
+        "by": [
+          "Asian Development Bank",
+          "Government of Japan"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-13-million-financing-resilient-urban-development-bhutan"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Trade Expansion and Diversification Program, Subprogram 1",
+        "detail": "ADB · approved 10 February 2026 · $13 million policy-based loan and $12 million Asian Development Fund grant · Loan 4752-BHU, agreement document of 12 February 2026",
+        "amount": "$25M",
+        "money": true,
+        "note": "The loan is from ADB’s concessional ordinary operations",
+        "text": "Policy-based ADB financing for legal, regulatory, procedural and institutional reforms to strengthen Bhutan’s trade ecosystem, export competitiveness and market access for Bhutanese enterprises. It serves the livelihood standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-supports-bhutan-trade-expansion-and-diversification-build-competitive-resilient-economy"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Strengthening the Banking and Capital Markets Reforms Program",
+        "detail": "ADB · approved 9 December 2025 · $10 million policy-based loan and $5 million policy-based grant",
+        "amount": "$15M",
+        "money": true,
+        "note": "Includes credit rating agencies and a national framework for green and social bonds",
+        "text": "Policy-based ADB financing to strengthen the banking and capital markets and enhance financial inclusion. Planned reforms include stabilising banks, setting up credit rating agencies and creating a national framework for green and social bonds, a possible new channel of finance for the BASE standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-15-million-financing-strengthen-banking-and-capital-markets-bhutan"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Distributed Solar for Public Infrastructure Project",
+        "detail": "ADB · approved 23 September 2024 · Loan 4491-BHU signed 24 September 2024 · concessional ordinary capital resources loan · total cost $34 million",
+        "amount": "$30M",
+        "money": true,
+        "note": "Up to 35 MW of solar systems on rooftops of public infrastructure; a $1 million technical assistance grant alongside",
+        "text": "An ADB loan for solar power systems on public buildings and land across the country, up to 35 MW, to increase non-hydro clean power and build skills for green jobs. It serves the energy standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/projects/56325-001/main"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Renewable Energy for Climate Resilience Project",
+        "detail": "ADB · approved 18 October 2022 · grant and loan signed 10 November 2022 · $10 million Asian Development Fund grant and $8.26 million concessional ordinary capital resources loan · closing date revised to 30 June 2027",
+        "amount": "$18.26M",
+        "money": true,
+        "note": "At least 17.38 MWp; government counterpart financing of $0.99 million",
+        "text": "ADB financing for one solar photovoltaic power plant in central-west Bhutan of at least 17.38 MWp, the country’s first utility-scale alternative renewable power plant. It diversifies generation that rests on hydropower and builds climate resilience. It serves the energy standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/projects/54142-001/main"
+      },
+      {
+        "cat": "bilat",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "Concessional Line of Credit for energy projects",
+        "detail": "Government of India · announced at the State Visit of 11 and 12 November 2025 · INR 40 billion (Rs 4,000 crore)",
+        "amount": "INR 40bn",
+        "money": true,
+        "note": "News reports (PTI, 31 July 2026) state that the agreement was signed in Thimphu; no government page on the signing was opened",
+        "text": "A concessional line of credit from India to fund energy projects in Bhutan, announced in the joint press release on the State Visit of the Prime Minister of India. It serves the energy standard, alongside India’s commitment of INR 10,000 crore to Bhutan’s 13th Five Year Plan (July 2024 to June 2029).",
+        "by": [
+          "Government of India"
+        ],
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2189049"
+      },
+      {
+        "cat": "bilat",
+        "status": "Committed",
+        "tone": "active",
+        "name": "Support for Bhutan’s 13th Five Year Plan",
+        "detail": "Government of India · plan period July 2024 to June 2029 · as stated by the Ministry of External Affairs, June 2026",
+        "amount": "INR 10,000 crore",
+        "money": true,
+        "note": "Stated in the Ministry of External Affairs brief on India–Bhutan relations, June 2026",
+        "text": "The Government of India’s commitment of support for Bhutan’s 13th Five Year Plan period, July 2024 to June 2029. The plan finances public services and investments behind the BASE standards.",
+        "by": [
+          "Government of India"
+        ],
+        "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Bhutan-0726.pdf"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Landslide Risk Reduction in Bhutan (Equipment for soil testing)",
+        "detail": "Japan, through JICA · grant agreement signed in Thimphu, 6 February 2026 · about 280 million yen (about 156 million ngultrum) · under Japan’s Economic and Social Development Programme",
+        "amount": "¥280M",
+        "money": true,
+        "note": "Linked to the technical cooperation project Capacity Development in Landslide Risk Reduction",
+        "text": "A Japanese grant for soil testing equipment for landslide risk analysis and prevention, for the Ministry of Infrastructure and Transport, including triaxial compression testing machines and resistivity and seismic refraction survey equipment. It serves the shelter standard.",
+        "by": [
+          "Japan International Cooperation Agency"
+        ],
+        "url": "https://mof.gov.bt/wp-content/uploads/2026/02/Press-Release-for-GA-RD-Signing-for-Landslide-Rev-4-Feb.pdf"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Hydro Power Plants Construction Project",
+        "detail": "JICA · Japanese ODA loan agreement signed 25 February 2025 · up to 13,688 million yen · 2.05% a year (0.55% for consulting services) · 25 years, with 7 years’ grace",
+        "amount": "¥13.69B",
+        "money": true,
+        "note": "Jomori (90 MW) and Druk Bindu I and II (18 MW and 8 MW) hydropower plants, with a transmission line",
+        "text": "A Japanese ODA loan to the Royal Government of Bhutan for the Jomori hydropower plant and the Druk Bindu I and II plants, with a transmission line; JICA’s share covers electromechanical equipment, the transmission line and consulting services. It adds clean generation to the grid and serves the energy standard.",
+        "by": [
+          "Japan International Cooperation Agency"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2024/20250214_31.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Reconstruction of Bridges on Primary National Highway No. 1 in Mongar District",
+        "detail": "JICA · grant agreement signed 20 May 2024 · up to 1,634 million yen",
+        "amount": "¥1.63B",
+        "money": true,
+        "note": "The Namling and Durdari bridges in eastern Bhutan, with access roads and slope stabilisation",
+        "text": "A Japanese grant to rebuild two bridges on Primary National Highway No. 1 in Mongar District, with access roads, slope stabilisation and consulting services. It is to improve logistics, the movement of people and access to social services, and serves the livelihood standard.",
+        "by": [
+          "Japan International Cooperation Agency"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2024/20240520_31.html"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Dorjilung Hydroelectric Power Project: IFC A loan",
+        "detail": "IFC · approved by the World Bank Group Boards 22 January 2026 · A loan to Dorjilung Hydro Power Limited, alongside a $200 million IBRD enclave loan",
+        "amount": "$300M",
+        "money": true,
+        "note": "Project company owned 60% by Druk Green Power Corporation and 40% by Tata Power; IFC disclosure: pending signing, with US$700 million to be mobilised from parallel lenders",
+        "text": "An IFC loan to the company building the 1,125 MW Dorjilung plant, part of a World Bank Group package of $815 million that is to mobilise about $900 million from private investors. It brings private capital to the energy standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/22/world-bank-group-supports-sustainable-hydropower-development-in-bhutan-with-innovative-financing-package"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Bank of Bhutan: IFC loan for micro and small enterprises",
+        "detail": "IFC · approved 30 June 2025 · signed 6 October 2025 · announced 16 October 2025 · senior unsecured loan of up to $20 million equivalent, ngultrum-linked, fixed rate, up to five years",
+        "amount": "$20M",
+        "money": true,
+        "note": "At least 80 percent for micro and small enterprises; supported by the IDA Private Sector Window; IFC disclosure: pending disbursement",
+        "text": "An IFC loan to Bank of Bhutan, the country’s oldest and largest bank, under Bhutan’s revised External Commercial Borrowing guidelines, to grow its lending to micro and small enterprises, with a focus on women-led businesses and cottage industries. Micro and small enterprises account for 95 percent of the country’s registered businesses. It serves the livelihood standard.",
+        "by": [
+          "IFC",
+          "IDA Private Sector Window"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-bank-of-bhutan-partner-to-expand-financing-for-micro-and-small-enterprises-nat"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Bhutan Power Corporation: IFC transmission financing",
+        "detail": "IFC · approved 25 June 2025 · announced in Thimphu, 5 September 2025 · local currency-linked, long-term financing",
+        "amount": "$20M",
+        "money": true,
+        "note": "Includes the Panbang GIS substation; a strategic partnership on governance standards and project management alongside",
+        "text": "An IFC investment in Bhutan Power Corporation Limited to upgrade the power distribution network and strengthen the national grid, including the Panbang GIS substation, for more dependable electricity to homes and businesses. It serves the energy standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/bhutan-power-corporation-limited-and-ifc-partner-to-strengthen-electricity-reliabi"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2017",
+        "figure": "$26.56M",
+        "money": true,
+        "title": "Protected areas financed for life",
+        "text": "A Green Climate Fund grant to Bhutan for Life, a $118M programme over 14 years that secures the protected areas covering 51% of the country.",
+        "source": "Green Climate Fund, 2017",
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp050"
+      },
+      {
+        "year": "2022",
+        "figure": "$18.26M",
+        "money": true,
+        "title": "The first utility-scale solar plant",
+        "text": "An ADB grant and concessional loan, signed in November 2022, for a solar plant of at least 17.38 MWp, the first utility-scale alternative renewable power plant in Bhutan.",
+        "source": "Asian Development Bank, 2022",
+        "url": "https://www.adb.org/projects/54142-001/main"
+      },
+      {
+        "year": "2023",
+        "figure": "$50M",
+        "money": true,
+        "title": "Budget support for green growth",
+        "text": "A World Bank development policy credit for private sector-led growth and green growth, including access to carbon markets for offsets from hydropower.",
+        "source": "World Bank, 2023",
+        "url": "https://www.worldbank.org/en/news/press-release/2023/08/23/world-bank-helps-bhutan-achieve-resilient-and-green-development"
+      },
+      {
+        "year": "2024",
+        "figure": "$40M",
+        "money": true,
+        "title": "Resilience financing with a disaster drawdown",
+        "text": "World Bank financing for climate and disaster resilience, with a Catastrophe Deferred Drawdown Option for immediate liquidity after an eligible catastrophic event.",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/12/11/world-bank-helps-bhutan-enhance-climate-and-disaster-resilience"
+      },
+      {
+        "year": "2025",
+        "figure": "¥13.69bn",
+        "money": true,
+        "title": "Japan’s first hydropower loan to Bhutan",
+        "text": "A Japanese ODA loan at 2.05% a year (0.55% for consulting), over 25 years with 7 years’ grace, for the 90 MW Jomori plant and the Druk Bindu I and II plants.",
+        "source": "JICA, 2025",
+        "url": "https://www.jica.go.jp/english/information/press/2024/20250214_31.html"
+      },
+      {
+        "year": "2026",
+        "figure": "$515M",
+        "money": true,
+        "title": "A 1,125 MW public-private partnership",
+        "text": "World Bank financing signed in May for Dorjilung, an estimated $1.7 billion plant owned 60% by Druk Green Power and 40% by Tata Power, for over 4,500 GWh a year.",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/05/the-royal-government-of-bhutan-and-the-world-bank-sign-financing-agreements-for-the-dorjilung-hydroelectric-power-projec"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Clean Grid",
+        "figure": "100%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "Every unit of power from rivers that fall from the Himalaya.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Bhutan-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Bhutan-300x224.jpg",
+        "alt": "A hydroelectric dam and power lines in a Himalayan valley, Bhutan"
+      },
+      {
+        "name": "The Forest",
+        "figure": "70.4%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Forest across seven tenths of the land, protected by law and by custom.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Bhutan-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Bhutan-300x224.jpg",
+        "alt": "Forested Himalayan ridges in morning mist, Bhutan"
+      },
+      {
+        "name": "The Fresh Water",
+        "figure": "99,883 m³",
+        "money": false,
+        "label": "Renewable fresh water a person, 2022",
+        "text": "Almost 100,000 cubic metres of fresh water a person each year: among the richest endowments on earth.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Bhutan-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Bhutan-300x224.jpg",
+        "alt": "A turquoise glacial river in a wide mountain valley, Bhutan"
+      },
+      {
+        "name": "The Visitors",
+        "figure": "10.7%",
+        "money": false,
+        "label": "Of export earnings from visitors, 2020",
+        "text": "Monasteries, mountains and a policy of high-value, low-volume tourism.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Bhutan-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Bhutan-300x224.jpg",
+        "alt": "Terraced fields and farmhouses in a Himalayan valley, Bhutan"
+      },
+      {
+        "name": "The People",
+        "figure": "796,682",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "20.4% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Bhutan-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Bhutan-300x224.jpg",
+        "alt": "A street of painted traditional buildings in Thimphu, Bhutan"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-05",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "AI-read X-rays in a TB van",
+        "who": "Ministry of Health",
+        "status": "In use",
+        "text": "In Thimphu and Samtse, a TB mobile clinic’s X-ray uses AI to read chest X-rays without a radiologist; GeneXpert confirms TB and positive cases are referred for treatment.",
+        "source": "BBS, 24 March 2025",
+        "url": "https://www.bbs.bt/226374"
+      },
+      {
+        "standard": "Education",
+        "name": "An AI maths platform in schools",
+        "who": "Ministry of Education and Skills Development, with UNICEF and Eduten",
+        "status": "Rolling out",
+        "text": "An AI-powered maths platform supports personalised learning; after a pilot in 32 schools, it is being introduced to every Grade 4 pupil nationwide.",
+        "figure": "11.2",
+        "label": "percentage points gained in numeracy over a control group, in 10 weeks",
+        "source": "UNICEF, 28 February 2025",
+        "url": "https://www.unicef.org/digitaleducation/blog/bhutan-expands-edtech-innovation-children-nationwide-after-successful-pilot"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Bhutan.",
+    "items": [
+      {
+        "standard": "Shelter",
+        "name": "Tarayana Foundation",
+        "text": "A Bhutanese foundation whose flagship housing improvement programme had facilitated the construction of 2,652 houses for vulnerable rural families by April 2024. Its integrated community development services, specialising in housing, received a World Habitat Silver Award in 2021.",
+        "source": "Tarayana Foundation, 2024",
+        "url": "https://www.tarayanafoundation.org/programmes/environment-and-climate/climate-disaster-resilient-housing-improvement/"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Bhutan Toilet Organisation",
+        "text": "Founded by Passang Tshering, it works for safe and hygienic toilets across the country, from remote schools to busy highways. Under its founder’s Jinpa Toilet initiative, 14 businesses had opened their toilets to the public by September 2025.",
+        "source": "Daily Bhutan, 2025",
+        "url": "https://www.dailybhutan.com/article/what-bhutan-s-toilet-revolution-can-teach-the-world-about-kindness"
+      },
+      {
+        "standard": "Food",
+        "name": "Soyalla",
+        "text": "A social enterprise launched in 2022 to tackle Bhutan’s nutritional and economic challenges. It produces flavoured soy milks, fresh and frozen tofu and soy sprinkles, from soybeans sourced from six dzongkhags (2025).",
+        "source": "Loden Foundation, 2025",
+        "url": "https://www.loden.org/entrepreneurs/sonam-yuden/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Mountain Hazelnuts",
+        "text": "Bhutan’s leading forest-based agribusiness, based in Lingmethang, which works with thousands of rural hazelnut growers across the country (2025).",
+        "source": "Loden Foundation, 2025",
+        "url": "https://www.loden.org/from-the-ground-up-safe-cohort-gains-practical-insights-from-mountain-hazelnuts-field-visit"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "RENEW Microfinance",
+        "text": "A microfinance institution that held 34.6% of the loan portfolio of Bhutan’s microfinance institutions in financial year 2024/25, Nu 135.9 million in loans, in a sector that serves low-income households, small farmers, women entrepreneurs and informal businesses.",
+        "source": "Business Bhutan, 2026",
+        "url": "https://businessbhutan.bt/mfi-lending-grows-to-nu-981-4m-but-bad-loans-also-rise"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Shelter",
+    "gap": "50.5%",
+    "gap_text": "Of Bhutanese lack safely managed sanitation.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": null,
+      "display": "Not measured",
+      "note": "No FAO measure of food insecurity is published for Bhutan",
+      "source": "FAO",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BT"
+    },
+    {
+      "name": "Water",
+      "value": 65.6,
+      "display": "65.6%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=BT"
+    },
+    {
+      "name": "Shelter",
+      "value": 49.5,
+      "display": "49.5%",
+      "note": "Safely managed sanitation; 44.7% of city dwellers live in slums",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BT"
+    },
+    {
+      "name": "Energy",
+      "value": 93.0,
+      "display": "93%",
+      "note": "93% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BT"
+    },
+    {
+      "name": "Education",
+      "value": 56.6,
+      "display": "56.6",
+      "note": "56.6% of young people complete lower secondary school",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BT"
+    },
+    {
+      "name": "Health",
+      "value": 69.0,
+      "display": "69",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~BTN"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 87.6,
+      "display": "87.6%",
+      "note": "Above the national poverty line; 12.4% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BT"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+      "highlight": "US$1.85 billion+",
+      "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+      "source": "OPEC Fund",
+      "dn": 270,
+      "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+      "dn_figure": "US$1.85bn+"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "ADB Approves $250 Million Loan for Bhutan’s First Major Storage Hydropower Plant",
+      "highlight": "$250 Million",
+      "url": "https://www.adb.org/news/adb-approves-250-million-loan-bhutans-first-major-storage-hydropower-plant",
+      "source": "Asian Development Bank"
+    },
+    {
+      "date": "2026-10-27",
+      "label": "27 Oct 2026",
+      "title": "Bhutan Livable and Resilient Cities Project (FP315)",
+      "highlight": "",
+      "url": "https://www.greenclimate.fund/portfolio/projects/fp315",
+      "source": "Green Climate Fund"
+    },
+    {
+      "date": "2026-10-23",
+      "label": "23 Oct 2026",
+      "title": "ADB Approves $17.4 Million to Protect Bhutan Families from Middle East Impacts",
+      "highlight": "$17.4 Million",
+      "url": "https://www.adb.org/news/adb-approves-17-4-million-protect-bhutan-families-middle-east-impacts",
+      "source": "Asian Development Bank"
+    },
+    {
+      "date": "2026-07-31",
+      "label": "31 Jul 2026",
+      "title": "India, Bhutan review development partnership; sign Rs 4,000-crore LoC agreement",
+      "highlight": "Rs 4,000-crore",
+      "url": "https://theprint.in/world/india-bhutan-review-development-partnership-sign-rs-4000-crore-loc-agreement/3001717/",
+      "source": "ThePrint (PTI)"
+    },
+    {
+      "date": "2026-07-31",
+      "label": "31 Jul 2026",
+      "title": "RGoB and Asian Development Bank Sign Two Landmark Projects to Advance Bhutan’s Clean Energy and Resilient Urban Development",
+      "highlight": "",
+      "url": "https://mof.gov.bt/wp-content/uploads/2026/07/Press-Release-SFEP-IRUDP-Signing.pdf",
+      "source": "Ministry of Finance, Bhutan"
+    },
+    {
+      "date": "2026-06-30",
+      "label": "30 Jun 2026",
+      "title": "ADB Approves $160 Million Loan to Scale Up Bhutan’s Solar Power and Attract Private Investment",
+      "highlight": "$160 Million",
+      "url": "https://www.adb.org/news/adb-approves-160-million-loan-scale-bhutan-solar-power-and-attract-private-investment",
+      "source": "Asian Development Bank"
+    },
+    {
+      "date": "2026-06-27",
+      "label": "27 Jun 2026",
+      "title": "ADB Approves $13 Million Financing for Resilient Urban Development in Bhutan",
+      "highlight": "$13 Million",
+      "url": "https://www.adb.org/news/adb-approves-13-million-financing-resilient-urban-development-bhutan",
+      "source": "Asian Development Bank"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-24T04:24Z",
+  "reviewed": "2026-12-05T09:59Z",
+  "brief": {
+    "about": "The Bhutan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Bhutan Blueprint · In brief",
+    "heading": "Power from its rivers. Shelter still out of reach.",
+    "text": "Bhutan builds on its rivers and forests: a Green Climate Fund grant to Bhutan for Life in 2017, a $40 million World Bank operation for disaster resilience in 2024 and $515 million signed in 2026 with the World Bank for Dorjilung hydropower. Everyone has electricity; 87.6% live above the national poverty line, 65.6% have safely managed drinking water, the WHO service coverage index is 69 and 56.6% of young people complete lower secondary school; food insecurity is not measured. Shelter is furthest from reach: 49.5% have safely managed sanitation, and 44.7% of city dwellers live in slums. The Blueprint: finance built on the clean grid, the forest and the fresh water can bring safe sanitation and homes to every household.",
+    "link": {
+      "text": "The Data Room for Bhutan",
+      "url": "https://perfectnations.com/blueprints/bhutan/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2026 (Dorjilung financing signed)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/05/the-royal-government-of-bhutan-and-the-world-bank-sign-financing-agreements-for-the-dorjilung-hydroelectric-power-projec"
+      },
+      {
+        "text": "World Bank, 2024 (financing for disaster resilience)",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/12/11/world-bank-helps-bhutan-enhance-climate-and-disaster-resilience"
+      },
+      {
+        "text": "Green Climate Fund, 2017 (Bhutan for Life)",
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp050"
+      },
+      {
+        "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+        "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BT"
+      }
+    ],
+    "checked": "2026-12-05"
+  },
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bt.svg",
+      "alt": "The flag of Bhutan: divided diagonally from the lower hoist to the upper fly, yellow above and orange below, with a white dragon holding jewels in its claws along the dividing line",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The blue poppy",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/bhutan-poppy.svg",
+      "alt": "A blue poppy in full bloom, four broad petals around a crown of stamens, with a nodding bud on a bristly stem, engraved in gold on deep teal",
+      "source": "National Biodiversity Centre, Bhutan, 2017",
+      "url": "https://nbc.gov.bt/the-national-flower-of-bhutan-found-to-be-a-new-species/"
+    },
+    {
+      "kicker": "National bird",
+      "title": "The raven",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/bhutan-raven.svg",
+      "alt": "A raven perched on a rock, with its heavy bill, shaggy throat and wedge-shaped tail, engraved in gold on deep teal",
+      "source": "Department of Tourism, Bhutan, 2024",
+      "url": "https://bhutan.travel/journal/editorial/the-royal-highland-festival"
+    },
+    {
+      "kicker": "National animal",
+      "title": "The takin",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/bhutan-takin.svg",
+      "alt": "A takin in side view, with a high shoulder hump sloping down to lower hindquarters, an arched nose over a broad bearded muzzle, short thick legs and thick horns that rise from the top of the head, turn outward and sweep back and up, engraved in gold on deep teal",
+      "source": "Thimphu Dzongkhag Administration, 2025",
+      "url": "https://thimphu.gov.bt/motithang-takin-preserve/"
+    },
+    {
+      "kicker": "1907",
+      "title": "17 December",
+      "mark": "17"
+    }
+  ]
+}

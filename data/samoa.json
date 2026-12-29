@@ -1,0 +1,597 @@
+{
+ "nation": "Samoa",
+ "page_version": "1.0",
+ "updated": "2026-12-20",
+ "steward": {
+  "name": "Leilani Tuilagi",
+  "role": "Nation Steward of Samoa"
+ },
+ "population": 219306,
+ "hero": {
+  "lead": "A Pacific nation of 219,000 where citizens abroad send home more than a fifth of the economy, half the power is renewable, and the World Bank financed digital and financial resilience in October 2024.",
+  "stats": [
+   {
+    "value": "22.4%",
+    "label": "Remittances, share of GDP, 2025"
+   },
+   {
+    "value": "49.1%",
+    "label": "Of electricity from renewable sources, 2021"
+   },
+   {
+    "value": "21.2%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a flood grant to a dam for Apia.",
+  "record": [
+   {
+    "value": "22.4%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=WS"
+   },
+   {
+    "value": "$21M",
+    "money": true,
+    "text": "Finance Sector Resilience and Development Project, October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181456"
+   },
+   {
+    "value": "$20.1M",
+    "money": true,
+    "text": "Digitally Connected and Resilient Samoa Project, October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180807"
+   },
+   {
+    "value": "21.2%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/WSM"
+   },
+   {
+    "value": "$99.7M",
+    "money": true,
+    "text": "ADB grant for the Alaoa Multipurpose Dam, for Apia’s water supply and flood protection, 2024",
+    "source": "ADB, 2024",
+    "url": "https://www.adb.org/where-we-work/samoa/overview"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Regional Programmatic Approach on Climate Action (FP318)",
+    "detail": "Green Climate Fund · Asian Development Bank · approved by the GCF Board, October 2026 · GCF grant of $250M, with more than $1 billion to be mobilised in all · 14 Pacific island economies, Samoa among those eligible · launched 11 November 2026",
+    "amount": "",
+    "money": false,
+    "note": "No share for Samoa is published; the GCF grant covers all 14 economies",
+    "text": "A regional programme led by the Asian Development Bank that combines a $250 million Green Climate Fund grant with ADB grants, low-interest loans and other financing, and aims to mobilise more than $1 billion for 14 Pacific island economies, Samoa among those eligible. It is to help governments strengthen roads, water supplies, power systems and coastal defences, which bears on the water, energy and shelter standards; shelter is the standard furthest from reach in Samoa.",
+    "by": [
+     "Green Climate Fund",
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Climate Resilient, Regenerative Agricultural Systems in Tonga, Vanuatu and Samoa (FP295)",
+    "detail": "Green Climate Fund · approved by the Board 28 March 2026 · funded activity agreement executed 27 August 2026 · grant of USD 42,056,443 for three nations · accredited entity the Pacific Community (SPC) · total value $43.7M",
+    "amount": "$42.1M",
+    "money": true,
+    "note": "270,000 people expected to gain resilience across Samoa, Tonga and Vanuatu; Samoa’s share is not stated",
+    "text": "A Green Climate Fund grant, implemented by the Pacific Community, that supports smallholder farmers in Samoa, Tonga and Vanuatu to adopt climate-resilient, regenerative farming through training, demonstration farms and a Farmer Support Programme for tools and equipment. It aims at a secure and resilient supply of food crops across the three nations and serves the food standard, where 18.2% of Samoans are moderately or severely food insecure.",
+    "by": [
+     "Green Climate Fund",
+     "Pacific Community (SPC)"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp295"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Pacific Region Preparedness, Adaptation and Resilience (PREPARE) – Samoa",
+    "detail": "World Bank · Board approval announced 20 March 2026 · includes a USD 5 million grant from the Systematic Observations Financing Facility · implemented by the Ministry of Natural Resources and Environment and the Ministry of Works, Transport and Infrastructure",
+    "amount": "$35M",
+    "money": true,
+    "note": "About 180,000 people, 80% of the population, expected to benefit",
+    "text": "World Bank financing of USD 35 million (about WST 94.89 million) for multi-hazard early warning, more resilient critical infrastructure and risk-informed urban planning, with a significant focus on Sālelologa on Savai’i. It makes the places where Samoans live and work safer from cyclones, floods and tsunamis and finances civil works that create jobs; it serves shelter, the standard furthest from reach, and livelihood.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/23/samoa-set-to-strengthen-disaster-readiness-protect-livelihoods-and-create-jobs-with-new-world-bank-support"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Adapting tuna-dependent Pacific Island communities and economies to climate change (FP259)",
+    "detail": "Green Climate Fund · Conservation International · approved 20 February 2025 · effective 9 May 2025 · GCF financing of USD 107,449,716 · 14 Pacific island countries, Samoa among them · completion 9 November 2031",
+    "amount": "",
+    "money": false,
+    "note": "No share for Samoa is published; the GCF financing covers all 14 countries",
+    "text": "A regional programme, led by Conservation International with a $107.4 million Green Climate Fund grant, to adapt tuna-dependent Pacific island communities and economies to climate change in 14 countries, Samoa among them. Communities that depend on tuna for food and income stand to gain, so it bears on the food and livelihood standards; 18.2% of Samoans are moderately or severely food insecure.",
+    "by": [
+     "Green Climate Fund",
+     "Conservation International"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp259"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Finance Sector Resilience and Development Project",
+    "detail": "World Bank · grant of US$21 million (WST$57.6 million) · approved 18 October 2024 · announced 28 October 2024",
+    "amount": "$21M",
+    "money": true,
+    "note": "8,500 people and businesses to use financial services more easily and at lower cost",
+    "text": "A World Bank grant to upgrade Samoa’s national payment systems, set up its first national digital identification system and lower the cost of sending and receiving money from abroad. Remittances equal 22.4% of GDP, so cheaper transfers reach families directly; it serves livelihood.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181456"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Digitally Connected and Resilient Samoa Project",
+    "detail": "World Bank · grant of US$20.05 million · approved 18 October 2024 · announced 3 November 2024",
+    "amount": "$20.1M",
+    "money": true,
+    "note": "An estimated 215,000 Samoans expected to benefit",
+    "text": "A World Bank grant to extend climate-resilient fibre-optic networks to underserved communities on Upolu and Savai’i, strengthen the Government’s delivery of digital public services and keep critical government systems running in emergencies. It connects communities to services and to work, and serves livelihood.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180807"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Integrated Flood Management to Enhance Climate Resilience of the Vaisigano River Catchment (FP037)",
+    "detail": "Green Climate Fund · approved 15 December 2016 · accredited entity UNDP · grant of USD 31,572,322.7 · 90% disbursed · under implementation · total value $39.6M",
+    "amount": "$31.6M",
+    "money": true,
+    "note": "An older line, still under implementation; about 37,000 people expected to gain resilience",
+    "text": "A Green Climate Fund grant, implemented with UNDP, for integrated flood management in the Vaisigano River catchment of Apia, which holds schools, hospitals and government buildings as well as private homes and businesses. It protects homes from flooding and serves shelter, the standard furthest from reach.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp037"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Samoa Fiscal and Investment Resilience Strengthening Sector Development Program",
+    "detail": "Asian Development Bank · approved, announced 7 December 2026 · subprogram 1 · $10M policy-based grant and $12M project grant from the Asian Development Fund · $115,000 grant from the Government of Finland · project 60019-001",
+    "amount": "$22.1M",
+    "money": true,
+    "note": "Budget support, with new financial management and tax administration systems",
+    "text": "ADB grants of $22.1 million in all: a $10 million policy-based grant to reduce fiscal vulnerabilities by strengthening public investment and fiscal risk management, and a $12 million project grant to modernise Samoa’s financial management and tax administration information systems. It is budget-wide: it strengthens the public finances that pay for services in every standard, and serves no single standard directly.",
+    "by": [
+     "Asian Development Bank",
+     "Government of Finland"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-22-1-million-grants-support-samoa-s-fiscal-resilience-and-digital-transformation"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Sun Pacific Solar Expansion Project",
+    "detail": "Asian Development Bank · approved 15 August 2025 · loan 4618 from ordinary capital resources · signed August 2025 · borrower Sun Pacific Energy Limited",
+    "amount": "$2.8M",
+    "money": true,
+    "note": "Higher-efficiency panels for a 4.2 megawatt-peak solar farm on Upolu",
+    "text": "An ADB private sector loan to Sun Pacific Energy Limited to expand its 4.2 megawatt-peak solar farm on Upolu by installing higher-efficiency solar panels. It contributes to Samoa’s goal of 70% renewable energy use by 2031 and serves the energy standard.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/projects/58247-001/main"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Alaoa Multipurpose Dam Project",
+    "detail": "Asian Development Bank · approved 12 June 2024 · grant of $99.7M from the Asian Development Fund · $400,000 from the Ireland Trust Fund · more than $11M from the Government of Samoa · total project $111M",
+    "amount": "$99.7M",
+    "money": true,
+    "note": "A dam with 3 million cubic metres of reservoir storage in Apia",
+    "text": "An ADB grant for a multipurpose dam to reduce flood risk in Apia and provide a reliable and sustainable source of water supply, with a run-of-river small hydropower plant that will help to reduce Samoa’s dependency on imported fossil fuels. It serves water, where 62.5% of Samoans have safely managed drinking water, and energy.",
+    "by": [
+     "Asian Development Bank",
+     "Ireland Trust Fund",
+     "Government of Samoa"
+    ],
+    "url": "https://www.adb.org/news/adb-ireland-samoa-partner-strengthen-climate-change-resilience"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Economic and Social Development Programme: Provision of Medical Equipment",
+    "detail": "Government of Japan · grant aid · Exchange of Notes signed 27 October 2026 · JPY 470 million (about SAT 8.25 million)",
+    "amount": "¥470M",
+    "money": true,
+    "note": "Equipment for emergency, surgical, laboratory and maternal care, focused on Tupua Tamasese Meaole Hospital",
+    "text": "Japanese grant aid for medical equipment for emergency care, surgery, laboratory testing and maternal health care, replacing ageing devices at Tupua Tamasese Meaole Hospital on Upolu, a hospital on Savai’i and district hospitals. It contributes to efforts towards Universal Health Coverage and serves the health standard, where Samoa scores 62 on the WHO service coverage index.",
+    "by": [
+     "Government of Japan"
+    ],
+    "url": "https://www.ws.emb-japan.go.jp/itpr_ja/11_000001_00624.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Economic and Social Development Programme: Equipment for the Development of Underground Water Resources",
+    "detail": "Government of Japan · grant aid · Exchange of Notes signed in Apia 5 December 2024 · up to JPY 390 million · equipment for the Samoa Water Authority",
+    "amount": "¥390M",
+    "money": true,
+    "note": "Groundwater equipment for the Samoa Water Authority",
+    "text": "Japanese grant aid of up to 390 million yen for equipment to develop underground water resources, provided to the Samoa Water Authority to secure drinking water and water for daily life. It serves the water standard, where 62.5% of Samoans have safely managed drinking water.",
+    "by": [
+     "Government of Japan"
+    ],
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_00790.html"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$28.6M",
+    "money": true,
+    "title": "Helping climate proof Samoa’s capital",
+    "text": "Approved by the Green Climate Fund on 15 December 2016, with UNDP, for integrated flood management of the Vaisigano River catchment: USD 28,550,937 disbursed as a grant.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/project/fp037"
+   },
+   {
+    "year": "2020",
+    "figure": "$25M",
+    "money": true,
+    "title": "Grants, and a Cat-DDO for disasters",
+    "text": "Approved by the World Bank on 5 December 2020: US$25 million in grants for response and recovery from COVID-19, US$10 million of it under a Cat-DDO.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2020/12/07/support-for-a-stronger-samoa-in-the-wake-of-covid-19"
+   },
+   {
+    "year": "2022",
+    "figure": "$14M",
+    "money": true,
+    "title": "Grants committed, Cat-DDO disbursed",
+    "text": "Announced on 19 June 2022: US$14 million (WST37.2 million) committed in IDA grants, and US$9.7 million disbursed in May 2022 under the first project’s Cat-DDO.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/06/19/us-24-million-boost-for-samoa-s-economic-recovery"
+   },
+   {
+    "year": "2024",
+    "figure": "$99.7M",
+    "money": true,
+    "title": "The Alaoa Multipurpose Dam",
+    "text": "Approved by ADB on 11 June 2024: a US$99.70 million grant for a multipurpose dam mitigating Apia City flooding and improving the stability of water supply in dry periods.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/projects/52111-001/main"
+   },
+   {
+    "year": "2026",
+    "figure": "$75M",
+    "money": true,
+    "title": "Grid security and resilience",
+    "text": "Announced on 9 December 2026: ADB approved $75 million to help absorb higher fuel costs, keep electricity tariffs stable and shorten power outages on Upolu.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-75-million-samoa-power-grid-amid-middle-east-price-shocks"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "22.4%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Samoans in New Zealand, Australia and the United States send home more than a fifth of the economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-samoa-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-samoa-300x225.jpg",
+    "alt": "An island arrivals hall at dusk, tall windows onto coconut palms, the lagoon and green hills, travellers far off, Samoa"
+   },
+   {
+    "name": "The Forest",
+    "figure": "57.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest across more than half the land of Upolu and Savai’i.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-samoa-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-samoa-300x225.jpg",
+    "alt": "A great banyan tree and tree ferns above a misty rainforest canopy rolling down to the sea, Samoa"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "19.8%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Beaches, waterfalls and fa’a Samoa: visitors earned a fifth of exports.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-samoa-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-samoa-300x225.jpg",
+    "alt": "A white sand beach and turquoise lagoon under leaning coconut palms, a forested islet offshore and green volcanic hills behind, Samoa"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "49.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Half the power from water and sun.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-samoa-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-samoa-300x225.jpg",
+    "alt": "Rows of solar panels on a green coastal plain, a power pylon and lines running towards forested volcanic hills, the Pacific beyond, Samoa"
+   },
+   {
+    "name": "The People",
+    "figure": "219,306",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "38.1% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-samoa-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-samoa-300x225.jpg",
+    "alt": "Low roofs among palms and breadfruit trees above a turquoise lagoon and reef, with green peaks at dusk, Samoa"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Samoa.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Women in Business Development Inc (WIBDI)",
+    "text": "A Samoan organisation that promotes organic farming and buys virgin coconut oil made by women in rural villages, most of it sold to The Body Shop in the United Kingdom, to increase cash income for women in rural areas.",
+    "source": "Embassy of Japan in Samoa, 2025",
+    "url": "https://www.ws.emb-japan.go.jp/itpr_ja/11_000001_00468.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "SPBD Samoa (South Pacific Business Development)",
+    "text": "A microfinance institution, established in Samoa in 2000, that offers credit, savings and business skills training to women micro-entrepreneurs, with over 118,400 loans disbursed in Samoa since inception, worth US$103 million.",
+    "source": "SPBD Microfinance, 2025",
+    "url": "https://spbdmicrofinance.com/spbd-microfinance-to-celebrate-25th-anniversary/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "55.9%",
+  "gap_text": "Of Samoans lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 81.8,
+   "display": "81.8%",
+   "note": "Not food insecure; 18.2% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=WS"
+  },
+  {
+   "name": "Water",
+   "value": 62.5,
+   "display": "62.5%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=WS"
+  },
+  {
+   "name": "Shelter",
+   "value": 44.1,
+   "display": "44.1%",
+   "note": "Safely managed sanitation; 34.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=WS"
+  },
+  {
+   "name": "Energy",
+   "value": 65.0,
+   "display": "65%",
+   "note": "65% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=WS"
+  },
+  {
+   "name": "Education",
+   "value": 96.8,
+   "display": "96.8",
+   "note": "96.8% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=WS"
+  },
+  {
+   "name": "Health",
+   "value": 62.0,
+   "display": "62",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~WSM"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 50.6,
+   "display": "50.6%",
+   "note": "Above US$8.30 a day; 49.4% live below it, dated",
+   "source": "World Bank, 2013",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=WS"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-14",
+   "label": "14 Dec 2026",
+   "title": "World Bank Group Supports Samoa’s Efforts to Boost Disaster Resilience and Promote Private Investment",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/14/world-bank-group-supports-samoa-s-efforts-to-boost-disaster-resilience-and-promote",
+   "source": "World Bank",
+   "dn": 234,
+   "dn_title": "World Bank backs Samoa with US$30 million, including a US$20 million catastrophe standby line",
+   "dn_figure": "US$30m"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "9 Dec 2026",
+   "title": "ADB Approves $75 Million for Samoa’s Power Grid Amid Middle East Price Shocks",
+   "highlight": "$75 Million",
+   "url": "https://www.adb.org/news/adb-approves-75-million-samoa-power-grid-amid-middle-east-price-shocks",
+   "source": "Asian Development Bank",
+   "dn": 172,
+   "dn_title": "ADB approves US$75 million to steady Samoa’s power tariffs and strengthen its grid",
+   "dn_figure": "US$75m"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "7 Dec 2026",
+   "title": "ADB Approves $22.1 Million in Grants to Support Samoa’s Fiscal Resilience and Digital Transformation",
+   "highlight": "$22.1 Million",
+   "url": "https://www.adb.org/news/adb-approves-22-1-million-grants-support-samoa-s-fiscal-resilience-and-digital-transformation",
+   "source": "Asian Development Bank",
+   "dn": 150,
+   "dn_title": "ADB approves US$22.1 million in grants for Samoa’s public finances and tax systems",
+   "dn_figure": "US$22.1m"
+  },
+  {
+   "date": "2026-05-27",
+   "label": "27 May 2026",
+   "title": "Australia adds $2M to support inclusive development",
+   "highlight": "$2M",
+   "url": "https://samoaobserver.ws/category/samoa/120134",
+   "source": "Samoa Observer"
+  },
+  {
+   "date": "2026-04-16",
+   "label": "16 Apr 2026",
+   "title": "US$2.5M to implement ambitious marine spatial plan",
+   "highlight": "US$2.5M",
+   "url": "https://samoaobserver.ws/category/samoa/119472",
+   "source": "Samoa Observer"
+  },
+  {
+   "date": "2026-03-20",
+   "label": "20 Mar 2026",
+   "title": "Samoa Set to Strengthen Disaster Readiness, Protect Livelihoods and Create Jobs with New World Bank Support",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/03/23/samoa-set-to-strengthen-disaster-readiness-protect-livelihoods-and-create-jobs-with-new-world-bank-support",
+   "source": "World Bank"
+  },
+  {
+   "date": "2026-02-26",
+   "label": "26 Feb 2026",
+   "title": "Exchange of Notes – Japan’s Grant Assistance for the Economic and Social Development Programme (ESDP) for Meteorological Observation Equipment (February 26, 2026)",
+   "highlight": "",
+   "url": "https://www.ws.emb-japan.go.jp/itpr_ja/11_000001_00566.html",
+   "source": "Embassy of Japan in Samoa"
+  },
+  {
+   "date": "2026-02-18",
+   "label": "18 Feb 2026",
+   "title": "Samoa officially launches One Health Pandemic Preparedness and Response project",
+   "highlight": "",
+   "url": "https://www.who.int/samoa/news/detail/18-02-2026-samoa-officially-launches-one-health-pandemic-preparedness-and-response-project",
+   "source": "World Health Organization"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T12:18Z",
+ "reviewed": "2026-12-09T08:51Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ws.svg",
+   "alt": "The flag of Samoa: red, with a blue canton at the upper hoist bearing the five white stars of the Southern Cross",
+   "flag": true
+  },
+  {
+   "kicker": "National plant",
+   "title": "The teuila",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/samoa-teuila.svg",
+   "alt": "A teuila, or red ginger: a spike of pointed bracts on a stem with long leaves, engraved in gold on deep teal",
+   "source": "Samoa Tourism Authority, 2026",
+   "url": "https://www.samoa.travel/pagepreview/teuila-festival"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The manumea",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/samoa-manumea.svg",
+   "alt": "A manumea, the tooth-billed pigeon, perched on a branch, with its heavy hooked and notched bill, engraved in gold on deep teal",
+   "source": "Ministry of Natural Resources and Environment, Samoa, 2020",
+   "url": "https://www.mnre.gov.ws/wp-content/uploads/2024/10/AR-2019-2020-English.pdf"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "The Banner of Freedom",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/samoa-anthem.svg",
+   "alt": "A banner of music, its staves carrying a treble clef and notes, flying from a staff, for “The Banner of Freedom”, the national anthem, engraved in gold on deep teal",
+   "source": "Government of Samoa, 2026",
+   "url": "https://www.samoagovt.ws/about-samoa/"
+  },
+  {
+   "kicker": "1962",
+   "title": "1 June",
+   "mark": "1"
+  }
+ ],
+ "brief": {
+  "about": "The Samoa Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Samoa Blueprint · In brief",
+  "heading": "Grants for flood defences and water. Shelter still out of reach.",
+  "text": "Samoa finances its resilience to disaster with grants from its partners. On 5 December 2020 the World Bank approved US$25 million in grants for Samoa’s social and economic response and recovery from COVID-19, including US$10 million under a Catastrophe-Deferred Drawdown Option, and on 11 June 2024 the Asian Development Bank approved a US$99.70 million grant for the Alaoa Multipurpose Dam, to mitigate Apia City flooding. Education is close to reach: 96.8% of young people complete lower secondary school (2024). Shelter is furthest from reach of the BASE standards: only 44.1% of Samoans have safely managed sanitation (2024). The Blueprint: finance built on the diaspora’s remittances, the forests and the visitors could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Samoa",
+   "url": "https://perfectnations.com/blueprints/samoa/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, 2020 (US$25 million in grants approved by the Board on 5 December 2020 for Samoa’s social and economic response and recovery from COVID-19, including US$10 million under a Catastrophe-Deferred Drawdown Option)",
+    "url": "https://www.worldbank.org/en/news/press-release/2020/12/07/support-for-a-stronger-samoa-in-the-wake-of-covid-19"
+   },
+   {
+    "text": "Asian Development Bank, 2024 (a US$99.70 million Asian Development Fund grant for the Alaoa Multipurpose Dam Project, approved on 11 June 2024, mitigating Apia City flooding)",
+    "url": "https://www.adb.org/projects/52111-001/main"
+   },
+   {
+    "text": "World Bank, 2024 (96.8% of young people complete lower secondary school)",
+    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=WS"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (44.1% have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=WS"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "nation": "Germany",
+ "page_version": "1.0",
+ "updated": "2026-12-23",
+ "steward": {
+  "name": "Johanna Becker",
+  "role": "Nation Steward of Germany"
+ },
+ "population": 83491249,
+ "hero": {
+  "lead": "A nation of 83.5 million whose Finance Agency plans about €512 billion of federal securities in 2026, as a €500 billion special fund for infrastructure and climate neutrality begins to invest.",
+  "stats": [
+   {
+    "value": "€512bn",
+    "label": "Federal securities planned for 2026"
+   },
+   {
+    "value": "62.7%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.3%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a green Bund to schools and homes.",
+  "record": [
+   {
+    "value": "€512bn",
+    "money": true,
+    "text": "Federal securities planned for 2026: about €318 billion in capital market auctions, €176 billion in money market paper and €16 to €19 billion in green securities",
+    "source": "German Finance Agency, 2025",
+    "url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Pressemitteilung/dt/2025/2025_12_18_pm_10_Emissionsplanung_Bund_2026_dt.pdf"
+   },
+   {
+    "value": "€500bn",
+    "money": true,
+    "text": "Special fund for infrastructure and climate neutrality: €300 billion for federal investment, €100 billion for the Länder and municipalities, €100 billion for the Climate and Transformation Fund",
+    "source": "Federal Ministry of Finance, 2026",
+    "url": "https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/03/Inhalte/Kapitel-2-Analysen/2-1-kreditaufnahme-neue-rahmenbedingungen.html?nn=237786"
+   },
+   {
+    "value": "€20bn",
+    "money": true,
+    "text": "Startchancen programme, 2024 to 2034: up to €1 billion a year from the federal government, matched by the Länder, for about 4,000 schools with many socially disadvantaged pupils",
+    "source": "Federal Ministry of Education, 2026",
+    "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/fragen-und-antworten-zum-startchancen-programm-278580"
+   },
+   {
+    "value": "62.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DEU"
+   },
+   {
+    "value": "1.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/DEU"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Efficiency House 55 funding for new homes (Klimafreundlicher Neubau)",
+    "detail": "KfW and the Federal Ministry for Housing, Urban Development and Building · introduced 16 December 2025 as a time-limited offer · federal funds fully used, no new applications, 1 December 2026 · interest-subsidised loans and grants · about 65,000 new homes",
+    "amount": "€6bn",
+    "money": true,
+    "note": "About €6 billion of loans and grants; KfW states that the funding will not be continued",
+    "text": "Time-limited federal funding, through KfW, for new homes built to the Efficiency House 55 standard within the Klimafreundlicher Neubau programme: interest-subsidised loans and grants to private and commercial builders and municipalities. About 65,000 new homes were funded before the federal funds were fully used. It serves the shelter standard by adding to the housing stock; the separate programme for climate-friendly new building in the lower price segment continues.",
+    "by": [
+     "KfW",
+     "Federal Ministry for Housing, Urban Development and Building"
+    ],
+    "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_915776.html"
+   },
+   {
+    "cat": "govt",
+    "status": "Investing",
+    "tone": "active",
+    "name": "Special fund for infrastructure and climate neutrality",
+    "detail": "Federal Ministry of Finance · Monthly Report, March 2026",
+    "amount": "€500bn",
+    "money": true,
+    "note": "€300 billion for federal investment, €100 billion for the Länder and municipalities and €100 billion for the Climate and Transformation Fund",
+    "text": "Investment by the federal government, the Länder and municipalities, and the Climate and Transformation Fund.",
+    "by": [
+     "Federal Republic of Germany"
+    ],
+    "url": "https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/03/Inhalte/Kapitel-2-Analysen/2-1-kreditaufnahme-neue-rahmenbedingungen.html?nn=237786"
+   },
+   {
+    "cat": "govt",
+    "status": "In force",
+    "tone": "active",
+    "name": "Federal financial assistance for social housing, programme year 2026",
+    "detail": "Federal Ministry for Housing, Urban Development and Building · administrative agreements for 2026 and 2027 in force, 20 March 2026 · of which €500M for Junges Wohnen",
+    "amount": "€4bn",
+    "money": true,
+    "note": "The Bund plans €5 billion for programme year 2027 and €23.5 billion in all up to 2029",
+    "text": "Federal grants to the Länder for social housing in programme year 2026, including €500 million for Junges Wohnen, housing for students and trainees. The Länder funded about 62,000 social housing units in 2024, and the ministry states its aim of reversing the decline in the social housing stock. It serves the shelter standard.",
+    "by": [
+     "Federal Republic of Germany",
+     "Federal Ministry for Housing, Urban Development and Building",
+     "The Länder"
+    ],
+    "url": "https://www.bmwsb.bund.de/SharedDocs/pressemitteilungen/DE/2026/03/VV-soz-wohnungsbau.html"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green federal bond 2026 (2041), the first 15-year green Bund",
+    "detail": "German Finance Agency · priced 3 March 2026 by syndicate, settled 10 March 2026 · due 15 May 2041 · coupon 2.6% · reoffer yield 3.140% · greenium of 1 basis point · order book above €22bn",
+    "amount": "€4bn",
+    "money": true,
+    "note": "Volume of €4 billion including €1 billion retained; ISIN DE000BU3F007; outstanding 5.500 Mio. € after its last issue of 8 September 2026 (German Finance Agency, outstanding green federal securities: https://www.deutsche-finanzagentur.de/bundeswertpapiere/bundeswertpapierarten/gruene-bundeswertpapiere/umlaufvolumen-handel)",
+    "text": "The inaugural 15-year green federal bond, placed after the federal government published the second version of its green bond framework on 15 January 2026. Green federal securities finance federal expenditure on transport, international cooperation, research, energy and resources, and ecosystems; the energy expenditure serves the energy standard.",
+    "by": [
+     "Federal Republic of Germany",
+     "German Finance Agency"
+    ],
+    "url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/transactions/20260303_TransactionReview_New_Issue_Green_Bund15.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Committed, 2025",
+    "tone": "annual",
+    "name": "KfW promotional business in Germany, 2025",
+    "detail": "KfW · report for the financial year 2025 · loans and grants · housing, including building promotion, €24.2bn · SMEs and founders €23.5bn · Renewable Energies Standard programme €9.2bn",
+    "amount": "€61.0bn",
+    "money": true,
+    "note": "The core domestic promotional business, up from €45.8 billion in 2024",
+    "text": "The domestic loans and grants of KfW, Germany’s state-owned promotional bank, in 2025. Its commitments of €24.2 billion for housing, including the federal funding for efficient buildings, serve the shelter and energy standards, and €9.2 billion under its Renewable Energies Standard programme serves the energy standard.",
+    "by": [
+     "KfW",
+     "Federal Republic of Germany"
+    ],
+    "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Berichtsportal/Berichterstattung-2025/Inl%C3%A4ndische-F%C3%B6rderung/"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Startchancen programme for schools in challenging circumstances",
+    "detail": "Federal Ministry of Education, Family Affairs, Senior Citizens, Women and Youth and the Länder · 2024 to 2034 · up to €1bn a year from the Bund, matched by the Länder · about 4,000 schools in 2026",
+    "amount": "€20bn",
+    "money": true,
+    "note": "Started on 1 August 2024 with 2,125 schools; about 60% of the pupils it supports are in primary school",
+    "text": "A ten-year federal and Länder programme for about 4,000 schools with a high share of socially disadvantaged pupils, about one million in all: investment in the learning environment, opportunity budgets for each school and staff for multi-professional teams. Its aim is to halve the number of pupils at these schools who miss the minimum standards in mathematics and German, which serves the education standard, the standard furthest from reach in Germany.",
+    "by": [
+     "Federal Republic of Germany",
+     "The Länder"
+    ],
+    "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/fragen-und-antworten-zum-startchancen-programm-278580"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Recovery and resilience plan",
+    "detail": "Council of the EU · Approved 16 July 2024 · EU Recovery and Resilience Facility",
+    "amount": "€30.3bn",
+    "money": true,
+    "text": "EU funding, in grants, for agreed reforms and investments.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://www.consilium.europa.eu/en/policies/eu-recovery-plan/timeline/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Electricity distribution grid in Duisburg (Stadtwerke Duisburg)",
+    "detail": "European Investment Bank · approved 16 October 2026 · signed 30 November 2026 · €50M signed of about €200M proposed · programme cost about €440M, 2026 to 2030",
+    "amount": "€50M",
+    "money": true,
+    "note": "The EIB proposes about €200 million in all for the programme; €50 million is signed",
+    "text": "An EIB loan for part of Stadtwerke Duisburg’s 2026 to 2030 investment programme in its electricity distribution network: refurbishing and extending low-, medium- and high-voltage infrastructure, replacing obsolete assets, connecting new users and rolling out smart meters. It caters for demand growth and the integration of renewables, and serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "Stadtwerke Duisburg AG"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250567"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Affordable housing and social infrastructure in Mannheim (GBG)",
+    "detail": "Council of Europe Development Bank · approved, announced 2 October 2026 · more than 1,900 housing units created, converted or modernised · childcare facilities and a women’s shelter",
+    "amount": "€150M",
+    "money": true,
+    "note": "GBG Unternehmensgruppe GmbH is the municipal housing company of the City of Mannheim",
+    "text": "A CEB loan to the City of Mannheim’s municipal housing company to expand affordable housing and social infrastructure, creating, converting and modernising more than 1,900 housing units, with childcare facilities and a women’s shelter. It serves the shelter standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "GBG Unternehmensgruppe GmbH"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-approves-ten-loans-totalling-euro-1-3-billion/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Water and wastewater investment programme in Lower Saxony (OOWV)",
+    "detail": "European Investment Bank · approved 29 September 2026 · about €215M proposed · programme cost about €500M, 2026 to 2030 · 91 municipalities, about one million people",
+    "amount": "€215M",
+    "money": true,
+    "note": "The proposed EIB amount, approximate; the project page shows no signature yet",
+    "text": "EIB co-financing for part of the Oldenburgisch-Ostfriesischer Wasserverband’s 2026 to 2030 investment programme, which extends and rehabilitates water supply and wastewater collection and treatment for about one million people in 91 municipalities in Lower Saxony and strengthens resilience to droughts and flooding. It serves the water and shelter standards.",
+    "by": [
+     "European Investment Bank",
+     "Oldenburgisch-Ostfriesischer Wasserverband"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250538"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Hamburg electricity distribution grid (Hamburg Energienetze)",
+    "detail": "European Investment Bank · framework loan signed 19 May 2026 · first funds available from October 2025 · 28% of a programme of about €2.9bn to 2029 · about 1,500 km of new and renewed lines",
+    "amount": "€1bn",
+    "money": true,
+    "note": "Hamburg Energienetze is a holding of HGV, the group holding company of the Free and Hanseatic City of Hamburg",
+    "text": "A framework loan to modernise and expand Hamburg’s electricity distribution grid, where the EIB expects peak load at least to double with heat pumps, electric mobility and zero-emission buses. It serves the energy standard; on the same day the EIB signed a further €125 million with vhh.mobility for 188 electric buses.",
+    "by": [
+     "European Investment Bank",
+     "Hamburg Energienetze GmbH"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-178-uber-eine-milliarde-euro-fur-hamburgs-zukunft-europaische-investitionsbank-finanziert-hamburgs-energie-und-verkehrswende"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Social and affordable rental housing in Berlin (Gewobag)",
+    "detail": "European Investment Bank · signed 5 May 2026 · up to €300M · around 1,465 social and affordable rental homes, including student accommodation",
+    "amount": "€300M",
+    "money": true,
+    "note": "Gewobag is wholly owned by the State of Berlin and manages more than 70,000 homes",
+    "text": "An EIB loan to co-finance the construction of around 1,465 social and affordable rental homes in Berlin, including student accommodation. It serves the shelter standard; the EIB states that its housing investment in Germany totalled €674 million in 2025.",
+    "by": [
+     "European Investment Bank",
+     "Gewobag Wohnungsbau-AG Berlin"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-164-eib-group-strengthens-housing-engagement-in-germany-and-signs-eur322-5-million-for-new-housing-financing-at-berlin-roadshow-to-build-affordable-homes-and-back-construction-innovation"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Affordable housing in Berlin (HOWOGE)",
+    "detail": "European Investment Bank · unsecured credit facility, signing announced 27 April 2026 · about 3,200 homes in Berlin by 2029 · at least half subsidised",
+    "amount": "€500M",
+    "money": true,
+    "note": "HOWOGE is one of the publicly owned housing companies of the State of Berlin",
+    "text": "An unsecured EIB credit facility for HOWOGE to build about 3,200 homes in Berlin by 2029, at least half of them subsidised. It serves the shelter standard.",
+    "by": [
+     "European Investment Bank",
+     "HOWOGE"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-157-financing-for-affordable-housing-in-berlin-eib-and-howoge-agree-on-eur-500-million-credit-facility"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Social and affordable housing in Berlin (Gewobag), second CEB loan",
+    "detail": "Council of Europe Development Bank · signed 19 February 2026 · more than 300 new rental units · 1,575 existing apartments refurbished · 193 social housing units in Berlin-Spandau",
+    "amount": "€100M",
+    "money": true,
+    "note": "Adds to a first €100 million CEB loan, approved in 2020 and fully disbursed",
+    "text": "An additional CEB loan to Gewobag, the State of Berlin’s housing company, expected to deliver more than 300 new rental units and refurbish 1,575 existing apartments, and to co-finance 193 social housing units in a development of 2,000 apartments in Berlin-Spandau. It serves the shelter standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Gewobag Wohnungsbau-AG Berlin"
+    ],
+    "url": "https://coebank.org/en/news-and-publications/news/ceb-signs-additional-100-million-euros-loan-to-gewobag-to-expand-social-and-affordable-housing-in-berlin/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Electricity grid in West Mecklenburg (WEMAG)",
+    "detail": "European Investment Bank · signed 12 November 2025, announced 9 January 2026 · more than one third of the grid investments planned for the next four years",
+    "amount": "€220M",
+    "money": true,
+    "note": "WEMAG has been majority-owned by the municipalities it supplies since January 2010; WEMAG Netz plans €1.2 billion of grid investment by 2033",
+    "text": "An investment financing agreement to expand the power grid of West Mecklenburg, in Mecklenburg-Vorpommern, so that it can take more solar power, rooftop photovoltaics, heat pumps and charging stations. It serves the energy standard with a reliable supply of renewable electricity.",
+    "by": [
+     "European Investment Bank",
+     "WEMAG"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-001-wemag-erhalt-darlehen-in-millionenhohe-fur-die-netzinfrastruktur-von-der-eib"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Municipal utility lending with DZ BANK (Growth for Energy)",
+    "detail": "European Investment Bank · signed 21 October 2026, announced 28 October 2026 · €300M signed of €500M of guarantees proposed · cover of up to 50% of DZ BANK’s risk · up to €1.2bn of additional lending · about 90% of projects in Germany, 10% in Austria",
+    "amount": "€300M",
+    "money": true,
+    "note": "The EIB announced €500 million of guarantees; its project page records €300 million signed",
+    "text": "A risk-sharing arrangement under the EIB’s Growth for Energy initiative that lets DZ BANK lend more to local municipal utilities and network operators, particularly smaller and medium-sized ones with limited financing options, for electricity distribution grids, district heating, and water and wastewater infrastructure. It serves the energy and water standards.",
+    "by": [
+     "European Investment Bank",
+     "DZ BANK AG"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-364-eib-and-dz-bank-boost-funding-for-municipal-utilities-and-network-operators"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Municipal utility lending with IKB (Growth for Energy)",
+    "detail": "European Investment Bank · signed 30 September 2026 · guarantee for up to 50% of IKB’s risk on eligible new loans · €180M for Germany, €20M for Austria",
+    "amount": "€200M",
+    "money": true,
+    "note": "A line-by-line guarantee to IKB Deutsche Industriebank; programme cost about €500 million",
+    "text": "An EIB guarantee under the Growth for Energy initiative covering up to half of IKB Deutsche Industriebank’s risk on new lending to municipal utilities and similar promoters, for electricity and energy infrastructure such as district heating and grid expansion. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "IKB Deutsche Industriebank AG"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20260077"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Grid equipment guarantee with Commerzbank (EIB Grid Package)",
+    "detail": "European Investment Bank · signed 21 April 2026 at Hannover Messe · portfolio guarantee covering up to 50% of the risk on performance and advance payment guarantees for grid equipment manufacturers · up to €2bn of grid investment in Germany and other EU member states",
+    "amount": "€250M",
+    "money": true,
+    "note": "The first transaction under the EIB Grid Package; the share for Germany is not stated",
+    "text": "An EIB portfolio guarantee that lets Commerzbank issue more performance and advance payment guarantees to manufacturers of grid equipment, enabling up to €2 billion of investment in new lines, substations, transformers and cable connections in Germany and other EU member states. It serves the energy standard indirectly, through the supply chain for electricity grids.",
+    "by": [
+     "European Investment Bank",
+     "Commerzbank"
+    ],
+    "url": "https://www.eib.org/fr/press/all/2026-145-eib-and-commerzbank-launch-new-cooperation-for-eur2-billion-in-grid-investments-in-europe"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy investment risk-sharing with Commerzbank (Growth for Energy)",
+    "detail": "European Investment Bank · agreed 21 November 2025 · EIB covers up to 50% of Commerzbank’s risk on eligible energy loans · renewable generation, grid reinforcement and district heating, mainly for municipal utilities",
+    "amount": "€1.2bn",
+    "money": true,
+    "note": "The financing programme for new energy investment; the EIB share is cover for up to half of the risk",
+    "text": "A risk-sharing arrangement under the EIB’s Growth for Energy initiative that lets Commerzbank lend more for renewable electricity generation, grid reinforcement and modern district heating, mainly to Stadtwerke, the municipal utilities. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "Commerzbank"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-469-eib-and-commerzbank-join-forces-for-eur1-2-billion-energy-investment-to-power-germany-s-green-transition"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green federal notes (Bobl), 1.30% due 2027",
+    "detail": "last issued 7 July 2026 · German Finance Agency, outstanding green federal securities · Bobl/g · coupon 1.30% · due 15 October 2027 · outstanding 10.500 Mio. € · ISIN DE0001030740",
+    "amount": "10.500 Mio. €",
+    "money": true,
+    "note": "Amount outstanding, from the German Finance Agency’s table of outstanding green federal securities (the page gives no as-of date; the latest issue date in the table is 20 October 2026). The table gives no first issue date and names no banks",
+    "text": "A green federal note of the Federal Republic of Germany, a refinancing need in October 2027. Green federal securities finance federal expenditure on transport, international cooperation, research, energy and resources, and ecosystems; the energy expenditure serves the energy standard.",
+    "by": [
+     "Federal Republic of Germany",
+     "German Finance Agency"
+    ],
+    "url": "https://www.deutsche-finanzagentur.de/bundeswertpapiere/bundeswertpapierarten/gruene-bundeswertpapiere/umlaufvolumen-handel"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green federal notes (Bobl), 2.10% due 2029",
+    "detail": "last issued 20 October 2026 · German Finance Agency, outstanding green federal securities · Bobl/g · coupon 2.10% · due 12 April 2029 · outstanding 8.500 Mio. € · ISIN DE000BU35025",
+    "amount": "8.500 Mio. €",
+    "money": true,
+    "note": "Amount outstanding, from the German Finance Agency’s table of outstanding green federal securities (the page gives no as-of date; the latest issue date in the table is 20 October 2026). The table gives no first issue date and names no banks",
+    "text": "A green federal note of the Federal Republic of Germany, a refinancing need in April 2029. Green federal securities finance federal expenditure on transport, international cooperation, research, energy and resources, and ecosystems; the energy expenditure serves the energy standard.",
+    "by": [
+     "Federal Republic of Germany",
+     "German Finance Agency"
+    ],
+    "url": "https://www.deutsche-finanzagentur.de/bundeswertpapiere/bundeswertpapierarten/gruene-bundeswertpapiere/umlaufvolumen-handel"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green federal bond 2020 (2030), 0.00% due 2030",
+    "detail": "last issued 20 May 2025 · German Finance Agency, outstanding green federal securities · 2020 (2030) Bund/g · coupon 0.00% · due 15 August 2030 · outstanding 11.000 Mio. € · ISIN DE0001030708",
+    "amount": "11.000 Mio. €",
+    "money": true,
+    "note": "Amount outstanding, from the German Finance Agency’s table of outstanding green federal securities (the page gives no as-of date; the latest issue date in the table is 20 October 2026). The table gives no first issue date and names no banks",
+    "text": "The green federal bond 2020 (2030) of the Federal Republic of Germany, a refinancing need in August 2030. Green federal securities finance federal expenditure on transport, international cooperation, research, energy and resources, and ecosystems; the energy expenditure serves the energy standard.",
+    "by": [
+     "Federal Republic of Germany",
+     "German Finance Agency"
+    ],
+    "url": "https://www.deutsche-finanzagentur.de/bundeswertpapiere/bundeswertpapierarten/gruene-bundeswertpapiere/umlaufvolumen-handel"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "€6.5bn",
+    "money": true,
+    "title": "The first 10-year Green Bund",
+    "text": "On 2 September 2020, the first 10-year Green Federal Bond was issued successfully, with a volume of €6.5 billion, at 0% and maturing in August 2030.",
+    "source": "German Finance Agency, Green Bond Allocation Report 2020",
+    "url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/green/reports/GreenBondAllocationReport_2020_en.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "€30.3bn",
+    "money": true,
+    "title": "A recovery plan with the EU",
+    "text": "EU recovery and resilience grants under Germany’s plan, approved by the Council on 13 July 2021 and updated on 16 July 2024 with a REPowerEU chapter.",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/germanys-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2024",
+    "figure": "€20bn",
+    "money": true,
+    "title": "A ten-year programme for schools",
+    "text": "Agreed by the Bund and the Länder in February 2024 and signed in early summer: €20 billion over ten years for schools in challenging circumstances.",
+    "source": "Federal Ministry of Education, Family, Senior Citizens, Women and Youth, 2026",
+    "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/fragen-und-antworten-zum-startchancen-programm-278580"
+   },
+   {
+    "year": "2025",
+    "figure": "€500bn",
+    "money": true,
+    "title": "A €500 billion special fund",
+    "text": "Set up after a March 2025 Basic Law amendment: €300bn for federal investment, €100bn for the Länder and municipalities, €100bn for the Climate and Transformation Fund.",
+    "source": "Federal Government, 2026",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/sondervermoegen-2356240"
+   },
+   {
+    "year": "2026",
+    "figure": "€500M",
+    "money": true,
+    "title": "Affordable homes for Berlin",
+    "text": "Signed with HOWOGE for around 3,200 homes in Berlin by 2029, at least half subsidised: the EIB’s largest financing for housing investment in Germany in the past decade.",
+    "source": "European Investment Bank, 2026",
+    "url": "https://www.eib.org/en/press/all/2026-157-financing-for-affordable-housing-in-berlin-eib-and-howoge-agree-on-eur-500-million-credit-facility"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "47.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-germany-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-germany-300x225.jpg",
+    "alt": "Fields of ripening wheat and yellow rapeseed on rolling hills, with a red-roofed village in the distance, Germany"
+   },
+   {
+    "name": "The Forest",
+    "figure": "32.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-germany-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-germany-300x225.jpg",
+    "alt": "A mossy spruce and beech forest with sunlight through the trees and mist in the valleys beyond, Germany"
+   },
+   {
+    "name": "The People",
+    "figure": "83.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "13.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-germany-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-germany-300x225.jpg",
+    "alt": "A cobbled old-town market square with gabled townhouses and flower and fruit stalls, people far off, Germany"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "39.8%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-germany-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-germany-300x225.jpg",
+    "alt": "Wind turbines and high-voltage power lines across green fields and low hills in evening light, Germany"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "1,286 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-germany-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-germany-300x225.jpg",
+    "alt": "A broad river winding through a green valley of vineyards and wooded slopes, with a red-roofed riverside town, Germany"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-10",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AIS.chat, an AI chatbot for schools",
+    "who": "Ministry of Schools and Education of North Rhine-Westphalia, with all 16 Länder",
+    "status": "Rolling out",
+    "text": "From December 2025, an AI chatbot built for lessons, called telli until May 2026, helps teachers prepare and organise their work; pupils use it once teachers unlock it.",
+    "figure": "16",
+    "label": "Länder taking part in the project",
+    "source": "Ministry of Schools and Education of North Rhine-Westphalia, 4 December 2025",
+    "url": "https://www.schulministerium.nrw/04122025-bereitstellung-des-laendergemeinsamen-ki-chatbots-telli"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Klara, an AI voice assistant",
+    "who": "Federal Employment Agency",
+    "status": "Pilot",
+    "text": "From 22 September 2026, Klara answers calls to the employment agencies and records basic enquiries; in pilot regions in four Länder it also handles standard questions.",
+    "figure": "18 million",
+    "label": "callers each year, approximately",
+    "source": "Federal Employment Agency, 23 September 2026",
+    "url": "https://www.arbeitsagentur.de/en/press/2026-36-more-service-and-shorter-waiting-times-federal-employment-agency-starts-test-phase-with-ai-voice-assistance"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Germany.",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "Teach First Deutschland",
+    "text": "A non-profit company that places university graduates as Fellows for two years in schools in challenging circumstances, to support pupils with poorer starting conditions in lessons and after-school learning; it works with 69 partner schools in six Länder, and more than 100,000 pupils have benefited.",
+    "source": "Teach First Deutschland, 2025",
+    "url": "https://teachfirst.de/informieren/das-sind-wir/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "AfB social & green IT",
+    "text": "A non-profit IT company that buys used business IT and sells it refurbished, creating qualified jobs for people with disabilities: nearly half of its 680 employees had a disability in 2024, when it processed about 674,000 devices.",
+    "source": "AfB social & green IT, 2025",
+    "url": "https://www.afb-group.de/nachhaltig-sozial-und-wirtschaftlich-erfolgreich-afb-social-green-it-stellt-neuen-wirkungsbericht-vor/"
+   },
+   {
+    "standard": "Health",
+    "name": "discovering hands",
+    "text": "A non-profit company that trains blind and visually impaired women as Medical Tactile Examiners for the early detection of breast cancer, with examinations paid for by a number of health insurers; it now counts more than 50 examiners.",
+    "source": "discovering hands, 2026",
+    "url": "https://www.discovering-hands.de/"
+   },
+   {
+    "standard": "Shelter",
+    "name": "fiftyfifty",
+    "text": "A Düsseldorf street paper that applies Housing First, giving homeless people a home of their own before other help, and that had financed 80 apartments by November 2024 with donations from the art scene.",
+    "source": "Düsseldorf Aktuell, 2024",
+    "url": "https://www.ddorf-aktuell.de/?p=126699"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "JOBLINGE",
+    "text": "A network of non-profit companies that prepares young people facing years without work or prospects for apprenticeships and jobs; in 2025 it supported about 1,400 young adults in its core programme, with a placement rate of just under 80%.",
+    "source": "JOBLINGE, 2026",
+    "url": "https://joblinge.de/en/our-2025-annual-and-impact-report-is-here/"
+   },
+   {
+    "standard": "Education",
+    "name": "Chancenwerk",
+    "text": "A non-profit whose learning cascade has older pupils help younger ones with schoolwork under trained instructors, in return for free tutoring of their own, giving several thousand pupils across Germany learning support every week.",
+    "source": "Chancenwerk, 2025",
+    "url": "https://chancenwerk.de/lernfoerderung-fuer-40-kinder-und-jugendliche-an-der-realschule-koeln-deutz/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "15.4%",
+  "gap_text": "Of children in Germany cannot read a simple text by the end of primary school.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 95.9,
+   "display": "95.9%",
+   "note": "Not food insecure; 4.1% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=DE"
+  },
+  {
+   "name": "Water",
+   "value": 99.9,
+   "display": "99.9%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=DE"
+  },
+  {
+   "name": "Shelter",
+   "value": 96.8,
+   "display": "96.8%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DE"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=DE"
+  },
+  {
+   "name": "Education",
+   "value": 84.6,
+   "display": "84.6",
+   "note": "84.6% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=DE"
+  },
+  {
+   "name": "Health",
+   "value": 87.0,
+   "display": "87",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~DEU"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 85.2,
+   "display": "85.2%",
+   "note": "Above the national poverty line; 14.8% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=DE"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-21",
+   "label": "21 Dec 2026",
+   "title": "European Investment Bank provides €300 million to finance Westconnect’s fibre-optic network expansion",
+   "highlight": "€300 million",
+   "url": "https://www.eib.org/fr/press/all/2026-530-european-investment-bank-provides-eur300-million-to-finance-westconnect-s-fibre-optic-network-expansion",
+   "source": "European Investment Bank",
+   "dn": 241,
+   "dn_title": "EIB lends Westconnect €300 million to extend fibre to western German homes",
+   "dn_figure": "€300m"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec 2026",
+   "title": "K+S secures €250 million EIB loan for Werra 2060",
+   "highlight": "€250 million",
+   "url": "https://chemxplore.com/news/eib-250-million-loan-ks-werra",
+   "source": "ChemXplore",
+   "dn": 213,
+   "dn_title": "EIB lends K+S up to €250 million to end saline wastewater at Werra",
+   "dn_figure": "EUR 250m"
+  },
+  {
+   "date": "2026-09-24",
+   "title": "Emissionsplanung des Bundes – Q4/2026",
+   "title_en": "Federal issuance plan: Q4 2026",
+   "lang": "de",
+   "highlight": "",
+   "url": "https://www.deutsche-finanzagentur.de/?iid=305&mid=30",
+   "source": "German Finance Agency",
+   "label": "24 Sep 2026"
+  },
+  {
+   "date": "2026-08-03",
+   "label": "3 Aug 2026",
+   "title": "KfW stärkt Investitionen in die Energieinfrastruktur mit neuen Kreditinstrumenten",
+   "title_en": "KfW strengthens investment in energy infrastructure with new loan instruments",
+   "lang": "de",
+   "highlight": "",
+   "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_903360.html",
+   "source": "KfW"
+  },
+  {
+   "date": "2026-05-19",
+   "label": "19 May 2026",
+   "title": "Germany: Over one billion euros for Hamburg’s future - EIB finances Hamburg’s energy and transport transition",
+   "highlight": "Over one billion euros",
+   "url": "https://www.eib.org/en/press/all/2026-178-uber-eine-milliarde-euro-fur-hamburgs-zukunft-europaische-investitionsbank-finanziert-hamburgs-energie-und-verkehrswende",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-05-05",
+   "label": "5 May 2026",
+   "title": "EIB Group strengthens housing engagement in Germany and signs €322.5 Million for new housing financing at Berlin Roadshow to build affordable homes and back construction innovation",
+   "highlight": "€322.5 Million",
+   "url": "https://www.eib.org/en/press/all/2026-164-eib-group-strengthens-housing-engagement-in-germany-and-signs-eur322-5-million-for-new-housing-financing-at-berlin-roadshow-to-build-affordable-homes-and-back-construction-innovation",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-04-27",
+   "label": "27 Apr 2026",
+   "title": "Germany: Financing for affordable housing in Berlin: EIB and HOWOGE agree on EUR 500 million credit facility",
+   "highlight": "EUR 500 million",
+   "url": "https://www.eib.org/en/press/all/2026-157-financing-for-affordable-housing-in-berlin-eib-and-howoge-agree-on-eur-500-million-credit-facility",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-03-03",
+   "label": "3 Mar 2026",
+   "title": "New issue of 15-year Green Federal bond 2026 (2041)",
+   "highlight": "",
+   "url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/transactions/20260303_TransactionReview_New_Issue_Green_Bund15.pdf",
+   "source": "German Finance Agency"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T04:31Z",
+ "reviewed": "2026-12-06T09:37Z",
+ "symbols": [
+  {
+   "kicker": "Black, red and gold",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/de.svg",
+   "alt": "The flag of Germany: three horizontal bands of equal width, black, red and gold",
+   "flag": true
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The Federal eagle",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/germany-eagle.svg",
+   "alt": "The Federal eagle, a single-headed eagle with its wings spread, its head in profile and its talons open, engraved in gold on deep teal",
+   "source": "Federal Ministry of the Interior, 2026",
+   "url": "https://www.bmi.bund.de/EN/topics/constitution/state-symbols/germanys-state-symbols/germanys-state-symbols-node.html"
+  },
+  {
+   "kicker": "1990",
+   "title": "3 October",
+   "mark": "3"
+  }
+ ],
+ "brief": {
+  "about": "The Germany Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Germany Blueprint · In brief",
+  "heading": "Green bonds and a €500 billion fund. Education still out of reach.",
+  "text": "Germany issued its first 10-year green Federal bond, €6.5 billion, in 2020; its EU recovery plan, approved in 2021 and since amended, carries €30.3 billion in grants; and a €500 billion special fund for infrastructure and climate neutrality was set up in 2025. Everyone has electricity and clean cooking fuels; safely managed water reaches 99.9% and sanitation 96.8%; 95.9% are free of moderate or severe food insecurity (2024). Education is furthest from reach: 15.4% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). The Blueprint: finance built on Germany’s own assets can bring every child to read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for Germany",
+   "url": "https://perfectnations.com/blueprints/germany/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "German Finance Agency, Green Bond Allocation Report 2020 (the first 10-year Green Federal Bond, €6.5 billion, issued on 2 September 2020)",
+    "url": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/green/reports/GreenBondAllocationReport_2020_en.pdf"
+   },
+   {
+    "text": "European Commission, 2026 (the recovery and resilience plan: €30.3 billion in grants; approved by the Council on 13 July 2021, updated on 16 July 2024)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/germanys-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "Federal Government, 2026 (the €500 billion special fund for infrastructure and climate neutrality; Basic Law amendment of March 2025)",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/sondervermoegen-2356240"
+   },
+   {
+    "text": "World Bank, 2021 (learning poverty at the end of primary school: 84.6% read a simple text)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=DE"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

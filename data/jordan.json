@@ -1,0 +1,968 @@
+{
+  "nation": "Jordan",
+  "page_version": "9.0",
+  "updated": "2026-12-11",
+  "steward": {
+    "name": "Layla Haddad",
+    "role": "Nation Steward of Jordan"
+  },
+  "population": 11520684,
+  "hero": {
+    "lead": "A nation of 11.5 million in one of the driest lands on earth, where every home cooks with clean fuel and the World Bank approved $700 million for private investment in 2026.",
+    "stats": [
+      {
+        "value": "11.5m",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "89%",
+        "label": "Drink safely managed water"
+      },
+      {
+        "value": "$700M",
+        "label": "For private investment and jobs, 2026"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From refugee jobs to Red Sea water.",
+    "record": [
+      {
+        "value": "$2B",
+        "money": true,
+        "text": "Extended Fund Facility and Resilience and Sustainability Facility: About $1.3 billion EFF and $700 million RSF; about $188 million released in June 2026",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/06/17/pr26211-jordan-imf-completes-5th-review-under-eff-and-2nd-review-under-rsf-arrangements"
+      },
+      {
+        "value": "$700M",
+        "money": true,
+        "text": "Jordan Growth and Competitiveness Development Policy Financing II, June 2026: reforms for private investment and jobs",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/world-bank-approves-us-700-million-in-financing-to-boost-private-investment-and-jobs-in-jordan"
+      },
+      {
+        "value": "$1.8B",
+        "money": true,
+        "text": "DFC loan and political risk insurance for the National Water Carrier, 2026",
+        "source": "DFC, 2026",
+        "url": "https://www.dfc.gov/investment-story/investing-stability-middle-east-clean-water-jordan"
+      },
+      {
+        "value": "$700M",
+        "money": true,
+        "text": "Eurobond due 2032, November 2025: coupon 5.75%, orders above three times the issue",
+        "source": "Petra, 2026",
+        "url": "https://www.petra.gov.jo/en/news/govt-completes-january-eurobond-redemption-after-early-buyback-cuts-funding-cost"
+      },
+      {
+        "value": "83.6%",
+        "money": false,
+        "text": "Debt outstanding excluding debt held by the Social Security Investment Fund, end-June 2026: about JD 37.7 billion, up from about JD 36.6 billion at the end of 2025",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.mof.gov.jo/ebv4.0/root_storage/en/eb_list_page/enjuly2026.pdf"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Eurobond due 2032",
+        "detail": "Announced 4 November 2025 · Seven years · Coupon 5.75% · Orders above three times the issue",
+        "amount": "$700M",
+        "money": true,
+        "note": "Refinanced the 6.125% Eurobond of 2015 at a lower cost",
+        "text": "A seven-year Eurobond at 5.75%, 1.75 points below the 2023 issue. Jordan used it to buy back $388 million of its 2015 Eurobond early in November 2025 and repaid the remaining $612 million in January 2026. Cheaper debt leaves more of the budget for the BASE standards.",
+        "by": [
+          "Government of Jordan"
+        ],
+        "url": "https://www.petra.gov.jo/en/news/govt-completes-january-eurobond-redemption-after-early-buyback-cuts-funding-cost"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Jordan Growth and Competitiveness Development Policy Financing II",
+        "detail": "Approved 30 June 2026 · Project P509855",
+        "amount": "$700M",
+        "money": true,
+        "note": "Reforms to draw private investment and create jobs",
+        "text": "World Bank budget support for reforms that make it easier and cheaper to do business, extend social protection to flexible and part-time workers, and open electricity transmission, generation and storage to private investment. It also widens access to finance for micro, small and medium firms, which make up about 99 percent of businesses. It serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/world-bank-approves-us-700-million-in-financing-to-boost-private-investment-and-jobs-in-jordan"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Extended Fund Facility and Resilience and Sustainability Facility",
+        "detail": "Fifth review completed 17 June 2026",
+        "amount": "$2B",
+        "money": true,
+        "note": "About $1.3 billion EFF and $700 million RSF; about $188 million released in June 2026",
+        "text": "A four-year programme approved in January 2024, with a climate facility added in June 2025.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/06/17/pr26211-jordan-imf-completes-5th-review-under-eff-and-2nd-review-under-rsf-arrangements"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Jordan Health Sector Reform Program",
+        "detail": "Approved 12 June 2026 · Program-for-Results · $349 million IBRD loan and $51 million GCFF grant · Project P508781",
+        "amount": "$400M",
+        "money": true,
+        "note": "Reforms of the health sector, with the Ministry of Health",
+        "text": "World Bank Program-for-Results financing for reforms of Jordan’s health sector, carried out with the Ministry of Planning and International Cooperation and the Ministry of Health. A US$51 million grant from the Global Concessional Financing Facility sits alongside the US$349 million IBRD loan. It serves the health standard.",
+        "by": [
+          "World Bank",
+          "Global Concessional Financing Facility"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099052626172516783/pdf/BOSIB-3c5a0ce2-b621-4419-aaf2-cd2e4ca6168a.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Aqaba-Amman Water Desalination and Conveyance Project (FP288)",
+        "detail": "Approved 30 October 2025 · $220 million loan and $75 million grant · Accredited entity IFC",
+        "amount": "$295M",
+        "money": true,
+        "note": "Loan and grant for the National Water Carrier",
+        "text": "Green Climate Fund financing for the National Water Carrier, which is to meet about 40 percent of Jordan’s municipal water needs by 2030. The National Water Carrier will desalinate 300 million cubic metres of Red Sea water a year at Aqaba and pump it some 438 km north to Amman and other governorates. It serves the water standard.",
+        "by": [
+          "Green Climate Fund",
+          "IFC"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp288"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Jordan Growth and Competitiveness Development Policy Financing",
+        "detail": "Approved 8 April 2025 · Part of a $1.1 billion package",
+        "amount": "$400M",
+        "money": true,
+        "note": "Investment, exports and jobs, especially for young people and women",
+        "text": "World Bank budget support for reforms to the business environment, competition, access to finance and customs, so that firms invest, export and hire. It serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/08/jordan-and-world-bank-deepen-partnership-for-private-sector-led-growth-jobs-and-innovation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Resilient and Sustainable Social Protection Program",
+        "detail": "Approved 8 April 2025 · Part of a $1.1 billion package",
+        "amount": "$400M",
+        "money": true,
+        "note": "Cash transfers for 1.2 million people; health insurance for 150,000",
+        "text": "World Bank financing for cash transfers to 1.2 million vulnerable people, health insurance for 150,000 and early warning for 1 million. It links social protection to schools, clinics and jobs, and serves the food, health and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/08/jordan-and-world-bank-deepen-partnership-for-private-sector-led-growth-jobs-and-innovation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Electricity Sector Efficiency and Supply Reliability Program, additional financing",
+        "detail": "Approved 8 April 2025 · Part of a $1.1 billion package",
+        "amount": "$250M",
+        "money": true,
+        "note": "Toward 31 percent renewable electricity by 2030",
+        "text": "World Bank financing for cost savings and revenue in the power sector, energy efficiency in public institutions and the cybersecurity of transmission. It supports Jordan’s target of 31 percent renewable electricity by 2030 and serves the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/08/jordan-and-world-bank-deepen-partnership-for-private-sector-led-growth-jobs-and-innovation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Innovative Startups and SMEs Fund (ISSF 2.0)",
+        "detail": "Approved 8 April 2025 · Five years · Part of a $1.1 billion package",
+        "amount": "$50M",
+        "money": true,
+        "note": "About $150 million of private capital, 100 startups, 1,500 jobs",
+        "text": "World Bank financing for a fund that invests alongside private investors in startups in technology, finance, green technology and health technology, mainly led by women and young people. It serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/08/jordan-and-world-bank-deepen-partnership-for-private-sector-led-growth-jobs-and-innovation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Modernizing Education, Skills, and Administrative Reforms Program (MASAR)",
+        "detail": "Announced 1 July 2024 · Includes a $7 million GCFF grant · Part of a $700 million package",
+        "amount": "$400M",
+        "money": true,
+        "note": "Foundational learning for 150,000 pupils in grades 1 to 3",
+        "text": "World Bank financing for the move from home to school and foundational learning, for technical and vocational training linked to jobs, and for a more efficient education system. By 2029 it aims to enrol 25,000 more children in KG2, bring 150,000 pupils in grades 1 to 3 into foundational skills programmes and graduate 50,000 students from accredited TVET programmes. It serves the education standard.",
+        "by": [
+          "World Bank",
+          "Global Concessional Financing Facility"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/jordan-us-700-million-to-boost-human-capital-and-strengthen-the-education-and-skills-sector"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Jordan Human Capital Program",
+        "detail": "Announced 1 July 2024 · Part of a $700 million package",
+        "amount": "$300M",
+        "money": true,
+        "note": "Accountability in education, health and social assistance",
+        "text": "World Bank financing to improve governance and accountability in education, health and social assistance, and to make households more resilient, including to climate change. It serves the education, health and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/jordan-us-700-million-to-boost-human-capital-and-strengthen-the-education-and-skills-sector"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "EBRD sovereign loan for the Shallala wastewater treatment plant",
+        "detail": "Signed 19 November 2026 at the Jordan–EU Investment Conference · Up to $55 million (€48.9 million) · EU investment grant up to €11.4 million",
+        "amount": "$55M",
+        "money": true,
+        "note": "Wastewater treatment for up to 242,000 people, and water for farms",
+        "text": "An EBRD sovereign loan to the Water Authority of Jordan, with a European Union investment grant, to rehabilitate, upgrade and expand the Shallala wastewater treatment plant in northern Jordan to 30,500 cubic metres a day, serving up to 242,000 people through 2050. Treated wastewater goes to agriculture, and a recommissioned biogas facility is to generate about 4,000 MWh of renewable energy a year. It serves the shelter standard, through sanitation, and the food standard.",
+        "by": [
+          "EBRD",
+          "European Union"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-strengthen-jordan-s-water-security.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Arab Fund financing for the National Water Carrier",
+        "detail": "Signed 18 February 2026 · KWD 58 million",
+        "amount": "$189M",
+        "money": true,
+        "note": "The electricity supply for the water carrier",
+        "text": "An Arab Fund for Economic and Social Development loan for the power supply of the National Water Carrier, signed with the Ministry of Finance and the National Electric Power Company. It also lets the national grid take more generation, including renewables. It serves the water and energy standards.",
+        "by": [
+          "Arab Fund for Economic and Social Development"
+        ],
+        "url": "https://www.arabfund.org/?p=20100"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "EIB financing for the Aqaba-Amman Water Desalination and Conveyance Project",
+        "detail": "Five signatures, 8 December 2022 to 24 July 2025 · Includes EU investment grants",
+        "amount": "€427M",
+        "money": true,
+        "note": "300 million cubic metres of drinking water a year for Amman",
+        "text": "European Investment Bank financing, with European Union investment grants, for the National Water Carrier. The first EUR 200 million soft loan was the first financing agreement signed for the project; the bank has proposed about EUR 874 million in all. It serves the water standard.",
+        "by": [
+          "European Investment Bank",
+          "European Union"
+        ],
+        "url": "https://www.eib.org/en/projects/all/20190712"
+      },
+      {
+        "cat": "bilat",
+        "status": "Approved",
+        "tone": "active",
+        "name": "DFC loan and political risk insurance for the National Water Carrier",
+        "detail": "Before the DFC Board 16 September 2026 · Loan up to $1 billion · Insurance up to $800 million",
+        "amount": "$1.8B",
+        "money": true,
+        "note": "Water for at least 4 million people",
+        "text": "The U.S. International Development Finance Corporation’s loan to the National Carrier Project Company, and political risk insurance for its investors. The U.S. Department of State has separately approved a $300 million grant. The National Water Carrier will desalinate 300 million cubic metres of Red Sea water a year at Aqaba and pump it some 438 km north to Amman and other governorates.",
+        "by": [
+          "U.S. International Development Finance Corporation"
+        ],
+        "url": "https://www.dfc.gov/investment-story/investing-stability-middle-east-clean-water-jordan"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "European Union grant agreements, 2026",
+        "detail": "Signed May 2026 · €30 million human capital · €80 million for Syrian refugees and host communities · €25 million border management",
+        "amount": "€135M",
+        "money": true,
+        "note": "Part of the EU package announced in January 2025",
+        "text": "Three European Union grants signed with the Ministry of Planning and International Cooperation. €30 million supports technical and vocational training and the work of women, young people and persons with disabilities; €80 million keeps services running for Syrian refugees and host communities; €25 million modernises border management. They serve the education and livelihood standards.",
+        "by": [
+          "European Union"
+        ],
+        "url": "https://petra.gov.jo/en/news/jordan-eu-sign-135m-in-grant-agreements%C2%A0to-support-human-capital-digital-transformation"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Enhancing the Resilience for Economic Growth and Human Capital Development Program Loan",
+        "detail": "Signed 11 November 2025 · 1.5% · 15 years, 5 years’ grace",
+        "amount": "¥15.5B",
+        "money": true,
+        "note": "Reforms in education, power and public investment",
+        "text": "A JICA program loan of up to 15.5 billion yen, carried out by the Ministry of Planning and International Cooperation, for reforms in tourism, education quality, power sector infrastructure and public investment. It serves the education, energy and livelihood standards.",
+        "by": [
+          "JICA"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2025/20251111_11.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "EU Macro-Financial Assistance",
+        "detail": "Memorandum of Understanding signed 2025 · Loans · Reference IP/25/1982",
+        "amount": "€500M",
+        "money": true,
+        "note": "Loans for macro-financial stability and reforms",
+        "text": "European Union Macro-Financial Assistance of €500 million in loans, whose implementation began when the European Commission and Jordan signed a Memorandum of Understanding. It supports Jordan’s macro-financial stability and reforms, and so the budget that carries the BASE standards.",
+        "by": [
+          "European Union"
+        ],
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1982"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Arab Bank adaptation and resilience blue bond",
+        "detail": "Approved 23 July 2026 · IFC subscribes up to $100 million · Up to six years",
+        "amount": "$100M",
+        "money": true,
+        "note": "Water supply, wastewater treatment and less water lost",
+        "text": "IFC is subscribing up to US$100 million in a blue bond privately placed by Arab Bank. Arab Bank lends the proceeds only to blue projects in Jordan: water supply, wastewater treatment plants and cutting the water lost from the network. It brings bank capital to the water standard.",
+        "by": [
+          "IFC",
+          "Arab Bank"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/52301/dcm-ab-blue-bond"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Jordan Kuwait Bank second green bond",
+        "detail": "Announced 15 July 2026 · IFC subscribes up to $100 million · Up to $0.69 million incentive for green construction",
+        "amount": "$100M",
+        "money": true,
+        "note": "Water, energy, green buildings and electric vehicles",
+        "text": "IFC is investing up to US$100 million in a second green bond from Jordan Kuwait Bank, after the first that the two launched in 2023. The proceeds go to water projects, energy efficiency and renewable energy, certified green buildings and electric vehicles. It brings bank capital to the water and energy standards.",
+        "by": [
+          "IFC",
+          "Jordan Kuwait Bank"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-partners-with-kasikornbank-to-expand-sustainable-finance-and-drive-job-creatio/ifc-and-jordan-kuwait-bank-launch-second-green-bond-to-drive-sustainable-investmen"
+      },
+      {
+        "cat": "regional",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Housing Bank blue bond",
+        "detail": "July 2026 · EBRD investment $100 million · Programme of $200 million",
+        "amount": "$100M",
+        "money": true,
+        "note": "The first blue bond in Jordan and the southern and eastern Mediterranean",
+        "text": "The EBRD bought $100 million of blue bonds issued by the Housing Bank, whose proceeds go to water and wastewater projects, mainly the National Water Carrier. It brings local capital markets into the water standard.",
+        "by": [
+          "EBRD",
+          "Housing Bank"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-blue-bond-issuance-by-housing-bank-in-jordan.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "EBRD subordinated loan to Bank al Etihad",
+        "detail": "July 2026 · Up to $25 million · Tier 2 capital",
+        "amount": "$25M",
+        "money": true,
+        "note": "At least 60 percent green, 40 percent for small businesses",
+        "text": "An EBRD subordinated loan that strengthens Bank al Etihad’s capital so that it can lend more. At least 60 percent goes to green investments and 40 percent to micro, small and medium-sized enterprises, including firms led by women and young people and firms in underserved regions. It serves the livelihood and energy standards.",
+        "by": [
+          "EBRD",
+          "Bank al Etihad"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-to-expand-green-and-inclusive-finance-in-jordan.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "EBRD and GCF credit line to Cairo Amman Bank",
+        "detail": "July 2026 · EBRD up to $20 million, a quarter co-financed by the GCF · EU grant incentives",
+        "amount": "$20M",
+        "money": true,
+        "note": "Green loans for individuals and small firms",
+        "text": "An EBRD credit line, with US$5 million co-financed by the Green Climate Fund and grant incentives from the European Union, that Cairo Amman Bank lends on to individuals and to micro, small and medium-sized enterprises for climate mitigation and adaptation technologies. It serves the energy and livelihood standards.",
+        "by": [
+          "EBRD",
+          "Green Climate Fund",
+          "European Union",
+          "Cairo Amman Bank"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd--gcf-and-eu-join-forces-to-back-jordan-s-green-transition.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "EBRD loan to Kawar Energy",
+        "detail": "EBRD · approved 27 January 2026 (project 56821, summary disclosed 2 June 2026) · Up to $12.1 million (€10.4 million) · With a technical cooperation package",
+        "amount": "$12.1M",
+        "money": true,
+        "note": "A larger renewable energy pipeline. Moved from Announced to Approved on 24 December 2026: the EBRD project summary (in Arabic) gives the status “project approved”, an approval date of 27 January 2026 and US$12.1 million, about €10.3 million; no signing shown: https://www.ebrd.com/content/dam/ebrd_dxp/documents/project/56821/PSD-56821-(Arabic).pdf",
+        "text": "An EBRD loan to Kawar Energy, a Jordanian renewable energy company, to strengthen its balance sheet and expand its renewable energy projects across Jordan. A technical cooperation package funds an apprenticeship scheme and environmental and social management. It serves the energy standard.",
+        "by": [
+          "EBRD",
+          "Kawar Energy"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-kawar-energy-s-expansion-in-jordan.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "EBRD loan to Aqaba Digital Hub",
+        "detail": "May 2026 · JOD 10 million (about $14.1 million) · EU first-loss guarantee under EFSD+",
+        "amount": "JOD 10M",
+        "money": true,
+        "note": "A larger data centre and a digital academy",
+        "text": "An EBRD loan, backed by a European Union first-loss guarantee, that expands Aqaba Digital Hub’s data centre and launches the Aqaba Digital Academy, which trains women and young people in ICT and cybersecurity. It serves the education and livelihood standards.",
+        "by": [
+          "EBRD",
+          "European Union",
+          "Aqaba Digital Hub"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-growth-of-aqaba-digital-hub-in-jordan.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "AIIB loan for the Aqaba-Amman Water Desalination and Conveyance Project",
+        "detail": "Approved 25 March 2026 · Non-sovereign loan of up to $250 million to the National Carrier Project Company",
+        "amount": "$250M",
+        "money": true,
+        "note": "300 million cubic metres of drinking water a year",
+        "text": "An Asian Infrastructure Investment Bank loan to the private project company that will build and run the National Water Carrier, alongside the DFC, the EBRD, the EIB, the IFC, Proparco and local banks. The project is to produce 300 million cubic metres of drinking water a year, 250 million of them for Amman, through a 438 km pipeline with a 281 MW solar plant. It serves the water standard.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2025/approved/jordan-aqaba-amman-water-desalination-and-conveyance-project-aawdcp.html"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "IFC equity in Catalyst MENA Climate Fund 2",
+        "detail": "Approved 13 March 2026 · Equity · Jordan, Egypt, Tunisia and Morocco",
+        "amount": "$25M",
+        "money": true,
+        "note": "Solar power, storage, energy efficiency and water",
+        "text": "IFC is investing up to US$25 million of equity in the second climate fund of Catalyst Investment Management, which invests in solar power, energy storage, energy efficiency and water projects, first in Jordan, Egypt, Tunisia and Morocco. It brings private equity to the energy and water standards.",
+        "by": [
+          "IFC",
+          "Catalyst Investment Management"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51169/catalyst-mena-climate-fund-2"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "EBRD financing for the Aqaba-Amman Water Desalination and Conveyance Project",
+        "detail": "Approved 25 February 2026 · Senior loan up to $475 million (€434 million) · B loan up to $45 million from the ILX Fund",
+        "amount": "$475M",
+        "money": true,
+        "note": "Concessional funds from Canada and Finland help keep water charges affordable",
+        "text": "An EBRD senior loan to the National Carrier Project Company, the private company that will build and run the National Water Carrier, with a B loan from the ILX Fund and concessional finance from Canada (US$30 million) and Finland (€7 million) that supports the affordability of water charges. The project is to desalinate 300 million cubic metres of Red Sea water a year at Aqaba and carry it 438 km to Amman, with a 281 MWp solar plant. It serves the water standard.",
+        "by": [
+          "EBRD"
+        ],
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-landmark-water-desalination-project-in-jordan.html"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "IFC financing for the Aqaba-Amman Water Desalination and Conveyance Project",
+        "detail": "Approved 19 February 2026 · Financing announced 26 November 2026 · Loan of $375 million and $32 million of risk management · $215 million mobilised from JICA and the OPEC Fund",
+        "amount": "$407M",
+        "money": true,
+        "note": "A 30-year concession with a 280 MW solar plant",
+        "text": "IFC financing for the private project company that will design, finance, build and run the desalination plant, the 438 km pipeline and a solar plant of about 280 MW under a 30-year concession, after which the assets pass to the Government. On 26 November 2026 IFC announced that Jordan had secured more than $6 billion for the project, including IFC’s $375 million loan and $215 million it mobilised from JICA and the OPEC Fund. It serves the water standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/47924/aqaba-amman-water-desalination-conveyance-aawdc"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "IFC financing for Safwa Islamic Bank",
+        "detail": "Approved 19 December 2025 · Signed 25 December 2025 · Invested 15 January 2026 · Five-year Islamic facility",
+        "amount": "$75M",
+        "money": true,
+        "note": "Small businesses and green buildings",
+        "text": "An IFC Islamic finance facility for Safwa Islamic Bank to lend to small and medium-sized enterprises and to climate projects, including green buildings, with a US$50 million trade finance line alongside. It serves the livelihood and shelter standards.",
+        "by": [
+          "IFC",
+          "Safwa Islamic Bank"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51575/safwa-loan"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$300M",
+        "money": true,
+        "title": "Jobs for Jordanians and Syrian refugees",
+        "text": "Approved by the World Bank Group’s Board in September 2016, on concessional terms through the Global Concessional Financing Facility and an exceptional IDA allocation.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2016/09/27/300-million-to-improve-employment-opportunities-for-jordanians-and-syrian-refugees"
+      },
+      {
+        "year": "2020",
+        "figure": "$1.3B",
+        "money": true,
+        "title": "A four-year IMF arrangement",
+        "text": "An Extended Fund Facility arrangement approved in March 2020 to support more inclusive growth, create jobs, especially for women and young people, and reduce poverty.",
+        "source": "International Monetary Fund",
+        "url": "https://www.imf.org/en/news/articles/2020/03/25/pr20107-jordan-imf-executive-board-approves-us-1-3-bn-extended-arrangement-under-the-eff"
+      },
+      {
+        "year": "2022",
+        "figure": "€200M",
+        "money": true,
+        "title": "First financing for Aqaba–Amman water",
+        "text": "A sovereign loan signed in December 2022: the first confirmed financing for Jordan’s largest ever water investment project, desalination at Aqaba and conveyance to Amman.",
+        "source": "European Investment Bank",
+        "url": "https://www.eib.org/en/press/all/2022-546-jordan-and-european-investment-bank-sign-eur-200-million-loan-for-aqaba-amman-water-desalination-and-conveyance-project"
+      },
+      {
+        "year": "2024",
+        "figure": "$700M",
+        "money": true,
+        "title": "Schools, skills and human capital",
+        "text": "Two programmes approved for education, health and social assistance; by 2029 one is expected to enrol 150,000 pupils in grades 1 to 3 in foundational skills programmes.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/jordan-us-700-million-to-boost-human-capital-and-strengthen-the-education-and-skills-sector"
+      },
+      {
+        "year": "2025",
+        "figure": "€500M",
+        "money": true,
+        "title": "Macro-financial assistance from the EU",
+        "text": "Memorandum of Understanding signed on 25 August 2025 for the fourth EU macro-financial assistance, up to €500 million, for public finance and social protection reforms.",
+        "source": "European Commission",
+        "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-and-jordan-take-important-step-towards-delivery-eu500-million-support-jordans-macro-financial-2025-08-25_en"
+      },
+      {
+        "year": "2026",
+        "figure": "$700M",
+        "money": true,
+        "title": "Private investment and jobs",
+        "text": "Development policy financing approved by the World Bank’s Board in June 2026, with reforms that enable private electricity transmission, generation and storage.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/world-bank-approves-us-700-million-in-financing-to-boost-private-investment-and-jobs-in-jordan"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "11.5m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "93 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A street in downtown Amman, Jordan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Jordan-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Jordan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "11.6%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Farmland in the Jordan Valley, Jordan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Jordan-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Jordan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Cities",
+        "figure": "93.2%",
+        "money": false,
+        "label": "Live in towns and cities",
+        "text": "Dense cities make every pipe, cable and clinic serve more people for each dollar spent.",
+        "alt": "The white stone hillside city of Amman, Jordan, at dusk",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Cities-Jordan-768x560.png"
+        ],
+        "tint": [
+          "#8A7FB8",
+          "#2E2850"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Cities-Jordan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "61 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Below the scarcity line of 1,000 cubic metres: every drop must be stored, treated and reused.",
+        "alt": "The Dead Sea shore, Jordan, salt formations and still water",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Jordan-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Jordan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "24.9%",
+        "money": false,
+        "label": "Of energy from renewables, 2021",
+        "text": "Sun, wind, water and biomass already carry part of the load; the rest is the opportunity.",
+        "alt": "A large solar park in the desert of Jordan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Jordan-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Jordan-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-12",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "AI leak detection for water networks",
+        "who": "Ministry of Water and Irrigation, Water Authority of Jordan and Miyahuna, with U.S. government funding",
+        "status": "Pilot",
+        "text": "The first project in the Kingdom to use AI to monitor water networks, detect leaks and reduce water losses; in pilot areas it has helped reduce network pressure.",
+        "source": "Jordan News Agency (Petra), 9 August 2026",
+        "url": "https://petra.gov.jo/en/news/water-digital-economy-ministers-review-ai-water-project"
+      },
+      {
+        "standard": "Education",
+        "name": "Siraj, an AI learning assistant",
+        "who": "Ministry of Education, under the National Council for Future Technology",
+        "status": "Rolling out",
+        "text": "An AI educational assistant for schools across the Kingdom, launched in 2025 to improve educational outcomes and now being built into the Ministry’s learning systems.",
+        "figure": "1M+",
+        "label": "students have interacted with Siraj since its launch",
+        "source": "Jordan News Agency (Petra), 21 May 2026",
+        "url": "https://petra.gov.jo/en/news/jordans-ai-education-platform-highlighted-at-global-forum-in-london"
+      },
+      {
+        "standard": "Education",
+        "name": "AI reading coach for primary pupils",
+        "who": "Ministry of Education, with Amira Learning",
+        "status": "Pilot",
+        "text": "An AI agent listens to pupils in grades 4 and 7 read aloud and gives immediate, personalised feedback, in a 12-week programme in primary schools across the Kingdom.",
+        "source": "Amira Learning, 29 January 2026",
+        "url": "https://www.prnewswire.com/news-releases/ministry-of-education-of-jordan-begins-transformative-national-literacy-initiative-using-amira-learning-302674057.html"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Jordan.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Habak",
+        "text": "A women-led hydroponics cooperative in Dhiban, south of Amman, that grows lettuce, herbs and vegetables without soil in 15 greenhouses, using up to 85% less water than traditional farming, and sells its produce through a food store in Amman; 27 women have been trained.",
+        "source": "The New Arab, 2025",
+        "url": "https://www.newarab.com/features/habak-jordans-first-women-led-hydroponics-cooperative"
+      },
+      {
+        "standard": "Food",
+        "name": "OrganicG",
+        "text": "A Jordanian social enterprise that turns agricultural and food waste into organic fertiliser; in 2025 it supported more than 600 farmers and diverted more than 2,000 tonnes of organic waste from landfill.",
+        "source": "Alfanar, 2026",
+        "url": "https://alfanar.org/resources/meet-our-next-cohort-of-social-enterprises-in-jordan"
+      },
+      {
+        "standard": "Energy",
+        "name": "Kawar Energy",
+        "text": "A Jordanian renewable energy company expanding its projects across the country. The EBRD lent it up to US$12.1 million in 2026, with an apprenticeship scheme alongside.",
+        "source": "EBRD, 2026",
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-kawar-energy-s-expansion-in-jordan.html"
+      },
+      {
+        "standard": "Education",
+        "name": "Little Thinking Minds",
+        "text": "An Arabic literacy company from Amman whose platform, I Read Arabic, is offered to schools, ministries of education and non-formal education, and reaches nearly half a million students in 10 countries; it is now part of Seesaw Learning.",
+        "source": "MIT Solve, 2026",
+        "url": "https://solve.mit.edu/articles/10-years-10-solvers-rama-kayyali-on-rethinking-arabic-literacy-and-20-years-of-edtech-evolution"
+      },
+      {
+        "standard": "Health",
+        "name": "Abdali Hospital",
+        "text": "A 200-bed private multi-specialty hospital in Amman, opened in 2019, with emergency, outpatient and inpatient care across most specialties. IFC arranged up to US$30 million for its completion and expansion in 2020.",
+        "source": "Abdali Hospital",
+        "url": "https://www.abdalihospital.com/node/223"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Microfund for Women",
+        "text": "The largest microfinance institution in Jordan, serving more than 120,000 clients through 63 branches, 45 of them outside Amman, with a focus on women-led businesses. The EBRD, the EU and the Green Climate Fund lent it US$4 million for green lending in 2025.",
+        "source": "EBRD, 2025",
+        "url": "https://ebrd.com/home/news-and-events/news/2025/ebrd--eu-and-gcf-boost-access-to-green-finance-for-micro-and-sma.html"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 37.8,
+    "set_by": "Education",
+    "gap": "62%",
+    "gap_text": "Of Jordanian children could not read a simple text by the end of primary school in 2021.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 87.8,
+      "display": "87.8%",
+      "note": "Lenient measure: 12.2% are undernourished; food insecurity experience is not published",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=JO"
+    },
+    {
+      "name": "Water",
+      "value": 89.0,
+      "display": "89%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=JO"
+    },
+    {
+      "name": "Shelter",
+      "value": 80.1,
+      "display": "80.1%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=JO"
+    },
+    {
+      "name": "Energy",
+      "value": 100.0,
+      "display": "100",
+      "note": "100% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=JO"
+    },
+    {
+      "name": "Education",
+      "value": 37.8,
+      "display": "37.8",
+      "note": "37.8% of children read a simple text by the end of primary school; 2021",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=JO"
+    },
+    {
+      "name": "Health",
+      "value": 74.0,
+      "display": "74",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~JOR"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 84.3,
+      "display": "84.3%",
+      "note": "Above the national poverty line; 15.7% live below it, dated",
+      "source": "National statistics, 2018",
+      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=JO"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-11-30",
+      "label": "30 Nov 2026",
+      "title": "Signing of Japanese ODA Loan Agreement with Jordan: Contributing to economic stability and development efforts through strengthening the foundation for private sector-led economic growth",
+      "highlight": "",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20261127_11.html",
+      "source": "JICA",
+      "dn": 159,
+      "dn_title": "Jordan signs JPY 48 billion JICA loan to back private sector-led growth reforms",
+      "dn_figure": "JPY 48bn"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "26 Nov 2026",
+      "title": "Global Financing Coalition Finances a Water Project Worth Over $6 Billion to Transform Jordan’s Water Security",
+      "highlight": "$6 Billion",
+      "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf",
+      "source": "IFC",
+      "dn": 58,
+      "dn_title": "Jordan raises more than $6 billion to carry the Red Sea to Amman",
+      "dn_figure": "$6bn+",
+      "dn_an": 12
+    },
+    {
+      "date": "2026-11-23",
+      "label": "23 Nov 2026",
+      "title": "EBRD lends up to US$55 million and EU grants €11.4 million to expand Jordan’s Shallala wastewater plant for up to 242,000 people",
+      "highlight": "US$55 million",
+      "url": "https://news.fundsforngos.org/2026/11/23/ebrd-eu-strengthen-jordan-shallala-water-security-55m-11-4m/",
+      "source": "fundsforNGOs News",
+      "dn": 104,
+      "dn_title": "EBRD lends Jordan up to US$55 million to expand the Shallala wastewater plant",
+      "dn_figure": "US$55m"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "17 Nov 2026",
+      "title": "Jordan raises $564m through 1st municipal sukuk issuance",
+      "highlight": "$564m",
+      "url": "https://www.arabnews.com/finance/jordan-raises-564m-through-1st-municipal-sukuk-issuance-3012478",
+      "source": "Arab News"
+    },
+    {
+      "date": "2026-11-04",
+      "label": "4 Nov 2026",
+      "title": "IMF, Jordan Reach Deal Unlocking $294 Million in Funding",
+      "highlight": "$294 Million",
+      "url": "https://www.jordannews.jo/Section-112/Economy/IMF-Jordan-Reach-Deal-Unlocking-294-Million-in-Funding-58436",
+      "source": "Jordan News"
+    },
+    {
+      "date": "2026-11-03",
+      "label": "3 Nov 2026",
+      "title": "World Bank Grant to Expand Sanad and Develop AI Apps",
+      "highlight": "",
+      "url": "https://www.jordannews.jo/Section-113/All/World-Bank-Grant-to-Expand-Sanad-and-Develop-AI-Apps-58402",
+      "source": "Jordan News"
+    },
+    {
+      "date": "2026-10-12",
+      "label": "12 Oct 2026",
+      "title": "Jordan approves ‘landmark’ $564m sukuk for Greater Amman Municipality",
+      "highlight": "$564m",
+      "url": "https://www.arabnews.com/finance/jordan-approves-landmark-564m-sukuk-for-greater-amman-municipality-3005888",
+      "source": "Arab News"
+    },
+    {
+      "date": "2026-09-23",
+      "label": "23 Sep 2026",
+      "title": "US Approves $1 Billion Loan for Jordan Water Project",
+      "highlight": "$1 Billion",
+      "url": "https://www.jordannews.jo/Section-109/News/US-Approves-1-Billion-Loan-for-Jordan-Water-Project-56451",
+      "source": "Jordan News"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-03T04:19Z",
+  "reviewed": "2026-11-30T07:21Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/jo.svg",
+      "alt": "The flag of Jordan: three horizontal stripes of black, white and green, with a red triangle at the hoist carrying a white seven-pointed star",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The black iris",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/jordan-black-iris.svg",
+      "alt": "A black iris, three upright standards above three drooping falls, on a stem between two leaves, engraved in gold on deep teal",
+      "source": "Central Bank of Jordan, 2024",
+      "url": "https://cbj.gov.jo/ebv4.0/root_storage/en/eb_list_page/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%B3%D9%83%D9%88%D9%83%D8%A7%D8%AA_%D8%A7%D9%84%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86%D9%8A%D8%A9_(%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A).pdf"
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The Hashemite Crown",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/jordan-crown.svg",
+      "alt": "The Royal Hashemite Crown from the coat of arms, topped by the tip of a spear, with five lotus flowers resting on its base, engraved in gold on deep teal",
+      "source": "The Royal Hashemite Court, 2026",
+      "url": "https://rhc.jo/en/coat-of-arms"
+    },
+    {
+      "kicker": "1946",
+      "title": "25 May",
+      "mark": "25"
+    }
+  ],
+  "brief": {
+    "about": "The Jordan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Jordan Blueprint · In brief",
+    "heading": "Capital for water and jobs. Education still out of reach.",
+    "text": "Jordan finances its development with steady partners: in September 2016 the World Bank Group approved $300 million on concessional terms to improve employment opportunities for Jordanians and Syrian refugees; in December 2022 the European Investment Bank signed €200 million, the first confirmed financing for Jordan’s largest ever water investment project; and in June 2026 the World Bank approved US$700 million for private investment and jobs. 100% cook with clean fuels and technology, and 89% have safely managed drinking water (2024). Education is furthest from reach: 37.8% of children read a simple text by the end of primary school (2021). The Blueprint: finance built on Jordan’s sun, its cities and its young people can make every child a reader.",
+    "link": {
+      "text": "The Data Room for Jordan",
+      "url": "https://perfectnations.com/blueprints/jordan/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2016 ($300 million loan and credit on concessional terms through the Global Concessional Financing Facility, approved by the Board on 27 September 2016)",
+        "url": "https://www.worldbank.org/en/news/press-release/2016/09/27/300-million-to-improve-employment-opportunities-for-jordanians-and-syrian-refugees"
+      },
+      {
+        "text": "European Investment Bank, 2022 (the EUR 200 million sovereign loan, the first confirmed financing for Jordan’s largest ever water investment project)",
+        "url": "https://www.eib.org/en/press/all/2022-546-jordan-and-european-investment-bank-sign-eur-200-million-loan-for-aqaba-amman-water-desalination-and-conveyance-project"
+      },
+      {
+        "text": "World Bank, 2026 (US$700 million Jordan Growth and Competitiveness Development Policy Financing II, approved by the Board of Executive Directors, June 2026)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/world-bank-approves-us-700-million-in-financing-to-boost-private-investment-and-jobs-in-jordan"
+      },
+      {
+        "text": "World Bank, 2021 (children who read a simple text by the end of primary school)",
+        "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=JO"
+      }
+    ],
+    "checked": "2026-12-12"
+  }
+}

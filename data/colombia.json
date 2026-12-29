@@ -1,0 +1,939 @@
+{
+  "nation": "Colombia",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Andres Mejia",
+    "role": "Nation Steward of Colombia"
+  },
+  "population": 53425635,
+  "hero": {
+    "lead": "A nation of 53.4 million on two oceans, more than half of it forest, whose essential health care scores 82 out of 100 and whose first metro line is rising over Bogota.",
+    "stats": [
+      {
+        "value": "53.4m",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "82",
+        "label": "Essential health care, WHO index"
+      },
+      {
+        "value": "$530M",
+        "label": "For the Bogota Metro, 2025"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Finance arranged before the shock arrives.",
+    "record": [
+      {
+        "value": "61.2%",
+        "money": false,
+        "text": "Public sector gross debt, share of GDP, 2024",
+        "source": "IMF, 2025",
+        "url": "https://www.imf.org/en/news/articles/2025/09/30/pr25320-imf-executive-board-concludes-2025-article-iv-consultation-with-colombia"
+      },
+      {
+        "value": "$530M",
+        "money": true,
+        "text": "Bogota Metro Line 1: Viaduct, stations and 23 trains",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/05/banco-mundial-respalda-la-fase-de-construccion-mas-importante-del-metro-de-bogota"
+      },
+      {
+        "value": "COP 1.3T",
+        "money": true,
+        "text": "Bogota Metro Line 1: a BNP Paribas loan to the District, guaranteed by MIGA from October 2026",
+        "source": "MIGA, 2026",
+        "url": "https://www.miga.org/project/district-bogota-metro-line-1-0"
+      },
+      {
+        "value": "$200M",
+        "money": true,
+        "text": "Cat DDO IV, additional financing: budget support after the 10 August 2026 earthquake",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-provides-additional-financing-to-support-colombia-earthquake"
+      },
+      {
+        "value": "$100M",
+        "money": true,
+        "text": "Bogota water and sewerage: 203,500 new sewer connections expected by 2028",
+        "source": "IDB Invest, 2025",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-finances-modernization-water-and-sanitation-systems-bogota"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Global bonds, three new lines",
+        "detail": "Issued October 2026 · 5 years at 7.000% · 10 years at 7.625% · 30 years at 8.125%",
+        "amount": "$5.2B",
+        "money": true,
+        "note": "$2.2bn, $2.0bn and $1.0bn; closes the 2026 programme",
+        "text": "Three new dollar bonds of five, ten and thirty years that finance the 2026 national budget, the Ministry of Finance said. Larger than January’s $4.95 billion sale.",
+        "by": [
+          "Ministry of Finance and Public Credit of Colombia"
+        ],
+        "url": "https://www.minhacienda.gov.co/w/bonos-globales-usd-5200-millones-presupuesto-general-nacion"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Global bonds 2029, 2031 and 2033",
+        "detail": "Issued 13 January 2026 · 2029 at 5.375% · 2031 at 6.125% · 2033 at 6.500%",
+        "amount": "$4.95B",
+        "money": true,
+        "note": "Orders of about $23.2 billion from more than 290 investors",
+        "text": "Three dollar bonds, $2.0 billion, $1.475 billion and $1.475 billion, at an average coupon of 5.93%. They covered much of the Government’s financing need for 2026.",
+        "by": [
+          "Ministry of Finance and Public Credit of Colombia"
+        ],
+        "url": "https://www.minhacienda.gov.co/documents/d/portal/comunicado-emision-de-bonos-ene-13-2026?download=true"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Bogota international green bond",
+        "detail": "Announced 27 November 2025 · COP 2.3 trillion · IFC and CAF as anchor investors",
+        "amount": "$600M",
+        "money": true,
+        "note": "The city’s first international green bond",
+        "text": "Finances the Bogota Metro, the San Cristobal and Potosi cable cars and the new Calle 13 TransMilenio corridor. Demand reached COP 3.1 trillion, 93.4% of it from international investors.",
+        "by": [
+          "District of Bogota",
+          "IFC",
+          "CAF"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/bogot-leads-the-way-in-sustainable-finance-with-historic-green-bond-backed-by-ifc-"
+      },
+      {
+        "cat": "multi",
+        "status": "Effective",
+        "tone": "active",
+        "name": "MIGA guarantee for the Bogota Metro Line 1 loan",
+        "detail": "Effective 16 October 2026 · Non-honoring of sub-sovereign financial obligations · Up to 95% of principal and interest · Up to 10 years",
+        "amount": "COP 2.78T",
+        "money": true,
+        "note": "Covers a BNP Paribas loan of up to COP 1.3 trillion to the District",
+        "text": "MIGA guarantees a senior unsecured loan of up to COP 1,300 billion from BNP Paribas to Bogotá, Distrito Capital, for Metro Line 1, against the District not honoring its financial obligations. The guarantee, of up to COP 2,783 billion, covers up to 95% of principal and interest and related financing costs.",
+        "by": [
+          "MIGA",
+          "BNP Paribas",
+          "District of Bogota"
+        ],
+        "url": "https://www.miga.org/project/district-bogota-metro-line-1-0"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Fourth Disaster Risk Management DPL with a Cat DDO (Cat DDO IV), additional financing",
+        "detail": "Approved 24 September 2026 · IBRD · Contingent financing",
+        "amount": "$200M",
+        "money": true,
+        "note": "Budget support after the 10 August earthquake",
+        "text": "Adds to the contingent line arranged in February 2025, so help reaches communities fast.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-provides-additional-financing-to-support-colombia-earthquake"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "granted",
+        "name": "Vida Amazonía: Connectivity, Conservation and Sustainable Management of Forests in Colombian Amazon Landscapes",
+        "detail": "Approved 15 May 2026 · Global Environment Facility grant · World Bank · 36 municipalities in 10 departments",
+        "amount": "$24.28M",
+        "money": true,
+        "note": "A grant; more than 48,000 people to benefit, 45% of them women",
+        "text": "Protects and restores more than 8 million hectares of high-biodiversity land, with community forest management on 5.1 million hectares and land and water use planning for ecological corridors. It builds a biodiversity economy of community forestry, sustainable tourism and environmental monitoring, so that forest communities earn a livelihood from standing forest.",
+        "by": [
+          "World Bank",
+          "Global Environment Facility"
+        ],
+        "url": "https://www.bancomundial.org/es/news/press-release/2026/05/18/banco-mundial-apoya-empleos-conservacion-desarrollo-sostenible-en-la-amazonia-colombiana"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Support to the Bogota Metro Line 1 Project, Series 2",
+        "detail": "Approved 5 December 2025 · IBRD",
+        "amount": "$530M",
+        "money": true,
+        "note": "Viaduct, stations and 23 trains",
+        "text": "Funds the heaviest construction phase ahead of opening in 2028.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/05/banco-mundial-respalda-la-fase-de-construccion-mas-importante-del-metro-de-bogota"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Program for Results to Scale up Multipurpose Cadaster Implementation",
+        "detail": "Approved 18 November 2025 · IBRD loan · Program-for-Results",
+        "amount": "$100M",
+        "money": true,
+        "note": "Land records, paid on verified results",
+        "text": "Extends the national cadaster and modernises geospatial data, so that land records serve planning, risk management and property tax, and owners can exercise their land rights. Women and vulnerable communities are trained for cadaster work.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/18/el-banco-mundial-apoya-la-ampliacion-del-catastro-multiproposito-en-colombia"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Equitable and Green Path Development Policy Financing II",
+        "detail": "Approved 20 February 2025 · IBRD loan · Second of a series of two",
+        "amount": "$700M",
+        "money": true,
+        "note": "Fiscal, social and climate reforms",
+        "text": "Supports better targeting of social programmes, lower fossil fuel subsidies, access to credit and services for vulnerable groups, and the protection of strategic ecosystems and clean energy.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/20/el-banco-mundial-reitera-su-apoyo-al-desarrollo-equitativo-y-sostenible-de-colombia"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Fourth Disaster Risk Management DPL with a Cat DDO (Cat DDO IV)",
+        "detail": "Approved 6 February 2025 · IBRD · Contingent financing",
+        "amount": "$200M",
+        "money": true,
+        "note": "The fourth Cat DDO with Colombia",
+        "text": "A contingent credit line that Colombia can draw, in part or in full, after high-impact natural or epidemiological events, as bridge financing. The three before it were drawn in 2011 for La Niña, in 2020 for COVID-19 and in 2022 for La Niña. It brings climate change and resilience into health, transport and tourism.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/06/colombia-tendra-acceso-a-recursos-del-banco-mundial-para-la-gestion-de-riesgo-de-desastres-y-salud-publica"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Programmatic policy-based loan for energy security and the power sector",
+        "detail": "Approved November 2026 · IDB · Programmatic Policy-Based Loan · 20 years · 5.5 years’ grace · SOFR-based rate",
+        "amount": "$450M",
+        "money": true,
+        "note": "Conditions for 24 GW of new capacity",
+        "text": "Supports reforms that encourage private investment in power generation and transmission and create a single fund, FONENERGÍA, for rural electrification. About 1.3 million households that lack electricity are expected to benefit.",
+        "by": [
+          "IDB"
+        ],
+        "url": "https://www.iadb.org/en/news/colombia-strengthen-energy-security-and-financial-sustainability-its-power-sector-idb-support"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "CAF approvals for five projects",
+        "detail": "Announced 2 October 2026 · Five loans and credit lines",
+        "amount": "$1.25B",
+        "money": true,
+        "note": "National and city projects, with Medellin",
+        "text": "Up to $300 million for the Metro de Medellin, $250 million for Medellin’s development plan, a $150 million contingent credit line for reconstruction after the earthquake, $200 million for the La Dorada–Chiriguana rail corridor under a public-private partnership, and $350 million for the blue economy, biodiversity and sustainable finance.",
+        "by": [
+          "CAF"
+        ],
+        "url": "https://www.caf.com/es/actualidad/noticias/caf-aprueba-usd-1250-millones-para-cinco-proyectos-estrategicos-en-colombia/"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "CAF approvals for Colombia’s sustainable development",
+        "detail": "Approved June 2025 · Climate action $350m · Mental health $150m · Aerocivil $240m",
+        "amount": "$1.44B",
+        "money": true,
+        "note": "Three credit agreements signed, $740 million of the total",
+        "text": "Approved by CAF’s board of directors: support for climate action, sustainability and biodiversity, wider access to mental health services, and the investment plan of the civil aviation authority.",
+        "by": [
+          "CAF"
+        ],
+        "url": "https://www.caf.com/en/currently/news/caf-approves-historic-financing-of-usd-144-billion-for-colombias-sustainable-development/"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Urban Climate Resilience Program, Bogota",
+        "detail": "Announced 27 October 2026 · Results-based loan from KfW, tied to 11 results · Up to €3 million in German grants",
+        "amount": "€70M",
+        "money": true,
+        "note": "Plus up to €3 million of grants, at no cost to the city’s budget",
+        "text": "A results-based loan that prepares Bogota for dry spells, high temperatures and intense rainfall: the restoration of 1,300 hectares of ecosystems, tree planting, better parks and public spaces, and the design of sustainable urban drainage in 21 priority areas. The grants fund studies, technology, information systems and technical capacity.",
+        "by": [
+          "KfW",
+          "District of Bogota"
+        ],
+        "url": "https://bogota.gov.co/internacional/2026-10/bogota-climate-resilience-boosted-eu70m-kfw-loan-and-german-grants"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Banco de Bogota credit for small and medium-sized firms",
+        "detail": "Announced 21 October 2026 · Committed tranche of up to $50 million · Uncommitted tranche of up to $20 million",
+        "amount": "$70M",
+        "money": true,
+        "note": "About $80 million more expected from other investors",
+        "text": "Widens credit for micro, small and medium-sized firms that want to grow, modernise, raise productivity and start new projects. Technical assistance supports an ecosystem credit programme in the Colombian Amazon for the conservation and protection of ecosystems.",
+        "by": [
+          "IDB Invest",
+          "Banco de Bogota"
+        ],
+        "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-y-banco-de-bogota-anuncian-financiamiento-por-us70-millones-para-impulsar-el"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Banco Union subordinated financing for older adults",
+        "detail": "Announced 10 September 2026 · Subordinated financing in Colombian pesos · A committed and an uncommitted tranche of up to COP 20,000 million each",
+        "amount": "COP 40B",
+        "money": true,
+        "note": "About $13 million; credit for retired older adults",
+        "text": "Strengthens Banco Union’s capital base so that it can lend more to retired older adults and bring them into the financial system, through its credit portfolio for the “silver economy”.",
+        "by": [
+          "IDB Invest",
+          "Banco Union"
+        ],
+        "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-y-banco-union-impulsan-el-acceso-servicios-financieros-para-adultos-mayores-en"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Banco de Bogota financing package",
+        "detail": "Announced 26 May 2026 · About 50% sustainable construction · 30% SMEs · 20% transition finance",
+        "amount": "$150M",
+        "money": true,
+        "note": "Up to $150 million",
+        "text": "Lends for certified green buildings that use less water and energy, for small firms that create jobs, and for upgrades that cut emissions, with a UK-backed green construction incentive.",
+        "by": [
+          "IFC",
+          "Banco de Bogota"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-and-banco-de-bogot-announce-financing-package-to-create-jobs-and-boost-sustain"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Habi structured line of credit",
+        "detail": "signed 11 February 2026 (IDB Invest project 15365-01, in implementation) · approved 12 December 2025 · announced 3 March 2026 · a committed tranche of up to US$25 million disbursed in Colombian pesos and an uncommitted tranche for the same amount",
+        "amount": "$50M",
+        "money": true,
+        "note": "Up to $50 million, housing for low and middle incomes. Moved from Announced to Signed on 25 December 2026; approval and signing dates from IDB Invest’s project page 15365-01; the release of 3 March 2026: https://idbinvest.org/en/news-media/idb-invest-and-habi-drive-housing-access-colombia",
+        "text": "Finances the purchase and management of homes on Habi’s platform for low- and middle-income families, and an alternative credit score for a new mortgage line for women, young people and others with little access to credit.",
+        "by": [
+          "IDB Invest",
+          "Habi"
+        ],
+        "url": "https://idbinvest.org/en/projects/habi-structured-line-credit-colombia"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Davivienda sustainability-linked bond for housing",
+        "detail": "Signed 5 December 2025 · approved 1 December 2025 · sustainability-linked bond subscribed by IDB Invest · USD $ 79,898,800 on the IDB Invest project page (15512-01)",
+        "amount": "COP 300B",
+        "money": true,
+        "note": "IDB Invest subscribes COP 300,000 million; the bond follows ICMA principles, with up to $800,000 of performance-based financing from the IKI-LAC fund (IDB Invest release, 23 February 2026)",
+        "text": "IDB Invest subscribes a sustainability-linked bond of Banco Davivienda, to widen access to affordable and sustainable homes in Colombia. It also advises on the bond’s framework and targets and supports capacity building in the construction sector.",
+        "by": [
+          "IDB Invest",
+          "Davivienda"
+        ],
+        "url": "https://idbinvest.org/en/projects/davivienda-slb-bond-strengthen-banks-sustainable-business-strategy-colombia"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Bogota Water and Sewerage Company (EAAB), corporate loan",
+        "detail": "Announced 19 December 2025 · Senior corporate loan · Colombian pesos · signed 24 November 2025, approved 9 July 2024 (IDB Invest project 14722-01, in implementation) · loan and guarantee, 12 years",
+        "amount": "$100M",
+        "money": true,
+        "note": "Up to $100 million equivalent, for water and sewer connections. Moved from Announced to Signed on 24 December 2026: IDB Invest’s project page gives approval 07/09/2024, signing 11/24/2025, status In implementation, investment type Loan & Guarantee, a period of 12 years and a financing amount of USD $ 94,065,300, named here: https://idbinvest.org/en/projects/eaab-water-and-sanitation-capex-program-bogota",
+        "text": "Supports EAAB’s investment plan: water supply, wider sewer networks and resilience to extreme rainfall, with more than 206,000 new water connections and 203,500 sewer connections expected by 2028. It improves water and sanitation for more than 9.5 million people; safely managed sanitation sets Colombia’s Coverage.",
+        "by": [
+          "IDB Invest",
+          "EAAB"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-finances-modernization-water-and-sanitation-systems-bogota"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Buga–Loboguerrero–Buenaventura road, sustainability-linked loan",
+        "detail": "Signed 11 August 2025 · Colombian pesos · Part of a package of about $904 million",
+        "amount": "$220M",
+        "money": true,
+        "note": "Terms tied to lower emissions and more women in the workforce",
+        "text": "Improves and maintains the road from the interior to Buenaventura, the nation’s largest port, which carries 44% of its trade. A concession awarded to SACYR in 2022.",
+        "by": [
+          "IFC",
+          "SACYR"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-firma-pr-stamo-vinculado-a-sostenibilidad-por-us-220-millones-para-financiar-e/ifc-signs-us-220-million-sustainability-linked-loan-to-finance-colombia-s-strategi"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Credifamilia social housing securitization",
+        "detail": "signed 14 July 2025 (IDB Invest project 14563-01) · approved 25 March 2025 · announced 24 July 2025 · status in implementation · Senior securities in UVR issued by Titularizadora Colombiana · First operation of a programme of up to COP 250 billion",
+        "amount": "COP 79.84B",
+        "money": true,
+        "note": "About $19.6 million, for social housing mortgages. Approval, signing and status from IDB Invest’s project page, which gives a financing amount of USD $19,302,500, a first issuance of up to COP80 billion and a securitization program of up to COP300 billion; the release of 24 July 2025 gives up to COP 79.84 billion and a programme of up to COP 250 billion (https://www.idbinvest.org/en/news-media/idb-invest-expands-access-housing-colombia-low-income-families). Moved from Announced to Signed on 22 December 2026",
+        "text": "IDB Invest finances senior securities backed by Credifamilia’s mortgage loans, so that Credifamilia can lend again for social and priority-interest housing (VIS and VIP) and for remodelling and upgrading such homes.",
+        "by": [
+          "IDB Invest",
+          "Credifamilia"
+        ],
+        "url": "https://idbinvest.org/en/projects/titularizadora-colombiana-social-mortgage-backed-security"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Shangri-La solar plant, Tolima",
+        "detail": "Announced 10 September 2024 · Senior secured loan · With Bancolombia",
+        "amount": "COP 473.77B",
+        "money": true,
+        "note": "About $113 million; 201 MWp",
+        "text": "Finances the Shangri-La solar photovoltaic plant in Tolima, 201 MWp, which contributes 160 MWac to the national grid. The plant is developed by Atlas Renewable Energy.",
+        "by": [
+          "IDB Invest",
+          "Bancolombia",
+          "Atlas Renewable Energy"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-bancolombia-and-atlas-renewable-energy-announce-investment-boost-colombias"
+      },
+      {
+        "cat": "regional",
+        "status": "Issued",
+        "tone": "active",
+        "name": "IDB Invest sustainability bond in Colombian pesos, 11.25% due 2029",
+        "detail": "issued 8 November 2023, the settlement date (release of 10 November 2023) · five years · 11.25%, denominated in COP, settled in USD · due 16 January 2029 · listed on the London Stock Exchange · lead manager HSBC Bank plc · sole investor Record Emerging Market Sustainable Finance Fund",
+        "amount": "COP 82,000,000,000",
+        "money": true,
+        "note": "About $20 million at issue, as IDB Invest writes it; IDB Invest’s inaugural sustainability bond in Colombian pesos and its first issuance dedicated to funding local currency projects. Amount at issue; the amount outstanding today is not stated in a source read",
+        "text": "A sustainability bond of IDB Invest whose proceeds fund green and social projects in Colombia, among them inclusive finance, transport, renewable energy and telecommunications. It falls due on 16 January 2029 and serves the livelihood and energy standards.",
+        "by": [
+          "IDB Invest",
+          "HSBC"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-issues-local-currency-bond-finance-green-and-social-projects-colombia"
+      },
+      {
+        "cat": "regional",
+        "status": "Issued",
+        "tone": "active",
+        "name": "IDB Invest social bond in Colombia, 9.5896% due 2028",
+        "detail": "announced 9 September 2025 · IDB Invest’s first bond issuance in Colombia, a social bond under its Sustainable Debt Framework · three-year tenor · 9.5896% · issue price 100.03% · settlement 10 September 2025 · due 10 September 2028 · listed on the Colombian Stock Exchange (bvc) · lead arranger Credicorp; Itaú common representative",
+        "amount": "COP 100 billion",
+        "money": true,
+        "note": "The page gives two amounts: COP 100 billion (approximately US$25 million) in the text, COP 100 million in the opening line, and COP 100,000,000 in the issuance table; the line uses the text. The table brackets the settlement and maturity dates. Amount at issue",
+        "text": "A social bond of IDB Invest in the Colombian market whose proceeds strengthen small and medium-sized enterprises and formal jobs in Colombia. It falls due on 10 September 2028 and serves the livelihood standard.",
+        "by": [
+          "IDB Invest",
+          "Credicorp"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invests-first-bond-issuance-colombia-aims-boost-financing-small-businesses"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Wimke solar park, La Guajira, IDB Invest project finance",
+        "detail": "signed 30 October 2026 (approved 26 October 2026; IDB Invest project 16201-01) · announced 30 November 2026 · IDB Invest $30 million: a $25 million loan with a tenor of up to 15 years and a Colombian peso loan of about $5 million equivalent with a tenor of up to 14 years · about $37.5 million from Bancolombia · borrower Parque Solar Fotovoltaico Wimke S.A.S. E.S.P. · 99.5 MWp (76 MWac) in San Juan del Cesar",
+        "amount": "$30 million",
+        "money": true,
+        "note": "IDB Invest’s project page gives a financing amount of USD $ 29,221,700 and names the sponsor as Zelestra Colombia; the release names the developer as Krelo, an energy platform acquired by Promigas. Total estimated investment $90 million: https://idbinvest.org/en/projects/parque-solar-fotovoltaico-wimke-sas",
+        "text": "IDB Invest and Bancolombia finance the construction and operation of a 99.5 MWp solar park in La Guajira that feeds Colombia’s national grid. It serves the energy standard.",
+        "by": [
+          "IDB Invest",
+          "Bancolombia",
+          "Krelo"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-strengthens-energy-security-colombia-wimke-solar-park"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "MIGA guarantee for the second Barranquilla development plan loan",
+        "detail": "signed, effective 22 July 2026 (project 17140-02; board approval 26 April 2023) · Non-Honoring of Sub-Sovereign Financial Obligations (NH-SSFO) coverage · guarantee holder JPMorgan Chase Bank, N.A. · a 10-year non-shareholder loan to Distrito Especial, Industrial y Portuario de Barranquilla · for infrastructure sub-projects of the city’s development plans, among them education, healthcare, housing, transportation and flood infrastructure",
+        "amount": "US$272.72 million",
+        "money": true,
+        "note": "The page header gives a guarantee amount of $228.88 million; the description gives the signed US$272.72 million, which the line uses",
+        "text": "MIGA guarantees a JPMorgan Chase loan to the District of Barranquilla, against the District not honoring its financial obligations, for schools, health, housing, transport and flood works under its development plans. It serves the education, health and shelter standards.",
+        "by": [
+          "MIGA",
+          "JPMorgan Chase Bank",
+          "District of Barranquilla"
+        ],
+        "url": "https://www.miga.org/project/soy-barranquilla-project-colombia-barranquilla-otro-nivel-plan-de-desarrollo-second-loan"
+      },
+      {
+        "cat": "regional",
+        "status": "Issued",
+        "tone": "active",
+        "name": "IDB Invest social bond in Colombia, 12.48% due 2029",
+        "detail": "announced 8 October 2026 · IDB Invest’s second bond in Colombia, in social format under its Sustainable Debt Framework · three-year tenor · 12.48% · issue price 100.038% · book closed 23 September 2026 · settlement 24 September 2026 · due 23 September 2029 · listed on the Colombian Stock Exchange (BVC) · placement agent Credicorp",
+        "amount": "COP 76.5 billion",
+        "money": true,
+        "note": "Amount at issue (approximately $24 million, as the release gives it). Investors: insurance companies 61%, investment funds 33%, trusts and consortia 6%. Found during the watch, not on record",
+        "text": "A social bond of IDB Invest in the Colombian market whose proceeds finance projects with high social impact, particularly small and medium-sized enterprises. It falls due on 23 September 2029 and serves the livelihood standard.",
+        "by": [
+          "IDB Invest",
+          "Credicorp"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-issues-second-bond-colombia-finance-high-social-impact-projects"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2018",
+        "figure": "$400M",
+        "money": true,
+        "title": "Earthquake insurance from the bond market",
+        "text": "For the first time, Colombia went to the capital markets to insure against natural disasters: three years of earthquake cover, within $1.36 billion for four nations.",
+        "source": "World Bank, 2018",
+        "url": "https://www.worldbank.org/en/news/press-release/2018/02/07/world-bank-affirms-position-as-largest-sovereign-risk-insurance-provider-with-multi-country-earthquake-bond"
+      },
+      {
+        "year": "2020",
+        "figure": "$17.2B",
+        "money": true,
+        "title": "A credit line for the pandemic",
+        "text": "As COVID-19 hit harder than expected, the IMF raised Colombia’s Flexible Credit Line to 600% of its quota; Colombia meant to draw part of it for budget support.",
+        "source": "IMF, 2020",
+        "url": "https://www.imf.org/en/news/articles/2020/09/25/pr20300-colombia-imf-executive-board-approves-augmentation-of-the-flexible-credit-line"
+      },
+      {
+        "year": "2021",
+        "figure": "COP 750B",
+        "money": true,
+        "title": "First sovereign green bonds in pesos",
+        "text": "Colombia’s first sovereign green bonds, ten-year TES sold at home in pesos, drew bids of COP 2.3 trillion, 4.61 times the amount first offered.",
+        "source": "Ministry of Finance and Public Credit, 2021",
+        "url": "https://www.irc.gov.co/documents/d/guest/boletin_055_bonos_verdes_colocacion"
+      },
+      {
+        "year": "2025",
+        "figure": "$200M",
+        "money": true,
+        "title": "Disaster money arranged in advance",
+        "text": "The fourth World Bank contingent credit line with Colombia, ready to disburse after a disaster or epidemic; the three before it paid out for La Niña and COVID-19.",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/06/colombia-tendra-acceso-a-recursos-del-banco-mundial-para-la-gestion-de-riesgo-de-desastres-y-salud-publica"
+      },
+      {
+        "year": "2026",
+        "figure": "$200M",
+        "money": true,
+        "title": "Fast money after the earthquake",
+        "text": "After the earthquake of 10 August, with the 2025 line fully disbursed, the World Bank Group approved $200 million more in budget support for reconstruction.",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-provides-additional-financing-to-support-colombia-earthquake"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "53.4m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "79 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A busy street in Medellin, Colombia",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Colombia-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Colombia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "36.5%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Coffee farms on the steep green slopes of the Colombian coffee region",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Colombia-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Colombia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "53.7%",
+        "money": false,
+        "label": "Of land under forest",
+        "text": "Standing forest holds the water, soil and carbon that the world will pay to keep.",
+        "alt": "Amazon rainforest in southern Colombia, river through the canopy",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Colombia-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Colombia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "41,459 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Enough to supply every home, once it is stored, treated and piped.",
+        "alt": "A waterfall in the Colombian Andes",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Colombia-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Colombia-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "67%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "Sun, wind, water and biomass already carry part of the load; the rest is the opportunity.",
+        "alt": "A hydropower reservoir in the mountains of Antioquia, Colombia",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Colombia-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Colombia-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-07",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "AI recommender on Colombia Aprende",
+        "who": "Ministry of National Education",
+        "status": "In use",
+        "text": "The national education portal’s AI suggests teaching routes and resources by level, subject and grade, drawn only from content the Ministry has validated.",
+        "source": "Ministry of National Education, 6 May 2025",
+        "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/424299:Colombia-Aprende-se-transforma-El-portal-educativo-del-pais-ingresa-a-la-era-de-la-Inteligencia-Artificial-para-revolucionar-la-ensenanza-y-el-aprendizaje"
+      },
+      {
+        "standard": "Enablers",
+        "name": "AI maps for the land cadastre",
+        "who": "National Planning Department (DNP), with UNDP",
+        "status": "Pilot",
+        "text": "An algorithm reads IGAC orthoimages of Boyacá to detect roads, buildings, fences, walls and blocks for cadastre updates, in place of manual digitising.",
+        "figure": "70% to 94%",
+        "label": "detection accuracy",
+        "source": "National Planning Department, September 2023",
+        "url": "https://www.dnp.gov.co/Prensa_/Noticias/Paginas/con-inteligencia-artificial-el-dnp-apoya-el-proceso-de-actualizacion-del-catastro-multiproposito.aspx"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Colombia.",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "Bogota Water and Sewerage Company (EAAB)",
+        "text": "Colombia’s largest water and sanitation utility, with 19,000 km of networks and seven treatment plants; it expects more than 206,000 new water connections and 203,500 sewer connections by 2028.",
+        "source": "IDB Invest, 2025",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-finances-modernization-water-and-sanitation-systems-bogota"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Habi",
+        "text": "A proptech company founded in 2019 that buys and sells homes for low- and middle-income families through a data-driven platform, to make the market for existing homes work better.",
+        "source": "IDB Invest, 2026",
+        "url": "https://idbinvest.org/en/projects/habi-structured-line-credit-colombia"
+      },
+      {
+        "standard": "Energy",
+        "name": "Tierra Grata",
+        "text": "A social enterprise that brings solar energy, water and sanitation to rural communities, with more than 21,000 users across the Caribbean and Pacific regions.",
+        "source": "Tierra Grata, 2025",
+        "url": "https://tierragrata.org/en/focus"
+      },
+      {
+        "standard": "Education",
+        "name": "Fundación Escuela Nueva Volvamos a la Gente",
+        "text": "Brings its Escuela Nueva Activa model to rural schools; under an agreement with the Ministry of Education it reached about 550 rural primary school teachers in ten departments in 2024 and 2025.",
+        "source": "Fundación Escuela Nueva, 2025",
+        "url": "https://escuelanueva.org/wp-content/uploads/2025/09/Linea-de-Tiempo-FEN_ENA.pdf"
+      },
+      {
+        "standard": "Health",
+        "name": "1DOC3",
+        "text": "A digital health platform, started in Colombia, that gives individual medical information to more than 1.5 million Spanish-speaking users a month in Colombia, Mexico, Peru and Ecuador.",
+        "source": "World Economic Forum",
+        "url": "https://www.weforum.org/organizations/1doc3/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Banco Mundo Mujer",
+        "text": "The nation’s largest privately owned microfinance lender, serving mostly informal microentrepreneurs; about 60% of them are women.",
+        "source": "IFC, 2024",
+        "url": "https://www.ifc.org/en/pressroom/2024/ifc-provides-us30-million-investment-to-banco-mundo-mujer-bmm-to-boost-financing-for-smes-in-colombia"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 18.7,
+    "set_by": "Shelter",
+    "gap": "~43m",
+    "gap_text": "Colombians without a safely managed toilet at home: 81 in every hundred.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 72.0,
+      "display": "72%",
+      "note": "Not food insecure; 28% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CO"
+    },
+    {
+      "name": "Water",
+      "value": 74.3,
+      "display": "74.3%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CO"
+    },
+    {
+      "name": "Shelter",
+      "value": 18.7,
+      "display": "18.7%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CO"
+    },
+    {
+      "name": "Energy",
+      "value": 93.0,
+      "display": "93",
+      "note": "93% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CO"
+    },
+    {
+      "name": "Education",
+      "value": 48.6,
+      "display": "48.6",
+      "note": "48.6% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CO"
+    },
+    {
+      "name": "Health",
+      "value": 82.0,
+      "display": "82",
+      "note": "WHO service coverage index",
+      "source": "WHO and World Bank, 2023",
+      "url": "https://documents1.worldbank.org/curated/en/099819212012531233/pdf/IDU-9485b9d9-c08e-4a82-906e-6529db818e15.pdf"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 63.0,
+      "display": "63%",
+      "note": "Above US$8.30 a day; 37% live below it",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CO"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-18",
+      "label": "18 Dec 2026",
+      "title": "IDB Invest and Coval Expand SME Financing in Chile, Peru, and Colombia",
+      "highlight": "",
+      "url": "https://idbinvest.org/en/news-media/idb-invest-and-coval-expand-sme-financing-chile-peru-and-colombia",
+      "source": "IDB Invest",
+      "dn": 249,
+      "dn_title": "IDB Invest lends Coval US$10 million and COP 15 billion for small-firm factoring",
+      "dn_figure": "$10m"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "Colombia recibirá USD 700 millones de CAF para impulsar sectores clave del desarrollo",
+      "highlight": "USD 700 millones",
+      "url": "https://www.caf.com/es/actualidad/noticias/colombia-recibira-usd-700-millones-de-caf-para-impulsar-sectores-clave-del-desarrollo/",
+      "source": "CAF",
+      "dn": 189,
+      "dn_title": "CAF commits USD 700 million to Colombian cities, water and post-earthquake reconstruction",
+      "dn_figure": "USD 700m"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "IFC lends $100m for Colombian startups",
+      "highlight": "$100m",
+      "url": "https://latinfinance.com/daily-brief/2026/12/04/ifc-lends-100m-for-colombian-startups/",
+      "source": "LatinFinance",
+      "dn": 123,
+      "dn_title": "IFC lends BBVA Colombia US$100 million for loans to technology startups",
+      "dn_figure": "US$100m"
+    },
+    {
+      "date": "2026-11-24",
+      "label": "24 Nov 2026",
+      "title": "Colombia abre la puerta a otros US$5.800 millones de deuda",
+      "title_en": "Colombia opens the door to another US$5.8 billion of debt",
+      "lang": "es",
+      "highlight_en": "US$5.8 billion",
+      "highlight": "US$5.800 millones",
+      "url": "https://opanoticias.com/colombia-abre-la-puerta-a-otros-us5800-millones-de-deuda/456840",
+      "source": "Opanoticias"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "20 Nov 2026",
+      "title": "As Colombia faces an unprecedented El Niño episode, Davivienda and Proparco mobilise US$125 million through a green loan",
+      "highlight": "US$125 million",
+      "url": "https://www.proparco.fr/en/news/colombia-faces-unprecedented-el-nino-episode-davivienda-and-proparco-mobilise-us125-million",
+      "source": "Proparco"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "10 Nov 2026",
+      "title": "Development bank places green bond in Colombian market",
+      "highlight": "",
+      "url": "https://carbon-pulse.com/569156/",
+      "source": "Carbon Pulse"
+    },
+    {
+      "date": "2026-11-06",
+      "label": "6 Nov 2026",
+      "title": "EPM se adelanta a 2027 con US$1.000 millones en deuda: ¿qué hay detrás?",
+      "title_en": "EPM gets ahead of 2027 with US$1 billion in debt: what is behind it?",
+      "lang": "es",
+      "highlight_en": "US$1 billion",
+      "highlight": "US$1.000 millones",
+      "url": "https://forbes.co/2026/11/06/actualidad/epm-se-adelanta-a-2027-con-us1-000-millones-en-deuda-que-hay-detras/",
+      "source": "Forbes Colombia"
+    },
+    {
+      "date": "2026-11-06",
+      "label": "6 Nov 2026",
+      "title": "Colombia to Strengthen Energy Security and the Financial Sustainability of Its Power Sector with IDB Support",
+      "highlight": "",
+      "url": "https://www.iadb.org/en/news/colombia-strengthen-energy-security-and-financial-sustainability-its-power-sector-idb-support",
+      "source": "IDB"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-28T04:24Z",
+  "reviewed": "2026-11-30T07:21Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/co.svg",
+      "alt": "The flag of Colombia: three horizontal bands, yellow across the upper half, then blue and red",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "Cattleya trianae",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/colombia-orchid.svg",
+      "alt": "A Cattleya trianae orchid in bloom, with its ruffled petals and frilled lip, engraved in gold on deep teal",
+      "source": "Ministry of Environment and Sustainable Development, 2019",
+      "url": "https://www.minambiente.gov.co/colombia-segundo-pais-con-mayor-diversidad-de-plantas-del-planeta/"
+    },
+    {
+      "kicker": "National tree",
+      "title": "The wax palm",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/colombia-wax-palm.svg",
+      "alt": "A tall Quindío wax palm with its ringed trunk and crown of fronds, among slender palms and Andean peaks, engraved in gold on deep teal",
+      "source": "Law 61 of 1985, Article 1, via the Ministry of Environment and Sustainable Development",
+      "url": "https://vital-publico.minambiente.gov.co/assets/documents/NORMATIVA%20TRAMITES/Ley_61_de_1985.pdf"
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The Andean condor",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/colombia-condor.svg",
+      "alt": "An Andean condor with its wings spread and its neck ruff, from the coat of arms, engraved in gold on deep teal",
+      "source": "Law 12 of 1984, Article 3, Constitutional Court, 2014",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2014/c-668-14.htm"
+    },
+    {
+      "kicker": "1810",
+      "title": "20 July",
+      "mark": "20"
+    }
+  ],
+  "brief": {
+    "about": "The Colombia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Colombia Blueprint · In brief",
+    "heading": "Finance ready before the shock. Shelter still out of reach.",
+    "text": "Colombia arranges its finance before the shock: earthquake cover from the bond market in 2018, an IMF credit line enlarged in 2020, its first sovereign green bonds in pesos in 2021, and $200 million of World Bank Group budget support after the August 2026 earthquake. Health care scores 82 on the WHO index (2023) and 74.3% have safely managed drinking water (2024), but 28% are moderately or severely food insecure (2024) and, on 2019 data, 48.6% of children read a simple text by the end of primary school. Shelter is furthest from reach: only 18.7% have safely managed sanitation (2024). The Blueprint: finance built on the forest, water and land can bring a safe toilet to every home.",
+    "link": {
+      "text": "The Data Room for Colombia",
+      "url": "https://perfectnations.com/blueprints/colombia/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2018 (the earthquake catastrophe bond)",
+        "url": "https://www.worldbank.org/en/news/press-release/2018/02/07/world-bank-affirms-position-as-largest-sovereign-risk-insurance-provider-with-multi-country-earthquake-bond"
+      },
+      {
+        "text": "Ministry of Finance and Public Credit, 2021 (the first sovereign green bonds in pesos)",
+        "url": "https://www.irc.gov.co/documents/d/guest/boletin_055_bonos_verdes_colocacion"
+      },
+      {
+        "text": "World Bank, 2026 (additional financing after the August earthquake)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-provides-additional-financing-to-support-colombia-earthquake"
+      },
+      {
+        "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+        "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CO"
+      }
+    ],
+    "checked": "2026-12-07"
+  }
+}

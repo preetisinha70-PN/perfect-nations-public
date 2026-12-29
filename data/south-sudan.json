@@ -1,0 +1,876 @@
+{
+  "nation": "South Sudan",
+  "page_version": "9.0",
+  "updated": "2026-12-08",
+  "steward": {
+    "name": "Achol Deng",
+    "role": "Nation Steward of South Sudan"
+  },
+  "population": 12188788,
+  "hero": {
+    "lead": "The youngest nation on Earth, with 12.2 million citizens, oil exports that pay nearly nine-tenths of fiscal revenue, and electricity for one citizen in twenty.",
+    "stats": [
+      {
+        "value": "5.4%",
+        "label": "With electricity, 2024"
+      },
+      {
+        "value": "Nearly 90%",
+        "label": "Of fiscal revenue from oil exports, 2024"
+      },
+      {
+        "value": "82.3%",
+        "label": "Below the national poverty line, 2016"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Amid hunger and floods, health and power.",
+    "landmarks": [
+      {
+        "year": "2021",
+        "figure": "$174.2M",
+        "money": true,
+        "title": "Emergency financing for the pandemic",
+        "text": "Announced on 30 March 2021: the IMF Executive Board approved SDR 123 million, about US$174.2 million, under the Rapid Credit Facility, to address the COVID-19 pandemic.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/news/articles/2021/03/31/pr2194-south-sudan-imf-execboard-approves-us-174-2m-emergency-assistance-address-covid19"
+      },
+      {
+        "year": "2022",
+        "figure": "$200M",
+        "money": true,
+        "title": "Health systems and COVID-19 vaccines",
+        "text": "Announced on 31 March 2022: the World Bank approved an additional IDA grant, implemented by UNICEF, the ICRC and WHO, for vaccines for 30 percent of the population.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/31/south-sudan-receives-200-million-to-strengthen-health-systems-and-accelerate-covid-19-vaccination"
+      },
+      {
+        "year": "2023",
+        "figure": "$114.8M",
+        "money": true,
+        "title": "Emergency financing for food insecurity",
+        "text": "Announced on 1 March 2023: IMF Board approval under the Food Shock Window, after flooding and rising staple prices exposed 8.3 million people to acute food insecurity.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/news/articles/2023/03/02/pr2355-imf-executive-board-approves-us1148-million-in-emergency-financing-support-to-south-sudan"
+      },
+      {
+        "year": "2024",
+        "figure": "$32.5M",
+        "money": true,
+        "title": "An electricity interconnection with Uganda",
+        "text": "Approved on 13 December 2024: an African Development Fund grant to South Sudan, aimed at improving access to electricity for 286,710 people in South Sudan.",
+        "source": "African Development Bank",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/uganda-and-south-sudan-african-development-fund-approves-financing-15366-million-electricity-interconnection-project-80905"
+      },
+      {
+        "year": "2025",
+        "figure": "$44,679,086",
+        "money": true,
+        "title": "Climate resilience in flood-prone areas",
+        "text": "Approved on 30 October 2025: a GCF grant with the World Food Programme as accredited entity; 1.7 million people anticipated to have increased resilience.",
+        "source": "Green Climate Fund",
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp279"
+      },
+      {
+        "year": "2026",
+        "figure": "$39.9M",
+        "money": true,
+        "title": "Additional financing for the interconnection",
+        "text": "Approved on 2 December 2026: a very highly concessional ADF loan of $31.92 million and a grant of $7.98 million, to connect South Sudan to Uganda’s electricity network.",
+        "source": "African Development Bank",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/south-sudan-nearly-40-million-african-development-99160"
+      }
+    ],
+    "lead": "Six landmarks in how development partners finance South Sudan’s development, from 2021 to 2026, each with its source.",
+    "record": [
+      {
+        "value": "$1.46B",
+        "money": true,
+        "text": "Humanitarian Needs and Response Plan 2026, for 4.3 million people",
+        "source": "UN OCHA, 2026",
+        "url": "https://humanitarianaction.info/plan/1512/article/south-sudan-4"
+      },
+      {
+        "value": "$1.18B",
+        "money": true,
+        "text": "World Bank Group portfolio in South Sudan, March 2026: eleven national and two regional operations",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/ext/en/country/southsudan"
+      },
+      {
+        "value": "About 58%",
+        "money": false,
+        "text": "Debt-to-GDP ratio forecast by the IMF for fiscal year 2024/2025, with large debt vulnerabilities",
+        "source": "IMF, 2025",
+        "url": "https://www.imf.org/en/news/articles/2025/06/20/pr-25200-south-sudan-imf-and-south-sudan-reach-agreement-on-9-month-staff-monitored-program"
+      },
+      {
+        "value": "$260M",
+        "money": true,
+        "text": "South Sudan–Uganda Power Interconnection: total project cost, with a $32.5 million African Development Fund grant and a €48.93 million EU grant to South Sudan",
+        "source": "AfDB, 2025",
+        "url": "https://allafrica.com/stories/202502130660.html"
+      },
+      {
+        "value": "$166M",
+        "money": true,
+        "text": "U.S.–South Sudan health cooperation Memorandum of Understanding, signed June 2026",
+        "source": "U.S. Department of State, 2026",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/06/implementing-the-trump-administrations-america-first-global-health-strategy-in-south-sudan"
+      }
+    ],
+    "register": [
+      {
+        "cat": "humanitarian",
+        "status": "Appeal",
+        "tone": "appeal",
+        "name": "Humanitarian Needs and Response Plan 2026",
+        "detail": "Launched December 2025 · 4.3 million people targeted · $1.04 billion prioritised",
+        "amount": "$1.46B",
+        "money": true,
+        "note": "9.9 million people in need",
+        "text": "The plan of the Humanitarian Country Team for 2026, prioritising lifesaving and time-critical assistance in the counties where needs are most acute. It was launched at $1.5 billion; the overall requirement is now $1.46 billion.",
+        "by": [
+          "United Nations and humanitarian partners"
+        ],
+        "url": "https://humanitarianaction.info/plan/1512/article/south-sudan-4"
+      },
+      {
+        "cat": "multi",
+        "status": "Launched",
+        "tone": "active",
+        "name": "Sustainable Agriculture Development Project (SADEP)",
+        "detail": "Launched 21 July 2026 in Juba · co-financed by the Global Environment Facility with US$8.9 million through the SABRELA project",
+        "amount": "$41.8M",
+        "money": true,
+        "note": "More than 110,000 people; nutrition support for about 18,700 households",
+        "text": "Supports the sorghum and fisheries value chains, cuts post-harvest losses and improves access to markets, finance and agricultural services, with ice plants, landing sites and storage for fisheries. It targets high-poverty and high-vulnerability areas and serves two of the BASE standards directly: food and livelihood.",
+        "by": [
+          "IFAD",
+          "Global Environment Facility"
+        ],
+        "url": "https://www.ifad.org/fr/w/news/ifad-and-south-sudan-launch-us-41.8-million-project-to-boost-food-security-and-rural-resilience"
+      },
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Enhancing Climate Resilience in Flood-Prone Areas in Northwestern South Sudan (ECRF)",
+        "detail": "Approved 30 October 2025 by the GCF Board (B.43) · funded activity agreement effective 2 December 2025 · first disbursement US$2.5 million, 15 January 2026 · grant",
+        "amount": "$50M",
+        "money": true,
+        "note": "GCF grant of $44.68 million and $5.32 million co-financing",
+        "text": "Builds climate resilience for about 1.7 million people in flood- and drought-prone north-western South Sudan, including refugees, internally displaced people, returnees and host communities. The World Food Programme is the accredited entity.",
+        "by": [
+          "Green Climate Fund",
+          "World Food Programme"
+        ],
+        "url": "https://www.greenclimate.fund/project/fp279"
+      },
+      {
+        "cat": "multi",
+        "status": "Agreed at staff level",
+        "tone": "pipeline",
+        "name": "Staff-Monitored Program",
+        "detail": "Staff-level agreement 20 June 2025 · nine months, expected to start in August 2025, pending approval by IMF Management",
+        "amount": "No financing",
+        "money": false,
+        "note": "Debt forecast at about 58% of GDP in 2024/2025",
+        "text": "Staff-Monitored Programs are informal arrangements between national authorities and IMF staff, without endorsement by the IMF Executive Board. This one supports reforms to strengthen economic resilience to shocks, and follows the conclusion of South Sudan’s Staff Monitored Program with Board Involvement on 15 November 2024.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2025/06/20/pr-25200-south-sudan-imf-and-south-sudan-reach-agreement-on-9-month-staff-monitored-program"
+      },
+      {
+        "cat": "multi",
+        "status": "Launched",
+        "tone": "active",
+        "name": "Rural Enterprises for Agricultural Development (READ)",
+        "detail": "Launched 17 December 2024 · grant · six years · implemented by UNDP with the Cooperative Bank of South Sudan and the ILO",
+        "amount": "$16.8M",
+        "money": true,
+        "note": "About 27,511 households in six counties of six states",
+        "text": "A grant supported by IFAD and the Global Agriculture and Food Security Program, working through rural producer organisations and rural financial institutions in Aweil Centre, Magwi, Maridi, Nzara, Yambio and Renk. It is designed to reach 162,315 household members and serves the food and livelihood standards.",
+        "by": [
+          "IFAD",
+          "Global Agriculture and Food Security Program",
+          "UNDP"
+        ],
+        "url": "https://www.undp.org/south-sudan/press-releases/undp-ifad-and-ministry-agriculture-and-food-security-launch-usd-168-million-grant-support-rural-agricultural-development"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Building Institutional Foundations for an Effective Public Service Project",
+        "detail": "Approved, announced 5 September 2024 · IDA grant · three years",
+        "amount": "$15M",
+        "money": true,
+        "note": "Project total $18 million with $3 million from the Government",
+        "text": "Strengthens the policies, procedures and systems that manage South Sudan’s civil service, over three years. The Government recognises the central role public servants play in delivering services to citizens.",
+        "by": [
+          "World Bank (IDA)",
+          "Government of South Sudan"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/09/05/world-bank-group-partners-with-afe-south-sudan-to-strengthen-institutional-and-human-resource-capabilities"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Resilient Agricultural Livelihoods Project, additional financing",
+        "detail": "Reported 22 December 2023 · financing agreement signed 5 February 2024 · IDA grant of SDR 22.9 million",
+        "amount": "$30M",
+        "money": true,
+        "note": "Farmers and their organisations, after four years of floods",
+        "text": "Additional IDA financing to strengthen farmers and their organisations and raise agricultural production, with part for livestock and fisheries. The project has provided seeds, other inputs and technology to 52,224 farming households facing acute food insecurity.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/feature/2023/12/22/resilience-agricultural-projects-boost-livelihoods-afe-1223-in-south-sudan"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Health Sector Transformation Project",
+        "detail": "Approved 20 December 2023 · IDA grant of SDR 89.1 million (US$117 million equivalent)",
+        "amount": "$117M",
+        "money": true,
+        "note": "IDA share of a $369.5 million total cost at appraisal",
+        "text": "Expands access to a basic package of health and nutrition services and strengthens the health system, covering 1,158 health facilities in phases. At appraisal, IDA gave $117 million, donor trust funds were to give $242.5 million (expected donors: Canada, the EU, the UK, Gavi, the Global Fund, Sweden and USAID) and the Government $10 million.",
+        "by": [
+          "World Bank (IDA)",
+          "Donor trust funds",
+          "Government of South Sudan"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099121123152529349/pdf/BOSIB12886229a02a1bcdc12ee681b5fe59.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Building Skills for Human Capital Development",
+        "detail": "Financing agreement signed 10 July 2023 · IDA grant · closing date 30 June 2028",
+        "amount": "SDR 33.9M",
+        "money": true,
+        "note": "Alongside a grant from the Global Partnership for Education",
+        "text": "Increases skills development opportunities in teaching and digital agriculture, and strengthens capacity to manage the education system.",
+        "by": [
+          "World Bank (IDA)",
+          "Global Partnership for Education"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099071023092032629/pdf/P1786540c08ab00b30b4ce05f095c419b76.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Energy Sector Access and Institutional Strengthening Project",
+        "detail": "Approved 25 April 2023 · IDA, Grant E166 · closing date 30 April 2028",
+        "amount": "$50M",
+        "money": true,
+        "note": "Plus $3 million from Japan’s PHRD fund, $53 million in all",
+        "text": "Grid densification and extension in Juba, a hybrid mini-grid in Yei, and standalone solar systems for health and selected public institutions.",
+        "by": [
+          "World Bank (IDA)",
+          "Japan Policy and Human Resource Development Fund"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099071025123528873/pdf/P178891-9d41b4a9-3040-4809-8890-f0cfbdd62829.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Productive Safety Net for Socioeconomic Opportunities Project",
+        "detail": "Approved, announced 7 June 2022 · IDA grant, including $25 million from the Window for Host Communities and Refugees and $30 million from the Crisis Response Window",
+        "amount": "$129M",
+        "money": true,
+        "note": "15 of the 79 counties",
+        "text": "Cash transfers and income-generating opportunities for the most vulnerable households, with investment in child nutrition and development and capacity for several key ministries.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/06/07/south-sudan-new-world-bank-financing-to-boost-access-to-income-generating-opportunities-for-youth-and-women"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Women’s Social and Economic Empowerment Project",
+        "detail": "Approved, announced 26 May 2022 · IDA grant",
+        "amount": "$70M",
+        "money": true,
+        "note": "91,000 women and 5,200 adolescent girls",
+        "text": "Grants, training and technical assistance for women entrepreneurs to formalise and grow their businesses, and access to vital services for survivors of gender-based violence. It is expected to reach 673,400 people indirectly.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/05/26/south-sudan-receives-70-million-to-support-women-s-social-and-economic-empowerment-and-strengthen-institutional-capacity"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "COVID-19 Emergency Response and Health Systems Preparedness, Additional Financing",
+        "detail": "Approved 31 March 2022 · IDA grant",
+        "amount": "$200M",
+        "money": true,
+        "note": "COVID-19 vaccines for 30 percent of the population",
+        "text": "Vaccines and health services, with expanded care in Upper Nile, Jonglei, the Greater Pibor Administrative Area and Ruweng, and for refugees, host communities and people hit by floods. It also strengthens disease surveillance, laboratories and emergency preparedness.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/31/south-sudan-receives-200-million-to-strengthen-health-systems-and-accelerate-covid-19-vaccination"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Enhancing Community Resilience and Local Governance Project, Phase II",
+        "detail": "Approved 15 March 2022 · IDA grant",
+        "amount": "$120M",
+        "money": true,
+        "note": "920,000 people in 12 of 79 counties",
+        "text": "Improves access to basic infrastructure, strengthens community institutions and enhances flood resilience, widening access to electricity, clean water, health care and education.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/15/south-sudan-receives-120-million-to-continue-strengthening-service-delivery-community-institutions-and-resilience-to-flo"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Proof Water4Food Project",
+        "detail": "Approved 15 July 2026 · African Development Fund grant, shared with Ethiopia",
+        "amount": "$9.3M",
+        "money": true,
+        "note": "Unity State and Ethiopia’s Gambella region",
+        "text": "Solar-powered water supply, flood management, sanitation in schools and climate-smart farming. Across both countries it targets nearly 80,000 people for safe drinking water and more than 100,000 farmers for training.",
+        "by": [
+          "African Development Fund"
+        ],
+        "url": "https://allafrica.com/stories/202607230578.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "South Sudan Climate Resilient Sanitation and Institutional Support Project",
+        "detail": "Approved 20 November 2024 · addendum approved 8 December 2025 · Transition Support Facility grant",
+        "amount": "$11M",
+        "money": true,
+        "note": "Faecal sludge treatment for Juba",
+        "text": "Expands and upgrades faecal sludge treatment in Juba, builds sanitation facilities and strengthens waste management, with training and equipment for public sanitation agencies. Dense neighbourhoods such as Munuki and Kator are expected to benefit.",
+        "by": [
+          "African Development Fund"
+        ],
+        "url": "https://allafrica.com/stories/202512150601.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "South Sudan–Uganda Power Interconnection Project",
+        "detail": "Approved 13 December 2024 · $32.50 million African Development Fund grant and €48.93 million EU grant to South Sudan · total project cost $260 million",
+        "amount": "$32.5M",
+        "money": true,
+        "note": "Plus a €48.93 million EU grant to South Sudan",
+        "text": "A 299 km power line from Olwiyo in Uganda to Gumbo near Juba, 149 km of it in South Sudan, with two new substations and 1,000 last-mile connections. It is designed to link South Sudan to the East African Power Pool. The African Development Fund provides $153.66 million in all: a $119.21 million loan to Uganda, the $32.50 million grant to South Sudan and a $1.95 million grant to the Nile Basin Initiative.",
+        "by": [
+          "African Development Fund",
+          "European Union",
+          "Government of Uganda"
+        ],
+        "url": "https://allafrica.com/stories/202502130660.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Resilient Agri-Food System Transformation Programme, first phase",
+        "detail": "Approved, announced 12 July 2024 · grant",
+        "amount": "$46.2M",
+        "money": true,
+        "note": "Six years, September 2024 to December 2030",
+        "text": "Climate-smart technologies, value chains led by women and young people, digital agricultural and climate advisory services and skills training for about 567,155 direct beneficiaries in nine counties of four states. It targets about 350,000 tonnes of cereals and 179,200 direct jobs.",
+        "by": [
+          "African Development Bank Group"
+        ],
+        "url": "https://allafrica.com/stories/202407160452.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Non-Oil Revenue Mobilization and Accountability Project (NORMA II)",
+        "detail": "Approved, announced 12 June 2024 · $6.62 million African Development Fund grant and $1.98 million Transition Support Facility",
+        "amount": "$8.6M",
+        "money": true,
+        "note": "Tax revenue beyond oil",
+        "text": "Builds the capacity of South Sudan’s National Revenue Authority, with IT systems for revenue administration and tax collection, tax compliance, audits and training. It also explores new tax bases: value-added, hotel and property taxes.",
+        "by": [
+          "African Development Fund"
+        ],
+        "url": "https://allafrica.com/stories/202406130508.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Provided",
+        "tone": "active",
+        "name": "UK funding for anticipatory flood action through FAO and WFP",
+        "detail": "WFP release, 30 October 2026 · Jonglei, Unity and Upper Nile",
+        "amount": "£2.1M",
+        "money": true,
+        "note": "US$2.8 million",
+        "text": "Early warning, anticipatory cash, livelihood protection, labour-intensive public works and prepositioned supplies, protecting food security and livelihoods before floods become humanitarian emergencies.",
+        "by": [
+          "United Kingdom",
+          "FAO",
+          "World Food Programme"
+        ],
+        "url": "https://www.wfp.org/news/united-kingdom-funding-helps-protect-south-sudan-anticipated-climate-shocks"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "U.S.–South Sudan health cooperation Memorandum of Understanding",
+        "detail": "Signed 25 June 2026 · three years",
+        "amount": "$166M",
+        "money": true,
+        "note": "U.S. more than $146 million; South Sudan nearly $20 million",
+        "text": "The United States intends to provide more than $146 million to prevent the spread of infectious diseases, including HIV/AIDS. The Government commits nearly $20 million of public revenue to health systems, including clinical care.",
+        "by": [
+          "U.S. Department of State",
+          "Government of South Sudan"
+        ],
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/06/implementing-the-trump-administrations-america-first-global-health-strategy-in-south-sudan"
+      },
+      {
+        "cat": "bilat",
+        "status": "Provided",
+        "tone": "active",
+        "name": "Norway funding for WFP food and nutrition assistance",
+        "detail": "WFP release, 23 December 2025 · NOK 128.6 million",
+        "amount": "$12.5M",
+        "money": true,
+        "note": "Includes smallholder farmers and Home-Grown School Feeding",
+        "text": "Life-saving food and nutrition assistance for vulnerable people across South Sudan, with support for community resilience and the common services that keep humanitarian operations running. Part goes to smallholder farmers and the Home-Grown School Feeding initiative.",
+        "by": [
+          "Norway",
+          "World Food Programme"
+        ],
+        "url": "https://www.wfp.org/news/norway-supports-wfp-addressing-food-needs-south-sudan-levels-food-insecurity-surge"
+      },
+      {
+        "cat": "bilat",
+        "status": "Contributed",
+        "tone": "active",
+        "name": "Germany funding for WFP nutrition and resilience",
+        "detail": "WFP release, 12 December 2025",
+        "amount": "€28.5M",
+        "money": true,
+        "note": "7.56 million people projected in acute food insecurity, April–July 2026",
+        "text": "Specialised nutritious food and nutrition education for malnourished children and pregnant and breastfeeding women, and programmes on root causes: start-up cash, income-generation training and village savings and loan associations. It serves the food, health and livelihood standards.",
+        "by": [
+          "Germany",
+          "World Food Programme"
+        ],
+        "url": "https://www.wfp.org/news/germany-provides-eur-285-million-support-most-vulnerable-populations-south-sudan"
+      },
+      {
+        "cat": "bilat",
+        "status": "Invested",
+        "tone": "active",
+        "name": "Finnfund and CREI",
+        "detail": "Follow-on investment announced 19 February 2026 · backed by EFSD+",
+        "amount": "$5M",
+        "money": true,
+        "note": "Finnfund’s total investment in CREI now $10 million",
+        "text": "Finances solar-hybrid power for MTN South Sudan’s 499 telecom sites under a 10-year energy-as-a-service contract. 490 sites have been modernised, reaching over 4 million customers, with a 43% cut in carbon emissions.",
+        "by": [
+          "Finnfund",
+          "CREI"
+        ],
+        "url": "https://www.finnfund.fi/?p=36770"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "MIGA guarantee for CREI solar and battery power for MTN South Sudan",
+        "detail": "disclosed by MIGA 20 July 2026 (project 15306) · status Proposed · guarantee holder Two Thirty-three Holdings · energy assets developed and run by Communication & Renewable Energy Infrastructure (CREI), dedicated to MTN South Sudan Ltd · at least 5.8 MW of solar power, 25.5 MWh of battery storage and diesel backup",
+        "amount": "$20.61 million",
+        "money": true,
+        "note": "MIGA gave an estimated board approval date of 4 September 2026; the page still read Proposed in a stored copy of 2 December 2026. It names no cover type, investment amount or tenor",
+        "text": "MIGA would guarantee an investment by Two Thirty-three Holdings in solar and battery power that CREI builds and runs for MTN South Sudan. It serves the energy standard.",
+        "by": [
+          "MIGA",
+          "Two Thirty-three Holdings",
+          "CREI"
+        ],
+        "url": "https://www.miga.org/project/crei-south-sudan"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Oil",
+        "figure": "Nearly 90%",
+        "money": false,
+        "label": "Of fiscal revenue, IMF, 2024",
+        "text": "A pipeline across Sudan carries 70% of output. Damaged in February 2024, it carries oil again: output reached 157,000 barrels a day early in 2025/26.",
+        "alt": "Oil fields in Unity State, South Sudan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Oil-South-Sudan-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Oil-South-Sudan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Nile and the Sudd",
+        "figure": "2,359 m³",
+        "money": false,
+        "label": "Renewable fresh water per person, 2022",
+        "text": "The White Nile and the great wetlands of the Sudd.",
+        "alt": "The Sudd wetland on the White Nile",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Nile-and-the-Sudd-South-Sudan-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Nile-and-the-Sudd-South-Sudan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "44.7%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Cattle and farmland across nearly half the country.",
+        "alt": "Cattle camps in South Sudan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-South-Sudan-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-South-Sudan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Sun",
+        "figure": "0.4%",
+        "money": false,
+        "label": "Renewable share of electricity output, 2021",
+        "text": "A grid run almost wholly on diesel, under an equatorial sun.",
+        "alt": "Solar panels at a clinic in South Sudan",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-South-Sudan-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-South-Sudan-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "12.2m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Four in five live in the countryside.",
+        "alt": "A street in Juba",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-South-Sudan-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-South-Sudan-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-24",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "AI-assisted X-rays for TB",
+        "who": "Ministry of Health, with UNDP and the Global Fund",
+        "status": "In use",
+        "text": "South Sudan is beginning to use AI-assisted digital X-rays to detect TB, with two portable machines installed at Torit and Rumbek state hospitals in December 2023.",
+        "source": "UNDP, 24 March 2024",
+        "url": "https://www.undp.org/south-sudan/blog/technology-accelerates-tb-detection-south-sudan"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in South Sudan.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Africa Cornerstone",
+        "text": "A women-led food-processing business in Juba that sources oilseeds within South Sudan and processes them into cooking oil, in a country heavily dependent on imported cooking oil; it works with 90 oilseed farmers.",
+        "source": "WFP, 2026",
+        "url": "https://www.wfp.org/stories/meet-innovators-transforming-food-systems-south-sudan"
+      },
+      {
+        "standard": "Food",
+        "name": "Dream Farm Agribusiness Cooperative",
+        "text": "A poultry cooperative set up in 2025 that supplies 600 to 720 eggs a day to markets across Juba, a locally produced, affordable alternative to imported eggs.",
+        "source": "WFP, 2026",
+        "url": "https://www.wfp.org/stories/meet-innovators-transforming-food-systems-south-sudan"
+      },
+      {
+        "standard": "Water",
+        "name": "Water for South Sudan",
+        "text": "Has drilled more than 640 wells in remote villages since 2005, providing water to more than 500,000 people, mainly in rural villages of the Bahr el Ghazal region. Its employees are all South Sudanese.",
+        "source": "Water for South Sudan",
+        "url": "https://www.waterforsouthsudan.org/faqs"
+      },
+      {
+        "standard": "Energy",
+        "name": "Ezra Construction and Development Group",
+        "text": "Developed and financed in-house a 20 MW solar power plant with battery storage, which supplies bulk energy to the Juba Electricity Distribution Company. The plant can supply electricity to up to 16,000 households in Juba.",
+        "source": "Ezra Group",
+        "url": "https://www.zawya.com/en/press-release/companies-news/ezra-group-powers-ahead-with-renewable-energy-in-south-sudan-fejllcj9"
+      },
+      {
+        "standard": "Education",
+        "name": "Loreto Rumbek",
+        "text": "Runs a girls’ secondary school opened in 2008, a primary school and a primary health care centre in Maker Kuei, Rumbek. Around 400 girls attend the secondary school and 1,200 children the primary school.",
+        "source": "Loreto Rumbek",
+        "url": "https://loretorumbek.ie/about-us/"
+      },
+      {
+        "standard": "Health",
+        "name": "Planet Health Pharmacy",
+        "text": "A pharmacy in Juba, founded by an Orange Corners South Sudan incubatee, that sets out to provide all the medication patients need, including for chronic diseases, and delivers prescriptions to customers’ homes.",
+        "source": "Orange Corners, 2024",
+        "url": "https://www.orangecorners.com/meet-the-oc-alumni-dalia-james-planet-health-pharmacy/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Afroganics Seeds Company Limited",
+        "text": "One of five private seed companies that work directly with farmer groups, buying their seed and distributing it beyond the areas of the World Bank’s Resilient Agricultural Livelihoods Project.",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/feature/2026/07/29/building-south-sudans-homegrown-seed-industry-is-creating-local-opportunities"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 0.0,
+    "set_by": "Energy",
+    "gap": "12.2m",
+    "gap_text": "South Sudanese who cook without clean fuel or technology: almost everyone.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 11.2,
+      "display": "11.2%",
+      "note": "Not food insecure; 88.8% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SS"
+    },
+    {
+      "name": "Water",
+      "value": 39.7,
+      "display": "39.7%",
+      "note": "Basic water; safely managed water is not measured",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SS"
+    },
+    {
+      "name": "Shelter",
+      "value": 79.6,
+      "display": "79.6%",
+      "note": "Outside urban slums; 94.2% of city dwellers live in slums; safe sanitation not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=SS"
+    },
+    {
+      "name": "Energy",
+      "value": 0.0,
+      "display": "0",
+      "note": "0% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SS"
+    },
+    {
+      "name": "Education",
+      "value": null,
+      "display": "Not measured",
+      "note": "Neither reading nor completion is published",
+      "source": "UNESCO",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SS"
+    },
+    {
+      "name": "Health",
+      "value": 41.0,
+      "display": "41",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SSD"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 23.5,
+      "display": "23.5%",
+      "note": "Above US$3.00 a day; 76.5% live below it, dated",
+      "source": "World Bank, 2016",
+      "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SS"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "EU pledges €94m aid to South Sudan amid worsening crisis and climate shocks",
+      "highlight": "€94m",
+      "url": "https://www.brusselstimes.com/2436664/eu-pledges-e94m-aid-to-south-sudan-amid-worsening-crisis-and-climate-shocks",
+      "source": "The Brussels Times"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec 2026",
+      "title": "South Sudan: Nearly $40 million from the African Development Fund to expand electricity access",
+      "highlight": "$40 million",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/south-sudan-nearly-40-million-african-development-99160",
+      "source": "African Development Bank",
+      "dn": 109,
+      "dn_title": "AfDB adds nearly US$40 million to link South Sudan to Uganda’s power grid",
+      "dn_figure": "US$39.9m"
+    },
+    {
+      "date": "2026-10-30",
+      "label": "30 Oct 2026",
+      "title": "UK gives FAO, WFP $2.8M to tackle climate shocks",
+      "highlight": "$2.8M",
+      "url": "https://www.radiotamazuj.org/en/news/article/uk-gives-fao-wfp-2-8m-to-tackle-climate-shocks",
+      "source": "Radio Tamazuj"
+    },
+    {
+      "date": "2026-10-28",
+      "label": "28 Oct 2026",
+      "title": "South Sudan launches $267 million project to import power from Uganda",
+      "highlight": "$267 million",
+      "url": "https://www.sudanspost.com/south-sudan-launches-267-million-project-to-import-power-from-uganda/",
+      "source": "Sudans Post"
+    },
+    {
+      "date": "2026-10-21",
+      "label": "21 Oct 2026",
+      "title": "UK announces £2.35 million to mitigate El Niño risks in South Sudan",
+      "highlight": "£2.35 million",
+      "url": "https://www.sudanspost.com/uk-announces-2-35-million-to-mitigate-el-nino-risks-in-south-sudan/",
+      "source": "Sudans Post"
+    },
+    {
+      "date": "2026-09-08",
+      "label": "8 Sep 2026",
+      "title": "SSP 11.34 trillion budget for 2026-27 tabled before Parliament",
+      "highlight": "SSP 11.34 trillion",
+      "url": "https://eyeradio.org/ssp-11-34-trillion-budget-for-2026-27-tabled-before-parliament/",
+      "source": "Eye Radio"
+    },
+    {
+      "date": "2026-07-23",
+      "label": "23 Jul 2026",
+      "title": "South Sudan: African Dev’t Fund Approves Over U.S.$9 Million Grant for Ethiopia, South Sudan",
+      "highlight": "U.S.$9 Million",
+      "url": "https://allafrica.com/stories/202607240058.html",
+      "source": "Ethiopian News Agency via allAfrica"
+    },
+    {
+      "date": "2026-07-09",
+      "label": "9 Jul 2026",
+      "title": "South Sudan wins temporary reprieve with BB Energy deal, unlocking oil prepayment financing",
+      "highlight": "",
+      "url": "https://www.ecofinagency.com/news-industry/0907-57240-south-sudan-wins-temporary-reprieve-with-bb-energy-deal-unlocking-oil-prepayment-financing",
+      "source": "Ecofin Agency"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-08T04:28Z",
+  "reviewed": "2026-11-30T07:23Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ss.svg",
+      "alt": "The flag of South Sudan: black, red and green horizontal stripes divided by white bands, with a blue triangle at the hoist bearing a yellow star",
+      "flag": true
+    },
+    {
+      "kicker": "From the coat of arms",
+      "title": "The African fish eagle",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/south-sudan-eagle.svg",
+      "alt": "An African fish eagle with raised wings, from the coat of arms, engraved in gold on deep teal",
+      "source": "Office of the President of the Republic of South Sudan, 2026",
+      "url": "https://op.gov.ss/south-sudan/national-symbols"
+    },
+    {
+      "kicker": "Justice, Liberty, Prosperity",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/south-sudan-shield.svg",
+      "alt": "A shield crossed by a spear and a traditional hoe, from the coat of arms, engraved in gold on deep teal",
+      "source": "Office of the President of the Republic of South Sudan, 2026",
+      "url": "https://op.gov.ss/south-sudan/national-symbols"
+    },
+    {
+      "kicker": "2011",
+      "title": "9 July",
+      "mark": "9"
+    }
+  ],
+  "brief": {
+    "about": "The South Sudan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The South Sudan Blueprint · In brief",
+    "heading": "Rated Not Free, under a UN arms embargo. Energy furthest from reach.",
+    "text": "Freedom House rates South Sudan Not Free, 0 out of 100 (2026). Warned in 2026 that South Sudan risks relapsing into full-scale civil war, the UN Security Council renewed its sanctions, including an arms embargo, on 29 May, until 31 May 2027. Partners finance development: on 30 October 2025 the Green Climate Fund approved a grant of USD 44,679,086, with the World Food Programme as accredited entity, for the resilience of an anticipated 1.7 million people in flood-prone northwestern South Sudan. Energy is furthest from reach: 0% cook with clean fuels (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could help bring clean cooking to every household.",
+    "link": {
+      "text": "The Data Room for South Sudan",
+      "url": "https://perfectnations.com/blueprints/south-sudan/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (South Sudan rated Not Free, with a global score of 0 out of 100)",
+        "url": "https://freedomhouse.org/country/south-sudan/freedom-world/2026"
+      },
+      {
+        "text": "United Nations, 2026 (on 29 May 2026 the Security Council extended for one year the sanctions imposed on South Sudan, including asset freezes, travel bans and an arms embargo, until 31 May 2027; earlier that year the Council was warned that South Sudan risks relapsing into full-scale civil war)",
+        "url": "https://press.un.org/en/2026/sc16374.doc.htm"
+      },
+      {
+        "text": "Green Climate Fund, 2025 (approved on 30 October 2025: a grant of USD 44,679,086 with the World Food Programme as accredited entity, for flood-prone areas in northwestern South Sudan; 1.7 million people anticipated to have increased resilience)",
+        "url": "https://www.greenclimate.fund/portfolio/projects/fp279"
+      },
+      {
+        "text": "Tracking SDG 7, via the World Bank, 2024 (0% of people in South Sudan have access to clean fuels and technologies for cooking)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SS"
+      }
+    ],
+    "checked": "2026-12-24"
+  }
+}

@@ -1,0 +1,671 @@
+{
+ "nation": "Peru",
+ "page_version": "1.0",
+ "updated": "2026-12-23",
+ "steward": {
+  "name": "Rosa Mamani",
+  "role": "Nation Steward of Peru"
+ },
+ "population": 34576665,
+ "hero": {
+  "lead": "A nation of 34.6 million with minerals that earn an eighth of the economy and forest across half its land, where the World Bank finances wastewater, fiscal resilience and tourism.",
+  "stats": [
+   {
+    "value": "30.1%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "$500M",
+    "label": "World Bank resilience programme, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From sustainable bonds to safe water.",
+  "record": [
+   {
+    "value": "$500M",
+    "money": true,
+    "text": "Programme to boost economic resilience and climate adaptation, March 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/27/world-bank-approves-500-million-program-to-boost-peru-s-economic-resilience-and-climate-adaptation"
+   },
+   {
+    "value": "$200M",
+    "money": true,
+    "text": "Programme for wastewater management and the circular economy, approved September 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/10/01/peru-to-advance-wastewater-management-and-circular-economy-strategies-with-200-million-world-bank-program"
+   },
+   {
+    "value": "$2.25bn",
+    "money": true,
+    "text": "Sustainable global bond due 2034, outstanding in June 2026; a $1 billion sustainable bond due 2072 and a €1 billion social bond due 2036 are also outstanding",
+    "source": "MEF, 2026",
+    "url": "https://www.mef.gob.pe/contenidos/deuda_publ/bonos/externos/bonos_globales_062026.pdf"
+   },
+   {
+    "value": "30.1%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/PER"
+   },
+   {
+    "value": "3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PER"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sustainable global bonds, 12 and 30 years",
+    "detail": "Ministry of Economy and Finance · announced 10 November 2026 · coupons of 6.06% (12 years) and 6.45% (30 years) · spreads of 42 and 40 basis points · under the Sustainable Bond Framework of Peru, approved May 2026",
+    "amount": "$4.5bn",
+    "money": true,
+    "note": "Demand above US$21 billion from more than 320 accounts; the largest dollar bond issue in Peru’s history",
+    "text": "Sustainable global bonds of the Republic of Peru, sold in dollars under the Sustainable Bond Framework approved in May 2026, whose proceeds are to finance programmes and projects to reduce social gaps. The categories named for this issue are climate change adaptation, disaster risk management and resilient infrastructure; no one of the BASE standards is named. An exchange offer was launched for dollar bonds due 2027, 2030 and 2031, in return for new bonds due 2038.",
+    "by": [
+     "Republic of Peru",
+     "Ministry of Economy and Finance"
+    ],
+    "url": "https://elperuano.pe/noticia/308775-mef-realizo-una-operacion-exitosa-emitio-bonos-globales-por-us-4500-mllns"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sustainable and social global bonds of 2021",
+    "detail": "Ministry of Economy and Finance · outstanding in June 2026 · sustainable bonds of US$2.25bn due 2034 at 3.000% and US$1bn due 2072 at 3.600%, issued 2 November 2021 · social bond of €1bn due 2036 at 1.950%, issued 17 November 2021",
+    "amount": "",
+    "money": false,
+    "note": "Three of the 20 global bonds outstanding in June 2026 carry a sustainable or social label",
+    "text": "Sustainable and social bonds of the Republic of Peru, issued in the international market in November 2021 and still outstanding in June 2026. The Ministry’s table gives their label and terms, not the spending they financed.",
+    "by": [
+     "Republic of Peru",
+     "Ministry of Economy and Finance"
+    ],
+    "url": "https://www.mef.gob.pe/contenidos/deuda_publ/bonos/externos/bonos_globales_062026.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Arequipa–Colca tourism corridor",
+    "detail": "World Bank · IBRD loan · approved 9 July 2026 · total cost $97.8M, including $20.6M in counterpart funding · executed by the Regional Government of Arequipa",
+    "amount": "$77.2M",
+    "money": true,
+    "note": "About 173,000 people live near the infrastructure and sites to be improved",
+    "text": "A World Bank loan for strategic investments in the Arequipa region across tourism, culture, transport, water and sanitation, health, environmental conservation and destination management. Its water, sanitation and health investments serve the water, shelter and health standards for the communities along the corridor.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/07/10/peru-to-strengthen-the-arequipa-colca-tourism-corridor-and-promote-private-investment-and-job-creation-with-world-bank-s"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Wastewater management and circular economy",
+    "detail": "World Bank · IBRD · approved 30 September 2025 · multi-phase 10-year programme · Lima and Puno",
+    "amount": "$200M",
+    "money": true,
+    "note": "In Puno the programme focuses on protecting Lake Titicaca",
+    "text": "A World Bank programme to upgrade water and sanitation systems in Lima and Puno, improving infrastructure and expanding access to clean water, with wastewater management, water reuse and aquifer recharge. It serves the water standard, the furthest from reach in Peru.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/10/01/peru-to-advance-wastewater-management-and-circular-economy-strategies-with-200-million-world-bank-program"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Economic resilience and climate adaptation",
+    "detail": "World Bank · IBRD · approved 26 March 2025 · press release of 27 March 2025",
+    "amount": "$500M",
+    "money": true,
+    "note": "Adds water supply and sanitation as an adaptation sector",
+    "text": "A World Bank programme to boost Peru’s economic resilience and climate adaptation, covering water supply and sanitation, renewables, distributed generation and electromobility, disaster risk management and territorial planning. It serves the water and energy standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/27/world-bank-approves-500-million-program-to-boost-peru-s-economic-resilience-and-climate-adaptation"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Residential solar power in the Peruvian Amazon, Acciona.org Perú",
+    "detail": "IDB Invest · project 15243-01 · approval date 29 October 2025 · senior A loan · with a $3.5M blended finance senior loan from vehicles managed by IDB Invest",
+    "amount": "$4M",
+    "money": true,
+    "note": "Third-generation home solar systems for new isolated communities, and new solar microgrids with battery storage and smart metering",
+    "text": "An IDB Invest loan to Acciona.org Perú, which provides energy solutions to isolated rural communities, to install home solar systems in new communities, replace older systems and build solar microgrids. It serves the energy standard for homes beyond the grid.",
+    "by": [
+     "IDB Invest",
+     "Acciona.org Perú"
+    ],
+    "url": "https://idbinvest.org/en/projects/accionaorg-residential-solar-pv-project-peruvian-amazon"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Water, sanitation and storm drainage for Juliaca",
+    "detail": "IDB · conditional credit line of $700M approved 13 December 2023 (PE-O0010) · first individual loan (PE-L1285) · 15-year repayment, 7-year grace · $75M local contribution · in implementation",
+    "amount": "$350M",
+    "money": true,
+    "note": "To benefit 300,000 people, about 100,000 households, with new or improved drinking water and sewerage connections",
+    "text": "An IDB loan to Peru for drinking water supply and sewerage works in Juliaca, in the Puno region, and to strengthen the water company SEDAJuliaca. It serves the water standard directly; approved in December 2023, it is listed as an older instrument still active.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/en/news/peru-improve-water-and-sanitation-services-juliaca-puno-region"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Drinking water and sanitation for Zarumilla and Aguas Verdes",
+    "detail": "IDB · PE-L1256, loan 5737/OC-PE · approved 11 January 2023 · 15-year repayment, 7-year grace · total nearly $78M with the local contribution · executed by Agua Tumbes · in implementation",
+    "amount": "$60M",
+    "money": true,
+    "note": "7,050 homes to connect to drinking water for the first time; about 11,900 families to receive wastewater services",
+    "text": "An IDB loan for new wells, reservoirs, pumping stations, household connections and treatment plants in the Zarumilla and Aguas Verdes districts of Tumbes. It will improve the lives of nearly 50,000 people and serves the water standard; approved in January 2023, it is listed as an older instrument still active.",
+    "by": [
+     "Inter-American Development Bank",
+     "Agua Tumbes"
+    ],
+    "url": "https://www.iadb.org/en/project/PE-L1256"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Comprehensive Rural Water and Sanitation Program, Phase II (PIASAR II)",
+    "detail": "IDB · PE-L1269, loan 5628/OC-PE · approved 26 October 2022 · total programme cost $232.2M, with $82.2M in local contributions · 15-year repayment, 7-year grace · Ministry of Housing, Construction and Sanitation, through the National Rural Sanitation Program · in implementation",
+    "amount": "$150M",
+    "money": true,
+    "note": "The works will connect rural homes, healthcare centres, schools and social organisations to water and sanitation",
+    "text": "An IDB loan to bring drinking water and sanitation services to rural populations in Peru. It serves the water standard where coverage is lowest; approved in October 2022, it is listed as an older instrument still active.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/en/project/PE-L1269"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Credit for women-led micro and small enterprises, Caja Arequipa",
+    "detail": "JICA · loan agreement signed 5 December 2025 · borrower Caja Municipal de Ahorro y Crédito de Arequipa",
+    "amount": "$65M",
+    "money": true,
+    "note": "All of JICA’s funds go to lending to women-led small and micro enterprises; JICA also supports training for women entrepreneurs",
+    "text": "A JICA loan to Caja Arequipa, Peru’s largest municipal credit and savings bank, to expand credit for micro and small enterprises led by women. It serves the livelihood standard, contributing to more employment for women and smaller income disparities.",
+    "by": [
+     "JICA",
+     "Caja Arequipa"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20251208_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Financial inclusion of micro and small enterprises in the north, Mibanco",
+    "detail": "JICA · Private Sector Investment Finance · signed 6 May 2025 in Lima · co-financed with IDB Invest under CORE",
+    "amount": "$50M",
+    "money": true,
+    "note": "70% to be sub-lent in eight northern regions and 30% to micro and small businesses run by women across the country",
+    "text": "A JICA loan to Mibanco, a Peruvian microfinance bank, to improve access to finance for micro and small enterprises, especially in the northern regions. It serves the livelihood standard and is meant to reduce regional disparities.",
+    "by": [
+     "JICA",
+     "Mibanco"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20250507_11.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "BanBif subordinated green bonds, with IDB Invest",
+    "detail": "announced by IDB Invest 21 January 2026 · signed 16 December 2025 · approved 24 November 2025 (IDB Invest project 15638-01) · private local issuance of subordinated green bonds of Banco Interamericano de Finanzas (BanBif), up to US$40 million, to grow its green portfolio · IDB Invest subscribes an initial series of up to $20 million; co-investors expected in a second issuance of up to an additional $20 million",
+    "amount": "USD $ 40,000,000",
+    "money": true,
+    "note": "Amount as IDB Invest writes it in the Financing amount field; the page describes an issuance of up to US$40 million, with a subscription by IDB Invest of up to US$20 million and up to US$20 million from other co-investors. Status on the page: In implementation. Neither page gives a coupon, tenor or arranger. The release of 21 January 2026 names a sustainable portfolio of energy efficiency, renewable energy, transportation, agriculture and circular economy projects: https://idbinvest.org/en/news-media/idb-invest-and-banbif-boost-sustainable-projects-subordinated-bond-issuance",
+    "text": "IDB Invest subscribes the first series of subordinated green bonds of BanBif, a Peruvian bank, so that it can lend more to energy efficiency, renewable energy, transport, agriculture and circular economy projects. It serves the energy standard.",
+    "by": [
+     "IDB Invest",
+     "BanBif"
+    ],
+    "url": "https://idbinvest.org/en/projects/banco-interamericano-de-finanzas-subordinated-bond-boost-green-portfolio-peru"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "$11B",
+    "money": true,
+    "title": "A precautionary IMF credit line",
+    "text": "A two-year IMF Flexible Credit Line of about $11 billion, 600 percent of quota, approved in May 2020 for crisis prevention; the authorities intended to treat it as precautionary.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/News/Articles/2020/05/28/pr20224-peru-imf-executive-board-approves-2yr-us-11b-flexible-credit-line-arrangement"
+   },
+   {
+    "year": "2021",
+    "figure": "€1B",
+    "money": true,
+    "title": "The Republic’s first social bond",
+    "text": "Peru’s first social bond, €1 billion due 2036 at 1.95%, with demand above €2 billion, issued under its new Sustainable Bond Framework; its social categories include affordable housing, education, essential health services and small businesses.",
+    "source": "MEF, 2021",
+    "url": "https://www.mef.gob.pe/en/noticias/7199-peru-emite-exitosamente-su-primer-bono-social-en-euros-completando-satisfactoriamente-el-proceso-de-colocacion-de-bonos-globales"
+   },
+   {
+    "year": "2022",
+    "figure": "$150M",
+    "money": true,
+    "title": "Water and sanitation for rural Peru",
+    "text": "An IDB loan approved in October 2022 for the second phase of the Comprehensive Rural Water and Sanitation Program (PIASAR II), with a further $82.3 million from Peru, for rural and peri-urban water and sanitation.",
+    "source": "IDB, 2022",
+    "url": "https://www.iadb.org/en/project/PE-L1269"
+   },
+   {
+    "year": "2023",
+    "figure": "S/9,185M",
+    "money": true,
+    "title": "The first sustainable bond in soles",
+    "text": "S/9,185 million, about $2.5 billion, due 2033 at a 7.30% coupon: the Republic’s first sustainable bond in its own currency, sold on international markets with demand twice the offer.",
+    "source": "MEF, 2023",
+    "url": "https://www.mef.gob.pe/es/?option=com_content&view=article&id=7782&Itemid=102627"
+   },
+   {
+    "year": "2025",
+    "figure": "$500M",
+    "money": true,
+    "title": "Resilience and climate adaptation",
+    "text": "A World Bank programme approved in March 2025 to make the economy more resilient to natural hazards, bringing in water supply and sanitation as sectors for adaptation, with renewable energy and disaster risk management.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/27/world-bank-approves-500-million-program-to-boost-peru-s-economic-resilience-and-climate-adaptation"
+   },
+   {
+    "year": "2026",
+    "figure": "$4.5B",
+    "money": true,
+    "title": "Peru’s largest dollar bond issue",
+    "text": "$4.5 billion of sustainable global bonds at 12 and 30 years, with demand above $21 billion: the largest dollar bond issue in Peru’s history and the largest sustainable dollar bond issue by a Latin American country.",
+    "source": "El Peruano, 2026",
+    "url": "https://elperuano.pe/noticia/308708-peru-coloca-us-4-500-millones-en-su-mayor-emision-historica-de-bonos-en-dolares"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Minerals",
+    "figure": "12.1%",
+    "money": false,
+    "label": "Of GDP from mineral rents, 2021",
+    "text": "Metals and minerals already earn; the task is to keep more of their value at home.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-peru-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-peru-300x225.jpg",
+    "alt": "Terraced open-pit copper mine in the high Andes, golden puna grass in front and snow-capped peaks beyond, Peru"
+   },
+   {
+    "name": "The Forest",
+    "figure": "52.7%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-peru-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-peru-300x225.jpg",
+    "alt": "Amazon rainforest canopy with trees in yellow bloom and a winding river at dawn, Madre de Dios, Peru"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "61.8%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-peru-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-peru-300x225.jpg",
+    "alt": "Hydroelectric dam in a deep Andean canyon with a turquoise reservoir and snow peaks beyond, Peru"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "49,021 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-peru-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-peru-300x225.jpg",
+    "alt": "Turquoise glacial lake below the glaciers of the Cordillera Blanca, with golden puna grass on the shore, Peru"
+   },
+   {
+    "name": "The People",
+    "figure": "34.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "23.6% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-peru-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-peru-300x225.jpg",
+    "alt": "Clifftop gardens and apartment towers of Lima above the Pacific Ocean in golden evening light, Peru"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-09",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI X-rays that screen for tuberculosis",
+    "who": "Ministry of Health (Minsa)",
+    "status": "In use",
+    "text": "Portable X-ray units with AI read chest images in less than a minute, so health brigades can screen schools in Lima, La Libertad and Arequipa for tuberculosis and start treatment.",
+    "figure": "17,700+",
+    "label": "students, teachers and parents screened in schools in 2026, to 2 October",
+    "source": "Andina, 2 October 2026",
+    "url": "https://andina.pe/agencia/noticia-minsa-realiza-tamizaje-tuberculosis-instituciones-educativas-equipos-ia-1094388.aspx"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "MarIA, an assistant in Quechua and Spanish",
+    "who": "Juntos, the Ministry of Development and Social Inclusion’s programme of direct support for the poorest",
+    "status": "In use",
+    "text": "Built by the programme’s own technology team, an AI assistant on WhatsApp answers families 24 hours a day, in Quechua and Spanish: the next payment date, the nearest payment point, why a benefit may be suspended and how to join, passing harder cases to a staff member.",
+    "source": "El Peruano, 6 May 2026",
+    "url": "https://elperuano.pe/noticia/295134-maria-el-chatbot-con-inteligencia-artificial-del-programa-juntos-que-orientara-las-24-horas"
+   },
+   {
+    "standard": "Enablers",
+    "name": "A public assistant in four languages",
+    "who": "Ministry of Women and Vulnerable Populations (MIMP)",
+    "status": "In use",
+    "text": "The ministry’s AI laboratory runs a virtual assistant that answers questions in Spanish, Quechua, Aymara and Shipibo-Konibo, so people can reach its services without visiting in person; it does not store or share sensitive information.",
+    "source": "El Peruano, 14 June 2026",
+    "url": "https://elperuano.pe/noticia/297899-la-ia-llega-al-mimp-para-dar-proteccion"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Peru.",
+  "items": [
+   {
+    "standard": "Water",
+    "name": "Waposat",
+    "text": "A company from Huancavelica that installs real-time water quality monitoring and control systems, with 26 stations in small cities and more in rural areas, to close the gap for rural people without safe water, reaching more than 100,000 people in 15 regions.",
+    "source": "Reporte Minero, 2025",
+    "url": "https://www.reporteminero.cl/noticia/noticias/2025/09/waposat-tecnologia-que-mejora-la-calidad-del-agua-en-zonas-rurales"
+   },
+   {
+    "standard": "Energy",
+    "name": "Acciona.org Perú",
+    "text": "A private social initiative that brings electricity from home solar systems and solar microgrids to isolated rural communities, with IDB Invest financing approved in October 2025, and granted a rural electricity concession in October 2025 to supply 1,490 homes in 48 localities of Cajamarca, Cusco and Loreto.",
+    "source": "IDB Invest, 2025",
+    "url": "https://idbinvest.org/en/projects/accionaorg-residential-solar-pv-project-peruvian-amazon"
+   },
+   {
+    "standard": "Education",
+    "name": "Laboratoria",
+    "text": "A non-profit that trains women to start careers in technology through bootcamps, mainly in programming, and sells corporate membership plans through which companies such as Interbank, Yape and Ripley invest in training their women staff, with operations in Peru and nine other countries.",
+    "source": "Gestión, 2024",
+    "url": "https://gestion.pe/economia/empresas/laboratoria-y-su-estrategia-para-enfrentar-el-cambiante-escenario-tecnologico-empresas-edtech-startup-mujeres-latam-noticia/"
+   },
+   {
+    "standard": "Health",
+    "name": "VIDAWASI",
+    "text": "An organisation that brings specialised children’s health care beyond Lima from its Ciudadela de Salud Infantil in Urubamba, Cusco, with more than 120,000 child and family health services reported, and whose Plaza Yanahuara convention centre earns income to help finance its medical and social work.",
+    "source": "Caretas, 2026",
+    "url": "https://caretas.pe/?p=838708"
+   },
+   {
+    "standard": "Health",
+    "name": "Umayux Technology",
+    "text": "A Peruvian company from Cusco that develops and manufactures phototherapy equipment for neonatal jaundice, with which more than 5,000 newborns have been treated in public hospitals.",
+    "source": "Reporte Minero, 2025",
+    "url": "https://www.reporteminero.cl/noticia/responsabilidad-social/2025/09/innovacion-peruana-umayux-technology-logra-reducir-en-50-el-tratamiento-de-la-ictericia-neonatal"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Financiera ProEmpresa",
+    "text": "A microfinance institution, financed by Oikocredit since 2006, that offers loans, microinsurance and savings to micro-entrepreneurs in several regions of Peru, with 55,481 active borrowers, 49.7% of them women and 34.5% rural.",
+    "source": "Oikocredit, 2025",
+    "url": "https://my.oikocredit.coop/l/es/oikoproject/project/11180/pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Alternativa",
+    "text": "A centre for social research and popular education in northern Lima whose microfinance programme, started in 1994 to support women entrepreneurs, lends through village banks of around 15 members, with 2,964 clients, 86% of them women.",
+    "source": "Oikocredit, 2024",
+    "url": "https://oikocredit.coop/l/en/oikoproject/project/11217/pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Cooperativa Agraria Cafetalera ACPC Pichanaki",
+    "text": "A cooperative of around 270 small coffee farmers in Junín that sells their coffee on the international specialty market without intermediaries, gives technical assistance and runs social projects on food security and women’s empowerment.",
+    "source": "Oikocredit, 2025",
+    "url": "https://my.oikocredit.coop/l/en/oikoproject/project/11284/pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Water",
+  "gap": "50.6%",
+  "gap_text": "Of Peruvians lack safely managed drinking water.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 59.0,
+   "display": "59%",
+   "note": "Not food insecure; 41% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PE"
+  },
+  {
+   "name": "Water",
+   "value": 49.4,
+   "display": "49.4%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PE"
+  },
+  {
+   "name": "Shelter",
+   "value": 54.9,
+   "display": "54.9%",
+   "note": "City dwellers outside slums; 45.1% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PE"
+  },
+  {
+   "name": "Energy",
+   "value": 93.0,
+   "display": "93%",
+   "note": "93% cook with clean fuels and technology; 96.5% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PE"
+  },
+  {
+   "name": "Education",
+   "value": 55.6,
+   "display": "55.6",
+   "note": "55.6% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=PE"
+  },
+  {
+   "name": "Health",
+   "value": 68.0,
+   "display": "68",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~PER"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 63.8,
+   "display": "63.8%",
+   "note": "Above US$8.30 a day; 36.2% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=PE"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-18",
+   "label": "18 Dec 2026",
+   "title": "IDB Invest and Coval Expand SME Financing in Chile, Peru, and Colombia",
+   "highlight": "",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-and-coval-expand-sme-financing-chile-peru-and-colombia",
+   "source": "IDB Invest",
+   "dn": 249,
+   "dn_title": "IDB Invest lends Coval US$10 million and COP 15 billion for small-firm factoring",
+   "dn_figure": "$10m"
+  },
+  {
+   "date": "2026-11-10",
+   "label": "10 Nov 2026",
+   "title": "Perú realiza la emisión de bonos en dólares más grande de su historia",
+   "title_en": "Peru makes the largest dollar bond issue in its history",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://gestion.pe/economia/mercados/peru-coloca-bonos-por-us-4500-millones-y-registra-demanda-superior-a-us-21000-millones-noticia/",
+   "source": "Gestión"
+  },
+  {
+   "date": "2026-07-10",
+   "title": "Peru to Strengthen the Arequipa-Colca Tourism Corridor and Promote Private Investment and Job Creation with World Bank Support",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/07/10/peru-to-strengthen-the-arequipa-colca-tourism-corridor-and-promote-private-investment-and-job-creation-with-world-bank-s",
+   "source": "World Bank",
+   "label": "10 Jul 2026"
+  },
+  {
+   "date": "2026-05-06",
+   "label": "6 May 2026",
+   "title": "IFC Supports Jobs, Financial Inclusion, and Climate Resilient Growth in Peru Through Investment in Banco de Crédito del Perú",
+   "highlight": "",
+   "url": "https://www.ifc.org/en/pressroom/2026/ifc-supports-jobs-financial-inclusion-and-climate-resilient-growth-in-peru-through",
+   "source": "IFC"
+  },
+  {
+   "date": "2026-02-04",
+   "label": "4 Feb 2026",
+   "title": "Peru: MEF authorizes US$550 million debt operation with IDB",
+   "highlight": "US$550 million",
+   "url": "https://andina.pe/Ingles/noticia-peru-mef-authorizes-550-million-debt-operation-with-idb-1061848.aspx",
+   "source": "Andina"
+  },
+  {
+   "date": "2025-10-01",
+   "title": "Peru to Advance Wastewater Management and Circular Economy Strategies with $200 Million World Bank Program",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/10/01/peru-to-advance-wastewater-management-and-circular-economy-strategies-with-200-million-world-bank-program",
+   "source": "World Bank",
+   "label": "1 Oct 2025"
+  },
+  {
+   "date": "2025-03-27",
+   "title": "World Bank Approves $500 Million Program to Boost Peru’s Economic Resilience and Climate Adaptation",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/03/27/world-bank-approves-500-million-program-to-boost-peru-s-economic-resilience-and-climate-adaptation",
+   "source": "World Bank",
+   "label": "27 Mar 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-24T04:28Z",
+ "reviewed": "2026-11-20T00:40Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/pe.svg",
+   "alt": "The flag of Peru: three vertical bands of equal width, red, white and red",
+   "flag": true
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The vicuña",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/peru-vicuna.svg",
+   "alt": "A vicuña standing with its long neck raised, after the vicuña of the coat of arms of Peru, the riches of the animal kingdom, engraved in gold on deep teal",
+   "source": "Law No. 32251, Article 5, Congress of the Republic, 2025",
+   "url": "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/32251.pdf"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The cinchona tree",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/peru-quina.svg",
+   "alt": "The cinchona tree, the quina, with its broad crown of leaves and blossom, after the tree of the coat of arms of Peru, the riches of the plant kingdom, engraved in gold on deep teal",
+   "source": "Law No. 32251, Article 5, Congress of the Republic, 2025",
+   "url": "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/32251.pdf"
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The cornucopia",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/peru-cornucopia.svg",
+   "alt": "A cornucopia spilling gold coins, after the cornucopia of the coat of arms of Peru, the riches of the mineral kingdom, engraved in gold on deep teal",
+   "source": "Law No. 32251, Article 5, Congress of the Republic, 2025",
+   "url": "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/32251.pdf"
+  },
+  {
+   "kicker": "1821",
+   "title": "28 July",
+   "mark": "28"
+  }
+ ],
+ "brief": {
+  "about": "The Peru Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.” Peru brought forward on 9 Dec 2026 for a meeting with the Ambassador of Peru.",
+  "eyebrow": "The Peru Blueprint · In brief",
+  "heading": "Trusted by the bond markets. Water still out of reach.",
+  "text": "Peru finances its future from strength: general government gross debt is 30.1% of GDP (2025), and in November 2026 it sold $4.5 billion of sustainable bonds, the largest dollar bond issue in its history, with demand above $21 billion. 93% cook with clean fuels and 96.5% have electricity (2024). Water is furthest from reach: 49.4% have safely managed drinking water, so 50.6% do not (2024). The Blueprint: finance built on Peru’s minerals, forest and fresh water can bring safe water to every home.",
+  "link": {
+   "text": "The Data Room for Peru",
+   "url": "https://perfectnations.com/blueprints/peru/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "IMF, World Economic Outlook, October 2026 (general government gross debt, 2025)",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/PER"
+   },
+   {
+    "text": "El Peruano, 10 November 2026 (the $4.5 billion sustainable bond issue and its demand)",
+    "url": "https://elperuano.pe/noticia/308708-peru-coloca-us-4-500-millones-en-su-mayor-emision-historica-de-bonos-en-dolares"
+   },
+   {
+    "text": "World Bank, World Development Indicators (clean cooking and electricity, 2024)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PE"
+   },
+   {
+    "text": "WHO/UNICEF Joint Monitoring Programme, via the World Bank (safely managed drinking water, 2024)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PE"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
+}

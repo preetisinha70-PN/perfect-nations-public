@@ -1,0 +1,441 @@
+{
+ "nation": "Qatar",
+ "page_version": "1.0",
+ "updated": "2026-12-08",
+ "steward": {
+  "name": "Maryam Al-Sulaiti",
+  "role": "Nation Steward of Qatar"
+ },
+ "population": 2972215,
+ "hero": {
+  "lead": "The world’s great LNG exporter, a nation of 3 million whose gas output fell sharply as the war in the region disrupted shipping through the Strait of Hormuz, and which returned to the bond market with $3 billion in September 2026.",
+  "stats": [
+   {
+    "value": "$3bn",
+    "label": "Dual-tranche bonds, September 2026"
+   },
+   {
+    "value": "−15.6%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "42.5%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "A budget financed in the bond markets.",
+  "record": [
+   {
+    "value": "$3bn",
+    "money": true,
+    "text": "Dual-tranche dollar bonds of 5 and 10 years, September 2026",
+    "source": "Qatar News Agency, 2026",
+    "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance"
+   },
+   {
+    "value": "$2.5bn",
+    "money": true,
+    "text": "First sovereign green bonds, issued May 2024 and fully allocated, $879 million of it to water and wastewater management",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.gov.qa/Shared%20Documents/ESG/2026/SovereignGreenBondEN_2026.pdf"
+   },
+   {
+    "value": "QR 220.8bn",
+    "money": true,
+    "text": "Total expected expenditure in the 2026 state budget, with an expected deficit of QR 21.8 billion to be covered through local and external debt instruments",
+    "source": "Ministry of Finance, 2025",
+    "url": "https://www.mof.gov.qa/en/Pages/StateBudget2026.aspx"
+   },
+   {
+    "value": "−15.6%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/QAT"
+   },
+   {
+    "value": "42.5%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/QAT"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Dual-tranche dollar bonds",
+    "detail": "Ministry of Finance · September 2026 · $1bn over 5 years at 55bps over US Treasuries · $2bn over 10 years at 65bps over US Treasuries",
+    "amount": "$3bn",
+    "money": true,
+    "note": "Order book peaked at $7.7 billion, 2.5 times oversubscribed",
+    "text": "Conventional bonds of the State of Qatar, sold by the Ministry of Finance to investors across Asia, Europe, the Middle East and the United States. Their proceeds fund the state budget as a whole, whose expected deficit for 2026 is to be covered through local and external debt instruments, and are not earmarked to any one of the BASE standards.",
+    "by": [
+     "Ministry of Finance, State of Qatar"
+    ],
+    "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Dual-tranche dollar bonds and sukuk",
+    "detail": "Ministry of Finance · November 2025 · $1bn bonds over 3 years at 3.625%, 15bps over US Treasuries · $3bn sukuk over 10 years at 4.25%, 20bps over US Treasuries",
+    "amount": "$4bn",
+    "money": true,
+    "note": "Order book peaked at $13.5 billion, 3.4 times oversubscribed",
+    "text": "Three-year conventional bonds and ten-year sukuk of the State of Qatar, sold to a diverse investor base from Asia, Europe, the Middle East, Africa and the United States. The Qatar News Agency reported the lowest yield on a sovereign bond and sukuk issuance in emerging EMEA markets for 2025. No use of proceeds is stated: as ordinary sovereign debt, they finance the state budget as a whole and are not earmarked to any one of the BASE standards.",
+    "by": [
+     "Ministry of Finance, State of Qatar"
+    ],
+    "url": "https://qna.org.qa/en/News-Area/News/2025-11/6/qatar-achieves-lowest-yield-on-sovereign-bond-sukuk-issuance-in-emerging-emea-markets-for-2025"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "First sovereign green bonds",
+    "detail": "Ministry of Finance · issued May 2024 · $1bn over 5 years (XS2822506759), coupon 4.625%, re-offer yield 4.74%, T+30 bps, due 29 May 2029 · $1.5bn over 10 years (XS2822506833), coupon 4.750%, re-offer yield 4.82%, T+40 bps, due 29 May 2034 · Reg S / 144A senior unsecured green notes · 5.7 times oversubscribed · fully allocated · impact report February 2026",
+    "amount": "$2.5bn",
+    "money": true,
+    "note": "$879M to sustainable water and wastewater management, $1bn to clean transportation and $621M to climate change adaptation. Coupons, re-offer yields and spreads from the Ministry of Finance’s green bond allocation report of March 2025: https://www.mof.gov.qa/-/media/MOF/documents/ESG/SovereignGreenBondAllocationReportEN.pdf. Redemption dates from the supplement of 21 September 2026 to the State of Qatar’s base prospectus, on the London Stock Exchange, which lists the 4.625% bonds due 2029 and the 4.750% bonds due 2034, issued in May 2024: https://www.rns-pdf.londonstockexchange.com/rns/5620V_1-2026-9-21.pdf. No lead managers on these pages. Terms added on 23 December 2026 for the refinancing wall",
+    "text": "Qatar’s first green bonds, issued under its Sovereign Green Financing Framework, whose proceeds went to projects of the Public Works Authority (Ashghal). They finance sewage treatment, recycled water and stormwater drainage, serving the water and shelter standards, and climate adaptation works whose share attributed to the bonds benefits a population of 203,399.",
+    "by": [
+     "Ministry of Finance, State of Qatar",
+     "Public Works Authority (Ashghal)"
+    ],
+    "url": "https://www.mof.gov.qa/Shared%20Documents/ESG/2026/SovereignGreenBondEN_2026.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$12bn",
+    "money": true,
+    "title": "International bonds",
+    "text": "Reported by the IMF on 3 June 2019: Qatar issued US$12 billion in international bonds, which was more than four times oversubscribed.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/News/Articles/2019/06/03/pr19192-qatar-imf-executive-board-concludes-2019-article-iv-consultation-with-qatar"
+   },
+   {
+    "year": "2020",
+    "figure": "$10bn",
+    "money": true,
+    "title": "Bonds to cover external financing needs",
+    "text": "Reported by the IMF on 19 December 2020: the $10 billion international bond issuance in April allowed Qatar to preemptively cover its external financing needs.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2020/12/18/pr20380-qatar-imf-staff-concludes-virtual-visit-with-qatar"
+   },
+   {
+    "year": "2024",
+    "figure": "$2.5bn",
+    "money": true,
+    "title": "The first sovereign green bonds",
+    "text": "Issued in May 2024: five- and ten-year green bonds, 100% allocated as at 31 March 2025, $879M of it to sustainable water and wastewater management.",
+    "source": "Ministry of Finance, State of Qatar",
+    "url": "https://mof.gov.qa/Shared%20Documents/ESG/2025/SovereignGreenBondAllocationReportEN.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$4bn",
+    "money": true,
+    "title": "Three-year bonds and ten-year sukuk",
+    "text": "Reported on 6 November 2025: $1bn of three-year bonds at 3.625% and $3bn of ten-year sukuk at 4.25%; peak demand of $13.5bn, 3.4 times oversubscribed.",
+    "source": "Qatar News Agency",
+    "url": "https://qna.org.qa/en/News-Area/News/2025-11/6/qatar-achieves-lowest-yield-on-sovereign-bond-sukuk-issuance-in-emerging-emea-markets-for-2025"
+   },
+   {
+    "year": "2026",
+    "figure": "$3bn",
+    "money": true,
+    "title": "Five- and ten-year dollar bonds",
+    "text": "Announced on 27 September 2026: $1bn of five-year and $2bn of ten-year conventional bonds; the order book peaked at $7.7bn, 2.5 times oversubscribed.",
+    "source": "Qatar News Agency",
+    "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance"
+   }
+  ],
+  "lead": "Five landmarks in how Qatar finances its own budget: bonds, green bonds and sukuk, from 2019 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "27.3%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "The North Field, the largest single gas field on earth, shared with Iran.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-qatar-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-qatar-300x225.jpg",
+    "alt": "An offshore gas platform far out on the calm turquoise Gulf at dusk, a small flare burning, Qatar"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "20.2%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Doha’s museums, the World Cup stadiums and an airline hub: visitors earned a fifth of exports.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-qatar-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-qatar-300x225.jpg",
+    "alt": "A geometric limestone museum on Doha bay at golden hour, with the towers of West Bay across the calm water, Qatar"
+   },
+   {
+    "name": "The People",
+    "figure": "3.0m",
+    "money": false,
+    "label": "People, 2025",
+    "text": "15% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-qatar-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-qatar-300x225.jpg",
+    "alt": "Lantern-lit lane of Souq Waqif in Doha seen from a rooftop at dusk, people small in the distance, Qatar"
+   },
+   {
+    "name": "The Land",
+    "figure": "11,490 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-qatar-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-qatar-300x225.jpg",
+    "alt": "Wind-carved limestone mesas and mushroom-shaped rocks on a pale desert plain in late afternoon light, Zekreet, Qatar"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "6.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-qatar-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-qatar-300x225.jpg",
+    "alt": "Green centre-pivot fodder fields and rows of white greenhouses on pale desert sand in northern Qatar"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-22",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "Talib, the ministry’s AI chatbot",
+    "who": "Ministry of Education and Higher Education",
+    "status": "In use",
+    "text": "Inaugurated on 29 July 2024: an AI-powered chatbot on the ministry’s website answers queries from students, parents and the public, in Arabic and English.",
+    "source": "Qatar News Agency, 29 July 2024",
+    "url": "https://www.qna.org.qa/en/News-Area/News/2024-07/29/0055-moehe-inaugurates-%27talib%27-smart-assistant-to-keep-up-with-technological-advancements"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Qatar.",
+  "items": []
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "21.1%",
+  "gap_text": "Of children in Qatar cannot read a simple text by the end of primary school.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Qatar",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=QA"
+  },
+  {
+   "name": "Water",
+   "value": 95.4,
+   "display": "95.4%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=QA"
+  },
+  {
+   "name": "Shelter",
+   "value": 99.9,
+   "display": "99.9%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=QA"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=QA"
+  },
+  {
+   "name": "Education",
+   "value": 78.9,
+   "display": "78.9",
+   "note": "78.9% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=QA"
+  },
+  {
+   "name": "Health",
+   "value": 84.0,
+   "display": "84",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~QAT"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Above US$8.30 a day; 0% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=QA"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-16",
+   "title": "AlRayan Bank Completes USD 500 Million Senior Unsecured Sukuk Issuance",
+   "highlight": "USD 500 Million",
+   "url": "https://www.qatarliving.com/en/article/alrayan-bank-completes-usd-500-million-senior-unsecured-sukuk-issuance",
+   "source": "Qatar Living (QNA)",
+   "label": "16 Nov 2026"
+  },
+  {
+   "date": "2026-10-27",
+   "title": "Qatar Central Bank issues government ijara sukuk worth QR3 billion",
+   "highlight": "QR3 billion",
+   "url": "https://www.qatar-tribune.com/article/261289/latest-news/qatar-central-bank-issues-government-ijara-sukuk-worth-qr3-billion",
+   "source": "Qatar Tribune (QNA)",
+   "label": "27 Oct 2026"
+  },
+  {
+   "date": "2026-10-22",
+   "title": "IMF forecasts 4.8% Gulf economic contraction in 2026 as Iran war hits energy exports",
+   "highlight": "",
+   "url": "https://www.thenationalnews.com/business/economy/2026/10/22/imf-forecasts-48-gulf-economic-contraction-in-2026-as-iran-war-hits-energy-exports/",
+   "source": "The National",
+   "label": "22 Oct 2026"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "QatarEnergy Secures $3 Billion Loan From Four Chinese Banks",
+   "highlight": "$3 Billion",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/october/qatarenergy-secures-3-billion-loan-from-four-chinese-banks/",
+   "source": "Energy Connects (Bloomberg)",
+   "label": "7 Oct 2026"
+  },
+  {
+   "date": "2026-09-27",
+   "title": "Qatar Successfully Completes USD 3 Billion Dual-Tranche Bond Issuance",
+   "highlight": "USD 3 Billion",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance",
+   "source": "Qatar News Agency",
+   "label": "27 Sep 2026"
+  },
+  {
+   "date": "2026-08-25",
+   "title": "Qatar Central Bank issues government Ijarah Sukuk worth QAR 5 Billion",
+   "highlight": "QAR 5 Billion",
+   "url": "https://www.gulf-times.com/article/731858/business/qatar-central-bank-issues-government-ijarah-sukuk-worth-qar-5-billion",
+   "source": "Gulf Times (QNA)",
+   "label": "25 Aug 2026"
+  },
+  {
+   "date": "2026-06-24",
+   "title": "Dukhan Bank Issues USD 500m AT1 Sukuk",
+   "highlight": "USD 500m",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-6/24/dukhan-bank-issues-usd-500m-at1-sukuk",
+   "source": "Qatar News Agency",
+   "label": "24 Jun 2026"
+  },
+  {
+   "date": "2026-05-19",
+   "title": "QCB issues Government Ijara Sukuk worth QR 4 billion",
+   "highlight": "QR 4 billion",
+   "url": "https://s.thepeninsula.qa/article/19/05/2026/qcb-issues-government-ijara-sukuk-worth-qr-4-billion",
+   "source": "The Peninsula (QNA)",
+   "label": "19 May 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T20:32Z",
+ "reviewed": "2026-12-08T10:15Z",
+ "symbols": [
+  {
+   "kicker": "National animal",
+   "title": "The Arabian oryx",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/qatar-oryx.svg",
+   "alt": "An Arabian oryx standing in profile, its long straight horns swept back, engraved in gold on deep teal",
+   "source": "Qatar Tourism, 2026",
+   "url": "https://visitqatar.com/intl-en/about-qatar/wildlife/arabian-oryx"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The falcon",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/qatar-falcon.svg",
+   "alt": "A falcon perched on a block perch, seen in profile with its hooked beak and folded wings, engraved in gold on deep teal",
+   "source": "Qatar Tourism, 2026",
+   "url": "https://visitqatar.com/intl-en/about-qatar/wildlife/falcon-the-national-bird-of-qatar"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "As-Salam al-Amiri",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/qatar-anthem.svg",
+   "alt": "An open book of music on a stand, its staves carrying a treble clef and notes, for “As-Salam al-Amiri”, the national anthem, engraved in gold on deep teal",
+   "source": "Government Communications Office, 2026",
+   "url": "https://www.gco.gov.qa/en/state-of-qatar/facts-about-qatar/"
+  },
+  {
+   "kicker": "1878",
+   "title": "18 December",
+   "mark": "18"
+  }
+ ],
+ "brief": {
+  "about": "The Qatar Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Qatar Blueprint · In brief",
+  "heading": "Rated Not Free, financed in the bond markets. Education still out of reach.",
+  "text": "Freedom House rates Qatar Not Free, 25 out of 100 (2026). In May 2024 the State of Qatar issued $2.5 billion of green bonds, 100% allocated by 31 March 2025, $879 million of them to water and wastewater management. Safely managed drinking water reaches 95.3% of people (2024). Education is furthest from reach of the BASE standards: 21.1% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food is not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Qatar read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for Qatar",
+   "url": "https://perfectnations.com/blueprints/qatar/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Qatar rated Not Free, with a global score of 25 out of 100)",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2026"
+   },
+   {
+    "text": "Ministry of Finance of Qatar, Sovereign Green Bond Allocation Report, March 2025 ($2.5 billion of green bonds issued by the State of Qatar in May 2024, 100% allocated as at 31 March 2025, $879 million to sustainable water and wastewater management)",
+    "url": "https://mof.gov.qa/Shared%20Documents/ESG/2025/SovereignGreenBondAllocationReportEN.pdf"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (95.3% of people in Qatar have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=QA"
+   },
+   {
+    "text": "World Bank, 2021 (21.1% of children are in learning poverty at the end of primary school, a measure that also counts children out of school; 78.9% read a simple text)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=QA"
+   }
+  ],
+  "checked": "2026-12-22"
+ }
+}

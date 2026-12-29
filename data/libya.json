@@ -1,0 +1,560 @@
+{
+ "nation": "Libya",
+ "page_version": "1.0",
+ "updated": "2026-12-11",
+ "steward": {
+  "name": "Salma Ben Omran",
+  "role": "Nation Steward of Libya"
+ },
+ "population": 7458555,
+ "hero": {
+  "lead": "A nation of 7.5 million that pumped its most oil since 2013 in June 2026 and agreed its first unified budget in thirteen years.",
+  "stats": [
+   {
+    "value": "1.49M bpd",
+    "label": "Oil and condensate output, 21 June 2026"
+   },
+   {
+    "value": "$30bn",
+    "label": "First unified budget in 13 years, April 2026"
+   },
+   {
+    "value": "$3.26bn",
+    "label": "Oil revenue to the sovereign account, June 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From municipal services to entrepreneurs.",
+  "record": [
+   {
+    "value": "$30bn",
+    "money": true,
+    "text": "Libya’s first unified state budget since 2013, 190 billion dinars, about 76% of GDP, agreed in April 2026 by the House of Representatives and the High Council of State",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/ext/en/country/libya"
+   },
+   {
+    "value": "146%",
+    "money": false,
+    "text": "Public debt, share of GDP, after rising over the past two years; fiscal deficits reached about 30% of GDP in 2025 and energy subsidies are about 20% of GDP (IMF staff, 2026 Article IV mission, 10 April 2026)",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/04/10/mcs-04102026-libya-staff-concluding-statement-of-the-2026-article-iv-consultation-mission"
+   },
+   {
+    "value": "$3.26bn",
+    "money": true,
+    "text": "Oil revenue transferred to the sovereign account at the Libyan Foreign Bank in June 2026, as disclosed by the NOC",
+    "source": "North Africa Post, 2026",
+    "url": "https://northafricapost.com/?p=98576"
+   },
+   {
+    "value": "$2bn+",
+    "money": true,
+    "text": "Operating budget for the National Oil Corporation within the unified budget",
+    "source": "The National, 2026",
+    "url": "https://www.thenationalnews.com/business/economy/2026/04/22/libya-hits-record-output-and-approves-first-unified-budget-in-13-years/"
+   },
+   {
+    "value": "$20bn+",
+    "money": true,
+    "text": "Foreign-financed investment in the 25-year extension of the Waha concessions with TotalEnergies and ConocoPhillips, signed 24 January 2026",
+    "source": "The National, 2026",
+    "url": "https://www.thenationalnews.com/business/energy/2026/01/24/libya-to-sign-20bn-deal-with-us-and-french-companies-to-boost-oil-output"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Unified state budget 2026",
+    "detail": "House of Representatives and High Council of State · Agreed April 2026 · 190 billion dinars, about 76% of GDP",
+    "amount": "$30bn",
+    "money": true,
+    "note": "The first unified state budget since 2013; the World Bank gives approximately US$30 billion",
+    "text": "Libya’s first unified state budget since 2013, worth 190 billion dinars, about 76% of GDP, agreed by the House of Representatives and the High Council of State. The World Bank calls it “a landmark step forward” for fiscal discipline: one budget for the public money behind the BASE standards.",
+    "by": [
+     "House of Representatives",
+     "High Council of State"
+    ],
+    "url": "https://www.worldbank.org/ext/en/country/libya"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Sudan Regional Refugee Response Plan 2026, Libya",
+    "detail": "UNHCR and partners · January to December 2026 · 667,000 people planned for in Libya, 596,000 of them refugees · regional plan of US$1.6 billion",
+    "amount": "$115.5M",
+    "money": true,
+    "note": "Libya’s share of the regional plan; UNHCR’s own 2026 requirement for Libya, $51.1 million, was 31% funded at 30 April 2026",
+    "text": "The Libya part of the 2026 Sudan Regional Refugee Response Plan of UNHCR and its partners. Its Libya budget includes $24.7 million for food, $31.1 million for public health and nutrition and $5.7 million for water, sanitation and hygiene, which serve the food, health and water standards.",
+    "by": [
+     "UNHCR",
+     "Sudan Regional Refugee Response Plan partners"
+    ],
+    "url": "https://data.unhcr.org/en/documents/download/121141"
+   },
+   {
+    "cat": "multi",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Libya Development Trust Fund",
+    "detail": "World Bank Group · Launched December 2023 · with Germany and the United Kingdom",
+    "amount": "",
+    "money": false,
+    "note": "No amount is stated on the World Bank’s Libya page",
+    "text": "A trust fund, launched with Germany and the United Kingdom, that gives the World Bank Group and its development partners a strategic coordination framework in Libya. By pooling funding and aligning objectives, it supports donor harmonisation, policy dialogue and shared risk management across the work behind the BASE standards.",
+    "by": [
+     "World Bank Group",
+     "Germany",
+     "United Kingdom"
+    ],
+    "url": "https://www.worldbank.org/ext/en/country/libya"
+   },
+   {
+    "cat": "regional",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Transport sector study and strategic plan",
+    "detail": "African Development Bank Group · Middle-Income Country Technical Assistance Fund (MIC-TAF) grant · workshop in Tunis, 15 to 17 April 2026 · with the Ministries of Finance and Transportation",
+    "amount": "$0.34M",
+    "money": true,
+    "note": "Supplemented by counterpart funding from the Libyan Government",
+    "text": "A grant for a situational and gap analysis of Libya’s transport sector and a strategic plan with prioritised short- to medium-term actions, policy reforms and indicative financing options. It is to identify bankable public and private projects for the roads and ports through which food and goods reach Libyans.",
+    "by": [
+     "African Development Bank Group"
+    ],
+    "url": "https://allafrica.com/stories/202604200803.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Strengthening Enabling Business Environment through Public Financial Management Support Project (SEBE-PFM)",
+    "detail": "African Development Bank Group · Fund for African Private Sector Assistance grant, supported by Japan · Signed 18 November 2024 · 2024 to 2027",
+    "amount": "$1M",
+    "money": true,
+    "note": "Signed in the presence of the Minister of Finance and the Embassy of Japan in Libya",
+    "text": "A grant to modernise Libya’s public financial management systems, with an IT infrastructure assessment, a data centre feasibility study and a readiness assessment for an integrated financial management information system. It serves the BASE standards through the public money that pays for them.",
+    "by": [
+     "African Development Bank Group",
+     "Fund for African Private Sector Assistance",
+     "Government of Japan"
+    ],
+    "url": "https://allafrica.com/stories/202411280658.html"
+   },
+   {
+    "cat": "private",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Waha concessions, extension to 2050",
+    "detail": "National Oil Corporation, TotalEnergies and ConocoPhillips · Signed in Tripoli, 24 January 2026 · new fiscal terms · extended to 31 December 2050",
+    "amount": "$20bn+",
+    "money": true,
+    "note": "Foreign-financed investment over 25 years, as stated by the Prime Minister",
+    "text": "Extends the Waha concessions, which produce around 370,000 barrels of oil equivalent a day and are operated by Waha Oil Company, wholly owned by the NOC, with new fiscal terms to raise their output. The North Gialo field is expected to add 100,000 barrels of oil equivalent a day, in a nation where oil pays for most of the public money behind the BASE standards.",
+    "by": [
+     "National Oil Corporation",
+     "TotalEnergies",
+     "ConocoPhillips"
+    ],
+    "url": "https://totalenergies.com/system/files/documents/totalenergies_pr-libya-extension-waha-concessions-2050_2026_en.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Misurata Free Zone Port, public–private partnership",
+    "detail": "Misurata Free Zone with Maha Capital Partners (Doha) and Terminal Investment Limited, the port operator of MSC · Release of 20 January 2026",
+    "amount": "$2.7bn",
+    "money": true,
+    "note": "The amount is in the headline of the Free Zone’s release; the body gives no breakdown",
+    "text": "A partnership to modernise, manage, develop and expand Misurata Free Zone Port, Libya’s main container gateway, with larger container-handling capacity, new equipment and digital systems. The Free Zone calls it the first major public–private partnership in infrastructure outside Libya’s energy sector: trade and jobs beyond oil, for the livelihood standard.",
+    "by": [
+     "Misurata Free Zone",
+     "Maha Capital Partners",
+     "Terminal Investment Limited (MSC)"
+    ],
+    "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260120EN66221"
+   },
+   {
+    "cat": "impact",
+    "status": "Active",
+    "tone": "active",
+    "name": "Resilience to Negative Impacts of Climate-Aggravated Water Scarcity in the Agriculture Sector in Libya (RENEWAL)",
+    "detail": "Adaptation Fund · IFAD · Approved 13 October 2023 · grant of USD 9,995,758 · under implementation",
+    "amount": "$10M",
+    "money": true,
+    "note": "Listed by the Adaptation Fund as a project under implementation",
+    "text": "An Adaptation Fund grant, implemented by IFAD, to build the resilience of Libya’s farming to climate-aggravated water scarcity. It serves the food and water standards, where 31.6% of Libyans are moderately or severely food insecure.",
+    "by": [
+     "Adaptation Fund",
+     "IFAD"
+    ],
+    "url": "https://www.adaptation-fund.org/?p=53094"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "€50M",
+    "money": true,
+    "title": "Basic services for 24 municipalities",
+    "text": "An EU Trust Fund for Africa programme, implemented by Italian Cooperation, UNDP and UNICEF, for health, education, water, sanitation and social services, 2018 to 2023.",
+    "source": "EU Emergency Trust Fund for Africa",
+    "url": "https://trust-fund-for-africa.europa.eu/our-programmes/recovery-stability-and-socio-economic-development-libya_en"
+   },
+   {
+    "year": "2019",
+    "figure": "€15M",
+    "money": true,
+    "title": "Germany backs the Stabilization Facility",
+    "text": "Signed at the Ministry of Planning in Tripoli on 26 February 2019: more German funding to enhance the capacities of national institutions to deliver services to citizens.",
+    "source": "UNDP",
+    "url": "https://www.undp.org/libya/press-releases/germany-contributes-eu15-million-more-stabilization-facility-libya"
+   },
+   {
+    "year": "2023",
+    "figure": "$9,995,758",
+    "money": true,
+    "title": "Farming against water scarcity",
+    "text": "An Adaptation Fund grant approved on 13 October 2023 and implemented by IFAD, to build resilience to climate-aggravated water scarcity in Libya’s agriculture.",
+    "source": "Adaptation Fund",
+    "url": "https://www.adaptation-fund.org/wp-content/uploads/2026/10/AFB_APR_FY26_Final_01Oct2026.pdf"
+   },
+   {
+    "year": "2024",
+    "figure": "$1M",
+    "money": true,
+    "title": "Modernising the public finances",
+    "text": "A grant from the Fund for African Private Sector Assistance, supported by Japan, signed on 18 November 2024 to modernise Libya’s public financial management systems.",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-and-government-libya-sign-agreement-strengthen-public-financial-management-through-support-fapa-79013"
+   },
+   {
+    "year": "2026",
+    "figure": "$1M",
+    "money": true,
+    "title": "Backing entrepreneurs and small firms",
+    "text": "A grant approved by the Bank Group, announced on 27 October 2026, to train 200 entrepreneurs, 40% of them women and 50% young people, and 50 banking professionals.",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/libya-african-development-bank-group-approves-1-98010"
+   }
+  ],
+  "lead": "Five landmarks in how grants finance Libya’s development, from 2018 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil",
+    "figure": "1.49M bpd",
+    "money": false,
+    "label": "Output on 21 June 2026, highest since 2013",
+    "text": "Oil and gas bring nearly all exports and government revenue; the NOC aims for 2 million barrels a day.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-libya-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-libya-300x225.jpg",
+    "alt": "An oil wellhead, pipelines, storage tanks and a processing plant in the desert of the Sirte Basin, Libya, at sunrise"
+   },
+   {
+    "name": "The Ground",
+    "figure": "61%",
+    "money": false,
+    "label": "Of GDP from natural resource rents, 2021",
+    "text": "What lies under the land already earns; the task is to turn the rent into lasting assets.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-libya-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-libya-300x225.jpg",
+    "alt": "Layered red and ochre sandstone escarpments and boulder fields on a rocky desert plateau in the Fezzan, southern Libya"
+   },
+   {
+    "name": "The Grid",
+    "figure": "77.4%",
+    "money": false,
+    "label": "Of citizens with electricity, 2024",
+    "text": "A grid to rebuild and extend, with desert sun to add to it.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-grid-libya-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-grid-libya-300x225.jpg",
+    "alt": "A solar park in the desert near the Mediterranean coast of Libya, with a substation and high-voltage power lines on pylons"
+   },
+   {
+    "name": "The Land",
+    "figure": "1.76M km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, mine, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-libya-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-libya-300x225.jpg",
+    "alt": "Golden dunes of the Ubari sand sea in the Sahara of Libya around a deep-blue oasis lake fringed with palms and reeds"
+   },
+   {
+    "name": "The People",
+    "figure": "7.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "26.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-libya-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-libya-300x225.jpg",
+    "alt": "A palm-lined seafront boulevard in Tripoli, Libya, at dusk, with white arcaded buildings and the Mediterranean beside it"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-15",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "eMonitor+ against online violence",
+    "who": "High National Elections Commission, with UNDP",
+    "status": "In use",
+    "text": "AI tools monitor digital media for online violence against women in elections, to help the Commission’s Women’s Support Unit identify where to raise electoral awareness.",
+    "source": "UNDP, 8 August 2022",
+    "url": "https://www.undp.org/libya/press-releases/election-commission-uses-artificial-intelligence-enhance-womens-participation-electoral-processes"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Libya.",
+  "items": [
+   {
+    "standard": "Shelter",
+    "name": "REC",
+    "text": "A recycling enterprise in Derna that collects and recycles debris from demolished buildings, damaged trees and organic waste into reusable resources. It resumed operations after Storm Daniel destroyed its equipment in September 2023, and creates jobs for young Libyans.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/libya/stories/world-msme-day-local-solutions-anchoring-economic-growth-across-libya"
+   },
+   {
+    "standard": "Education",
+    "name": "Panda",
+    "text": "A school platform, launched as School Connect with a seed grant from the Tatweer Research Impact Fund, that connects over 10,000 students and their families to thirty schools. It is part of Avanin Technology Education.",
+    "source": "Tatweer Research",
+    "url": "https://tatweerresearch.org/economic-empowerment"
+   },
+   {
+    "standard": "Health",
+    "name": "Speetar",
+    "text": "A telehealth platform headquartered in Libya that offers remote consultations, digital health records and referral programmes to people in conflict-affected and remote places. It reports that 724,830 unique individuals have engaged with its digital health services across the countries where it works.",
+    "source": "MIT Solve",
+    "url": "https://solve.mit.edu/solutions/60245"
+   },
+   {
+    "standard": "Health",
+    "name": "Al Reaya Al Tebeya for Medical Services",
+    "text": "A Benghazi company, founded in 2023 by a medical doctor, that brings home-based healthcare to people kept from care by distance or limited mobility. It is one of the start-ups supported by an African Development Bank youth entrepreneurship project.",
+    "source": "African Development Bank, 2026",
+    "url": "https://allafrica.com/stories/202605180726.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Tamouh",
+    "text": "A startup in Sebha, founded by a team of female technicians, that offers women a secure, all-female service for device repair and digital maintenance. It creates specialised IT jobs for female engineering graduates in southern Libya.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/libya/stories/world-msme-day-local-solutions-anchoring-economic-growth-across-libya"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kayan",
+    "text": "A Benghazi platform that connects suppliers, traders and business owners through one application, with remote orders, real-time delivery tracking and transparent prices. It cuts costs for local shops, cafés and restaurants and creates jobs in warehousing, logistics, sourcing and delivery.",
+    "source": "UNDP, 2026",
+    "url": "https://www.undp.org/libya/stories/world-msme-day-local-solutions-anchoring-economic-growth-across-libya"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "78.3%",
+  "gap_text": "Of Libyans lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 68.4,
+   "display": "68.4%",
+   "note": "Not food insecure; 31.6% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=LY"
+  },
+  {
+   "name": "Water",
+   "value": 96.4,
+   "display": "96.4%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=LY"
+  },
+  {
+   "name": "Shelter",
+   "value": 21.7,
+   "display": "21.7%",
+   "note": "Safely managed sanitation; 16.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LY"
+  },
+  {
+   "name": "Energy",
+   "value": 95.0,
+   "display": "95%",
+   "note": "95% cook with clean fuels and technology; 77.4% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LY"
+  },
+  {
+   "name": "Education",
+   "value": null,
+   "display": "Not measured",
+   "note": "Neither learning outcomes nor lower-secondary completion is published for Libya",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=LY"
+  },
+  {
+   "name": "Health",
+   "value": 71.0,
+   "display": "71",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~LBY"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Libya is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=LY"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "Rosetti Marino takes on $440m offshore gas project in Libya",
+   "highlight": "$440m",
+   "url": "https://splash247.com/rosetti-marino-takes-on-440m-offshore-gas-project-in-libya/",
+   "source": "Splash247"
+  },
+  {
+   "date": "2026-10-28",
+   "label": "28 Oct 2026",
+   "title": "AfDB approves $1 million to strengthen entrepreneurship in Libya",
+   "highlight": "$1 million",
+   "url": "https://www.channelafrica.co.za/channelafrica/news/afdb-approves-1-million-to-strengthen-entrepreneurship-in-libya/",
+   "source": "Channel Africa"
+  },
+  {
+   "date": "2026-07-20",
+   "label": "20 Jul 2026",
+   "title": "Egyptian electricity exports to Libya resume after settlement of outstanding payments",
+   "highlight": "",
+   "url": "https://libyaobserver.ly/news/egyptian-electricity-exports-libya-resume-after-settlement-outstanding-payments",
+   "source": "The Libya Observer"
+  },
+  {
+   "date": "2026-07-02",
+   "title": "Libya’s NOC Reports Over $3.26 Billion in Oil Revenues for June 2026",
+   "highlight": "$3.26 Billion",
+   "url": "https://northafricapost.com/?p=98576",
+   "source": "North Africa Post",
+   "label": "2 Jul 2026"
+  },
+  {
+   "date": "2026-04-22",
+   "title": "Libya hits record output and approves first unified budget in 13 years",
+   "highlight": "",
+   "url": "https://www.thenationalnews.com/business/economy/2026/04/22/libya-hits-record-output-and-approves-first-unified-budget-in-13-years/",
+   "source": "The National",
+   "label": "22 Apr 2026"
+  },
+  {
+   "date": "2026-04-21",
+   "label": "21 Apr 2026",
+   "title": "Libya Transport Reforms Backed by African Development Bank",
+   "highlight": "",
+   "url": "https://news.fundsforngos.org/2026/04/21/libya-transport-reforms-backed-by-african-development-bank/",
+   "source": "Funds for NGOs News"
+  },
+  {
+   "date": "2026-02-22",
+   "label": "22 Feb 2026",
+   "title": "Central Bank announces fifth subscription period for 2026 for unrestricted investment certificates of deposit",
+   "highlight": "",
+   "url": "https://libyaobserver.ly/economy/central-bank-announces-fifth-subscription-period-2026-unrestricted-investment-certificates",
+   "source": "The Libya Observer"
+  },
+  {
+   "date": "2026-01-24",
+   "label": "24 Jan 2026",
+   "title": "Libya signs $20bn deal with US and French companies to boost oil output",
+   "highlight": "$20bn",
+   "url": "https://www.thenationalnews.com/business/energy/2026/01/24/libya-to-sign-20bn-deal-with-us-and-french-companies-to-boost-oil-output/",
+   "source": "The National"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-12T04:28Z",
+ "reviewed": "2026-11-17T04:08Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ly.svg",
+   "alt": "The flag of Libya: three horizontal stripes, red, black and green, the black stripe as tall as the other two together, with a white crescent and five-pointed star at its centre",
+   "flag": true
+  },
+  {
+   "kicker": "On the national flag",
+   "title": "The crescent and star",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/libya-crescent.svg",
+   "alt": "A crescent with a five-pointed star between its horns, as on the black stripe of the national flag, engraved in gold on deep teal",
+   "source": "The Constitutional Declaration, Article 3, Interim Transitional National Council, 2011",
+   "url": "https://www.wipo.int/wipolex/en/text/496462"
+  },
+  {
+   "kicker": "1951",
+   "title": "24 December",
+   "mark": "24"
+  }
+ ],
+ "brief": {
+  "about": "The Libya Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Libya Blueprint · In brief",
+  "heading": "Grants for services and public finance. Shelter still out of reach.",
+  "text": "Grants bring Libya expertise and services: a €50 million EU Trust Fund for Africa programme for health, education, water and social services in 24 municipalities (2018 to 2023), a US$9,995,758 Adaptation Fund grant for farming under water scarcity (2023) and a US$1 million African Development Bank grant for public finances (2024). 96.4% have basic drinking water and 95% cook with clean fuels (2024), the WHO service coverage index stands at 71 (2023) and 31.6% are moderately or severely food insecure (2024); education and livelihood are not measured. Shelter is furthest from reach: 21.7% have safely managed sanitation (2024). The Blueprint: finance built on Libya’s oil, grid and land can bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Libya",
+   "url": "https://perfectnations.com/blueprints/libya/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "EU Emergency Trust Fund for Africa, 2018 (the €50 million programme for basic services in 24 Libyan municipalities, 7 March 2018 to 30 June 2023, with Italian Cooperation, UNDP and UNICEF)",
+    "url": "https://trust-fund-for-africa.europa.eu/our-programmes/recovery-stability-and-socio-economic-development-libya_en"
+   },
+   {
+    "text": "Adaptation Fund, 2026 (the US$9,995,758 RENEWAL grant, approved on 13 October 2023, under implementation)",
+    "url": "https://www.adaptation-fund.org/wp-content/uploads/2026/10/AFB_APR_FY26_Final_01Oct2026.pdf"
+   },
+   {
+    "text": "African Development Bank, 2024 (the USD 1 million public financial management grant signed on 18 November 2024)",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-and-government-libya-sign-agreement-strengthen-public-financial-management-through-support-fapa-79013"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (21.7% of Libyans with safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LY"
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

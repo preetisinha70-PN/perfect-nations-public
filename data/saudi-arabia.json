@@ -1,0 +1,775 @@
+{
+ "nation": "Saudi Arabia",
+ "page_version": "1.0",
+ "updated": "2026-12-18",
+ "steward": {
+  "name": "Reem Al-Otaibi",
+  "role": "Nation Steward of Saudi Arabia"
+ },
+ "population": 36973555,
+ "hero": {
+  "lead": "The world’s largest oil exporter, a nation of 37 million financing Vision 2030, which raised $11.5 billion in international bonds in January 2026 under a $58 billion borrowing plan.",
+  "stats": [
+   {
+    "value": "$11.5bn",
+    "label": "International bonds, January 2026"
+   },
+   {
+    "value": "31.8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "−3.3%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "A decade of borrowing in the debt markets.",
+  "record": [
+   {
+    "value": "$11.5bn",
+    "money": true,
+    "text": "Four-tranche international bonds under the Global Medium-Term Note Programme, January 2026; orders about $31 billion",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_06012026.aspx"
+   },
+   {
+    "value": "SAR 217bn",
+    "money": true,
+    "text": "2026 borrowing plan, approved January 2026: about SAR 165 billion for the deficit and SAR 52 billion of principal; declared complete in May 2026",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_03012026.aspx"
+   },
+   {
+    "value": "$13bn",
+    "money": true,
+    "text": "Seven-year syndicated loan for power, water and public utilities projects, arranged December 2025",
+    "source": "National Debt Management Center, 2025",
+    "url": "https://ndmc.gov.sa/en/mediacenter/news/Pages/news_12312025.aspx"
+   },
+   {
+    "value": "€1.5bn",
+    "money": true,
+    "text": "First sovereign green bond, seven years, priced February 2025; its net proceeds allocated by March 2026",
+    "source": "National Debt Management Center, 2026",
+    "url": "https://ndmc.gov.sa/documents/d/national-debt-management-center/2025-green-bonds-allocation-report-pdf"
+   },
+   {
+    "value": "31.8%",
+    "money": false,
+    "text": "Public debt, share of GDP, 2025; the IMF projects 32.1% for 2026 (Article IV, July 2026)",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/07/29/pr26267-saudi-arabia-imf-concludes-2026-aiv"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk, five and ten years",
+    "detail": "National Debt Management Center · KSA Ijara Sukuk Limited, Ijarah structure · $1.25bn due 2031 and $2bn due 2036 · September 2026",
+    "amount": "$3.25bn",
+    "money": true,
+    "note": "Orders of about $16.5 billion, about five times the issue; the Kingdom’s second international sukuk on an Ijarah structure",
+    "text": "International trust certificates (sukuk) of the Kingdom of Saudi Arabia, issued under the Global Trust Certificate Issuance Program to meet the Kingdom’s financing needs in international debt markets. They fund the budget as a whole; the announcement names no one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://mof.gov.sa/en/MediaCenter/news/Pages/News_02092026.aspx"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk for housing finance, Saudi Real Estate Refinance Company",
+    "detail": "Saudi Real Estate Refinance Company, a PIF company · guaranteed by the Government of the Kingdom of Saudi Arabia · $1.25bn over 5.5 years and $1.5bn over 10 years · priced 9 July 2026",
+    "amount": "$2.75bn",
+    "money": true,
+    "note": "6.8 times oversubscribed, mainly by international investors; the International Sukuk Programme raised from $5 billion to $10 billion",
+    "text": "Sukuk of the Saudi Real Estate Refinance Company, established by the Public Investment Fund in 2017, which provides liquidity to financiers so that they can offer housing finance to individuals. It serves the shelter standard: its Chairman links the issue to the Housing Program of Vision 2030 and to enabling Saudi families to own homes.",
+    "by": [
+     "Saudi Real Estate Refinance Company",
+     "Public Investment Fund"
+    ],
+    "url": "https://srco.com.sa/en/media/saudi-real-estate-refinance-company-announces-the-pricing-of-its-third-international-sukuk-issuance"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bonds, four tranches",
+    "detail": "National Debt Management Center · Global Medium-Term Note Programme · $2.5bn of 3 years, $2.75bn of 5 years, $2.75bn of 10 years and $3.5bn of 30 years · January 2026",
+    "amount": "$11.5bn",
+    "money": true,
+    "note": "Orders of about $31 billion, 2.7 times the issue",
+    "text": "The Kingdom’s first international bond issue of 2026, made under the Annual Borrowing Plan to widen the investor base and meet financing needs in international debt markets. The bonds fund the budget as a whole; the announcement names no one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_06012026.aspx"
+   },
+   {
+    "cat": "govt",
+    "status": "Arranged",
+    "tone": "active",
+    "name": "Syndicated loan for power, water and public utilities",
+    "detail": "National Debt Management Center · seven years · arranged 31 December 2025",
+    "amount": "$13bn",
+    "money": true,
+    "note": "Under the Kingdom’s Medium-Term Debt Strategy; the lending banks are not named",
+    "text": "A seven-year syndicated loan arranged by the National Debt Management Center to support power, water and public utilities projects. It serves the water and energy standards through the utilities it finances.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/mediacenter/news/Pages/news_12312025.aspx"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven- and twelve-year euro bonds, with the first sovereign green tranche",
+    "detail": "National Debt Management Center · green tranche of €1.5bn, 7 years, coupon 3.375%, due 5 March 2032 · €750M of 12 years, due 2037 · priced 25 February 2025",
+    "amount": "€2.25bn",
+    "money": true,
+    "note": "Orders of about €10 billion, about four times the issue; the green proceeds allocated by March 2026",
+    "text": "The first issue of the Government of Saudi Arabia to include a green tranche, part of an initiative under the Financial Sector Development Program to support the Kingdom’s sustainability goals and net-zero emissions. The allocation report of March 2026 places 75.2% of the green proceeds in the sustainable management of living natural resources and land use, 9.4% in climate change adaptation, 6.2% in renewable energy, 5% in energy efficiency and 4.3% in biodiversity, and reports no allocation to water and wastewater.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_260220251.aspx"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 3 February 2027",
+    "detail": "issued 3 February 2020 · Global Medium Term Note Program · USD 1250000000 of an issue of USD 5000000000 · yield 2.5% · due 3 February 2027 · London Stock Exchange",
+    "amount": "USD 1250000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in February 2020 and falling due on 3 February 2027. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 20 April 2027",
+    "detail": "issued 20 April 2017 · Global Trust Certificate Issuance Program · USD 4500000000 of an issue of USD 9000000000 · yield 3.63% · due 20 April 2027",
+    "amount": "USD 4500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in April 2017 and falling due on 20 April 2027. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 4 June 2027",
+    "detail": "issued 4 June 2024 · Global Trust Certificate Issuance Program · USD 1250000000 of an issue of USD 5000000000 · yield 5.25% · due 4 June 2027 · London Stock Exchange",
+    "amount": "USD 1250000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in June 2024 and falling due on 4 June 2027. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in euros, due 9 July 2027",
+    "detail": "issued 9 July 2019 · Global Medium Term Note Program · EUR 1000000000 of an issue of EUR 3000000000 · yield 0.75% · due 9 July 2027 · London Stock Exchange",
+    "amount": "EUR 1000000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A euro bond of the Kingdom of Saudi Arabia, issued in July 2019 and falling due on 9 July 2027. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 13 January 2028",
+    "detail": "issued 13 January 2025 · Global Medium Term Note Program · USD 5000000000 of an issue of USD 12000000000 · yield 5.13% · due 13 January 2028 · London Stock Exchange",
+    "amount": "USD 5000000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in January 2025 and falling due on 13 January 2028. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 18 January 2028",
+    "detail": "issued 18 January 2023 · Global Medium Term Note Program · USD 3250000000 of an issue of USD 10000000000 · yield 4.75% · due 18 January 2028 · London Stock Exchange",
+    "amount": "USD 3250000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in January 2023 and falling due on 18 January 2028. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 25 October 2028",
+    "detail": "issued 25 October 2022 · Global Trust Certificate Issuance Program · yield 5.27% · due 25 October 2028 · London Stock Exchange",
+    "amount": "USD 2500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in October 2022 and falling due on 25 October 2028. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 12 January 2029",
+    "detail": "issued 12 January 2026 · Global Medium Term Note Program · USD 2500000000 of an issue of USD 11500000000 · yield 4.125% · due 12 January 2029 · London Stock Exchange",
+    "amount": "USD 2500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances). The three-year tranche of the January 2026 issue recorded above as International bonds, four tranches",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in January 2026 and falling due on 12 January 2029. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 19 January 2029",
+    "detail": "issued 19 September 2018 · Global Trust Certificate Issuance Program · yield 4.3% · due 19 January 2029 · London Stock Exchange",
+    "amount": "USD 2000000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in September 2018 and falling due on 19 January 2029. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 22 May 2029",
+    "detail": "issued 22 May 2023 · Global Trust Certificate Issuance Program · USD 3000000000 of an issue of USD 6000000000 · yield 4.27% · due 22 May 2029 · London Stock Exchange",
+    "amount": "USD 3000000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in May 2023 and falling due on 22 May 2029. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 29 October 2029",
+    "detail": "issued 29 October 2019 · Global Trust Certificate Issuance Program · yield 2.97% · due 29 October 2029 · London Stock Exchange",
+    "amount": "USD 2500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in October 2019 and falling due on 29 October 2029. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 16 January 2030",
+    "detail": "issued 16 January 2024 · Global Medium Term Note Program · USD 3250000000 of an issue of USD 12000000000 · yield 4.75% · due 16 January 2030 · London Stock Exchange",
+    "amount": "USD 3250000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in January 2024 and falling due on 16 January 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in euros, due 3 March 2030",
+    "detail": "issued 3 March 2021 · Global Medium Term Note Program · EUR 500000000 of an issue of EUR 1500000000 · yield 0.63% · due 3 March 2030 · London Stock Exchange",
+    "amount": "EUR 500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A euro bond of the Kingdom of Saudi Arabia, issued in March 2021 and falling due on 3 March 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 17 April 2030",
+    "detail": "issued 17 April 2018 · Global Medium Term Note Program · USD 3000000000 of an issue of USD 11000000000 · yield 4.5% · due 17 April 2030 · Irish Stock Exchange",
+    "amount": "USD 3000000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in April 2018 and falling due on 17 April 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 4 June 2030",
+    "detail": "issued 4 June 2024 · Global Trust Certificate Issuance Program · USD 1500000000 of an issue of USD 5000000000 · yield 5.25% · due 4 June 2030 · London Stock Exchange",
+    "amount": "USD 1500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in June 2024 and falling due on 4 June 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International sukuk in US dollars, due 9 September 2030",
+    "detail": "issued 9 September 2025 · Global Trust Certificate Issuance Program · USD 2250000000 of an issue of USD 5500000000 · yield 4.25% · due 9 September 2030 · London Stock Exchange",
+    "amount": "USD 2250000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international sukuk issuances under the Trust Certificate Issuance Program (amount at issue; the table gives no amount outstanding)",
+    "text": "A dollar sukuk (trust certificates) of the Kingdom of Saudi Arabia, issued in September 2025 and falling due on 9 September 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "International bond in US dollars, due 22 October 2030",
+    "detail": "issued 22 April 2020 · Global Medium Term Note Program · USD 1500000000 of an issue of USD 7000000000 · yield 3.25% · due 22 October 2030 · London Stock Exchange",
+    "amount": "USD 1500000000",
+    "money": true,
+    "note": "Listed in the National Debt Management Center table of international issuances under the Global Medium Term Note Program (amount at issue; the table gives no amount outstanding, and its first page shows 12 of its 16 issuances)",
+    "text": "A dollar bond of the Kingdom of Saudi Arabia, issued in April 2020 and falling due on 22 October 2030. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Saudi Arabia",
+     "National Debt Management Center"
+    ],
+    "url": "https://ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "cat": "bilat",
+    "status": "Arranged",
+    "tone": "active",
+    "name": "Financing for water and energy procurement, NEXI",
+    "detail": "National Debt Management Center and Nippon Export and Investment Insurance (NEXI) · twelve years · announced 15 January 2026 at the Saudi–Japanese Roundtable in Riyadh",
+    "amount": "$1.5bn",
+    "money": true,
+    "note": "The 2026 borrowing plan names export credit agencies among the sources of alternative government funding",
+    "text": "A twelve-year financing agreement arranged by the National Debt Management Center with the Japanese export credit agency to support procurement in the water and energy sectors. It serves the water and energy standards; the announcement names no lending banks and gives no other terms.",
+    "by": [
+     "National Debt Management Center",
+     "NEXI"
+    ],
+    "url": "https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_150120262.aspx"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$17.5bn",
+    "money": true,
+    "title": "Dollar bonds due 2021 to 2046",
+    "text": "Issued on 26 October 2016 under the Global Medium Term Note Issuance Program: $5.5bn due 2021, $5.5bn due 2026 and $6.5bn due 2046, on the Irish Stock Exchange.",
+    "source": "National Debt Management Center",
+    "url": "https://www.ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "year": "2017",
+    "figure": "$9bn",
+    "money": true,
+    "title": "Dollar sukuk due 2022 and 2027",
+    "text": "Issued on 20 April 2017 under the Global Trust Certificate Issuance Program: $4.5bn due 2022 and $4.5bn due 2027, on the Irish Stock Exchange.",
+    "source": "National Debt Management Center",
+    "url": "https://www.ndmc.gov.sa/en/global-trust-certificate-issuance-program"
+   },
+   {
+    "year": "2019",
+    "figure": "€3bn",
+    "money": true,
+    "title": "Euro bonds due 2027 and 2039",
+    "text": "Issued on 9 July 2019 under the Global Medium Term Note Issuance Program: €1bn due 2027 and €2bn due 2039, on the London Stock Exchange.",
+    "source": "National Debt Management Center",
+    "url": "https://www.ndmc.gov.sa/en/global-medium-term-note-issuance-program"
+   },
+   {
+    "year": "2022",
+    "figure": "$3bn",
+    "money": true,
+    "title": "The wealth fund’s green bond",
+    "text": "Announced on 6 October 2022: a green bond of the Public Investment Fund, of 5, 10 and 100 years, for green projects in renewable energy and sustainable water management.",
+    "source": "Public Investment Fund",
+    "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2022/usd-3-billion-inaugural-bond/"
+   },
+   {
+    "year": "2025",
+    "figure": "€1.5bn",
+    "money": true,
+    "title": "The inaugural green tranche",
+    "text": "Announced by the National Debt Management Center on 26 February 2025: €1.5bn of seven-year green bonds maturing in 2032, within a €2.25bn euro-denominated bond issuance.",
+    "source": "Saudi Press Agency",
+    "url": "https://spa.gov.sa/en/N2269965"
+   },
+   {
+    "year": "2026",
+    "figure": "$3.25bn",
+    "money": true,
+    "title": "Ijarah sukuk, five and ten years",
+    "text": "Announced on 1 September 2026: $1.25bn due 2031 and $2bn due 2036, issued by KSA Ijara Sukuk Limited to meet the Kingdom’s financing needs.",
+    "source": "National Debt Management Center",
+    "url": "https://ndmc.gov.sa/en/w/the-national-debt-management-center-announces-the-completion-of-usd-3.25-billion-trust-certificates-issuance"
+   }
+  ],
+  "lead": "Six landmarks in how the Saudi state and its wealth fund borrow: bonds, sukuk and green bonds, from 2016 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "25.4%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "The world’s largest oil exporter, with a pipeline to the Red Sea that bypasses the Gulf.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-saudi-arabia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-saudi-arabia-300x225.jpg",
+    "alt": "Oil pumping units and a long steel pipeline across pale desert sand at sunset, a processing plant on the horizon, Saudi Arabia"
+   },
+   {
+    "name": "The People",
+    "figure": "37.0m",
+    "money": false,
+    "label": "People, 2025",
+    "text": "23.6% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-saudi-arabia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-saudi-arabia-300x225.jpg",
+    "alt": "A palm-lined stone boulevard between low earth-toned buildings in soft evening light, the towers of Riyadh in the distance, Saudi Arabia"
+   },
+   {
+    "name": "The Land",
+    "figure": "2.15M km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Desert sun for solar power and land for new cities.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-saudi-arabia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-saudi-arabia-300x225.jpg",
+    "alt": "Rows of solar panels on a gravel plain below red-orange sand dunes under a clear blue sky, Saudi Arabia"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "81.7%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Rangeland across four fifths of the land, and farms that must spend scarce water wisely.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-saudi-arabia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-saudi-arabia-300x225.jpg",
+    "alt": "Camels grazing among desert shrubs, with green irrigated circles and a rocky escarpment beyond in late afternoon light, Saudi Arabia"
+   },
+   {
+    "name": "The Borrowing Power",
+    "figure": "$11.5bn",
+    "money": true,
+    "label": "Raised in one sale, January 2026",
+    "text": "A sovereign that raises capital at scale, on long maturities, to build Vision 2030.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-borrowing-power-saudi-arabia-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-borrowing-power-saudi-arabia-1-300x225.jpg",
+    "alt": "The towers of central Riyadh lit at dusk above flat rooftops and palm trees, Saudi Arabia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-23",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI reads chest X-rays at Hajj",
+    "who": "Seha Virtual Hospital, Ministry of Health",
+    "status": "In use",
+    "text": "Activated for the 2023 Hajj season: AI analyses chest X-rays for pilgrims in emergency departments of Holy Sites hospitals, prioritising critical cases.",
+    "source": "Ministry of Health, 30 June 2023",
+    "url": "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/News-2023-06-30-001.aspx"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Saudi Arabia.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Bab Rizq Jameel",
+    "text": "A job-creation initiative, founded in 2003, that trains Saudi job seekers and connects them with employers, and whose Sharia-compliant microfinance, offered through Abdul Latif Jameel Finance, lends SAR 20,000 to 200,000 to young Saudis, entrepreneurs and productive families; it has supported the creation of more than 490,000 jobs in Saudi Arabia.",
+    "source": "AVPN, 2026",
+    "url": "https://avpn.asia/wp-content/uploads/2026/07/AVPN-Landscape-of-Impact-Capital-Kingdom-of-Saudi-Arabia-1.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "32.4%",
+  "gap_text": "Of children in Saudi Arabia cannot read a simple text by the end of primary school.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Saudi Arabia",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SA"
+  },
+  {
+   "name": "Water",
+   "value": 99.0,
+   "display": "99%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SA"
+  },
+  {
+   "name": "Shelter",
+   "value": 83.9,
+   "display": "83.9%",
+   "note": "Safely managed sanitation; 0.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SA"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SA"
+  },
+  {
+   "name": "Education",
+   "value": 67.6,
+   "display": "67.6",
+   "note": "67.6% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SA"
+  },
+  {
+   "name": "Health",
+   "value": 83.0,
+   "display": "83",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SAU"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Saudi Arabia is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SA"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-16",
+   "label": "16 Dec 2026",
+   "title": "NDMC closes the December 2026 Issuance under the Saudi Arabian Government SAR-denominated Sukuk Program",
+   "highlight": "",
+   "url": "https://www.mof.gov.sa/en/w/ndmc-closes-the-december-2026-issuance-under-the-saudi-arabian-government-sar-denominated-sukuk-program",
+   "source": "Ministry of Finance, Saudi Arabia",
+   "dn": 224,
+   "dn_title": "Saudi Arabia allocates SAR 6.203 billion in its December riyal sukuk, across five tranches",
+   "dn_figure": "SAR 6.203bn"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "NDMC closes the November 2026 Issuance under the Saudi Arabian Government SAR-denominated Sukuk Program",
+   "highlight": "",
+   "url": "https://www.mof.gov.sa/w/ndmc-closes-the-november-2026-issuance-under-the-saudi-arabian-government-sar-denominated-sukuk-program",
+   "source": "Ministry of Finance, Saudi Arabia"
+  },
+  {
+   "date": "2026-10-21",
+   "label": "21 Oct 2026",
+   "title": "NDMC closes the October 2026 issuance of Saudi Sukuk",
+   "highlight": "",
+   "url": "https://tradearabia.com/News/488282/NDMC-closes-the-October-2026-issuance-of-Saudi-Sukuk",
+   "source": "TradeArabia"
+  },
+  {
+   "date": "2026-09-16",
+   "label": "16 Sep 2026",
+   "title": "NDMC closes the September 2026 Issuance under the Saudi Arabian Government SAR-denominated Sukuk Program",
+   "highlight": "",
+   "url": "https://mof.gov.sa/en/w/ndmc-closes-the-september-2026-issuance-under-the-saudi-arabian-government-sar-denominated-sukuk-program",
+   "source": "Ministry of Finance, Saudi Arabia"
+  },
+  {
+   "date": "2026-09-02",
+   "label": "2 Sep 2026",
+   "title": "The National Debt Management Center Announces the Completion of USD 3.25 Billion Trust Certificates issuance",
+   "highlight": "USD 3.25 Billion",
+   "url": "https://mof.gov.sa/en/w/the-national-debt-management-center-announces-the-completion-of-usd-3.25-billion-trust-certificates-issuance",
+   "source": "Ministry of Finance, Saudi Arabia"
+  },
+  {
+   "date": "2026-08-19",
+   "label": "19 Aug 2026",
+   "title": "NDMC closes the August 2026 Issuance under the Saudi Arabian Government SAR-denominated Sukuk Program",
+   "highlight": "",
+   "url": "https://mof.gov.sa/en/w/ndmc-closes-the-august-2026-issuance-under-the-saudi-arabian-government-sar-denominated-sukuk-program",
+   "source": "Ministry of Finance, Saudi Arabia"
+  },
+  {
+   "date": "2026-01-06",
+   "title": "Saudi Arabia raises $11.5 billion from oversubscribed bond sale",
+   "highlight": "$11.5 billion",
+   "url": "https://www.thenationalnews.com/business/economy/2026/01/06/saudi-arabia-raises-115-billion-from-oversubscribed-bond-sale",
+   "source": "The National",
+   "label": "6 Jan 2026"
+  },
+  {
+   "date": "2025-12-18",
+   "title": "Saudi Arabia’s Path Forward Amid Lower Oil Prices",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2025/12/18/cf-saudi-arabias-path-forward-amid-lower-oil-prices",
+   "source": "IMF",
+   "label": "18 Dec 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-24T04:28Z",
+ "reviewed": "2026-12-09T09:26Z",
+ "symbols": [
+  {
+   "kicker": "Emblem of the State",
+   "title": "The palm and two swords",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/saudi-arabia-emblem.svg",
+   "alt": "A date palm above two crossed swords, the emblem of the State, engraved in gold on deep teal",
+   "source": "Basic Law of Governance, Article 4, Bureau of Experts at the Council of Ministers, 1992",
+   "url": "https://laws.boe.gov.sa/Files/Download/?attId=ed4842e1-9543-40b9-973b-ada200d4ed10"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "The Saudi national anthem",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/saudi-arabia-anthem.svg",
+   "alt": "A sheet of music with rolled edges, its staves carrying a treble clef and notes, for the national anthem, engraved in gold on deep teal",
+   "source": "Saudi Press Agency, 2026",
+   "url": "https://www.spa.gov.sa/en/N2679818"
+  },
+  {
+   "kicker": "1932",
+   "title": "23 September",
+   "mark": "23"
+  }
+ ],
+ "brief": {
+  "about": "The Saudi Arabia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Saudi Arabia Blueprint · In brief",
+  "heading": "Rated Not Free, financed by bonds and sukuk. Education still out of reach.",
+  "text": "Freedom House rates Saudi Arabia Not Free, 9 out of 100 (2026). In February 2025 the National Debt Management Center announced the Kingdom’s inaugural green tranche: €1.5 billion of seven-year bonds, within a €2.25 billion euro-denominated issuance. At least basic drinking water reaches 99% of people (2024). Education is furthest from reach of the BASE standards: 32.4% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food and livelihoods are not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Saudi Arabia read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for Saudi Arabia",
+   "url": "https://perfectnations.com/blueprints/saudi-arabia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Saudi Arabia rated Not Free, with a global score of 9 out of 100)",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2026"
+   },
+   {
+    "text": "Saudi Press Agency, 2025 (announced 26 February 2025 by the National Debt Management Center: a €2.25 billion euro-denominated bond issuance, with the Kingdom’s inaugural green tranche of €1.5 billion in seven-year bonds maturing in 2032)",
+    "url": "https://spa.gov.sa/en/N2269965"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (99% of people in Saudi Arabia have at least basic drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SA"
+   },
+   {
+    "text": "World Bank, 2021 (32.4% of children are in learning poverty at the end of primary school, a measure that also counts children out of school; 67.6% read a simple text)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SA"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

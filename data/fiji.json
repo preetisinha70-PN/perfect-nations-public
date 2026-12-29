@@ -1,0 +1,682 @@
+{
+  "nation": "Fiji",
+  "page_version": "9.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Litia Naivalu",
+    "role": "Nation Steward of Fiji"
+  },
+  "population": 933154,
+  "hero": {
+    "lead": "An island nation of 933,000 across the Pacific, where 97 in every hundred complete lower-secondary school and the nation’s first sovereign blue bond funds coastal protection.",
+    "stats": [
+      {
+        "value": "933,000",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "97%",
+        "label": "Complete lower-secondary school"
+      },
+      {
+        "value": "$199.6M",
+        "label": "For four critical bridges, 2025"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "A green bond first, then a blue one.",
+    "record": [
+      {
+        "value": "$199.6M",
+        "money": true,
+        "text": "Critical Bridges Resilience Project: FJD 464 million, with $50M from the World Bank and $134.5M from the ADB",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/01/24/world-bank-supports-critical-infrastructure-benefitting-more-than-half-a-million-people-in-fiji"
+      },
+      {
+        "value": "FJD 20M",
+        "money": true,
+        "text": "Sovereign blue bond, tendered 7 November 2023: bids of FJD 60.3 million for FJD 20 million offered",
+        "source": "Reserve Bank of Fiji, 2023",
+        "url": "https://www.rbf.gov.fj/download/488/fiji-sovereign-blue-bonds/42983/domestic-markets-fiji-sovereign-blue-bonds-tender-08-11-2023.pdf"
+      },
+      {
+        "value": "$210M",
+        "money": true,
+        "text": "ADB Sustainable and Resilient Growth Program, second phase: crisis response and resilience, September 2026",
+        "source": "ADB, 2026",
+        "url": "https://www.adb.org/news/adb-backs-fiji-crisis-response-and-long-term-resilience-210-million"
+      },
+      {
+        "value": "$230M",
+        "money": true,
+        "text": "Budget support from the World Bank ($150M) and the AIIB ($80M), 2026",
+        "source": "AIIB, 2026",
+        "url": "https://www.aiib.org/en/news-events/news/2026/aiib-approves-usd80-million-to-strengthen-fiji-economic-and-climate-resilience.html"
+      },
+      {
+        "value": "FJD 11,028M",
+        "money": true,
+        "text": "Total government debt at the end of April 2026, equal to 78.5% of GDP: 67.9% domestic and 32.1% external",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.finance.gov.fj/quarter-3-debt-report-fy-2025-2026/"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign blue bond",
+        "detail": "Offered 2 to 7 November 2023 · FJD 20M ceiling · Three-year bonds at 1% and fifteen-year bonds at 4.2%",
+        "amount": "FJD 20M",
+        "money": true,
+        "note": "Fiji’s first sovereign blue bond",
+        "text": "Fiji’s first sovereign blue bond, issued with support from the UK Blue Planet Fund, UNDP and the Reserve Bank of Fiji. It funds nature-based coastal protection, aquaculture, sustainable towns and waste and wastewater management.",
+        "by": [
+          "Government of Fiji"
+        ],
+        "url": "https://www.undp.org/pacific/press-releases/launch-fijis-first-ever-sovereign-blue-bond"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Fiji Growth and Resilience Second Development Policy Financing",
+        "detail": "Approved 25 June 2026 · Three World Bank commitments of $104.5M, $18M and $27.5M · Budget support",
+        "amount": "$150M",
+        "money": true,
+        "note": "Budget support for growth and resilience",
+        "text": "World Bank budget support for reforms to economic resilience, disaster preparedness and private-sector development, co-financed by the AIIB. Together the two provide $230 million of fast-disbursing support.",
+        "by": [
+          "World Bank",
+          "AIIB"
+        ],
+        "url": "https://financesone.worldbank.org/countries/fiji"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Trade Facilitation in the Pacific",
+        "detail": "Approved 9 September 2025 · World Bank regional project · US$11M listed for Fiji",
+        "amount": "$11M",
+        "money": true,
+        "note": "Trade facilitation across the Pacific",
+        "text": "A World Bank project to accelerate trade facilitation in the Pacific, with US$11 million listed for Fiji. Faster and cheaper trade bears on the livelihood standard, the one that sets Fiji’s Coverage.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/fiji"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Critical Bridges Resilience Project",
+        "detail": "ADB approval 28 November 2024 · World Bank $50M, announced 24 January 2025 · ADB $134.5M · Government of Fiji $15.06M",
+        "amount": "$199.6M",
+        "money": true,
+        "note": "FJD 464 million",
+        "text": "Makes four major bridges on the Queens Road from Suva to Lautoka (Medraukutu, Lami, Viseisei and Sabeto) resistant to natural hazards and climate change. They serve more than half a million people, about 62% of Fijians.",
+        "by": [
+          "World Bank",
+          "Asian Development Bank",
+          "Government of Fiji"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/01/24/world-bank-supports-critical-infrastructure-benefitting-more-than-half-a-million-people-in-fiji"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sustainable and Resilient Growth Program, second phase",
+        "detail": "Announced 16 September 2026 · $200M loan for policy reforms and $10M loan for disaster financing",
+        "amount": "$210M",
+        "money": true,
+        "note": "Crisis response and long-term resilience",
+        "text": "ADB financing to help Fiji contain the effect of high energy prices and prepare for El Niño, with reforms that widen access to finance, strengthen disaster risk management, advance digital transformation and improve fiscal sustainability. It adds financing for a rapid government response to future emergencies.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-backs-fiji-crisis-response-and-long-term-resilience-210-million"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Fiji Growth and Resilience Second Development Policy Financing, AIIB co-financing",
+        "detail": "Approved 16 July 2026 · Energy, Food Security and Economic Resilience Facility · Sovereign-backed",
+        "amount": "$80M",
+        "money": true,
+        "note": "Co-finances the World Bank operation",
+        "text": "The AIIB’s share of the $230 million of budget support with the World Bank, for economic and climate resilience and private-sector reforms. Targets for 2028 include wider disaster-risk-reduction plans, more small firms with access to regulated finance, more digital payments and better child nutrition referral.",
+        "by": [
+          "AIIB",
+          "World Bank"
+        ],
+        "url": "https://www.aiib.org/en/news-events/news/2026/aiib-approves-usd80-million-to-strengthen-fiji-economic-and-climate-resilience.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Pacific Healthy Islands Transformation Project",
+        "detail": "Approved 11 March 2026 · Signed in Suva, April 2026 · FJD 112M (USD 50M) concessional loan: 40 years, 10-year grace, 1% · Part of a USD 181.94M package with the World Bank ($93.5M, lead), the OPEC Fund ($30M) and the Pandemic Prevention, Preparedness and Response Trust Fund ($8.44M)",
+        "amount": "$50M",
+        "money": true,
+        "note": "Primary care, digital health and a new referral hospital",
+        "text": "Strengthens primary care and the response to noncommunicable diseases, brings digital clinical support and health information systems, and finances the first phase of a regional referral hospital and training facility at the Colonial War Memorial Hospital. It is the first Pacific project co-financed under the ADB–World Bank Full Mutual Reliance Framework: the health standard.",
+        "by": [
+          "Asian Development Bank",
+          "World Bank",
+          "OPEC Fund for International Development"
+        ],
+        "url": "https://www.finance.gov.fj/fiji-secures-funds-for-health-coastal-pretection/"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "granted",
+        "name": "Enhancing Climate Resilience of Coastal Communities Sector Project",
+        "detail": "Approved 17 December 2025 · Grant agreement signed in Suva, April 2026 · FJD 37.33M (USD 16.7M) · Government of Fiji about FJD 2.7M",
+        "amount": "$16.7M",
+        "money": true,
+        "note": "Nature-based protection for 15 coastal communities",
+        "text": "Restores about 3,000 metres of coastline and riverbank with revegetation and mangroves and builds nature-based coastal protection for about 15 vulnerable communities. Protecting coastal communities serves the shelter standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.finance.gov.fj/fiji-secures-funds-for-health-coastal-pretection/"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Healthy Oceans and Water Security Improvement Project",
+        "detail": "Approved September 2025 · Loan and grant agreements dated 23 September 2025 · $10M ADB grant · Loan of $135M in the grant agreement, $125M in the approval release",
+        "amount": "$135M",
+        "money": true,
+        "note": "Suva wastewater and water losses",
+        "text": "Roughly doubles the capacity of the Kinoya wastewater treatment plant in Suva and continues a performance-based contract to cut water losses, saving about 10.5 million cubic metres a year, with a training hub in Lautoka. Run by the Water Authority of Fiji: the water and shelter standards.",
+        "by": [
+          "Asian Development Bank",
+          "Water Authority of Fiji"
+        ],
+        "url": "https://www.adb.org/sites/default/files/project-documents/57294/57294-001-grj-en.pdf"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Sustainable and Resilient Growth Program, first phase",
+        "detail": "Signed 1 August 2024 · Policy-based concessional loan · Co-financed by Australia, New Zealand and the World Bank",
+        "amount": "$70M",
+        "money": true,
+        "note": "Tax, public finance and disaster reforms",
+        "text": "ADB budget support for reforms to the business and finance environment, revenue and public investment, gender-responsive budgeting and community disaster preparedness. Its second phase was approved in September 2026.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-fiji-sign-70-million-loan-climate-resilience-and-sustainable-growth"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "BRED Bank Fiji, risk-sharing facility for small businesses",
+        "detail": "Announced 27 February 2026 · IFC Small Loan Guarantee Program · Up to FJD 27M of new loans",
+        "amount": "FJD 13.5M",
+        "money": true,
+        "note": "About $6 million of IFC risk. Status unchanged at the IFC release of 27 February 2026, checked 22 December 2026.",
+        "text": "An unfunded IFC risk-sharing facility, supported by the IDA Private Sector Window, for new loans to small and medium enterprises, including on outer islands and in remote inland areas. Most work in agriculture, fisheries and small-scale tourism: the livelihood standard.",
+        "by": [
+          "IFC",
+          "BRED Bank Fiji"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-and-bred-bank-fiji-partner-to-support-sme-growth-and-jobs-in-fiji"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign green bond, 13-year 6.30% tranche due 2030",
+        "detail": "settled 1 November 2017 · Fiji Green Bonds, offered by the Reserve Bank of Fiji on behalf of the Government of Fiji (issue 2017-2018/1) · 6.30% · interest on 1 May and 1 November · due 1 November 2030 · F$20.00m accepted at the first tender, closed 31 October 2017 (bids F$27.61m) · FJ$40 million when admitted to the International Securities Market of the London Stock Exchange, 18 April 2018 · reopened 20 June 2018, F$26.62m accepted at 6.30%",
+        "amount": "FJ$40 million",
+        "money": true,
+        "note": "Amount of the 2030 tranche as the London Stock Exchange gave it on 18 April 2018: https://lseg.com/en/media-centre/press-releases/2018/london-stock-exchange-welcomes-fiji-first-international-green-bond. Reopening of 20 June 2018: https://www.rbf.gov.fj/download/230/june-20-2018/25710/domestic-markets-fiji-green-bonds-re-opneing-tender-results_20-06-2018.pdf. No source read states the amount outstanding. The five-year 4.00% tranche matured on 1 November 2022",
+        "text": "The 13-year tranche of Fiji’s sovereign green bond of 2017, sold by tender in Fiji and listed in London; a refinancing need in November 2030.",
+        "by": [
+          "Government of Fiji",
+          "Reserve Bank of Fiji"
+        ],
+        "url": "https://www.rbf.gov.fj/download/228/november-1-2017/25694/domestic-markets-fiji-green-bonds-tender-results_01-11-2017.pdf"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2017",
+        "figure": "FJ$100M",
+        "money": true,
+        "title": "The first emerging-market sovereign green bond",
+        "text": "Fiji became the first emerging market to issue a sovereign green bond, raising 100 million Fijian dollars for climate change mitigation and adaptation.",
+        "source": "World Bank, 2017",
+        "url": "https://www.worldbank.org/en/news/press-release/2017/10/17/fiji-issues-first-developing-country-green-bond-raising-50-million-for-climate-resilience"
+      },
+      {
+        "year": "2020",
+        "figure": "$200M",
+        "money": true,
+        "title": "A policy loan through COVID-19",
+        "text": "An ADB policy-based loan of $200 million (F$430 million) to boost investment in Fiji’s private sector and help the economy cope with the COVID-19 pandemic.",
+        "source": "ADB, 2020",
+        "url": "https://www.adb.org/news/adb-approves-200-million-loan-boost-private-sector-fiji"
+      },
+      {
+        "year": "2023",
+        "figure": "FJ$20M",
+        "money": true,
+        "title": "Fiji’s first sovereign blue bond",
+        "text": "The Government issued its first ever Fiji Sovereign Blue Bond, $20.0 million in Fijian dollars, for terms of 3 years and 15 years.",
+        "source": "Ministry of Finance, 2024",
+        "url": "https://www.finance.gov.fj/wp-content/uploads/2024/09/2023-2024-Annual-Debt-Report.pdf"
+      },
+      {
+        "year": "2024",
+        "figure": "$70M",
+        "money": true,
+        "title": "A policy-based loan for resilient growth",
+        "text": "An ADB loan signed in Suva for reforms to business and finance, public investment and disaster preparedness, cofinanced by Australia, New Zealand and the World Bank.",
+        "source": "ADB, 2024",
+        "url": "https://www.adb.org/news/adb-fiji-sign-70-million-loan-climate-resilience-and-sustainable-growth"
+      },
+      {
+        "year": "2025",
+        "figure": "$199.56M",
+        "money": true,
+        "title": "Four bridges on the Queens Road",
+        "text": "A FJD464 million project of the World Bank, the ADB and the Government of Fiji for four bridges from Suva to Lautoka, benefiting more than half a million people.",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/01/24/world-bank-supports-critical-infrastructure-benefitting-more-than-half-a-million-people-in-fiji"
+      },
+      {
+        "year": "2026",
+        "figure": "$230M",
+        "money": true,
+        "title": "Two development banks, one budget",
+        "text": "The AIIB approved USD80 million, co-financed with the World Bank: a combined USD230 million in fast-disbursing budget support for economic and climate resilience.",
+        "source": "AIIB, 2026",
+        "url": "https://www.aiib.org/en/news-events/news/2026/aiib-approves-usd80-million-to-strengthen-fiji-economic-and-climate-resilience.html"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "933,000",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "60 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A market in Suva, Fiji",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Fiji-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Fiji-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "17%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Sugar cane fields in western Viti Levu, Fiji",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Fiji-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Fiji-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "61.7%",
+        "money": false,
+        "label": "Of land under forest",
+        "text": "Standing forest holds the water, soil and carbon that the world will pay to keep.",
+        "alt": "Tropical rainforest in the highlands of Viti Levu, Fiji",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Fiji-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Fiji-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "31,052 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Enough to supply every home, once it is stored, treated and piped.",
+        "alt": "A turquoise lagoon and coral reef in Fiji",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Fiji-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Fiji-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "52%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "Hydropower and bioenergy already make half of Fiji’s electricity; the sun and the wind are the opportunity.",
+        "alt": "A hydropower reservoir in the hills of Viti Levu, Fiji",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Fiji-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Fiji-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-09",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "AI chatbot for tertiary scholarships",
+        "who": "Tertiary Scholarships and Loans Service",
+        "status": "In use",
+        "text": "An AI-powered 24-hour chatbot gives students, parents and institutions accurate and factual information, so they no longer have to wait or travel long distances.",
+        "source": "Government of Fiji, 9 January 2025",
+        "url": "https://www.fiji.gov.fj/tsls-travel-bond-clearance-portal-and-ai-chatbot-service-launched/"
+      },
+      {
+        "standard": "Health",
+        "name": "AI-assisted digital X-rays",
+        "who": "Ministry of Health and Medical Services",
+        "status": "In use",
+        "text": "A new digital X-ray machine at Nausori Health Centre has integrated AI software that can help detect potential abnormalities, replacing analogue equipment from 1997.",
+        "source": "Government of Fiji, 8 February 2026",
+        "url": "https://www.fiji.gov.fj/digital-x-ray-boost-for-nausori-health-centre/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "AI credit assessment for unsecured lending",
+        "who": "Fiji Development Bank, with the Market Development Facility",
+        "status": "Pilot",
+        "text": "An AI platform assesses borrowers’ potential from behavioural data and psychometric analysis, for MSMEs, women entrepreneurs and young innovators; credit officers decide.",
+        "source": "Ministry of Finance, 13 November 2025",
+        "url": "https://www.finance.gov.fj/fijis-first-ai-credit-assessment-pilot-project/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Fiji.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "FMF Foods",
+        "text": "Mills wheat in Fiji and makes biscuits and snack foods, and sells rice, wheat and related products; flour, rice and snacks are its core categories.",
+        "source": "FMF Foods, 2025",
+        "url": "https://announcements.spx.com.fj/ftp/news/8102025162156FMF.PDF"
+      },
+      {
+        "standard": "Water",
+        "name": "Water Authority of Fiji",
+        "text": "The authority under the Water Authority of Fiji Act 2007 that provides water services to more than 880,000 Fijians across the country, and runs the wastewater programme.",
+        "source": "Water Authority of Fiji, 2024",
+        "url": "https://waterauthority.com.fj/wp-content/uploads/2024/12/WAF-Statement-of-Corporate-Intent-2024-2025.pdf"
+      },
+      {
+        "standard": "Energy",
+        "name": "Energy Fiji Limited",
+        "text": "Supplies electricity to 227,607 customers (2025); 49 in every hundred units it generated in 2025 came from its renewable stations, almost all hydropower. The Government of Fiji kept a controlling 51% when Sevens Pacific bought 44% in 2021.",
+        "source": "Energy Fiji Limited, 2026",
+        "url": "https://www.parliament.gov.fj/wp-content/uploads/2026/07/Energy-Fiji-Limited-Annual-Report-2025.pdf"
+      },
+      {
+        "standard": "Health",
+        "name": "Aspen Medical",
+        "text": "Upgrades, runs and maintains Lautoka Hospital and Ba Hospital under a 23-year public-private partnership with the Government of Fiji: around 400 inpatient beds serving more than 365,000 people in the Western Division.",
+        "source": "Aspen Medical",
+        "url": "https://www.aspenmedical.com/our-work/life-changing-hospital-solution"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "BRED Bank Fiji",
+        "text": "Lending to small and medium enterprises across Fiji, including on outer islands and in remote inland communities, with an IFC risk-sharing facility for up to FJD 27 million of new loans.",
+        "source": "IFC, 2026",
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-and-bred-bank-fiji-partner-to-support-sme-growth-and-jobs-in-fiji"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 38.7,
+    "set_by": "Livelihoods",
+    "gap": "~572,000",
+    "gap_text": "Fijians living below US$8.30 a day, on the 2019 survey: 61 in every hundred.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 70.8,
+      "display": "70.8%",
+      "note": "Not food insecure; 29.2% are moderately or severely food insecure",
+      "source": "FAO, 2022",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=FJ"
+    },
+    {
+      "name": "Water",
+      "value": 42.1,
+      "display": "42.1%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=FJ"
+    },
+    {
+      "name": "Shelter",
+      "value": 48.5,
+      "display": "48.5%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=FJ"
+    },
+    {
+      "name": "Energy",
+      "value": 61.0,
+      "display": "61",
+      "note": "61% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=FJ"
+    },
+    {
+      "name": "Education",
+      "value": 97.3,
+      "display": "97.3",
+      "note": "Lower-secondary completion; reading data not published",
+      "source": "UNESCO, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=FJ"
+    },
+    {
+      "name": "Health",
+      "value": 69.0,
+      "display": "69",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~FJI"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 38.7,
+      "display": "38.7%",
+      "note": "Above US$8.30 a day; 61.3% live below it, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=FJ"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+      "highlight": "US$1.85 billion+",
+      "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+      "source": "OPEC Fund",
+      "dn": 270,
+      "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+      "dn_figure": "US$1.85bn+"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "27 Nov 2026",
+      "title": "Reserve Bank of Fiji Reopens the Disaster Rehabilitation and Containment Facility in Response to El Niño Drought",
+      "highlight": "",
+      "url": "https://www.rbf.gov.fj/press-release-no-35-reserve-bank-of-fiji-reopens-the-disaster-rehabilitation-and-containment-facility-in-response-to-el-nino-drought/",
+      "source": "Reserve Bank of Fiji"
+    },
+    {
+      "date": "2026-11-03",
+      "label": "3 Nov 2026",
+      "title": "Government backs $20m PAFCO loan",
+      "highlight": "$20m",
+      "url": "https://fijisun.com.fj/news/nation/government-backs-20m-pafco-loan",
+      "source": "Fiji Sun"
+    },
+    {
+      "date": "2026-10-29",
+      "label": "29 Oct 2026",
+      "title": "GCF approves US$250m grant for climate resilience in 14 Pacific countries",
+      "highlight": "US$250m",
+      "url": "https://pina.com.fj/2026/10/29/gcf-approves-us250m-grant-for-climate-resilience-in-14-pacific-countries/",
+      "source": "PINA"
+    },
+    {
+      "date": "2026-09-16",
+      "label": "16 Sep 2026",
+      "title": "ADB Backs Fiji’s Crisis Response and Long-Term Resilience with $210 Million",
+      "highlight": "$210 Million",
+      "url": "https://www.adb.org/news/adb-backs-fiji-crisis-response-and-long-term-resilience-210-million",
+      "source": "ADB"
+    },
+    {
+      "date": "2026-07-28",
+      "label": "28 Jul 2026",
+      "title": "AIIB approves $178 million loan and grant package for Fiji",
+      "highlight": "$178 million",
+      "url": "https://fijisun.com.fj/news/economy/aiib-approves-178-million-loan-and-grant-package-for-fiji",
+      "source": "Fiji Sun"
+    },
+    {
+      "date": "2026-05-07",
+      "label": "7 May 2026",
+      "title": "Fiji secures concessional financing from ADB",
+      "highlight": "",
+      "url": "https://fijionenews.com.fj/fiji-secures-concessional-financing-from-adb/",
+      "source": "FijiOne"
+    },
+    {
+      "date": "2026-04-12",
+      "label": "12 Apr 2026",
+      "title": "Fiji Secures $149m Boost For Health And Coastal Protection",
+      "highlight": "$149m",
+      "url": "https://www.finance.gov.fj/fiji-secures-funds-for-health-coastal-pretection/",
+      "source": "Ministry of Finance, Fiji"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-01T04:19Z",
+  "reviewed": "2026-11-14T07:42Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/fj.svg",
+      "alt": "The flag of Fiji: bright blue, with the Union Jack in the top left-hand corner and, in the fly, the shield of the coat of arms, white with a red cross and a red chief",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The tagimoucia",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/fiji-tagimoucia.svg",
+      "alt": "A tagimoucia vine, its flowers hanging in bunches among the leaves, engraved in gold on deep teal",
+      "source": "Ministry of Foreign Affairs of Fiji, 2026",
+      "url": "https://www.foreignaffairs.gov.fj/embassy-to-tokyo-japan-2/reasons-to-visit-fiji/"
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "The dove of peace",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/fiji-dove.svg",
+      "alt": "A dove of peace in flight with an olive branch in its beak, from the coat of arms of Fiji, engraved in gold on deep teal",
+      "source": "Ministry of Foreign Affairs of Fiji, 2026",
+      "url": "https://www.foreignaffairs.gov.fj/fiji-embassy-in-brussels-belgium/coat-of-arms/"
+    },
+    {
+      "kicker": "Rerevaka na kalou ka doka na Tui",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/fiji-canoe.svg",
+      "alt": "An outrigger canoe under sail on the waves, from the crest of the coat of arms of Fiji, engraved in gold on deep teal",
+      "source": "Ministry of Foreign Affairs of Fiji, 2026",
+      "url": "https://www.foreignaffairs.gov.fj/fiji-embassy-in-brussels-belgium/coat-of-arms/"
+    },
+    {
+      "kicker": "1970",
+      "title": "10 October",
+      "mark": "10"
+    }
+  ],
+  "brief": {
+    "about": "The Fiji Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Fiji Blueprint · In brief",
+    "heading": "Green and blue bonds for resilience. Livelihood still out of reach.",
+    "text": "Fiji became the first emerging market to issue a sovereign green bond, raising 100 million Fijian dollars in 2017, issued its first sovereign blue bond in 2023, and in 2026 secured USD230 million of World Bank and AIIB budget support. 97.3% of young people complete lower secondary school (2024), the WHO service coverage index is 69 (2023) and 70.8% are free of moderate or severe food insecurity (2022); 61% cook with clean fuels, 48.5% have safely managed sanitation and 42.1% safely managed drinking water (2024). Livelihood is furthest from reach: on 2019 data, 38.7% of Fijians live above US$8.30 a day. The Blueprint: finance built on Fiji’s forests, farmland and ocean can bring work that pays to every family.",
+    "link": {
+      "text": "The Data Room for Fiji",
+      "url": "https://perfectnations.com/blueprints/fiji/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2017 (the first sovereign green bond from an emerging market, 100 million Fijian dollars)",
+        "url": "https://www.worldbank.org/en/news/press-release/2017/10/17/fiji-issues-first-developing-country-green-bond-raising-50-million-for-climate-resilience"
+      },
+      {
+        "text": "Ministry of Finance, 2024 (the first ever Fiji Sovereign Blue Bond)",
+        "url": "https://www.finance.gov.fj/wp-content/uploads/2024/09/2023-2024-Annual-Debt-Report.pdf"
+      },
+      {
+        "text": "AIIB, 2026 (a combined USD230 million of budget support with the World Bank)",
+        "url": "https://www.aiib.org/en/news-events/news/2026/aiib-approves-usd80-million-to-strengthen-fiji-economic-and-climate-resilience.html"
+      },
+      {
+        "text": "World Bank, 2019 (share living above US$8.30 a day)",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=FJ"
+      }
+    ],
+    "checked": "2026-12-09"
+  }
+}

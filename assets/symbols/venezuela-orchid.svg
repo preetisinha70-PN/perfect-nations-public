@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">An orchid, Cattleya mossiae, the national flower of Venezuela, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<g fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M120 108C106 84 106 52 120 24C134 52 134 84 120 108Z"/>
+<path d="M120 110C100 124 74 152 56 188C88 172 112 142 120 110Z"/>
+<path d="M120 110C140 124 166 152 184 188C152 172 128 142 120 110Z"/>
+<path d="M116 106C98 82 70 60 40 54C26 52 18 64 24 76C16 86 26 96 22 106C30 120 50 118 62 124C82 134 104 126 116 114Z"/>
+<path d="M124 106C142 82 170 60 200 54C214 52 222 64 216 76C224 86 214 96 218 106C210 120 190 118 178 124C158 134 136 126 124 114Z"/>
+<path d="M104 106C96 124 90 140 88 154C78 160 74 172 80 180C82 192 96 196 104 192C108 202 120 206 126 198C134 204 146 198 148 190C158 190 166 178 160 170C162 160 154 152 152 146C150 132 144 120 136 106C126 98 114 98 104 106Z"/>
+</g>
+<path d="M110 118C104 136 102 152 108 170L120 182L132 170C138 152 136 136 130 118C124 112 116 112 110 118Z" fill="#C9A846" stroke="#0B3D45" stroke-width="1.4"/>
+<g fill="none" stroke="#0B3D45" stroke-width="1.4" stroke-linecap="round">
+<path d="M120 100V40M114 112C96 98 72 80 36 66M126 112C144 98 168 80 204 66"/>
+<path d="M50 96C74 100 96 106 112 112M190 96C166 100 144 106 128 112"/>
+<path d="M114 128C112 146 114 160 120 174M126 128C128 146 126 160 120 174"/>
+<path d="M112 172L94 186M128 172L146 186M120 184V198"/>
+</g>
+<ellipse cx="120" cy="108" rx="7" ry="9" fill="#E3C258" stroke="#0B3D45" stroke-width="1.6"/>
+<circle cx="120" cy="104" r="2.4" fill="#0B3D45"/>
+</svg>

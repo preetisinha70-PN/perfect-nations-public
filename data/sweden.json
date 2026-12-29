@@ -1,0 +1,618 @@
+{
+ "nation": "Sweden",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Astrid Lindqvist",
+  "role": "Nation Steward of Sweden"
+ },
+ "population": 10596620,
+ "hero": {
+  "lead": "A nation of 10.6 million with forest across two thirds of its land and two thirds of its power renewable, with public debt of 34.5% of GDP.",
+  "stats": [
+   {
+    "value": "34.5%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "€3.4bn",
+    "label": "EU recovery and resilience grants"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a green bond to a cleaner Baltic.",
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "SEK 20bn",
+    "money": true,
+    "title": "Sweden’s first sovereign green bond",
+    "text": "Raised on 1 September 2020 by the Debt Office: a ten-year green bond for nature protection, climate investments and railway maintenance, with orders above SEK 47bn.",
+    "source": "Swedish National Debt Office",
+    "url": "https://www.riksgalden.se/en/press-and-publications/press-releases-and-news/press-releases/2020/swedens-sovereign-green-bond-sale-meets-strong-demand/"
+   },
+   {
+    "year": "2022",
+    "figure": "€3.4bn",
+    "money": true,
+    "title": "EU recovery grants for Sweden",
+    "text": "Approved by the Council on 4 May 2022 and since updated: Sweden’s recovery plan, now €3.4bn in EU grants for climate investment, rental homes, education and elderly care.",
+    "source": "European Commission",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/swedens-recovery-and-resilience-plan_en"
+   },
+   {
+    "year": "2024",
+    "figure": "SEK 2bn",
+    "money": true,
+    "title": "Twice the capacity at Henriksdal",
+    "text": "Announced on 15 May 2024: a signed ten-year NIB loan to the City of Stockholm to double the treatment capacity of the Henriksdal wastewater plant, for 1.6 million people.",
+    "source": "Nordic Investment Bank",
+    "url": "https://www.nib.int/news/nib-finances-stockholms-future-wastewater-treatment-project"
+   },
+   {
+    "year": "2025",
+    "figure": "SEK 700M",
+    "money": true,
+    "title": "Greener education and research buildings",
+    "text": "Announced on 18 December 2025: a signed NIB loan to state-owned Akademiska Hus to refurbish education and research buildings in Solna, Gothenburg and Uppsala.",
+    "source": "Nordic Investment Bank",
+    "url": "https://www.nib.int/news/nib-to-finance-refurbishment-of-educational-and-research-facilities-in-sweden"
+   },
+   {
+    "year": "2026",
+    "figure": "SEK 5bn",
+    "money": true,
+    "title": "A tunnel to protect the Baltic",
+    "text": "Signed on 5 January 2026: an EIB loan to the City of Stockholm for a new wastewater tunnel and an expanded Henriksdal plant, to cut pollution and protect the Baltic Sea.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/2026-110-eib-loan-to-help-stockholm-cut-wastewater-pollution-and-protect-the-baltic-sea"
+   }
+  ],
+  "record": [
+   {
+    "value": "€3.4bn",
+    "money": true,
+    "text": "EU recovery and resilience grants in five instalments, the fifth and last authorised for payment on 5 October 2026",
+    "source": "European Commission, 2026",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/swedens-recovery-and-resilience-plan_en"
+   },
+   {
+    "value": "SEK 99.6bn",
+    "money": true,
+    "text": "Green Loans disbursed by Kommuninvest to Swedish municipalities and regions for 748 projects, end of 2025",
+    "source": "Kommuninvest, 2026",
+    "url": "https://via.tt.se/pressmeddelande/4303778/kommuninvests-impact-report-for-2025-green-investment-projects-contribute-to-nearly-600000-tonnes-of-co2-emissions-reduced-annually?lang=sv"
+   },
+   {
+    "value": "34.5%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SWE"
+   },
+   {
+    "value": "2.5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SWE"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Disbursed",
+    "tone": "annual",
+    "name": "Kommuninvest social sustainability loans, 2025",
+    "detail": "Kommuninvest · impact report for Social Bonds, 4 November 2026 · SEK 7bn disbursed at the end of 2025, up 56% · 34 projects in 24 municipalities · first Social Bond of SEK 3bn in April 2025",
+    "amount": "SEK 7bn",
+    "money": true,
+    "note": "About 860,000 people are in the target groups of the projects",
+    "text": "Loans from Kommuninvest, the funding agency of Swedish local government, for social investment projects reported under its Social Bonds. They finance housing and residential environments, safety and accessibility, and health, education, sports and culture, such as renovated residential areas, special housing, schools and preschools, which carry the shelter, education and health standards.",
+    "by": [
+     "Kommuninvest"
+    ],
+    "url": "https://via.tt.se/pressmeddelande/4627609/kommuninvest-publishes-new-impact-report-for-social-bonds"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Kommuninvest green benchmark bond (US dollars, October 2029)",
+    "detail": "Kommuninvest · priced 9 September 2026 · due 10 October 2029 · 25 bps over mid-swaps · about SEK 9.5bn · orders above US$2.5bn from over 50 investors",
+    "amount": "$1bn",
+    "money": true,
+    "note": "The first green transaction of the year in the US dollar market, Kommuninvest says",
+    "text": "A green bond of Kommuninvest, the funding agency of Swedish municipalities and regions. Kommuninvest’s Green Loans finance municipal projects in renewable energy, energy efficiency, green buildings, sustainable transport and water and wastewater, which bear on the energy, water and shelter standards.",
+    "by": [
+     "Kommuninvest"
+    ],
+    "url": "https://via.tt.se/pressmeddelande/4539463/kommuninvest-issues-usd-1-billion-in-new-green-benchmark-bond"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Kommuninvest green benchmark bond (euros, February 2030)",
+    "detail": "Kommuninvest · priced 19 May 2026 · due 20 February 2030 · 4 bps over mid-swaps · about SEK 13.6bn · orders above €2.5bn from over 60 investors",
+    "amount": "€1.25bn",
+    "money": true,
+    "note": "Investor interest followed the growing portfolio of green investment projects, Kommuninvest says",
+    "text": "A green bond of Kommuninvest, the funding agency of Swedish municipalities and regions. Kommuninvest’s Green Loans finance municipal projects in renewable energy, energy efficiency, green buildings, sustainable transport and water and wastewater, which bear on the energy, water and shelter standards.",
+    "by": [
+     "Kommuninvest"
+    ],
+    "url": "https://via.tt.se/pressmeddelande/4389973/kommuninvest-issues-eur-125-billion-in-new-green-benchmark-bond"
+   },
+   {
+    "cat": "govt",
+    "status": "Disbursed",
+    "tone": "annual",
+    "name": "Kommuninvest Green Loans, 2025",
+    "detail": "Kommuninvest · Green Bonds Impact Report 2025, 25 March 2026 · commitments SEK 134.2bn · SEK 99.6bn disbursed · 748 projects · green bonds outstanding SEK 84.2bn",
+    "amount": "SEK 99.6bn",
+    "money": true,
+    "note": "Water and wastewater investments grew by SEK 3.3 billion in the year; 598,644 tonnes of CO₂ reduced or avoided each year",
+    "text": "Green Loans from Kommuninvest to Swedish municipalities and regions for 748 investment projects, beside SEK 84.2 billion of its green bonds outstanding. The largest emission cuts come from renewable energy, energy efficiency, green buildings and sustainable transport, and water and wastewater lending is growing, which carries the energy, water and shelter standards.",
+    "by": [
+     "Kommuninvest"
+    ],
+    "url": "https://via.tt.se/pressmeddelande/4303778/kommuninvests-impact-report-for-2025-green-investment-projects-contribute-to-nearly-600000-tonnes-of-co2-emissions-reduced-annually?lang=sv"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sovereign green bond (0.125%, September 2030)",
+    "detail": "Swedish National Debt Office · priced 1 September 2020 · settled 9 September 2020 · due 9 September 2030 · coupon 0.125% · reoffer yield 0.090% · orders above SEK 47bn",
+    "amount": "SEK 20bn",
+    "money": true,
+    "note": "The first sovereign green bond of Sweden, under a framework the Government adopted in June 2020; an older instrument, due 2030",
+    "text": "The first green bond of the Kingdom of Sweden, linked to central government spending on the protection of valuable natural environments, climate investments and railway maintenance. It is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Kingdom of Sweden",
+     "Swedish National Debt Office"
+    ],
+    "url": "https://www.riksgalden.se/globalassets/dokument_eng/debt/green-bonds/200901-kingdom-of-sweden-10-yr-green-bond-press-release.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Last payment approved",
+    "tone": "completed",
+    "name": "Recovery and resilience plan",
+    "detail": "European Commission · Recovery and Resilience Facility · grants · Council approval 4 May 2022 · amended in 2023, 2024 and 2025 · third and fourth instalments authorised 21 September 2026 · fifth and last instalment authorised 5 October 2026",
+    "amount": "€3.4bn",
+    "money": true,
+    "note": "Five instalments of €3,445,666,208 in all (arithmetic); the Commission gives the value of the plan as €3.5bn, including the part financed with national resources",
+    "text": "EU grants for Sweden’s reforms and investments, paid in five instalments against milestones and targets. They include €296 million for new rental homes with lower rents, €308 million to scale up university education, €196 million for vocational training, €452 million to train staff in elderly care and €811 million for local and regional climate investment, which carry the shelter, education, health and energy standards.",
+    "by": [
+     "European Union",
+     "European Commission"
+    ],
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/swedens-recovery-and-resilience-plan_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Drinking water, City of Stockholm (Stockholms Framtida Vatten)",
+    "detail": "Nordic Investment Bank · announced 31 August 2026 · 15 years · SEK 2bn · part of a programme of about SEK 5bn, due for completion in 2035",
+    "amount": "€184M",
+    "money": true,
+    "note": "Reservoirs, transmission pipelines and treatment systems; complements the City’s financing in the bond market",
+    "text": "An NIB loan to the City of Stockholm for its drinking water system: the renovation and expansion of water reservoirs, transmission pipelines and upgrades to treatment systems. It carries the water standard in the capital.",
+    "by": [
+     "Nordic Investment Bank",
+     "City of Stockholm"
+    ],
+    "url": "https://www.nib.int/loan/city-of-stockholm-84177"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Electricity grid and water networks, Municipality of Borlänge",
+    "detail": "Nordic Investment Bank · loan dated 20 April 2026 · 15 years · SEK 250M · on-lent to the municipal utility Borlänge Energi · €10.9M disbursed · financed from NIB Environmental Bond proceeds",
+    "amount": "€23M",
+    "money": true,
+    "note": "Transmission capacity expected to rise by 23 MW; the water investments protect the local groundwater catchment",
+    "text": "An NIB loan to the Municipality of Borlänge, on-lent to Borlänge Energi, to co-finance electricity grid infrastructure and drinking water and wastewater networks. It carries the energy and water standards.",
+    "by": [
+     "Nordic Investment Bank",
+     "Municipality of Borlänge"
+    ],
+    "url": "https://www.nib.int/loan/municipality-of-borlange-82022"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Wastewater treatment and collection tunnel, City of Stockholm",
+    "detail": "European Investment Bank · project 20240806 · signed 5 January 2026 · announced 26 March 2026 · €463.5M signed · long maturity to match completion in 2031",
+    "amount": "SEK 5bn",
+    "money": true,
+    "note": "Around 26% of a SEK 19.5 billion investment, with a new tunnel to carry sewage from Bromma to Henriksdal",
+    "text": "An EIB loan to the City of Stockholm to expand and modernise the Henriksdal wastewater treatment plant and build a new collection tunnel, to treat the city’s sewage, reduce overflows and protect the Baltic Sea. It carries the shelter standard, measured by safely managed sanitation, and the water standard.",
+    "by": [
+     "European Investment Bank",
+     "City of Stockholm"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-110-eib-loan-to-help-stockholm-cut-wastewater-pollution-and-protect-the-baltic-sea"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "University buildings in Solna, Gothenburg and Uppsala (Akademiska Hus)",
+    "detail": "Nordic Investment Bank · signed, announced 18 December 2025 · about €63.6M · borrower Akademiska Hus, owned by the Swedish state · total cost about SEK 1,400M",
+    "amount": "SEK 700M",
+    "money": true,
+    "note": "Each building moves up at least one energy class, several by up to three",
+    "text": "An NIB loan to Akademiska Hus, the state-owned university property company, to refurbish education and research buildings in Solna, Gothenburg and Uppsala. It bears on the education standard at university level.",
+    "by": [
+     "Nordic Investment Bank",
+     "Akademiska Hus"
+    ],
+    "url": "https://www.nib.int/news/nib-to-finance-refurbishment-of-educational-and-research-facilities-in-sweden"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy-efficient rental housing and elderly care (Rikshem)",
+    "detail": "European Investment Bank · project 20250829 · signed 5 November 2026 · €100.1M signed of SEK 2,200M (€198M) proposed · total cost SEK 3,377M · about 70,000 m² of lettable area",
+    "amount": "€100.1M",
+    "money": true,
+    "note": "New construction and renovation of energy-efficient homes and elderly care homes",
+    "text": "An EIB loan to the housing company Rikshem for the new construction and renovation of rental housing and elderly care facilities in Sweden. It carries the shelter standard and, through elderly care, the health standard.",
+    "by": [
+     "European Investment Bank",
+     "Rikshem"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250829"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy-efficient schools and public buildings (Hemsö)",
+    "detail": "European Investment Bank · project 20250170 · signed 3 February 2026 · €200M in all: €135.4M for Sweden, €39M for Finland, €25.6M for Germany",
+    "amount": "€135.4M",
+    "money": true,
+    "note": "Nine projects: four new schools, a health centre, an ice rink and a police headquarters, and the renovation of two schools",
+    "text": "An EIB loan to Hemsö, a developer of social infrastructure, to build and renovate energy-efficient schools and other public buildings, with energy use more than 40% better than required. It carries the education standard and, through a health centre, the health standard.",
+    "by": [
+     "European Investment Bank",
+     "Hemsö"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-040-hemso-secures-eur200-million-eib-loan-for-energy-efficient-social-infrastructure"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Schools and judicial buildings (Hemsö)",
+    "detail": "Nordic Investment Bank · signed, announced 28 January 2026 · 12 years · Sweden and Finland, split not stated",
+    "amount": "SEK 700M",
+    "money": true,
+    "note": "A new elementary school in Ljungskile doubles capacity to over 1,000 places",
+    "text": "An NIB loan to Hemsö for buildings of the judicial system in northern Sweden and new schools in Sweden and Finland, among them an elementary school in Ljungskile. It carries the education standard.",
+    "by": [
+     "Nordic Investment Bank",
+     "Hemsö"
+    ],
+    "url": "https://www.nib.int/news/nib-finances-hemsos-social-infrastructure-investments-in-sweden-and-finland"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "68.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-sweden-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-sweden-300x225.jpg",
+    "alt": "Spruce, pine and yellow birch forest around a still lake in autumn light, northern Sweden"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "67.4%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-sweden-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-sweden-300x225.jpg",
+    "alt": "A hydroelectric dam and spillway on a northern river between spruce forest, with pylons and power lines, Sweden"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "16,306 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-sweden-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-sweden-300x225.jpg",
+    "alt": "A still lake among forested hills with granite rocks on the shore and morning mist, Sweden"
+   },
+   {
+    "name": "The People",
+    "figure": "10.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "16.7% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-sweden-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-sweden-300x225.jpg",
+    "alt": "Rooftops, copper spires and a cobbled lane with people far below in the old town of Stockholm at dusk, Sweden"
+   },
+   {
+    "name": "The Land",
+    "figure": "407,270 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-sweden-4x3-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-sweden-4x3-1-300x225.jpg",
+    "alt": "A wide valley of Lapland fells in autumn colour with a winding river, Sweden"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-25",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI support in breast screening",
+    "who": "Region Östergötland, Linköping University Hospital",
+    "status": "In use",
+    "text": "Implemented in 2020 at Linköping University Hospital’s mammography unit: one radiologist plus AI support now reviews mammograms, freeing a third of radiologists’ time.",
+    "source": "Region Östergötland, 16 December 2024",
+    "url": "https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/aktuell-forskning/nyheter/2024-12-16-ai-bedomningar-ger-sakrare-mammografi"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Sweden.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Matmissionen",
+    "text": "Social supermarkets that Sweden’s City Missions run with the Willys chain of the food group Axfood, selling surplus food at greatly reduced prices to members on low incomes or benefits and offering work training to people far from the labour market, with 15 stores in operation in August 2025.",
+    "source": "NHH, 2025",
+    "url": "https://nhh.no/en/research-centres/food/food-news/2025/matmissionen-from-idea-to-proven-social-actor/"
+   },
+   {
+    "standard": "Education",
+    "name": "Fryshuset",
+    "text": "A non-profit foundation, founded in 1984, that runs six schools in the Stockholm area with about 2,500 pupils, among them compulsory schools in Husby, Akalla and Hammarby Sjöstad, and meets on average 11,745 young people a month, financed by school funding, contracts and commercial activities as well as gifts and grants.",
+    "source": "Fryshuset, 2026",
+    "url": "https://api.fryshuset.se/wp-content/uploads/2026/04/Fryshuset_Verksamhetsberattelse-2025-2.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Yalla Trappan",
+    "text": "A work-integration social enterprise in Malmö’s Rosengård, run as a non-profit with commercial activities, where women far from the labour market work in its sewing workshop, kitchen, lunch café, catering and cleaning; it employs 46 people on permanent contracts, and 65% of its turnover of SEK 26 million in 2025 came from sales.",
+    "source": "Nordic Labour Journal, 2026",
+    "url": "https://www.nordiclabourjournal.org/swedish-yalla-trappan-a-model-for-successful-labour-market-integration/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Karins Döttrar",
+    "text": "A textile cooperative in Gothenburg, part of the Vägen ut! cooperatives, that offers women and non-binary people far from the labour market work training, language training and creative work making small batches of textile products from reused materials, and received the Impact Stipendium in 2025.",
+    "source": "Coompanion, 2025",
+    "url": "https://www.mynewsdesk.com/se/coompanion/pressreleases/vaegen-ut-karins-karins-doettrar-visar-vaegen-tilldelas-aarets-impact-stipendium-3401354"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Reningsborg",
+    "text": "A Gothenburg organisation that gives people experiencing homelessness, mental ill-health or addiction work training in its own second-hand shops, bicycle workshops and dog day-care, under contracts with the Public Employment Service, the Social Insurance Agency, the City of Gothenburg and the Prison and Probation Service.",
+    "source": "City of Gothenburg, 2025",
+    "url": "https://www4.goteborg.se/prod/intraservice/namndhandlingar/samrumportal.nsf/579F887E1E41FD24C1258C6C00255A7B/$File/10.1%20bilaga%201%20Sysselsattning%20for%20personer%20i%20hemloshet%20eller%20och%20beroende.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Livelihood",
+  "gap": "16.1%",
+  "gap_text": "Of Swedes live below the national poverty line.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 93.1,
+   "display": "93.1%",
+   "note": "Not food insecure; 6.9% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SE"
+  },
+  {
+   "name": "Water",
+   "value": 99.8,
+   "display": "99.8%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SE"
+  },
+  {
+   "name": "Shelter",
+   "value": 95.4,
+   "display": "95.4%",
+   "note": "Safely managed sanitation; 0.3% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SE"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SE"
+  },
+  {
+   "name": "Education",
+   "value": 94.7,
+   "display": "94.7",
+   "note": "94.7% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SE"
+  },
+  {
+   "name": "Health",
+   "value": 85.0,
+   "display": "85",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SWE"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 83.9,
+   "display": "83.9%",
+   "note": "Above the national poverty line; 16.1% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SE"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-12",
+   "label": "12 Nov 2026",
+   "title": "Kommuninvest issues EUR 1 billion in new benchmark bond",
+   "highlight": "EUR 1 billion",
+   "url": "https://via.tt.se/pressmeddelande/4636130/kommuninvest-issues-eur-1-billion-in-new-benchmark-bond",
+   "source": "Kommuninvest"
+  },
+  {
+   "date": "2026-10-14",
+   "label": "14 Oct 2026",
+   "title": "Sweden secures €333m EU payment to complete green and housing reforms",
+   "highlight": "€333m",
+   "url": "https://www.brusselstimes.com/2360962/sweden-secures-e333m-eu-payment-to-complete-green-and-housing-reforms",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-10-01",
+   "label": "1 Oct 2026",
+   "title": "Sweden secures €1.47b EU funding for green reforms and education shift",
+   "highlight": "€1.47b",
+   "url": "https://www.brusselstimes.com/2342184/sweden-secures-e1-47b-eu-funding-for-green-reforms-and-education-shift",
+   "source": "The Brussels Times"
+  },
+  {
+   "date": "2026-09-09",
+   "label": "9 Sep 2026",
+   "title": "Kommuninvest issues USD 1 billion in new green benchmark bond",
+   "highlight": "USD 1 billion",
+   "url": "https://via.tt.se/pressmeddelande/4539463/kommuninvest-issues-usd-1-billion-in-new-green-benchmark-bond",
+   "source": "Kommuninvest"
+  },
+  {
+   "date": "2026-08-31",
+   "label": "31 Aug 2026",
+   "title": "NIB finances drinking water infrastructure upgrades in Stockholm",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-drinking-water-infrastructure-upgrades-in-stockholm/",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-07-09",
+   "label": "9 Jul 2026",
+   "title": "NIB finances wastewater infrastructure in Malmö",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-finances-wastewater-infrastructure-in-malmo",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-06-26",
+   "label": "26 Jun 2026",
+   "title": "NIB to support City of Gothenburg investments in port expansion and sports facilities",
+   "highlight": "",
+   "url": "https://www.nib.int/news/nib-to-support-city-of-gothenburg-investments-in-port-expansion-and-sports-facilities",
+   "source": "Nordic Investment Bank"
+  },
+  {
+   "date": "2026-06-10",
+   "label": "10 Jun 2026",
+   "title": "Sweden raises EUR 2 billion in sale of three-year bond",
+   "highlight": "EUR 2 billion",
+   "url": "https://www.riksgalden.se/en/press-and-publications/press-releases-and-news/press-releases/2026/sweden-raises-eur-2-billion-in-sale-of-three-year-bond/",
+   "source": "Swedish National Debt Office"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T20:30Z",
+ "reviewed": "2026-11-21T07:25Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/se.svg",
+   "alt": "The flag of Sweden: blue, with a yellow cross whose upright is set towards the hoist",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Du gamla, du fria",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sweden-anthem.svg",
+   "alt": "A ribbon of music, its staves carrying a treble clef and notes, above the snow-capped peaks of the northern mountains, for “Du gamla, du fria”, the national anthem, engraved in gold on deep teal",
+   "source": "Government Offices of Sweden, 2021",
+   "url": "https://www.government.se/government-of-sweden/ministry-for-foreign-affairs/diplomatic-portal/diplomatic-guide/28.-swedens-national-anthem"
+  },
+  {
+   "kicker": "1523",
+   "title": "6 June",
+   "mark": "6"
+  }
+ ],
+ "brief": {
+  "about": "The Sweden Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Sweden Blueprint · In brief",
+  "heading": "Green bonds and clean water. Livelihood still out of reach.",
+  "text": "Sweden finances its development with green bonds and with Europe. On 1 September 2020 the Swedish National Debt Office raised SEK 20 billion in the nation’s first sovereign green bond, with orders above SEK 47 billion; its recovery and resilience plan, approved by the Council on 4 May 2022 and since updated, now brings €3.4 billion in EU grants. Safely managed drinking water reaches 99.8% of people in Sweden (2024). Livelihood is furthest from reach of the BASE standards: 16.1% live below the national poverty line (2022). The Blueprint: finance built on Sweden’s forests, clean power and people could lift every household above that line.",
+  "link": {
+   "text": "The Data Room for Sweden",
+   "url": "https://perfectnations.com/blueprints/sweden/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Swedish National Debt Office, 2020 (the first-ever sale of a sovereign green bond: SEK 20 billion over ten years, raised on 1 September 2020, with an order book above SEK 47 billion)",
+    "url": "https://www.riksgalden.se/en/press-and-publications/press-releases-and-news/press-releases/2020/swedens-sovereign-green-bond-sale-meets-strong-demand/"
+   },
+   {
+    "text": "European Commission, Sweden’s recovery and resilience plan (approved by the Council on 4 May 2022 and since updated; €3.4 billion in RRF grants)",
+    "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/swedens-recovery-and-resilience-plan_en"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (99.8% of people in Sweden have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SE"
+   },
+   {
+    "text": "World Bank, 2022 (16.1% live below the national poverty line)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SE"
+   }
+  ],
+  "checked": "2026-12-25"
+ }
+}

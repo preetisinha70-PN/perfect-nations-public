@@ -1,0 +1,558 @@
+<!-- ===========================================================================
+PERFECT NATIONS - THE PERFECT NATIONS DESIGN STUDIO - v10.2 - 2026-12-23
+v10.2: one open Design Studio: everyone who joins is a Co-Designer, free; the Pipeline is kept by Perfect Nations and a nation briefing is asked for (Preeti Sinha, Chief Designer, 23 Dec 2026).
+v10.1 (6 Dec 2026), Preeti Sinha, Founder and Chief Designer: "I don't like these multi colors.. use different shades of
+  gold." Every accent of v10.0 (the light behind the hero, "together." and "Every nation.", the steps, the gallery rings,
+  the principles and the band under the hero) runs from deep gold to champagne; the Nation Portraits keep their colours.
+v10.0 (6 Dec 2026), Preeti Sinha, Founder and Chief Designer: "like the design of the design studio to be very
+  attractive, colorful, and with imagery. You can use some of the nation's portraits". The page takes the colours of
+  the Nation Portraits (saffron, coral, rose, lilac, cobalt, sky, leaf): the hero becomes a drifting wall of Nation
+  Portraits (GENERATED:WALL) in place of the invitation chain, with "together." in the portraits' colours; each step of
+  How it works has its own colour; A studio for every nation becomes a gallery of twelve studios, each with its
+  portrait (GENERATED:GALLERY); each principle has its colour; the spectrum runs under the hero and over the close.
+v9.0 (6 Dec 2026), Preeti Sinha, Founder and Chief Designer: "I'm going to invite co-designers into the community. I
+  would like to build a community page. Can we build something like Mighty Networks or a community page where people
+  can message each other? So my ultimate ambition of a Facebook of selfless people on WordPress." The page becomes the
+  front door of the Perfect Nations Design Studio, the community of Co-Designers, on BuddyPress (approved the same
+  evening): each Co-Designer is invited by another, opens every nation in full (Perfect Barbados, Perfect Kenya and
+  every nation) and has a profile, a Design Studio for each nation and private messages. No fees. The ReDesign Studio
+  and its three mandates (v8.x, in the history of this file) leave the page; the mandate pages stay as they are.
+  Four bands: the hero (Earthrise, with the invitation chain drawn live: every point joins the one who invited it), How
+  it works (ivory), A studio for every nation (Earthrise depth, the nation finder) and the principles with the close.
+  Visitors see Request an invitation and Sign in; a signed-in Co-Designer (body.pn-co-designer, set by Live Pages 1.9)
+  sees Enter the Studio, Messages and Invite instead. Every link into the community goes through ?go=, which Live
+  Pages 1.8 turns into the Co-Designer's own page, whatever the BuddyPress addresses are.
+/design-studio/ (page 14106; the header and the Membership page link here).
+Served live from GitHub (pages/design-studio.html, root pn-ds) by the Perfect Nations Live Pages
+plugin; the code pasted in the page's Elementor widget (c20519d) is only the fallback.
+Kept by the ReDesign Studio Steward (skill steward-redesign-studio). Change it through a pull
+request; refresh the GENERATED blocks with: python3 tools/build_studio.py
+=========================================================================== -->
+<!-- GENERATED:RULE (the gold line, from pages/home-rule.html; do not edit here) -->
+<style>
+.pn-rule{
+  position:relative; z-index:6; display:block; box-sizing:border-box;
+  width:100vw; height:1px; margin:0 0 -1px calc(50% - 50vw); padding:0; pointer-events:none; overflow:visible;
+  background:linear-gradient(90deg, rgba(227,194,88,0) 0%, rgba(227,194,88,.45) 16%, #E3C258 40%, #FBE7A6 50%, #E3C258 60%, rgba(227,194,88,.45) 84%, rgba(227,194,88,0) 100%);
+  box-shadow:0 0 10px rgba(227,194,88,.35);
+}
+.pn-rule::before,.pn-rule::after{
+  content:""; position:absolute; left:50%; top:50%; box-sizing:border-box; transform:translate(-50%,-50%) rotate(45deg);
+}
+.pn-rule::before{
+  width:8px; height:8px; z-index:2;
+  background:linear-gradient(135deg,#FFF1C2 0%,#E3C258 55%,#B48A2C 100%);
+  box-shadow:0 0 10px rgba(227,194,88,.7);
+}
+.pn-rule::after{
+  width:20px; height:20px; z-index:1;
+  border:1px solid rgba(227,194,88,.85); background:#0B3D45;
+}
+@media (max-width:760px){
+  .pn-rule::before{ width:7px; height:7px; }
+  .pn-rule::after{ width:17px; height:17px; }
+}
+</style>
+<!-- /GENERATED:RULE -->
+<style>
+#pn-ds{
+  --er:#0B3D45; --lg:#0F4C5C; --dp:#082A30; --iv:#F4ECD8; --iv2:#EADFC4;
+  --tx:#F5F1E8; --tm:rgba(245,241,232,.84); --td:rgba(245,241,232,.62); --hair:rgba(245,241,232,.16);
+  --ink:#16252A; --im:#3E4C50; --ihair:rgba(22,37,42,.14); --terra:#8A3A22;
+  --g:#E3C258; --gs:#F0D68F; --gd:#7E5A0C; --grgb:227,194,88;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  --gut:clamp(18px,4vw,48px);
+  --saffron:#E3C258; --coral:#C9A13F; --rose:#F0D68F; --lilac:#B48A2C; --cobalt:#8E6A14; --sky:#EDD27C; --leaf:#D4AF37;
+  --spectrum:linear-gradient(90deg,#7E5A0C 0%,#B48A2C 18%,#E3C258 38%,#FBE7A6 50%,#E3C258 62%,#B48A2C 82%,#7E5A0C 100%);
+  position:relative; width:100vw; margin-left:calc(50% - 50vw); box-sizing:border-box;
+  overflow-x:hidden; overflow-x:clip; color:var(--tx); background:var(--dp);
+  font-family:var(--bd); line-height:1.5; text-align:left;
+}
+#pn-ds *,#pn-ds *::before,#pn-ds *::after{ box-sizing:border-box; }
+#pn-ds [hidden]{ display:none !important; }
+#pn-ds [id]{ scroll-margin-top:var(--pn-head-off,84px); }
+.elementor-widget-html:has(#pn-ds),.elementor-widget:has(#pn-ds),.elementor-widget-wrap:has(#pn-ds),
+.elementor-container:has(#pn-ds),.elementor-column:has(#pn-ds),.elementor-section:has(#pn-ds),
+.e-con-inner:has(#pn-ds),.e-con:has(#pn-ds),#content:has(#pn-ds),.site-content:has(#pn-ds),.ast-container:has(#pn-ds){
+  padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; margin-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+#pn-ds h1,#pn-ds h2,#pn-ds h3,#pn-ds p{ margin:0; text-shadow:none !important; text-transform:none; }
+#pn-ds a{ text-decoration:none; }
+#pn-ds .ds-in{ position:relative; width:100%; max-width:1200px; margin:0 auto; padding:0 var(--gut); }
+#pn-ds .ds-eb{ display:block; font-family:var(--hd); font-size:.74rem; font-weight:700; line-height:1.3; letter-spacing:.3em; text-transform:uppercase; color:var(--g); }
+#pn-ds .ds-eb::before{ content:""; display:inline-block; vertical-align:middle; width:26px; height:1px; margin:0 12px 3px 0; background:rgba(var(--grgb),.7); }
+
+/* who sees what: visitors by default; a signed-in Co-Designer (Live Pages 1.9 adds body.pn-co-designer) */
+#pn-ds [data-for="member"]{ display:none !important; }
+body.pn-co-designer #pn-ds [data-for="guest"]{ display:none !important; }
+body.pn-co-designer #pn-ds [data-for="member"]{ display:flex !important; }
+body.pn-co-designer #pn-ds p[data-for="member"]{ display:block !important; }
+
+/* buttons: gold only for what a visitor can act on */
+#pn-ds .ds-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:48px; padding:13px 24px 11px;
+  border-radius:999px; border:1px solid rgba(var(--grgb),.55); color:var(--g); background:transparent;
+  font-family:var(--hd); font-size:.84rem; font-weight:700; line-height:1; letter-spacing:.2em; text-transform:uppercase;
+  transition:transform .25s ease, background .25s ease, border-color .25s ease; cursor:pointer;
+}
+#pn-ds .ds-btn::after{ content:"\2192"; letter-spacing:0; transition:transform .25s ease; }
+#pn-ds .ds-btn:hover{ transform:translateY(-2px); border-color:var(--g); background:rgba(var(--grgb),.1); }
+#pn-ds .ds-btn:hover::after{ transform:translateX(5px); }
+#pn-ds .ds-btn--gold{ background:var(--g); border-color:var(--g); color:#1A140C; box-shadow:0 14px 36px rgba(var(--grgb),.26); }
+#pn-ds .ds-btn--gold:hover{ background:var(--gs); }
+#pn-ds .ds-btn:focus-visible,#pn-ds a:focus-visible,#pn-ds select:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+#pn-ds .ds-acts{ display:flex; flex-wrap:wrap; gap:12px 14px; margin-top:22px; }
+
+/* 1. the hero: v10.0, a drifting wall of Nation Portraits in their own colours */
+#pn-ds .ds-hero{
+  position:relative; isolation:isolate; overflow:hidden; min-height:min(80vh,720px);
+  display:flex; align-items:center; padding:clamp(48px,9vh,96px) 0 clamp(44px,7vh,76px);
+  background:radial-gradient(46% 70% at 0% 100%, rgba(227,194,88,.16) 0%, transparent 64%), radial-gradient(40% 60% at 30% 0%, rgba(227,194,88,.12) 0%, transparent 62%),
+    radial-gradient(40% 70% at 100% 100%, rgba(180,138,44,.22) 0%, transparent 62%), linear-gradient(180deg, var(--er) 0%, var(--dp) 100%);
+}
+#pn-ds .ds-wall{ position:absolute; z-index:-1; top:0; right:0; bottom:0; width:min(60%,960px); overflow:hidden; pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, transparent 12%, #000 46%); mask-image:linear-gradient(90deg, transparent 0%, transparent 12%, #000 46%); }
+#pn-ds .ds-wall__tilt{ position:absolute; top:-30%; bottom:-30%; left:-8%; right:-14%; display:flex; flex-direction:column; justify-content:center; gap:18px; transform:rotate(-8deg); }
+#pn-ds .ds-wall__run{ display:flex; width:max-content; animation:ds-drift 95s linear infinite; will-change:transform; }
+#pn-ds .ds-wall__row--2 .ds-wall__run{ animation-direction:reverse; animation-duration:120s; margin-left:-90px; }
+#pn-ds .ds-wall__row--3 .ds-wall__run{ animation-duration:80s; margin-left:-170px; }
+#pn-ds .ds-wall img{ display:block; flex:none; width:clamp(130px,13vw,200px); height:clamp(130px,13vw,200px); max-width:none; margin:0 18px 0 0;
+  object-fit:cover; border-radius:22px; border:2px solid rgba(245,241,232,.16); box-shadow:0 26px 50px -24px rgba(0,0,0,.75); }
+#pn-ds .ds-hero:hover .ds-wall__run{ animation-play-state:paused; }
+@keyframes ds-drift{ from{ transform:translate3d(0,0,0); } to{ transform:translate3d(-50%,0,0); } }
+#pn-ds .ds-spec{ position:absolute; z-index:2; left:0; right:0; bottom:0; height:6px; background:var(--spectrum); }
+#pn-ds .ds-hero__t{ max-width:640px; }
+#pn-ds h1.ds-h1{
+  margin-top:16px; font-family:var(--hd); font-weight:600; font-size:clamp(3rem,7vw,6.4rem); line-height:.9; letter-spacing:-.03em;
+  color:var(--tx) !important; text-wrap:balance;
+}
+#pn-ds h1.ds-h1 em{ font-style:normal; color:var(--g); background:linear-gradient(90deg, #FBE7A6 0%, #E3C258 34%, #C9A13F 62%, #F0D68F 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+#pn-ds .ds-lead{ margin-top:18px; max-width:44ch; font-size:clamp(1.05rem,1.45vw,1.28rem); line-height:1.45; color:var(--tm); }
+#pn-ds .ds-hero__note{ margin-top:16px; font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--td); }
+#pn-ds .ds-hero__note b{ color:var(--tx); font-weight:700; }
+
+/* 2. how it works (ivory) */
+#pn-ds .ds-how{ padding:clamp(40px,7vh,76px) 0; color:var(--ink); background:linear-gradient(180deg, var(--iv) 0%, var(--iv2) 100%); }
+#pn-ds .ds-how .ds-eb{ color:var(--terra); }
+#pn-ds .ds-how .ds-eb::before{ background:rgba(138,58,34,.6); }
+#pn-ds h2.ds-h2{ margin-top:12px; font-family:var(--hd); font-weight:600; font-size:clamp(2.2rem,4.6vw,4.2rem); line-height:.94; letter-spacing:-.02em; color:inherit !important; text-wrap:balance; }
+#pn-ds .ds-how h2.ds-h2{ color:var(--er) !important; }
+#pn-ds .ds-sub{ margin-top:12px; max-width:60ch; font-size:clamp(1rem,1.25vw,1.14rem); line-height:1.45; color:var(--im); }
+#pn-ds ol.ds-steps{ list-style:none; margin:clamp(22px,3.4vh,34px) 0 0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; counter-reset:none; }
+#pn-ds .ds-step{
+  --c:var(--saffron); position:relative; overflow:hidden; margin:0; padding:24px 20px 22px; border-radius:18px; background:#FFFDF7; border:1px solid var(--ihair);
+  box-shadow:0 14px 36px rgba(11,61,69,.08); transition:transform .3s ease, box-shadow .3s ease;
+}
+#pn-ds .ds-step::before{ content:""; position:absolute; top:0; left:0; right:0; height:6px; background:var(--c); }
+#pn-ds .ds-step:nth-child(2){ --c:var(--coral); }
+#pn-ds .ds-step:nth-child(3){ --c:var(--leaf); }
+#pn-ds .ds-step:nth-child(4){ --c:var(--sky); }
+#pn-ds .ds-step:hover{ transform:translateY(-3px); box-shadow:0 22px 50px rgba(11,61,69,.15); }
+#pn-ds .ds-step i{ display:block; font-style:normal; font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.2em; color:var(--terra); }
+#pn-ds .ds-step svg{ display:block; width:50px; height:50px; margin:12px 0 12px; padding:9px; border-radius:50%; background:color-mix(in srgb, var(--c) 22%, #FFFFFF);
+  fill:none; stroke:var(--er); stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+#pn-ds .ds-step h3{ font-family:var(--hd); font-weight:600; font-size:clamp(1.35rem,1.7vw,1.6rem); line-height:1.02; color:var(--er) !important; }
+#pn-ds .ds-step p{ margin-top:6px; font-size:.95rem; line-height:1.4; color:var(--im); }
+#pn-ds .ds-open{
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin-top:16px; padding:14px 18px; border-radius:12px;
+  border:1px dashed rgba(11,61,69,.3); font-size:.98rem; line-height:1.4; color:var(--im);
+}
+#pn-ds .ds-open b{ font-family:var(--hd); font-size:1.05rem; font-weight:700; letter-spacing:.04em; color:var(--er); }
+#pn-ds .ds-open a{ margin-left:auto; font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--er); border-bottom:1px solid rgba(11,61,69,.35); }
+
+/* 3. a studio for every nation (Earthrise depth) */
+#pn-ds .ds-nat{ padding:clamp(40px,7vh,76px) 0; background:radial-gradient(40% 70% at 100% 0%, rgba(227,194,88,.14) 0%, transparent 64%), radial-gradient(50% 90% at 0% 0%, rgba(15,76,92,.75) 0%, transparent 70%), var(--dp); }
+#pn-ds .ds-nat__g{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:24px clamp(28px,5vw,72px); align-items:end; }
+#pn-ds .ds-nat h2.ds-h2 em{ font-style:normal; background:linear-gradient(90deg, #FBE7A6, #E3C258 40%, #C9A13F 70%, #F0D68F); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+#pn-ds .ds-nat .ds-sub{ color:var(--tm); }
+#pn-ds .ds-flag{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+#pn-ds .ds-gal{ grid-column:1 / -1; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:16px; margin-top:clamp(8px,2vh,18px); }
+#pn-ds .ds-gal a.ds-card{ --c:var(--saffron); display:flex; flex-direction:column; gap:8px; min-height:0; padding:0; border:0; border-radius:0; background:none; color:var(--tx); }
+#pn-ds .ds-gal a.ds-card:nth-child(6n+2){ --c:var(--coral); } #pn-ds .ds-gal a.ds-card:nth-child(6n+3){ --c:var(--rose); }
+#pn-ds .ds-gal a.ds-card:nth-child(6n+4){ --c:var(--lilac); } #pn-ds .ds-gal a.ds-card:nth-child(6n+5){ --c:var(--sky); } #pn-ds .ds-gal a.ds-card:nth-child(6n+6){ --c:var(--leaf); }
+#pn-ds .ds-gal a.ds-card:hover{ background:none; border:0; }
+#pn-ds .ds-card img{ display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-radius:18px; box-shadow:0 0 0 3px var(--dp), 0 0 0 5px var(--c), 0 20px 36px -22px rgba(0,0,0,.8); transition:transform .35s ease; }
+#pn-ds .ds-card:hover img{ transform:translateY(-5px) rotate(-1.5deg); }
+#pn-ds .ds-card span{ font-family:var(--hd); font-size:.72rem; font-weight:700; line-height:1.15; letter-spacing:.14em; text-transform:uppercase; color:var(--td); }
+#pn-ds .ds-card b{ display:block; font-size:1.05rem; font-weight:600; letter-spacing:.01em; text-transform:none; color:var(--tx); }
+#pn-ds .ds-flag a{
+  display:inline-flex; align-items:center; min-height:40px; padding:9px 14px 8px; border-radius:999px; border:1px solid var(--hair);
+  font-family:var(--hd); font-size:.98rem; font-weight:600; letter-spacing:.02em; color:var(--tx); transition:border-color .25s ease, background .25s ease;
+}
+#pn-ds .ds-flag a:hover{ border-color:rgba(var(--grgb),.7); background:rgba(var(--grgb),.08); }
+#pn-ds .ds-find{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0; padding:20px; border-radius:16px; border:1px solid var(--hair); background:rgba(245,241,232,.04); }
+#pn-ds .ds-find label{ flex:1 1 100%; font-family:var(--hd); font-size:.72rem; font-weight:700; line-height:1.2; letter-spacing:.22em; text-transform:uppercase; color:var(--td); }
+#pn-ds .ds-find label b{ color:var(--tx); }
+#pn-ds .ds-find select{
+  flex:1 1 220px; min-height:48px; padding:10px 14px; border-radius:12px; border:1px solid rgba(245,241,232,.3);
+  background:rgba(8,42,48,.6); color:var(--tx); font-family:var(--bd); font-size:1rem;
+}
+#pn-ds .ds-find select option{ color:#1A140C; background:#F5F1E8; }
+#pn-ds .ds-find small{ flex:1 1 100%; font-size:.86rem; color:var(--td); }
+#pn-ds .ds-find small a{ color:var(--g); border-bottom:1px solid rgba(var(--grgb),.45); }
+
+/* 4. the principles and the close */
+#pn-ds .ds-close{ position:relative; padding:clamp(40px,7vh,72px) 0 clamp(44px,7vh,80px); text-align:center; background:radial-gradient(50% 80% at 50% 0%, rgba(var(--grgb),.12) 0%, transparent 66%), linear-gradient(180deg, var(--lg) 0%, var(--er) 100%); }
+#pn-ds ul.ds-prin{ list-style:none; margin:0 auto; padding:0; max-width:1100px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; text-align:left; }
+#pn-ds .ds-prin li{ --c:var(--saffron); margin:0; padding:16px 16px 4px; border-top:4px solid var(--c); font-size:.98rem; line-height:1.4; color:var(--tm); }
+#pn-ds .ds-prin li:nth-child(2){ --c:var(--coral); } #pn-ds .ds-prin li:nth-child(3){ --c:var(--sky); } #pn-ds .ds-prin li:nth-child(4){ --c:var(--leaf); }
+#pn-ds .ds-prin b{ display:block; margin-bottom:4px; font-family:var(--hd); font-size:1.3rem; font-weight:600; line-height:1.05; color:var(--tx); }
+#pn-ds h2.ds-ch{ margin-top:clamp(30px,5vh,48px); font-family:var(--hd); font-weight:600; font-size:clamp(2.1rem,4.4vw,3.8rem); line-height:.95; color:var(--tx) !important; text-wrap:balance; }
+#pn-ds .ds-close .ds-acts{ justify-content:center; }
+#pn-ds .ds-fine{ margin-top:16px; font-size:.9rem; color:var(--td); }
+#pn-ds .ds-fine a{ color:var(--g); border-bottom:1px solid rgba(var(--grgb),.45); }
+
+@media (max-width:1020px){
+  #pn-ds ol.ds-steps{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #pn-ds ul.ds-prin{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #pn-ds .ds-nat__g{ grid-template-columns:minmax(0,1fr); }
+  #pn-ds .ds-gal{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:760px){
+  #pn-ds .ds-hero{ min-height:0; flex-direction:column; align-items:stretch; padding-top:0; }
+  #pn-ds .ds-wall{ position:relative; z-index:0; top:auto; right:auto; bottom:auto; width:auto; height:clamp(170px,48vw,230px); margin:0 0 4px;
+    -webkit-mask-image:linear-gradient(180deg, #000 60%, transparent 100%); mask-image:linear-gradient(180deg, #000 60%, transparent 100%); }
+  #pn-ds .ds-wall__tilt{ top:-40%; bottom:-40%; left:-14%; right:-14%; gap:12px; }
+  #pn-ds .ds-wall img{ width:clamp(84px,24vw,110px); height:clamp(84px,24vw,110px); margin-right:12px; border-radius:15px; }
+  #pn-ds .ds-gal{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+  #pn-ds .ds-card b{ font-size:.95rem; }
+  #pn-ds h1.ds-h1{ font-size:clamp(2.6rem,12vw,3.4rem); }
+  #pn-ds .ds-lead{ font-size:1.02rem; }
+  #pn-ds .ds-acts{ flex-direction:column; }
+  #pn-ds .ds-btn{ width:100%; }
+  #pn-ds ol.ds-steps{ grid-template-columns:minmax(0,1fr); gap:10px; }
+  #pn-ds .ds-step{ display:grid; grid-template-columns:44px minmax(0,1fr); gap:0 12px; padding:14px 16px; }
+  #pn-ds .ds-step i{ grid-column:1; grid-row:1; }
+  #pn-ds .ds-step svg{ grid-column:1; grid-row:2 / span 2; width:30px; height:30px; margin:6px 0 0; }
+  #pn-ds .ds-step h3{ grid-column:2; grid-row:1 / span 2; align-self:end; font-size:1.3rem; }
+  #pn-ds .ds-step p{ grid-column:2; grid-row:3; margin-top:4px; font-size:.92rem; }
+  #pn-ds .ds-open a{ margin-left:0; }
+  #pn-ds ul.ds-prin{ grid-template-columns:minmax(0,1fr); gap:6px; }
+  #pn-ds .ds-prin li{ padding:12px 4px 4px; }
+}
+@media (prefers-reduced-motion:reduce){
+  #pn-ds .ds-btn,#pn-ds .ds-btn::after,#pn-ds .ds-step,#pn-ds .ds-flag a,#pn-ds .ds-card img{ transition:none; }
+  #pn-ds .ds-wall__run{ animation:none; }
+  #pn-ds .ds-step:hover,#pn-ds .ds-btn:hover{ transform:none; }
+}
+</style>
+
+<div id="pn-ds" data-version="10.2">
+
+  <section class="ds-hero" aria-labelledby="ds-h1">
+<!-- GENERATED:WALL (from tools/nation/*.json; do not edit here) -->
+    <div class="ds-wall" aria-hidden="true"><div class="ds-wall__tilt">
+      <div class="ds-wall__row ds-wall__row--1"><div class="ds-wall__run"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cameroon-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cuba-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-finland-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-kiribati-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-moldova-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-marshall-islands-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-poland-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cameroon-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cuba-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-finland-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-kiribati-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-moldova-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-marshall-islands-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-poland-300x300.png" alt="" width="300" height="300" decoding="async"></div></div>
+      <div class="ds-wall__row ds-wall__row--2"><div class="ds-wall__run"><img src="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cabo-verde-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-paraguay-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-netherlands-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-cabo-verde-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-paraguay-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-netherlands-300x300.png" alt="" width="300" height="300" decoding="async"></div></div>
+      <div class="ds-wall__row ds-wall__row--3"><div class="ds-wall__run"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-mongolia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-bolivia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-azerbaijan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-greece-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-mongolia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-bolivia-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-azerbaijan-300x300.png" alt="" width="300" height="300" decoding="async"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-greece-300x300.png" alt="" width="300" height="300" decoding="async"></div></div>
+    </div></div>
+<!-- /GENERATED:WALL -->
+    <div class="ds-in">
+      <div class="ds-hero__t">
+        <p class="ds-eb">The Perfect Nations Design Studio</p>
+        <h1 class="ds-h1" id="ds-h1">Design a Perfect Nation, <em>together.</em></h1>
+        <p class="ds-lead">One community of people who design and finance basic standards of living for everyone. Join free, and every nation, every deal on record and every gap opens in full.</p>
+        <div class="ds-acts">
+          <a class="ds-btn ds-btn--gold" href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Join free</a>
+          <a class="ds-btn" href="https://app.perfectnations.com/community" target="_blank" rel="noopener">Enter the Studio</a>
+        </div>
+        <p class="ds-hero__note"><b>No fees.</b> Everyone who joins is a Co-Designer.</p>
+      </div>
+    </div>
+    <span class="ds-spec" aria-hidden="true"></span>
+  </section>
+
+  <section class="ds-how" aria-labelledby="ds-how-h">
+    <div class="ds-in">
+      <p class="ds-eb">How the Design Studio works</p>
+      <h2 class="ds-h2" id="ds-how-h">Join in a minute. Design with everyone.</h2>
+      <p class="ds-sub">The Design Studio is where the people who build nations meet the data that finances them: profiles, a studio for each nation, messages and private rooms, in the Perfect Nations app.</p>
+      <ol class="ds-steps">
+        <li class="ds-step"><i>01</i><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="4" y="8" width="24" height="17" rx="2.5"/><path d="M4.5 9.5 16 18l11.5-8.5"/></svg><h3>Join free</h3><p>Your name, your title, your organisation and a short bio. You are a Co-Designer from the first day.</p></li>
+        <li class="ds-step"><i>02</i><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="11.5" r="5"/><path d="M6.5 27c1.2-5.4 5-8.2 9.5-8.2s8.3 2.8 9.5 8.2"/></svg><h3>Meet the Studio</h3><p>Profiles with real names and real work. Follow the people who finance, govern and build.</p></li>
+        <li class="ds-step"><i>03</i><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11"/><path d="M5 16h22M16 5c3.4 3.6 3.4 18.4 0 22M16 5c-3.4 3.6-3.4 18.4 0 22"/></svg><h3>A studio for each nation</h3><p>Perfect Barbados, Perfect Kenya and every nation: the capital already committed, what the standards cost and what the nation owns.</p></li>
+        <li class="ds-step"><i>04</i><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 7.5h22v14H13l-6 5v-5H5z"/><path d="M10 13h12M10 17h8"/></svg><h3>Messages and private rooms</h3><p>Write to any Co-Designer, or open a private room for a deal, a nation or a team, and choose who joins.</p></li>
+      </ol>
+      <p class="ds-open"><b>Chief Designer, Principal Designers, Co-Designers.</b>Preeti Sinha is the Chief Designer. She names Principal Designers for the ideas, the expertise and the help they bring. 100 Founding Co-Designers join by invitation. Everyone sees the same Studio.<a href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Join free</a></p>
+    </div>
+  </section>
+
+  <section class="ds-nat" aria-labelledby="ds-nat-h">
+    <div class="ds-in ds-nat__g">
+      <div>
+        <p class="ds-eb">A studio for every nation</p>
+        <h2 class="ds-h2" id="ds-nat-h">Perfect Barbados. Perfect Kenya. <em>Every nation.</em></h2>
+        <p class="ds-sub">Each nation has its own Design Studio, joined to its blueprint. Visitors see a first look on each blueprint; Co-Designers open it all in the app.</p>
+      </div>
+      <form class="ds-find" action="https://perfectnations.com/blueprints/" method="get">
+<!-- GENERATED:NATIONS (from pages/manifest.json; do not edit here) -->
+          <label for="ds-nation">Find a nation&#8217;s Design Studio &middot; <b>195 open</b></label>
+          <select id="ds-nation" name="nation" required>
+            <option value="">Choose your nation</option>
+            <option value="https://perfectnations.com/blueprints/afghanistan/">Afghanistan</option>
+            <option value="https://perfectnations.com/blueprints/albania/">Albania</option>
+            <option value="https://perfectnations.com/blueprints/algeria/">Algeria</option>
+            <option value="https://perfectnations.com/blueprints/andorra/">Andorra</option>
+            <option value="https://perfectnations.com/blueprints/angola/">Angola</option>
+            <option value="https://perfectnations.com/blueprints/antigua-and-barbuda/">Antigua and Barbuda</option>
+            <option value="https://perfectnations.com/blueprints/argentina/">Argentina</option>
+            <option value="https://perfectnations.com/blueprints/armenia/">Armenia</option>
+            <option value="https://perfectnations.com/blueprints/australia/">Australia</option>
+            <option value="https://perfectnations.com/blueprints/austria/">Austria</option>
+            <option value="https://perfectnations.com/blueprints/azerbaijan/">Azerbaijan</option>
+            <option value="https://perfectnations.com/blueprints/bahamas/">Bahamas</option>
+            <option value="https://perfectnations.com/blueprints/bahrain/">Bahrain</option>
+            <option value="https://perfectnations.com/blueprints/bangladesh/">Bangladesh</option>
+            <option value="https://perfectnations.com/blueprints/barbados/">Barbados</option>
+            <option value="https://perfectnations.com/blueprints/belarus/">Belarus</option>
+            <option value="https://perfectnations.com/blueprints/belgium/">Belgium</option>
+            <option value="https://perfectnations.com/blueprints/belize/">Belize</option>
+            <option value="https://perfectnations.com/blueprints/benin/">Benin</option>
+            <option value="https://perfectnations.com/blueprints/bhutan/">Bhutan</option>
+            <option value="https://perfectnations.com/blueprints/bolivia/">Bolivia</option>
+            <option value="https://perfectnations.com/blueprints/bosnia-and-herzegovina/">Bosnia and Herzegovina</option>
+            <option value="https://perfectnations.com/blueprints/botswana/">Botswana</option>
+            <option value="https://perfectnations.com/blueprints/brazil/">Brazil</option>
+            <option value="https://perfectnations.com/blueprints/brunei/">Brunei</option>
+            <option value="https://perfectnations.com/blueprints/bulgaria/">Bulgaria</option>
+            <option value="https://perfectnations.com/blueprints/burkina-faso/">Burkina Faso</option>
+            <option value="https://perfectnations.com/blueprints/burundi/">Burundi</option>
+            <option value="https://perfectnations.com/blueprints/cabo-verde/">Cabo Verde</option>
+            <option value="https://perfectnations.com/blueprints/cambodia/">Cambodia</option>
+            <option value="https://perfectnations.com/blueprints/cameroon/">Cameroon</option>
+            <option value="https://perfectnations.com/blueprints/canada/">Canada</option>
+            <option value="https://perfectnations.com/blueprints/central-african-republic/">Central African Republic</option>
+            <option value="https://perfectnations.com/blueprints/chad/">Chad</option>
+            <option value="https://perfectnations.com/blueprints/chile/">Chile</option>
+            <option value="https://perfectnations.com/blueprints/china/">China</option>
+            <option value="https://perfectnations.com/blueprints/colombia/">Colombia</option>
+            <option value="https://perfectnations.com/blueprints/comoros/">Comoros</option>
+            <option value="https://perfectnations.com/blueprints/costa-rica/">Costa Rica</option>
+            <option value="https://perfectnations.com/blueprints/cote-d-ivoire/">C&#244;te d&#8217;Ivoire</option>
+            <option value="https://perfectnations.com/blueprints/croatia/">Croatia</option>
+            <option value="https://perfectnations.com/blueprints/cuba/">Cuba</option>
+            <option value="https://perfectnations.com/blueprints/cyprus/">Cyprus</option>
+            <option value="https://perfectnations.com/blueprints/czechia/">Czechia</option>
+            <option value="https://perfectnations.com/blueprints/denmark/">Denmark</option>
+            <option value="https://perfectnations.com/blueprints/djibouti/">Djibouti</option>
+            <option value="https://perfectnations.com/blueprints/dominica/">Dominica</option>
+            <option value="https://perfectnations.com/blueprints/dominican-republic/">Dominican Republic</option>
+            <option value="https://perfectnations.com/blueprints/dr-congo/">DR Congo</option>
+            <option value="https://perfectnations.com/blueprints/ecuador/">Ecuador</option>
+            <option value="https://perfectnations.com/blueprints/egypt/">Egypt</option>
+            <option value="https://perfectnations.com/blueprints/el-salvador/">El Salvador</option>
+            <option value="https://perfectnations.com/blueprints/equatorial-guinea/">Equatorial Guinea</option>
+            <option value="https://perfectnations.com/blueprints/eritrea/">Eritrea</option>
+            <option value="https://perfectnations.com/blueprints/estonia/">Estonia</option>
+            <option value="https://perfectnations.com/blueprints/eswatini/">Eswatini</option>
+            <option value="https://perfectnations.com/blueprints/ethiopia/">Ethiopia</option>
+            <option value="https://perfectnations.com/blueprints/fiji/">Fiji</option>
+            <option value="https://perfectnations.com/blueprints/finland/">Finland</option>
+            <option value="https://perfectnations.com/blueprints/france/">France</option>
+            <option value="https://perfectnations.com/blueprints/gabon/">Gabon</option>
+            <option value="https://perfectnations.com/blueprints/georgia/">Georgia</option>
+            <option value="https://perfectnations.com/blueprints/germany/">Germany</option>
+            <option value="https://perfectnations.com/blueprints/ghana/">Ghana</option>
+            <option value="https://perfectnations.com/blueprints/greece/">Greece</option>
+            <option value="https://perfectnations.com/blueprints/grenada/">Grenada</option>
+            <option value="https://perfectnations.com/blueprints/guatemala/">Guatemala</option>
+            <option value="https://perfectnations.com/blueprints/guinea/">Guinea</option>
+            <option value="https://perfectnations.com/blueprints/guinea-bissau/">Guinea-Bissau</option>
+            <option value="https://perfectnations.com/blueprints/guyana/">Guyana</option>
+            <option value="https://perfectnations.com/blueprints/haiti/">Haiti</option>
+            <option value="https://perfectnations.com/blueprints/holy-see/">Holy See</option>
+            <option value="https://perfectnations.com/blueprints/honduras/">Honduras</option>
+            <option value="https://perfectnations.com/blueprints/hungary/">Hungary</option>
+            <option value="https://perfectnations.com/blueprints/iceland/">Iceland</option>
+            <option value="https://perfectnations.com/blueprints/india/">India</option>
+            <option value="https://perfectnations.com/blueprints/indonesia/">Indonesia</option>
+            <option value="https://perfectnations.com/blueprints/iran/">Iran</option>
+            <option value="https://perfectnations.com/blueprints/iraq/">Iraq</option>
+            <option value="https://perfectnations.com/blueprints/ireland/">Ireland</option>
+            <option value="https://perfectnations.com/blueprints/israel/">Israel</option>
+            <option value="https://perfectnations.com/blueprints/italy/">Italy</option>
+            <option value="https://perfectnations.com/blueprints/jamaica/">Jamaica</option>
+            <option value="https://perfectnations.com/blueprints/japan/">Japan</option>
+            <option value="https://perfectnations.com/blueprints/jordan/">Jordan</option>
+            <option value="https://perfectnations.com/blueprints/kazakhstan/">Kazakhstan</option>
+            <option value="https://perfectnations.com/blueprints/kenya/">Kenya</option>
+            <option value="https://perfectnations.com/blueprints/kiribati/">Kiribati</option>
+            <option value="https://perfectnations.com/blueprints/kuwait/">Kuwait</option>
+            <option value="https://perfectnations.com/blueprints/kyrgyzstan/">Kyrgyzstan</option>
+            <option value="https://perfectnations.com/blueprints/laos/">Laos</option>
+            <option value="https://perfectnations.com/blueprints/latvia/">Latvia</option>
+            <option value="https://perfectnations.com/blueprints/lebanon/">Lebanon</option>
+            <option value="https://perfectnations.com/blueprints/lesotho/">Lesotho</option>
+            <option value="https://perfectnations.com/blueprints/liberia/">Liberia</option>
+            <option value="https://perfectnations.com/blueprints/libya/">Libya</option>
+            <option value="https://perfectnations.com/blueprints/liechtenstein/">Liechtenstein</option>
+            <option value="https://perfectnations.com/blueprints/lithuania/">Lithuania</option>
+            <option value="https://perfectnations.com/blueprints/luxembourg/">Luxembourg</option>
+            <option value="https://perfectnations.com/blueprints/madagascar/">Madagascar</option>
+            <option value="https://perfectnations.com/blueprints/malawi/">Malawi</option>
+            <option value="https://perfectnations.com/blueprints/malaysia/">Malaysia</option>
+            <option value="https://perfectnations.com/blueprints/maldives/">Maldives</option>
+            <option value="https://perfectnations.com/blueprints/mali/">Mali</option>
+            <option value="https://perfectnations.com/blueprints/malta/">Malta</option>
+            <option value="https://perfectnations.com/blueprints/marshall-islands/">Marshall Islands</option>
+            <option value="https://perfectnations.com/blueprints/mauritania/">Mauritania</option>
+            <option value="https://perfectnations.com/blueprints/mauritius/">Mauritius</option>
+            <option value="https://perfectnations.com/blueprints/mexico/">Mexico</option>
+            <option value="https://perfectnations.com/blueprints/micronesia/">Micronesia</option>
+            <option value="https://perfectnations.com/blueprints/moldova/">Moldova</option>
+            <option value="https://perfectnations.com/blueprints/monaco/">Monaco</option>
+            <option value="https://perfectnations.com/blueprints/mongolia/">Mongolia</option>
+            <option value="https://perfectnations.com/blueprints/montenegro/">Montenegro</option>
+            <option value="https://perfectnations.com/blueprints/morocco/">Morocco</option>
+            <option value="https://perfectnations.com/blueprints/mozambique/">Mozambique</option>
+            <option value="https://perfectnations.com/blueprints/myanmar/">Myanmar</option>
+            <option value="https://perfectnations.com/blueprints/namibia/">Namibia</option>
+            <option value="https://perfectnations.com/blueprints/nauru/">Nauru</option>
+            <option value="https://perfectnations.com/blueprints/nepal/">Nepal</option>
+            <option value="https://perfectnations.com/blueprints/netherlands/">Netherlands</option>
+            <option value="https://perfectnations.com/blueprints/new-zealand/">New Zealand</option>
+            <option value="https://perfectnations.com/blueprints/nicaragua/">Nicaragua</option>
+            <option value="https://perfectnations.com/blueprints/niger/">Niger</option>
+            <option value="https://perfectnations.com/blueprints/nigeria/">Nigeria</option>
+            <option value="https://perfectnations.com/blueprints/north-korea/">North Korea</option>
+            <option value="https://perfectnations.com/blueprints/north-macedonia/">North Macedonia</option>
+            <option value="https://perfectnations.com/blueprints/norway/">Norway</option>
+            <option value="https://perfectnations.com/blueprints/oman/">Oman</option>
+            <option value="https://perfectnations.com/blueprints/pakistan/">Pakistan</option>
+            <option value="https://perfectnations.com/blueprints/palau/">Palau</option>
+            <option value="https://perfectnations.com/blueprints/state-of-palestine/">Palestine</option>
+            <option value="https://perfectnations.com/blueprints/panama/">Panama</option>
+            <option value="https://perfectnations.com/blueprints/papua-new-guinea/">Papua New Guinea</option>
+            <option value="https://perfectnations.com/blueprints/paraguay/">Paraguay</option>
+            <option value="https://perfectnations.com/blueprints/peru/">Peru</option>
+            <option value="https://perfectnations.com/blueprints/philippines/">Philippines</option>
+            <option value="https://perfectnations.com/blueprints/poland/">Poland</option>
+            <option value="https://perfectnations.com/blueprints/portugal/">Portugal</option>
+            <option value="https://perfectnations.com/blueprints/qatar/">Qatar</option>
+            <option value="https://perfectnations.com/blueprints/republic-of-congo/">Republic of the Congo</option>
+            <option value="https://perfectnations.com/blueprints/romania/">Romania</option>
+            <option value="https://perfectnations.com/blueprints/russia/">Russia</option>
+            <option value="https://perfectnations.com/blueprints/rwanda/">Rwanda</option>
+            <option value="https://perfectnations.com/blueprints/saint-kitts-and-nevis/">Saint Kitts and Nevis</option>
+            <option value="https://perfectnations.com/blueprints/saint-lucia/">Saint Lucia</option>
+            <option value="https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/">Saint Vincent and the Grenadines</option>
+            <option value="https://perfectnations.com/blueprints/samoa/">Samoa</option>
+            <option value="https://perfectnations.com/blueprints/san-marino/">San Marino</option>
+            <option value="https://perfectnations.com/blueprints/sao-tome-and-principe/">S&#227;o Tom&#233; and Pr&#237;ncipe</option>
+            <option value="https://perfectnations.com/blueprints/saudi-arabia/">Saudi Arabia</option>
+            <option value="https://perfectnations.com/blueprints/senegal/">Senegal</option>
+            <option value="https://perfectnations.com/blueprints/serbia/">Serbia</option>
+            <option value="https://perfectnations.com/blueprints/seychelles/">Seychelles</option>
+            <option value="https://perfectnations.com/blueprints/sierra-leone/">Sierra Leone</option>
+            <option value="https://perfectnations.com/blueprints/singapore/">Singapore</option>
+            <option value="https://perfectnations.com/blueprints/slovakia/">Slovakia</option>
+            <option value="https://perfectnations.com/blueprints/slovenia/">Slovenia</option>
+            <option value="https://perfectnations.com/blueprints/solomon-islands/">Solomon Islands</option>
+            <option value="https://perfectnations.com/blueprints/somalia/">Somalia</option>
+            <option value="https://perfectnations.com/blueprints/south-africa/">South Africa</option>
+            <option value="https://perfectnations.com/blueprints/south-korea/">South Korea</option>
+            <option value="https://perfectnations.com/blueprints/south-sudan/">South Sudan</option>
+            <option value="https://perfectnations.com/blueprints/spain/">Spain</option>
+            <option value="https://perfectnations.com/blueprints/sri-lanka/">Sri Lanka</option>
+            <option value="https://perfectnations.com/blueprints/sudan/">Sudan</option>
+            <option value="https://perfectnations.com/blueprints/suriname/">Suriname</option>
+            <option value="https://perfectnations.com/blueprints/sweden/">Sweden</option>
+            <option value="https://perfectnations.com/blueprints/switzerland/">Switzerland</option>
+            <option value="https://perfectnations.com/blueprints/syria/">Syria</option>
+            <option value="https://perfectnations.com/blueprints/tajikistan/">Tajikistan</option>
+            <option value="https://perfectnations.com/blueprints/tanzania/">Tanzania</option>
+            <option value="https://perfectnations.com/blueprints/thailand/">Thailand</option>
+            <option value="https://perfectnations.com/blueprints/gambia/">The Gambia</option>
+            <option value="https://perfectnations.com/blueprints/timor-leste/">Timor-Leste</option>
+            <option value="https://perfectnations.com/blueprints/togo/">Togo</option>
+            <option value="https://perfectnations.com/blueprints/tonga/">Tonga</option>
+            <option value="https://perfectnations.com/blueprints/trinidad-and-tobago/">Trinidad and Tobago</option>
+            <option value="https://perfectnations.com/blueprints/tunisia/">Tunisia</option>
+            <option value="https://perfectnations.com/blueprints/turkiye/">T&#252;rkiye</option>
+            <option value="https://perfectnations.com/blueprints/turkmenistan/">Turkmenistan</option>
+            <option value="https://perfectnations.com/blueprints/tuvalu/">Tuvalu</option>
+            <option value="https://perfectnations.com/blueprints/uganda/">Uganda</option>
+            <option value="https://perfectnations.com/blueprints/ukraine/">Ukraine</option>
+            <option value="https://perfectnations.com/blueprints/united-arab-emirates/">United Arab Emirates</option>
+            <option value="https://perfectnations.com/blueprints/united-kingdom/">United Kingdom</option>
+            <option value="https://perfectnations.com/blueprints/united-states/">United States</option>
+            <option value="https://perfectnations.com/blueprints/uruguay/">Uruguay</option>
+            <option value="https://perfectnations.com/blueprints/uzbekistan/">Uzbekistan</option>
+            <option value="https://perfectnations.com/blueprints/vanuatu/">Vanuatu</option>
+            <option value="https://perfectnations.com/blueprints/venezuela/">Venezuela</option>
+            <option value="https://perfectnations.com/blueprints/vietnam/">Vietnam</option>
+            <option value="https://perfectnations.com/blueprints/yemen/">Yemen</option>
+            <option value="https://perfectnations.com/blueprints/zambia/">Zambia</option>
+            <option value="https://perfectnations.com/blueprints/zimbabwe/">Zimbabwe</option>
+          </select>
+<!-- /GENERATED:NATIONS -->
+        <button class="ds-btn ds-btn--gold" type="submit">Open the studio</button>
+      </form>
+      <div class="ds-flag ds-gal">
+<!-- GENERATED:GALLERY (from tools/nation/*.json; do not edit here) -->
+          <a class="ds-card" href="https://perfectnations.com/blueprints/barbados/#bp-dataroom" data-n="barbados"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-barbados-768x768.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Barbados</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/kenya/#bp-dataroom" data-n="kenya"><img src="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Kenya</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/rwanda/#bp-dataroom" data-n="rwanda"><img src="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-768x1020.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Rwanda</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/afghanistan/#bp-dataroom" data-n="afghanistan"><img src="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Afghanistan</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/brazil/#bp-dataroom" data-n="brazil"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Brazil</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/india/#bp-dataroom" data-n="india"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect India</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/albania/#bp-dataroom" data-n="albania"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-portrait-albania-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Albania</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/ghana/#bp-dataroom" data-n="ghana"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Ghana</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/jamaica/#bp-dataroom" data-n="jamaica"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Jamaica</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/mexico/#bp-dataroom" data-n="mexico"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Mexico</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/morocco/#bp-dataroom" data-n="morocco"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Morocco</b> Design Studio</span></a>
+          <a class="ds-card" href="https://perfectnations.com/blueprints/ukraine/#bp-dataroom" data-n="ukraine"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-300x300.png" alt="" width="300" height="300" loading="lazy" decoding="async"><span><b>Perfect Ukraine</b> Design Studio</span></a>
+<!-- /GENERATED:GALLERY -->
+      </div>
+    </div>
+  </section>
+
+  <div class="pn-rule" aria-hidden="true"></div>
+
+  <section class="ds-close" aria-labelledby="ds-ch">
+    <div class="ds-in">
+      <ul class="ds-prin">
+        <li><b>Open to all, never sold</b>No fees. Titles are an honour, never a key.</li>
+        <li><b>Real names</b>Every Co-Designer signs with a real name, a role and an organisation.</li>
+        <li><b>Sourced</b>Every figure in the Studio carries its source and its date.</li>
+        <li><b>In service</b>For basic standards of living for everyone: food, water, shelter, energy, education, health and livelihood.</li>
+      </ul>
+      <h2 class="ds-ch" id="ds-ch">Your nation is waiting for its designers.</h2>
+      <div class="ds-acts">
+        <a class="ds-btn ds-btn--gold" href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Join free</a>
+        <a class="ds-btn" href="https://app.perfectnations.com/community" target="_blank" rel="noopener">Enter the Studio</a>
+      </div>
+      <p class="ds-fine">Governments: officials of ministries and agencies join as Co-Designers, free. <a href="https://perfectnations.com/contact/?about=nations-access">Write to Perfect Nations</a></p>
+    </div>
+  </section>
+
+</div>
+
+<script><!--
+(function () {
+  var root = document.getElementById('pn-ds');
+  if (!root || root.getAttribute('data-ds') === '1') { return; }
+  root.setAttribute('data-ds', '1');
+
+  /* the nation finder opens Perfect [Nation] on its blueprint, which leads into the app */
+  var SITE = 'https://perfectnations.com';
+  function slugOf(url) { var m = /\/blueprints\/([a-z0-9-]+)\//.exec(url || ''); return m ? m[1] : ''; }
+  function target(url) {
+    var s = slugOf(url);
+    if (!s) { return url; }
+    return SITE + '/blueprints/' + s + '/#bp-dataroom';
+  }
+  var form = root.querySelector('.ds-find'), list = form && form.querySelector('select');
+  if (form && list) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!list.value) { list.focus(); return; }
+      window.location.href = target(list.value);
+    });
+  }
+
+})();
+//--></script>

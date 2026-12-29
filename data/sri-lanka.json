@@ -1,0 +1,892 @@
+{
+  "nation": "Sri Lanka",
+  "page_version": "9.0",
+  "updated": "2026-12-08",
+  "steward": {
+    "name": "Kavinda Perera",
+    "role": "Nation Steward of Sri Lanka"
+  },
+  "population": 21756000,
+  "hero": {
+    "lead": "An island of 21.8 million that restructured its debts, has drawn $2.4 billion under its IMF programme since 2023, and keeps nine in ten of its children in school.",
+    "stats": [
+      {
+        "value": "21.8m",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "$2.4B",
+        "label": "Drawn under the IMF programme since 2023"
+      },
+      {
+        "value": "92%",
+        "label": "Complete lower-secondary school"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From debt restructuring to clean energy.",
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$1.45B",
+        "money": true,
+        "title": "A three-year IMF arrangement",
+        "text": "Approved on 3 June 2016: an extended arrangement under the IMF’s Extended Fund Facility of about SDR 1.1 billion, or 185 percent of quota.",
+        "source": "International Monetary Fund",
+        "url": "https://www.imf.org/en/News/Articles/2016/11/18/PR16515-Sri-Lanka-IMF-Completes-First-Review-of-the-Extended-Arrangement-Under-the-EFF"
+      },
+      {
+        "year": "2023",
+        "figure": "$3B",
+        "money": true,
+        "title": "A 48-month Extended Fund Facility",
+        "text": "Approved by the IMF Executive Board on 20 March 2023: SDR 2.286 billion, 395 percent of quota, enabling an immediate disbursement of about US$333 million.",
+        "source": "International Monetary Fund",
+        "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka"
+      },
+      {
+        "year": "2024",
+        "figure": "92%",
+        "money": false,
+        "title": "Official creditors agree debt relief",
+        "text": "Signed on 26 June 2024 with the Official Creditor Committee and Exim Bank of China: debt relief of up to 92% of debt service falling due in the IMF programme period.",
+        "source": "Ministry of Finance",
+        "url": "https://www.treasury.gov.lk/api/file/bd447900-840d-4c28-bfcb-7c78fe79bbf2"
+      },
+      {
+        "year": "2024",
+        "figure": "$12.55B",
+        "money": true,
+        "title": "International sovereign bonds restructured",
+        "text": "Settled on 20 December 2024: 98% of the bonds exchanged, with an upfront debt stock reduction of USD 3.0 bn, which can increase to USD 4.3 bn in an economic downturn.",
+        "source": "Ministry of Finance",
+        "url": "https://www.treasury.gov.lk/api/file/bd447900-840d-4c28-bfcb-7c78fe79bbf2"
+      },
+      {
+        "year": "2025",
+        "figure": "$150M",
+        "money": true,
+        "title": "A programme for clean energy",
+        "text": "Approved on 20 June 2025: a clean energy programme with $40 million in guarantees in its first phase to derisk payment obligations from the Ceylon Electricity Board.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/20/world-bank-group-to-support-sri-lanka-s-clean-energy-transition-with-150-million-program"
+      },
+      {
+        "year": "2026",
+        "figure": "$57.4M",
+        "money": true,
+        "title": "Rooftop solar and virtual net metering",
+        "text": "Announced on 26 June 2026: ADB approved a $35 million loan and grants of $16.9 million from the EU and $5.5 million from the Japan Fund for the Joint Crediting Mechanism.",
+        "source": "Asian Development Bank",
+        "url": "https://www.adb.org/news/adb-approves-financing-rooftop-solar-and-virtual-net-metering-boost-clean-energy-access-sri-lanka"
+      }
+    ],
+    "record": [
+      {
+        "value": "Rs 32.98T",
+        "money": true,
+        "text": "Total public debt (gross) at end-June 2026, provisional: LKR 32,977 billion (USD 97,952 million); total debt of the government LKR 31,999 billion",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://treasury.gov.lk/api/file/0581bb0a-93a5-43fe-b293-ada236340ff6"
+      },
+      {
+        "value": "$3B",
+        "money": true,
+        "text": "Extended Fund Facility, approved 20 March 2023: about $2.4 billion drawn; about $695 million made available in May 2026",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/05/27/pr26172-sri-lanka-imf-completes-combined-5th-and-6th-reviews-under-eff"
+      },
+      {
+        "value": "$12.55B",
+        "money": true,
+        "text": "International sovereign bonds, face amount at end-2023: 98% exchanged in the restructuring settled on 20 December 2024; upfront debt stock reduction of USD 3.0 billion",
+        "source": "Ministry of Finance, 2025",
+        "url": "https://www.treasury.gov.lk/api/file/bd447900-840d-4c28-bfcb-7c78fe79bbf2"
+      },
+      {
+        "value": "$206M",
+        "money": true,
+        "text": "Rapid Financing Instrument, approved 19 December 2025: emergency support after Cyclone Ditwah",
+        "source": "IMF, 2025",
+        "url": "https://www.imf.org/en/news/articles/2025/12/19/pr-25436-sri-lanka-imf-approves-us-206-million-in-emergency-financial-support"
+      },
+      {
+        "value": "$200M",
+        "money": true,
+        "text": "Post-Cyclone Ditwah Reconstruction and Livelihood Support Project: roads, irrigation, and the livelihoods and housing of cyclone-affected households; loan agreements signed 18 August 2026",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.treasury.gov.lk/api/file/53e13e74-37db-44cc-9a93-cf7eb8a8440d"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "International sovereign bond exchange",
+        "detail": "Settlement concluded 20 December 2024 · 96% participation · 98% of the bonds exchanged",
+        "amount": "$12.55B",
+        "money": true,
+        "note": "Face amount of the international sovereign bonds at end-2023",
+        "text": "Sri Lanka exchanged its existing international sovereign bonds for new restructured bonds, on terms that introduced Macro-Linked Bonds. The Ministry of Finance puts the upfront reduction in debt stock at USD 3.0 billion, which can rise to USD 4.3 billion in an economic downturn, and the cut in debt service during the four-year IMF programme at USD 9.6 billion.",
+        "by": [
+          "Government of Sri Lanka"
+        ],
+        "url": "https://www.treasury.gov.lk/api/file/bd447900-840d-4c28-bfcb-7c78fe79bbf2"
+      },
+      {
+        "cat": "multi",
+        "status": "Agreed at staff level",
+        "tone": "pipeline",
+        "name": "Extended Fund Facility, seventh review",
+        "detail": "Staff-level agreement 4 October 2026 · SDR 254 million · Subject to IMF Executive Board approval",
+        "amount": "$345M",
+        "money": true,
+        "note": "Board approval depends on the 2027 Budget and a financing assurances review",
+        "text": "On Board approval Sri Lanka would draw about US$345 million, bringing disbursements under the arrangement to about US$2.7 billion. Approval depends on the Minister of Finance presenting to Parliament a 2027 Budget in line with programme parameters, and on a financing assurances review of multilateral partners’ contributions. Staff also urged faster recovery and reconstruction after Cyclone Ditwah.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Inclusive Connectivity and Development Project, new financing",
+        "detail": "Approved 30 September 2026 · IDA Crisis Response Window · Extends the project by three years",
+        "amount": "$110M",
+        "money": true,
+        "note": "600 km of roads severely damaged by Cyclone Ditwah",
+        "text": "Repairs and rebuilds 600 kilometres of roads severely damaged by Cyclone Ditwah, with priority for roads that restore access to markets, schools and health facilities. The World Bank expects it to benefit more than 830,000 people directly and to reach close to two million across eight target districts, which serves the livelihood, education and health standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/30/world-bank-approves-110-million-for-climate-resilient-roads-in-sri-lanka"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Reforms for Growth, Resilience and Openness Development Policy Operation (REGROW DPO)",
+        "detail": "Approved 29 June 2026 · Announced 1 July 2026 · Development policy operation · Budget support",
+        "amount": "$150M",
+        "money": true,
+        "note": "Trade, investment climate, financial sector, state enterprise and power sector reforms",
+        "text": "Budget support for reforms that reduce trade barriers, improve the investment climate and strengthen the financial sector, with measures to expand women’s employment, improve the governance of state-owned enterprises and make the power sector more competitive. Lower energy costs and more jobs serve the energy and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/01/world-bank-backs-sri-lanka-s-reform-agenda-with-us-150-million-to-drive-growth-and-resilience"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Extended Fund Facility",
+        "detail": "Approved 20 March 2023 · SDR 2.286 billion, 395 percent of quota · Combined fifth and sixth reviews completed 27 May 2026",
+        "amount": "$3B",
+        "money": true,
+        "note": "About $2.4 billion drawn; about $695 million made available in May 2026",
+        "text": "The IMF arrangement approved on 20 March 2023, worth SDR 2.286 billion (about US$3 billion). Completion of the combined fifth and sixth reviews gave immediate access to SDR 508 million (about US$695 million), bringing purchases under the arrangement to SDR 1.778 billion (about US$2.4 billion).",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/05/27/pr26172-sri-lanka-imf-completes-combined-5th-and-6th-reviews-under-eff"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Rapid Financing Instrument",
+        "detail": "Approved 19 December 2025 · SDR 150.5 million · 26 percent of quota",
+        "amount": "$206M",
+        "money": true,
+        "note": "Urgent balance-of-payments and fiscal pressures after Cyclone Ditwah",
+        "text": "An IMF disbursement of about US$206 million to help address urgent balance-of-payments and fiscal pressures arising from Cyclone Ditwah. The fifth review of the Extended Fund Facility was deferred at the time.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2025/12/19/pr-25436-sri-lanka-imf-approves-us-206-million-in-emergency-financial-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sri Lanka Digital Transformation Project",
+        "detail": "Approved 19 December 2025 · Online citizen service portal, data exchange and digital skills",
+        "amount": "$50M",
+        "money": true,
+        "note": "Government services online and support for technology start-ups",
+        "text": "Builds an integrated online portal for government services, with cross-agency data exchange and a cloud platform, and trains citizens and public servants to use them. It also funds a digital start-up accelerator, including for women entrepreneurs, which serves the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/19/world-bank-group-and-sri-lanka-partner-to-improve-digital-services-and-grow-the-digital-economy"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Integrated ‘Rurban’ (Rural and Urban) Development and Climate Resilience Project",
+        "detail": "Announced 9 September 2025 · IDA · Aims to attract up to $17 million in private investment",
+        "amount": "$100M",
+        "money": true,
+        "note": "More than 380,000 people; 8,000 agri-food producers; irrigation and drainage on 71,000 hectares",
+        "text": "A World Bank Group partnership with the Government of Sri Lanka that directly supports 8,000 agri-food producers and improves irrigation and drainage services on 71,000 hectares of land, with climate-smart farming, crop insurance, food safety upgrades and agribusiness value chains. The World Bank expects it to benefit more than 380,000 people, which serves the food and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/09/03/world-bank-group-and-sri-lanka-partner-to-boost-agricultural-productivity-rural-jobs-and-climate-resilience"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "General Education Modernization Project, additional financing",
+        "detail": "Approval announced 27 June 2025 · Additional financing · IDA",
+        "amount": "$50M",
+        "money": true,
+        "note": "An estimated 500,000 students and 150,000 teachers, in schools in all nine provinces",
+        "text": "Additional financing to keep Sri Lanka’s education reforms on track: better teaching through modernised teacher education and continuing development with a focus on digital learning, upgraded school facilities, and a School Health and Nutrition Program covering clean water, sanitation and mental health support in schools. It reaches underserved schools, including those of plantation communities, and serves the education and health standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/27/half-a-million-students-150-000-teachers-to-benefit-from-new-world-bank-support-for-education-in-sri-lanka"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Secure, Affordable, and Sustainable Energy for Sri Lanka",
+        "detail": "Approved 20 June 2025 · Includes $40 million in World Bank Group guarantees in the first phase",
+        "amount": "$150M",
+        "money": true,
+        "note": "1 gigawatt of new solar and wind; more than $800 million of private investment expected",
+        "text": "A World Bank Group programme to add 1 gigawatt of clean electricity to the grid through new solar and wind projects and to mobilise more than $800 million in private investment. It supports Sri Lanka’s goal of generating 70 percent of its electricity from renewable sources by 2030, and serves the energy standard.",
+        "by": [
+          "World Bank Group"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/20/world-bank-group-to-support-sri-lanka-s-clean-energy-transition-with-150-million-program"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Agriculture Value Chain Financing and Commercialization Sector Development Program",
+        "detail": "Approval announced 3 December 2026 · $70 million ordinary capital resources loan · $30 million concessional loan · $2.5 million Asian Development Fund grant",
+        "amount": "$102.5M",
+        "money": true,
+        "note": "A credit facility, through banks and non-bank lenders, for tea, spices, horticulture and aquaculture",
+        "text": "A package from the Asian Development Bank that pairs policy-based lending for reforms to the institutions, regulations and coordination of the agri-food sector with a financial intermediation loan for a credit facility, delivered through banks and non-bank lenders, for high-potential sectors such as tea, spices, horticulture and aquaculture. It aims to strengthen economic and climate resilience, reduce rural poverty and improve food security, which serves the food and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/projects/58186-001/main"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Building a Strong and Inclusive Financial Ecosystem for MSMEs Sector Development Program",
+        "detail": "Approval announced 20 November 2026 · $100 million policy-based loan · $100 million financial intermediation loan",
+        "amount": "$200M",
+        "money": true,
+        "note": "Includes $40 million for green loans; at least 20% of the MSMEs supported owned or led by women",
+        "text": "A policy-based loan to improve the financial ecosystem for micro, small and medium-sized enterprises, through reforms that create a microfinance and credit regulator, curb predatory lending, strengthen credit information and expand credit guarantees, and a financial intermediation loan that widens access to investment loans for MSMEs, including $40 million for green loans. At least 20 percent of the MSMEs it helps are owned or led by women, which serves the livelihood standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-200-million-loan-boost-msme-financing-and-resilience-sri-lanka"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Advancing Digital Transformation Project",
+        "detail": "Approval announced 10 November 2026 · $98 million loan · $1 million technical assistance grant",
+        "amount": "$98M",
+        "money": true,
+        "note": "Broadband in underserved areas, Lanka Government Cloud 3.0, cybersecurity and digital skills",
+        "text": "Expands broadband in underserved areas and upgrades telecom networks from 2G to 4G and 5G, makes government data systems more reliable through an enhanced Lanka Government Cloud 3.0, and strengthens cybersecurity for critical national information infrastructure. It also trains public servants, with targeted support for women in the digital economy. Better access to health, education and administrative services serves the health, education and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-98-million-loan-advance-digital-transformation-sri-lanka"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate-Resilient Sustainable Water Supply and Sanitation Project; Water Supply and Sanitation Reform Program, Subprogram 2",
+        "detail": "Approval announced 9 November 2026 · Two projects · $200 million project · $100 million policy-based loan",
+        "amount": "$300M",
+        "money": true,
+        "note": "Safe water for over 1.3 million people in the Western and Southern provinces; sewerage and sanitation for almost 250,000 people in Jaffna",
+        "text": "The project builds water treatment plants, pipelines and storage reservoirs in Colombo and Lunugamwehera, and wastewater treatment, sewerage networks and pumping stations in Jaffna. The second subprogram of ADB’s first policy-based lending programme in Sri Lanka’s water sector supports tariff reforms, a sector resilience roadmap and a financial sustainability roadmap for the national water utility. It serves the water and shelter standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-300-million-financing-ensure-safe-and-resilient-water-services-sri-lanka"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Promoting Resilience and Opportunity for Inclusive Recovery Sector Development Program",
+        "detail": "Approved 21 October 2026 · $50 million policy-based loan · $50 million project loan",
+        "amount": "$100M",
+        "money": true,
+        "note": "30,000 households from the Aswesuma social registry, in six districts",
+        "text": "Supports reforms and investments in social protection, economic inclusion and resilience for poor and elderly Sri Lankans, through the government’s National Empowerment Program. Households receive livelihood grants, employment and business support, skills development and financial literacy training, which serves the livelihood standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-100-million-program-strengthen-social-protection-and-expand-economic"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Skills Development System Transformation Program",
+        "detail": "Approved 29 September 2026 · Results-based loan · $50 million regular and $50 million concessional · $500,000 technical assistance grant",
+        "amount": "$100M",
+        "money": true,
+        "note": "More than 100,000 young people expected to benefit",
+        "text": "A results-based loan to improve the quality and relevance of technical and vocational training, link training providers with industry and widen job opportunities for young people, including nontraditional jobs for women in automotive technology and renewable energy. It serves the education and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-100-million-loan-boost-skills-development-and-jobs-youth-sri-lanka"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Trade, Investment and Industry Development Program, Subprogram 1",
+        "detail": "Announced by ADB 30 July 2026 · Signed 18 August 2026 · Policy-based loan · Raised from $100 million to $200 million",
+        "amount": "$200M",
+        "money": true,
+        "note": "General budgetary assistance; Subprogram 2, an indicative $100 million, expected to be implemented in 2028",
+        "text": "A policy-based loan from the Asian Development Bank that gives general budgetary assistance, signed at the General Treasury in Colombo. The Ministry of Finance says it comes amid heightened economic uncertainty from the Middle East crisis and climate-related shocks, and that the loan was raised from USD 100 million to USD 200 million. Support for trade and investment serves the livelihood standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.treasury.gov.lk/api/file/b6c63c4f-9525-4071-b185-6e15bd20b1da"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Post-Cyclone Ditwah Reconstruction and Livelihood Support Project",
+        "detail": "Loan agreements signed 18 August 2026 · Implementation 2026 to 2030",
+        "amount": "$200M",
+        "money": true,
+        "note": "Roads, irrigation, and the livelihoods and housing of cyclone-affected households",
+        "text": "Rehabilitates and rebuilds road infrastructure and irrigation systems damaged by Cyclone Ditwah, and restores the livelihoods and housing of cyclone-affected households. It serves the shelter, food and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.treasury.gov.lk/api/file/53e13e74-37db-44cc-9a93-cf7eb8a8440d"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Rooftop Solar Aggregation and Virtual Net Metering Project",
+        "detail": "Approved 26 June 2026 · $35 million concessional loan · $16.9 million EU grant · $5.5 million grant from the Japan Fund for the Joint Crediting Mechanism · Total cost $80.5 million",
+        "amount": "$57.4M",
+        "money": true,
+        "note": "About 25 megawatt-peak of rooftop solar",
+        "text": "About 25 megawatt-peak of rooftop solar, whose power the two electricity distribution utilities pool and share as credits with eligible small businesses and community organisations, including those unable to install rooftop solar because of financial or space constraints. It serves the energy standard.",
+        "by": [
+          "Asian Development Bank",
+          "European Union",
+          "Japan Fund for the Joint Crediting Mechanism"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-financing-rooftop-solar-and-virtual-net-metering-boost-clean-energy-access-sri-lanka"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Kerawalapitiya–Port L Second Transmission Line Project",
+        "detail": "Signed 8 October 2025 · Sovereign-backed financing · Second underground 220 kV cable into Colombo",
+        "amount": "$52M",
+        "money": true,
+        "note": "Carries renewable power from the north and east to Colombo",
+        "text": "Adds a second underground 220 kV cable between Kerawalapitiya and the Colombo Port L substation, to keep power supply uninterrupted and the grid stable. It helps move renewable power from the north and east to Colombo, which serves the energy standard.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/news-events/news/2025/aiib-lends-usd52-million-strengthen-sri-lanka-power-transmission-support-renewable-energy-growth.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Project for the Improvement of the Pump Station in Kelani River Basin",
+        "detail": "Grant agreement signed 28 October 2026 · Gampaha District, Western Province",
+        "amount": "JPY 2.18B",
+        "money": true,
+        "note": "A drainage pumping station to reduce flood damage, in Gampaha District",
+        "text": "A Japanese grant for a drainage pumping station and consulting services in the Kelani River Basin, to reduce flood damage by improving stormwater drainage capacity. Fewer floods protect homes, which serves the shelter standard.",
+        "by": [
+          "Japan International Cooperation Agency"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2026/20261023_15.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Operation Sagar Bandhu, post-Cyclone Ditwah package",
+        "detail": "Signed loan agreements exchanged 5 August 2026 · USD 350 million in lines of credit through the Export-Import Bank of India · USD 100 million grant",
+        "amount": "$450M",
+        "money": true,
+        "note": "Reconstruction of the up-country railway line; essential health and agriculture supplies",
+        "text": "A package from the Government of India for rehabilitation and reconstruction after Cyclone Ditwah. A long-term line of credit of INR 2,400 crores (about USD 250 million) funds infrastructure and connectivity, including the up-country railway line the cyclone damaged; a short-term line of INR 950 crores (about USD 100 million) finances essential commodities such as health and agriculture supplies. It serves the health, food and livelihood standards.",
+        "by": [
+          "Government of India",
+          "Export-Import Bank of India"
+        ],
+        "url": "https://www.treasury.gov.lk/api/file/27b11a3a-badc-41bf-9418-c9946be560f2"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "New Anthoney’s Farms, poultry expansion",
+        "detail": "Approved 10 October 2025 · Signed 2 June 2026 · Invested 29 October 2026 · C Loan from IFC and GAFSP, with an option to convert into equity",
+        "amount": "$10M",
+        "money": true,
+        "note": "IFC loan of $5 million; up to $5 million expected from the GAFSP Private Sector Window",
+        "text": "A loan from IFC and the Global Agriculture and Food Security Program to a Sri Lankan poultry business established in 1986, with a feed mill, breeder farms, a hatchery, broiler and out-grower farms, processing and its own retail shops. It part-funds a programme to expand capacity, improve efficiency and grow the retail network, which serves the food and livelihood standards.",
+        "by": [
+          "IFC",
+          "Global Agriculture and Food Security Program"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/48881/naf-poultry"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "WindForce PLC, 100 MW solar plant",
+        "detail": "Approved 3 April 2026 · Signed 27 April 2026 · Invested 15 September 2026 · Loan in Sri Lankan rupees, up to $18 million equivalent",
+        "amount": "$18M",
+        "money": true,
+        "note": "A 100 MW ground-mounted solar plant in the Siyabalanduwa area, Uva Province",
+        "text": "An IFC local-currency loan to WindForce PLC, which IFC describes as Sri Lanka’s largest renewable energy company, for its equity in a 100 MW ground-mounted solar photovoltaic project. It is supported by the IDA21 Private Sector Window Local Currency Facility and serves the energy standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/50775/WindForce%20SL%20RE"
+      },
+      {
+        "cat": "bilat",
+        "status": "Announced",
+        "tone": "active",
+        "name": "LB Finance PLC, lending to small businesses",
+        "detail": "Announced 30 June 2026 · Norfund USD 20 million · Swedfund USD 15 million",
+        "amount": "$35M",
+        "money": true,
+        "note": "Lending to micro, small and medium-sized enterprises across Sri Lanka",
+        "text": "An investment by Norfund of USD 20 million, joined by Swedfund with USD 15 million, in LB Finance PLC, which Norfund describes as Sri Lanka’s second-largest non-bank financial institution. It supports the company’s lending to micro, small and medium-sized enterprises nationwide, which provides liquidity to small business owners and self-employed people, and part of it finances electric and hybrid vehicles. It serves the livelihood standard.",
+        "by": [
+          "Norfund",
+          "Swedfund"
+        ],
+        "url": "https://norfund.no/increasing-financial-inclusion-in-sri-lanka"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "Nations Trust Bank, SME loan",
+        "detail": "Approved 11 December 2025 · Signed 19 December 2025 · Invested 16 January 2026 · Four-year senior unsecured loan · Package of up to $70 million with a $20 million trade facility",
+        "amount": "$50M",
+        "money": true,
+        "note": "On-lending to small and medium-sized enterprises, including women-owned SMEs",
+        "text": "An IFC loan to Nations Trust Bank, a publicly listed licensed commercial bank, for on-lending to small and medium-sized enterprises, including women-owned SMEs, which face significant financing gaps. It serves the livelihood standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51477/mfp-sme-ntb"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Risk-sharing facility for SME lending, Commercial Bank of Ceylon",
+        "detail": "signed 19 December 2025 (approved 9 December 2025; IFC project 51067) · unfunded risk-sharing facility of up to US$30 million, LKR-equivalent, covering 50 percent of an SME loan portfolio of up to US$60 million · facility life of up to 8 years, including a ramp-up of up to 3 years · under IFC’s Small Loans Guarantee Program · including agri-SMEs and women-owned SMEs",
+        "amount": "up to US$30 million",
+        "money": true,
+        "note": "IFC’s figures are indicative; status Pending Disbursement",
+        "text": "IFC shares half the risk on Commercial Bank of Ceylon’s loans to small and medium-sized enterprises, among them farm businesses and firms owned by women. It serves the livelihood standard.",
+        "by": [
+          "IFC",
+          "Commercial Bank of Ceylon"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51067/slgp-cbc-rsf"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "21.8m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "20 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A busy street in Colombo, Sri Lanka",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Sri-Lanka-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Sri-Lanka-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "48.8%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Green tea plantations on misty hills in central Sri Lanka",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Sri-Lanka-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Sri-Lanka-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "34.4%",
+        "money": false,
+        "label": "Of land under forest",
+        "text": "Standing forest holds the water, soil and carbon that the world will pay to keep.",
+        "alt": "Tropical rainforest in Sinharaja Forest Reserve, Sri Lanka",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Sri-Lanka-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Sri-Lanka-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "2,380 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Enough to supply every home, once it is stored, treated and piped.",
+        "alt": "A reservoir and paddy fields in the dry zone of Sri Lanka",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Sri-Lanka-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Sri-Lanka-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "49%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "Sun, wind, water and biomass already carry part of the load; the rest is the opportunity.",
+        "alt": "Wind turbines on the coast of Mannar, Sri Lanka",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Sri-Lanka-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Sri-Lanka-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-24",
+    "items": [
+      {
+        "standard": "Education",
+        "name": "Vocational education AI chatbot",
+        "who": "Vocational Education Sector, Ministry of Education, Higher Education and Vocational Education",
+        "status": "In use",
+        "text": "Announced in November 2025: an AI chatbot, launched at Nipunatha Piyasa, gives guidance on vocational education around the clock, in Sinhala, Tamil and English.",
+        "source": "Ministry of Education, Higher Education and Vocational Education, 8 November 2025",
+        "url": "https://skillsmin.gov.lk/blog/2025/11/06/launch-of-sri-lankas-first-fully-ai-based-government-service-delivery-web-chatbot/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Sri Lanka.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "New Anthony’s Farm Group (NAF)",
+        "text": "One of Sri Lanka’s leading fully integrated poultry producers, founded in 1986, working from breeding and feed to processing, distribution, exports and retail. In June 2026 IFC announced it will invest up to $10 million, including up to $5 million from the Global Agriculture and Food Security Program, to scale capacity; the project is expected to benefit at least 200 smallholder farmers.",
+        "source": "IFC, 2026",
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-backs-new-anthony-s-farm-group-to-create-jobs-support-smallholder-farmers-and-"
+      },
+      {
+        "standard": "Energy",
+        "name": "WindForce PLC",
+        "text": "Develops, owns and operates wind, solar and small hydropower assets; IFC describes it as Sri Lanka’s largest independent renewable energy producer. In April 2026 IFC announced it is investing up to $18 million through a local-currency loan for a utility-scale 100-megawatt solar power facility.",
+        "source": "IFC, 2026",
+        "url": "https://www.ifc.org/en/pressroom/2026/sri-lanka-and-world-bank-group-launch-new-partnership-to-create-jobs-attract-priva/ifc-and-windforce-plc-partner-on-sri-lanka-s-first-large-scale-solar-project-to-lo"
+      },
+      {
+        "standard": "Health",
+        "name": "Sunshine Healthcare Lanka",
+        "text": "A pharmaceutical and medical products business wholly owned by Sunshine Holdings PLC, with a pharmaceutical manufacturing facility, six regional distribution centres and access to over 3,000 pharmacies. IFC made an equity investment, approved in April 2024, for the expansion of pharmaceutical manufacturing, distribution and retail.",
+        "source": "IFC, 2024",
+        "url": "https://disclosures.ifc.org/project-detail/ESRS/48381/sunshine-healthcare"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Nations Trust Bank",
+        "text": "A publicly listed licensed commercial bank in Sri Lanka, established in 1999. IFC’s loan of up to $50 million, invested in January 2026, is for on-lending to small and medium-sized enterprises, including women-owned SMEs.",
+        "source": "IFC, 2026",
+        "url": "https://disclosures.ifc.org/project-detail/SII/51477/mfp-sme-ntb"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Selyn",
+        "text": "A fair trade handloom and handicrafts company founded in 1991 that works to uplift the living standards of rural women and men; the World Fair Trade Organization lists it as a Guaranteed Member and records more than 1,000 direct and indirect livelihoods.",
+        "source": "WFTO, 2026",
+        "url": "https://wfto.com/members/selyn-exporters-pvt-ltd/"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 31.0,
+    "set_by": "Energy",
+    "gap": "~15m",
+    "gap_text": "Sri Lankans who cook without clean fuel or technology: 69 in every hundred.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 89.9,
+      "display": "89.9%",
+      "note": "Not food insecure; 10.1% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=LK"
+    },
+    {
+      "name": "Water",
+      "value": 46.9,
+      "display": "46.9%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=LK"
+    },
+    {
+      "name": "Shelter",
+      "value": 90.8,
+      "display": "90.8%",
+      "note": "Outside urban slums; 44.7% of city dwellers live in slums; safe sanitation not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LK"
+    },
+    {
+      "name": "Energy",
+      "value": 31.0,
+      "display": "31",
+      "note": "31% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LK"
+    },
+    {
+      "name": "Education",
+      "value": 85.2,
+      "display": "85.2",
+      "note": "85.2% of children read a simple text by the end of primary school; 2015, dated",
+      "source": "World Bank, 2015",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=LK"
+    },
+    {
+      "name": "Health",
+      "value": 72.0,
+      "display": "72",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~LKA"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 46.7,
+      "display": "46.7%",
+      "note": "Above US$8.30 a day; 53.3% live below it, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=LK"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "IMF Completes Seventh Review, Clears US$340 Million in Funding",
+      "highlight": "US$340 Million",
+      "url": "https://businessnews.lk/2026/12/03/imf-seventh-review-sri-lanka-us340-million/",
+      "source": "Business News",
+      "dn": 87,
+      "dn_title": "IMF completes Sri Lanka’s seventh review, releasing about US$340 million",
+      "dn_figure": "US$340m"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "ADB $102.5mn loan to boost Sri Lanka agribusiness and finance",
+      "highlight": "$102.5mn",
+      "url": "https://economynext.com/adb-102-5mn-loan-to-boost-sri-lanka-agribusiness-and-finance-291942/",
+      "source": "EconomyNext",
+      "dn": 97,
+      "dn_title": "ADB approves a US$102.5 million package for Sri Lanka’s farm value chains",
+      "dn_figure": "US$102.5m"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "26 Nov 2026",
+      "title": "World Bank Group Expands Local Currency Financing in Asia with First Sri Lankan Rupee Facility",
+      "highlight": "",
+      "url": "https://www.ifc.org/en/pressroom/2026/world-bank-group-expands-local-currency-financing-in-asia-with-first-sri-lankan-ru",
+      "source": "IFC"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "20 Nov 2026",
+      "title": "ADB Approves $200 Million Loan to Boost MSME Financing and Resilience in Sri Lanka",
+      "highlight": "$200 Million",
+      "url": "https://www.adb.org/news/adb-approves-200-million-loan-boost-msme-financing-and-resilience-sri-lanka",
+      "source": "Asian Development Bank",
+      "dn": 113,
+      "dn_title": "ADB approves US$200 million to widen small-business credit in Sri Lanka",
+      "dn_figure": "US$200m"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "10 Nov 2026",
+      "title": "Sri Lanka Cabinet approves $200mn ADB loan for MSMEs",
+      "highlight": "$200mn",
+      "url": "https://economynext.com/sri-lanka-cabinet-approves-200mn-adb-loan-for-msmes-289592/",
+      "source": "EconomyNext"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "10 Nov 2026",
+      "title": "ADB approves $98mn loan to advance digital transformation in Sri Lanka",
+      "highlight": "$98mn",
+      "url": "https://economynext.com/adb-approves-98mn-loan-to-advance-digital-transformation-in-sri-lanka-289519/",
+      "source": "EconomyNext"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "10 Nov 2026",
+      "title": "Sri Lanka to Acquire 100 Suwa Seriya Ambulances Through Rs 1.7 Billion Indian Grant",
+      "highlight": "Rs 1.7 Billion",
+      "url": "https://srilankachronicle.com/sri-lanka-to-acquire-100-suwa-seriya-ambulances-through-rs-1-7-billion-indian-grant/",
+      "source": "Financial Chronicle"
+    },
+    {
+      "date": "2026-11-09",
+      "label": "9 Nov 2026",
+      "title": "ADB approves $300mn for Sri Lanka water services",
+      "highlight": "$300mn",
+      "url": "https://economynext.com/adb-approves-300mn-for-sri-lanka-water-services-289310/",
+      "source": "EconomyNext"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-08T04:28Z",
+  "reviewed": "2026-12-04T08:30Z",
+  "symbols": [
+    {
+      "kicker": "The Lion Flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/lk.svg",
+      "alt": "The flag of Sri Lanka: a gold lion holding a sword on a maroon field with a gold bo leaf in each corner, beside green and orange stripes, within a gold border",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The blue water lily",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sri-lanka-water-lily.svg",
+      "alt": "A blue water lily, its pointed petals open above a lily pad on the water, engraved in gold on deep teal",
+      "source": "Cabinet Office of Sri Lanka, 2015",
+      "url": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=6113"
+    },
+    {
+      "kicker": "National bird",
+      "title": "The Sri Lanka junglefowl",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sri-lanka-junglefowl.svg",
+      "alt": "A Sri Lanka junglefowl, a cockerel with its comb raised and its tail feathers arched, engraved in gold on deep teal",
+      "source": "Embassy of Sri Lanka in Seoul, 2025",
+      "url": "https://www.emb-seoul.gov.lk/en/srilanka-at-glance"
+    },
+    {
+      "kicker": "National tree",
+      "title": "The Na tree",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/sri-lanka-na-tree.svg",
+      "alt": "A Na tree, the ironwood, with its full crown of leaves, engraved in gold on deep teal",
+      "source": "Embassy of Sri Lanka in Seoul, 2025",
+      "url": "https://www.emb-seoul.gov.lk/en/srilanka-at-glance"
+    },
+    {
+      "kicker": "1948",
+      "title": "4 February",
+      "mark": "4"
+    }
+  ],
+  "brief": {
+    "about": "The Sri Lanka Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Sri Lanka Blueprint · In brief",
+    "heading": "Debts restructured with creditors. Energy furthest from reach.",
+    "text": "Sri Lanka has restructured its debts. On 20 March 2023 the IMF approved an Extended Fund Facility of about US$3 billion; on 26 June 2024 Sri Lanka signed agreements with the Official Creditor Committee and Exim Bank of China giving relief of up to 92% of their debt service due during the IMF programme; and on 20 December 2024 it settled the exchange of 98% of its international sovereign bonds. Everyone has access to electricity (100%, 2024), yet Energy is furthest from reach of the BASE standards: 31% cook with clean fuels and technology (2024). The Blueprint: finance built on Sri Lanka’s sun, wind and people, through guarantees and solar grants already approved, could bring clean cooking to every home.",
+    "link": {
+      "text": "The Data Room for Sri Lanka",
+      "url": "https://perfectnations.com/blueprints/sri-lanka/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "International Monetary Fund, 2023 (a 48-month Extended Fund Facility of SDR 2.286 billion, about US$3 billion, approved on 20 March 2023)",
+        "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka"
+      },
+      {
+        "text": "Ministry of Finance, 2025 (agreements with the Official Creditor Committee and Exim Bank of China signed on 26 June 2024, with debt relief of up to 92% of their respective debt service falling due during the IMF programme period; settlement of the international sovereign bond restructuring concluded on 20 December 2024, with 98% of the bonds exchanged)",
+        "url": "https://www.treasury.gov.lk/api/file/bd447900-840d-4c28-bfcb-7c78fe79bbf2"
+      },
+      {
+        "text": "World Bank, 2024 (100% have access to electricity)",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LK"
+      },
+      {
+        "text": "World Bank, 2024 (31% cook with clean fuels and technology)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LK"
+      }
+    ],
+    "checked": "2026-12-24"
+  }
+}

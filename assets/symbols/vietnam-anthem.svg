@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">A hanging scroll of music for Tiến quân ca, the national anthem of Vietnam, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+<path id="s" d="M80 0H162M80 7H162M80 14H162M80 21H162M80 28H162"/>
+<path id="c" d="M1 2C-4 1-4-6 1-6C7-6 9 2 4 6C-1 10-9 6-8-1C-7-8 4-12 5-19C6-25 2-28 0-25C-2-22-2-18-1-12L2 16C3 22-3 23-4 19"/>
+<ellipse id="n" rx="4.2" ry="3.1" transform="rotate(-20)"/>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(0 6)">
+<path d="M74 50L120 24L166 50" fill="none" stroke="#E3C258" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="120" cy="24" r="4.5" fill="#E3C258"/>
+<g fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M68 56H172V182H68Z"/>
+<rect x="60" y="47" width="120" height="11" rx="5.5"/>
+<rect x="58" y="179" width="124" height="13" rx="6.5"/>
+<circle cx="55" cy="52.5" r="7"/><circle cx="185" cy="52.5" r="7"/>
+<circle cx="52" cy="185.5" r="8.5"/><circle cx="188" cy="185.5" r="8.5"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-width="1.4">
+<path d="M74 62H166V176H74Z"/>
+<use href="#s" transform="translate(0 76)"/>
+<use href="#s" transform="translate(0 127)"/>
+<path d="M141 76V104M161 76V104M141 127V155M155 127V155"/>
+<path stroke-width="3" d="M160 127V155"/>
+<circle cx="52" cy="185.5" r="3.5"/><circle cx="188" cy="185.5" r="3.5"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-width="2.2" stroke-linecap="round">
+<use href="#c" transform="translate(90 97) scale(.86)"/>
+<use href="#c" transform="translate(90 148) scale(.86)"/>
+</g>
+<g fill="#0B3D45" stroke="#0B3D45" stroke-width="1.4">
+<use href="#n" x="106" y="100.5"/><use href="#n" x="118" y="93.5"/><use href="#n" x="131" y="86.5"/>
+<use href="#n" x="106" y="144.5"/><use href="#n" x="118" y="137.5"/><use href="#n" x="131" y="134"/>
+<path fill="none" d="M109.6 99V79M121.6 92V72M134.6 85V64M109.6 143V122M121.6 136V115M134.6 132V112M153.6 89V68M151.6 140V119"/>
+<path fill="none" stroke-width="3.8" d="M109.6 79L121.6 72M109.6 122L121.6 115"/>
+<use href="#n" x="150" y="90" fill="#E3C258"/><use href="#n" x="148" y="141" fill="#E3C258"/>
+</g>
+</g>
+</svg>

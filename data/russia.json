@@ -1,0 +1,474 @@
+{
+ "nation": "Russia",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Anna Smirnova",
+  "role": "Nation Steward of Russia"
+ },
+ "population": 143513328,
+ "hero": {
+  "lead": "A nation of 143.5 million with forest across half its land and oil and gas rents of 15.6% of GDP, whose National Wealth Fund held 12.985 trillion roubles on 1 October 2026.",
+  "stats": [
+   {
+    "value": "16.6%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "0.9%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "RUB 12.985tn",
+    "label": "National Wealth Fund, 1 October 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Put on hold in 2022, after water and health.",
+  "record": [
+   {
+    "value": "RUB 12.985tn",
+    "money": false,
+    "text": "National Wealth Fund on 1 October 2026, 5.5% of projected GDP; liquid assets of RUB 3.8 trillion",
+    "source": "Ministry of Finance of Russia, read in TASS, 2026",
+    "url": "https://tass.com/economy/2198899"
+   },
+   {
+    "value": "RUB 271.8bn",
+    "money": true,
+    "text": "Far Eastern and Arctic Mortgage loans at a preferential rate of 2% a year to more than 51,000 teachers and medical workers, reported 12 November 2026",
+    "source": "Ministry of Finance of Russia, 2026",
+    "url": "https://minfin.gov.ru/ru/press-center/?id_4=40749-v_dfo_i_arktike_bolee_51_tysyachi_uchitelei_i_vrachei_poluchili_lgotnuyu_ipoteku"
+   },
+   {
+    "value": "16.6%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/RUS"
+   },
+   {
+    "value": "0.9%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/RUS"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Far Eastern and Arctic Mortgage, loans to teachers and doctors",
+    "detail": "Ministry of Finance of the Russian Federation · reported 12 November 2026 · preferential rate of 2% a year · 44,818 loans for RUB 246.2bn in the Far East · 6,207 loans for RUB 25.5bn in the Arctic zone",
+    "amount": "RUB 271.8bn",
+    "money": true,
+    "note": "26,247 loans to teachers and 24,778 to doctors; the release does not state the period the figures cover",
+    "text": "A state-supported mortgage that lets buyers acquire a home in the Far East and the Arctic at a preferential rate of 2% a year; more than 51,000 teachers and medical workers have used it. It serves the shelter standard, the standard furthest from reach in Russia.",
+    "by": [
+     "Russian Federation"
+    ],
+    "url": "https://minfin.gov.ru/ru/press-center/?id_4=40749-v_dfo_i_arktike_bolee_51_tysyachi_uchitelei_i_vrachei_poluchili_lgotnuyu_ipoteku"
+   },
+   {
+    "cat": "govt",
+    "status": "Held",
+    "tone": "active",
+    "name": "National Wealth Fund",
+    "detail": "Ministry of Finance of the Russian Federation · 1 October 2026",
+    "amount": "RUB 12.985tn",
+    "money": false,
+    "text": "A fiscal fund built from oil and gas revenue; its liquid part is held in yuan and gold at the Bank of Russia.",
+    "by": [
+     "Russian Federation"
+    ],
+    "url": "https://tass.com/economy/2198899"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Federal project “Modernisation of Communal Infrastructure”",
+    "detail": "National project “Infrastructure for Life” · reported 17 September 2026 · more than 1,700 communal facilities built, modernised or overhauled since 2025 · memoranda signed with 83 participating regions",
+    "amount": "",
+    "money": false,
+    "note": "No amount is given on the page; comprehensive plans include more than 50,000 measures to renew more than 18,000 communal facilities and about 140,000 km of networks",
+    "text": "The federal project that renews water mains, water supply and other communal infrastructure in the regions; it improved the quality of communal services for more than 8.6 million Russians from 2025, toward a national goal of 20 million by 2030. It serves the water standard, where 76.3% of people have safely managed drinking water.",
+    "by": [
+     "Russian Federation"
+    ],
+    "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/marat-khusnullin-s-2025-goda-kachestvo-uslug-zhkkh-uluchsheno-dlya-bolee-chem-8-6-mln-rossiyan/"
+   },
+   {
+    "cat": "govt",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Subsidies for wastewater treatment plants, federal project “Water of Russia”",
+    "detail": "Government of the Russian Federation · announced 16 June 2025 · subsidies to the regions over five years · nearly RUB 24bn in the first three years · open to all regions by competitive selection",
+    "amount": "About RUB 70bn",
+    "money": true,
+    "note": "Support named for the central sewerage system of Kineshma, Ivanovo Region, and the reconstruction of the Nizhny Novgorod aeration station",
+    "text": "Federal subsidies to build and rebuild wastewater treatment plants and renew communal facilities in key settlements, under the federal project “Water of Russia” of the national project “Ecological Well-being”. It serves the shelter standard, measured by safely managed sanitation, which 41.8% of people in Russia lack.",
+    "by": [
+     "Russian Federation"
+    ],
+    "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/pravitelstvo-napravit-regionam-okolo-70-mlrd-rubley-na-rekonstruktsiyu-ochistnykh-sooruzheniy/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$100M",
+    "money": true,
+    "title": "Hydropower for Karelia",
+    "text": "Approved on 16 July 2016: New Development Bank loans of $50 million each to the Eurasian Development Bank and the IIB, for 49.8 MW of hydropower in Karelia.",
+    "source": "New Development Bank",
+    "url": "https://www.ndb.int/wp-content/uploads/2017/02/Nord-Hydro-0005-1.pdf"
+   },
+   {
+    "year": "2018",
+    "figure": "$320M",
+    "money": true,
+    "title": "Water and sanitation for five cities",
+    "text": "Approved on 28 May 2018: New Development Bank finance to modernise and build water supply and sanitation in five Volga River Basin cities, for residents’ health security.",
+    "source": "New Development Bank",
+    "url": "https://www.ndb.int/project/development-of-water-supply-and-sanitation-systems-project/"
+   },
+   {
+    "year": "2020",
+    "figure": "EUR 205M",
+    "money": true,
+    "title": "Eight small historic cities",
+    "text": "Approved on 29 June 2020: a New Development Bank loan to preserve cultural heritage, drive tourism revenue and improve the municipal economy of eight small cities.",
+    "source": "New Development Bank",
+    "url": "https://www.ndb.int/project/russia-small-historic-cities-development-project-phase-ii-2/"
+   },
+   {
+    "year": "2021",
+    "figure": "EUR 873M",
+    "money": true,
+    "title": "Pay for frontline health workers",
+    "text": "Approved on 25 March 2021, now completed: EUR 873 million, or USD 1 billion equivalent, for payments to frontline health workers, including doctors and nurses.",
+    "source": "New Development Bank",
+    "url": "https://www.ndb.int/project/covid-19-emergency-program-loan-for-supporting-russias-healthcare-response/"
+   },
+   {
+    "year": "2021",
+    "figure": "$300M",
+    "money": true,
+    "title": "Affordable homes for families",
+    "text": "Approved on 23 September 2021: a New Development Bank loan to DOM.RF for housing that meets affordability criteria, to expand homeownership opportunities for families.",
+    "source": "New Development Bank",
+    "url": "https://www.ndb.int/wp-content/uploads/2021/11/Affordable-Housing.pdf"
+   }
+  ],
+  "lead": "Five landmarks in how the New Development Bank approved finance for development in Russia, 2016 to 2021, before its hold of March 2022, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Oil and Gas",
+    "figure": "15.6%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Oil and gas already earn; the task is to turn the rent into assets that outlast it.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-russia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-russia-300x225.jpg",
+    "alt": "Oil pumpjacks and a pipeline on supports across the snow-covered West Siberian plain at dusk, Russia"
+   },
+   {
+    "name": "The Forest",
+    "figure": "50.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-russia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-russia-300x225.jpg",
+    "alt": "Golden larch and dark pine taiga stretching to the horizon along a winding river in morning mist, Siberia, Russia"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "29,895 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-russia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-russia-300x225.jpg",
+    "alt": "Crystal-clear water over smooth pebbles on the shore of Lake Baikal, with a wooded headland and mountains beyond, Russia"
+   },
+   {
+    "name": "The Land",
+    "figure": "16.38M km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-russia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-russia-300x225.jpg",
+    "alt": "Alpine meadows and forested slopes above a turquoise river valley, with snow-capped peaks beyond, Altai, Russia"
+   },
+   {
+    "name": "The Minerals",
+    "figure": "2.1%",
+    "money": false,
+    "label": "Of GDP from mineral rents, 2021",
+    "text": "Metals and minerals already earn; the task is to keep more of their value at home.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-russia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-russia-300x225.jpg",
+    "alt": "A vast terraced open-pit mine cut into grey and ochre rock, surrounded by flat larch taiga, Yakutia, Russia"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Russia.",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "Prosthetic and Orthopaedic Rehabilitation Centre",
+    "text": "A company in the Orenburg Region, led by Alexander Gaidukov, that makes modern limb prostheses and corsets and takes patients through full rehabilitation, from psychological preparation to training in using them; one of three Best Social Entrepreneurs of Russia at the Impulse of Good award of the Our Future foundation in 2025.",
+    "source": "Our Future foundation, 2025",
+    "url": "https://www.vedomosti.ru/press_releases/2025/05/29/opredeleni-pobediteli-premii-impuls-dobra-2025-goda"
+   },
+   {
+    "standard": "Health",
+    "name": "Steplife and Salyut Orto",
+    "text": "A company and group of companies, founded and led by Ivan Khudyakov, that make high-tech limb prostheses for adults and children; Discovery of the Year at the Impulse of Good award in 2024.",
+    "source": "Our Future foundation, 2024",
+    "url": "https://www.vedomosti.ru/press_releases/2024/05/28/opredeleni-pobediteli-premii-impuls-dobra-2024-goda"
+   },
+   {
+    "standard": "Health",
+    "name": "REFORMA",
+    "text": "A Russian maker of high-tech rehabilitation equipment, among it the patented Reforma-TEKT training suit used in neurology, sports medicine and social services, including in the rehabilitation of children with cerebral palsy; Discovery of the Year at the Impulse of Good award in 2025.",
+    "source": "Our Future foundation, 2025",
+    "url": "https://www.vedomosti.ru/press_releases/2025/05/29/opredeleni-pobediteli-premii-impuls-dobra-2025-goda"
+   },
+   {
+    "standard": "Education",
+    "name": "Clever Kids",
+    "text": "A social enterprise in the Kemerovo Region that has given specialised help to children and teenagers with disabilities for more than 11 years, through a learning and correction centre and a free dental clinic; one of three Best Social Entrepreneurs of Russia in 2025.",
+    "source": "Our Future foundation, 2025",
+    "url": "https://www.vedomosti.ru/press_releases/2025/05/29/opredeleni-pobediteli-premii-impuls-dobra-2025-goda"
+   },
+   {
+    "standard": "Education",
+    "name": "Sova-Nyanka",
+    "text": "A company that since 2014 has made professional equipment for sensory integration and developmental sessions with children, used for the rehabilitation and adaptation of children, including children with disabilities, by organisations in Russia, Belarus and Kazakhstan; a Best Social Entrepreneur of Russia in 2024.",
+    "source": "Our Future foundation, 2024",
+    "url": "https://www.vedomosti.ru/press_releases/2024/05/28/opredeleni-pobediteli-premii-impuls-dobra-2024-goda"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Teplitsa. Berezhno",
+    "text": "An inclusive space in the centre of Rostov-on-Don, opened in April 2025 by the local branch of the “Ya Est!” foundation, with a café, a shop and workshops for people with disabilities, whose staff include neurodivergent people and whose own income lessens its dependence on grants.",
+    "source": "National Projects of Russia, 2025",
+    "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/useful/kak-rabotaet-inklyuzivnoe-prostranstvo-teplitsa-berezhno/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Inclusive Resource Centre",
+    "text": "An organisation founded in 2014 by Alexey Trantsev, the first in the Volga region to develop inclusive projects, that designs employment programmes for people with disabilities and trains companies to build inclusive teams, with a turnover of several tens of millions of roubles a year from its work with business.",
+    "source": "Inc. Russia, 2025",
+    "url": "https://incrussia.ru/share/inklyuzivnyj-naem/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "41.8%",
+  "gap_text": "Of people in Russia lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 97.2,
+   "display": "97.2%",
+   "note": "Not food insecure; 2.8% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=RU"
+  },
+  {
+   "name": "Water",
+   "value": 76.3,
+   "display": "76.3%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=RU"
+  },
+  {
+   "name": "Shelter",
+   "value": 58.2,
+   "display": "58.2%",
+   "note": "Safely managed sanitation; 2.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=RU"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RU"
+  },
+  {
+   "name": "Education",
+   "value": 96.2,
+   "display": "96.2",
+   "note": "96.2% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RU"
+  },
+  {
+   "name": "Health",
+   "value": 81.0,
+   "display": "81",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~RUS"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 92.8,
+   "display": "92.8%",
+   "note": "Above the national poverty line; 7.2% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RU"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-11",
+   "label": "11 Nov 2026",
+   "title": "Минфин РФ в среду разместил ОФЗ на 89 млрд р по номиналу госбумаг",
+   "title_en": "Russia’s Finance Ministry placed 89 billion roubles of OFZ bonds at face value on Wednesday",
+   "lang": "ru",
+   "highlight_en": "89 billion roubles",
+   "highlight": "89 млрд р",
+   "url": "https://ru.themoscowtimes.com/2026/11/11/obobschenie-minfin-rf-v-sredu-razmestil-ofz-na-89-mlrd-r-po-nominalu-gosbumag-a211068",
+   "source": "The Moscow Times"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "Russia’s National Wealth Fund totals $151.85 bln as of October 1",
+   "highlight": "",
+   "url": "https://tass.com/economy/2198899",
+   "source": "TASS",
+   "label": "7 Oct 2026"
+  },
+  {
+   "date": "2026-09-02",
+   "label": "2 Sep 2026",
+   "title": "Минфин РФ разместил ОФЗ-ПК 29031 на 1 трлн р при спросе 1,4 трлн р",
+   "title_en": "Russia’s Finance Ministry placed 1 trillion roubles of OFZ-PK 29031 against demand of 1.4 trillion roubles",
+   "lang": "ru",
+   "highlight_en": "1 trillion roubles",
+   "highlight": "1 трлн р",
+   "url": "https://ru.themoscowtimes.com/2026/09/02/minfin-rf-razmestil-ofz-pk-29031-na-1-trln-r-pri-sprose-14-trln-r-a205062",
+   "source": "The Moscow Times (Reuters)"
+  },
+  {
+   "date": "2026-05-28",
+   "label": "28 May 2026",
+   "title": "Минфин РФ размещает 10-летние ОФЗ на 10 млрд юаней",
+   "title_en": "Russia’s Finance Ministry places 10 billion yuan of 10-year OFZ bonds",
+   "lang": "ru",
+   "highlight_en": "10 billion yuan",
+   "highlight": "10 млрд юаней",
+   "url": "https://ru.themoscowtimes.com/2026/05/28/update-1-minfin-rf-razmeschaet-10-letnie-ofz-na-10-mlrd-yuaney-a196589",
+   "source": "The Moscow Times"
+  },
+  {
+   "date": "2026-03-05",
+   "label": "5 Mar 2026",
+   "title": "Russian National Wealth Fund falls 90.5 bln rubles in Feb to 13.5 trln rubles, liquid assets at 1.7% of GDP - MinFin",
+   "highlight": "90.5 bln rubles",
+   "url": "https://interfax.com/newsroom/top-stories/116451/",
+   "source": "Interfax"
+  },
+  {
+   "date": "2025-12-25",
+   "label": "25 Dec 2025",
+   "title": "VEB allocates first tranche of 211 mln rubles for cable car project between Russia, China",
+   "highlight": "211 mln rubles",
+   "url": "https://interfax.com/newsroom/top-stories/115463/",
+   "source": "Interfax"
+  },
+  {
+   "date": "2025-12-02",
+   "label": "2 Dec 2025",
+   "title": "Russian MinFin placing CNY 20 bln of OFZ bonds",
+   "highlight": "CNY 20 bln",
+   "url": "https://interfax.com/newsroom/top-stories/115106/",
+   "source": "Interfax"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T20:31Z",
+ "reviewed": "2026-11-20T00:41Z",
+ "symbols": [
+  {
+   "kicker": "The State Flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ru.svg",
+   "alt": "The flag of Russia: three equal horizontal stripes of white, blue and red, white at the top",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "The State Anthem",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/russia-anthem.svg",
+   "alt": "An open book of music on a lectern, its staves carrying a treble clef and notes, for the State Anthem of the Russian Federation, engraved in gold on deep teal",
+   "source": "Constitution of the Russian Federation, Article 70, WIPO Lex, 2020",
+   "url": "https://www.wipo.int/wipolex/en/legislation/details/21035"
+  },
+  {
+   "kicker": "1990",
+   "title": "12 June",
+   "mark": "12"
+  }
+ ],
+ "brief": {
+  "about": "The Russia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Russia Blueprint · In brief",
+  "heading": "Rated Not Free and under sanctions. Safe sanitation still out of reach.",
+  "text": "Freedom House rates Russia Not Free, 12 out of 100 (2026). Since the start of Russia’s full-scale invasion of Ukraine on 24 February 2022, the European Union has imposed sanctions against Russia. Before then, on 28 May 2018, the New Development Bank approved $320 million to modernise and build water supply and sanitation in five cities of the Volga River Basin, for residents’ health security. Shelter is furthest from reach of the BASE standards: 58.2% of people have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Russia",
+   "url": "https://perfectnations.com/blueprints/russia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Russia rated Not Free, with a global score of 12 out of 100)",
+    "url": "https://freedomhouse.org/country/russia/freedom-world/2026"
+   },
+   {
+    "text": "Council of the European Union, 2026 (EU sanctions against Russia since the start of its full-scale invasion of Ukraine on 24 February 2022)",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/"
+   },
+   {
+    "text": "New Development Bank, 2018 ($320 million approved on 28 May 2018 to modernise and build water supply and sanitation in five cities of the Volga River Basin)",
+    "url": "https://www.ndb.int/project/development-of-water-supply-and-sanitation-systems-project/"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (58.2% of people in Russia have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=RU"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

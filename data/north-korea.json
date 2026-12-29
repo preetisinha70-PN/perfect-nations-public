@@ -1,0 +1,353 @@
+{
+ "nation": "North Korea",
+ "page_version": "1.0",
+ "updated": "2026-12-07",
+ "steward": {
+  "name": "Kim Soo-ah",
+  "role": "Nation Steward of North Korea"
+ },
+ "population": 26571036,
+ "hero": {
+  "lead": "A nation of 26.6 million under United Nations Security Council sanctions, rated Not Free by Freedom House (3 of 100), where six in ten people have electricity.",
+  "stats": [
+   {
+    "value": "26.6m",
+    "label": "People, 2025"
+   },
+   {
+    "value": "64.1%",
+    "label": "Of the land under forest, 2024"
+   },
+   {
+    "value": "61.4%",
+    "label": "Have electricity, 2024"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a UN food plan to vaccines by air.",
+  "record": [
+   {
+    "value": "$285.1M",
+    "money": true,
+    "text": "Total cost of the World Food Programme’s interim country strategic plan for the DPRK, 2019 to 2025, after revision 04 of 8 July 2024; no WFP distribution since March 2021",
+    "source": "WFP, 2024",
+    "url": "https://docs.wfp.org/api/documents/WFP-0000160131/download"
+   },
+   {
+    "value": "3.3m",
+    "money": false,
+    "text": "Vaccine doses delivered to the DPRK by UNICEF on six chartered flights in 2025, with Gavi support",
+    "source": "United Nations in the DPRK, 2025",
+    "url": "https://dprk.un.org/en/309984-2025-immunization-program"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Delivered",
+    "tone": "completed",
+    "name": "Vaccines for routine immunisation, 2025",
+    "detail": "UNICEF with Gavi, the Vaccine Alliance · 3.3 million vaccine doses on six chartered flights in 2025 · cold chain equipment · reported 19 December 2025",
+    "amount": "",
+    "money": false,
+    "note": "99 per cent of the 2022 to 2025 birth cohorts who had missed their routine vaccinations were fully immunised",
+    "text": "Vaccines against hepatitis B, measles and rubella and polio, and the pentavalent vaccine, procured by UNICEF with Gavi support, flown into the DPRK and given by national implementation partners, with new cold chain equipment for storage and distribution. Supplies resumed in July 2024, when more than four million doses arrived. It serves the health standard.",
+    "by": [
+     "UNICEF",
+     "Gavi, the Vaccine Alliance"
+    ],
+    "url": "https://dprk.un.org/en/309984-2025-immunization-program"
+   },
+   {
+    "cat": "multi",
+    "status": "Extended",
+    "tone": "active",
+    "name": "UNICEF country programme for the DPRK",
+    "detail": "UNICEF Executive Board, second regular session 2025 · one-year extension, January to December 2026 · fifth consecutive extension · programme in place since 2017",
+    "amount": "",
+    "money": false,
+    "note": "Extended in step with the United Nations Strategic Framework for the DPRK, by agreement between the UN Resident Coordinator’s Office and the Government",
+    "text": "The programme of cooperation of UNICEF in the DPRK, in place since 2017 and extended by the UNICEF Executive Board for a fifth consecutive year, to December 2026. In 2024 and 2025 UNICEF delivered vaccines and cold chain equipment to the country, serving the health standard; the extension document states no budget.",
+    "by": [
+     "UNICEF"
+    ],
+    "url": "https://digitallibrary.un.org/record/4087731/files/E_ICEF_2025_P_L.25_Rev.1-EN.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "WFP interim country strategic plan, 2019 to 2025",
+    "detail": "World Food Programme · revision 04, issued 8 July 2024 · ended 31 December 2025 · total cost $285,058,941, up $37.3 million · 6,025,858 beneficiaries planned in all",
+    "amount": "$285.1M",
+    "money": true,
+    "note": "No WFP assistance has been distributed since March 2021, when the last WFP and UN international staff left the country",
+    "text": "The needs-based plan of the World Food Programme for the DPRK, which ran until 31 December 2025: nutrition support for children in nurseries, kindergartens and boarding schools and for pregnant and breastfeeding women and girls, local food production and fortification, and disaster risk reduction. WFP reports no distribution and no international presence in the country since March 2021. It bears on the food standard.",
+    "by": [
+     "World Food Programme"
+    ],
+    "url": "https://docs.wfp.org/api/documents/WFP-0000160131/download"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$13.4M",
+    "money": true,
+    "title": "A short-term WFP plan approved",
+    "text": "Approved on 28 December 2018 by WFP’s Executive Board, by vote by correspondence: a plan to 31 March 2019 for nutrition, livelihood support and food assistance.",
+    "source": "WFP",
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000101910"
+   },
+   {
+    "year": "2020",
+    "figure": "$13.8M",
+    "money": true,
+    "title": "A Global Fund grant through UNICEF",
+    "text": "Disbursed to UNICEF on 11 February 2020, under a Global Fund grant for tuberculosis and malaria in the DPRK that ran from October 2019 to September 2022.",
+    "source": "The Global Fund",
+    "url": "https://data-service.theglobalfund.org/iati/activities-xml/PRK-Z-UNICEF"
+   },
+   {
+    "year": "2024",
+    "figure": "4m+",
+    "money": false,
+    "title": "Vaccine supplies resume",
+    "text": "Announced by UNICEF on 18 July 2024: more than four million doses, provided by Gavi and UNICEF, flown to Pyongyang on 15, 16 and 18 July for children and pregnant women.",
+    "source": "United Nations in the DPRK",
+    "url": "https://dprk.un.org/en/275251-unicef-press-release-life-saving-vaccines-children-and-pregnant-women-delivered-democratic"
+   },
+   {
+    "year": "2025",
+    "figure": "3.3m",
+    "money": false,
+    "title": "Vaccines on six chartered flights",
+    "text": "Reported on 19 December 2025: in 2025 UNICEF arranged six chartered flights to deliver 3.3 million vaccine doses, and procured and installed cold chain equipment.",
+    "source": "United Nations in the DPRK",
+    "url": "https://dprk.un.org/en/309984-2025-immunization-program"
+   }
+  ],
+  "lead": "Four landmarks in how the United Nations and its partners have reached the DPRK, from 2018 to 2025, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "64.1%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-north-korea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-north-korea-300x225.jpg",
+    "alt": "An autumn forest of pine, oak and maple on steep mountain slopes above a clear rocky stream, with mist among granite peaks, North Korea"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "63.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Six tenths of the power from rivers.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-north-korea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-north-korea-300x225.jpg",
+    "alt": "A concrete hydroelectric dam releasing water into a rocky river below a forested reservoir, with pylons and power lines on the slopes, North Korea"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "21.6%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Rice and maize on a fifth of the land, much of it mountainous.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-north-korea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-north-korea-300x225.jpg",
+    "alt": "Flooded rice paddies in a green mountain valley, with farmers planting far off and a village of tiled houses below forested hills, North Korea"
+   },
+   {
+    "name": "The Land",
+    "figure": "120,410 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-north-korea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-north-korea-300x225.jpg",
+    "alt": "Granite mountain ridges with pines, and a river winding through the valley towards the sea at sunset, North Korea"
+   },
+   {
+    "name": "The People",
+    "figure": "26.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "18.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-north-korea-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-north-korea-300x225.jpg",
+    "alt": "A willow-lined riverside walk in Pyongyang at dusk, with people strolling far off and apartment towers reflected across the calm river, North Korea"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in North Korea.",
+  "items": []
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "78%",
+  "gap_text": "Of people in the DPRK still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for North Korea",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KP"
+  },
+  {
+   "name": "Water",
+   "value": 66.6,
+   "display": "66.6%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2023",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=KP"
+  },
+  {
+   "name": "Shelter",
+   "value": 77.0,
+   "display": "77%",
+   "note": "City dwellers outside slums; 23% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=KP"
+  },
+  {
+   "name": "Energy",
+   "value": 22.0,
+   "display": "22%",
+   "note": "22% cook with clean fuels and technology; 61.4% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KP"
+  },
+  {
+   "name": "Education",
+   "value": null,
+   "display": "Not measured",
+   "note": "Neither learning outcomes nor lower-secondary completion is published for North Korea",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=KP"
+  },
+  {
+   "name": "Health",
+   "value": 77.0,
+   "display": "77",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~PRK"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for North Korea is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=KP"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-07",
+   "label": "7 Oct 2026",
+   "title": "South seeks UN sanctions exemption to send $6.75 million in medical equipment to North",
+   "highlight": "$6.75 million",
+   "url": "https://www.koreajoongangdaily.com/korea/south-seeks-un-sanctions-exemption-to-send-675-million-in-medical-equipment-to-north/12909077",
+   "source": "Korea JoongAng Daily"
+  },
+  {
+   "date": "2026-03-25",
+   "label": "25 Mar 2026",
+   "title": "North Korea plans over 5% budget increase, largest rise in years",
+   "highlight": "",
+   "url": "https://www.koreaherald.com/article/10702587",
+   "source": "The Korea Herald"
+  },
+  {
+   "date": "2026-01-22",
+   "label": "22 Jan 2026",
+   "title": "South Korea earmarks $11.6 mil. for inter-Korean cooperation projects",
+   "highlight": "$11.6 mil.",
+   "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/northkorea/20260122/south-korea-earmarks-116-mil-for-inter-korean-cooperation-projects",
+   "source": "The Korea Times"
+  },
+  {
+   "date": "2025-12-03",
+   "label": "3 Dec 2025",
+   "title": "Gov’t 2026 budget for inter-Korean cooperative projects restored to over $681.4 mil.",
+   "highlight": "$681.4 mil.",
+   "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/northkorea/20251203/govt-2026-budget-for-inter-korean-cooperative-projects-restored-to-over-6814-mil",
+   "source": "The Korea Times (Yonhap)"
+  },
+  {
+   "date": "2025-03-19",
+   "label": "19 Mar 2025",
+   "title": "UN gives WHO the green light to send $63K in vaccine assistance to North Korea",
+   "highlight": "$63K",
+   "url": "https://www.nknews.org/2025/03/un-gives-who-the-green-light-to-send-63k-in-vaccine-assistance-to-north-korea/",
+   "source": "NK News"
+  },
+  {
+   "date": "2025-01-28",
+   "label": "28 Jan 2025",
+   "title": "FAO and UNICEF win sanctions exemptions to deliver $163K in aid to North Korea",
+   "highlight": "$163K",
+   "url": "https://www.nknews.org/2025/01/fao-and-unicef-win-sanctions-exemptions-to-deliver-163k-in-aid-to-north-korea/",
+   "source": "NK News"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T12:14Z",
+ "reviewed": "2026-12-07T11:54Z",
+ "brief": {
+  "about": "The North Korea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The North Korea Blueprint · In brief",
+  "heading": "Under sanctions, reached only by UN aid. Most kitchens without clean fuel.",
+  "text": "Closed to most international finance, North Korea has been reached through the United Nations: WFP’s Executive Board approved a $13.4 million plan in 2018, and six chartered flights arranged by UNICEF delivered 3.3 million vaccine doses in 2025. 77% of city dwellers live outside slums (2022), 66.6% have safely managed drinking water (2023) and the health service coverage index is 77 (2023); food, education and livelihood are not measured. Energy is furthest from reach: 22% cook with clean fuels and technology, and 61.4% have electricity (2024). The Blueprint: only where sanctions allow, and only through UN agencies able to monitor delivery, could finance first bring clean cooking to North Korean households.",
+  "link": {
+   "text": "The Data Room for North Korea",
+   "url": "https://perfectnations.com/blueprints/north-korea/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Food Programme, Executive Board, 2018 (the short-term interim country strategic plan for 1 January to 31 March 2019, approved by vote by correspondence on 28 December 2018 at a total cost to WFP of USD 13,431,594)",
+    "url": "https://executiveboard.wfp.org/document_download/WFP-0000101910"
+   },
+   {
+    "text": "United Nations in the DPRK, 2025 (six chartered flights arranged by UNICEF delivered 3.3 million vaccine doses in 2025)",
+    "url": "https://dprk.un.org/en/309984-2025-immunization-program"
+   },
+   {
+    "text": "World Bank, 2024 (22% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KP"
+   },
+   {
+    "text": "World Bank, 2024 (61.4% have electricity)",
+    "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KP"
+   },
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Not Free; score out of 100)",
+    "url": "https://www.freedomhouse.org/country/Scores"
+   }
+  ],
+  "checked": "2026-12-19"
+ }
+}

@@ -1,0 +1,762 @@
+{
+ "nation": "Solomon Islands",
+ "page_version": "1.0",
+ "updated": "2026-12-01",
+ "steward": {
+  "name": "Esther Maeniuta",
+  "role": "Nation Steward of Solomon Islands"
+ },
+ "population": 838645,
+ "hero": {
+  "lead": "A nation of 839,000 across hundreds of islands, with forest over nine tenths of the land, where only one household in seven cooks with clean fuel and the World Bank began a six-year partnership in April 2026.",
+  "stats": [
+   {
+    "value": "89.8%",
+    "label": "Of the land under forest, 2024"
+   },
+   {
+    "value": "29.6%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.7%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Power, water, roads and cyclone recovery.",
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$86M",
+    "money": true,
+    "title": "Climate finance for Tina River hydropower",
+    "text": "Approved on 6 April 2017: a USD 70 million loan over 40 years for the Tina River hydropower facility and a USD 16 million grant to co-finance an access road to the site.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/project/fp044"
+   },
+   {
+    "year": "2019",
+    "figure": "$92.82M",
+    "money": true,
+    "title": "Water and sanitation for the towns",
+    "text": "Announced on 26 September 2019: ADB approved a $28 million loan and a $9 million grant for the $92.82 million project, also financed by the EU, the World Bank and others.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-partners-help-improve-water-supply-sanitation-solomon-islands"
+   },
+   {
+    "year": "2021",
+    "figure": "$148.88M",
+    "money": true,
+    "title": "Roads and wharves for disaster resilience",
+    "text": "Approved on 4 June 2021: ADB financing to rehabilitate or upgrade about 35 kilometres of roads, construct 2 rural wharves and strengthen an old wharf in Honiara port.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/projects/53421-001/main"
+   },
+   {
+    "year": "2023",
+    "figure": "$20M",
+    "money": true,
+    "title": "A grant with a catastrophe option",
+    "text": "Announced on 19 December 2023: a World Bank grant with a US$5 million Catastrophe Drawdown Option, for immediate use in emergencies such as tropical cyclones.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/12/19/-world-bank-assistance-will-boost-solomons-islands-public-financial-management-private-sector-development-and-support-cl"
+   },
+   {
+    "year": "2026",
+    "figure": "$5M",
+    "money": true,
+    "title": "Funds released after Tropical Cyclone Maila",
+    "text": "Announced on 11 June 2026: US$5 million released from a Catastrophe-Deferred Drawdown Option approved in 2023, after the declaration of a State of Disaster in April 2026.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/world-bank-support-to-help-solomon-islands-recover-from-tropical-cyclone-maila"
+   },
+   {
+    "year": "2026",
+    "figure": "¥3,000M",
+    "money": true,
+    "title": "A Japanese loan for fiscal resilience",
+    "text": "Signed in Tokyo on 24 July 2026: a Japanese ODA loan of up to ¥3,000 million at 2.35% a year over 30 years, with 10 years’ grace, for fiscal and economic resilience.",
+    "source": "JICA",
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260727_11.html"
+   }
+  ],
+  "record": [
+   {
+    "value": "$242M",
+    "money": true,
+    "text": "Tina River Hydropower Development Project, total project value, with US$86M from the Green Climate Fund (approved 6 April 2017; commercial operation scheduled for February 2028)",
+    "source": "GCF, 2026",
+    "url": "https://www.greenclimate.fund/project/fp044"
+   },
+   {
+    "value": "$41.3M",
+    "money": true,
+    "text": "Urban water supply and sanitation, additional financing, December 2023",
+    "source": "World Bank, 2023",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181388"
+   },
+   {
+    "value": "$20.2M",
+    "money": true,
+    "text": "Community Access and Urban Services Enhancement Project II, October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181295"
+   },
+   {
+    "value": "29.6%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SLB"
+   },
+   {
+    "value": "2.7%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SLB"
+   }
+  ],
+  "register": [
+   {
+    "cat": "humanitarian",
+    "status": "Announced",
+    "tone": "granted",
+    "name": "New Zealand, early recovery after Tropical Cyclone Maila",
+    "detail": "New Zealand Government · announced 9 July 2026 · New Zealand Disaster Response Partnership · about SBD 3.4 million",
+    "amount": "NZ$750K",
+    "money": true,
+    "note": "SBD 1.13 million each to ADRA New Zealand, Save the Children New Zealand and Caritas Aotearoa New Zealand",
+    "text": "Further New Zealand funding for early recovery in Western and Choiseul provinces after Tropical Cyclone Maila. It pays for repairing homes, restoring food production and livelihoods, clean water and sanitation and getting children back to school, which serve the shelter, food, livelihood, water and education standards.",
+    "by": [
+     "New Zealand Government",
+     "ADRA New Zealand",
+     "Save the Children New Zealand",
+     "Caritas Aotearoa New Zealand"
+    ],
+    "url": "https://indepthsolomons.com.sb/nz-announces-3-4m-fresh-funding-to-help-cyclone-maila-victims/"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Handed over",
+    "tone": "granted",
+    "name": "New Zealand, support to the National Disaster Management Office",
+    "detail": "New Zealand High Commission · Emergency High Commission Fund · reported 17 April 2026 · activities to be completed by 30 June 2026",
+    "amount": "SBD 328,748",
+    "money": true,
+    "note": "Response facilities SBD 147,898, logistics SBD 142,600 and deployment of the National Emergency Response Team SBD 38,250",
+    "text": "New Zealand funding for the National Disaster Management Office’s response facilities, its logistics in Honiara and Munda, and the deployment of the National Emergency Response Team to the affected areas. A faster response to disasters protects the shelter, health and food standards when a cyclone strikes.",
+    "by": [
+     "New Zealand Government"
+    ],
+    "url": "https://solomons.gov.sb/?p=64134"
+   },
+   {
+    "cat": "multi",
+    "status": "Released",
+    "tone": "active",
+    "name": "Recovery from Tropical Cyclone Maila",
+    "detail": "World Bank · released 11 June 2026 · Catastrophe-Deferred Drawdown Option approved in 2023",
+    "amount": "$5M",
+    "money": true,
+    "note": "Part of the government’s US$15 million (SBD 120 million) recovery plan, also supported by the ADB",
+    "text": "Pre-arranged World Bank financing released after the State of Disaster declared in April 2026: Tropical Cyclone Maila affected about 150,000 people and damaged homes, 81 schools and 21 health facilities. The recovery plan it supports aims to reopen schools, restore health services and help communities rebuild, which serve the education, health and shelter standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/world-bank-support-to-help-solomon-islands-recover-from-tropical-cyclone-maila"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Resilience Development Policy Operation",
+    "detail": "World Bank · approved 19 December 2025 · project P511758 · budget support",
+    "amount": "$20M",
+    "money": true,
+    "note": "Follows the first Resilience DPO with a Cat DDO of November 2023",
+    "text": "World Bank budget support for reforms to improve fiscal management, create the enabling environment for private sector development and enhance resilience to climate change, natural disasters and health emergencies. It finances the budget as a whole; its resilience reforms bear on the health and shelter standards when disasters strike.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/solomon%20islands"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Accelerating Trade Facilitation in the Pacific",
+    "detail": "World Bank · approved 9 September 2025 · project P508537 · regional project, US$9M listed for Solomon Islands",
+    "amount": "$9M",
+    "money": true,
+    "note": "Trade facilitation across the Pacific",
+    "text": "A World Bank regional project to accelerate trade facilitation in the Pacific, with US$9 million listed for Solomon Islands. Faster and cheaper trade bears on the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/solomon%20islands"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Pacific Strengthening Correspondent Banking Relationships Project",
+    "detail": "World Bank (IDA) · approved 23 May 2025 · project P502591 · live 5 June 2025 · implemented by the Pacific Islands Forum Secretariat",
+    "amount": "$9M",
+    "money": true,
+    "note": "Split evenly between grants and credits; the World Bank lists a US$4.5 million commitment",
+    "text": "IDA financing that keeps Solomon Islands connected to the global financial system, with a standby facility for emergency correspondent banking services and help with compliance and payment systems. Between 2011 and 2022 the nation saw a 57 percent reduction in correspondent banking services, and over 5 percent of GDP is tied to remittances, so it protects the livelihood standard for families who receive money from abroad.",
+    "by": [
+     "World Bank",
+     "IDA",
+     "Pacific Islands Forum Secretariat"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/06/05/solomon-islands-joins-regional-initiative-to-safeguard-financial-lifelines-as-pacific-banking-project-goes-live"
+   },
+   {
+    "cat": "multi",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Tina River Hydropower Development Project, IDA additional financing",
+    "detail": "World Bank (IDA) · committed May 2025 · commercial operation scheduled for February 2028",
+    "amount": "$25M",
+    "money": true,
+    "note": "Physical construction of Components 1 and 2 was 28.19% complete at 31 December 2025",
+    "text": "Additional IDA financing for the Tina River hydropower plant, which will feed renewable power into the Honiara grid. It serves the energy standard, the one furthest from reach in Solomon Islands, where a person uses about 134 kWh of electricity a year.",
+    "by": [
+     "World Bank",
+     "IDA"
+    ],
+    "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-10/gcf-fp044-apr-2025-v1.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Community Access and Urban Services Enhancement Project II",
+    "detail": "World Bank · Approved 15 October 2024",
+    "amount": "$20.2M",
+    "money": true,
+    "note": "US$18.8 million undisbursed in the World Bank Group portfolio snapshot of 2026",
+    "text": "Roads, drainage and services for communities.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181295"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Urban Water Supply and Sanitation Sector Project, additional financing",
+    "detail": "World Bank · Approved 8 December 2023",
+    "amount": "$41.3M",
+    "money": true,
+    "note": "Part of a US$125 million project funded by ADB, the World Bank, the Global Environment Facility and the European Union",
+    "text": "Water and sanitation for Honiara and the towns.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181388"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "First Solomon Islands Resilience DPO with a Cat DDO",
+    "detail": "World Bank · Approved 30 November 2023",
+    "amount": "$20M",
+    "money": true,
+    "note": "US$5.2 million undisbursed in the World Bank Group portfolio snapshot of 2026; its Cat DDO released US$5 million after Tropical Cyclone Maila",
+    "text": "Budget support with funds that release when disaster strikes.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178676"
+   },
+   {
+    "cat": "multi",
+    "status": "Effective",
+    "tone": "active",
+    "name": "MIGA guarantees for the 20MW Tina River Hydropower",
+    "detail": "MIGA · effective 31 January 2020 to 30 January 2040 · held by Korea Water Resources Corporation and Hyundai Engineering",
+    "amount": "$14.1M",
+    "money": true,
+    "note": "Gross exposure of US$11.3 million for Korea Water Resources Corporation and US$2.8 million for Hyundai Engineering",
+    "text": "World Bank Group political risk guarantees for the private sponsors that build and run the 20MW Tina River hydropower plant, covering expropriation, war and civil disturbance and breach of contract. They bring private capital to the energy standard, the one furthest from reach in Solomon Islands.",
+    "by": [
+     "MIGA",
+     "World Bank Group"
+    ],
+    "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/Solomon%20Islands%20CPF%20WBG%20Portfolio%20Snapshot.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Tina River Hydropower Development Project (GCF FP044)",
+    "detail": "Green Climate Fund · approved 6 April 2017 · US$70M loan and US$16M grant · World Bank the accredited entity · completion estimated 22 June 2028",
+    "amount": "$86M",
+    "money": true,
+    "note": "Total project value US$242 million, with US$155.88 million of co-financing",
+    "text": "The Green Climate Fund’s loan and grant for the Tina River hydropower plant, which will reduce Honiara’s reliance on diesel generation. It serves the energy standard, the one furthest from reach in Solomon Islands.",
+    "by": [
+     "Green Climate Fund",
+     "World Bank"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp044"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Tina River Hydropower Development Project (IDA)",
+    "detail": "World Bank (IDA) · approved fiscal year 2017 · project P161319 · US$13.9M undisbursed in the 2026 portfolio snapshot",
+    "amount": "$33.6M",
+    "money": true,
+    "note": "Co-financed by the GCF, ADB, Australia, Korea’s Economic Development Cooperation Fund and the Abu Dhabi Fund for Development",
+    "text": "The World Bank’s IDA financing for the Tina River Hydropower Development Project, which links a renewable power plant to the Honiara grid. It serves the energy standard, the one furthest from reach in Solomon Islands.",
+    "by": [
+     "World Bank",
+     "IDA"
+    ],
+    "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/Solomon%20Islands%20CPF%20WBG%20Portfolio%20Snapshot.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Urban Water Supply and Sanitation Sector Project, second additional financing",
+    "detail": "ADB · announced 11 December 2024 · Asian Development Fund grant · Greater Honiara, Auki, Gizo, Munda, Noro and Tulagi",
+    "amount": "$25.45M",
+    "money": true,
+    "note": "Part of a US$125 million project funded by ADB, the World Bank, the Global Environment Facility and the European Union; also covers cost overruns",
+    "text": "An ADB grant for the government’s water and sanitation sector plan: more piped water and sanitation, hygiene awareness, water conservation and better fecal sludge management in Greater Honiara and five towns. It serves the water and shelter standards; basic drinking water reaches 71.6% of the people.",
+    "by": [
+     "ADB"
+    ],
+    "url": "https://www.adb.org/news/adb-boosts-support-solomon-islands-develop-climate-resilient-water-sanitation"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Integrated Solid Waste Management Project for Climate- and Disaster-Resilient Honiara",
+    "detail": "ADB · signed 8 November 2024, Honiara · $6.93M loan and $12.48M Asian Development Fund grant",
+    "amount": "$19.41M",
+    "money": true,
+    "note": "The country’s first solid waste management project",
+    "text": "ADB financing for a new controlled landfill for Honiara, the rehabilitation of the existing dump site and stronger waste services, with recycling and community livelihood programmes. Safer waste disposal serves the health and shelter standards in the capital.",
+    "by": [
+     "ADB"
+    ],
+    "url": "https://www.adb.org/news/adb-solomon-islands-sign-agreements-country-first-solid-waste-management-project"
+   },
+   {
+    "cat": "regional",
+    "status": "Under way",
+    "tone": "active",
+    "name": "Land and Maritime Connectivity Project",
+    "detail": "ADB · $74.4M concessional loan and $74.5M Asian Development Fund grant · second tranche of $53M under way, October 2024 · government contribution $21.8M",
+    "amount": "$148.9M",
+    "money": true,
+    "note": "Overall cost of almost $171 million",
+    "text": "ADB financing for climate-resilient roads on the east–west corridor of Guadalcanal and for provincial wharves at Kira Kira and Ahanga, with marketplaces and passenger buildings. Roads and wharves that stay open all year connect communities to markets, which serves the livelihood standard.",
+    "by": [
+     "ADB",
+     "Government of Solomon Islands"
+    ],
+    "url": "https://www.adb.org/news/adb-supported-project-boosts-resilience-land-maritime-transport-networks-solomon-islands"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Development Policy Loan for Strengthening Fiscal and Economic Resilience",
+    "detail": "JICA · signed 24 July 2026, Tokyo · 2.35% a year · repayment over 30 years with 10 years of grace · untied",
+    "amount": "¥3,000M",
+    "money": true,
+    "note": "Estimated programme cost ¥6,000 million",
+    "text": "A Japanese ODA loan of budget support for reforms in domestic resource mobilization, public financial management and fiscal policy, good governance and economic growth. It finances the budget as a whole, which carries the public services behind the BASE standards.",
+    "by": [
+     "JICA",
+     "Government of Japan"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260727_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Australia, support to the National Transport Fund",
+    "detail": "Australian Government · additional SBD 30 million signed 25 June 2026 · roads in Honiara and Malaita Province",
+    "amount": "SBD 30M",
+    "money": true,
+    "note": "Adds to earlier Australian support of SBD 60 million to the Fund",
+    "text": "Australian funding through the National Transport Fund to maintain and repair key roads in Honiara and Malaita Province, with work for local contractors. Roads connect communities to markets, which serves the livelihood standard.",
+    "by": [
+     "Australian Government",
+     "Government of Solomon Islands"
+    ],
+    "url": "https://solomons.gov.sb/?p=67366"
+   },
+   {
+    "cat": "bilat",
+    "status": "Agreed",
+    "tone": "active",
+    "name": "Australia, support after Tropical Cyclone Maila and global energy shocks",
+    "detail": "Australian Government · agreed at the Australia–Solomon Islands Leaders’ Meeting, 3 June 2026 · SBD 200 million",
+    "amount": "A$35M",
+    "money": true,
+    "note": "Australia also agreed to double training and vocational scholarships to 1,500 in 2027",
+    "text": "Australian support to help Solomon Islands respond to Tropical Cyclone Maila and to the effects of global energy shocks. It bears on the shelter, health and education services the cyclone damaged, and on the energy standard, the one furthest from reach.",
+    "by": [
+     "Australian Government"
+    ],
+    "url": "https://www.pm.gov.au/media/australia-solomon-islands-leaders-meeting-0"
+   },
+   {
+    "cat": "bilat",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Australian development assistance to Solomon Islands, 2025–26",
+    "detail": "DFAT · budget estimate 2025–26 · bilateral allocation A$103.6 million",
+    "amount": "A$170.9M",
+    "money": true,
+    "note": "Programmes named include Tina River Hydropower, the Australian Water Partnership and Pacific Women Lead",
+    "text": "Total Australian official development assistance to Solomon Islands in the 2025–26 budget estimate, of which A$103.6 million is the bilateral programme. DFAT names programmes in hydropower, climate infrastructure, water and women’s leadership, which bear on the energy, water and livelihood standards.",
+    "by": [
+     "Australian Government"
+    ],
+    "url": "https://www.dfat.gov.au/geo/solomon-islands/development-assistance/development-assistance-in-solomon-islands"
+   },
+   {
+    "cat": "bilat",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Tina River transmission line",
+    "detail": "Australian Infrastructure Financing Facility for the Pacific · 22-kilometre line from the Tina River site to the Honiara grid",
+    "amount": "A$32.4M",
+    "money": true,
+    "note": "Australia also signed a US$4.5 million equivalent grant for Tina River cost overruns",
+    "text": "Australia’s investment in the 22-kilometre transmission line that links the Tina River hydropower plant to the Honiara grid and reduces the capital’s reliance on diesel generation. It serves the energy standard, the one furthest from reach in Solomon Islands.",
+    "by": [
+     "Australian Government",
+     "AIFFP"
+    ],
+    "url": "https://www.aiffp.gov.au/news/tina-river-hydro-powers-solomon-islands-future"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "89.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest over nine tenths of the land: timber already exported, and carbon that could earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-solomon-islands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-solomon-islands-300x225.jpg",
+    "alt": "Dense tropical rainforest over steep volcanic mountains, clouds on the ridges and a river winding through the valley below, Solomon Islands"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "57,229 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "More than 57,000 cubic metres of fresh water a person each year.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-solomon-islands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-solomon-islands-300x225.jpg",
+    "alt": "A rainforest waterfall pouring over mossy rocks into a clear turquoise pool, tree ferns and lush foliage in the mist, Solomon Islands"
+   },
+   {
+    "name": "The People",
+    "figure": "838,645",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "36.6% are under fifteen: a young nation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-solomon-islands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-solomon-islands-300x225.jpg",
+    "alt": "A waterfront market with tables of coconuts, fruit and root crops under awnings, painted wooden boats on the shore and green hills behind in the morning light, Solomon Islands"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "6%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2024",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-solomon-islands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-solomon-islands-300x225.jpg",
+    "alt": "A lit passenger ferry at a harbour wharf at dusk, small figures of travellers far off on the quay, palms and dark hills under an orange sky, Solomon Islands"
+   },
+   {
+    "name": "The Land",
+    "figure": "27,990 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-solomon-islands-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-solomon-islands-300x225.jpg",
+    "alt": "A forested volcanic island seen from the air, ringed by a turquoise lagoon, coral reef and small green islets in the open ocean, Solomon Islands"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Solomon Islands.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Kastom Gaden Association",
+    "text": "A local food and farming association that teaches organic gardening and nutrition; in 2026, with WorldFish, it trained 35 secondary students from six schools in Western Province in nursery management, composting, soil preparation and seed germination.",
+    "source": "CGIAR, 2026",
+    "url": "https://www.cgiar.org/news-events/news/solomon-islands-students-gain-hands-organic-farming-skills"
+   },
+   {
+    "standard": "Energy",
+    "name": "Sunpower Limited",
+    "text": "A commercial and retail solar power provider that designs and distributes affordable solar home energy solutions, from portable solar lights to multi-light home systems, and in February 2025 began offering them to the members of SPBD Solomon Islands.",
+    "source": "Tavuli News, 2025",
+    "url": "https://tavulinews.com.sb/?p=10947"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kokonut Pacific Solomon Islands",
+    "text": "A Honiara social enterprise, founded in 2004, that buys virgin coconut oil and cocoa beans from smallholders at fair prices and processes them into food, chocolate and cosmetic products, supporting over 1,000 farmers.",
+    "source": "UK Government, 2026",
+    "url": "https://www.gov.uk/government/news/uk-provides-cocoa-processing-machine-to-local-producer-in-solomon-islands"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "SPBD Solomon Islands",
+    "text": "A microfinance provider that lends to women and helps them start, grow and keep micro-businesses; over 400 of its members attended its first Solomon Islands Businesswomen Awards in Honiara in June 2025.",
+    "source": "SPBD, 2025",
+    "url": "https://spbdmicrofinance.com/historic-first-spbd-solomon-islands-businesswomen-awards/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Mselen",
+    "text": "The mobile money service of Solomon Islands Telekom, developed with the UN Capital Development Fund, which signs up rural agents for mobile top-ups, utility payments and bulk payments and trains women market vendors to use it.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/node/474456"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "86.6%",
+  "gap_text": "Of the electricity a person needs is missing: about 134 kWh a person a year, against the Living Line of 1,000.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": null,
+   "display": "Not measured",
+   "note": "No FAO measure of food insecurity is published for Solomon Islands",
+   "source": "FAO",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SB"
+  },
+  {
+   "name": "Water",
+   "value": 71.6,
+   "display": "71.6%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SB"
+  },
+  {
+   "name": "Shelter",
+   "value": 98.1,
+   "display": "98.1%",
+   "note": "City dwellers outside slums; 2% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=SB"
+  },
+  {
+   "name": "Energy",
+   "value": 13.4,
+   "display": "13.4",
+   "note": "About 134 kWh of electricity a person a year, against the Living Line of 1,000; 14% cook with clean fuels (2024)",
+   "source": "Ember, 2024",
+   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+  },
+  {
+   "name": "Education",
+   "value": 57.8,
+   "display": "57.8",
+   "note": "57.8% of young people complete lower secondary school",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SB"
+  },
+  {
+   "name": "Health",
+   "value": 47.0,
+   "display": "47",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SLB"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 37.1,
+   "display": "37.1%",
+   "note": "Above US$4.20 a day; 62.9% live below it, dated",
+   "source": "World Bank, 2012",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=SB"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-26",
+   "label": "26 Nov 2026",
+   "title": "World Bank approves US$38 million expansion of Solomon Islands roads project",
+   "highlight": "US$38 million",
+   "url": "https://www.tavulinews.com.sb/world-bank-38-million-solomon-islands-roads-project/",
+   "source": "Tavuli News",
+   "dn": 60,
+   "dn_title": "Solomon Islands adds US$38 million to its roads and airstrips programme",
+   "dn_figure": "US$38m"
+  },
+  {
+   "date": "2026-11-09",
+   "label": "9 Nov 2026",
+   "title": "Australia Gives Further SBD$100 Million in Budget Support to Solomon Islands",
+   "highlight": "SBD$100 Million",
+   "url": "https://solomontimes.com/news/australia-gives-further-sbd100-million-in-budget-support-to-solomon-islands/13390",
+   "source": "Solomon Times"
+  },
+  {
+   "date": "2026-07-27",
+   "label": "27 Jul 2026",
+   "title": "Signing of Japanese ODA Loan Agreement with Solomon Islands: Contributing to promote the economic stabilisation and development efforts of Solomon Islands through strengthening fiscal and economic resilience",
+   "highlight": "",
+   "url": "https://www.jica.go.jp/english/information/press/2026/20260727_11.html",
+   "source": "Japan International Cooperation Agency"
+  },
+  {
+   "date": "2026-06-11",
+   "title": "World Bank Support to Help Solomon Islands Recover from Tropical Cyclone Maila",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/world-bank-support-to-help-solomon-islands-recover-from-tropical-cyclone-maila",
+   "source": "World Bank",
+   "label": "11 Jun 2026"
+  },
+  {
+   "date": "2026-04-30",
+   "title": "World Bank and Solomon Islands Forge Six-Year Partnership to Unlock New Sources of Growth and Jobs",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/30/-world-bank-and-solomon-islands-forge-six-year-partnership-to-unlock-new-sources-of-growth-and-jobs",
+   "source": "World Bank",
+   "label": "30 Apr 2026"
+  },
+  {
+   "date": "2025-09-08",
+   "label": "8 Sep 2025",
+   "title": "Global Gateway: European Union boosts Solomon Islands’ urban water supply and sanitation with SBD 226 million",
+   "highlight": "SBD 226 million",
+   "url": "https://www.eeas.europa.eu/delegations/fiji/global-gateway-european-union-boosts-solomon-islands%E2%80%99-urban-water-supply-and-sanitation-sbd-226_en",
+   "source": "European External Action Service"
+  },
+  {
+   "date": "2024-12-11",
+   "label": "11 Dec 2024",
+   "title": "ADB, Solomon Islands Sign $30 Million Loan to Improve Fiscal Sustainability, Climate Change Resilience",
+   "highlight": "$30 Million",
+   "url": "https://www.adb.org/news/adb-solomon-islands-sign-30-million-loan-improve-fiscal-sustainability-climate-change",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2024-12-11",
+   "label": "11 Dec 2024",
+   "title": "ADB Boosts Support for Solomon Islands to Develop Climate-Resilient Water, Sanitation",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-boosts-support-solomon-islands-develop-climate-resilient-water-sanitation",
+   "source": "Asian Development Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-21T04:26Z",
+ "reviewed": "2026-11-26T07:31Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/sb.svg",
+   "alt": "The flag of Solomon Islands: divided diagonally by a thin yellow stripe from the lower hoist to the upper fly, blue above with five white stars in the upper hoist, green below",
+   "flag": true
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The crocodile and the shark",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/solomon-islands-crocodile-shark.svg",
+   "alt": "A crocodile above a shark, from the coat of arms, engraved in gold on deep teal",
+   "source": "Central Bank of Solomon Islands, 2026",
+   "url": "https://www.cbsi.com.sb/financial-stability/currency-management/solomon-islands-dollar"
+  },
+  {
+   "kicker": "To Lead is to Serve",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/solomon-islands-motto.svg",
+   "alt": "A motto scroll curving upward at both ends, with forked tails, for the national motto “To Lead is to Serve”, engraved in gold on deep teal",
+   "source": "Prime Minister of Solomon Islands, Independence address, 2026",
+   "url": "https://solomons.gov.sb/wp-content/uploads/2026/07/PMs-48TH-ANNIVERSARY-SPEECH.pdf"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "God Save our Solomon Islands",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/solomon-islands-anthem.svg",
+   "alt": "An open book of music, its pages ruled with staves, with notes rising above it, for “God Save our Solomon Islands”, the national anthem, engraved in gold on deep teal",
+   "source": "Solomon Islands Government, 2026",
+   "url": "https://solomons.gov.sb/wp-content/uploads/2026/06/Kings-Birthday-Prgram-2026-Booklet-Final.pdf"
+  },
+  {
+   "kicker": "1978",
+   "title": "7 July",
+   "mark": "7"
+  }
+ ],
+ "brief": {
+  "about": "The Solomon Islands Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Solomon Islands Blueprint · In brief",
+  "heading": "Finance for power and resilience. Energy furthest from reach.",
+  "text": "Solomon Islands finances its development with its partners. On 6 April 2017 the Green Climate Fund approved US$86 million for the Tina River hydropower project, and on 11 June 2026 the World Bank announced it had released US$5 million from a Catastrophe-Deferred Drawdown Option approved in 2023, after Tropical Cyclone Maila. Of the BASE standards, water reaches 71.6% of the people, who use at least basic drinking water (2024). Energy is furthest from reach: only 14% of the people cook with clean fuels and technologies (2024). The Blueprint: finance built on the nation’s fresh water and forest, raised with the partners that already back it, could bring clean power and clean cooking to every home.",
+  "link": {
+   "text": "The Data Room for Solomon Islands",
+   "url": "https://perfectnations.com/blueprints/solomon-islands/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Green Climate Fund, 2017 (US$86 million approved on 6 April 2017 for the Tina River Hydropower Development Project)",
+    "url": "https://www.greenclimate.fund/project/fp044"
+   },
+   {
+    "text": "World Bank, 2026 (US$5 million released from a Catastrophe-Deferred Drawdown Option approved in 2023, after Tropical Cyclone Maila)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/world-bank-support-to-help-solomon-islands-recover-from-tropical-cyclone-maila"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (71.6% use at least basic drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SB"
+   },
+   {
+    "text": "WHO, via the World Bank, 2024 (14% have access to clean fuels and technologies for cooking)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SB"
+   }
+  ],
+  "checked": "2026-12-24"
+ }
+}

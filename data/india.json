@@ -1,0 +1,1455 @@
+{
+  "nation": "India",
+  "page_version": "9.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Ananya Rao",
+    "role": "Nation Steward of India"
+  },
+  "population": 1463865525,
+  "hero": {
+    "lead": "A nation of 1.46 billion that has brought electricity to almost every citizen and installed 171 GW of solar, while more than half its children, at the last national count, could not read a simple text by the age of ten.",
+    "stats": [
+      {
+        "value": "171 GW",
+        "label": "Solar installed, September 2026"
+      },
+      {
+        "value": "99.9%",
+        "label": "Of people with electricity, 2024"
+      },
+      {
+        "value": "INR 15,000 cr",
+        "label": "Green bonds scheduled, Oct 2026 to Jan 2027"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "A green bond debut, then rooftop solar.",
+    "record": [
+      {
+        "value": "55.6%",
+        "money": false,
+        "text": "Debt-to-GDP ratio, budget estimate 2026-27; 56.1% in the revised estimate for 2025-26",
+        "source": "PIB, Union Budget 2026-27",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+      },
+      {
+        "value": "INR 17.2 lakh cr",
+        "money": true,
+        "text": "Gross market borrowing planned for 2026-27",
+        "source": "PIB, Union Budget 2026-27",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+      },
+      {
+        "value": "INR 15,000 cr",
+        "money": true,
+        "text": "Sovereign green bonds scheduled, five 30-year auctions, October 2026 to January 2027",
+        "source": "RBI, 2026",
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63668"
+      },
+      {
+        "value": "7.6539%",
+        "money": false,
+        "text": "Cut-off yield on the 7.50% green bond due 2056, auctioned 1 October 2026",
+        "source": "RBI, 2026",
+        "url": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=63708"
+      },
+      {
+        "value": "$1.5B",
+        "money": true,
+        "text": "World Bank low-carbon energy policy financing, June 2024",
+        "source": "World Bank, 2024",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181195"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "7.50% GOI Sovereign Green Bond 2056",
+        "detail": "Auctioned 1 October 2026 · 30-year · cut-off yield 7.6539%",
+        "amount": "INR 3,000 cr",
+        "money": true,
+        "note": "Notified amount; cut-off price INR 98.20",
+        "text": "The first of five 30-year green auctions in the second half of the fiscal year, for projects that cut emissions.",
+        "by": [
+          "Reserve Bank of India",
+          "Government of India"
+        ],
+        "url": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=63708"
+      },
+      {
+        "cat": "govt",
+        "status": "Scheduled",
+        "tone": "annual",
+        "name": "Sovereign Green Bonds, H2 2026-27 calendar",
+        "detail": "Weeks of 28 Sep, 26 Oct, 23 Nov, 21 Dec 2026 and 18 Jan 2027 · Second auction notified for 30 October 2026",
+        "amount": "INR 15,000 cr",
+        "money": true,
+        "note": "Five auctions of INR 3,000 crore, 30-year",
+        "text": "Set in the issuance calendar for October 2026 to March 2027. The total is the sum of the five auctions; the release does not state it.",
+        "by": [
+          "Reserve Bank of India"
+        ],
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63668"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sovereign Green Bonds, first issuance",
+        "detail": "Auctioned 25 January and 9 February 2023 · 7.10% GOI SGrB 2028 (ISIN IN0020220136), issued 27 January 2023, due 27 January 2028, ₹8,000 crore outstanding · 7.29% GOI SGrB 2033 (ISIN IN0020220144), issued 27 January 2023, due 27 January 2033, ₹8,000 crore outstanding",
+        "amount": "INR 16,000 cr",
+        "money": true,
+        "note": "Four tranches of INR 4,000 crore, five- and ten-year. ISINs, issue and maturity dates and amounts outstanding from the Reserve Bank of India’s list of Government of India securities outstanding as on 7 December 2026: https://rbidocs.rbi.org.in/rdocs/Content/PDFs/OS_GS_L2014.PDF. Status moved from Completed to Issued on 23 December 2026, as both bonds are outstanding",
+        "text": "India’s first sovereign green bonds, issued by the Reserve Bank for the Government, with 5% reserved for retail investors.",
+        "by": [
+          "Reserve Bank of India",
+          "Government of India"
+        ],
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55004"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "7.25% GOI Sovereign Green Bond 2028",
+        "detail": "Reserve Bank of India for the Government of India · new five-year sovereign green bond, notified 6 November 2023 · auctioned 10 November 2023 · issued 13 November 2023 · due 13 November 2028 · coupon 7.25% · ISIN IN0020230143",
+        "amount": "₹5,000 crore",
+        "money": true,
+        "note": "Notified amount in the Reserve Bank’s press release 2023-2024/1252 of 6 November 2023 (https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=56702); the list of securities outstanding as on 7 December 2026 shows 5,000 (₹ crore) outstanding, with the coupon, ISIN and dates. Added to the refinancing wall on 23 December 2026, not on record before",
+        "text": "India’s second five-year sovereign green bond, issued by the Reserve Bank for the Government, for public projects that cut emissions.",
+        "by": [
+          "Reserve Bank of India",
+          "Government of India"
+        ],
+        "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/OS_GS_L2014.PDF"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "IRFC green notes due 2027",
+        "detail": "issued December 2017 (‘Reg-S Bonds Green Bond 1st Series’) · Indian Railway Finance Corporation, state-owned · green Reg-S unsecured fixed rate notes · coupon 3.835% payable semi-annually · ten years from the deemed date of allotment · due 13 December 2027 · no lead managers named",
+        "amount": "U.S.$500,000,000",
+        "money": true,
+        "note": "Terms from the table of external commercial borrowings (as of 30 September 2019) in IRFC’s offering circular for its Global Medium Term Note Programme, dated 20 January 2020, on the London Stock Exchange. The London Stock Exchange announced the bond’s listing on its International Securities Market on 6 December 2017 (lseg.com, named without a link). Added to the refinancing wall on 23 December 2026, not on record before",
+        "text": "The first green bond of Indian Railway Finance Corporation, the state-owned financier of Indian Railways, sold to international investors.",
+        "by": [
+          "Indian Railway Finance Corporation"
+        ],
+        "url": "https://www.rns-pdf.londonstockexchange.com/rns/6598C_1-2020-2-11.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Invested",
+        "tone": "active",
+        "name": "Lok Capital Fund V: IFC equity",
+        "detail": "IFC project 52979 · disclosed 6 July 2026 · approved 4 November 2026 · signed 13 November 2026 · invested 10 December 2026 · equity of up to US$20 million and a co-investment envelope of up to US$20 million · the fund seeks up to US$250 million",
+        "amount": "US$40.0 million",
+        "money": true,
+        "note": "Growth capital for financial services and climate enterprises",
+        "text": "An IFC equity commitment to Lok Capital Fund V, a private equity fund managed by Lok Capital that provides growth capital to financial services firms and to climate and sustainability enterprises in India. It serves the livelihood standard through financial services, and the energy standard through its climate investments.",
+        "by": [
+          "IFC",
+          "Lok Capital"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/52979/lok-fund-v"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Solar Rooftops for Households Program",
+        "detail": "Approved 9 July 2026 · IBRD $820M · Clean Technology Fund $60M · Livable Planet Fund grant $10M",
+        "amount": "$890M",
+        "money": true,
+        "note": "Supports PM Surya Ghar: Muft Bijli Yojana; $4.2 billion of private loans expected",
+        "text": "World Bank finance for rooftop solar on 10 million rural and urban homes under PM Surya Ghar: Muft Bijli Yojana, to cut household power bills and build local manufacturing. It is expected to mobilise $4.2 billion of private commercial loans for installations. It serves the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/09/world-bank-supports-india-s-solar-rooftop-program-to-boost-clean-energy-create-jobs-and-unlock-private-capital"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "South Asia Growth Fund IV (GEF Capital Partners): IFC equity",
+        "detail": "IFC project 51617 · disclosed 13 February 2026 · approved 9 July 2026 · signed 21 July 2026 · equity of up to US$75 million and a co-investment envelope of up to US$50 million · fund target US$600 million · pending disbursement",
+        "amount": "US$125.0 million",
+        "money": true,
+        "note": "Growth equity for climate companies in India",
+        "text": "An IFC equity commitment to South Asia Growth Fund IV, a private equity fund managed by GEF Capital Partners that invests growth capital in mid-market climate companies in India, and opportunistically in Southeast Asia. Its sectors include the energy transition, food and agriculture, water and wastewater, and clean transportation and smart cities, which bear on the energy, water and food standards.",
+        "by": [
+          "IFC",
+          "GEF Capital Partners"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51617/gef-sagf-iv"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Boosting Job Creation in the Private Sector Development Policy Financing",
+        "detail": "Approved 18 June 2026 · IBRD · Project P517201",
+        "amount": "$1.5B",
+        "money": true,
+        "note": "Budget support for private-sector jobs",
+        "text": "World Bank budget support for reforms to the business environment, trade and investment openness, and the mobilisation of private capital, with better finance for small firms and women-owned enterprises. It is aimed at jobs for the 11 million young people who enter the labour market each year, for livelihood.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/18/world-bank-group-provides-new-financing-in-support-of-india-s-reform-program-to-boost-growth-and-jobs"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Rajasthan Highway Modernization Project",
+        "detail": "Approved 10 April 2026 · IBRD",
+        "amount": "$225M",
+        "money": true,
+        "note": "About 800 km of state highways",
+        "text": "Upgrades and maintains about 800 km of Rajasthan’s highways, strengthens road safety and traffic enforcement, and turns the state highway authority into a service-oriented agency. It serves livelihood, by connecting people to markets and work.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/04/13/india-world-bank-approves-new-financing-to-stimulate-jobs-improve-connectivity-and-road-safety-in-rajasthan"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Resilient Action for Development and Disaster Recovery Himachal Pradesh Project",
+        "detail": "Approved 10 February 2026",
+        "amount": "$245M",
+        "money": true,
+        "note": "Recovery after extreme weather; 2.3 million people",
+        "text": "Rebuilds after disasters in Himachal Pradesh: more than 250 bridges, roads and footbridges rehabilitated, stronger early warning systems, and support for community-owned businesses and jobs. It is to benefit 2.3 million people.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU)",
+        "detail": "Approved 2 February 2026 · Co-prepared with the Asian Development Bank",
+        "amount": "$830M",
+        "money": true,
+        "note": "More than one million better-skilled workers a year",
+        "text": "Upgrades India’s Industrial Training Institutes so that training matches what employers need, in a hub-and-spoke model. It aims at more than one million better-skilled workers a year, with at least a quarter of ITI students women, and at least $680 million of private capital, for livelihood.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/02/02/world-bank-supports-india-s-ambitious-skills-program-to-better-prepare-youth-for-the-job-market"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "West Bengal Health System Reform Program",
+        "detail": "Announced January 2026 · IBRD · 16.5-year maturity, three-year grace period · Project P506976",
+        "amount": "$286M",
+        "money": true,
+        "note": "Care for more than 90 million people",
+        "text": "Personal health care for people over 30 across West Bengal, with digital tracking of hypertension and diabetes, climate-resilient health facilities, and maternal and adolescent health in five districts. It serves more than 90 million people, for the health standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/14/india-new-world-bank-financing-approved-to-increase-access-to-better-quality-healthcare-for-more-than-90-million-people"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Assam Disaster Resilient Hill Roads Development Project",
+        "detail": "Approved 13 January 2026 · One of three Assam projects, $680M in all",
+        "amount": "$350M",
+        "money": true,
+        "note": "Climate-resilient roads in the hills",
+        "text": "Builds climate-resilient roads and transport hubs in Assam’s hill districts, opening rural access to markets, jobs and services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Assam: School Education and Adolescent Wellbeing Project",
+        "detail": "Approved 13 January 2026 · One of three Assam projects, $680M in all",
+        "amount": "$250M",
+        "money": true,
+        "note": "Primary learning and climate-resilient schools",
+        "text": "Improves learning in primary schools, gives adolescents life-skills training and builds climate-resilient schools in Assam. Education is the standard that sets India’s Coverage.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Assam Governance and Service Delivery Program",
+        "detail": "Approved 13 January 2026 · One of three Assam projects, $680M in all",
+        "amount": "$80M",
+        "money": true,
+        "note": "Public finance and state data systems",
+        "text": "Strengthens public financial management, administrative services and the state’s data systems in Assam.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Punjab Outcomes-Acceleration in School Education Operation (POISE)",
+        "detail": "Approved 25 November 2025 · IBRD · 19-year maturity, five-year grace period",
+        "amount": "$286M",
+        "money": true,
+        "note": "About 1.3 million primary and 2.2 million secondary students",
+        "text": "Improves the quality of school education in Punjab, using technology to track learning outcomes and adding computer labs, tablets and projectors, with a focus on science and mathematics. It reaches about 1.3 million primary students, more than 2.2 million secondary students and 592,000 children in early childhood education. It serves the education standard, which sets India’s Coverage.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/25/india-world-bank-approves-two-projects-to-improve-learning-outcomes-and-increase-farmers-incomes-using-digital-solutions"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Maharashtra Project on Climate Resilient Agriculture, Phase II (POCRA II)",
+        "detail": "Approved 25 November 2025 · IBRD · 24-year maturity, six-year grace period",
+        "amount": "$490M",
+        "money": true,
+        "note": "More than 2 million small and marginal farmers in 21 districts",
+        "text": "Brings digital precision farming to more than 2 million small and marginal farmers in 21 districts of Maharashtra, 290,000 of them women, to improve crop productivity, soil health, nutrient management and water-use efficiency. It aims to raise smallholder incomes by 30 percent. It serves the food and livelihood standards.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/25/india-world-bank-approves-two-projects-to-improve-learning-outcomes-and-increase-farmers-incomes-using-digital-solutions"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Uttar Pradesh Agriculture Growth and Rural Enterprise Ecosystem Strengthening",
+        "detail": "Approved 12 December 2024 · Investment project financing",
+        "amount": "$325.1M",
+        "money": true,
+        "note": "Farm value chains for smallholders",
+        "text": "Develops inclusive, resilient agricultural value chains and enterprises for smallholders in selected districts.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178253"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Maharashtra Strengthening Institutional Capabilities in Districts",
+        "detail": "Approved 3 December 2024 · Program-for-Results",
+        "amount": "$188.3M",
+        "money": true,
+        "note": "District-led growth",
+        "text": "Strengthens institutional capacity, services and data systems for district-led inclusive growth.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181463"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Enhancing Landscape and Ecosystem Management (ELEMENT)",
+        "detail": "Approved 25 November 2024 · Investment project financing",
+        "amount": "$225.5M",
+        "money": true,
+        "note": "Tripura and Nagaland",
+        "text": "Improves landscape management and the benefits for forest-dependent communities.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179935"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Kerala Climate Resilient Agri-Value Chain Modernization (KERA)",
+        "detail": "Approved 31 October 2024 · Investment project financing",
+        "amount": "$200M",
+        "money": true,
+        "note": "Smallholder agriculture",
+        "text": "Promotes the resilient commercialisation of Kerala’s agriculture for smallholder farmers.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178254"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Second Low-Carbon Energy Programmatic Development Policy Financing",
+        "detail": "Approved 28 June 2024 · Development policy lending",
+        "amount": "$1.5B",
+        "money": true,
+        "note": "Budget support for low-carbon energy",
+        "text": "To accelerate the development of low-carbon energy in India.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181195"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Skills for Human Development in Maharashtra (DAKSH)",
+        "detail": "Approved 22 May 2024 · Program-for-Results",
+        "amount": "$195M",
+        "money": true,
+        "note": "Skills and productivity",
+        "text": "Enhances labour market readiness and productivity through skills development.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177965"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Uttarakhand Disaster Preparedness and Resilience Project",
+        "detail": "Approved 1 April 2024 · Investment project financing",
+        "amount": "$135M",
+        "money": true,
+        "note": "Climate and disaster resilience",
+        "text": "Improves the resilience of key public infrastructure and strengthens emergency response, including for fires.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179749"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Assam Resilient Rural Bridges Program",
+        "detail": "Approved 1 March 2024 · Program-for-Results",
+        "amount": "$452M",
+        "money": true,
+        "note": "Rural connectivity",
+        "text": "Builds green, inclusive and resilient rural connectivity in Assam and strengthens road and bridge management.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178581"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Tamil Nadu Climate Resilient Urban Development Program",
+        "detail": "Approved 21 December 2023 · Program-for-Results",
+        "amount": "$300M",
+        "money": true,
+        "note": "Urban services",
+        "text": "Improves access to climate-resilient urban services and strengthens urban governance.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179189"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Mitigation On-lending Program: National Bank for Financing Infrastructure and Development",
+        "detail": "Approved 5 November 2026 · Non-sovereign · Borrower NaBFID",
+        "amount": "$300M",
+        "money": true,
+        "note": "On-lending for climate mitigation investments",
+        "text": "An AIIB loan to the National Bank for Financing Infrastructure and Development, to increase the finance available for climate mitigation investments as India moves to a low-carbon economy. It is non-sovereign: it carries no guarantee from the Government of India.",
+        "by": [
+          "AIIB",
+          "NaBFID"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/india-climate-mitigation-on-lending-program-national-bank-for-financing-infrastructure-and-development.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Puducherry Integrated Urban Livability Improvement Project",
+        "detail": "Approved 30 October 2026 · Loan",
+        "amount": "$139.55M",
+        "money": true,
+        "note": "Water, sewers and drains for more than 320,000 people",
+        "text": "Upgrades water supply, builds new sewer networks and rehabilitates drainage in Puducherry, for more than 320,000 people. It serves the water and shelter standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-139-55-million-loan-enhance-urban-services-puducherry-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Mitigation On-lending Program: National Bank for Agriculture and Rural Development",
+        "detail": "Approved 26 September 2026 · Non-sovereign · Up to $200M · Borrower NABARD",
+        "amount": "$200M",
+        "money": true,
+        "note": "On-lending for climate mitigation investments",
+        "text": "An AIIB loan of up to $200 million to NABARD, to increase the finance available for climate mitigation investments as India moves to a low-carbon economy. It is non-sovereign: it carries no guarantee from the Government of India.",
+        "by": [
+          "AIIB",
+          "NABARD"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/india-climate-mitigation-on-lending-program---national-bank-for-agriculture-and-rural-development.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Mitigation On-lending Program: India Infrastructure Finance Company Limited",
+        "detail": "Approved 26 September 2026 · Non-sovereign · Senior debt · Borrower IIFCL",
+        "amount": "$200M",
+        "money": true,
+        "note": "Renewable energy, storage, sustainable aviation fuel and EV infrastructure",
+        "text": "An AIIB loan to IIFCL, a government-owned development finance institution, for on-lending to climate mitigation subprojects such as renewable energy, energy storage, sustainable aviation fuel and charging infrastructure for electric vehicles. It is non-sovereign: it carries no guarantee from the Government of India. It serves the energy standard.",
+        "by": [
+          "AIIB",
+          "IIFCL"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/india-climate-mitigation-on-lending-program-india-infrastructure-finance-company-limited.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Urban Transformation and Investment Program",
+        "detail": "Approved 28 July 2026 · Loan, with $3M of technical assistance",
+        "amount": "$1B",
+        "money": true,
+        "note": "Supports India’s Urban Challenge Fund",
+        "text": "Supports the Urban Challenge Fund and reforms to city institutions and finances: resilient urban regeneration, transit-oriented development, municipal bonds and digital governance.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-1-billion-loan-support-sustainable-growth-and-resilience-india-cities"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Affordable and Inclusive Rooftop Solar Systems Development Program, Subprogram 2",
+        "detail": "Approved 28 July 2026 · Loan",
+        "amount": "$850M",
+        "money": true,
+        "note": "At least 3.5 million household rooftop systems",
+        "text": "Finances at least 3.5 million household rooftop solar installations under PM Surya Ghar: Muft Bijli Yojana, with digital application and monitoring systems and the participation of distribution companies. It serves the energy standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-850-million-loan-accelerate-affordable-rooftop-solar-adoption-households-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Program for Growth, Resilience, Energy Security and Sustainability",
+        "detail": "Approved 16 July 2026 · Sovereign",
+        "amount": "$1B",
+        "money": true,
+        "note": "Trade, energy and food security measures",
+        "text": "AIIB support for short-term policy measures on trade resilience, energy and LPG supply, food security, fertilizer support for farmers and rural employment.",
+        "by": [
+          "AIIB"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/india-program-for-growth-resilience-energy-security-and-sustainability.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Chennai Climate-Resilient Water Security and Sewerage Project",
+        "detail": "Approved 3 July 2026 · Loan",
+        "amount": "$230M",
+        "money": true,
+        "note": "Water and sewerage for about 4.5 million people",
+        "text": "Lays more than 170 km of water and sewer lines and upgrades seven water and 38 sewer pumping stations in Greater Chennai, for about 4.5 million people. It serves the water and shelter standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-230-million-loan-modernize-water-supply-and-sanitation-chennai-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Strengthening Karnataka Public Schools Program",
+        "detail": "Approved 1 July 2026 · Loan in yen",
+        "amount": "$182.89M",
+        "money": true,
+        "note": "500 public school clusters; more than one million students",
+        "text": "Creates 500 integrated public school clusters, from pre-primary to secondary, with better teaching, curriculum, assessment and STEAM learning. It aims to reach more than one million students, for the education standard that sets India’s Coverage.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-182-89-million-loan-strengthen-public-school-system-karnataka-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Inclusive and Sustainable Bamboo Value Chain Development in Northeast India",
+        "detail": "Approved 25 June 2026 · Small expenditure financing facility · Six northeastern states",
+        "amount": "$42.2M",
+        "money": true,
+        "note": "Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura",
+        "text": "Finances community projects to grow, use and manage bamboo, and strengthens its cultivation, production and marketing in six northeastern states, with at least one women-led manufacturing facility in each. It gives rural households income that depends less on crops exposed to natural hazards. It serves the livelihood standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-42-2-million-loan-boost-bamboo-industry-india-northeast-region"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Resilient Brahmaputra Flood and Riverbank Erosion Risk Management, additional financing",
+        "detail": "Approved 10 February 2026 · Loan · Adds to the $200M project approved in October 2023",
+        "amount": "$182M",
+        "money": true,
+        "note": "63.5 km of riverbank protection; about 600,000 rural residents",
+        "text": "Extends flood and riverbank erosion management to four more reaches of the Brahmaputra in Assam: 63.5 km of riverbank protection, stronger embankments, wetland restoration, flood forecasting and early warning. About 600,000 rural residents benefit, with livelihood support for women and young people. It protects homes, farms and livelihoods against floods.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-182-million-loan-scale-flood-and-erosion-management-along-brahmaputra-assam"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Affordable and Inclusive Rooftop Solar Systems Development Program, Subprogram 1",
+        "detail": "Approved 2 December 2025 · Policy-based loan · With $3M of technical assistance",
+        "amount": "$650M",
+        "money": true,
+        "note": "Backs PM Surya Ghar: Muft Bijli Yojana, 10 million households by 2027",
+        "text": "ADB policy-based lending for the national scheme that subsidises rooftop solar for homes, up to 3 kW. It supports reforms such as uniform quality standards, collateral-free low-interest loans for low- and middle-income households and model solar villages, towards 10 million households by 2027. It serves the energy standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-650-million-loan-accelerate-rooftop-solar-adoption-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Upgrading Industrial Training Institutes (PM-SETU)",
+        "detail": "Approved 28 November 2025 · Loan, co-financed with the World Bank",
+        "amount": "$846M",
+        "money": true,
+        "note": "650 ITIs in 12 states; at least 1.3 million young people",
+        "text": "Modernises 650 Industrial Training Institutes in 12 states and turns five National Skill Training Institutes into advanced centres for trainers, to improve the employability of at least 1.3 million young people, for livelihood.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-846-million-loan-boost-skills-and-employability-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Integrated Ecotourism and Sustainable Agri-Based Livelihood Development in Meghalaya Project",
+        "detail": "Approved 27 November 2025 · Loan · With a $1M technical assistance grant",
+        "amount": "$77M",
+        "money": true,
+        "note": "More than 8,000 local people; 25,000 hectares of community forest restored",
+        "text": "Builds nature-based tourism facilities and markets for crafts and farm produce in Meghalaya, restores 25,000 hectares of community forest through payments for ecosystem services, and supports climate-smart farming with drip irrigation. More than 8,000 local people benefit, with a focus on women leading enterprises, farmers’ organisations and tourism cooperatives. It serves the livelihood and food standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-77-million-loan-boost-ecotourism-resilient-livelihoods-meghalaya-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Assam State Tertiary Health Care Augmentation Project",
+        "detail": "Approved 26 November 2025 · Loan",
+        "amount": "$398.8M",
+        "money": true,
+        "note": "Three medical college hospitals",
+        "text": "Turns Gauhati Medical College and Hospital into a super-specialty facility, upgrades the Assam and Silchar medical college hospitals and improves medical education, for the health standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-398-million-loan-strengthen-healthcare-and-medical-education-assam-india"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Assam Urban Sector Development Project",
+        "detail": "Approval announced 31 August 2025 · Loan",
+        "amount": "$125M",
+        "money": true,
+        "note": "Continuous metered water for about 360,000 residents",
+        "text": "Builds six water treatment plants, 72 million litres a day in all, and 800 km of pipes for continuous metered water in six district headquarters, and improves stormwater drainage in Guwahati. About 360,000 residents benefit. It serves the water standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-125-million-loan-boost-urban-infrastructure-assam-india"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "South Asia Growth Fund IV (GEF Capital Partners): JICA equity",
+        "detail": "Subscription agreement signed 16 November 2026 · signing ceremony in Mumbai, 26 November 2026 · expected to become a Private Sector Investment Finance project · alongside private investors and development finance institutions including IFC",
+        "amount": "USD 45 million",
+        "money": true,
+        "note": "Equity for climate mitigation and adaptation businesses",
+        "text": "A JICA equity investment in South Asia Growth Fund IV, managed by GEF Capital Partners, to finance companies in climate change mitigation and adaptation in India, among them renewable energy, electric vehicles and energy efficiency. It serves the energy standard.",
+        "by": [
+          "JICA",
+          "GEF Capital Partners"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2026/20261126_11.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Committed",
+        "tone": "active",
+        "name": "South Asia Growth Fund IV (GEF Capital Partners): Swedfund commitment",
+        "detail": "Announced 21 October 2026 · part of an expected first close · fund target USD 600 million",
+        "amount": "USD 35 million",
+        "money": true,
+        "note": "Growth-stage climate companies in India",
+        "text": "A Swedfund investment in South Asia Growth Fund IV, a private equity fund managed by GEF Capital Partners, for growth-stage companies in India in the renewable energy value chain, water management and sustainable agriculture. It serves the energy, water and food standards.",
+        "by": [
+          "Swedfund",
+          "GEF Capital Partners"
+        ],
+        "url": "https://www.mynewsdesk.com/swedfund/pressreleases/swedfund-invests-usd-35-million-to-accelerate-climate-action-and-resilience-in-india-3473670"
+      },
+      {
+        "cat": "bilat",
+        "status": "Approved",
+        "tone": "active",
+        "name": "South Asia Growth Fund IV (GEF Capital Partners): FMO commitment",
+        "detail": "FMO project 66439 · published 1 June 2026 · effective 23 September 2026 · private equity fund investment in growth equity and quasi-equity",
+        "amount": "USD 20.00 million",
+        "money": true,
+        "note": "Climate adaptation and mitigation in India",
+        "text": "An FMO commitment to South Asia Growth Fund IV, the successor to South Asia Growth Funds II and III, for climate adaptation and mitigation companies in India, including the renewable energy supply chain, agri-tech, water management and clean transport. It serves the energy, water and food standards.",
+        "by": [
+          "FMO"
+        ],
+        "url": "https://www.fmo.nl/project-detail/66439"
+      },
+      {
+        "cat": "bilat",
+        "status": "In contracting",
+        "tone": "pipeline",
+        "name": "Lok Capital Fund V: FMO commitment",
+        "detail": "FMO project 66787 · published 13 July 2026 · investment in contracting phase · FMO intends to commit at the first close · the fund will invest in 10 to 12 companies across financial institutions and climate and sustainability",
+        "amount": "USD 15.00 million",
+        "money": true,
+        "note": "Early- to growth-stage companies in India",
+        "text": "An FMO commitment, in contracting, to Lok Capital V, the fifth fund managed by Lok Capital, which will invest in early- to growth-stage companies in India, mostly in financial services and the rest in climate and sustainability. It serves the livelihood standard through financial services, and the energy standard through its climate investments.",
+        "by": [
+          "FMO",
+          "Lok Capital"
+        ],
+        "url": "https://www.fmo.nl/project-detail/66787"
+      },
+      {
+        "cat": "bilat",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Lok Capital Fund IV: FMO commitment",
+        "detail": "FMO project 61525 · published 13 September 2022 · effective 15 December 2022 · approved investment · private equity fund",
+        "amount": "USD 20.00 million",
+        "money": true,
+        "note": "Financial services, FinTech, AgriTech, HealthTech and ClimateTech",
+        "text": "An FMO commitment to Lok Capital IV, the fourth India-focused private equity fund raised by Lok Capital, which invests growth equity in financial services and FinTech companies and earlier-stage AgriTech, HealthTech and ClimateTech companies. It serves the livelihood standard, with the food, health and energy standards through its earlier-stage companies.",
+        "by": [
+          "FMO",
+          "Lok Capital"
+        ],
+        "url": "https://www.fmo.nl/project-detail/61525"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "CleanMax inaugural listed bond, with IFC",
+        "detail": "approved 15 September 2026 · signed 22 September 2026 · invested 28 September 2026 (IFC project 53725) · IFC investment of up to INR 1,900 mn in a INR 25,000 mn bond of Clean Max Enviro Energy Solutions Limited, its inaugural listed bond issuance · for new renewable energy projects and/or repayment of existing project debt",
+        "amount": "INR 25,000 mn bond; IFC up to INR 1,900 mn",
+        "money": true,
+        "note": "The page lists IFC’s investment as 39.93 million (USD), indicative, and gives no coupon, tenor or arranger. First projects named on IFC’s environmental and social review page: 450 MWdc solar at Bikaner IV (Rajasthan), 68 MW solar at Jagalur (Karnataka) and a 50 MW wind-solar hybrid at Honawad (Karnataka)",
+        "text": "IFC anchors the first listed bond of CleanMax, an Indian renewable energy company serving commercial and industrial customers, to build new solar and wind projects or refinance existing project debt. It serves the energy standard.",
+        "by": [
+          "IFC",
+          "Clean Max Enviro Energy Solutions"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/53725/clean-max-bond"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "LEAP 2 loan to AM Green Ammonia",
+        "detail": "Approved 15 October 2026 · private sector · first ACCEL investment",
+        "amount": "$100M",
+        "money": true,
+        "note": "Not sovereign borrowing; does not add to public debt",
+        "text": "Finances one of the world’s largest green ammonia plants, about 1.1 million tons a year, from a fund financed by JICA and administered by ADB.",
+        "by": [
+          "Asian Development Bank",
+          "JICA"
+        ],
+        "url": "https://www.adb.org/news/adb-japan-back-one-world-largest-green-ammonia-plants-first-accel-investment"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Equity investment in Hygenco",
+        "detail": "Definitive agreements signed 5 June 2026 · IFC about $25M · With Siemens Financial Services and Fullerton Carbon Action Fund",
+        "amount": "$105M",
+        "money": true,
+        "note": "Green hydrogen and green ammonia plants",
+        "text": "An equity round co-led by IFC for Hygenco, which develops, builds, owns and runs commercial green hydrogen and green ammonia plants in India and operates two today.",
+        "by": [
+          "IFC",
+          "Siemens Financial Services",
+          "Fullerton Carbon Action Fund"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/hygenco-signs-definitive-agreements-for-us-105-million-equity-investment"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Shriram Sustainable On-Lending Facility II",
+        "detail": "Approved 28 January 2026 · Non-sovereign · Includes up to $100M of private direct mobilisation",
+        "amount": "$250M",
+        "money": true,
+        "note": "Loans for low-emission vehicles and renewable energy",
+        "text": "AIIB finance for Shriram Finance to on-lend, mainly for the ownership of low-emission vehicles and for renewable energy infrastructure, to speed India’s move to a low-carbon economy. Up to $100 million of it is mobilised directly from private investors. It serves the energy standard.",
+        "by": [
+          "AIIB",
+          "Shriram Finance"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/india-shriram-sustainable-on-lending-facility-ii.html"
+      },
+      {
+        "cat": "impact",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Skills Outcomes Fund",
+        "detail": "MoU between the Ministry of Skill Development and Entrepreneurship and NSDC exchanged 15 July 2026 · Proposed corpus of approximately INR 530 crore · Government funding, CSR contributions and philanthropic capital · A second MoU, between NSDC and the British Asian India Foundation, develops the India Skills Outcomes Platform",
+        "amount": "INR 530 cr",
+        "money": true,
+        "note": "More than two lakh young people",
+        "text": "An outcomes-based financing platform within NSDC that releases funding only against independently verified milestones such as certification, placement and retention. The British Asian Trust, through the British Asian India Foundation, develops its platform. It serves the livelihood standard.",
+        "by": [
+          "British Asian Trust"
+        ],
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285084"
+      },
+      {
+        "cat": "impact",
+        "status": "Announced",
+        "tone": "granted",
+        "name": "HealthVaani for frontline health workers, Google.org funding to Wadhwani AI",
+        "detail": "Google.org funding to Wadhwani AI · announced 16 December 2025 · To pilot HealthVaani, a conversational assistant built on a large language model · For ASHA and Anganwadi workers · Launched with the Ministries of Health and Family Welfare and of Women and Child Development",
+        "amount": "$2.5 million",
+        "money": true,
+        "note": "A conversational assistant for India’s frontline health and nutrition workers",
+        "text": "$2.5 million in Google.org funding to Wadhwani AI to pilot HealthVaani, a conversational assistant built on a large language model for ASHA and Anganwadi workers, launched with India’s Ministries of Health and Family Welfare and of Women and Child Development. It goes to health, one of the BASE standards.",
+        "by": [
+          "Google.org"
+        ],
+        "url": "https://blog.google/intl/en-in/company-news/outreach-initiatives/powering-indias-ai-progress/"
+      },
+      {
+        "cat": "impact",
+        "status": "Announced",
+        "tone": "granted",
+        "name": "Garuda language model for agriculture, Google.org funding to Wadhwani AI",
+        "detail": "Google.org funding to Wadhwani AI · announced 16 December 2025 · To develop and deploy Garuda, a new Indian language model for agriculture · To power the AgriVaani app for farmers",
+        "amount": "$2 million",
+        "money": true,
+        "note": "Farm advice for farmers in Indian languages",
+        "text": "$2 million in Google.org funding to Wadhwani AI to develop and deploy Garuda, a new Indian language model for agriculture that will power the AgriVaani app for farmers. It goes to food and livelihood, two of the BASE standards.",
+        "by": [
+          "Google.org"
+        ],
+        "url": "https://blog.google/intl/en-in/company-news/outreach-initiatives/powering-indias-ai-progress/"
+      },
+      {
+        "cat": "impact",
+        "status": "Launched",
+        "tone": "active",
+        "name": "Skill Impact Bond",
+        "detail": "Launched 28 October 2021 · Four years · Outcome funders CIFF, HSBC India, JSW Foundation and Dubai Cares, convened by the British Asian Trust · Risk investors NSDC and the Michael & Susan Dell Foundation, US$4 million",
+        "amount": "$14.4M",
+        "money": true,
+        "note": "50,000 young people, 60% women and girls",
+        "text": "India’s first impact bond for skilling: risk investors finance the training up front, and outcome funders repay them only when young people find and keep jobs in retail, apparel, healthcare and logistics. It serves the livelihood standard.",
+        "by": [
+          "British Asian Trust",
+          "Children’s Investment Fund Foundation",
+          "HSBC",
+          "JSW Foundation",
+          "Dubai Cares",
+          "Michael & Susan Dell Foundation"
+        ],
+        "url": "https://www.britishasiantrust.org/latest-updates/news-events/british-asian-trust-collaborates-with-global-partners-to-launch-india-s-first-skill-impact-bond/"
+      },
+      {
+        "cat": "multi",
+        "status": "Issued",
+        "tone": "active",
+        "name": "MIGA guarantee for commercial loans to NaBFID",
+        "detail": "approved by the MIGA Board 25 November 2026 · issued 7 December 2026 (project 15717) · Non-Honoring of Financial Obligations by a State-Owned Enterprise (NHFO-SOE) guarantee, 95 percent cover for the loan principal and interest payments, including MIGA premia, on the non-shareholder loans of HSBC, J.P. Morgan, MUFG and Citibank to the National Bank for Financing Infrastructure and Development · tenor of up to 15 years · guarantee holders: Citibank N.A or any of its affiliates, MUFG Bank Ltd., JPMorgan Chase Bank, N.A, GIFT IFSC Banking Unit and The Hongkong and Shanghai Banking Corporation Limited · for renewable energy projects, including solar and battery energy storage systems",
+        "amount": "$1,544 million",
+        "money": true,
+        "note": "Guarantee amount as MIGA gives it in the project facts; the description reads “On December 7, 2026, MIGA issued a guarantee totaling US$1.54 billion” and “up to U$1,544 million in MIGA guarantees”. When disclosed on 16 September 2026 the page gave $1,672 million in the header and up to U$1,520 million in the description, on up to US$1,000 million of loans from lenders yet to be identified: https://www.miga.org/project/national-bank-financing-infrastructure-and-development. The MIGA press release on the deal could not be opened. Moved from Announced to Issued on 17 December 2026",
+        "text": "A MIGA guarantee on the loans of HSBC, J.P. Morgan, MUFG and Citibank to NaBFID, India’s state-owned development finance institution for infrastructure, for renewable energy, including solar power and battery storage. It serves the energy standard.",
+        "by": [
+          "MIGA",
+          "National Bank for Financing Infrastructure and Development",
+          "Citibank",
+          "HSBC",
+          "J.P. Morgan",
+          "MUFG Bank"
+        ],
+        "url": "https://www.miga.org/project/national-bank-financing-infrastructure-and-development-0"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "MIGA guarantee for commercial loans to IIFCL",
+        "detail": "announced 22 December 2026 · MIGA guarantees to Citi, HSBC and J.P. Morgan for a loan of up to $321.5 million to India Infrastructure Finance Company Limited (IIFCL), wholly government-owned · 15-year amortizing loan · cover for the non-honoring of financial obligations by a state-owned enterprise · proceeds refinance a portfolio of solar energy projects, replacing short-term bridge financing · lenders Citi, HSBC and J.P. Morgan · MIGA project 15620, disclosed 9 April 2026, status Proposed",
+        "amount": "$321.5 million",
+        "money": true,
+        "note": "Loan amount in MIGA’s press release of 22 December 2026, which gives no guarantee amount and no project number. MIGA’s project page (project 15620, disclosed 9 April 2026, still Proposed) gives $1000 million in its project facts and “up to $1,520 million in MIGA guarantees”, with 95 percent cover of principal and interest, including MIGA premia, on up to $1,000 million of non-shareholder loans, a tenor of up to 15 years, for solar, wind and hybrid solar-wind projects: https://www.miga.org/project/india-infrastructure-finance-company-limited. The figures are not added together. Terms and lenders added on 24 December 2026; found during the watch of 22 December, not on record before",
+        "text": "A MIGA guarantee that lets Citi, HSBC and J.P. Morgan lend IIFCL, India’s state-owned infrastructure finance company, up to $321.5 million over 15 years to refinance a portfolio of solar energy projects. It serves the energy standard.",
+        "by": [
+          "MIGA",
+          "IIFCL",
+          "Citi",
+          "HSBC",
+          "J.P. Morgan"
+        ],
+        "url": "https://www.miga.org/press-release/world-bank-group-global-banks-facilitate-financing-iifcl-mobilize-international"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "pipeline",
+        "name": "Partial Credit Enhancement Financing Infrastructure through NaBFID",
+        "detail": "approved 10 December 2026 (ADB release) · project 59474-001 · partial credit enhancement facility, delivered in two tranches, supporting risk-sharing under a three-layer loss-absorption structure · expected to enable nearly $2.5 billion in credit-enhanced infrastructure bond issuances · through the National Bank for Financing Infrastructure and Development (NaBFID), state-owned · jointly supported by ADB and the World Bank · no signing reported",
+        "amount": "US$500.00 million",
+        "money": true,
+        "note": "Corrected on 24 December 2026 from Proposed to Approved: ADB’s release of 10 December 2026 reports the approval, while its project data sheet, last updated 25 September 2026, still showed the project as proposed with approval set for 22 January 2027: https://www.adb.org/projects/59474-001/main. Found during the watch, not on record",
+        "text": "An ADB partial credit enhancement facility, approved on 10 December 2026, through NaBFID, India’s state-owned development finance institution for infrastructure, to raise the credit ratings of bonds issued by infrastructure developers in transport, renewable energy and ports, co-financed with the World Bank. It serves the energy standard, among others.",
+        "by": [
+          "Asian Development Bank",
+          "NaBFID",
+          "World Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-500-million-partial-credit-enhancement-financing-india-nabfid"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$250M",
+        "money": true,
+        "title": "New Development Bank backs Indian renewables",
+        "text": "Approved by the New Development Bank’s Board on 13 April 2016: a loan to Canara Bank, on-lent to wind, solar, small hydropower, biomass and other renewable projects.",
+        "source": "New Development Bank",
+        "url": "https://www.ndb.int/wp-content/uploads/2017/12/country-summary-disclosure_-Canara-India-.pdf"
+      },
+      {
+        "year": "2018",
+        "figure": "¥150bn",
+        "money": true,
+        "title": "A yen loan for high-speed rail",
+        "text": "JICA signed 150 billion yen for the Mumbai–Ahmedabad High Speed Rail (II), at 0.1% a year over 50 years with 15 years’ grace, for a line of about 500 km.",
+        "source": "JICA",
+        "url": "https://www2.jica.go.jp/yen_loan/pdf/en/6983/20181030_01.pdf"
+      },
+      {
+        "year": "2020",
+        "figure": "$1bn",
+        "money": true,
+        "title": "Fast-tracked support against COVID-19",
+        "text": "Approved on 2 April 2020: the largest ever health sector support from the World Bank to India, for testing kits, isolation wards, ventilators and medicines.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2020/04/02/world-bank-fast-tracks-1-billion-covid-19-support-for-india"
+      },
+      {
+        "year": "2023",
+        "figure": "₹16,000 crore",
+        "money": true,
+        "title": "India’s first sovereign green bonds",
+        "text": "Issued for the first time by the central government: two tranches of ₹8,000 crore, on 25 January and 9 February 2023, each in five- and ten-year bonds.",
+        "source": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1378"
+      },
+      {
+        "year": "2024",
+        "figure": "$1.5bn",
+        "money": true,
+        "title": "Policy finance for a low-carbon transition",
+        "text": "The second of two World Bank operations of $1.5 billion, approved on 28 June 2024, for reforms on green hydrogen, renewable energy and a carbon credit market.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/28/world-bank-approves-additional-1-5-billion-in-financing-to-support-india-s-low-carbon-transition"
+      },
+      {
+        "year": "2026",
+        "figure": "$820M",
+        "money": true,
+        "title": "Rooftop solar for India’s homes",
+        "text": "An IBRD loan approved on 9 July 2026, with $60 million from the Clean Technology Fund and a $10 million grant, for PM Surya Ghar: Muft Bijli Yojana.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/09/world-bank-supports-india-s-solar-rooftop-program-to-boost-clean-energy-create-jobs-and-unlock-private-capital"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Sun",
+        "figure": "171 GW",
+        "money": false,
+        "label": "Solar installed, 30 Sept 2026",
+        "text": "Now the largest part of 299 GW of renewable capacity.",
+        "alt": "A solar park in India",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png"
+        ],
+        "tint": [
+          "#F0B54A",
+          "#9C4F12"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Grid",
+        "figure": "99.9%",
+        "money": false,
+        "label": "Of people with electricity, 2024",
+        "text": "About 1,400 kWh a person a year, above the 1,000 kWh that Perfect Capita sets for every citizen.",
+        "alt": "Transmission lines across Indian farmland",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Grid-India-768x560.png"
+        ],
+        "tint": [
+          "#E07A3A",
+          "#6A2410"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Grid-India-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "59.9%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Three-fifths of the land is farmed, and one person in eight is still undernourished.",
+        "alt": "Rice fields in India",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-India-768x560.png"
+        ],
+        "tint": [
+          "#4E8A3A",
+          "#1E3F1A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-India-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Green Bonds",
+        "figure": "7.65%",
+        "money": false,
+        "label": "30-year green bond yield, 1 Oct 2026",
+        "text": "First issued in 2023; five 30-year green auctions are scheduled from October 2026 to January 2027.",
+        "alt": "The Reserve Bank of India building",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Green-Bonds-India-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Green-Bonds-India-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "1.46bn",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Nearly two in three still live outside the cities, where schools and clinics are thinnest.",
+        "alt": "A crowded Indian street",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-India-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-India-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source. Added 3 Dec 2026 at the Founder's request.",
+    "checked": "2026-12-11",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "FarmerChat",
+        "who": "Digital Green",
+        "status": "In use",
+        "text": "An AI assistant on the phone answers farmers’ questions in their own language, by voice, text or photo, drawing on vetted local advice.",
+        "figure": "1M+",
+        "label": "users across India, Kenya, Ethiopia, Nigeria and Brazil",
+        "source": "Digital Green, 10 February 2026",
+        "url": "https://www.digitalgreen.org/insights/digital-green-openai-farmerchat"
+      },
+      {
+        "standard": "Health",
+        "name": "Qure.ai",
+        "who": "Qure.ai",
+        "status": "At scale",
+        "text": "AI reads a chest X-ray in under a minute and flags tuberculosis and other lung disease where there is no radiologist.",
+        "figure": "7M+",
+        "label": "people screened for TB in FY2024–25, worldwide; 650,000+ flagged at risk",
+        "source": "Qure.ai, FY 24–25 Impact Report, 15 January 2026",
+        "url": "https://qure.ai/impact_stories/qure-ai-fy-24-25-impact-report-global-ai-healthcare-innovations"
+      },
+      {
+        "standard": "Enablers",
+        "name": "BHASHINI, India’s language AI",
+        "who": "Digital India BHASHINI Division, MeitY",
+        "status": "In use",
+        "text": "AI translation and speech services let people use government websites in their own language: 36 Indian languages in text and 23 by voice.",
+        "figure": "800+",
+        "label": "government websites powered",
+        "source": "Ministry of Electronics and IT, 26 November 2026",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2341811"
+      },
+      {
+        "standard": "Education",
+        "name": "TARA, a reading fluency assessment",
+        "who": "IIT Bombay, adopted by Kendriya Vidyalaya Sangathan",
+        "status": "In use",
+        "text": "Machine learning scores how fluently a child reads aloud in English or Hindi from a recording, for teachers of Grades 3 to 8.",
+        "figure": "7 lakh+",
+        "label": "students in 1,200 schools across India",
+        "source": "IIT Bombay, 28 November 2024",
+        "url": "https://www.iitb.ac.in/research-highlight/iit-bombays-tara-mobile-app-help-achieve-nationwide-oral-reading-fluency"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in India.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Akshaya Patra",
+        "text": "School meals for 2.35 million children in more than 23,000 schools.",
+        "source": "Akshaya Patra, 2025",
+        "url": "https://blog.akshayapatra.org/akshaya-patra-2025-recap-meals-milestones-and-million-smiles/"
+      },
+      {
+        "standard": "Water",
+        "name": "Piramal Sarvajal",
+        "text": "Solar-powered water ATMs and purification in villages and city settlements, serving about 657,000 people.",
+        "source": "YourStory, 2020",
+        "url": "https://yourstory.com/socialstory/2020/04/piramal-sarvajal-potable-water-dispenser"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Mahila Housing Trust",
+        "text": "Women in informal settlements win water, toilets, power and secure tenure: 1.8 million people in 36 cities.",
+        "source": "Oxfam",
+        "url": "https://policy-practice.oxfam.org/?p=12200"
+      },
+      {
+        "standard": "Energy",
+        "name": "SELCO",
+        "text": "Solar power, bundled with finance, for more than 110,000 homes and businesses since 1995.",
+        "source": "World Economic Forum",
+        "url": "https://www.weforum.org/organizations/selco-solar-light-p"
+      },
+      {
+        "standard": "Education",
+        "name": "Pratham",
+        "text": "Teaching children at the level they can read, and the ASER survey that measures it in every rural district.",
+        "source": "Pratham",
+        "url": "https://www.pratham.org/"
+      },
+      {
+        "standard": "Health",
+        "name": "Aravind Eye Care",
+        "text": "78,581 eye surgeries in a single month, most of them for cataract.",
+        "source": "Aravind, 2025",
+        "url": "https://aravind.org/?p=18948"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "SEWA",
+        "text": "A union of self-employed women, founded in 1972 in Ahmedabad, with its own bank and cooperatives.",
+        "source": "SEWA",
+        "url": "https://www.sewa.org/"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 44.0,
+    "set_by": "Education",
+    "gap": "56%",
+    "gap_text": "Of Indian children could not read a simple text by the end of primary school in 2017. Education is the standard furthest from reach.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 88.0,
+      "display": "88%",
+      "note": "Lenient measure: 12% are undernourished; food insecurity experience is not published",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN"
+    },
+    {
+      "name": "Water",
+      "value": 76.0,
+      "display": "76%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=IN"
+    },
+    {
+      "name": "Shelter",
+      "value": 63.0,
+      "display": "63%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=IN"
+    },
+    {
+      "name": "Energy",
+      "value": 81.0,
+      "display": "81",
+      "note": "81% cook cleanly; about 1,400 kWh a person a year",
+      "source": "World Bank and CEA, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=IN"
+    },
+    {
+      "name": "Education",
+      "value": 44.0,
+      "display": "44",
+      "note": "44% of children read a simple text by the end of primary school; dated",
+      "source": "World Bank, 2017",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IN"
+    },
+    {
+      "name": "Health",
+      "value": 69.0,
+      "display": "69",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~IND"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 84.0,
+      "display": "84%",
+      "note": "Above US$4.20 a day; 16% live below it",
+      "source": "World Bank, 2023",
+      "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=IN"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-28",
+      "label": "28 Dec 2026",
+      "title": "REC Energy Infrastructure Project",
+      "highlight": "",
+      "url": "https://www.ndb.int/project/rec-energy-infrastructure-project/",
+      "source": "New Development Bank",
+      "dn": 277,
+      "dn_title": "New Development Bank lends REC US$300 million for India’s hybrid renewables and battery storage",
+      "dn_figure": "US$300m"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "22 Dec 2026",
+      "title": "World Bank Group, Global Banks Facilitate Financing to IIFCL to Mobilize International Private Capital to Support India’s Low-Carbon Ambitions",
+      "highlight": "",
+      "url": "https://www.miga.org/press-release/world-bank-group-global-banks-facilitate-financing-iifcl-mobilize-international",
+      "source": "MIGA",
+      "dn": 264,
+      "dn_title": "MIGA guarantees a US$321.5 million bank loan to refinance IIFCL’s Indian solar portfolio",
+      "dn_figure": "$321.5m"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "22 Dec 2026",
+      "title": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+      "highlight": "$16 Million",
+      "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/",
+      "source": "ESG Today",
+      "dn": 274,
+      "dn_title": "Lightrock leads INR 150 crore round in Metafin, lender for Indian rooftop solar",
+      "dn_figure": "INR 150 crore"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "18 Dec 2026",
+      "title": "JICA Signs ODA Loan Agreement for the Delhi Mass Rapid Transport System Project (Phase 5A) (I)",
+      "highlight": "",
+      "url": "https://www.jica.go.jp/english/overseas/india/information/press/2026/1588372_70871.html",
+      "source": "JICA",
+      "dn": 245,
+      "dn_title": "JICA signs ¥111,949 million loan for 16 km of Delhi Metro Phase 5A",
+      "dn_figure": "JPY 111,949m"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "17 Dec 2026",
+      "title": "GAIA Climate Loan Fund and MUFG Bank announce over USD 100 million in financing to HUDCO for climate-resilient urban infrastructure in India, marking GAIA’s first investment",
+      "highlight": "USD 100 million",
+      "url": "https://climatefundmanagers.com/2026/12/17/gaia-climate-loan-fund-and-mufg-bank-announce-over-usd-100-million-in-financing-to-hudco-for-climate-resilient-urban-infrastructure-in-india-marking-gaias-first-investment/",
+      "source": "Climate Fund Managers",
+      "dn": 271,
+      "dn_title": "GAIA fund and MUFG lend HUDCO US$100.2 million for Indian urban water and sanitation",
+      "dn_figure": "USD 100.2m"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "16 Dec 2026",
+      "title": "ADB Signs USD 200 Mn Loan Agreement with AU Small Finance Bank for Agricultural Solar, MSME Financing",
+      "highlight": "USD 200 Mn",
+      "url": "https://energetica-india.net/news/adb-signs-usd-200-mn-loan-agreement-with-au-small-finance-bank-for-agricultural-solar-msme-financing",
+      "source": "Energetica India",
+      "dn": 196,
+      "dn_title": "ADB signs US$200 million with AU Small Finance Bank for farm solar and MSMEs",
+      "dn_figure": "USD 200m"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec 2026",
+      "title": "Lendable commits US$13.5 million to Stride and Mufin Green Finance, projected to avoid an estimated 27,000 tonnes of CO₂ a year",
+      "highlight": "US$13.5 million",
+      "url": "https://lendable.io/news/lendable-climate-fund-commits-us13-5-million-to-stride-and-mufin-green-finance/",
+      "source": "Lendable",
+      "dn": 273,
+      "dn_title": "Lendable commits US$13.5 million to solar and electric vehicle lenders in Vietnam and India",
+      "dn_figure": "US$13.5m"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec 2026",
+      "title": "DEA, Finance Ministry and KfW sign loan agreement under Millennium City Centre-Cyber City Metro Rail Project",
+      "highlight": "",
+      "url": "https://indianinfrastructure.com/news/dea-finance-ministry-and-kfw-sign-loan-agreement-under-millennium-city-centre-cyber-city-metro-rail-project-12906136",
+      "source": "Indian Infrastructure",
+      "dn": 202,
+      "dn_title": "India and KfW sign Rs 20 billion loan for Gurugram’s 30.5 km metro line",
+      "dn_figure": "Rs 20bn"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-01T04:19Z",
+  "reviewed": "2026-11-14T19:06Z",
+  "symbols": [
+    {
+      "kicker": "The Tiranga",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/in.svg",
+      "alt": "The flag of India: three equal horizontal bands of saffron, white and India green, with a navy-blue wheel of 24 spokes, the chakra, at the centre of the white band",
+      "flag": true
+    },
+    {
+      "kicker": "National bird",
+      "title": "The Indian peacock",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/india-peacock.svg",
+      "alt": "An Indian peacock, crested, standing before its fanned train of eyed feathers, engraved in gold on deep teal",
+      "source": "National Portal of India, 2026",
+      "url": "https://www.india.gov.in/content/national-symbols"
+    },
+    {
+      "kicker": "National animal",
+      "title": "The tiger",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/india-tiger.svg",
+      "alt": "A striped tiger on the prowl, one forepaw stepping forward and its tail curled, engraved in gold on deep teal",
+      "source": "National Portal of India, 2026",
+      "url": "https://www.india.gov.in/content/national-symbols"
+    },
+    {
+      "kicker": "1947",
+      "title": "15 August",
+      "mark": "15"
+    }
+  ],
+  "brief": {
+    "about": "The India Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The India Blueprint · In brief",
+    "heading": "Power for almost everyone. Education still out of reach.",
+    "text": "India finances its development at home and with partners: the World Bank approved US$1 billion in 2020, its largest ever health sector support to India, and US$1.5 billion for low-carbon energy in 2024, while India issued its first sovereign green bonds, two tranches of ₹8,000 crore, in 2023. Of the BASE standards, 99.9% of people have electricity and 81% cook cleanly (2024); 76% have safely managed drinking water and 63% safely managed sanitation (2024); 84% live above US$4.20 a day (2023). Education is furthest from reach: only 44% of children read a simple text by the end of primary school (2017). The Blueprint: finance built on India’s sun, grid and green bond market can make every child a reader.",
+    "link": {
+      "text": "The Data Room for India",
+      "url": "https://perfectnations.com/blueprints/india/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2020 (US$1 billion, the largest ever health sector support from the Bank to India)",
+        "url": "https://www.worldbank.org/en/news/press-release/2020/04/02/world-bank-fast-tracks-1-billion-covid-19-support-for-india"
+      },
+      {
+        "text": "World Bank, 2024 (the Second Low-Carbon Energy Programmatic Development Policy Operation, $1.5 billion)",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/28/world-bank-approves-additional-1-5-billion-in-financing-to-support-india-s-low-carbon-transition"
+      },
+      {
+        "text": "Reserve Bank of India, Annual Report 2022–23 (Sovereign Green Bonds issued for the first time, two tranches of ₹8,000 crore)",
+        "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1378"
+      },
+      {
+        "text": "World Bank, 2017 (children who read a simple text by the end of primary school)",
+        "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IN"
+      }
+    ],
+    "checked": "2026-12-11"
+  }
+}

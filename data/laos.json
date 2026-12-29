@@ -1,0 +1,737 @@
+{
+ "nation": "Laos",
+ "page_version": "1.0",
+ "updated": "2026-11-22",
+ "steward": {
+  "name": "Souksavanh Phommachanh",
+  "role": "Nation Steward of Laos"
+ },
+ "population": 7873046,
+ "hero": {
+  "lead": "A landlocked nation of 7.9 million on the Mekong, whose rivers power two thirds of its grid and much of its exports, with public debt of 88.8% of GDP and only one household in ten cooking with clean fuel.",
+  "stats": [
+   {
+    "value": "88.8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "4.5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "63.3%",
+    "label": "Of electricity from renewable sources, 2021"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From rural roads to dollar and yuan bonds.",
+  "record": [
+   {
+    "value": "88.8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/LAO"
+   },
+   {
+    "value": "4.5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/LAO"
+   },
+   {
+    "value": "$56M",
+    "money": true,
+    "text": "Climate Resilient Road Connectivity Improvement Project, September 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179284"
+   },
+   {
+    "value": "$39M",
+    "money": true,
+    "text": "Health and Nutrition Services Access Project II, February 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178957"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "US$500 million 9.625% notes due 2032",
+    "detail": "Lao People’s Democratic Republic · senior unsecured · Rule 144A and Regulation S · listed on the Hong Kong Stock Exchange, listing ceremony 29 October 2026 · 50% of principal repaid one year before maturity",
+    "amount": "$500M",
+    "money": true,
+    "note": "Orders of 2.9 times the amount offered, from 86 investors; the first Lao government bond included in the Emerging Markets Bond Index (EMBI)",
+    "text": "The largest international offering by the Lao government to date: senior unsecured notes of US$500 million at a coupon of 9.625%, due in 2032. The listing supports the Government’s efforts to diversify its financing options and improve debt management. It serves the public finances behind all the BASE standards.",
+    "by": [
+     "Government of the Lao PDR",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/october/linklaters-advises-on-the-lao-peoples-democratic-republics-us500m-sovereign-bond-issuance"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "US$300 million 11.25% notes due 2030",
+    "detail": "Lao People’s Democratic Republic, represented by the Ministry of Finance · Rule 144A and Regulation S · listed on the Singapore Exchange · announced 24 November 2025",
+    "amount": "$300M",
+    "money": true,
+    "note": "Proceeds for the Government’s debt management and general budgetary needs",
+    "text": "International notes of US$300 million at a coupon of 11.25%, due in 2030 and offered to institutional investors. The proceeds support the Government’s debt management and general budgetary needs, the public finances behind all the BASE standards.",
+    "by": [
+     "Government of the Lao PDR",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.cliffordchance.com/news/news/2025/11/clifford-chance-advises-lao-pdr-on-its-us-300-million-dollar-international-bond-issuance.html"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "First CNY-denominated government bonds",
+    "detail": "Government of the Lao PDR · issued December 2024 · CNY273.2 million · listed on the Lao Securities Exchange in January 2025",
+    "amount": "$37.4M",
+    "money": true,
+    "note": "Local currency government bonds outstanding were LAK29.8 trillion at the end of 2024",
+    "text": "The Government’s first bonds denominated in Chinese yuan, worth US$37.4 million and listed on the Lao Securities Exchange. They widen the sources of finance for the state budget, which carries the BASE standards.",
+    "by": [
+     "Government of the Lao PDR"
+    ],
+    "url": "https://asianbondsonline.adb.org/laos/market_summary/la_market_summary_202606.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Improving Frontline Workers Performance in Education and Health",
+    "detail": "World Bank · IDA · approved 14 January 2026 · six years · P507442",
+    "amount": "$35M",
+    "money": true,
+    "note": "District hospitals and health centres in eight target provinces",
+    "text": "A six-year project to build continuous professional development for teachers, with classroom observation, learning assessments and smart classrooms in teacher training colleges, and to strengthen the registration, licensing, training and retention of health workers. It serves the education and health standards, with measures to attract and keep staff in rural and underserved areas.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/01/15/laos-to-improve-education-and-health-sector-performance-with-world-bank-support"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Enhancing Public Financial Management through ICT and Skills Project",
+    "detail": "World Bank · IDA low-interest loan · approved 7 November 2025 · second phase · P510862",
+    "amount": "$17.5M",
+    "money": true,
+    "note": "An integrated financial management information system and training for spending units at all levels of government",
+    "text": "A low-interest loan from the International Development Association for the second phase of the integrated financial management information system, with training for staff of spending units at all levels of government. Clearer budget planning, implementation and reporting serve the public finances behind all the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/enhancing-public-financial-management-in-the-lao-pdr-for-more-effective-public-services"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "REDD+ results-based payments, Southern Laos (FP282)",
+    "detail": "Green Climate Fund · approved at the 43rd Board meeting, 29 October 2025 · results period 2015 to 2018 · accredited entity JICA",
+    "amount": "$61.5M",
+    "money": true,
+    "note": "USD 61,465,393 for the Governance, Forest Landscapes and Livelihoods – Southern Laos Project (GFLL-SL)",
+    "text": "Results-based payments for emission reductions from reduced deforestation and forest degradation achieved in Laos from 2015 to 2018. They finance national REDD+ coordination and better governance, forest landscapes and livelihoods in the Southern region, which serves the livelihood standard.",
+    "by": [
+     "Green Climate Fund",
+     "JICA"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20251029_13.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Climate Resilient Road Connectivity Improvement Project",
+    "detail": "World Bank · Approved 30 September 2024",
+    "amount": "$56M",
+    "money": true,
+    "text": "Roads that survive the monsoon.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179284"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Lao Health and Nutrition Services Access Project II",
+    "detail": "World Bank · Approved 21 February 2024",
+    "amount": "$39M",
+    "money": true,
+    "text": "Health and nutrition services for mothers and children.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178957"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Reducing Rural Poverty and Malnutrition Project II",
+    "detail": "World Bank · Approved 30 November 2023",
+    "amount": "$37M",
+    "money": true,
+    "text": "Nutrition and livelihoods in rural villages.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178883"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Responsible Forestry Project, Phase I",
+    "detail": "ADB · approved 18 December 2025 · $5 million concessional loan from ordinary capital resources · $5 million Asian Development Fund grant",
+    "amount": "$10M",
+    "money": true,
+    "note": "Bolikhamxay, Khammouan and Vientiane Capital",
+    "text": "The first phase of a programme to halt forest degradation, strengthen climate resilience and improve the livelihoods of forest-dependent communities, through partnerships of government, private investors and communities for commercial plantations and conservation. It prepares the feasibility studies for Phase II and serves the livelihood standard.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-10-million-financing-restore-lao-pdr-forests-and-diversify-rural-economies"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Skills Enhancement for Inclusive and Green Economic Development Project",
+    "detail": "ADB · approved 21 November 2025 · $30 million concessional ordinary capital resources · $3 million Asian Development Fund grant · $3 million grant from the Japan Fund for Prosperous and Resilient Asia and the Pacific",
+    "amount": "$36M",
+    "money": true,
+    "note": "Eleven schools upgraded, with modern dormitories for rural girls",
+    "text": "A package to align technical and vocational education and training with the labour market, with courses in e-vehicle maintenance, ICT and industrial electrical work, teacher training, stipends for returning students and climate-resilient upgrades of 11 schools. It serves the education and livelihood standards, with a focus on jobs for young people, particularly women.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-boosts-skills-and-employment-inclusive-and-green-growth-lao-pdr"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Green Primary Care Project",
+    "detail": "ADB · announced 11 September 2025 · $30 million ordinary capital resources · $10 million Asian Development Fund · $1 million technical assistance from the Community Resilience Partnership Program Trust Fund",
+    "amount": "$41M",
+    "money": true,
+    "note": "51 districts in Champasak, Louangphabang, Oudomxai, Savannakhet and Xiangkhouang",
+    "text": "A package to upgrade and equip primary care facilities, train health workers to keep services running in extreme weather, upgrade water systems and carry out community climate adaptation plans. It serves the health and water standards in 51 districts, 14 of them climate-vulnerable.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-boosts-resilient-primary-care-lao-pdr"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Sustainable Agrifood Systems Sector Project",
+    "detail": "ADB · announced 7 July 2025 · $50 million in loans from ADB, the ASEAN Infrastructure Fund and the EU-ASEAN Catalytic Green Finance Facility · $15.8 million in grants",
+    "amount": "$65.8M",
+    "money": true,
+    "note": "Grants from the Asian Development Fund, the Green Climate Fund and the High-Level Technology Fund",
+    "text": "Investments in financial services, technical services, small-scale infrastructure and food safety for climate resilience, food security, nutrition and incomes, with value added to bamboo, coffee, durian, cassava and tea before export. Financial services reach the whole nation, and technical services and infrastructure six provinces in the north and south; it serves the food and livelihood standards.",
+    "by": [
+     "Asian Development Bank",
+     "ASEAN Infrastructure Fund",
+     "Green Climate Fund"
+    ],
+    "url": "https://seads.adb.org/news/adb-support-agrifood-systems-transformation-lao-pdr"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Domestic Resource Mobilization Modernization Project",
+    "detail": "ADB · Loan 4530-LAO, concessional ordinary capital resources · approved 8 November 2024 · signed 12 December 2024 · with $2 million of technical assistance",
+    "amount": "$25M",
+    "money": true,
+    "note": "Digital taxpayer services, e-invoicing and a tax academy",
+    "text": "A concessional ADB loan to modernise tax administration, with digital taxpayer services, computerised accounting and e-invoicing systems, stronger data analytics and a tax academy. More efficient and transparent tax collection serves the public finances behind all the BASE standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/projects/57267-001/main"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "National Road 13 South Extension Improvement and Maintenance Project",
+    "detail": "AIIB · sovereign-backed · financing approved 6 November 2024 · co-financed by the Abu Dhabi Fund for Development and the Government · 10-year performance-based road contract",
+    "amount": "$40M",
+    "money": true,
+    "note": "A project preparation grant of $1 million, approved 30 April 2025, prepares the next sections of the road",
+    "text": "Improves, rehabilitates and maintains a 50 km section of National Road 13, from KM21 near Vientiane to KM71 in Bolikhamxay province, widening the first 20 km from two lanes to four. Reliable roads to markets and services bear on the livelihood standard.",
+    "by": [
+     "Asian Infrastructure Investment Bank",
+     "Abu Dhabi Fund for Development"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2024/approved/Lao-PDR-National-Road-13-South-Extension-Improvement-and-Maintenance-Project.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Australian development assistance to Laos, 2026-27",
+    "detail": "Australian Government · total official development assistance, budget estimate · bilateral allocation A$26.1 million · A$55.1 million in 2025-26 · A$55.8 million actual in 2024-25",
+    "amount": "A$64.4M",
+    "money": true,
+    "note": "Programmes include BEQUAL 2 for basic education (A$33.3 million, 2022 to 2026) and Driving Down Dengue (A$7.5 million, 2024 to 2028)",
+    "text": "Australia’s total official development assistance to Laos estimated for 2026-27, up from A$55.1 million in 2025-26, under the Development Partnership Plan 2024-2029. Its programmes for basic education and health serve the education and health standards.",
+    "by": [
+     "Australian Government",
+     "DFAT"
+    ],
+    "url": "https://www.dfat.gov.au/geo/laos/development-assistance/development-assistance-in-laos"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Project for the Improvement of the Referral Hospital in the Southern Region",
+    "detail": "JICA grant agreement · signed 9 January 2026 · Champasak Provincial Hospital · signed for Laos by the Ministry of Finance",
+    "amount": "¥2,865M",
+    "money": true,
+    "note": "Maximum amount; a new central clinical building with emergency, surgical and intensive care units",
+    "text": "A Japanese grant to build a new central clinical building at Champasak Provincial Hospital, with emergency and surgical departments and an Intensive Care Unit, and to procure and install medical equipment. It strengthens referral care in the southern region and serves the health standard.",
+    "by": [
+     "JICA"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20251218_12.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Under construction",
+    "tone": "active",
+    "name": "300-bed state hospital in Vientiane",
+    "detail": "Korea EDCF loan · construction began September 2025 · about 2.5 years to complete · overseen by the Ministry of Public Security",
+    "amount": "$65M",
+    "money": true,
+    "note": "Advanced equipment and units for infectious diseases and mental health",
+    "text": "A loan from Korea’s Economic Development Cooperation Fund for a modern state-owned hospital of 300 beds in Vientiane, to meet growing demand for quality healthcare. It serves the health standard.",
+    "by": [
+     "Economic Development Cooperation Fund, Korea"
+    ],
+    "url": "https://overseas.mofa.go.kr/la-en/brd/m_1892/view.do?seq=757884"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Project for the Improvement of the Provincial Teacher Development Centers",
+    "detail": "JICA grant agreement · signed 25 February 2025, Vientiane · nine provinces",
+    "amount": "¥1,270M",
+    "money": true,
+    "note": "Maximum amount; Phongsaly, Oudomxay, Bokeo, Houaphanh, Xayabury, Borikhamxai, Khammouane, Sekong and Attapeu",
+    "text": "A Japanese grant to build and equip Provincial Teacher Development Centers in nine provinces, with consulting services. Better training for teachers serves the education standard, the one furthest from reach in Laos.",
+    "by": [
+     "JICA"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2024/20250218_22.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Global Gateway package for Lao PDR, 2025 to 2027",
+    "detail": "European Union · announced 31 January 2025, Vientiane · entirely in grants · green and inclusive economy, human capital, good governance",
+    "amount": "€45M",
+    "money": true,
+    "note": "Human capital covers education, including technical and vocational training, and healthcare",
+    "text": "A new allocation of €45 million in grants for 2025 to 2027, in three priority areas: a green and inclusive economy, human capital and good governance. It covers sustainable agriculture and rural development, education, healthcare and public financial management, and so serves the food, education, health and livelihood standards.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/lao-pdr/european-union-announces-new-%E2%82%AC45-million-new-package-global-gateway-assistance-lao-pdr_en"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$25M",
+    "money": true,
+    "title": "Climate-resilient roads in six provinces",
+    "text": "An IDA credit, approved by the World Bank Board on 13 December 2016, for climate-resilient road maintenance in six provinces, with Nordic Development Fund co-financing.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2016/12/13/lao-pdr-to-strengthen-and-climate-proof-rural-roads-with-world-bank"
+   },
+   {
+    "year": "2019",
+    "figure": "$40M",
+    "money": true,
+    "title": "AIIB’s first project in Lao PDR",
+    "text": "Approved on 4 April 2019 to widen 19 km of National Road 13 near Vientiane to four lanes and strengthen a 39-km section to Phonhong.",
+    "source": "Asian Infrastructure Investment Bank",
+    "url": "https://www.aiib.org/en/projects/details/2019/approved/Lao-PDR-National-Road-13-Improvement-and-Maintenance-Project.html"
+   },
+   {
+    "year": "2021",
+    "figure": "Up to $42M",
+    "money": true,
+    "title": "Forest carbon payments for the north",
+    "text": "Announced on 27 January 2021: an agreement with the World Bank’s Forest Carbon Partnership Facility to pay for verified emission reductions in six northern provinces.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/01/27/lao-pdr-signs-agreement-to-protect-forests-and-reduce-carbon-emissions"
+   },
+   {
+    "year": "2024",
+    "figure": "$37.4M",
+    "money": true,
+    "title": "The Government’s first yuan bonds",
+    "text": "The Government issued its first CNY-denominated bonds in December 2024, CNY273.2 million, and listed them on the Lao Securities Exchange in January 2025.",
+    "source": "Asian Development Bank",
+    "url": "https://asianbondsonline.adb.org/laos/market_summary/la_market_summary_202606.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "$300M",
+    "money": true,
+    "title": "Notes listed on the Singapore Exchange",
+    "text": "US$300 million of 11.25% notes due 2030 issued by the Lao People’s Democratic Republic, listed and quoted on the Singapore Exchange from 13 November 2025.",
+    "source": "Singapore Exchange",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IWGYP9NU07377H91/3097daa333c6a9357ad4d6cc9336f73e1a8e9cd2fd9ca2bc03c62d6f6ce1fe74"
+   },
+   {
+    "year": "2026",
+    "figure": "$35M",
+    "money": true,
+    "title": "Frontline teachers and health workers",
+    "text": "A six-year project, approved by the World Bank in January 2026, for teachers’ professional development and health workers’ training and retention in eight provinces.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/01/15/laos-to-improve-education-and-health-sector-performance-with-world-bank-support"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Clean Grid",
+    "figure": "63.3%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Dams on the Mekong and its tributaries: two thirds of the power.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-laos-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-laos-300x225.jpg",
+    "alt": "A hydroelectric dam releasing water from its spillway in the forested mountains of Laos, with pylons and power lines on the hills"
+   },
+   {
+    "name": "The Forest",
+    "figure": "56.6%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest across more than half the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-laos-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-laos-300x225.jpg",
+    "alt": "Tropical forest covering steep limestone karst mountains in northern Laos, with morning mist and a river in the valley"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "25,188 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "More than 25,000 cubic metres of fresh water a person each year.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-laos-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-laos-300x225.jpg",
+    "alt": "The Mekong River braided among forested islands and rapids at Si Phan Don in southern Laos, in morning light"
+   },
+   {
+    "name": "The Minerals",
+    "figure": "3.9%",
+    "money": false,
+    "label": "Of GDP from mineral rents, 2021",
+    "text": "Metals and minerals already earn; the task is to keep more of their value at home.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-minerals-laos-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-minerals-laos-300x225.jpg",
+    "alt": "A terraced open-pit copper and gold mine in red-brown rock among the forested hills of southern Laos"
+   },
+   {
+    "name": "The People",
+    "figure": "7.9m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "29.8% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-laos-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-laos-300x225.jpg",
+    "alt": "The riverside promenade along the Mekong in Vientiane, Laos, at dusk, with palms and lamps beside the river"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-13",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI maths platform for Grade 3",
+    "who": "Ministry of Education and Sports (RIES), with UNICEF and Eduten",
+    "status": "Pilot",
+    "text": "An AI-based platform set maths exercises and assessments for Grade 3 students in schools of Vientiane Capital for 12 weeks, from 11 December 2023 to 11 March 2024.",
+    "figure": "10",
+    "label": "schools in the 12-week pilot",
+    "source": "UNICEF, June 2025",
+    "url": "https://www.unicef.org/innovation/media/24186/file/Lao%20PDR_Eduten%20Pilot%20Implementation%20Report25June2025.pdf.pdf"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Laos.",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "Big Brother Mouse",
+    "text": "A Lao-owned not-for-profit that publishes books in the Lao language and runs schools whose modest tuition fees cover basic costs such as teacher salaries; it has 12 schools with 4,200 students, and its Little Elephant school, a preschool since September 2023 with 388 children enrolled, opened a six-room primary school in September 2025.",
+    "source": "Big Brother Mouse, 2025",
+    "url": "https://www.bigbrothermouse.com/education/school_littleelephant.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Ock Pop Tok",
+    "text": "An artisan social enterprise in Luang Prabang, founded in 2000 and run by women, that sells Lao textiles and crafts through its shops, webshop, weaving classes, café and villa, and works with more than 500 artisans throughout Laos.",
+    "source": "Ock Pop Tok, 2026",
+    "url": "https://www.ockpoptok.com"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Women With Disability Association (WWDA)",
+    "text": "An organisation founded by Chanhpheng Sivila, at work since 2001 and an association since 2021, that trains women with disabilities in weaving, pottery, ceramics and paper crafts, sells their handicrafts to foreign buyers and helps them into jobs; nearly 30 students from Oudomxay and Bokeo provinces were enrolled at its centre in 2025.",
+    "source": "Tourism Laos, 2025",
+    "url": "https://www.tourismlaos.org/2025/04/15/women-with-disabilities-association-brings-lao-handicrafts-to-the-global-stage/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Xon Phao",
+    "text": "A social enterprise in Vientiane, created in 2017, that employs people with disabilities to make handicraft gifts based on traditional Lao weaving and sells them through the XonPhao Shop and to buyers abroad; about 30 people worked there in 2021.",
+    "source": "Nanyang Technological University, 2025",
+    "url": "https://www.weeworks.wkwsci.ntu.edu.sg/WeeVolunteer/stories/2024/beyond-the-threads.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Vanmai Coffee Cooperative",
+    "text": "A coffee cooperative in Houaphanh province, where coffee was introduced as a sustainable alternative to opium cultivation, which is building a warehouse and secondary processing facilities with UNDP and UNODC from November 2024 to September 2027, so that its producers can sell value-added coffee in domestic and international markets.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/laopdr/projects/construction-secondary-processing-facilities-vanmai-coffee-cooperative"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "97.7%",
+  "gap_text": "Of children in Laos cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 64.4,
+   "display": "64.4%",
+   "note": "Not food insecure; 35.6% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=LA"
+  },
+  {
+   "name": "Water",
+   "value": 35.2,
+   "display": "35.2%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=LA"
+  },
+  {
+   "name": "Shelter",
+   "value": 45.2,
+   "display": "45.2%",
+   "note": "City dwellers outside slums; 54.8% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LA"
+  },
+  {
+   "name": "Energy",
+   "value": 10.0,
+   "display": "10%",
+   "note": "10% cook with clean fuels and technology; 96.5% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LA"
+  },
+  {
+   "name": "Education",
+   "value": 2.3,
+   "display": "2.3",
+   "note": "2.3% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=LA"
+  },
+  {
+   "name": "Health",
+   "value": 64.0,
+   "display": "64",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~LAO"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 77.5,
+   "display": "77.5%",
+   "note": "Above US$4.20 a day; 22.5% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=LA"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-01",
+   "label": "1 Nov 2026",
+   "title": "Laos lists record US$500 million bond in Hong Kong, gains first entry into global bond index",
+   "highlight": "US$500 million",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/01/laos-lists-record-us500-million-bond-in-hong-kong-gains-first-entry-into-global-bond-index",
+   "source": "The Star"
+  },
+  {
+   "date": "2026-08-21",
+   "label": "21 Aug 2026",
+   "title": "Additional funds to enhance capacity, safety and passenger experience at Wattay International Airport",
+   "highlight": "",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/21/additional-funds-to-enhance-capacity-safety-and-passenger-experience-at-wattay-international-airport",
+   "source": "The Star"
+  },
+  {
+   "date": "2026-07-09",
+   "title": "Moderate Lao Economic Growth Anticipated in 2026 with Recent Gains Fragile",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/07/09/moderate-lao-economic-growth-anticipated-in-2026-with-recent-gains-fragile",
+   "source": "World Bank",
+   "label": "9 Jul 2026"
+  },
+  {
+   "date": "2026-01-15",
+   "title": "Laos to Improve Education and Health Sector Performance with World Bank Support",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/01/15/laos-to-improve-education-and-health-sector-performance-with-world-bank-support",
+   "source": "World Bank",
+   "label": "15 Jan 2026"
+  },
+  {
+   "date": "2025-12-18",
+   "label": "18 Dec 2025",
+   "title": "ADB Approves $10 Million Financing to Restore Lao PDR’s Forests and Diversify Rural Economies",
+   "highlight": "$10 Million",
+   "url": "https://www.adb.org/news/adb-approves-10-million-financing-restore-lao-pdr-forests-and-diversify-rural-economies",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2025-12-11",
+   "title": "Lao Economy Improves but Lasting Growth Requires Sustained Reforms and Road Network Preservation",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/12/11/lao-economy-improves-but-lasting-growth-requires-sustained-reforms-and-road-network-revamp",
+   "source": "World Bank",
+   "label": "11 Dec 2025"
+  },
+  {
+   "date": "2025-11-21",
+   "label": "21 Nov 2025",
+   "title": "ADB Boosts Skills and Employment for Inclusive and Green Growth in Lao PDR",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-boosts-skills-and-employment-inclusive-and-green-growth-lao-pdr",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2025-11-07",
+   "label": "7 Nov 2025",
+   "title": "Enhancing Public Financial Management in the Lao PDR for More Effective Public Services",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/enhancing-public-financial-management-in-the-lao-pdr-for-more-effective-public-services",
+   "source": "World Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-22T04:21Z",
+ "reviewed": "2026-11-19T00:26Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/la.svg",
+   "alt": "The flag of Laos: a broad dark blue horizontal band between two red bands, with a white moon at the centre",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The dok champa",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/laos-champa.svg",
+   "alt": "A dok champa, the frangipani flower, its five petals turning in a spiral above a fan of long veined leaves, with a smaller blossom beside it, engraved in gold on deep teal",
+   "source": "Lao News Agency (KPL), 2015",
+   "url": "https://kpl.gov.la/Fr/detail.aspx?id=2598"
+  },
+  {
+   "kicker": "From the National Emblem",
+   "title": "That Luang",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/laos-that-luang.svg",
+   "alt": "The That Luang stupa, its tapering spire rising from a ring of lotus petals above terraces lined with small spires, engraved in gold on deep teal",
+   "source": "National Assembly of the Lao PDR, 2021",
+   "url": "https://na.gov.la/about-the-lao-pdr/?lang=en"
+  },
+  {
+   "kicker": "1975",
+   "title": "2 December",
+   "mark": "2"
+  }
+ ],
+ "brief": {
+  "about": "The Laos Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Laos Blueprint · In brief",
+  "heading": "New sources of capital. Education still out of reach.",
+  "text": "Laos has widened its sources of finance: a World Bank Forest Carbon Partnership Facility agreement, announced in January 2021, for up to US$42 million for verified emission reductions; the Government’s first yuan bonds, US$37.4 million, in December 2024; and US$300 million of notes listed in Singapore in November 2025. Among the BASE standards, livelihood and food lead: 77.5% live above US$4.20 a day (2024) and 64.4% are not food insecure (2023). Education is furthest from reach: 98% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: finance built on Laos’s clean grid, forest, fresh water and minerals can teach every child to read.",
+  "link": {
+   "text": "The Data Room for Laos",
+   "url": "https://perfectnations.com/blueprints/laos/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, 2021 (agreement with the Forest Carbon Partnership Facility for up to $42 million for verified emission reductions, announced 27 January 2021)",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/01/27/lao-pdr-signs-agreement-to-protect-forests-and-reduce-carbon-emissions"
+   },
+   {
+    "text": "Asian Development Bank, AsianBondsOnline, 2026 (the Government’s first CNY-denominated bonds, December 2024, USD37.4 million)",
+    "url": "https://asianbondsonline.adb.org/laos/market_summary/la_market_summary_202606.pdf"
+   },
+   {
+    "text": "Singapore Exchange, 2025 (US$300,000,000 11.25% notes due 2030, listed from 13 November 2025)",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IWGYP9NU07377H91/3097daa333c6a9357ad4d6cc9336f73e1a8e9cd2fd9ca2bc03c62d6f6ce1fe74"
+   },
+   {
+    "text": "World Bank, 2024 (Lao PDR Learning Poverty Brief: 98 percent of children at late primary age not proficient in reading, adjusted for out-of-school children; SEA-PLM 2019)",
+    "url": "https://documents1.worldbank.org/curated/en/099082924153019827/pdf/P179209-6b495c0e-abba-40bb-9450-5c8975fd46cb.pdf"
+   }
+  ],
+  "checked": "2026-12-13"
+ }
+}

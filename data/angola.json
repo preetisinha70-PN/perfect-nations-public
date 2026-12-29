@@ -1,0 +1,982 @@
+{
+  "nation": "Angola",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Joana Kiala",
+    "role": "Nation Steward of Angola"
+  },
+  "population": 39040039,
+  "hero": {
+    "lead": "A nation of 39 million that has cut its public debt from 69% to 50.5% of GDP in four years and won back the bond market, while three in four citizens cannot always count on enough good food.",
+    "stats": [
+      {
+        "value": "$4.0B",
+        "label": "Eurobonds raised, March and May 2026"
+      },
+      {
+        "value": "50.5%",
+        "label": "Public debt to GDP, 2025, from 69% in 2021"
+      },
+      {
+        "value": "76%",
+        "label": "Of electricity from renewables, 2023"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From reform to schools, loan by loan.",
+    "record": [
+      {
+        "value": "$2.5B",
+        "money": true,
+        "text": "Eurobond, March 2026: $1.5 billion of notes due 2033 and $1 billion of notes due 2037, priced 24 March 2026",
+        "source": "Republic of Angola, 2026",
+        "url": "https://www.investegate.co.uk/announcement/rns/republic-of-angola-the---42rv/post-stabilisation-notice-angola-usd-7y-11y/9544024"
+      },
+      {
+        "value": "$1.5B",
+        "money": true,
+        "text": "Eurobond, May 2026: $600 million of notes due 2031 and $900 million of notes due 2037, priced 20 May 2026, with a tender offer for older notes",
+        "source": "Republic of Angola, 2026",
+        "url": "https://www.investegate.co.uk/announcement/rns/republic-of-angola-the---42rv/tender-offer-results-announcement/9590039"
+      },
+      {
+        "value": "50.5%",
+        "money": false,
+        "text": "Public debt, % of GDP, 2025, down from 69% in 2021",
+        "source": "Public Debt Management Unit, 2026",
+        "url": "https://www.verangola.net/va/en/012026/Economy/47533/China-ceased-to-be-Angola%27s-largest-creditor-in-2025.htm"
+      },
+      {
+        "value": "$7.3B",
+        "money": true,
+        "text": "Oil-collateralised debt owed to China, 2025, down from about $16.3 billion in 2020",
+        "source": "Public Debt Management Unit, 2026",
+        "url": "https://www.verangola.net/va/en/012026/Economy/47533/China-ceased-to-be-Angola%27s-largest-creditor-in-2025.htm"
+      },
+      {
+        "value": "$553M",
+        "money": true,
+        "text": "DFC loan for the Lobito Atlantic Railway, signed December 2025; with $200 million from DBSA, financial close reported in July 2026",
+        "source": "Ministry of Transport, 2026",
+        "url": "https://allafrica.com/stories/202607090022.html"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Priced",
+        "tone": "active",
+        "name": "Eurobond, dual tranche",
+        "detail": "Priced 20 May 2026 · $600 million of notes due 2031 · $900 million of notes due 2037",
+        "amount": "$1.5B",
+        "money": true,
+        "note": "Launched with a tender offer for the notes due 2028 and 2029, capped at $750 million",
+        "text": "The second Eurobond sale of 2026, launched with a tender offer for the notes due 2028 and 2029, so part of the new money retires older debt.",
+        "by": [
+          "Republic of Angola"
+        ],
+        "url": "https://www.investegate.co.uk/announcement/rns/republic-of-angola-the---42rv/tender-offer-results-announcement/9590039"
+      },
+      {
+        "cat": "govt",
+        "status": "Priced",
+        "tone": "active",
+        "name": "Eurobond, dual tranche",
+        "detail": "Priced 24 March 2026 · $1.5 billion of notes due 2033 · $1 billion of notes due 2037",
+        "amount": "$2.5B",
+        "money": true,
+        "note": "Launched with a tender offer for the notes due 2028, capped at $500 million",
+        "text": "Launched with a tender offer for the notes due 2028, so the new money also refinances the old.",
+        "by": [
+          "Republic of Angola"
+        ],
+        "url": "https://www.investegate.co.uk/announcement/rns/republic-of-angola-the---42rv/post-stabilisation-notice-angola-usd-7y-11y/9544024"
+      },
+      {
+        "cat": "govt",
+        "status": "Priced",
+        "tone": "active",
+        "name": "Eurobond, dual tranche",
+        "detail": "Priced October 2025 · $1 billion of 5-year notes · $750 million of 10-year notes",
+        "amount": "$1.75B",
+        "money": true,
+        "note": "Two tranches, of five and ten years",
+        "text": "A $1.75 billion sale of notes in two tranches, of five and ten years, ahead of the two sales of 2026.",
+        "by": [
+          "Republic of Angola"
+        ],
+        "url": "https://www.investegate.co.uk/announcement/rns/republic-of-angola-the---42rv/post-stabilisation-notice-angola-usd-l5yr-10yr/9226775"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Eurobond, 8.25% notes due 2028",
+        "detail": "issued 9 May 2018 · 8.25% · bullet · due 9 May 2028 · listed on the London Stock Exchange",
+        "amount": "USD 1.75mM",
+        "money": true,
+        "note": "Amount raised at issue, as the Ministry of Finance’s quarterly public debt bulletin (third quarter of 2025) writes it. U.S.$1,260,053,000 was outstanding when the Republic launched a tender offer for these notes on 20 May 2026 (dealer managers Deutsche Bank AG, London Branch and J.P. Morgan Securities plc); the amount outstanding after that tender is not stated in a source read",
+        "text": "A ten-year dollar bond of the Republic of Angola, issued in May 2018, repaid in one payment on 9 May 2028, and the subject of a tender offer in May 2026. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Angola"
+        ],
+        "url": "https://www.ucm.minfin.gov.ao/cs/groups/public/documents/document/aw41/mdqx/~edisp/minfin5041826.pdf"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Eurobond, 8.00% notes due 2029",
+        "detail": "issued 26 November 2019 · 8.00% · bullet · due 26 November 2029 · listed on the London Stock Exchange",
+        "amount": "USD 1.75mM",
+        "money": true,
+        "note": "Amount raised at issue, as the Ministry of Finance’s quarterly public debt bulletin (third quarter of 2025) writes it. U.S.$1,750,000,000 was outstanding when the Republic launched a tender offer for these notes on 20 May 2026 (dealer managers Deutsche Bank AG, London Branch and J.P. Morgan Securities plc); the amount outstanding after that tender is not stated in a source read",
+        "text": "A ten-year dollar bond of the Republic of Angola, issued in November 2019, repaid in one payment on 26 November 2029, and the subject of a tender offer in May 2026. A refinancing need of the Treasury, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "Republic of Angola"
+        ],
+        "url": "https://www.ucm.minfin.gov.ao/cs/groups/public/documents/document/aw41/mdqx/~edisp/minfin5041826.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Foodtec Naval G loan",
+        "detail": "Approved 1 October 2026 · Senior A loan · Pending signing",
+        "amount": "Up to €40M",
+        "money": true,
+        "note": "Wheat mill and pasta lines",
+        "text": "An IFC loan of up to €40 million to Naval Holding for the €57 million expansion of Foodtec Industria Alimentar, a food manufacturer in Angola that runs a wheat mill and pasta lines. It finances food made in Angola, the standard that sets the nation’s Coverage.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/52071/foodtec-naval-g"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Carrinho Group loan",
+        "detail": "Approved 17 June 2026 · Senior loan · Pending disbursement",
+        "amount": "Up to $40M",
+        "money": true,
+        "note": "Flour mill, warehouse, central kitchen and trucks",
+        "text": "An IFC loan of up to $40 million toward the $52.1 million expansion of the Carrinho Group, an Angolan food producer with 19 factories at the mouth of the Lobito corridor: a larger wheat flour mill, a warehouse in Benguela, a central kitchen in Luanda and new trucks. It finances food made in Angola, the standard that sets the nation’s Coverage.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/45735/carrinho-loan"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Debt-for-education swap",
+        "detail": "Guarantees approved 5 March 2026 · IBRD policy-based guarantee · MIGA second-loss guarantee",
+        "amount": "$400M",
+        "money": true,
+        "note": "$240 million IBRD guarantee and a MIGA second-loss guarantee",
+        "text": "A $400 million commercial loan, covered by the two guarantees, is meant to prepay costly commercial debt. The World Bank says the savings will go toward expanding access to education.",
+        "by": [
+          "World Bank (IBRD)",
+          "MIGA"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/03/06/new-world-bank-group-financing-supports-angola-s-economic-reforms-to-promote-inclusive-growth-and-job-creation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Development Policy Loan, 2026",
+        "detail": "Approved 5 March 2026 · Development policy loan",
+        "amount": "$750M",
+        "money": true,
+        "note": "Budget support for reforms; part of a package of about $1.1 billion",
+        "text": "A $750 million development policy loan, approved with the guarantee for the debt-for-education swap, for reforms that promote inclusive growth and job creation.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/03/06/new-world-bank-group-financing-supports-angola-s-economic-reforms-to-promote-inclusive-growth-and-job-creation"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Huila-Cunene Interconnection Project",
+        "detail": "Approved 21 November 2025 · P512716",
+        "amount": "$334M",
+        "money": true,
+        "note": "Power for the south",
+        "text": "World Bank financing for the Huíla-Cunene interconnection, in the south of the country. It matters for energy.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Health Emergency Preparedness, Response, and Resilience Project",
+        "detail": "Approved 21 November 2025 · Multi-phase programmatic approach · P507385",
+        "amount": "$250M",
+        "money": true,
+        "note": "Preparedness and response to health emergencies",
+        "text": "A World Bank loan for the nation’s preparedness and response to health emergencies. It matters for health.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Angola Youth Employment Opportunities Project",
+        "detail": "Approved March 2025",
+        "amount": "$250M",
+        "money": true,
+        "note": "About 500,000 people expected to benefit",
+        "text": "World Bank financing for entrepreneurship and labour-market programmes, from which approximately 500,000 people are expected to benefit. It matters for livelihood.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/03/21/world-bank-boosts-support-to-enhance-employment-opportunities-for-500-000-young-people-in-afe-angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Enhancing the Social Protection System for Human Capital and Resilience",
+        "detail": "Investment project financing · Loan agreement signed December 2024 · Closing date 31 October 2029",
+        "amount": "$400M",
+        "money": true,
+        "note": "Social protection",
+        "text": "Expands human capital and household resilience while strengthening the social protection system.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099010225122016167/pdf/P1814951588c8f8d1f59414727199a61dbffa3628018.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Secondary Cities Support Program",
+        "detail": "Program-for-Results · Loan agreement signed 13 December 2024 · Closing date 31 December 2029",
+        "amount": "$300M",
+        "money": true,
+        "note": "Housing and urban services",
+        "text": "Strengthens the national housing programme so that secondary cities can fund and improve infrastructure, housing and services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099121324094035840/pdf/P18116011ed6990871bbeb1d66f507b9aee.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Second Green, Resilient, Inclusive Growth and Diversification Development Policy Loan",
+        "detail": "Loan agreement signed 25 October 2024 · Closing date 31 December 2026",
+        "amount": "$500M",
+        "money": true,
+        "note": "Budget support for reforms",
+        "text": "Supports green, resilient and inclusive growth through economic reform, fiscal and financial stability, social protection and climate-resilient markets.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099102524094014234/pdf/P1795131bb333f0171be2910c42f156c860.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Digital Acceleration Project",
+        "detail": "World Bank factsheet, 27 June 2024 · $300 million IBRD loan",
+        "amount": "$300M",
+        "money": true,
+        "note": "Digital inclusion",
+        "text": "Broadens digital inclusion and the adoption of digital tools to grow the digital economy.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/factsheet/2024/06/27/inclusive-digitalization-in-eastern-and-southern-africa-program-afe-angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Effective",
+        "tone": "active",
+        "name": "Human Resources Capacity for Universal Health Coverage",
+        "detail": "Approved 22 June 2023 · Investment project financing · Closing date 31 December 2028",
+        "amount": "$200M",
+        "money": true,
+        "note": "The health workforce",
+        "text": "Increases the capacity and availability of the health workforce.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099103124072089211/text/P180631-2811b6b6-0d84-4fec-848f-7ec601c1ff2d.txt"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Economic Diversification and Job Creation",
+        "detail": "Announced 2 June 2023 · Approved by the World Bank Group Board that week",
+        "amount": "$300M",
+        "money": true,
+        "note": "Mainly along the Lobito corridor",
+        "text": "Attracts private investment and climate-resilient growth for small firms in sectors other than oil.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2023/06/02/angola-afe-to-accelerate-job-creation-and-growth-in-private-enterprise-with-focus-on-lobito-corridor"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Smallholder Agricultural Transformation Project",
+        "detail": "Approved June 2022 · IBRD (MOSAP 3)",
+        "amount": "$300M",
+        "money": true,
+        "note": "Farm productivity",
+        "text": "Raises farm productivity and climate resilience for smallholder farmers. It is aimed at the standard that holds the nation lowest: food.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/results/2024/03/01/enhancing-food-security-and-income-for-smallholder-farmers-in-afe-angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Resilience and Water Security (RECLIMA)",
+        "detail": "Approved 30 March 2022",
+        "amount": "$300M",
+        "money": true,
+        "note": "Co-financed by AFD with a euro loan equivalent to $150 million",
+        "text": "Improves water supply and water resource management for climate resilience in Zaire, Benguela, Huíla, Cuanza Sul, Cuando Cubango, Cunene, Namibe and Luanda, for nearly 1.2 million people.",
+        "by": [
+          "World Bank",
+          "French Development Agency"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/30/world-bank-injects-300-million-to-support-climate-resilience-and-water-security-in-angola"
+      },
+      {
+        "cat": "multi",
+        "status": "Effective",
+        "tone": "active",
+        "name": "Girls Empowerment and Learning for All",
+        "detail": "Approved 29 April 2021 · Investment project financing · Closing date 31 December 2025",
+        "amount": "$250M",
+        "money": true,
+        "note": "Learning, especially for girls",
+        "text": "Empowers young Angolans, especially girls, and improves the quality of learning for all students.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099010725101522739/text/P168699-98a6cbf0-f279-430a-9f5b-0e7bb3102da8.txt"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Benguela Electrification Programme (BENPRO)",
+        "detail": "Approval announced 1 December 2026 · Results-based · 25 years with an eight-year grace period · To 31 October 2031",
+        "amount": "$116M",
+        "money": true,
+        "note": "$116 million in all: a $96 million AfDB sovereign loan and a €17 million ($20 million) loan from the Rome Process / Mattei Plan Financing Facility, administered by the AfDB; with $90 million from the OPEC Fund, $206 million",
+        "text": "Brings electricity to about 900,000 people in six of Benguela province’s least-served municipalities: 180,000 grid connections by 2031 and 20,000 standalone home solar systems. It is the Bank’s first results-based operation in Angola: funds are disbursed only after an independent agent confirms the connections are completed and operational. It goes to energy, one of the BASE standards.",
+        "by": [
+          "African Development Bank",
+          "Rome Process/Mattei Plan Financing Facility"
+        ],
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/afdb-approves-us116-million-loan-bring-electricity-99099"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Amufert urea fertiliser plant, Soyo",
+        "detail": "Signed 30 November 2026 · Project financing · Afreximbank gross underwriting commitment of $1.3 billion",
+        "amount": "$1.45B",
+        "money": true,
+        "note": "Financing agreement with AMUFERT (SU), S.A., an Angola-based company of the Opaia Group",
+        "text": "Project financing for an ammonia and urea plant at Soyo, expected to make Angola self-sufficient in the production of urea-based fertilisers and to create more than 4,700 jobs, 3,000 of them during construction. Urea fertiliser is an input to farming, and so to food, the standard that sets Angola’s Coverage.",
+        "by": [
+          "Afreximbank"
+        ],
+        "url": "https://africa.com/apo/afreximbank-signs-us145-billion-financing-with-amufert-for-largescale-urea-production-in-angola"
+      },
+      {
+        "cat": "regional",
+        "status": "Financial close",
+        "tone": "active",
+        "name": "Sonangol receivables purchase facility",
+        "detail": "Closed 28 January 2026 · Syndicated",
+        "amount": "$1.75B",
+        "money": true,
+        "note": "For Sonangol’s operating and capital spending",
+        "text": "A syndicated facility arranged by Afreximbank for Sonangol, the national oil company, to fund its projected operating and capital expenditure through export-linked trade structures that reduce its exposure to swings in the oil price.",
+        "by": [
+          "Afreximbank"
+        ],
+        "url": "https://allafrica.com/stories/202601290200.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Eastern Region Agricultural Value Chain Development Project",
+        "detail": "Approved November 2025 · 2026 to 2031 · Six eastern provinces",
+        "amount": "$211.4M",
+        "money": true,
+        "note": "$190.4 million AfDB loan, with Rome Process and Mattei Plan funds and a grant",
+        "text": "Improved seed, irrigation, 3,000 farmer training schools, six agribusiness centres and 400 km of feeder roads in six eastern provinces, with 7,500 direct jobs and 1.2 million people expected to benefit. It goes to food, the standard that sets Angola’s Coverage.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202511130626.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Economic Governance and Resilience Support Programme, Phase I",
+        "detail": "Approved November 2024 · Two-year reform programme",
+        "amount": "$162.76M",
+        "money": true,
+        "note": "Fiscal governance and private-sector participation",
+        "text": "A loan for the first phase of a reform programme that strengthens fiscal governance and private-sector participation, with a focus on climate-resilient farming and on women, young people, persons with disabilities and low-income households.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202411280661.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Angola Youth Employment Project",
+        "detail": "Approved July 2024 · 2025 to 2029",
+        "amount": "$79.08M",
+        "money": true,
+        "note": "Part of a $124.68 million project",
+        "text": "An African Development Bank loan to train more than 95,000 young people in digital technology and in skills for climate-smart agriculture and transport, and to support start-ups. It matters for livelihood.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202407300618.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Coastal Towns Inclusive Sanitation Project, Phase 1",
+        "detail": "Approved June 2023 · Signed 3 October 2023",
+        "amount": "$124.4M",
+        "money": true,
+        "note": "$75 million AfDB and $49.4 million Africa Growing Together Fund",
+        "text": "Climate-resilient sanitation and the treatment of wastewater and faecal sludge for Benguela, Baía Farta, Catumbela and Lobito, home to 1.4 million people, with better household waste collection and sanitation in schools and health facilities.",
+        "by": [
+          "African Development Bank",
+          "Africa Growing Together Fund"
+        ],
+        "url": "https://allafrica.com/stories/202310060440.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Provided",
+        "tone": "active",
+        "name": "UK Export Finance, four infrastructure projects",
+        "detail": "Announced 8 September 2026 · Cabinda airport £371 million · Camama-Viana road £73 million · Uíge electrification £93 million · Huambo transmission line £118 million",
+        "amount": "£655M",
+        "money": true,
+        "note": "Unlocks £167 million of UK supply contracts",
+        "text": "UK Export Finance support for four projects, among them transmission lines and substations in Uíge province and a high-voltage line from Belém do Dango in Huambo to Lomaum in Benguela. The two power projects matter for energy.",
+        "by": [
+          "UK Export Finance"
+        ],
+        "url": "https://www.gov.uk/government/news/uk-backing-unlocks-167-million-of-exports-for-british-businesses-in-angola"
+      },
+      {
+        "cat": "bilat",
+        "status": "Arranged",
+        "tone": "active",
+        "name": "Quilonga Grande Water System, Phase 2",
+        "detail": "Announced 20 August 2026 · Export credit with Bpifrance Assurance Export cover · Sfil",
+        "amount": "€538M",
+        "money": true,
+        "note": "A new treatment plant of 518,000 m³ a day",
+        "text": "Financing for the Republic of Angola, arranged by Standard Chartered with cover from Bpifrance Assurance Export, for the second phase of the Quilonga Grande water system. The new plant is expected to bring reliable clean water to approximately five million people. It matters for water.",
+        "by": [
+          "Standard Chartered",
+          "Bpifrance Assurance Export",
+          "Sfil"
+        ],
+        "url": "https://www.sc.com/uk/2026/08/20/standard-chartered-bpifrance-assurance-export-and-sfil-finance-major-water-infrastructure-project-to-expand-access-to-clean-water-in-luanda-angola/"
+      },
+      {
+        "cat": "bilat",
+        "status": "Financial close",
+        "tone": "active",
+        "name": "Lobito Atlantic Railway",
+        "detail": "Announced 4 December 2024 · Signed 17 December 2025 · Financial close reported July 2026",
+        "amount": "$553M",
+        "money": true,
+        "note": "Alongside up to $200 million from DBSA; rail line and mineral port",
+        "text": "Finances the rehabilitation and operation of the mineral port in Lobito and about 1,300 km of rail from Lobito to Luau on the eastern border.",
+        "by": [
+          "U.S. International Development Finance Corporation",
+          "Development Bank of Southern Africa",
+          "Lobito Atlantic Railway"
+        ],
+        "url": "https://allafrica.com/stories/202607090022.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Project for Transmission System Reinforcement in Southern Region",
+        "detail": "Signed 21 August 2025 · 1.20% for the project portion · 30 years with 10 years of grace",
+        "amount": "¥39,105M",
+        "money": true,
+        "note": "Japanese ODA loan; maximum amount",
+        "text": "A JICA loan for new transmission lines and substations in southern Angola, including a 220 kV line between the Nombungo and Namibe substations, and for better distribution networks. It matters for energy.",
+        "by": [
+          "JICA"
+        ],
+        "url": "https://www.jica.go.jp/english/information/press/2025/20250821_13.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Committed",
+        "tone": "active",
+        "name": "Water treatment plants, southern Angola",
+        "detail": "Announced 4 December 2024 · Political risk insurance",
+        "amount": "Up to $150M",
+        "money": true,
+        "note": "Insurance cover for new plants",
+        "text": "A DFC commitment of up to $150 million in political risk insurance for new water treatment plants serving underserved communities in southern Angola.",
+        "by": [
+          "U.S. International Development Finance Corporation"
+        ],
+        "url": "https://www.dfc.gov/media/press-releases/dfc-announces-investments-supporting-development-along-lobito-corridor"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2018",
+        "figure": "$3.7B",
+        "money": true,
+        "title": "An IMF programme for reform",
+        "text": "A three-year IMF Extended Fund Facility of SDR 2.673 billion to restore external and fiscal sustainability and lay the ground for private-led diversification.",
+        "source": "IMF",
+        "url": "https://www.imf.org/en/News/Articles/2018/12/07/pr18463imf-executive-board-approves-extended-arrangement-under-the-extended-fund-facility-for-angola"
+      },
+      {
+        "year": "2022",
+        "figure": "$300M",
+        "money": true,
+        "title": "Water for eight provinces",
+        "text": "A World Bank loan for water supply and water security in eight provinces, co-financed by a French Development Agency loan worth $150 million.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/30/world-bank-injects-300-million-to-support-climate-resilience-and-water-security-in-angola"
+      },
+      {
+        "year": "2022",
+        "figure": "$300M",
+        "money": true,
+        "title": "Smallholder farms, transformed",
+        "text": "IBRD financing for the Smallholder Agricultural Transformation Project, approved in June 2022 to build on the gains of the project before it.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/results/2024/03/01/enhancing-food-security-and-income-for-smallholder-farmers-in-afe-angola"
+      },
+      {
+        "year": "2024",
+        "figure": "$553M",
+        "money": true,
+        "title": "The Lobito railway corridor",
+        "text": "A United States loan of up to $553 million to upgrade about 1,300 km of railway from Lobito to Luau and the mineral port at Lobito.",
+        "source": "DFC",
+        "url": "https://www.dfc.gov/media/press-releases/dfc-announces-investments-supporting-development-along-lobito-corridor"
+      },
+      {
+        "year": "2026",
+        "figure": "$400M",
+        "money": true,
+        "title": "Debt savings that build schools",
+        "text": "A $240 million policy-based guarantee and a MIGA second-loss guarantee on a $400 million commercial loan; part of the savings widens access to education.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/03/06/new-world-bank-group-financing-supports-angola-s-economic-reforms-to-promote-inclusive-growth-and-job-creation"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Oil",
+        "figure": "28.3%",
+        "money": false,
+        "label": "Oil rents, share of GDP, 2021",
+        "text": "The revenue that has written the budget for a generation, and now backs far less of the debt.",
+        "alt": "An offshore oil platform off Angola",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Oil-Angola-768x560.png"
+        ],
+        "tint": [
+          "#8E8A84",
+          "#3A3632"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Oil-Angola-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Corridor",
+        "figure": "1,300 km",
+        "money": false,
+        "label": "Of rail from Lobito to Luau",
+        "text": "Its rehabilitation is financed with $553 million from the U.S. International Development Finance Corporation and up to $200 million from the Development Bank of Southern Africa, from the port of Lobito to Luau on the eastern border.",
+        "alt": "The Lobito Atlantic Railway",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png"
+        ],
+        "tint": [
+          "#E07A3A",
+          "#6A2410"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Rivers",
+        "figure": "76%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "A clean grid, and 4,153 m³ of renewable fresh water per person.",
+        "alt": "A hydroelectric dam on the Kwanza River",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Rivers-Angola-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Rivers-Angola-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "51.2%",
+        "money": false,
+        "label": "Of land under forest, 2024",
+        "text": "About 638,000 km² of forest and woodland.",
+        "alt": "Miombo woodland in Angola",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Angola-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Angola-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "39.0m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Seven in ten live in cities.",
+        "alt": "Families walking along the Marginal waterfront in Luanda at golden hour",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-angola-people.png",
+          "https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-angola-people.jpg",
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Angola-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-angola-people-300x224.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-05",
+    "items": [
+      {
+        "standard": "Enablers",
+        "name": "AI that transcribes Parliament",
+        "who": "National Assembly of Angola",
+        "status": "In use",
+        "text": "AI transcription software on the National Assembly’s own servers turns its audio recordings into text, freeing staff once tied to manual transcription for other work.",
+        "figure": "10 min",
+        "label": "to transcribe one hour of audio",
+        "source": "Inter-Parliamentary Union, September 2025",
+        "url": "https://www.ipu.org/file/22345/download"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Angola.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Carrinho Group",
+        "text": "An Angolan family-owned food group with 19 factories at the mouth of the Lobito corridor, making flour, pasta, edible oil, packaged foods and animal feed.",
+        "source": "IFC, 2026",
+        "url": "https://disclosures.ifc.org/project-detail/SII/45735/carrinho-loan"
+      },
+      {
+        "standard": "Shelter",
+        "name": "HabiTerra",
+        "text": "The housing social enterprise of Development Workshop Angola. Working with Development Workshop Angola, KixiCredito and HabiTerra, Reall has supported the development of over 170 homes.",
+        "source": "Reall, 2025",
+        "url": "https://reall.net/data-dashboard/angola"
+      },
+      {
+        "standard": "Energy",
+        "name": "MCA solar minigrids",
+        "text": "At Cazombo, 25.40 MWp of solar with 75.26 MWh of batteries, built to supply more than 136,000 people: the first park of the programme to be delivered.",
+        "source": "MCA, 2025",
+        "url": "https://www.zawya.com/en/press-release/companies-news/mca-delivers-africas-largest-off-grid-renewable-energy-system-in-angola-i1w1ly9c"
+      },
+      {
+        "standard": "Education",
+        "name": "42 Luanda",
+        "text": "A peer-to-peer coding campus, the first of its network in sub-Saharan Africa; nearly 25,000 applicants in its first three months.",
+        "source": "42 Network, 2024",
+        "url": "https://www.42network.org/blog/42-luanda-bringing-a-tech-start-up-culture-locally/"
+      },
+      {
+        "standard": "Health",
+        "name": "Appy Saúde",
+        "text": "Lets people order, pay for and receive medicines from the main pharmacies in Angola.",
+        "source": "Appy Saúde, App Store",
+        "url": "https://apps.apple.com/us/app/id1220393420"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Jobartis",
+        "text": "A job board founded in Luanda in 2013, now matching workers and employers in several African countries.",
+        "source": "Tech In Africa",
+        "url": "https://www.techinafrica.com/angolas-startups-are-winning-without-the-hype-heres-how/"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 25.0,
+    "set_by": "Food",
+    "gap": "~29m",
+    "gap_text": "Angolans below the Living Line for food: three in four are moderately or severely food insecure.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 25.0,
+      "display": "25%",
+      "note": "Not food insecure; 75% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AO"
+    },
+    {
+      "name": "Water",
+      "value": 68.0,
+      "display": "68%",
+      "note": "Basic water; safely managed water is not measured",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=AO"
+    },
+    {
+      "name": "Shelter",
+      "value": 55.0,
+      "display": "55%",
+      "note": "Outside urban slums; 63% of city dwellers live in slums; safe sanitation is not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AO"
+    },
+    {
+      "name": "Energy",
+      "value": 51.5,
+      "display": "51.5",
+      "note": "About 515 kWh a person a year (2023), against 1,000; 56% cook cleanly (2024)",
+      "source": "IRENA, 2023; World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AO"
+    },
+    {
+      "name": "Education",
+      "value": 42.0,
+      "display": "42",
+      "note": "42% complete lower secondary school; reading by age ten is not measured",
+      "source": "UNESCO, 2023",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AO"
+    },
+    {
+      "name": "Health",
+      "value": 44.0,
+      "display": "44",
+      "note": "WHO service coverage index",
+      "source": "WHO and World Bank, 2023",
+      "url": "https://cdn.who.int/media/docs/default-source/gho-documents/gmr-2025_conference-edition_online.pdf"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 46.0,
+      "display": "46%",
+      "note": "Above US$4.20 a day; 54% live below it; dated",
+      "source": "World Bank, 2018",
+      "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=AO"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "source": "World Bank",
+      "dn": 240,
+      "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+      "dn_figure": "$2.1bn",
+      "dn_an": 27
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "Angola: African Development Bank to extend USD 274 million to bolster economic governance and food security",
+      "highlight": "USD 274 million",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/angola-african-development-bank-extend-usd-274-99339",
+      "source": "African Development Bank",
+      "dn": 176,
+      "dn_title": "AfDB lends Angola US$273.78 million for budget reform and fertiliser-led food security",
+      "dn_figure": "USD 273.78m"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "1 Dec 2026",
+      "title": "AfDB Approves U.S.$116 Million Loan to Bring Electricity to 900,000 Angolans",
+      "highlight": "U.S.$116 Million",
+      "url": "https://allafrica.com/stories/202612020554.html",
+      "source": "AfDB (allAfrica)",
+      "dn": 101,
+      "dn_title": "AfDB lends Angola US$116 million, disbursed on results, to connect 900,000 people",
+      "dn_figure": "US$116m"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "30 Nov 2026",
+      "title": "Afreximbank Signs US$1.45 Billion Financing with AMUFERT for Large-Scale Urea Production in Angola",
+      "highlight": "US$1.45 Billion",
+      "url": "https://africa.com/apo/afreximbank-signs-us145-billion-financing-with-amufert-for-largescale-urea-production-in-angola",
+      "source": "Afreximbank (Africa.com)",
+      "dn": 161,
+      "dn_title": "Afreximbank leads US$1.45 billion debt financing for Angola’s AMUFERT urea plant in Soyo",
+      "dn_figure": "US$1.45bn"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "16 Nov 2026",
+      "title": "World Bank Group’s IFC Announces More Than Half a Billion USD in Investments at AFIS 2026 to Support Businesses and Create Jobs across Africa",
+      "highlight": "Half a Billion USD",
+      "url": "https://www.ifc.org/en/pressroom/2026/world-bank-group-s-ifc-announces-more-than-half-a-billion-usd-in-investments-at-af",
+      "source": "IFC"
+    },
+    {
+      "date": "2026-11-05",
+      "label": "5 Nov 2026",
+      "title": "Angola grid expansion powers 125000 Luanda homes with €201M",
+      "highlight": "€201M",
+      "url": "https://furtherafrica.com/2026/11/05/angola-grid-expansion-powers-125000-luanda-homes-with-e201m/",
+      "source": "FurtherAfrica"
+    },
+    {
+      "date": "2026-10-30",
+      "label": "30 Oct 2026",
+      "title": "Government proposes a budget “with financial prudence” for 2027",
+      "highlight": "",
+      "url": "https://www.verangola.net/va/en/102026/Economy/50608/Government-proposes-a-budget-%E2%80%9Cwith-financial-prudence%E2%80%9D-for-2027.htm",
+      "source": "Ver Angola"
+    },
+    {
+      "date": "2026-10-26",
+      "label": "26 Oct 2026",
+      "title": "The Public Debt Management Unit becomes an associate member of Bodiva",
+      "highlight": "",
+      "url": "https://www.verangola.net/va/en/102026/Economy/50541/The-Public-Debt-Management-Unit-becomes-an-associate-member-of-Bodiva.htm",
+      "source": "Ver Angola"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-26T04:20Z",
+  "reviewed": "2026-12-11T09:27Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ao.svg",
+      "alt": "The flag of Angola: red over black, with a yellow half cog-wheel, a machete and a five-pointed star at the centre",
+      "flag": true
+    },
+    {
+      "kicker": "National symbol",
+      "title": "The giant sable antelope",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/angola-palanca.svg",
+      "alt": "A giant sable antelope (Palanca Negra Gigante) with its long, sweeping curved horns, engraved in gold on deep teal",
+      "source": "Presidency of the Republic of Angola, Diário da República (Presidential Dispatch 2/18), 2018",
+      "url": "https://faolex.fao.org/docs/pdf/ang172333.pdf"
+    },
+    {
+      "kicker": "National insignia",
+      "title": "The rising sun",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/angola-sun.svg",
+      "alt": "The sun rising behind an open book, from the national insignia, engraved in gold on deep teal",
+      "source": "Constitution of the Republic of Angola, Annex II (Constitutional Court edition), 2022",
+      "url": "https://tribunalconstitucional.ao/media/d11gvf0z/edicao-especial-actualizada-2022.pdf"
+    },
+    {
+      "kicker": "1975",
+      "title": "11 November",
+      "mark": "11"
+    }
+  ],
+  "brief": {
+    "about": "The Angola Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Angola Blueprint · In brief",
+    "heading": "Lenders back its reforms. Food still out of reach.",
+    "text": "Angola has financed its reforms with the IMF and the development banks: a $3.7 billion IMF programme from 2018, World Bank loans for water in eight provinces and for smallholder farms, up to $553 million from the United States for the Lobito railway, and, in March 2026, guarantees on a $400 million commercial loan whose savings help build schools. Most standards remain far from met: 68% have basic drinking water, 56% cook with clean fuels and 42% complete lower secondary school. Food is furthest from reach: 75% of Angolans are moderately or severely food insecure. The Blueprint: finance built on Angola’s farmland, rivers and railway, so that every family eats well.",
+    "link": {
+      "text": "The Data Room for Angola",
+      "url": "https://perfectnations.com/blueprints/angola/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IMF, 2018 (the Extended Fund Facility)",
+        "url": "https://www.imf.org/en/News/Articles/2018/12/07/pr18463imf-executive-board-approves-extended-arrangement-under-the-extended-fund-facility-for-angola"
+      },
+      {
+        "text": "World Bank, 2026 (the guarantees and the savings for schools)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/03/06/new-world-bank-group-financing-supports-angola-s-economic-reforms-to-promote-inclusive-growth-and-job-creation"
+      },
+      {
+        "text": "DFC, 2024 (the Lobito railway)",
+        "url": "https://www.dfc.gov/media/press-releases/dfc-announces-investments-supporting-development-along-lobito-corridor"
+      },
+      {
+        "text": "FAO, 2024 (food insecurity)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AO"
+      }
+    ],
+    "checked": "2026-12-03"
+  }
+}

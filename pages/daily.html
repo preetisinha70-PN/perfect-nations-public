@@ -1,0 +1,178 @@
+<!-- ===========================================================================
+PERFECT NATIONS - THE DAILY FACT, SIGN-UP - v1.2 - 2026-12-29
+Asked for by Preeti Sinha, President and CEO, 29 Dec 2026: a daily fact about a nation, with its own sign-up apart from
+the newsletter. Its name is "A Reason to Hope", approved by her on 29 Dec 2026 ("yes"),
+with the Bhutan card: every fact is an achievement of 2026, told through people.
+Served live from GitHub (pages/daily.html) by the Perfect Nations Live Pages plugin on /daily/, root id pn-daily.
+The form is the one on /subscribe/ (v2.0), with Daily fact ticked. The sample is Issue 1, Bhutan.
+Source: World Health Organization, 16 December 2026. The picture is made in Canva and marked illustrative.
+=========================================================================== -->
+<style>
+#pn-daily{
+  --bg:#082A30; --bg2:#0B3D45; --fg:#F5F1E8; --mut:rgba(245,241,232,.84); --dim:rgba(245,241,232,.7); --hair:rgba(245,241,232,.16); --g:#E3C258; --iv:#F4ECD8; --ink:#0B3D45;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  width:100vw; margin-left:calc(50% - 50vw); overflow-x:hidden; overflow-x:clip; box-sizing:border-box;
+  background:var(--bg2); color:var(--fg); font-family:var(--bd); line-height:1.5;
+}
+#pn-daily *,#pn-daily *::before,#pn-daily *::after{ box-sizing:border-box; }
+.elementor-widget-html:has(#pn-daily),
+.e-con-inner:has(#pn-daily),
+.e-con:has(#pn-daily),
+.wp-block-html:has(#pn-daily),
+.entry-content:has(#pn-daily){ padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; row-gap:0 !important; }
+#pn-daily h1,#pn-daily h2,#pn-daily h3,#pn-daily p{ margin:0; text-shadow:none !important; }
+#pn-daily .in{ width:100%; max-width:1160px; margin:0 auto; padding:clamp(32px,6vh,72px) clamp(20px,4vw,48px) clamp(36px,7vh,80px); display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1fr); gap:28px clamp(30px,5vw,72px); align-items:start; }
+#pn-daily h1{ font-family:var(--hd); font-weight:600; font-size:clamp(2.7rem,5.4vw,5rem); line-height:.95; letter-spacing:-.02em; color:var(--fg) !important; text-transform:none; text-wrap:balance; }
+#pn-daily h1 span{ display:block; }
+#pn-daily .line{ margin-top:16px; max-width:42ch; font-size:clamp(1.08rem,1.4vw,1.28rem); line-height:1.45; color:var(--mut); }
+#pn-daily .days{ list-style:none; margin:24px 0 0; padding:0; border-top:1px solid var(--hair); }
+#pn-daily .days li{ margin:0; padding:10px 0; display:grid; grid-template-columns:7.2em minmax(0,1fr); gap:12px; border-bottom:1px solid var(--hair); font-size:1.04rem; line-height:1.35; color:var(--mut); }
+#pn-daily .days b{ font-weight:600; color:var(--fg); }
+#pn-daily .box{ margin-top:28px; padding:clamp(20px,2.6vw,32px); border-radius:20px; background:var(--bg); border:1px solid rgba(227,194,88,.6); }
+#pn-daily h2{ font-family:var(--hd); font-weight:600; font-size:clamp(1.7rem,2.5vw,2.2rem); line-height:1.05; color:var(--fg) !important; text-transform:none; }
+#pn-daily .fine{ margin-top:14px; font-size:.98rem; line-height:1.45; color:var(--dim); }
+/* the sign-up form (shared by /subscribe/ and /daily/) */
+#pn-daily .pnsu{ display:flex; flex-direction:column; gap:12px; margin:18px 0 0; }
+#pn-daily .pnsu fieldset{ margin:0; padding:0; border:0; display:grid; gap:10px; min-width:0; }
+#pn-daily .pnsu legend{ padding:0; margin-bottom:10px; font-size:1rem; color:var(--mut); }
+#pn-daily .pnsu .opt{ display:grid; grid-template-columns:26px minmax(0,1fr); gap:14px; align-items:start; padding:15px 16px; border:1px solid rgba(245,241,232,.3); border-radius:14px; background:rgba(4,22,26,.5); cursor:pointer; }
+#pn-daily .pnsu .opt:has(input:checked){ border-color:var(--g); }
+#pn-daily .pnsu .opt input{ appearance:auto; width:24px; height:24px; margin:1px 0 0; accent-color:#E3C258; cursor:pointer; }
+#pn-daily .pnsu .opt b{ display:block; font-family:var(--hd); font-size:1.28rem; font-weight:600; line-height:1.15; color:var(--fg); }
+#pn-daily .pnsu .opt span span{ display:block; margin-top:3px; font-size:.98rem; line-height:1.35; color:var(--mut); }
+#pn-daily .pnsu .lab{ font-size:1rem; color:var(--mut); }
+#pn-daily .pnsu input[type="email"]{ display:block; width:100%; min-height:58px; margin:0; padding:16px 20px; border:1px solid rgba(245,241,232,.45); border-radius:14px; background:rgba(4,22,26,.72); color:#F5F1E8; font-family:var(--bd); font-size:1.1rem; line-height:1.2; box-shadow:none; }
+#pn-daily .pnsu input::placeholder{ color:rgba(245,241,232,.66); opacity:1; }
+#pn-daily .pnsu input[type="email"]:focus{ outline:none; border-color:var(--g); box-shadow:0 0 0 4px rgba(227,194,88,.22); }
+#pn-daily .pnsu button{ width:100%; min-height:58px; margin:0; padding:15px 24px; border:0; border-radius:14px; background:#E3C258; color:#1A140C; cursor:pointer; font-family:var(--hd); font-size:1.18rem; font-weight:700; letter-spacing:.04em; text-transform:none; }
+#pn-daily .pnsu button:hover{ background:#F0D68F; color:#1A140C; }
+#pn-daily .pnsu button:focus-visible,#pn-daily .pnsu .opt input:focus-visible{ outline:2px solid #FBE7A6; outline-offset:3px; }
+#pn-daily .pnsu button[disabled]{ opacity:.6; cursor:default; }
+#pn-daily .pnsu .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+#pn-daily .pnsu-msg{ margin-top:14px !important; font-size:1.05rem; line-height:1.45; color:var(--fg); }
+#pn-daily .pnsu-msg:empty{ display:none; }
+#pn-daily .pnsu[hidden]{ display:none; }
+
+/* the sample card */
+#pn-daily .card{ margin:0; border-radius:20px; overflow:hidden; background:var(--bg); box-shadow:0 30px 70px rgba(0,0,0,.35); }
+#pn-daily .card img.pic{ display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:0; }
+#pn-daily .paper{ position:relative; margin:-44px 16px 0; padding:22px 22px 20px; border-radius:16px; background:var(--iv); color:var(--ink); }
+#pn-daily .paper h3{ font-family:var(--hd); font-weight:700; font-size:2.3rem; line-height:1; color:var(--ink) !important; text-transform:none; }
+#pn-daily .paper .fact{ margin-top:10px; font-family:Georgia,"Times New Roman",serif; font-size:1.3rem; line-height:1.36; color:#14292D; }
+#pn-daily .paper .why{ margin-top:10px; font-size:1.04rem; line-height:1.42; color:#2B4347; }
+#pn-daily .say{ display:grid; grid-template-columns:84px minmax(0,1fr); gap:16px; align-items:center; margin-top:16px; padding-top:16px; border-top:1px solid #C9BC9A; }
+#pn-daily .say img{ display:block; width:84px; height:108px; object-fit:cover; object-position:50% 30%; border-radius:50%; border:3px solid #E3C258; }
+#pn-daily .say .q{ font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:1.22rem; line-height:1.3; color:var(--ink); }
+#pn-daily .say .w{ margin-top:6px; font-size:.98rem; line-height:1.35; color:#2B4347; }
+#pn-daily .src{ padding:14px 22px 18px; font-size:.92rem; line-height:1.4; color:var(--dim); }
+#pn-daily .src a{ color:inherit; text-decoration:underline; text-underline-offset:2px; }
+#pn-daily a:focus-visible{ outline:2px solid #F0D68F; outline-offset:3px; }
+@media (max-width:900px){ #pn-daily .in{ grid-template-columns:minmax(0,1fr); } }
+@media (max-width:600px){ #pn-daily h1{ font-size:2.7rem; } #pn-daily .paper{ margin-left:10px; margin-right:10px; padding:20px 18px; } }
+</style>
+
+<div id="pn-daily">
+  <div class="in">
+    <section aria-labelledby="pndd-h">
+      <h1 id="pndd-h"><span>A reason</span> <span>to hope,</span> <span>every morning.</span></h1>
+      <p class="line">One nation, and one good thing that it did for its people. Free, every weekday at 8 am New York time.</p>
+      <div class="box">
+        <h2>Begin your day with hope</h2>
+        <form class="pnsu" id="pnddForm" novalidate>
+          <fieldset>
+            <legend>Choose one or both</legend>
+            <label class="opt"><input type="checkbox" name="lists" value="weekly"><span><b>Weekly newsletter</b><span>State of Nations, every Monday at 9 am: the deals that financed nations this week.</span></span></label>
+            <label class="opt"><input type="checkbox" name="lists" value="daily" checked><span><b>A Reason to Hope</b><span>The daily fact, every weekday at 8 am: one nation, and one good thing that it did.</span></span></label>
+          </fieldset>
+          <label class="lab" for="pnddEmail">Your email address</label>
+          <input type="email" id="pnddEmail" name="email" autocomplete="email" placeholder="name@example.com" required>
+          <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">Subscribe free</button>
+        </form>
+        <p class="pnsu-msg" id="pnddMsg" role="status" aria-live="polite"></p>
+        <noscript><p class="pnsu-msg">To subscribe, please <a href="https://perfectnations.com/contact/">write to us</a>.</p></noscript>
+        <p class="fine">We will send a short email to confirm. You can leave either list at any time, and keep the other.</p>
+      </div>
+    </section>
+    <div>
+    <article class="card" aria-label="A sample of the daily fact">
+      <img class="pic" src="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/daily/bhutan.jpg" width="1211" height="911" alt="A young mother holds her smiling child in the doorway of a farmhouse in Bhutan. Perfect Nations image.">
+      <div class="paper">
+        <h3>Bhutan</h3>
+        <p class="fact">In 1994, Bhutan had nearly 40,000 cases of malaria. On December 16, 2026, it was declared malaria-free.</p>
+        <p class="why">It took sixty years of patience: free treatment from the very first day, and a visit to every home nearby when someone fell ill.</p>
+        <div class="say">
+          <img src="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/daily/preeti-sinha-cameo.jpg" width="300" height="384" alt="Preeti Sinha">
+          <div><p class="q">&#8220;Sometimes hope is a knock at the door, and someone asking if your child is well.&#8221;</p><p class="w">Preeti Sinha, President and CEO, Perfect Nations</p></div>
+        </div>
+      </div>
+      <p class="src">Source: <a href="https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who" target="_blank" rel="noopener">World Health Organization, December 16, 2026</a>. Perfect Nations image.</p>
+    </article>
+      <ul class="days" aria-label="The first week">
+        <li><b>Monday</b>Bhutan: a nation free of malaria</li>
+        <li><b>Tuesday</b>Namibia: sight protected for a new generation</li>
+        <li><b>Wednesday</b>Ghana: electricity for nearly nine people in ten</li>
+        <li><b>Thursday</b>Nepal: the tigers are coming home</li>
+        <li><b>Friday</b>A thought from Preeti Sinha</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script><!--
+(function(){
+  var root = document.getElementById('pn-daily');
+  if (!root || root.getAttribute('data-on') === '1') { return; }
+  root.setAttribute('data-on', '1');
+  /* the sign-up: posts to the pn-subscribe function, which emails a confirmation link (double opt-in) */
+  var API = 'https://jaehxbsqmodbbanaulbl.supabase.co/functions/v1/pn-subscribe';
+  var form = document.getElementById('pnddForm'), msg = document.getElementById('pnddMsg');
+  function send(o, api){
+    return fetch(api || API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(o) })
+      .then(function(r){ return r.json().then(function(j){ if (!r.ok) { throw new Error(j.message || ''); } return j; }); });
+  }
+  var FAIL = 'Something went wrong and you are not subscribed yet. Please try again in a few minutes.';
+  if (form) {
+    var btn = form.querySelector('button');
+    var m = /[?&]confirm=([a-f0-9]{64})(?:&|$)/.exec(window.location.search);
+    if (m) {
+      form.hidden = true;
+      msg.textContent = 'One last step: ';
+      var wrap = document.createElement('div'); wrap.className = 'pnsu';
+      var go = document.createElement('button'); go.type = 'button'; go.textContent = 'Confirm my subscription';
+      wrap.appendChild(go); msg.parentNode.insertBefore(wrap, msg.nextSibling);
+      go.addEventListener('click', function(){
+        go.disabled = true;
+        send({ confirm: m[1] }).then(function(j){ wrap.hidden = true; msg.textContent = j.message; })
+          .catch(function(e){ go.disabled = false; msg.textContent = e.message || FAIL; });
+      });
+    }
+    /* the link at the foot of each daily email: one click here leaves the daily fact only */
+    var l = /[?&]leave=([a-f0-9]{64})(?:&|$)/.exec(window.location.search);
+    if (l && !m) {
+      form.hidden = true;
+      msg.textContent = 'Would you like to stop receiving A Reason to Hope? ';
+      var box = document.createElement('div'); box.className = 'pnsu';
+      var out = document.createElement('button'); out.type = 'button'; out.textContent = 'Unsubscribe';
+      box.appendChild(out); msg.parentNode.insertBefore(box, msg.nextSibling);
+      out.addEventListener('click', function(){
+        out.disabled = true;
+        send({ leave: l[1] }, API.replace('pn-subscribe', 'pn-leave')).then(function(j){ box.hidden = true; msg.textContent = j.message; })
+          .catch(function(e){ out.disabled = false; msg.textContent = e.message || 'Something went wrong. Please try again in a few minutes.'; });
+      });
+    }
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var lists = [].slice.call(form.querySelectorAll('input[name="lists"]:checked')).map(function(i){ return i.value; });
+      var em = form.elements.email;
+      if (!lists.length) { msg.textContent = 'Please tick at least one box.'; return; }
+      if (!em.checkValidity()) { msg.textContent = 'Please enter a full email address, such as name@example.com.'; em.focus(); return; }
+      btn.disabled = true; msg.textContent = 'One moment.';
+      send({ email: em.value.trim(), lists: lists, company: form.elements.company.value, page: 'daily' })
+        .then(function(j){ form.hidden = true; msg.textContent = j.message; })
+        .catch(function(e){ btn.disabled = false; msg.textContent = e.message || FAIL; });
+    });
+  }
+})();
+//--></script>

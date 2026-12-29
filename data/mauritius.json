@@ -1,0 +1,676 @@
+{
+ "nation": "Mauritius",
+ "page_version": "1.0",
+ "updated": "2026-12-14",
+ "steward": {
+  "name": "Priya Ramdin",
+  "role": "Nation Steward of Mauritius"
+ },
+ "population": 1243741,
+ "hero": {
+  "lead": "An island nation of 1.24 million with $10.3 billion of reserves, which has set itself a legal anchor to bring public debt of 87.8% of GDP down to 75% by 2030.",
+  "stats": [
+   {
+    "value": "$10.3bn",
+    "label": "Gross international reserves, 2025"
+   },
+   {
+    "value": "87.8%",
+    "label": "Public sector debt, share of GDP, 2025/26"
+   },
+   {
+    "value": "3.7%",
+    "label": "Budget deficit target, 2026/27"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From the Metro Express to green credit.",
+  "record": [
+   {
+    "value": "$10.3bn",
+    "money": true,
+    "text": "Gross international reserves, 2025",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/news/articles/2026/07/15/pr26246-mauritius-imf-executive-board-concludes-2026-article-iv-consultation"
+   },
+   {
+    "value": "87.8%",
+    "money": false,
+    "text": "Public sector gross debt, share of GDP, 2025/26; the Budget 2026/27 framework projects 85.6% in 2026/27 and 79.8% in 2028/29",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://mof.govmu.org/Documents/2026/Public%20Debt/2026_27_macroEconomics.pdf"
+   },
+   {
+    "value": "75%",
+    "money": false,
+    "text": "Fiscal anchor in law: public sector debt of 75% of GDP by end-June 2030, Public Debt Management Act as amended in 2025",
+    "source": "allAfrica, 2026",
+    "url": "https://allafrica.com/stories/202607010295.html"
+   },
+   {
+    "value": "3.7%",
+    "money": false,
+    "text": "Budget deficit target, share of GDP, 2026/27, after 6.0% in 2025/26 and 9.3% in 2024/25",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://mof.govmu.org/Documents/2026/Public%20Debt/2026_27_macroEconomics.pdf"
+   },
+   {
+    "value": "Rs 231bn",
+    "money": true,
+    "text": "Public Sector Investment Programme, 2026–27 to 2030–31: five years of public investment",
+    "source": "Government of Mauritius, 2026",
+    "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/06/Public-Sector-Investment-Programme-2026-2027-to-2030-2031.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Rodrigues Airport Project",
+    "detail": "World Bank (IBRD) · Approved 29 September 2023 · project P180266",
+    "amount": "$184M",
+    "money": true,
+    "note": "Principal of US$184,000,000, as listed by the World Bank Group",
+    "text": "An IBRD loan to the Republic of Mauritius for the Rodrigues Airport Project, approved on 29 September 2023. Better air links for the island of Rodrigues serve the livelihood standard, through visitors and trade with the main island.",
+    "by": [
+     "World Bank (IBRD)"
+    ],
+    "url": "https://financesone.worldbank.org/countries/Mauritius"
+   },
+   {
+    "cat": "multi",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Mandatory energy auditing and energy efficiency",
+    "detail": "Global Environment Facility · Five years, 2026 to 2031 · Implemented by the Energy Efficiency Management Office with UNDP",
+    "amount": "",
+    "money": false,
+    "note": "",
+    "text": "Energy audits made mandatory and efficiency financed, so the island uses less imported fuel.",
+    "by": [
+     "Global Environment Facility",
+     "UNDP"
+    ],
+    "url": "https://www.undp.org/mauritius-seychelles/news/mauritius-launches-5-year-project-advance-mandatory-energy-auditing-and-energy-efficiency"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Gas Insulated Switchgear Substations Project",
+    "detail": "African Development Bank · Approved July 2023 · named on 19 January 2024 as a beneficiary of the Room to Run Sovereign programme, with the United Kingdom",
+    "amount": "",
+    "money": false,
+    "note": "Total project cost $110 million; the loan amount is not stated in the release",
+    "text": "Expands the grid to connect variable renewable energy and make supply more reliable, with an estimated 133 MW of solar PV to be connected to new and refurbished substations. It supports the national target of 60% renewable energy in electricity generation by 2030, which serves the energy standard.",
+    "by": [
+     "African Development Bank",
+     "United Kingdom Government"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-and-uk-announce-mauritius-beneficiary-unlocked-climate-finance-landmark-room-run-sovereign-program-67846"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Technical assistance against financial crime",
+    "detail": "African Development Bank · Approved 6 January 2026 · Signed 23 February 2026 · MIC-TAF grant of UA 520,000",
+    "amount": "$713K",
+    "money": true,
+    "note": "",
+    "text": "Strengthens the policy and capacity to fight money laundering, fraud and illicit financial flows, which protects the nation’s standing as a financial centre.",
+    "by": [
+     "African Development Bank"
+    ],
+    "url": "https://mapafrica.afdb.org/en/projects/46002-P-MU-KF0-003"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Link Africa-Mauritius SME Development and Access to Finance and Markets",
+    "detail": "African Development Bank · Grant · With Bank One",
+    "amount": "$1.79M",
+    "money": true,
+    "note": "",
+    "text": "Helps Mauritian small businesses find finance and markets on the African continent.",
+    "by": [
+     "African Development Bank",
+     "Bank One"
+    ],
+    "url": "https://ewsdata.rightsindevelopment.org/projects/p-mu-ha0-012-link-africa-mauritius-sme-development-and-access-t/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Special Economic Package: grant-cum-line of credit projects",
+    "detail": "Government of India · Joint Announcement, 11 September 2025 · EXIM Bank of India tender for Motorway M4, 27 February 2026",
+    "amount": "$440M",
+    "money": true,
+    "note": "The Export-Import Bank of India signed an INR 4,100 crore (about US$426 million) line of credit in July 2026 (TXF). On 20 March 2026 the Cabinet of Mauritius agreed to the signing of an Umbrella Line of Credit Agreement of INR41 billion (around Rs21 billion) with the Export-Import (EXIM) Bank of India; its Highlights of 3 July 2026 record the Prime Minister’s thanks for the finalisation of the Line of Credit, to the tune of around Rs20.5 billion (Prime Minister’s Office, pmo.govmu.org). Status unchanged, as no primary page gives a signing date, checked 25 December 2026",
+    "text": "Grant and line of credit finance for the new air traffic control tower at SSR International Airport, Motorway M4, Ring Road Phase II and port equipment for the Cargo Handling Corporation. Roads, the airport and the port serve the livelihood standard, through trade and jobs.",
+    "by": [
+     "Government of India",
+     "EXIM Bank of India"
+    ],
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2165598&reg=3&lang=2"
+   },
+   {
+    "cat": "bilat",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Special Economic Package: grant projects",
+    "detail": "Government of India · Joint Announcement, 11 September 2025 · grant basis",
+    "amount": "$215M",
+    "money": true,
+    "note": "Approximately USD 215 million (MUR 9.80 billion); USD 25 million of budget support also agreed in principle for the same financial year",
+    "text": "Grants for a new Sir Seewoosagur Ramgoolam National Hospital, an AYUSH Centre of Excellence, a Veterinary School and Animal Hospital, and helicopters. The new national hospital serves the health standard.",
+    "by": [
+     "Government of India"
+    ],
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2165598&reg=3&lang=2"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Green credit line to SBM, backed by the Green Climate Fund",
+    "detail": "AFD · Signed April 2025, during the official visit of the French Minister for Francophonie and International Partnerships · Transforming Financial Systems for Climate programme",
+    "amount": "€45M",
+    "money": true,
+    "note": "With a €1.2 million technical assistance grant; one of six agreements worth nearly €160 million",
+    "text": "A green credit line for renewable energy, energy efficiency and the circular economy, backed by the Green Climate Fund. It gives a Mauritian bank long-term money for clean power, which serves the energy standard.",
+    "by": [
+     "Agence Française de Développement",
+     "Green Climate Fund"
+    ],
+    "url": "https://www.afd.fr/fr/actualites/communique-de-presse/transition-finance-durable-maurice-afd"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Green credit line to MauBank, backed by the Green Climate Fund",
+    "detail": "AFD · Signed April 2025, during the official visit of the French Minister for Francophonie and International Partnerships · Transforming Financial Systems for Climate programme",
+    "amount": "€38.5M",
+    "money": true,
+    "note": "With a €1.2 million technical assistance grant; one of six agreements worth nearly €160 million",
+    "text": "A green credit line for renewable energy, energy efficiency and the circular economy, backed by the Green Climate Fund. It gives a Mauritian bank long-term money for clean power, which serves the energy standard.",
+    "by": [
+     "Agence Française de Développement",
+     "Green Climate Fund"
+    ],
+    "url": "https://www.afd.fr/fr/actualites/communique-de-presse/transition-finance-durable-maurice-afd"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Credit facility agreement with State Bank of India",
+    "detail": "Signed 12 March 2025, during the visit of the Prime Minister of India · Government of Mauritius as borrower",
+    "amount": "",
+    "money": false,
+    "note": "The amount is not stated",
+    "text": "A credit facility for the government, signed with the visit’s other agreements.",
+    "by": [
+     "State Bank of India",
+     "Government of Mauritius"
+    ],
+    "url": "https://www.narendramodi.in/list-of-outcomes-visit-of-prime-minister-narendra-modi-to-mauritius"
+   },
+   {
+    "cat": "bilat",
+    "status": "Secured",
+    "tone": "active",
+    "name": "MCB climate finance facility",
+    "detail": "Proparco, DEG and FMO · Announced 1 April 2026 · senior loan arranged by Proparco under the Friendship Facility · equal commitments",
+    "amount": "$100M",
+    "money": true,
+    "note": "For climate projects in Mauritius and across Africa; the share for Mauritius is not stated",
+    "text": "A senior loan to the Mauritius Commercial Bank that will primarily finance renewable energy projects, with the possibility to support climate adaptation, in line with its Sustainable Finance Framework. It serves the energy standard.",
+    "by": [
+     "Proparco",
+     "DEG",
+     "FMO"
+    ],
+    "url": "https://www.proparco.fr/en/news/proparco-and-its-european-partners-support-mcb-advancing-climate-transition-africa"
+   },
+   {
+    "cat": "private",
+    "status": "Financed",
+    "tone": "active",
+    "name": "Stor’Sun I to IV, solar and battery storage",
+    "detail": "Qair · Announced 19 February 2026 · SBM Bank (Stor’Sun I, II and IV) and MCB (Stor’Sun III) · 100 MWp of solar with 256 MWh of battery storage",
+    "amount": "Rs7bn",
+    "money": true,
+    "note": "Approximately USD 150 million; the largest energy project financing in Mauritius in a decade, according to Qair",
+    "text": "Bank financing for four plants that combine solar power with battery storage. Once operational, they will supply 8% of national electricity demand and reduce reliance on fossil fuels, which serves the energy standard.",
+    "by": [
+     "Qair",
+     "SBM Bank (Mauritius)",
+     "MCB"
+    ],
+    "url": "https://www.qair.energy/qair-secures-mauritius-largest-energy-project-financing-in-a-decade-a-150m-hybrid-solar-bess-initiative-supplying-8-of-national-electricity/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Absa Mauritius climate credit line",
+    "detail": "Proparco · Signed 15 October 2024 · senior credit line fully dedicated to the climate",
+    "amount": "$75M",
+    "money": true,
+    "note": "About 14,000 indirect jobs to be supported over five years in the companies the bank finances",
+    "text": "A senior credit line to Absa Bank (Mauritius), with nearly all the funds for climate mitigation projects. It serves the energy standard and, through the firms it finances, livelihood.",
+    "by": [
+     "Proparco"
+    ],
+    "url": "https://www.proparco.fr/en/projects/supporting-climate-strategy-absa-mauritius"
+   },
+   {
+    "cat": "impact",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Accelerating the transformational shift to a low-carbon economy in the Republic of Mauritius (FP033)",
+    "detail": "Green Climate Fund · accredited entity UNDP · single-country project",
+    "amount": "",
+    "money": false,
+    "note": "The amount and approval date are not shown on the Green Climate Fund country page",
+    "text": "The single-country Green Climate Fund project for Mauritius, under implementation with UNDP, to accelerate the shift to a low-carbon economy. It serves the energy standard.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/countries/mauritius"
+   },
+   {
+    "cat": "govt",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Public Sector Investment Programme, 2026–27 to 2030–31",
+    "detail": "Presented with the Budget 2026–27 · Five-year capital programme",
+    "amount": "Rs 231bn",
+    "money": true,
+    "note": "",
+    "text": "About Rs 231 billion of public investment over five years, financed by the budget, loans and lines of credit from partners and private capital; a Government Support Agreement framework now derisks private solar with batteries.",
+    "by": [
+     "Government of Mauritius"
+    ],
+    "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/06/Public-Sector-Investment-Programme-2026-2027-to-2030-2031.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$353M",
+    "money": true,
+    "title": "India’s grant for five priority projects",
+    "text": "In May 2016, India provided a grant of $353 million as a Special Economic Package for five priority projects, among them the Metro Express and a new ENT hospital.",
+    "source": "Ministry of External Affairs, India",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Mauritius-Aug-2025.pdf"
+   },
+   {
+    "year": "2017",
+    "figure": "$500M",
+    "money": true,
+    "title": "A line of credit from India",
+    "text": "In 2017 India extended a line of credit of $500 million for ten projects, among them the Metro Express, social housing and an 8 MW solar plant.",
+    "source": "Ministry of External Affairs, India",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Mauritius-Aug-2025.pdf"
+   },
+   {
+    "year": "2020",
+    "figure": "€188M",
+    "money": true,
+    "title": "A loan against COVID-19",
+    "text": "Announced 22 May 2020: an African Development Bank loan to finance a national budget support programme to respond to the COVID-19 pandemic.",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/mauritius-african-development-bank-lends-eu188-million-covid-19-fight-35743"
+   },
+   {
+    "year": "2023",
+    "figure": "$250M",
+    "money": true,
+    "title": "A loan for recovery and resilience",
+    "text": "Approved by the Board on 29 March 2023: a loan for the Economic Competitiveness and Resilience Support Programme, to support economic recovery after COVID-19.",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/mauritius-african-development-bank-approves-250-million-loan-support-post-covid-19-economic-recovery-60722"
+   },
+   {
+    "year": "2025",
+    "figure": "€45M",
+    "money": true,
+    "title": "A green credit line for SBM",
+    "text": "Started 25 April 2025: a green credit line to SBM Bank for projects with climate co-benefits, co-financed in equal shares by AFD and the Green Climate Fund.",
+    "source": "Agence Française de Développement",
+    "url": "https://www.afd.fr/fr/projets/maurice-ligne-de-credit-verte-sbm-bank-mauritius-ltd-appui-fonds-vert"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Reserves",
+    "figure": "$10.3bn",
+    "money": true,
+    "label": "Gross international reserves, 2025",
+    "text": "Reserves worth about two thirds of a year’s output: a base for long-term finance in local currency.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-reserves-mauritius-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-reserves-mauritius-300x225.jpg",
+    "alt": "The waterfront of Port Louis, Mauritius, at dusk, with office towers and older buildings reflected in the harbour and volcanic peaks rising behind"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "40.9%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Cane fields that built the economy, ready to be priced as land, energy and food.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-mauritius-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-mauritius-300x225.jpg",
+    "alt": "Green sugar cane fields in Mauritius, with a pyramid of volcanic stones in a field, a dirt track and jagged green mountains on the horizon"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "21.7%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Cane, sun and water already give a fifth of the power.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-mauritius-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-mauritius-300x225.jpg",
+    "alt": "A solar park among green sugar cane fields in Mauritius, with power lines on pylons and green volcanic mountains under a bright sky"
+   },
+   {
+    "name": "The Forest",
+    "figure": "19.2%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-mauritius-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-mauritius-300x225.jpg",
+    "alt": "A deep green gorge of native forest in the Black River Gorges of Mauritius, with a tall waterfall on a volcanic cliff and misty ridges beyond"
+   },
+   {
+    "name": "The People",
+    "figure": "1.2m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.5% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-mauritius-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-mauritius-300x225.jpg",
+    "alt": "A quiet street of colonial-era buildings with wooden balconies and shutters in Port Louis, Mauritius, lined with palm trees below green volcanic peaks"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-17",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "myt GPT Educational Platform",
+    "who": "Ministry of Education and Human Resource, with Mauritius Telecom",
+    "status": "Pilot",
+    "text": "After a memorandum signed in October 2025, the AI learning platform for students and teachers was piloted in primary and secondary schools until the end of May 2026.",
+    "source": "Ministry of Education and Human Resource, Annual Report 2025–2026",
+    "url": "https://education.govmu.org/Documents/2026/Annual%20Report/Annual%20Report%202025-2026%20.pdf"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Mauritius.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "FoodWise",
+    "text": "A social enterprise founded in 2018 that makes food donation a tool against food waste. Since 2018 it has enabled the redistribution of more than 8 million meals; in May 2026 it launched a pact for tax relief on food donations, signed by 24 major agri-food players.",
+    "source": "L’Express via allAfrica, 2026",
+    "url": "https://fr.allafrica.com/stories/202605050701.html"
+   },
+   {
+    "standard": "Food",
+    "name": "Zardin La Laura",
+    "text": "A family farm at La Laura, Saint-Pierre, founded in 2021 with one hydroponic greenhouse, now run with connected sensors, artificial intelligence, automation and precision agriculture. It grows more than 25 varieties of vegetables, fruit and herbs on over 5,300 m² of protected crops, producing more than 3,500 kg a month.",
+    "source": "L’Express via allAfrica, 2026",
+    "url": "https://fr.allafrica.com/stories/202606130126.html"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Happynest",
+    "text": "A start-up answering the housing crisis with modular tiny houses on a certified steel frame, faster to build and more affordable than traditional construction. It won the Rising Star and Power Pitch awards at the Turbine Innovation Challenge in October 2025.",
+    "source": "L’Express via allAfrica, 2025",
+    "url": "https://fr.allafrica.com/stories/202510220101.html"
+   },
+   {
+    "standard": "Education",
+    "name": "YUVA Academy",
+    "text": "A social enterprise of the youth organisation YUVA, registered with the Mauritius Qualifications Authority as a training institution, with schools of leadership, entrepreneurship, humanities and robotics and remedial classes for secondary-school learners in Port Louis. Its revenue-generating courses help sustain YUVA’s community work.",
+    "source": "YUVA, 2026",
+    "url": "https://yuva.info/yuva-academy"
+   },
+   {
+    "standard": "Health",
+    "name": "TIBOK (Digital Data Solution)",
+    "text": "A telemedicine platform based in Grand Baie that uses clinical artificial intelligence and offers consultations seven days a week, e-prescriptions, connected pharmacies and same-day delivery; it states that it is fully operational across Mauritius and Rodrigues. Employers pay Rs200 per employee per month for its welfare programme.",
+    "source": "VC4A, 2026",
+    "url": "https://vc4a.com/ventures/digital-data-solution-ltd/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "48.7%",
+  "gap_text": "Of city dwellers in Mauritius live in slums.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 71.8,
+   "display": "71.8%",
+   "note": "Not food insecure; 28.2% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MU"
+  },
+  {
+   "name": "Water",
+   "value": 99.9,
+   "display": "99.9%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=MU"
+  },
+  {
+   "name": "Shelter",
+   "value": 51.3,
+   "display": "51.3%",
+   "note": "City dwellers outside slums; 48.7% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MU"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MU"
+  },
+  {
+   "name": "Education",
+   "value": 59.5,
+   "display": "59.5",
+   "note": "59.5% of children read a simple text by the end of primary school; 2006, dated",
+   "source": "World Bank, 2006",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MU"
+  },
+  {
+   "name": "Health",
+   "value": 75.0,
+   "display": "75",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MUS"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 80.9,
+   "display": "80.9%",
+   "note": "Above US$8.30 a day; 19.1% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MU"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-14",
+   "label": "14 Dec 2026",
+   "title": "Billions in deals and development finance highlight U.S.-Africa commercial momentum in Mauritius",
+   "highlight": "",
+   "url": "https://platformafrica.com/2026/12/14/billions-in-deals-and-development-finance-highlight-u-s-africa-commercial-momentum-in-mauritius/",
+   "source": "Platform Africa"
+  },
+  {
+   "date": "2026-07-30",
+   "label": "30 Jul 2026",
+   "title": "Ile Maurice: Autoroute m4 - Les paiements à l’entrepreneur seront effectués en roupies indiennes",
+   "title_en": "Mauritius, M4 motorway: payments to the contractor will be made in Indian rupees",
+   "lang": "fr",
+   "highlight": "",
+   "url": "https://fr.allafrica.com/stories/202607300506.html",
+   "source": "L’Express (Port Louis) via allAfrica"
+  },
+  {
+   "date": "2026-07-15",
+   "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Mauritius",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/07/15/pr26246-mauritius-imf-executive-board-concludes-2026-article-iv-consultation",
+   "source": "IMF",
+   "label": "15 Jul 2026"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Mauritius: Avoiding Stagflation - a Budget Analysis",
+   "highlight": "",
+   "url": "https://allafrica.com/stories/202607010295.html",
+   "source": "allAfrica",
+   "label": "1 Jul 2026"
+  },
+  {
+   "date": "2026-04-22",
+   "label": "22 Apr 2026",
+   "title": "MCB successfully completes a bond issuance, with Proparco’s support as anchor investor",
+   "highlight": "",
+   "url": "https://proparco.fr/en/news/mcb-successfully-completes-bond-issuance-proparcos-support-anchor-investor",
+   "source": "Proparco"
+  },
+  {
+   "date": "2026-04-01",
+   "label": "1 Apr 2026",
+   "title": "MCB Ltd secures USD 100 million climate financing line with Proparco, DEG and FMO",
+   "highlight": "USD 100 million",
+   "url": "https://mcb.mu/news/mcb-ltd-secures-usd-100-million-climate-financing-line-with-proparco--deg-and-fmo",
+   "source": "MCB"
+  },
+  {
+   "date": "2026-02-25",
+   "label": "25 Feb 2026",
+   "title": "MCB Locks In US$450 Million as GCC and Indian Banks Pile In",
+   "highlight": "US$450 Million",
+   "url": "https://www.newsghana.com.gh/mcb-locks-in-us450-million-as-gcc-and-indian-banks-pile-in/",
+   "source": "NewsGhana"
+  },
+  {
+   "date": "2026-02-19",
+   "label": "19 Feb 2026",
+   "title": "Qair secures Mauritius’ largest energy project financing in a decade",
+   "highlight": "",
+   "url": "https://www.qair.energy/qair-secures-mauritius-largest-energy-project-financing-in-a-decade-a-150m-hybrid-solar-bess-initiative-supplying-8-of-national-electricity/",
+   "source": "Qair"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-15T04:20Z",
+ "reviewed": "2026-11-17T04:09Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/mu.svg",
+   "alt": "The flag of Mauritius: four horizontal bands of equal width, red, blue, yellow and green from the top",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "Trochetia boutoniana",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mauritius-trochetia.svg",
+   "alt": "Three bell-shaped Trochetia boutoniana flowers hanging from a leafy branch, their stamens showing below each bell, engraved in gold on deep teal",
+   "source": "Act No. 5 of 2022, section 8, National Assembly of Mauritius, 2022",
+   "url": "https://assembly-rra.govmu.org/Documents/Acts/2022/act0522.pdf"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The Mauritius kestrel",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mauritius-kestrel.svg",
+   "alt": "A Mauritius kestrel perched on a branch in profile, with its hooked beak, dark cheek stripe and spotted breast, its long wings folded over a barred tail, engraved in gold on deep teal",
+   "source": "Act No. 5 of 2022, section 9, National Assembly of Mauritius, 2022",
+   "url": "https://assembly-rra.govmu.org/Documents/Acts/2022/act0522.pdf"
+  },
+  {
+   "kicker": "On the Arms of Mauritius",
+   "title": "The dodo",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mauritius-dodo.svg",
+   "alt": "A dodo standing in profile, with its heavy hooked beak, plump body, stubby wing and curled tail plumes, engraved in gold on deep teal",
+   "source": "Act No. 5 of 2022, First Schedule, National Assembly of Mauritius, 2022",
+   "url": "https://assembly-rra.govmu.org/Documents/Acts/2022/act0522.pdf"
+  },
+  {
+   "kicker": "1968",
+   "title": "12 March",
+   "mark": "12"
+  }
+ ],
+ "brief": {
+  "about": "The Mauritius Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Mauritius Blueprint · In brief",
+  "heading": "Grants, loans and green credit. Shelter still out of reach.",
+  "text": "Mauritius finances development with partners: in May 2016 India provided a $353 million grant for five priority projects, among them the Metro Express; in March 2023 the African Development Bank approved a $250 million loan for post-COVID-19 recovery; and from April 2025 AFD and the Green Climate Fund co-financed a €45 million green credit line to SBM Bank. Of the BASE standards, energy and water are near universal: 100% have electricity and 99.9% have basic drinking water (2024). Shelter is furthest from reach: UN-Habitat counts 48.7% of city dwellers in slum households (2022), a measure that counts crowding, insecure tenure and non-durable homes. The Blueprint: finance built on the nation’s reserves and land can give every family a secure home.",
+  "link": {
+   "text": "The Data Room for Mauritius",
+   "url": "https://perfectnations.com/blueprints/mauritius/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of External Affairs, India, 2025 (a grant of USD 353 million in May 2016 as a Special Economic Package for five priority projects, among them the Metro Express)",
+    "url": "https://www.mea.gov.in/Portal/ForeignRelation/India-Mauritius-Aug-2025.pdf"
+   },
+   {
+    "text": "African Development Bank, 2023 (a $250 million loan approved by the Board on 29 March 2023 to support recovery after COVID-19)",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/mauritius-african-development-bank-approves-250-million-loan-support-post-covid-19-economic-recovery-60722"
+   },
+   {
+    "text": "AFD, 2025 (a €45 million green credit line to SBM Bank, co-financed in equal shares by AFD and the Green Climate Fund, project start 25 April 2025)",
+    "url": "https://www.afd.fr/fr/projets/maurice-ligne-de-credit-verte-sbm-bank-mauritius-ltd-appui-fonds-vert"
+   },
+   {
+    "text": "UN-Habitat, 2022 (48.7% of city dwellers live in slum households; the definition counts any home lacking improved water, improved sanitation, sufficient living area, durability or security of tenure)",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MU"
+   }
+  ],
+  "checked": "2026-12-17"
+ }
+}

@@ -1,0 +1,1017 @@
+<!-- ===========================================================================
+PERFECT NATIONS - ART OF NATIONS - v7.1 - 2026-11-24
+The whole Art of Nations page in one file: perfectnations.com/art-of-nations/ (page 16839; the old
+address /perfect-nations-gallery/ leads here).
+Root id pn-art. The page's Elementor Custom HTML widget already contains pn-art, so the Perfect
+Nations Live Pages plugin serves this file in its place: nothing needs pasting.
+BUILT by tools/build_art.py from art/catalogue.json (the works) and art/art-of-nations.template.html
+(the design). Never edit pages/art-of-nations.html by hand. Kept by the Art of Nations Steward.
+v7.0 (17 Nov 2026): a page about the philosophy of Art of Nations, in the manner of the art programmes of the great
+financial houses (the Steward-General, 17 Nov 2026). No price appears on this page, and the build refuses one: every
+work is acquired in the Art of Nations Gallery (gallery.perfectnations.com), and every conversation goes to the Contact
+page. Bands: the Earthrise hero; Our philosophy (four tenets, ivory); The collection (Botanical Origins, the painted
+originals and the nation portraits, shown as a collection, with no price or Buy on the wall; ivory); the books (light);
+Our commitment (Earthrise): collectors to the gallery, artists and institutions to Contact.
+v7.1 (24 Nov 2026): the books are taken out for now, so the page stays on the art (the Steward-General, 24 Nov 2026).
+The catalogue's "show_books" is false: the build leaves out the books band (between the BOOKS markers below) and the
+Contact page hides its book topic. The books stay in the catalogue; set "show_books" to true to bring them back.
+v6.3 (13 Nov 2026): prints 24 x 24 in; Buy links used the gallery's addresses, /products/<nation>-nation-portrait.
+v6.2 (13 Nov 2026): Kenya and Rwanda hang in their true shape (taller than wide), never cropped: a painting with a
+"size" in the catalogue gets a frame of its own proportion, narrowed so the frames in a row stand about level.
+v6.1 (12 Nov 2026): the books, compact: one short band, small covers with the words beside them.
+v6.0 (12 Nov 2026): every sale is made in the Art of Nations Gallery; a new section, The idea, set out why a nation is
+painted: culture as capital, identity as asset, beauty as public value.
+v5.3 (12 Nov 2026): the viewer is a grid of three rows; the picture is sized to its own row, so it never covers the
+top bar or the caption on any screen; on a short screen the viewer scrolls.
+v5.1 (11 Nov 2026): ready for guest artists: each work carries its own artist (a work by anyone but the house
+artist shows "by Name"); the credit line follows the catalogue.
+v4.7 (11 Nov 2026): every nation with a portrait in the Media Library is shown, each opening onto its blueprint; the
+credit reads Perfect Nations, with the artist, Preeti Sinha, in small print (the Steward-General, 11 Nov 2026).
+v4.6 (10 Nov 2026): light reading sections, Earthrise accents (the Steward-General, 10 Nov 2026).
+v4.5 (10 Nov 2026): the first line reads Perfect Nations; the gold line of the homepage marks where the bands meet;
+each painting opens onto its nation's blueprint.
+v4.4 (9 Nov 2026): one clean gold close button on the viewer.
+v4.2 (7 Nov 2026): the page is Art of Nations everywhere (menu, footer, address /art-of-nations/). A work marked
+"Not for sale" or "Sold" shows its status.
+v4.1 (7 Nov 2026): every work names its artist. Botanical Origins, the garden painting the series grew from, opens
+the collection ("Where it began"), shown whole; it is not counted among the 195 nation portraits.
+v4.0 (7 Nov 2026): one root and one file. Earthrise hero with the featured painting in a gilded frame that turns toward
+the visitor. Images use the copies WordPress makes. One viewer for paintings and book pages.
+=========================================================================== -->
+<div id="pn-art" class="aon" data-version="7.1">
+<style>
+#pn-art{
+  --er:#0B3D45; --lag:#0F4C5C; --dep:#082A30; --iv:#F4ECD8; --ivt:rgba(244,236,216,.84); --ivd:rgba(244,236,216,.62);
+  --g:#E3C258; --gs:#F0D68F; --gd:#7E5A0C; --tc:#8A3A22; --ink:#1A140C; --inkm:rgba(26,20,12,.74); --inkd:rgba(26,20,12,.6);
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  --gut:clamp(18px,4vw,48px);
+  position:relative; display:block; width:100vw; margin-left:calc(50% - 50vw); box-sizing:border-box;
+  overflow-x:hidden; overflow-x:clip; font-family:var(--bd); line-height:1.5; color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+}
+#pn-art *,#pn-art *::before,#pn-art *::after{ box-sizing:border-box; }
+#pn-art img{ display:block; max-width:100%; }
+#pn-art [hidden]{ display:none !important; }
+#pn-art h1,#pn-art h2,#pn-art h3,#pn-art p{ text-shadow:none !important; }
+#pn-art button{ -webkit-appearance:none; appearance:none; margin:0; font:inherit; color:inherit; background:none; border:0; padding:0; box-shadow:none; text-transform:none; letter-spacing:inherit; line-height:inherit; border-radius:0; cursor:pointer; min-height:0; }
+#pn-art a{ color:inherit; }
+#pn-art a:focus-visible,#pn-art button:focus-visible{ outline:2px solid var(--g); outline-offset:3px; }
+.elementor-widget-html:has(#pn-art),.elementor-widget:has(#pn-art),.elementor-widget-wrap:has(#pn-art),
+.elementor-container:has(#pn-art),.elementor-column:has(#pn-art),.elementor-section:has(#pn-art),
+.e-con-inner:has(#pn-art),.e-con:has(#pn-art),#content:has(#pn-art),.site-content:has(#pn-art),.ast-container:has(#pn-art){
+  padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; margin-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+
+/* shared */
+#pn-art .aon-band{ position:relative; padding:clamp(22px,3.6vh,40px) 0 clamp(20px,3.4vh,36px); }
+#pn-art .aon-in{ position:relative; width:100%; max-width:1180px; margin:0 auto; padding:0 var(--gut); }
+#pn-art .aon-eb{
+  display:flex; align-items:center; gap:10px; margin:0 0 10px;
+  font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.3em; text-transform:uppercase; color:var(--ivt);
+}
+#pn-art .aon-eb::before{ content:""; width:24px; height:1px; flex:none; background:currentColor; }
+#pn-art .aon-h1{
+  margin:0; font-family:var(--hd); font-weight:600; font-size:clamp(2.5rem,6.2vw,6rem); line-height:.92;
+  letter-spacing:-.025em; color:var(--iv); text-transform:none;
+}
+#pn-art .aon-h2{
+  margin:0; font-family:var(--hd); font-weight:600; font-size:clamp(2.3rem,5.6vw,5.2rem); line-height:.92;
+  letter-spacing:-.025em; color:inherit; text-transform:none;
+}
+#pn-art .aon-h3{
+  margin:4px 0 0; font-family:var(--hd); font-weight:600; font-size:clamp(1.2rem,1.75vw,1.6rem); line-height:1.02;
+  letter-spacing:-.01em; color:inherit; text-transform:none;
+}
+#pn-art .aon-head{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px 40px; }
+#pn-art .aon-note{ margin:0; max-width:40ch; font-size:clamp(1rem,1.25vw,1.14rem); line-height:1.5; }
+@media (min-width:1100px){
+  #pn-art .aon-head{ flex-wrap:nowrap; }
+  #pn-art .aon-head > div{ flex:1 1 auto; min-width:0; }
+  #pn-art .aon-note{ flex:0 0 30ch; max-width:30ch; padding-bottom:6px; }
+}
+#pn-art .aon-btn{
+  display:inline-flex !important; align-items:center; justify-content:center; gap:10px; min-height:44px !important;
+  padding:12px 24px 10px !important; border-radius:999px !important; border:1px solid var(--g) !important;
+  background:var(--g) !important; color:var(--ink) !important; box-shadow:0 10px 26px rgba(227,194,88,.22) !important;
+  font-family:var(--hd) !important; font-size:.74rem !important; font-weight:700 !important; letter-spacing:.19em !important;
+  text-transform:uppercase !important; line-height:1.1 !important; text-decoration:none !important; white-space:nowrap;
+  transition:transform .22s ease, background-color .22s ease;
+}
+#pn-art .aon-btn::after{ content:"\2192"; font-family:Arial,sans-serif; font-size:.95rem; letter-spacing:0; transition:transform .3s cubic-bezier(.22,1,.36,1); }
+#pn-art .aon-btn:hover{ background:var(--gs) !important; transform:translateY(-2px); }
+#pn-art .aon-btn:hover::after{ transform:translateX(5px); }
+#pn-art .aon-btn--line{ background:transparent !important; color:var(--g) !important; box-shadow:none !important; border-color:rgba(227,194,88,.7) !important; }
+#pn-art .aon-btn--line:hover{ background:rgba(227,194,88,.12) !important; }
+#pn-art .aon-btn--sm{ padding:10px 18px 9px !important; font-size:.7rem !important; letter-spacing:.17em !important; }
+#pn-art .aon-ctas{ display:flex; flex-wrap:wrap; gap:10px 12px; }
+#pn-art .aon-sw{ display:inline-block; flex:none; width:24px; height:5px; border-radius:2px; background:var(--sw,#999); box-shadow:0 0 0 1px rgba(26,20,12,.2); }
+#pn-art .aon-nation{
+  display:flex; align-items:center; gap:8px; margin:0;
+  font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase;
+}
+
+/* the gilded frame: the one place a range of golds belongs */
+#pn-art .aon-frame{
+  position:relative; display:block; width:100%; text-decoration:none; cursor:zoom-in;
+  padding:clamp(6px,.8vw,11px); border-radius:2px;
+  background:linear-gradient(135deg,#5A4518 0%,#C9A94A 18%,#F2E1A4 38%,#B0903C 58%,#E7C866 78%,#5A4518 100%);
+  background-size:240% 240%; background-position:0% 50%;
+  box-shadow:inset 0 0 0 1px rgba(56,45,18,.75), inset 0 0 0 4px rgba(120,86,12,.26), 0 22px 44px rgba(20,14,4,.32);
+}
+#pn-art .aon-mat{ display:block; padding:clamp(6px,1vw,14px); background:#FFFCF3; box-shadow:inset 0 0 0 1px rgba(25,20,16,.1), inset 0 2px 6px rgba(25,20,16,.14); }
+#pn-art .aon-pic{ position:relative; display:block; overflow:hidden; aspect-ratio:1/1; background:#E9E0CC; }
+#pn-art .aon-pic img{ width:100%; height:100%; object-fit:cover; transition:transform .7s cubic-bezier(.22,1,.36,1), opacity .9s ease; }
+
+/* 1. hero: the featured painting on the Earthrise wall */
+#pn-art .aon-hero{
+  color:var(--iv); border-bottom:1px solid rgba(227,194,88,.55);
+  padding-top:clamp(18px,3.2vh,38px);
+  background:
+    radial-gradient(40% 60% at var(--sx,74%) var(--sy,42%), rgba(255,222,150,.2) 0%, rgba(255,222,150,0) 70%),
+    radial-gradient(70% 60% at 0% 110%, rgba(15,76,92,.95) 0%, rgba(15,76,92,0) 70%),
+    linear-gradient(180deg,var(--er) 0%,var(--dep) 100%);
+}
+#pn-art .aon-hero__grid{ display:grid; grid-template-columns:minmax(0,1fr); grid-template-areas:"head" "stage" "foot"; gap:16px; }
+#pn-art .aon-hero__head{ grid-area:head; }
+#pn-art .aon-stage{ grid-area:stage; justify-self:center; width:min(100%,380px); margin:0; }
+#pn-art .aon-hero__foot{ grid-area:foot; }
+#pn-art .aon-hero .aon-eb{ color:var(--gs); }
+#pn-art .aon-lead{ margin:0; max-width:46ch; font-size:clamp(1rem,1.25vw,1.14rem); line-height:1.5; color:var(--ivt); }
+#pn-art .aon-tally{ display:flex; align-items:center; gap:14px 18px; flex-wrap:wrap; margin:16px 0 18px; }
+#pn-art .aon-tally__n{ margin:0; font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--ivt); white-space:nowrap; }
+#pn-art .aon-tally__n strong{ font-size:2rem; font-weight:600; letter-spacing:-.01em; color:var(--iv); margin-right:4px; vertical-align:-3px; }
+#pn-art .aon-dots{ display:grid; grid-template-columns:repeat(39,minmax(0,1fr)); gap:3px; width:min(100%,312px); }
+#pn-art .aon-dots i{ display:block; aspect-ratio:1/1; border-radius:50%; background:rgba(244,236,216,.17); }
+#pn-art .aon-dots i.on{ background:#FFD45C; box-shadow:0 0 6px rgba(255,212,92,.75); }
+#pn-art .aon-tilt{ position:relative; transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); transition:transform .7s cubic-bezier(.22,1,.36,1); }
+#pn-art .aon-tilt::after{
+  content:""; position:absolute; inset:0; pointer-events:none; border-radius:2px; mix-blend-mode:soft-light;
+  background:radial-gradient(circle at var(--gx,30%) var(--gy,18%), rgba(255,255,255,.5) 0%, rgba(255,255,255,0) 46%);
+}
+#pn-art .aon-frame--hero{ box-shadow:inset 0 0 0 1px rgba(56,45,18,.75), inset 0 0 0 4px rgba(120,86,12,.26), 0 34px 70px rgba(0,0,0,.5), 0 0 90px rgba(255,214,140,.12); }
+#pn-art .aon-slide{ position:absolute; inset:0; }
+#pn-art .aon-slide:first-child{ position:relative; }
+#pn-art .aon-slide:not(.is-on){ opacity:0; }
+#pn-art .aon-cap{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:14px; }
+#pn-art .aon-cap .aon-nation{ color:var(--ivd); }
+#pn-art .aon-cap .aon-sw{ box-shadow:0 0 0 1px rgba(244,236,216,.32); }
+#pn-art .aon-cap__title{ display:block; margin-top:3px; font-family:var(--hd); font-size:clamp(1.15rem,1.6vw,1.45rem); font-weight:600; line-height:1.05; color:var(--iv); }
+#pn-art .aon-cap__nav{ display:flex; align-items:center; gap:8px; flex:none; }
+#pn-art .aon-count{ min-width:4.4em; text-align:center; font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.14em; font-variant-numeric:tabular-nums; color:var(--ivt); }
+#pn-art .aon-round{
+  display:grid !important; place-items:center; width:44px !important; height:44px !important; padding:0 !important; border-radius:50% !important;
+  border:1px solid rgba(227,194,88,.7) !important; background:rgba(8,42,48,.55) !important; color:var(--g) !important;
+  transition:background-color .2s ease, transform .2s ease;
+}
+#pn-art .aon-round:hover:not(:disabled){ background:rgba(227,194,88,.16) !important; transform:translateY(-1px); }
+#pn-art .aon-round:disabled{ opacity:.3; cursor:default; }
+#pn-art .aon-round svg{ display:block; width:18px; height:18px; pointer-events:none; }
+@media (min-width:900px){
+  #pn-art .aon-hero__grid{ grid-template-columns:minmax(0,1fr) minmax(0,1.04fr); grid-template-areas:"head stage" "foot stage"; column-gap:clamp(32px,5vw,80px); row-gap:18px; }
+  #pn-art .aon-hero__head{ align-self:end; }
+  #pn-art .aon-hero__foot{ align-self:start; }
+  #pn-art .aon-stage{ width:min(100%,clamp(340px,calc(100vh - 290px),560px)); width:min(100%,clamp(340px,calc(100svh - 290px),560px)); }
+  #pn-art .aon-lead{ margin-top:4px; }
+}
+
+/* 2. the gallery wall: ivory, so the paintings carry the colour */
+#pn-art .aon-wall{
+  color:var(--ink);
+  background:radial-gradient(70% 50% at 80% 0%, rgba(227,194,88,.18) 0%, rgba(227,194,88,0) 64%), linear-gradient(180deg,#F4ECD8 0%,#EBDFC2 100%);
+}
+#pn-art .aon-wall::before{
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+#pn-art .aon-wall .aon-eb{ color:var(--tc); }
+#pn-art .aon-wall .aon-note{ color:var(--inkm); }
+#pn-art .aon-wall .aon-btn--line{ color:var(--gd) !important; border-color:rgba(126,90,12,.55) !important; }
+#pn-art .aon-wall .aon-btn--line:hover{ background:rgba(126,90,12,.1) !important; }
+#pn-art .aon-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(24px,3vw,40px) clamp(14px,2.2vw,30px); margin-top:clamp(18px,2.6vh,26px); }
+@media (min-width:1100px){ #pn-art .aon-grid{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+#pn-art .aon-card{ position:relative; display:flex; flex-direction:column; min-width:0; }
+#pn-art .aon-card .aon-frame{ transition:transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease; }
+#pn-art .aon-card .aon-frame:hover{ transform:translateY(-5px); box-shadow:inset 0 0 0 1px rgba(56,45,18,.75), inset 0 0 0 4px rgba(120,86,12,.26), 0 30px 54px rgba(20,14,4,.36); }
+#pn-art .aon-card .aon-frame:hover img{ transform:scale(1.035); }
+#pn-art .aon-card .aon-nation{ margin-top:14px; color:var(--inkd); }
+#pn-art .aon-card .aon-h3{ color:var(--ink); }
+#pn-art .aon-by{ display:block; margin:3px 0 0; font-family:var(--bd); font-size:.9rem; font-weight:500; letter-spacing:.01em; color:var(--inkd); }
+#pn-art .aon-cap .aon-by{ margin-top:2px; font-size:.86rem; color:var(--ivd); }
+/* the origin: the artist's founding work, shown whole in a landscape frame */
+#pn-art .aon-origin{ display:grid; grid-template-columns:minmax(0,1fr); gap:16px; align-items:center; margin:0 0 clamp(26px,4vh,44px); padding-bottom:clamp(22px,3.4vh,36px); border-bottom:1px solid rgba(126,90,12,.28); }
+#pn-art .aon-origin .aon-frame{ max-width:640px; }
+#pn-art .aon-pic--land{ aspect-ratio:var(--ar,4/3); }
+#pn-art .aon-origin .aon-h2{ font-size:clamp(2.1rem,4.2vw,3.9rem); color:var(--ink); }
+#pn-art .aon-origin .aon-by{ margin-top:6px; font-family:var(--hd); font-size:clamp(1.05rem,1.5vw,1.3rem); font-weight:600; letter-spacing:.02em; color:var(--tc); }
+#pn-art .aon-origin .aon-stmt{ max-width:44ch; margin-top:10px; font-size:clamp(1rem,1.2vw,1.1rem); }
+#pn-art .aon-origin .aon-k{ margin:10px 0 0; font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--inkd); }
+#pn-art .aon-origin .aon-acts{ display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+#pn-art .aon-origin .aon-frame:hover img{ transform:scale(1.025); }
+@media (min-width:900px){
+  #pn-art .aon-origin{ grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); column-gap:clamp(30px,4.4vw,64px); }
+}
+@media (max-width:599px){
+  #pn-art .aon-origin .aon-acts{ display:grid; grid-template-columns:1fr 1fr; }
+  #pn-art .aon-origin .aon-acts .aon-btn{ padding-left:10px !important; padding-right:10px !important; }
+  #pn-art .aon-origin .aon-acts .aon-btn:only-child{ grid-column:1 / -1; }
+  #pn-art .aon-card .aon-by{ font-size:.8rem; }
+}
+#pn-art .aon-stmt{ margin:6px 0 0; font-size:clamp(.92rem,1vw,1rem); line-height:1.45; color:var(--inkm); }
+#pn-art .aon-chip{ align-self:flex-start; margin:8px 0 0; padding:4px 10px 3px; border-radius:999px; border:1px solid rgba(26,20,12,.25); font-family:var(--hd); font-size:.62rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--inkm); }
+#pn-art .aon-card .aon-acts{ display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:12px; }
+
+/* 3. the books, on Earthrise */
+#pn-art .aon-books{
+  color:var(--iv);
+  background:radial-gradient(60% 80% at 88% 0%, rgba(15,76,92,.95) 0%, rgba(15,76,92,0) 70%), linear-gradient(180deg,var(--er) 0%,var(--dep) 100%);
+}
+#pn-art .aon-books .aon-note{ color:var(--ivt); }
+#pn-art .aon-shelf{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(14px,2.4vw,30px); margin-top:clamp(18px,2.6vh,26px); }
+@media (min-width:900px){ #pn-art .aon-shelf{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+#pn-art .aon-bk{
+  display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); grid-template-areas:"obj txt" "acts acts";
+  align-items:center; gap:14px clamp(18px,2.4vw,30px); padding:clamp(16px,2vw,24px);
+  border:1px solid rgba(244,236,216,.14); border-radius:4px; background:rgba(4,24,28,.38);
+}
+#pn-art .aon-bk__obj{ grid-area:obj; display:block; width:100%; perspective:1100px; padding:0 14px 0 4px; }
+#pn-art .aon-bk__book{
+  position:relative; display:block; transform:rotateY(-22deg) rotateX(3deg); transform-origin:left center;
+  transition:transform .7s cubic-bezier(.22,1,.36,1);
+  box-shadow:5px 3px 0 -1px #EFE6D2, 7px 5px 0 -1px #CDBF9F, 9px 7px 0 -1px #EFE6D2, 22px 24px 38px rgba(0,0,0,.5);
+}
+#pn-art .aon-bk__book::before{
+  content:""; position:absolute; z-index:1; left:0; top:0; bottom:0; width:8%;
+  background:linear-gradient(90deg, rgba(0,0,0,.5) 0%, rgba(255,255,255,.2) 45%, rgba(0,0,0,.18) 100%);
+}
+#pn-art .aon-bk__book img{ width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
+#pn-art .aon-bk__obj:hover .aon-bk__book,#pn-art .aon-bk__obj:focus-visible .aon-bk__book{ transform:rotateY(-7deg) rotateX(1deg); }
+#pn-art .aon-bk__txt{ grid-area:txt; min-width:0; }
+#pn-art .aon-tag{ margin:0 0 6px; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.18em; line-height:1.4; text-transform:uppercase; color:var(--gs); }
+#pn-art .aon-bk .aon-h3{ color:var(--iv); font-size:clamp(1.5rem,2.4vw,2.2rem); }
+#pn-art .aon-bk .aon-stmt{ color:var(--ivt); }
+#pn-art .aon-spec{ margin:8px 0 0; font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--ivd); }
+#pn-art .aon-bk .aon-acts{ grid-area:acts; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+#pn-art .aon-bk .aon-acts .aon-btn{ padding-left:12px !important; padding-right:12px !important; }
+#pn-art .aon-bk .aon-acts small{ font-size:.62rem; letter-spacing:.12em; opacity:.75; }
+#pn-art .aon-close{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 24px; margin-top:clamp(18px,3vh,28px); padding-top:clamp(16px,2.4vh,22px); border-top:1px solid rgba(227,194,88,.32); }
+#pn-art .aon-close p{ margin:0; font-family:var(--hd); font-size:clamp(1.15rem,1.6vw,1.45rem); font-weight:600; color:var(--iv); }
+
+/* phones: their own layouts, nothing scrolls sideways, buttons across the full width */
+@media (max-width:599px){
+  #pn-art .aon-h1{ font-size:clamp(2.3rem,11.2vw,3rem); }
+  #pn-art .aon-h2{ font-size:clamp(2.2rem,10.4vw,2.9rem); }
+  #pn-art .aon-hero .aon-ctas{ display:grid; grid-template-columns:1fr 1fr; }
+  #pn-art .aon-hero .aon-btn{ padding-left:12px !important; padding-right:12px !important; }
+  #pn-art .aon-tally{ margin:14px 0 16px; }
+  #pn-art .aon-dots{ width:100%; gap:2px; }
+  #pn-art .aon-grid{ gap:22px 14px; }
+  #pn-art .aon-card .aon-stmt{ display:none; }
+  #pn-art .aon-card .aon-h3{ font-size:1.12rem; }
+  #pn-art .aon-card .aon-nation{ margin-top:10px; font-size:.6rem; letter-spacing:.18em; }
+  #pn-art .aon-card .aon-acts .aon-btn{ width:100%; padding-left:10px !important; padding-right:10px !important; }
+  #pn-art .aon-bk{ padding:14px; }
+  #pn-art .aon-bk .aon-stmt{ font-size:.9rem; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  #pn-art .aon-tag{ font-size:.58rem; letter-spacing:.12em; }
+  #pn-art .aon-close .aon-ctas{ display:grid; grid-template-columns:1fr; width:100%; }
+  #pn-art .aon-sub2{ display:grid; grid-template-columns:1fr; }
+}
+
+/* the viewer: paintings at full size, and the pages of the books */
+#pn-art .aon-view{
+  position:fixed; inset:0; width:100vw; height:100vh; height:100dvh; max-width:none; max-height:none; margin:0;
+  padding:0; border:0; color:var(--iv); overflow:hidden;
+  background:radial-gradient(60% 50% at 50% 40%, rgba(15,76,92,.55) 0%, rgba(15,76,92,0) 70%), linear-gradient(180deg,#082A30 0%,#03161A 100%);
+}
+/* v5.3: a grid of three rows (top bar, picture, caption). The picture row is never shorter than --aon-vmin and
+   the picture is sized to its row, so it can never cover the top bar or the caption; when the caption is long,
+   the viewer scrolls instead of overlapping */
+#pn-art .aon-view{ --aon-vmin:min(calc(100vw - 20px), 58vh); }
+@supports (height:1dvh){ #pn-art .aon-view{ --aon-vmin:min(calc(100vw - 20px), 58dvh); } }
+#pn-art .aon-view[open]{ display:grid; grid-template-rows:auto minmax(var(--aon-vmin),1fr) auto; grid-template-columns:minmax(0,1fr); overflow-x:hidden; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+#pn-art .aon-view::backdrop{ background:rgba(3,20,24,.95); }
+#pn-art .aon-view__top{ display:flex; align-items:center; gap:14px; padding:12px clamp(12px,2.4vw,28px); }
+#pn-art .aon-view__t{ flex:1; min-width:0; margin:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--ivt); }
+#pn-art .aon-view__n{ font-family:var(--hd); font-size:.78rem; font-weight:700; letter-spacing:.14em; font-variant-numeric:tabular-nums; color:var(--ivt); }
+#pn-art .aon-x{
+  display:grid !important; place-items:center; width:46px !important; height:46px !important; padding:0 !important;
+  border-radius:50% !important; border:1px solid var(--g) !important; background:rgba(8,42,48,.6) !important; color:var(--g) !important;
+}
+#pn-art .aon-x svg{ width:18px; height:18px; pointer-events:none; }
+#pn-art .aon-view__stage{ position:relative; min-height:0; min-width:0; display:flex; align-items:center; justify-content:center; padding:0 clamp(72px,7vw,90px); touch-action:pan-y; }
+#pn-art .aon-view__img{
+  display:block; max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain;
+  box-shadow:0 0 0 1px rgba(227,194,88,.55), 0 26px 70px rgba(0,0,0,.6); background:#F4ECD8; opacity:0; transition:opacity .35s ease;
+}
+#pn-art .aon-view__img.is-in{ opacity:1; }
+#pn-art .aon-view .aon-round{ position:absolute; top:50%; transform:translateY(-50%); width:48px !important; height:48px !important; }
+#pn-art .aon-view .aon-round:hover:not(:disabled){ transform:translateY(-50%); }
+#pn-art .aon-view .aon-prev{ left:clamp(6px,1.6vw,22px); }
+#pn-art .aon-view .aon-next{ right:clamp(6px,1.6vw,22px); }
+#pn-art .aon-view__cap{ padding:12px clamp(16px,3vw,32px) 18px; padding-bottom:max(18px,env(safe-area-inset-bottom)); text-align:center; }
+#pn-art .aon-view__h{ margin:0; font-family:var(--hd); font-size:clamp(1.3rem,2.2vw,1.9rem); font-weight:600; line-height:1.05; color:var(--iv); }
+#pn-art .aon-view__s{ margin:5px auto 0; max-width:60ch; font-size:.96rem; line-height:1.45; color:var(--ivt); }
+#pn-art .aon-view__s:empty,#pn-art .aon-view__k:empty{ display:none; }
+#pn-art .aon-view__k{ margin:6px 0 0; font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--ivd); }
+#pn-art .aon-view__acts{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:12px; }
+#pn-art .aon-view__acts:empty{ display:none; }
+@media (max-width:599px){
+  #pn-art .aon-view[open]{ grid-template-rows:auto var(--aon-vmin) auto; align-content:start; }
+  #pn-art .aon-view__stage{ padding:0 10px; }
+  #pn-art .aon-view .aon-round{ top:auto; bottom:-58px; transform:none; width:44px !important; height:44px !important; }
+  #pn-art .aon-view .aon-round:hover:not(:disabled){ transform:none; }
+  #pn-art .aon-view__cap{ padding-left:64px; padding-right:64px; }
+  #pn-art .aon-view__s{ font-size:.9rem; }
+}
+
+/* motion: reveal once, slow idle light on the hero frame */
+@media (prefers-reduced-motion:no-preference){
+  #pn-art .aon-frame--hero{ animation:aon-sheen 11s ease-in-out infinite; }
+  #pn-art .aon-dots i.is-new{ animation:aon-pulse 2.6s ease-in-out infinite; }
+  #pn-art.aon-anim .aon-rv{ opacity:0; transform:translateY(16px); transition:opacity .7s ease, transform .9s cubic-bezier(.22,1,.36,1); }
+  #pn-art.aon-anim .aon-rv.is-in{ opacity:1; transform:none; }
+}
+@keyframes aon-sheen{ 0%,100%{ background-position:0% 50%; } 50%{ background-position:100% 50%; } }
+@keyframes aon-pulse{ 0%,100%{ box-shadow:0 0 4px rgba(255,212,92,.6); } 50%{ box-shadow:0 0 12px 3px rgba(255,212,92,.95); } }
+@media (prefers-reduced-motion:reduce){
+  #pn-art *{ transition:none !important; animation:none !important; }
+  #pn-art .aon-tilt{ transform:none !important; }
+}
+/* the close button, one design sitewide (the Steward-General, 9 Nov 2026): a gold X drawn as two strokes,
+   centred in a circle, so no font or theme style can push it off centre */
+#pn-art .aon-x{ display:grid !important; place-items:center; box-sizing:border-box !important; width:44px !important; height:44px !important;
+  min-width:44px !important; min-height:44px !important; max-width:none !important; padding:0 !important; border-radius:50% !important;
+  border:1.5px solid rgba(227,194,88,.85) !important; background:rgba(8,42,48,.55) !important; color:#E3C258 !important; font-size:0 !important; line-height:0 !important; letter-spacing:0 !important; text-transform:none !important;
+  text-indent:0 !important; box-shadow:0 2px 10px rgba(0,0,0,.18); -webkit-appearance:none; appearance:none; cursor:pointer;
+  transition:background-color .2s ease, border-color .2s ease, color .2s ease, transform .35s cubic-bezier(.22,1,.36,1); }
+#pn-art .aon-x::before, #pn-art .aon-x::after{ content:none !important; display:none !important; }
+#pn-art .aon-x svg{ display:block; width:18px; height:18px; margin:0; pointer-events:none; }
+#pn-art .aon-x:hover, #pn-art .aon-x:focus-visible{ background:#E3C258 !important; border-color:#E3C258 !important; color:#1A140C !important; transform:rotate(90deg); }
+#pn-art .aon-x:focus-visible{ outline:2px solid #F0D68F !important; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce){ #pn-art .aon-x{ transition:none; } #pn-art .aon-x:hover, #pn-art .aon-x:focus-visible{ transform:none; } }
+/* the gold line (homepage v8.1, the Steward-General, 9 Nov 2026) */
+#pn-art .aon-rule{ position:relative; z-index:6; display:block; box-sizing:border-box; width:100%; height:1px; margin:0 0 -1px; padding:0; pointer-events:none; overflow:visible;
+  background:linear-gradient(90deg,rgba(227,194,88,0) 0%,rgba(227,194,88,.45) 16%,#E3C258 40%,#FBE7A6 50%,#E3C258 60%,rgba(227,194,88,.45) 84%,rgba(227,194,88,0) 100%); box-shadow:0 0 10px rgba(227,194,88,.35); }
+#pn-art .aon-rule::before,#pn-art .aon-rule::after{ content:""; position:absolute; left:50%; top:50%; box-sizing:border-box; transform:translate(-50%,-50%) rotate(45deg); }
+#pn-art .aon-rule::before{ width:8px; height:8px; z-index:2; background:linear-gradient(135deg,#FFF1C2 0%,#E3C258 55%,#B48A2C 100%); box-shadow:0 0 10px rgba(227,194,88,.7); }
+#pn-art .aon-rule::after{ width:20px; height:20px; z-index:1; border:1px solid rgba(227,194,88,.85); background:#0B3D45; }
+@media (max-width:760px){ #pn-art .aon-rule::before{ width:7px; height:7px; } #pn-art .aon-rule::after{ width:17px; height:17px; } }
+
+/* ---------- v4.6 LIGHT (the Steward-General, 10 Nov 2026: "the site is a little dark and heavy to read ...
+   make sections the lighter colour with the Earthrise for the accents").
+   - The hero stays Earthrise: it is the one place a painting truly needs a deep ground. The featured portrait
+     hangs in its gilded frame under a moving light, and the frame, the sheen and the gold tally only glow on
+     the dark wall, as in a lit gallery. It stays short, and the gold line marks where the page turns light.
+   - The gallery wall stays light, now on the ivory of the site: the paintings carry the colour, the mats and
+     gilded frames hold them, and the words around them read in ink, with Earthrise headlines.
+   - The books turn to paper: the covers are objects that sit well on light, like a catalogue page. The first
+     book, the lead of the shelf, stays an Earthrise card, the accent of the band; the others are white cards.
+   - The viewer stays dark. Gold only for the frames, the buttons and money (a deep gold on light). */
+#pn-art .aon-wall{
+  --inkm:#3E4E52; --inkd:#5C696C;
+  color:#10262B;
+  background:
+    radial-gradient(50% 60% at 92% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(138,58,34,.06) 0%, rgba(138,58,34,0) 70%),
+    linear-gradient(180deg,#F7F0DF 0%,#F4ECD8 60%,#F1E7D0 100%);
+}
+#pn-art .aon-wall .aon-eb::before{ background:rgba(138,58,34,.55); }
+#pn-art .aon-wall .aon-h2,#pn-art .aon-origin .aon-h2,#pn-art .aon-card .aon-h3{ color:#0B3D45; }
+#pn-art .aon-origin{ border-bottom-color:rgba(16,38,43,.13); }
+#pn-art .aon-wall .aon-btn,#pn-art .aon-books .aon-btn{ box-shadow:0 10px 24px rgba(140,106,18,.22) !important; }
+#pn-art .aon-wall .aon-btn--line,#pn-art .aon-books .aon-btn--line{ color:#0B3D45 !important; border-color:rgba(11,61,69,.45) !important; box-shadow:none !important; }
+#pn-art .aon-wall .aon-btn--line:hover,#pn-art .aon-books .aon-btn--line:hover{ background:rgba(11,61,69,.07) !important; }
+#pn-art .aon-wall a:focus-visible,#pn-art .aon-wall button:focus-visible,
+#pn-art .aon-books a:focus-visible,#pn-art .aon-books button:focus-visible{ outline-color:#0B3D45; }
+#pn-art .aon-books{
+  --iv:#0B3D45; --ivt:#34464A; --ivd:#5C696C;
+  color:#0B3D45;
+  background:
+    radial-gradient(48% 60% at 96% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(11,61,69,.06) 0%, rgba(11,61,69,0) 70%),
+    linear-gradient(180deg,#FBF8F1 0%,#F6EFE0 100%);
+}
+#pn-art .aon-books .aon-eb{ color:#8A3A22; }
+#pn-art .aon-books .aon-eb::before{ background:rgba(138,58,34,.55); }
+#pn-art .aon-books .aon-bk{
+  border-color:rgba(16,38,43,.12); background:#FFFDF8;
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 10px 26px rgba(16,38,43,.08);
+}
+#pn-art .aon-books .aon-bk__book{ box-shadow:5px 3px 0 -1px #EFE6D2, 7px 5px 0 -1px #CDBF9F, 9px 7px 0 -1px #EFE6D2, 18px 20px 32px rgba(16,38,43,.28); }
+#pn-art .aon-books .aon-tag{ color:#8A3A22; }
+#pn-art .aon-close{ border-top-color:rgba(16,38,43,.13); }
+/* the lead book: an Earthrise card, the accent of the shelf */
+#pn-art .aon-books .aon-bk:first-child{
+  --iv:#F4ECD8; --ivt:rgba(244,236,216,.84); --ivd:rgba(244,236,216,.64);
+  color:#F4ECD8; border-color:rgba(227,194,88,.38);
+  background:
+    radial-gradient(70% 90% at 0% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 62%),
+    linear-gradient(165deg,#10505F 0%,#0B3D45 48%,#09313A 100%);
+  box-shadow:0 18px 44px rgba(11,61,69,.28);
+}
+#pn-art .aon-books .aon-bk:first-child .aon-bk__book{ box-shadow:5px 3px 0 -1px #EFE6D2, 7px 5px 0 -1px #CDBF9F, 9px 7px 0 -1px #EFE6D2, 22px 24px 38px rgba(0,0,0,.5); }
+#pn-art .aon-books .aon-bk:first-child .aon-tag{ color:#F0D68F; }
+#pn-art .aon-books .aon-bk:first-child .aon-btn--line{ color:#E3C258 !important; border-color:rgba(227,194,88,.7) !important; }
+#pn-art .aon-books .aon-bk:first-child .aon-btn--line:hover{ background:rgba(227,194,88,.12) !important; }
+#pn-art .aon-books .aon-bk:first-child a:focus-visible,#pn-art .aon-books .aon-bk:first-child button:focus-visible{ outline-color:#F0D68F; }
+/* nation portraits: a plain thin gold edge, small tiles */
+#pn-art .aon-pts{ list-style:none; margin:clamp(14px,2vh,20px) 0 0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px 8px; }
+@media (min-width:600px){ #pn-art .aon-pts{ grid-template-columns:repeat(5,minmax(0,1fr)); } }
+@media (min-width:1100px){ #pn-art .aon-pts{ grid-template-columns:repeat(8,minmax(0,1fr)); gap:20px 14px; } }
+#pn-art .aon-pt{ margin:0; padding:0; min-width:0; }
+#pn-art .aon-frame--pt{ padding:2px; background:linear-gradient(135deg,#B0903C,#F2E1A4 50%,#B0903C); box-shadow:0 8px 18px rgba(20,14,4,.2); transition:transform .35s cubic-bezier(.22,1,.36,1); }
+#pn-art .aon-frame--pt:hover{ transform:translateY(-4px); }
+#pn-art .aon-frame--pt .aon-mat{ padding:0; box-shadow:none; }
+#pn-art .aon-frame--pt img{ display:block; width:100%; height:100%; object-fit:cover; }
+#pn-art .aon-pt__n{ display:flex; align-items:center; min-height:44px; margin-top:2px; font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; line-height:1.15; color:#0B3D45; text-decoration:none; }
+@media (max-width:599px){ #pn-art .aon-pt__n{ font-size:.58rem; letter-spacing:.06em; min-height:34px; } }
+#pn-art .aon-pt__n:hover{ color:var(--gd); }
+#pn-art .aon-sub{ margin:clamp(26px,4vh,40px) 0 0; }
+/* v6.0 the idea: three tenets on the ivory wall, Earthrise words, terracotta numerals */
+#pn-art .aon-tenets{ list-style:none; margin:clamp(16px,2.4vh,24px) 0 0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:0; }
+#pn-art .aon-tenet{ margin:0; padding:14px 0 12px; border-top:1px solid rgba(11,61,69,.22); display:grid; grid-template-columns:2.2em minmax(0,1fr); column-gap:10px; align-items:baseline; }
+#pn-art .aon-tenet__n{ font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.16em; color:var(--tc); }
+#pn-art .aon-tenet .aon-h3{ margin:0; color:#0B3D45; }
+#pn-art .aon-tenet p{ grid-column:2; margin:6px 0 0; max-width:44ch; font-size:clamp(.95rem,1.1vw,1.05rem); line-height:1.5; color:var(--inkm); }
+@media (min-width:600px){
+  #pn-art .aon-tenets{ grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(22px,3vw,40px); }
+  #pn-art .aon-tenet{ padding:18px 0 4px; border-top:2px solid rgba(11,61,69,.85); }
+}
+/* v7.0 a tenet stretched to the height of its tallest neighbour keeps its words at the top (the spare height used
+   to open a gap under the title of the shorter tenets) */
+#pn-art .aon-tenet{ align-content:start; }
+/* v7.0 four tenets side by side on laptops */
+@media (min-width:1100px){ #pn-art .aon-tenets{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+#pn-art .aon-sub2{ margin-top:clamp(16px,2.4vh,22px); }
+#pn-art .aon-small{ margin:clamp(14px,2vh,20px) 0 0; font-family:var(--bd); font-size:.68rem; letter-spacing:.06em; color:var(--inkd); }
+#pn-art .aon-books .aon-small{ color:var(--ivd); }
+/* v6.1 the books, compact (the Steward-General, 12 Nov 2026): one short band at the foot of the page, small covers,
+   the words beside them; Look inside and Reserve a copy (a reservation opens the Contact page) */
+#pn-art .aon-books{ padding:clamp(18px,3vh,28px) 0 clamp(16px,2.6vh,24px); }
+#pn-art .aon-books .aon-h2{ font-size:clamp(1.9rem,3.4vw,2.7rem); }
+#pn-art .aon-books .aon-shelf{ gap:12px; margin-top:clamp(12px,2vh,18px); }
+#pn-art .aon-books .aon-bk{ grid-template-columns:clamp(84px,8.5vw,112px) minmax(0,1fr); grid-template-areas:"obj txt" "obj acts"; align-items:start; gap:10px 18px; padding:14px 16px; }
+#pn-art .aon-books .aon-bk__obj{ padding:2px 8px 0 0; }
+#pn-art .aon-books .aon-bk__book{ transform:rotateY(-14deg) rotateX(2deg); }
+#pn-art .aon-books .aon-bk .aon-h3{ font-size:clamp(1.25rem,1.7vw,1.55rem); }
+#pn-art .aon-books .aon-tag{ margin-bottom:4px; }
+#pn-art .aon-books .aon-bk .aon-stmt{ margin-top:4px; font-size:.92rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+#pn-art .aon-books .aon-spec{ margin-top:4px; }
+#pn-art .aon-books .aon-bk .aon-acts{ display:flex; flex-wrap:wrap; gap:8px; }
+#pn-art .aon-books .aon-close{ margin-top:clamp(14px,2.4vh,20px); padding-top:clamp(12px,2vh,16px); }
+@media (max-width:599px){
+  #pn-art .aon-books .aon-bk{ grid-template-columns:76px minmax(0,1fr); grid-template-areas:"obj txt" "acts acts"; gap:10px 14px; padding:12px; }
+  #pn-art .aon-books .aon-bk .aon-stmt{ display:none; }
+  #pn-art .aon-books .aon-bk .aon-acts{ display:grid; grid-template-columns:1fr 1fr; }
+  #pn-art .aon-books .aon-close p{ font-size:1.05rem; }
+}
+/* v6.2 paintings in their true shape: the frame narrows to the painting's proportion and centres in its column */
+#pn-art .aon-card .aon-frame--shape{
+  --edge:calc(clamp(6px,.8vw,11px) + clamp(6px,1vw,14px));
+  width:calc(var(--arw,1) * (100% - 2 * var(--edge)) + 2 * var(--edge)); margin-inline:auto;
+}
+#pn-art .aon-card .aon-frame--shape .aon-pic--land{ aspect-ratio:var(--ar,1/1); }
+/* v7.0 the collection, shown as a collection: no price and no Buy on the wall (the Steward-General, 17 Nov 2026) */
+#pn-art .aon-eb--sub{ margin:0; }
+#pn-art .aon-h3--sub{ font-size:clamp(1.5rem,2.6vw,2.3rem); color:#0B3D45; }
+#pn-art .aon-sub{ padding-top:clamp(20px,3vh,30px); border-top:1px solid rgba(16,38,43,.13); }
+#pn-art .aon-card .aon-stmt{ margin-top:4px; }
+/* v7.0 Our commitment: the close, on Earthrise. Collectors go to the gallery; artists and institutions to Contact */
+#pn-art .aon-pledge{
+  color:var(--iv);
+  background:
+    radial-gradient(60% 80% at 88% 0%, rgba(15,76,92,.95) 0%, rgba(15,76,92,0) 70%),
+    radial-gradient(50% 70% at 0% 100%, rgba(255,222,150,.08) 0%, rgba(255,222,150,0) 70%),
+    linear-gradient(180deg,var(--er) 0%,var(--dep) 100%);
+}
+#pn-art .aon-pledge .aon-eb{ color:var(--gs); }
+#pn-art .aon-pledge .aon-h2{ color:var(--iv); }
+#pn-art .aon-pledge .aon-note{ color:var(--ivt); }
+#pn-art .aon-routes{ list-style:none; margin:clamp(16px,2.4vh,24px) 0 0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:12px; }
+@media (min-width:900px){ #pn-art .aon-routes{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(14px,1.8vw,22px); } }
+#pn-art .aon-route{
+  display:flex; flex-direction:column; align-items:flex-start; min-width:0; margin:0; padding:clamp(16px,1.8vw,22px);
+  border:1px solid rgba(244,236,216,.16); border-radius:4px; background:rgba(4,24,28,.4);
+}
+#pn-art .aon-route--lead{ border-color:rgba(227,194,88,.5); background:linear-gradient(165deg,rgba(16,80,95,.9) 0%,rgba(8,42,48,.6) 100%); }
+#pn-art .aon-route__n{ font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--ivd); }
+#pn-art .aon-route .aon-h3{ margin:6px 0 0; color:var(--iv); font-size:clamp(1.35rem,2vw,1.8rem); }
+#pn-art .aon-route p{ margin:6px 0 14px; max-width:40ch; font-size:clamp(.95rem,1.1vw,1.05rem); line-height:1.5; color:var(--ivt); }
+#pn-art .aon-route .aon-btn{ margin-top:auto; }
+#pn-art .aon-also{ margin:clamp(14px,2vh,20px) 0 0; font-size:clamp(.95rem,1.1vw,1.05rem); color:var(--ivt); }
+#pn-art .aon-also a{ color:var(--g); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+#pn-art .aon-also a:hover{ color:var(--gs); }
+@media (max-width:599px){
+  #pn-art .aon-routes{ gap:10px; }
+  #pn-art .aon-route{ padding:12px 14px 14px; }
+  #pn-art .aon-route .aon-h3{ margin-top:4px; font-size:1.3rem; }
+  #pn-art .aon-route p{ margin:4px 0 10px; font-size:.95rem; line-height:1.45; }
+  #pn-art .aon-route .aon-btn{ width:100%; }
+  #pn-art .aon-h3--sub{ font-size:1.5rem; }
+}
+</style>
+
+<section class="aon-band aon-hero" aria-labelledby="aon-h1">
+  <div class="aon-in aon-hero__grid">
+    <div class="aon-hero__head">
+      <p class="aon-eb">Perfect Nations</p>
+      <h1 class="aon-h1" id="aon-h1">Art of Nations</h1>
+    </div>
+    <figure class="aon-stage" aria-label="Featured paintings">
+      <div class="aon-tilt">
+        <a class="aon-frame aon-frame--hero" href="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png.png" data-open="1" aria-label="Open Hindu Kush in Bloom at full size">
+          <span class="aon-mat"><span class="aon-pic"><img class="aon-slide is-on" src="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png" srcset="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png 768w" sizes="(min-width:900px) 560px, 92vw" alt="Hindu Kush in Bloom: the Afghan mountains redrawn as a radiant flowering peak in black, red and green, with a pomegranate trailing beside it" width="768" height="768" fetchpriority="high" decoding="async"><img class="aon-slide" alt="" aria-hidden="true" width="768" height="768" decoding="async" sizes="(min-width:900px) 560px, 92vw"></span></span>
+        </a>
+      </div>
+      <figcaption class="aon-cap">
+        <span aria-live="polite"><span class="aon-nation"><i class="aon-sw" style="--sw:linear-gradient(90deg,#000000 0.00% 33.33%,#BE0000 33.33% 66.67%,#007A36 66.67% 100.00%)"></i><span data-cap-nation>Afghanistan</span></span><strong class="aon-cap__title" data-cap-title>Hindu Kush in Bloom</strong><span class="aon-by" data-cap-by></span></span>
+        <span class="aon-cap__nav">
+          <button class="aon-round" type="button" data-hero="-1" aria-label="Previous painting"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="aon-count" data-cap-count>01 / 04</span>
+          <button class="aon-round" type="button" data-hero="1" aria-label="Next painting"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </span>
+      </figcaption>
+    </figure>
+    <div class="aon-hero__foot">
+      <p class="aon-lead">A nation is more than its accounts. It is a mountain its people carry in memory, a coast, a colour raised on a flag. Art of Nations paints each of the 195 nations as a living bloom, so that what a people loves is seen, valued and kept.</p>
+      <div class="aon-tally">
+        <p class="aon-tally__n"><strong>44</strong> of 195 nations portrayed</p>
+        <span class="aon-dots" role="img" aria-label="44 of 195 nations portrayed"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on is-new"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="aon-ctas">
+        <a class="aon-btn" href="#aon-idea">Our philosophy</a>
+        <a class="aon-btn aon-btn--line" href="#aon-works">The collection</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="aon-rule" aria-hidden="true"></div>
+<section class="aon-band aon-wall aon-idea" id="aon-idea" aria-labelledby="aon-idea-h">
+  <div class="aon-in">
+    <div class="aon-head">
+      <div><p class="aon-eb">Our philosophy</p><h2 class="aon-h2" id="aon-idea-h">The other half of the asset ledger</h2></div>
+      <p class="aon-note">Perfect Nations advises nations on financing food, water, shelter, energy, education, health and livelihood for every citizen. Art of Nations keeps the account a balance sheet leaves out: what a nation is for.</p>
+    </div>
+    <ol class="aon-tenets">
+      <li class="aon-tenet aon-rv"><span class="aon-tenet__n">01</span><h3 class="aon-h3">Culture as capital</h3><p>A nation&#8217;s songs, crafts and gardens are wealth no balance sheet records. Each portrait enters that wealth in the asset ledger.</p></li>
+      <li class="aon-tenet aon-rv"><span class="aon-tenet__n">02</span><h3 class="aon-h3">Identity as asset</h3><p>A people that sees itself clearly invests in itself. Each bloom grows from the nation&#8217;s own landscape and its own colours.</p></li>
+      <li class="aon-tenet aon-rv"><span class="aon-tenet__n">03</span><h3 class="aon-h3">Beauty as public value</h3><p>Beauty belongs to every citizen, as clean water does. Each portrait is painted for the whole nation it shows.</p></li>
+      <li class="aon-tenet aon-rv"><span class="aon-tenet__n">04</span><h3 class="aon-h3">Art as invitation</h3><p>Every portrait leads to its nation&#8217;s blueprint. The painting begins the conversation; the blueprint shows how to finance it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="aon-rule" aria-hidden="true"></div>
+<section class="aon-band aon-wall" id="aon-works" aria-labelledby="aon-works-h">
+  <div class="aon-in">
+    <div class="aon-head">
+      <div><p class="aon-eb">The collection</p><h2 class="aon-h2" id="aon-works-h">The nation, as a living bloom</h2></div>
+      <p class="aon-note">Each nation portrayed in its own landscape and its own colours, toward a portrait of all 195.</p>
+    </div>
+    <div class="aon-origin aon-rv" id="aon-botanical-origins" data-work data-title="Botanical Origins" data-artist="Preeti Sinha" data-statement="The garden painting from which the Art of Nations grew. Its fern, dotted leaves, coral flowers and red feather run through the nation portraits in Perfect Nations." data-spec="Acrylic on canvas &#183; 12 &#215; 16 in &#183; 2026" data-alt="Botanical Origins by Preeti Sinha: a garden painted in ochre, sky blue, coral and cobalt, with a sweeping green fern, dotted leaves, coral flowers, striped seed pods, a red feather and a yellow bowl" data-zoom="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-1536x1178.jpg" data-src="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-768x589.jpg" data-srcset="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-300x230.jpg 300w, https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-768x589.jpg 768w" data-status="Not for sale">
+      <a class="aon-frame" href="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-1536x1178.jpg" data-open="0" aria-label="Open Botanical Origins at full size"><span class="aon-mat"><span class="aon-pic aon-pic--land" style="--ar:1600/1227"><img src="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-768x589.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-300x230.jpg 300w, https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-768x589.jpg 768w" sizes="(min-width:900px) 600px, 92vw" alt="Botanical Origins by Preeti Sinha: a garden painted in ochre, sky blue, coral and cobalt, with a sweeping green fern, dotted leaves, coral flowers, striped seed pods, a red feather and a yellow bowl" width="1600" height="1227" loading="lazy" decoding="async"></span></span></a>
+      <div class="aon-origin__txt">
+        <p class="aon-eb">Where it began</p>
+        <h2 class="aon-h2">Botanical Origins</h2>
+        <p class="aon-stmt">The garden painting from which the Art of Nations grew. Its fern, dotted leaves, coral flowers and red feather run through the nation portraits in Perfect Nations.</p>
+        <p class="aon-k">Acrylic on canvas &#183; 12 &#215; 16 in &#183; 2026 &#183; Not for sale</p>
+        <div class="aon-acts"><a class="aon-btn aon-btn--sm aon-btn--line" href="https://perfectnations.com/wp-content/uploads/2026/11/pn-art-botanical-origins-preeti-sinha-1536x1178.jpg" data-open="0">View it whole</a></div>
+      </div>
+    </div>
+    <p class="aon-eb aon-eb--sub">Painted originals &#183; one of one</p>
+    <div class="aon-grid">
+      <article class="aon-card aon-rv" id="aon-afghanistan" data-work data-nation="Afghanistan" data-title="Hindu Kush in Bloom" data-artist="Preeti Sinha" data-statement="The Hindu Kush rises as a flame-shaped bloom in the flag&#8217;s black, red and green." data-spec="One of one &#183; Acrylic on canvas &#183; 24 &#215; 24 in &#183; signed" data-alt="Hindu Kush in Bloom: the Afghan mountains redrawn as a radiant flowering peak in black, red and green, with a pomegranate trailing beside it" data-zoom="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png.png" data-src="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png 768w" data-sw="linear-gradient(90deg,#000000 0.00% 33.33%,#BE0000 33.33% 66.67%,#007A36 66.67% 100.00%)" data-buy="https://gallery.perfectnations.com/products/afghanistan-hindu-kush-in-bloom-original" data-blueprint="https://perfectnations.com/blueprints/afghanistan/">
+        <a class="aon-frame" href="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png.png" data-open="1" aria-label="Open Hindu Kush in Bloom at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-600x600.png" srcset="https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/07/afghanistan-hindu-kush-in-bloom.png-768x768.png 768w" sizes="(min-width:1100px) 250px, (min-width:600px) 44vw, 44vw" alt="Hindu Kush in Bloom: the Afghan mountains redrawn as a radiant flowering peak in black, red and green, with a pomegranate trailing beside it" width="600" height="600" loading="lazy" decoding="async"></span></span></a>
+        <p class="aon-nation"><i class="aon-sw" style="--sw:linear-gradient(90deg,#000000 0.00% 33.33%,#BE0000 33.33% 66.67%,#007A36 66.67% 100.00%)"></i>Afghanistan</p>
+        <h3 class="aon-h3">Hindu Kush in Bloom</h3>
+        <p class="aon-stmt">The Hindu Kush rises as a flame-shaped bloom in the flag&#8217;s black, red and green.</p>
+      </article>
+      <article class="aon-card aon-rv" id="aon-barbados" data-work data-nation="Barbados" data-title="The Trident in Bloom" data-artist="Preeti Sinha" data-statement="Where the old flag breaks, this one begins again, in ultramarine and gold." data-spec="One of one &#183; Acrylic on canvas &#183; 24 &#215; 24 in &#183; signed" data-alt="The Trident in Bloom: the broken trident of Barbados opening into a botanical bloom in ultramarine and gold, with sugarcane trailing beside it" data-zoom="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom.png" data-src="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-768x768.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-768x768.png 768w" data-sw="linear-gradient(90deg,#00267F 0.00% 50.00%,#FFC726 50.00% 100.00%)" data-buy="https://gallery.perfectnations.com/products/barbados-the-trident-in-bloom-original" data-blueprint="https://perfectnations.com/blueprints/barbados/">
+        <a class="aon-frame" href="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom.png" data-open="2" aria-label="Open The Trident in Bloom at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-600x600.png" srcset="https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/07/barbado-trident-in-bloom-768x768.png 768w" sizes="(min-width:1100px) 250px, (min-width:600px) 44vw, 44vw" alt="The Trident in Bloom: the broken trident of Barbados opening into a botanical bloom in ultramarine and gold, with sugarcane trailing beside it" width="600" height="600" loading="lazy" decoding="async"></span></span></a>
+        <p class="aon-nation"><i class="aon-sw" style="--sw:linear-gradient(90deg,#00267F 0.00% 50.00%,#FFC726 50.00% 100.00%)"></i>Barbados</p>
+        <h3 class="aon-h3">The Trident in Bloom</h3>
+        <p class="aon-stmt">Where the old flag breaks, this one begins again, in ultramarine and gold.</p>
+      </article>
+      <article class="aon-card aon-rv" id="aon-kenya" data-work data-nation="Kenya" data-title="Mount Kenya in Bloom" data-artist="Preeti Sinha" data-statement="The mountain that names the nation flowers in black, red, green and white." data-spec="One of one &#183; Acrylic on canvas &#183; signed" data-alt="Mount Kenya in Bloom: the snow peak of Mount Kenya redrawn as a radiant flowering summit in black, red, green and white" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-600x750.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png 768w" data-sw="linear-gradient(90deg,#000000 0.00% 25.00%,#BB0000 25.00% 50.00%,#006600 50.00% 75.00%,#FFFFFF 75.00% 100.00%)" data-buy="https://gallery.perfectnations.com/products/kenya-mount-kenya-in-bloom-original" data-blueprint="https://perfectnations.com/blueprints/kenya/">
+        <a class="aon-frame aon-frame--shape" style="--ar:768/960;--arw:0.8000" href="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain.png" data-open="3" aria-label="Open Mount Kenya in Bloom at full size"><span class="aon-mat"><span class="aon-pic aon-pic--land"><img src="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-600x750.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-600x750.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/vibrant-floral-artwork-mountain-768x960.png 768w" sizes="(min-width:1100px) 250px, (min-width:600px) 44vw, 44vw" alt="Mount Kenya in Bloom: the snow peak of Mount Kenya redrawn as a radiant flowering summit in black, red, green and white" width="768" height="960" loading="lazy" decoding="async"></span></span></a>
+        <p class="aon-nation"><i class="aon-sw" style="--sw:linear-gradient(90deg,#000000 0.00% 25.00%,#BB0000 25.00% 50.00%,#006600 50.00% 75.00%,#FFFFFF 75.00% 100.00%)"></i>Kenya</p>
+        <h3 class="aon-h3">Mount Kenya in Bloom</h3>
+        <p class="aon-stmt">The mountain that names the nation flowers in black, red, green and white.</p>
+      </article>
+      <article class="aon-card aon-rv" id="aon-rwanda" data-work data-nation="Rwanda" data-title="The Thousand Hills in Bloom" data-artist="Preeti Sinha" data-statement="A thousand hills unfold as a flowering wave in blue, yellow and green." data-spec="One of one &#183; Acrylic on canvas &#183; signed" data-alt="The Thousand Hills in Bloom: the rolling hills of Rwanda redrawn as a radiant flowering wave in blue, yellow and green" data-zoom="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-1157x1536.png" data-src="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-768x1020.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-600x797.png 600w, https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-768x1020.png 768w" data-sw="linear-gradient(90deg,#00A1DE 0.00% 33.33%,#FAD201 33.33% 66.67%,#20603D 66.67% 100.00%)" data-buy="https://gallery.perfectnations.com/products/rwanda-the-thousand-hills-in-bloom-original" data-blueprint="https://perfectnations.com/blueprints/rwanda/">
+        <a class="aon-frame aon-frame--shape" style="--ar:768/1020;--arw:0.7529" href="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-1157x1536.png" data-open="4" aria-label="Open The Thousand Hills in Bloom at full size"><span class="aon-mat"><span class="aon-pic aon-pic--land"><img src="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-600x797.png" srcset="https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-600x797.png 600w, https://perfectnations.com/wp-content/uploads/2026/08/Thousand-Hills-in-Bloom-Rwanda-1-768x1020.png 768w" sizes="(min-width:1100px) 250px, (min-width:600px) 44vw, 44vw" alt="The Thousand Hills in Bloom: the rolling hills of Rwanda redrawn as a radiant flowering wave in blue, yellow and green" width="768" height="1020" loading="lazy" decoding="async"></span></span></a>
+        <p class="aon-nation"><i class="aon-sw" style="--sw:linear-gradient(90deg,#00A1DE 0.00% 33.33%,#FAD201 33.33% 66.67%,#20603D 66.67% 100.00%)"></i>Rwanda</p>
+        <h3 class="aon-h3">The Thousand Hills in Bloom</h3>
+        <p class="aon-stmt">A thousand hills unfold as a flowering wave in blue, yellow and green.</p>
+      </article>
+    </div>
+    <div class="aon-sub aon-head">
+      <div><p class="aon-eb">The nation portraits</p><h3 class="aon-h3 aon-h3--sub" id="aon-pts-h">Toward all 195 nations</h3></div>
+      <p class="aon-note">Every nation with a Perfect Nations blueprint, in its own colours. Choose a nation to read its blueprint.</p>
+    </div>
+    <ul class="aon-pts" aria-labelledby="aon-pts-h">
+      <li class="aon-pt aon-rv" data-work data-nation="Angola" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Angola in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/angola/" data-print="1" data-buy="https://gallery.perfectnations.com/products/angola-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-1024x1024.png" data-open="5" aria-label="Open the portrait of Angola at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-angola-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Angola in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/angola/">Angola</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Bangladesh" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Bangladesh in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/bangladesh/" data-print="1" data-buy="https://gallery.perfectnations.com/products/bangladesh-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-1024x1024.png" data-open="6" aria-label="Open the portrait of Bangladesh at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-bangladesh-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Bangladesh in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/bangladesh/">Bangladesh</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Botswana" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Botswana in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/botswana/" data-print="1" data-buy="https://gallery.perfectnations.com/products/botswana-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-1024x1024.png" data-open="7" aria-label="Open the portrait of Botswana at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-botswana-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Botswana in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/botswana/">Botswana</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Brazil" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Brazil in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/brazil/" data-print="1" data-buy="https://gallery.perfectnations.com/products/brazil-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-1024x1024.png" data-open="8" aria-label="Open the portrait of Brazil at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-brazil-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Brazil in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/brazil/">Brazil</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Burundi" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Burundi in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/burundi/" data-print="1" data-buy="https://gallery.perfectnations.com/products/burundi-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-1024x1024.png" data-open="9" aria-label="Open the portrait of Burundi at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-burundi-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Burundi in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/burundi/">Burundi</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Colombia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Colombia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/colombia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/colombia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-1024x1024.png" data-open="10" aria-label="Open the portrait of Colombia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-colombia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Colombia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/colombia/">Colombia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="C&#244;te d&#8217;Ivoire" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of C&#244;te d&#8217;Ivoire in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/cote-d-ivoire/" data-print="1" data-buy="https://gallery.perfectnations.com/products/cote-d-ivoire-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-1024x1024.png" data-open="11" aria-label="Open the portrait of C&#244;te d&#8217;Ivoire at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-cote-divoire-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of C&#244;te d&#8217;Ivoire in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/cote-d-ivoire/">C&#244;te d&#8217;Ivoire</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="DR Congo" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of DR Congo in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/dr-congo/" data-print="1" data-buy="https://gallery.perfectnations.com/products/dr-congo-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-1024x1024.png" data-open="12" aria-label="Open the portrait of DR Congo at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-dr-congo-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of DR Congo in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/dr-congo/">DR Congo</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Ecuador" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Ecuador in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/ecuador/" data-print="1" data-buy="https://gallery.perfectnations.com/products/ecuador-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-1024x1024.png" data-open="13" aria-label="Open the portrait of Ecuador at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ecuador-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Ecuador in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/ecuador/">Ecuador</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Egypt" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Egypt in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/egypt/" data-print="1" data-buy="https://gallery.perfectnations.com/products/egypt-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-1024x1024.png" data-open="14" aria-label="Open the portrait of Egypt at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-egypt-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Egypt in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/egypt/">Egypt</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Eswatini" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Eswatini in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/eswatini/" data-print="1" data-buy="https://gallery.perfectnations.com/products/eswatini-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-1024x1024.png" data-open="15" aria-label="Open the portrait of Eswatini at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-eswatini-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Eswatini in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/eswatini/">Eswatini</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Ethiopia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Ethiopia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/ethiopia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/ethiopia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-1024x1024.png" data-open="16" aria-label="Open the portrait of Ethiopia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ethiopia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Ethiopia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/ethiopia/">Ethiopia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Fiji" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Fiji in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/fiji/" data-print="1" data-buy="https://gallery.perfectnations.com/products/fiji-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-1024x1024.png" data-open="17" aria-label="Open the portrait of Fiji at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-fiji-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Fiji in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/fiji/">Fiji</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Ghana" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Ghana in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/ghana/" data-print="1" data-buy="https://gallery.perfectnations.com/products/ghana-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-1024x1024.png" data-open="18" aria-label="Open the portrait of Ghana at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ghana-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Ghana in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/ghana/">Ghana</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="India" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of India in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/india/" data-print="1" data-buy="https://gallery.perfectnations.com/products/india-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-1024x1024.png" data-open="19" aria-label="Open the portrait of India at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-india-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of India in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/india/">India</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Indonesia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Indonesia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/indonesia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/indonesia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-1024x1024.png" data-open="20" aria-label="Open the portrait of Indonesia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-indonesia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Indonesia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/indonesia/">Indonesia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Jamaica" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Jamaica in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/jamaica/" data-print="1" data-buy="https://gallery.perfectnations.com/products/jamaica-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-1024x1024.png" data-open="21" aria-label="Open the portrait of Jamaica at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jamaica-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Jamaica in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/jamaica/">Jamaica</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Jordan" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Jordan in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/jordan/" data-print="1" data-buy="https://gallery.perfectnations.com/products/jordan-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-1024x1024.png" data-open="22" aria-label="Open the portrait of Jordan at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-jordan-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Jordan in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/jordan/">Jordan</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Lesotho" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Lesotho in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/lesotho/" data-print="1" data-buy="https://gallery.perfectnations.com/products/lesotho-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-1024x1024.png" data-open="23" aria-label="Open the portrait of Lesotho at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-lesotho-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Lesotho in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/lesotho/">Lesotho</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Madagascar" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Madagascar in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/madagascar/" data-print="1" data-buy="https://gallery.perfectnations.com/products/madagascar-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-1024x1024.png" data-open="24" aria-label="Open the portrait of Madagascar at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-madagascar-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Madagascar in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/madagascar/">Madagascar</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Malawi" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Malawi in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/malawi/" data-print="1" data-buy="https://gallery.perfectnations.com/products/malawi-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-1024x1024.png" data-open="25" aria-label="Open the portrait of Malawi at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-malawi-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Malawi in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/malawi/">Malawi</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Mexico" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Mexico in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/mexico/" data-print="1" data-buy="https://gallery.perfectnations.com/products/mexico-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-1024x1024.png" data-open="26" aria-label="Open the portrait of Mexico at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mexico-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Mexico in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/mexico/">Mexico</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Morocco" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Morocco in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/morocco/" data-print="1" data-buy="https://gallery.perfectnations.com/products/morocco-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-1024x1024.png" data-open="27" aria-label="Open the portrait of Morocco at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-morocco-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Morocco in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/morocco/">Morocco</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Mozambique" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Mozambique in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/mozambique/" data-print="1" data-buy="https://gallery.perfectnations.com/products/mozambique-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-1024x1024.png" data-open="28" aria-label="Open the portrait of Mozambique at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-mozambique-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Mozambique in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/mozambique/">Mozambique</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Namibia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Namibia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/namibia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/namibia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-1024x1024.png" data-open="29" aria-label="Open the portrait of Namibia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-namibia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Namibia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/namibia/">Namibia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Nigeria" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Nigeria in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/nigeria/" data-print="1" data-buy="https://gallery.perfectnations.com/products/nigeria-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-1024x1024.png" data-open="30" aria-label="Open the portrait of Nigeria at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-nigeria-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Nigeria in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/nigeria/">Nigeria</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Pakistan" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Pakistan in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/pakistan/" data-print="1" data-buy="https://gallery.perfectnations.com/products/pakistan-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-1024x1024.png" data-open="31" aria-label="Open the portrait of Pakistan at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-pakistan-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Pakistan in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/pakistan/">Pakistan</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Philippines" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Philippines in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/philippines/" data-print="1" data-buy="https://gallery.perfectnations.com/products/philippines-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-1024x1024.png" data-open="32" aria-label="Open the portrait of Philippines at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-philippines-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Philippines in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/philippines/">Philippines</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Republic of the Congo" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Republic of the Congo in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/republic-of-congo/" data-print="1" data-buy="https://gallery.perfectnations.com/products/republic-of-the-congo-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-1024x1024.png" data-open="33" aria-label="Open the portrait of Republic of the Congo at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-republic-of-congo-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Republic of the Congo in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/republic-of-congo/">Republic of the Congo</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Senegal" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Senegal in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/senegal/" data-print="1" data-buy="https://gallery.perfectnations.com/products/senegal-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-1024x1024.png" data-open="34" aria-label="Open the portrait of Senegal at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-senegal-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Senegal in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/senegal/">Senegal</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Somalia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Somalia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/somalia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/somalia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-1024x1024.png" data-open="35" aria-label="Open the portrait of Somalia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-somalia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Somalia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/somalia/">Somalia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="South Africa" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of South Africa in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/south-africa/" data-print="1" data-buy="https://gallery.perfectnations.com/products/south-africa-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-1024x1024.png" data-open="36" aria-label="Open the portrait of South Africa at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-africa-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of South Africa in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/south-africa/">South Africa</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="South Sudan" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of South Sudan in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/south-sudan/" data-print="1" data-buy="https://gallery.perfectnations.com/products/south-sudan-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-1024x1024.png" data-open="37" aria-label="Open the portrait of South Sudan at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-south-sudan-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of South Sudan in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/south-sudan/">South Sudan</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Sri Lanka" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Sri Lanka in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/sri-lanka/" data-print="1" data-buy="https://gallery.perfectnations.com/products/sri-lanka-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-1024x1024.png" data-open="38" aria-label="Open the portrait of Sri Lanka at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-sri-lanka-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Sri Lanka in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/sri-lanka/">Sri Lanka</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Tanzania" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Tanzania in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/tanzania/" data-print="1" data-buy="https://gallery.perfectnations.com/products/tanzania-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-1024x1024.png" data-open="39" aria-label="Open the portrait of Tanzania at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-tanzania-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Tanzania in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/tanzania/">Tanzania</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Uganda" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Uganda in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/uganda/" data-print="1" data-buy="https://gallery.perfectnations.com/products/uganda-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-1024x1024.png" data-open="40" aria-label="Open the portrait of Uganda at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-uganda-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Uganda in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/uganda/">Uganda</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Ukraine" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Ukraine in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/ukraine/" data-print="1" data-buy="https://gallery.perfectnations.com/products/ukraine-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-1024x1024.png" data-open="41" aria-label="Open the portrait of Ukraine at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-ukraine-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Ukraine in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/ukraine/">Ukraine</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Vietnam" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Vietnam in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/vietnam/" data-print="1" data-buy="https://gallery.perfectnations.com/products/vietnam-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-1024x1024.png" data-open="42" aria-label="Open the portrait of Vietnam at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-vietnam-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Vietnam in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/vietnam/">Vietnam</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Zambia" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Zambia in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/zambia/" data-print="1" data-buy="https://gallery.perfectnations.com/products/zambia-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-1024x1024.png" data-open="43" aria-label="Open the portrait of Zambia at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zambia-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Zambia in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/zambia/">Zambia</a>
+      </li>
+      <li class="aon-pt aon-rv" data-work data-nation="Zimbabwe" data-title="Nation portrait" data-artist="Preeti Sinha" data-statement="The nation in its own colours, from its Perfect Nations blueprint." data-spec="Nation portrait" data-alt="Nation portrait of Zimbabwe in the nation&#8217;s own colours, from its Perfect Nations blueprint" data-zoom="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-1024x1024.png" data-src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-300x300.png" data-srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-768x768.png 768w" data-blueprint="https://perfectnations.com/blueprints/zimbabwe/" data-print="1" data-buy="https://gallery.perfectnations.com/products/zimbabwe-nation-portrait">
+        <a class="aon-frame aon-frame--pt" href="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-1024x1024.png" data-open="44" aria-label="Open the portrait of Zimbabwe at full size"><span class="aon-mat"><span class="aon-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-300x300.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-300x300.png 300w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-600x600.png 600w, https://perfectnations.com/wp-content/uploads/2026/10/pn-portrait-zimbabwe-768x768.png 768w" sizes="(min-width:1100px) 190px, 30vw" alt="Nation portrait of Zimbabwe in the nation&#8217;s own colours, from its Perfect Nations blueprint" width="300" height="300" loading="lazy" decoding="async"></span></span></a>
+        <a class="aon-pt__n" href="https://perfectnations.com/blueprints/zimbabwe/">Zimbabwe</a>
+      </li>
+    </ul>
+    <div class="aon-ctas aon-sub2">
+      <a class="aon-btn" href="https://gallery.perfectnations.com">Acquire in the gallery</a>
+      <a class="aon-btn aon-btn--line" href="https://perfectnations.com/blueprints/">Read the blueprints</a>
+    </div>
+    <p class="aon-small">Artist: Preeti Sinha. A Perfect Nations work.</p>
+  </div>
+</section>
+
+
+<div class="aon-rule" aria-hidden="true"></div>
+<section class="aon-band aon-pledge" id="aon-commitment" aria-labelledby="aon-pl-h">
+  <div class="aon-in">
+    <div class="aon-head">
+      <div><p class="aon-eb">Our commitment</p><h2 class="aon-h2" id="aon-pl-h">Art beside capital</h2></div>
+      <p class="aon-note">The great financial houses have long kept art beside capital. Perfect Nations brings that tradition to its own subject: the nation itself.</p>
+    </div>
+    <ul class="aon-routes">
+      <li class="aon-route aon-route--lead aon-rv"><span class="aon-route__n">01 &#183; Collectors</span><h3 class="aon-h3">Acquire a work</h3><p>Every original and every print is offered in the Art of Nations Gallery, shipped worldwide.</p><a class="aon-btn aon-btn--sm" href="https://gallery.perfectnations.com">Visit the gallery</a></li>
+      <li class="aon-route aon-rv"><span class="aon-route__n">02 &#183; Artists</span><h3 class="aon-h3">Paint your nation</h3><p>Artists of every nation are invited to paint their own nation for Art of Nations.</p><a class="aon-btn aon-btn--sm aon-btn--line" href="https://perfectnations.com/contact/?about=artist">Submit your work</a></li>
+      <li class="aon-route aon-rv"><span class="aon-route__n">03 &#183; Nations and institutions</span><h3 class="aon-h3">Exhibit or commission</h3><p>Ministries of culture, embassies, museums and foundations: show or commission a nation&#8217;s portrait.</p><a class="aon-btn aon-btn--sm aon-btn--line" href="https://perfectnations.com/contact/?about=portrait">Start a conversation</a></li>
+    </ul>
+    <p class="aon-also">Any other question about Art of Nations: <a href="https://perfectnations.com/contact/">write to Perfect Nations</a>.</p>
+  </div>
+</section>
+
+<dialog class="aon-view" aria-labelledby="aon-view-t">
+  <div class="aon-view__top">
+    <p class="aon-view__t" id="aon-view-t">Art of Nations</p>
+    <span class="aon-view__n" aria-live="polite"></span>
+    <button class="aon-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="aon-view__stage">
+    <button class="aon-round aon-prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <img class="aon-view__img" alt="" decoding="async">
+    <button class="aon-round aon-next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <div class="aon-view__cap">
+    <p class="aon-view__h"></p>
+    <p class="aon-view__s"></p>
+    <p class="aon-view__k"></p>
+    <div class="aon-view__acts"></div>
+  </div>
+</dialog>
+
+<script><!--
+(function(){
+  'use strict';
+  var root=document.getElementById('pn-art');
+  if(!root||root.getAttribute('data-aon')==='1'){ return; }
+  root.setAttribute('data-aon','1');
+  var mq=function(q){ return !!(window.matchMedia&&window.matchMedia(q).matches); };
+  var reduce=mq('(prefers-reduced-motion: reduce)');
+  var fine=mq('(hover: hover) and (pointer: fine)');
+  var hasIO='IntersectionObserver' in window;
+  function pad(n){ return (n<10?'0':'')+n; }
+  function $(sel,el){ return (el||root).querySelector(sel); }
+  function all(sel,el){ return Array.prototype.slice.call((el||root).querySelectorAll(sel)); }
+
+  /* the works, read from the wall in page order (one source for the hero and the viewer);
+     the hero turns through the nation portraits (.aon-card) only */
+  var items=all('[data-work]').map(function(c,n){
+    var d=c.dataset;
+    return { n:n, hero:c.classList.contains('aon-card'), nation:d.nation||'', title:d.title, artist:d.artist||'',
+      statement:d.statement||'', spec:d.spec||'', alt:d.alt||'', zoom:d.zoom, src:d.src, srcset:d.srcset||'',
+      sw:d.sw||'', enquire:d.enquire||'', buy:d.buy||'', status:d.status||'', blueprint:d.blueprint||'', print:d.print||'' };
+  });
+  var works=items.filter(function(w){ return w.hero; });
+
+  /* ---------- the hero: the featured painting ---------- */
+  var hero=$('.aon-hero'), tilt=$('.aon-tilt'), heroLink=$('.aon-frame--hero');
+  var slides=all('.aon-slide'), on=0, cur=0, timer=0, inView=true, held=false, stopped=false;
+  var capN=$('[data-cap-nation]'), capT=$('[data-cap-title]'), capB=$('[data-cap-by]'), capC=$('[data-cap-count]'), capS=$('.aon-cap .aon-sw');
+  function feature(i){
+    if(works.length<2||slides.length<2){ return; }
+    i=(i+works.length)%works.length;
+    if(i===cur){ return; }
+    cur=i;
+    var w=works[i], next=slides[1-on], done=false;
+    function swap(){
+      if(done||cur!==i){ return; }
+      done=true;
+      slides[on].classList.remove('is-on'); slides[on].setAttribute('aria-hidden','true'); slides[on].alt='';
+      next.classList.add('is-on'); next.removeAttribute('aria-hidden'); next.alt=w.alt;
+      on=1-on;
+    }
+    next.onload=swap;
+    next.onerror=function(){ done=true; };
+    if(w.srcset){ next.srcset=w.srcset; }
+    next.src=w.src;
+    if(next.complete&&next.naturalWidth){ swap(); }
+    capN.textContent=w.nation; capT.textContent=w.title; if(capB){ capB.textContent=''; } capC.textContent=pad(i+1)+' / '+pad(works.length);
+    if(w.sw){ capS.style.setProperty('--sw',w.sw); }
+    heroLink.href=w.zoom; heroLink.setAttribute('data-open',String(w.n));
+    heroLink.setAttribute('aria-label','Open '+w.title+' at full size');
+  }
+  function schedule(){
+    clearTimeout(timer);
+    if(reduce||stopped||works.length<2){ return; }
+    timer=setTimeout(function(){
+      if(inView&&!held&&!document.hidden){ feature(cur+1); }
+      schedule();
+    },6500);
+  }
+  if(hero){
+    all('[data-hero]',hero).forEach(function(b){
+      b.addEventListener('click',function(){ stopped=true; clearTimeout(timer); feature(cur+Number(b.getAttribute('data-hero'))); });
+    });
+    var stage=$('.aon-stage');
+    stage.addEventListener('pointerenter',function(){ held=true; });
+    stage.addEventListener('pointerleave',function(){ held=false; });
+    stage.addEventListener('focusin',function(){ held=true; });
+    stage.addEventListener('focusout',function(){ held=false; });
+    var sx=null, sy=null;
+    stage.addEventListener('pointerdown',function(e){ if(e.pointerType!=='mouse'){ sx=e.clientX; sy=e.clientY; } });
+    stage.addEventListener('pointerup',function(e){
+      if(sx===null){ return; }
+      var dx=e.clientX-sx, dy=e.clientY-sy; sx=null;
+      if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.4){ stopped=true; clearTimeout(timer); feature(cur+(dx<0?1:-1)); stage.setAttribute('data-swiped','1'); }
+    });
+    stage.addEventListener('click',function(e){ if(stage.getAttribute('data-swiped')){ stage.removeAttribute('data-swiped'); e.preventDefault(); e.stopPropagation(); } },true);
+    if(hasIO){
+      new IntersectionObserver(function(es){ inView=es[0].isIntersecting; },{threshold:.25}).observe(hero);
+    }
+    schedule();
+    /* the frame turns toward the visitor, and the light follows (laptops only) */
+    if(fine&&!reduce&&tilt){
+      var raf=0, px=0, py=0;
+      var apply=function(){
+        raf=0;
+        var r=tilt.getBoundingClientRect(), h=hero.getBoundingClientRect();
+        var x=Math.max(-1,Math.min(1,(px-(r.left+r.width/2))/(r.width*.9)));
+        var y=Math.max(-1,Math.min(1,(py-(r.top+r.height/2))/(r.height*.9)));
+        tilt.style.setProperty('--ry',(x*7).toFixed(2)+'deg');
+        tilt.style.setProperty('--rx',(-y*5).toFixed(2)+'deg');
+        tilt.style.setProperty('--gx',(50+x*42).toFixed(1)+'%');
+        tilt.style.setProperty('--gy',(40+y*40).toFixed(1)+'%');
+        hero.style.setProperty('--sx',(74+((px-h.left)/h.width*100-74)*.3).toFixed(1)+'%');
+        hero.style.setProperty('--sy',(42+((py-h.top)/h.height*100-42)*.3).toFixed(1)+'%');
+      };
+      hero.addEventListener('pointermove',function(e){ px=e.clientX; py=e.clientY; if(!raf){ raf=requestAnimationFrame(apply); } });
+      hero.addEventListener('pointerleave',function(){
+        ['--rx','--ry'].forEach(function(k){ tilt.style.setProperty(k,'0deg'); });
+        tilt.style.removeProperty('--gx'); tilt.style.removeProperty('--gy');
+        hero.style.removeProperty('--sx'); hero.style.removeProperty('--sy');
+      });
+    }
+  }
+
+  /* ---------- the viewer: paintings at full size and the pages of the books ---------- */
+  var view=$('.aon-view');
+  if(view&&typeof view.showModal==='function'){
+    var vImg=$('.aon-view__img',view), vT=$('.aon-view__t',view), vN=$('.aon-view__n',view);
+    var vH=$('.aon-view__h',view), vS=$('.aon-view__s',view), vK=$('.aon-view__k',view), vA=$('.aon-view__acts',view);
+    var vPrev=$('.aon-prev',view), vNext=$('.aon-next',view), vStage=$('.aon-view__stage',view);
+    var list=[], at=0, wrap=true, opener=null;
+    var button=function(label,href,line){
+      var a=document.createElement('a');
+      a.className='aon-btn'+(line?' aon-btn--line':''); a.href=href; a.textContent=label;
+      return a;
+    };
+    var show=function(n){
+      if(!list.length){ return; }
+      at=wrap?(n+list.length)%list.length:Math.max(0,Math.min(list.length-1,n));
+      var it=list[at];
+      vImg.classList.remove('is-in');
+      vImg.onload=function(){ vImg.classList.add('is-in'); };
+      vImg.onerror=function(){ if(list.length>1){ list.splice(at,1); show(at); } };
+      vImg.src=it.src; vImg.alt=it.alt;
+      if(vImg.complete&&vImg.naturalWidth){ vImg.classList.add('is-in'); }
+      vN.textContent=list.length>1?pad(at+1)+' / '+pad(list.length):'';
+      vH.textContent=it.h; vS.textContent=it.s||''; vK.textContent=it.k||'';
+      vA.textContent='';
+      (it.acts||[]).forEach(function(a){ vA.appendChild(button(a[0],a[1],a[2])); });
+      vPrev.hidden=vNext.hidden=list.length<2;
+      vPrev.disabled=!wrap&&at===0; vNext.disabled=!wrap&&at===list.length-1;
+      [at-1,at+1].forEach(function(k){ var j=wrap?(k+list.length)%list.length:k; if(list[j]&&j!==at){ var p=new Image(); p.src=list[j].src; } });
+    };
+    var open=function(title,items,n,loop,from){
+      list=items; wrap=loop; opener=from||null; vT.textContent=title;
+      show(n||0);
+      if(!view.open){ view.showModal(); }
+      view.scrollTop=0;
+      try{ $('.aon-x',view).focus({preventScroll:true}); }catch(e){}
+    };
+    var paintingItems=function(){
+      return items.map(function(w){
+        var acts=[];
+        /* v7.0: no price on this page. Acquiring a work opens its page in the Art of Nations Gallery;
+           a work not yet in the gallery opens a conversation on the Contact page */
+        if(w.buy){ acts.push(['Acquire in the gallery',w.buy,false]); }
+        else if(w.enquire){ acts.push(['Ask about this work',w.enquire,false]); }
+        if(w.blueprint){ acts.push(['Read the blueprint of '+w.nation,w.blueprint,!!acts.length]); }
+        var k=[w.artist?'Artist '+w.artist:'',w.spec,w.status].filter(Boolean).join(' \u00b7 ');
+        return { src:w.zoom, alt:w.alt, h:(w.nation?w.nation+' \u00b7 ':'')+w.title, s:w.statement, k:k, acts:acts };
+      });
+    };
+    root.addEventListener('click',function(e){
+      var t=e.target.closest('[data-open],[data-look]');
+      if(!t||!root.contains(t)){ return; }
+      e.preventDefault();
+      if(t.hasAttribute('data-open')){
+        open('Art of Nations',paintingItems(),Number(t.getAttribute('data-open'))||0,true,t);
+        return;
+      }
+      var bk=t.closest('.aon-bk');
+      if(!bk){ return; }
+      var name=bk.getAttribute('data-book'), reserve=bk.getAttribute('data-enquire');
+      var pages=all('.aon-pages li',bk).map(function(li){
+        return { src:li.getAttribute('data-src'), alt:name+', '+li.textContent, h:li.textContent, acts:[['Reserve a copy',reserve,false]] };
+      });
+      if(pages.length){ open(name,pages,0,false,t); }
+    });
+    vPrev.addEventListener('click',function(){ show(at-1); });
+    vNext.addEventListener('click',function(){ show(at+1); });
+    $('.aon-x',view).addEventListener('click',function(){ view.close(); });
+    view.addEventListener('keydown',function(e){
+      if(e.key==='ArrowLeft'){ e.preventDefault(); show(at-1); }
+      if(e.key==='ArrowRight'){ e.preventDefault(); show(at+1); }
+    });
+    view.addEventListener('click',function(e){ if(e.target===view||e.target===vStage){ view.close(); } });
+    view.addEventListener('close',function(){ if(opener){ try{ opener.focus({preventScroll:true}); }catch(err){} } });
+    var tx=null, ty=null;
+    vStage.addEventListener('pointerdown',function(e){ tx=e.clientX; ty=e.clientY; });
+    vStage.addEventListener('pointerup',function(e){
+      if(tx===null){ return; }
+      var dx=e.clientX-tx, dy=e.clientY-ty; tx=null;
+      if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.4){ show(at+(dx<0?1:-1)); }
+    });
+  }
+
+  /* ---------- reveal once, as the wall comes into view ---------- */
+  var rv=all('.aon-rv');
+  if(hasIO&&!reduce&&rv.length){
+    root.classList.add('aon-anim');
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); } });
+    },{rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(n,i){ n.style.transitionDelay=((i%4)*90)+'ms'; io.observe(n); });
+  }
+})();
+//--></script>
+</div>

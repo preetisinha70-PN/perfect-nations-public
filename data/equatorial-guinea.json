@@ -1,0 +1,550 @@
+{
+  "nation": "Equatorial Guinea",
+  "page_version": "1.0",
+  "updated": "2026-12-18",
+  "steward": {
+    "name": "Mercedes Nchama Ondo",
+    "role": "Nation Steward of Equatorial Guinea"
+  },
+  "population": 1938431,
+  "hero": {
+    "lead": "A gas nation of 1.9 million on Bioko and the Gulf of Guinea coast, where forest covers 86% of the land and a $690 million gas project reached its investment decision in March 2026 as oil output declines.",
+    "stats": [
+      {
+        "value": "$690M",
+        "label": "Aseng gas project, investment decision March 2026"
+      },
+      {
+        "value": "35.4%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "−1.7%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From hydropower to skills for the young.",
+    "record": [
+      {
+        "value": "$690M",
+        "money": true,
+        "text": "Investment of about US$690 million in the Aseng gas monetisation project, under the final investment decision announced in early April 2026, as reported; Chevron’s own release gives no amount",
+        "source": "Ecomatin, 2026",
+        "url": "https://ecomatin.net/guinee-equatoriale-chevron-approuve-un-investissement-de-690-millions-pour-le-gaz-daseng"
+      },
+      {
+        "value": "32.55%",
+        "money": false,
+        "text": "State stake in Aseng through GEPetrol, up from 5% under a February 2026 agreement",
+        "source": "Oil & Gas Journal, 2026",
+        "url": "https://www.ogj.com/general-interest/news/55362413/chevron-signs-hoa-with-equatorial-guinea-gepetrol-increases-aseng-gas-project-stake"
+      },
+      {
+        "value": "€58.62M",
+        "money": true,
+        "text": "African Development Bank loan for vocational training and jobs for young people (PARCH 1), approved 26 September 2025 and launched in Malabo on 28 September 2026: the Bank’s return to the country’s human development sector after more than ten years",
+        "source": "AfDB, 2026",
+        "url": "https://fr.allafrica.com/stories/202611160679.html"
+      },
+      {
+        "value": "35.4%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/GNQ"
+      },
+      {
+        "value": "−1.7%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/GNQ"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "First Biennial Transparency Report and Second National Communication",
+        "detail": "GEF Trust Fund · GEF ID 12366 · approved for implementation 18 June 2026 · UNDP, with INCOMA as executing agency · no co-financing",
+        "amount": "$1.23M",
+        "money": true,
+        "note": "A grant for climate reporting under the Paris Agreement",
+        "text": "A GEF grant of US$1,233,000, implemented by UNDP, to help Equatorial Guinea prepare its first Biennial Transparency Report and a combined second Biennial Transparency Report and second National Communication. It finances no service directly; it builds national capacity to report on climate action and to bring climate into national development planning.",
+        "by": [
+          "GEF",
+          "UNDP"
+        ],
+        "url": "https://www.thegef.org/projects-operations/projects/12366"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Climate Resilience Agrifood Value Chains Project (PADCVA)",
+        "detail": "IFAD · approved 29 December 2025 under the lapse-of-time procedure · loan of €6.045M over 20 years, including 5 years’ grace · eight years · total cost €54.146M",
+        "amount": "€6.045M",
+        "money": true,
+        "note": "Planned co-financing in the IFAD report: an Adaptation Fund grant of €17.271M, a BDEAC loan of €8.635M and €12.687M from the government",
+        "text": "An IFAD loan of EUR 6.045 million towards a project of EUR 54.146 million over eight years that builds agrifood value chains able to withstand climate change. It targets 20,000 people directly, 40% of them women and 40% young people, with smallholder producers first. It serves the food and livelihood standards.",
+        "by": [
+          "IFAD"
+        ],
+        "url": "https://webapps.ifad.org/members/lapse-of-time/docs/spanish/EB-2025-LOT-P-23-Rev-1.pdf?attach=1"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Staff Monitored Program, third review",
+        "detail": "IMF · Non-financing · Approved by IMF management 16 December 2025",
+        "amount": "",
+        "money": false,
+        "note": "Non-financing: the programme builds the reform track record for a possible IMF financing arrangement",
+        "text": "Reforms to adjust the economy to structurally lower hydrocarbon output; the IMF estimates a 6.4% contraction in 2025.",
+        "by": [
+          "IMF"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/02/06/pr-26035-equatorial-guinea-imf-approves-3rd-rev-of-staff-monitored-program"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Biodiversity and biocarbon finance instruments for forest conservation",
+        "detail": "GEF Trust Fund · GEF ID 11247 · approved for implementation 7 January 2025 · UNEP, with the Ministry of Forests and Environment, INDEFOR-AP and INCOMA · co-financing $34M",
+        "amount": "$4.13M",
+        "money": true,
+        "note": "Economic instruments for carbon and biodiversity, with better livelihoods for Indigenous peoples and local communities",
+        "text": "A GEF grant of US$4,131,301, implemented by UNEP, to develop finance instruments that reward carbon sequestration and biodiversity protection in Equatorial Guinea’s forest landscapes, with US$34 million of co-financing. Its four components cover the enabling environment, methods and capacity, natural capital valuation and incentives, and knowledge and monitoring. It serves the livelihood standard of forest communities and puts a value on the forest.",
+        "by": [
+          "GEF",
+          "UNEP"
+        ],
+        "url": "https://thegef.org/projects-operations/projects/11247"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "completed",
+        "name": "Rapid Financing Instrument, emergency support",
+        "detail": "IMF · approved by the Executive Board 15 September 2021 · SDR 47.25 million, 30 percent of quota",
+        "amount": "$67.38M",
+        "money": true,
+        "note": "Budget-wide: emergency support after the COVID-19 pandemic and the accidental explosions in Bata of March 2021",
+        "text": "Emergency assistance of about US$67.38 million from the IMF to meet urgent fiscal and balance-of-payments needs caused by the COVID-19 pandemic and the accidental explosions in Bata in March 2021. It supports the budget as a whole and finances no single service, so it serves the BASE standards only indirectly.",
+        "by": [
+          "IMF"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2021/09/15/pr21266-equatorial-guinea-imf-exec-board-approves-emergency-support-covid-19-accidental-explosions"
+      },
+      {
+        "cat": "multi",
+        "status": "Expired",
+        "tone": "completed",
+        "name": "Extended Fund Facility arrangement",
+        "detail": "IMF · approved by the Executive Board 18 December 2019 · three years · SDR 205.009 million, 130 percent of quota · immediate disbursement of SDR 29.287 million (about US$40.4 million) · expired December 2022 without the completion of a single review",
+        "amount": "$282.8M",
+        "money": true,
+        "note": "Budget-wide: the arrangement expired in December 2022 without the completion of a single review",
+        "text": "A three-year IMF arrangement of about US$282.8 million to reduce macroeconomic imbalances, improve social protection and human capital development, promote economic diversification and foster good governance. It supported the budget as a whole and served the BASE standards only indirectly.",
+        "by": [
+          "IMF"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2019/12/18/pr19472-equitorial-guinea-imf-executive-board-approves-us-million-three-year-eff-arrangement"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Project to Strengthen Human Capital in Support of Economic and Social Inclusion, phase 1 (PARCH 1)",
+        "detail": "African Development Bank Group · approved by the Board 26 September 2025 · signed in Bata 30 October 2025 (the signing release gives €58.61 million) · launched in Malabo 28 September 2026 · 2025–2030 · total cost €73.27M, with €14.65M from the government",
+        "amount": "€58.62M",
+        "money": true,
+        "note": "The Bank’s first investment in the country’s human development sectors for ten years",
+        "text": "African Development Bank financing of EUR 58.62 million for a five-year project of EUR 73.27 million that improves vocational training and access to jobs for young people, with two polytechnic institutes in Mongomo and Luba. It aims to train nearly 2,000 young people, 45% of them women, create 4,500 jobs and establish 500 businesses run by young people and women. It serves the education standard, the one furthest from reach, and the livelihood standard.",
+        "by": [
+          "African Development Bank Group",
+          "Government of Equatorial Guinea"
+        ],
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-equatorial-guinea-sign-eu58-million-financing-agreement-youth-inclusion-and-employment-88284"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Sendje hydroelectric plant",
+        "detail": "BDEAC · loan agreement of FCFA 80,000 million signed in Malabo 8 June 2020",
+        "amount": "FCFA 80bn",
+        "money": true,
+        "note": "The published sources give no maturity or rate",
+        "text": "A loan of FCFA 80 billion from the Development Bank of Central African States (BDEAC) to build the Sendje hydroelectric plant. It finances power generation from water. It serves the energy standard: 65.1% of people in Equatorial Guinea have electricity (World Bank, 2024).",
+        "by": [
+          "BDEAC",
+          "Government of Equatorial Guinea"
+        ],
+        "url": "https://www.bdeac.org/upload/docs/application/pdf/2021-12/rapport_annuel_2020_002_2021-12-02_15-43-5_535.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Investment decision",
+        "tone": "active",
+        "name": "Aseng Gas Monetisation Project",
+        "detail": "Chevron (Noble Energy EG), GEPetrol, Glencore and Gunvor · Investment decision 31 March 2026",
+        "amount": "$690M",
+        "money": true,
+        "note": "GEPetrol’s stake rose from 5% to 32.55% under a February 2026 agreement; the amount is as reported (Ecomatin, April 2026), and Chevron’s own release gives none",
+        "text": "Gas from offshore Block I to domestic power and to the EG LNG plant at Punta Europa, part of the Gas Mega Hub.",
+        "by": [
+          "Chevron",
+          "GEPetrol",
+          "Glencore",
+          "Gunvor"
+        ],
+        "url": "https://www.businesswire.com/news/home/20260501114528/en/Chevron-Reports-First-Quarter-2026-Results"
+      },
+      {
+        "cat": "private",
+        "status": "Renewed",
+        "tone": "active",
+        "name": "Bioko Island Malaria Elimination Project, national expansion",
+        "detail": "MCD Global Health · five-year agreement announced 14 January 2026 · ConocoPhillips, Chevron, SONAGAS, GEPetrol and the Government of Equatorial Guinea · first extension to the mainland and Annobón",
+        "amount": "$74.4M",
+        "money": true,
+        "note": "Malaria prevalence on Bioko fell to 7.2% across all ages in 2025, from 42% in 2004",
+        "text": "A five-year agreement of US$74.4 million, financed by energy companies and the government, that renews the malaria elimination project run on Bioko Island since 2004 and takes it, for the first time, to mainland Equatorial Guinea and Annobón Island. It serves the health standard.",
+        "by": [
+          "ConocoPhillips",
+          "Chevron",
+          "SONAGAS",
+          "GEPetrol",
+          "Government of Equatorial Guinea",
+          "MCD Global Health"
+        ],
+        "url": "https://mcd.org/news/malaria-elimination-project-five-year-renewal-equatorial-guinea"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2019",
+        "figure": "$282.8M",
+        "money": true,
+        "title": "A three-year IMF arrangement",
+        "text": "An Extended Fund Facility approved on 18 December 2019, about US$282.8 million, to reduce macroeconomic imbalances, foster good governance and fight corruption.",
+        "source": "IMF, 2019",
+        "url": "https://www.imf.org/en/news/articles/2019/12/18/pr19472-equitorial-guinea-imf-executive-board-approves-us-million-three-year-eff-arrangement"
+      },
+      {
+        "year": "2020",
+        "figure": "FCFA 80bn",
+        "money": true,
+        "title": "A loan for hydroelectric power",
+        "text": "A loan agreement of FCFA 80,000 million signed in Malabo on 8 June 2020 with the Development Bank of Central African States to build the Sendje hydroelectric plant.",
+        "source": "BDEAC, 2020",
+        "url": "https://www.bdeac.org/upload/docs/application/pdf/2021-12/rapport_annuel_2020_002_2021-12-02_15-43-5_535.pdf"
+      },
+      {
+        "year": "2020",
+        "figure": "FCFA 15bn",
+        "money": true,
+        "title": "Regional finance against COVID-19",
+        "text": "A loan of FCFA 15,000 million from the Development Bank of Central African States for the plan to respond to COVID-19, signed on 18 August 2020.",
+        "source": "BDEAC, 2020",
+        "url": "https://www.bdeac.org/upload/docs/application/pdf/2021-12/rapport_annuel_2020_002_2021-12-02_15-43-5_535.pdf"
+      },
+      {
+        "year": "2025",
+        "figure": "€58.618M",
+        "money": true,
+        "title": "Skills and jobs for young people",
+        "text": "An African Development Bank loan approved in September 2025 for vocational training and jobs for young people and women, in a project of €73.27 million.",
+        "source": "African Development Bank, 2025",
+        "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/equatorial_guinea_project_to_strengthen_human_capital_in_support_of_economic_and_social_inclusion_phase_1_parch_1_.pdf"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Oil and Gas",
+        "figure": "21.6%",
+        "money": false,
+        "label": "Of GDP from oil and gas rents, 2021",
+        "text": "Gas fields and an LNG plant already built: the base of a regional gas hub as oil declines.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-equatorial-guinea-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-equatorial-guinea-300x225.jpg",
+        "alt": "An offshore gas platform in the Gulf of Guinea, with a gas plant and storage tanks on the green coast of Equatorial Guinea behind."
+      },
+      {
+        "name": "The Forest",
+        "figure": "86.1%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Rainforest across the mainland and Bioko: carbon and water that can earn as they stand.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-equatorial-guinea-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-equatorial-guinea-300x225.jpg",
+        "alt": "Dense rainforest in Equatorial Guinea, with mist over forested mountains and a river winding through the trees."
+      },
+      {
+        "name": "The Fresh Water",
+        "figure": "14,416 m³",
+        "money": false,
+        "label": "Renewable fresh water a person, 2022",
+        "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-equatorial-guinea-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-equatorial-guinea-300x225.jpg",
+        "alt": "A waterfall falling into a calm river through rainforest in Equatorial Guinea, under clearing rain clouds."
+      },
+      {
+        "name": "The Land",
+        "figure": "28,052 km²",
+        "money": false,
+        "label": "Land area, 2024",
+        "text": "Territory to farm, power and protect.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/the-land-equatorial-guinea-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-equatorial-guinea-300x225.jpg",
+        "alt": "Green hills, forest and small farm plots in mainland Equatorial Guinea, with a red earth road and mountains on the horizon."
+      },
+      {
+        "name": "The People",
+        "figure": "1.9m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "37.1% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/the-people-equatorial-guinea-768x576.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-equatorial-guinea-300x225.jpg",
+        "alt": "A street in Malabo, Equatorial Guinea, with colonial-era buildings, palm trees and fruit stalls, people seen only at a distance."
+      }
+    ],
+    "pictures": true
+  },
+  "enterprises": {
+    "heading": "Already working in Equatorial Guinea.",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "MCD Global Health",
+        "text": "An organisation that has run the Bioko Island Malaria Elimination Project since 2004 with the government and energy companies, as a public-private partnership; malaria prevalence on Bioko fell from 42% in 2004 to 7.2% in 2025, and a five-year agreement of January 2026 takes the work to the mainland and Annobón.",
+        "source": "MCD Global Health, 2026",
+        "url": "https://mcd.org/news/malaria-elimination-project-five-year-renewal-equatorial-guinea"
+      },
+      {
+        "standard": "Food",
+        "name": "Pan Diario",
+        "text": "A food business that processes cassava to remove its strong smell, clean it and keep its texture, and vacuum-packs it so that it keeps for up to six months; it also sells ready-to-eat modica and packaged peanuts, and showed its cassava at a national forum on economic diversification in Malabo in August 2025.",
+        "source": "Real Equatorial Guinea, 2025",
+        "url": "https://realequatorialguinea.com/emprendedores/descubriendo-increibles-stands-en-las-jornadeis-de-malabo-de-la-yuca-sin-olor-al-cacao-convertido-en-delicatessen/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Cooperativa de Productos CAOCA",
+        "text": "A cooperative that turns cocoa and coconut into biscuits, sweets, cocoa oil and the “gema de cacao”, a cocoa concentrate to spread on bread or stir into milk, and also sells natural honey and selected cocoa seeds, as it showed in Malabo in August 2025.",
+        "source": "Real Equatorial Guinea, 2025",
+        "url": "https://realequatorialguinea.com/emprendedores/descubriendo-increibles-stands-en-las-jornadeis-de-malabo-de-la-yuca-sin-olor-al-cacao-convertido-en-delicatessen/"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Education",
+    "gap": "72.8%",
+    "gap_text": "Of young people in Equatorial Guinea do not complete lower secondary school, on 2021 data.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": null,
+      "display": "Not measured",
+      "note": "No FAO measure of food insecurity is published for Equatorial Guinea",
+      "source": "FAO",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GQ"
+    },
+    {
+      "name": "Water",
+      "value": 64.7,
+      "display": "64.7%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient), dated",
+      "source": "WHO/UNICEF, 2017",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=GQ"
+    },
+    {
+      "name": "Shelter",
+      "value": 35.3,
+      "display": "35.3%",
+      "note": "City dwellers outside slums; 64.7% live in slums; safely managed sanitation is not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=GQ"
+    },
+    {
+      "name": "Energy",
+      "value": 50.0,
+      "display": "50%",
+      "note": "50% cook with clean fuels and technology; 65.1% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GQ"
+    },
+    {
+      "name": "Education",
+      "value": 27.2,
+      "display": "27.2",
+      "note": "27.2% of young people complete lower secondary school; 2021",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GQ"
+    },
+    {
+      "name": "Health",
+      "value": 49.0,
+      "display": "49",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~GNQ"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 41.9,
+      "display": "41.9%",
+      "note": "Above US$8.30 a day; 58.1% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GQ"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-11-06",
+      "label": "6 Nov 2026",
+      "title": "La Guinée équatoriale signe un contrat pour la construction d’une centrale photovoltaïque de 500 MW",
+      "title_en": "Equatorial Guinea signs a contract to build a 500 MW solar power plant",
+      "lang": "fr",
+      "highlight": "",
+      "url": "https://www.journaldemalabo.com/la-guinee-equatoriale-signe-un-contrat-pour-la-construction-dune-centrale-photovoltaique-de-500-mw/",
+      "source": "Journal de Malabo"
+    },
+    {
+      "date": "2026-05-29",
+      "label": "29 May 2026",
+      "title": "Equatorial Guinea clears Chinese firm Fuhai Energy to join offshore gas project",
+      "highlight": "",
+      "url": "https://www.ecofinagency.com/news-industry/2905-56004-equatorial-guinea-clears-chinese-firm-fuhai-energy-to-join-offshore-gas-project",
+      "source": "Ecofin Agency"
+    },
+    {
+      "date": "2026-04-03",
+      "label": "3 Apr 2026",
+      "title": "Chevron Approves Investment in Equatorial Guinea’s Aseng Gas Project",
+      "highlight": "",
+      "url": "https://www.ecofinagency.com/news-industry/0304-54393-chevron-approves-investment-in-equatorial-guinea-s-aseng-gas-project",
+      "source": "Ecofin Agency"
+    },
+    {
+      "date": "2026-03-06",
+      "title": "Chevron signs HoA with Equatorial Guinea, GEPetrol increases Aseng gas project stake",
+      "highlight": "",
+      "url": "https://www.ogj.com/general-interest/news/55362413/chevron-signs-hoa-with-equatorial-guinea-gepetrol-increases-aseng-gas-project-stake",
+      "source": "Oil & Gas Journal",
+      "label": "6 Mar 2026"
+    },
+    {
+      "date": "2026-02-06",
+      "title": "IMF Management Approves the Third Review of the Staff Monitored Program with Equatorial Guinea",
+      "highlight": "",
+      "url": "https://www.imf.org/en/news/articles/2026/02/06/pr-26035-equatorial-guinea-imf-approves-3rd-rev-of-staff-monitored-program",
+      "source": "IMF",
+      "label": "6 Feb 2026"
+    },
+    {
+      "date": "2025-11-14",
+      "label": "14 Nov 2025",
+      "title": "Guinea Ecuatorial y el Grupo BAD firman un préstamo por valor de 58,61 millones de euros",
+      "title_en": "Equatorial Guinea and the AfDB Group sign a loan worth €58.61 million",
+      "lang": "es",
+      "highlight_en": "€58.61 million",
+      "highlight": "58,61 millones de euros",
+      "url": "https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_y_el_grupo_bad_firman_un_prestamo_por_valor_de_5861_millones_de_euros",
+      "source": "Oficina de Información y Prensa de Guinea Ecuatorial"
+    },
+    {
+      "date": "2025-09-29",
+      "label": "29 Sep 2025",
+      "title": "Equatorial Guinea - African Development Bank Approves €73.27 Million Loan for Youth Employment and Skills Development",
+      "highlight": "€73.27 Million",
+      "url": "https://allafrica.com/stories/202509300686.html",
+      "source": "African Development Bank (via allAfrica)"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-19T04:31Z",
+  "reviewed": "2026-12-18T09:35Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/gq.svg",
+      "alt": "The flag of Equatorial Guinea: three horizontal bands of equal width, green, white and red, with a blue triangle at the hoist and the coat of arms at the centre",
+      "flag": true
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "The six stars",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/equatorial-guinea-stars.svg",
+      "alt": "Six six-pointed stars in an arch, standing for the six territories of the Republic, from the coat of arms of Equatorial Guinea, engraved in gold on deep teal",
+      "source": "Government of the Republic of Equatorial Guinea, 2026",
+      "url": "https://www.guineaecuatorialpress.com/gobierno"
+    },
+    {
+      "kicker": "Unidad, Paz y Justicia",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/equatorial-guinea-scroll.svg",
+      "alt": "A motto scroll with rolled ends and forked tails, the scroll beneath the coat of arms that carries the motto of the Republic, “unity, peace and justice”, engraved in gold on deep teal",
+      "source": "Fundamental Law, Article 4, Official State Gazette of Equatorial Guinea, 2012",
+      "url": "https://boe.gob.gq/files/45.pdf"
+    },
+    {
+      "kicker": "1968",
+      "title": "12 October",
+      "mark": "12"
+    }
+  ],
+  "brief": {
+    "about": "The Equatorial Guinea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Equatorial Guinea Blueprint · In brief",
+    "heading": "Finance for power and skills. Education still out of reach.",
+    "text": "Equatorial Guinea has drawn finance for reform, power and skills: an IMF Extended Fund Facility of about US$282.8 million in 2019, a BDEAC loan of FCFA 80,000 million in 2020 for the Sendje hydroelectric plant, and an African Development Bank loan of €58.618 million in 2025 for vocational training. 50% cook with clean fuels and 65.1% have electricity (2024), 35.3% of city dwellers live outside slums (2022) and the WHO service coverage index stands at 49 (2023); food is not measured. Education is furthest from reach: 27.2% of young people complete lower secondary school, a 2021 figure. The Blueprint: finance built on Equatorial Guinea’s gas, forest and fresh water can bring secondary schooling within every young person’s reach.",
+    "link": {
+      "text": "The Data Room for Equatorial Guinea",
+      "url": "https://perfectnations.com/blueprints/equatorial-guinea/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IMF, 2019 (the Extended Fund Facility of about US$282.8 million)",
+        "url": "https://www.imf.org/en/news/articles/2019/12/18/pr19472-equitorial-guinea-imf-executive-board-approves-us-million-three-year-eff-arrangement"
+      },
+      {
+        "text": "Development Bank of Central African States (BDEAC), 2020 (the FCFA 80,000 million loan agreement for the Sendje hydroelectric plant)",
+        "url": "https://www.bdeac.org/upload/docs/application/pdf/2021-12/rapport_annuel_2020_002_2021-12-02_15-43-5_535.pdf"
+      },
+      {
+        "text": "African Development Bank, 2025 (the €58.618 million loan for vocational training and jobs, PARCH 1)",
+        "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/equatorial_guinea_project_to_strengthen_human_capital_in_support_of_economic_and_social_inclusion_phase_1_parch_1_.pdf"
+      },
+      {
+        "text": "World Bank, 2021 (lower secondary completion rate)",
+        "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GQ"
+      }
+    ],
+    "checked": "2026-12-18"
+  }
+}

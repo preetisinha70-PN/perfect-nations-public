@@ -1,0 +1,658 @@
+{
+ "nation": "Djibouti",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Hodan Ahmed Robleh",
+  "role": "Nation Steward of Djibouti"
+ },
+ "population": 1184076,
+ "hero": {
+  "lead": "The port nation at the mouth of the Red Sea, the gateway for Ethiopia’s trade, where the World Bank and the African Development Bank committed more than $180 million in the first half of 2026.",
+  "stats": [
+   {
+    "value": "$205M",
+    "label": "World Bank financing for the Djibouti corridor"
+   },
+   {
+    "value": "5.6%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "31.3%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a wind farm to a cancer centre.",
+  "record": [
+   {
+    "value": "$205M",
+    "money": true,
+    "text": "Total World Bank financing for the Djibouti Regional Economic Corridor after $45 million more in June 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/18/additional-financing-to-strengthen-djibouti-s-regional-economic-corridor"
+   },
+   {
+    "value": "$80M",
+    "money": true,
+    "text": "Four African Development Bank agreements signed 5 February 2026: urban roads, urban adaptation and food systems",
+    "source": "Financial Afrik, 2026",
+    "url": "https://www.financialafrik.com/en/2026/02/10/african-development-bank-and-djibouti-sign-80-million-financing-agreements-to-strengthen-infrastructure-and-food-security/"
+   },
+   {
+    "value": "€40M",
+    "money": true,
+    "text": "Sewer works in five neighbourhoods of Djibouti city, launched in June 2025 with AFD and the European Union, for nearly 30,000 people",
+    "source": "European Union, 2025",
+    "url": "https://www.eeas.europa.eu/delegations/djibouti/republic-djibouti-afd-and-european-union-are-partners-strengthening-sanitation-djibouti-city_en"
+   },
+   {
+    "value": "31.3%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DJI"
+   },
+   {
+    "value": "5.6%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/DJI"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Horn of Africa Initiative: Djibouti Regional Economic Corridor",
+    "detail": "World Bank · IDA grant · Additional financing approved 18 June 2026",
+    "amount": "$45M",
+    "money": true,
+    "text": "US$45 million of additional financing, an IDA grant, for transport, logistics and road safety on the Djibouti to Addis Ababa southern corridor, which brings total World Bank financing for the project to US$205 million. It widens high-risk sections of National Road 1 between Arta and Doudoubala into a dual carriageway and adds roadside rest areas and marketplaces, with at least half of the stalls for women; more than 250,000 people are to gain access to more resilient roads by 2033, which serves the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/18/additional-financing-to-strengthen-djibouti-s-regional-economic-corridor",
+    "note": "Total $205 million"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Djibouti Economic Diversification Program",
+    "detail": "World Bank · IDA grant · Program-for-Results · Approved 27 March 2026",
+    "amount": "$25.75M",
+    "money": true,
+    "text": "An IDA grant of US$25.75 million, the country’s first Program-for-Results financing and the first operation in the region co-led by the World Bank and IFC, within a total envelope of US$75.75 million for 2026 to 2034. It supports the governance of state-owned enterprises and access to public procurement, the business and investment climate, and the competitiveness of small and medium enterprises, including their access to finance, which serves the livelihood standard.",
+    "by": [
+     "World Bank",
+     "IFC"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/30/world-bank-group-financing-of-over-us-25-million-to-support-economic-diversification-in-djibouti",
+    "note": "Envelope $75.75 million"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Groundwater Resilience and Water Supply Project (DJIRESA)",
+    "detail": "World Bank · IDA grant · Approved 16 March 2026",
+    "amount": "$35M",
+    "money": true,
+    "text": "A US$35 million World Bank grant to build and rehabilitate rural water systems, professionalise their operation and maintenance, and set up a national groundwater information system. It is expected to give reliable basic water services to 127,000 people in rural areas and to strengthen climate resilience for at least 167,000 people, which serves the water standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/16/-35-million-grant-to-expand-safe-water-access-for-rural-communities-in-djibouti",
+    "note": "127,000 people to gain reliable basic water services"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Expanding Opportunities for Learning Project, additional financing",
+    "detail": "World Bank · Approved 7 May 2025 · IDA grant $6.5M · Global Partnership for Education grant $4.85M",
+    "amount": "$11.35M",
+    "money": true,
+    "text": "Additional financing of US$11.35 million, made of a US$6.5 million IDA grant and a US$4.85 million grant from the Global Partnership for Education, which brings total project financing to US$41.7 million. It widens access to basic education, lays the groundwork for quality preschool and strengthens teaching, with a focus on refugees, rural children, girls and children with special needs; it serves the education standard.",
+    "by": [
+     "World Bank",
+     "Global Partnership for Education"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/05/07/new-world-bank-support-for-education-and-improved-learning-opportunities-in-djibouti",
+    "note": "Total project financing now $41.7 million"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Integrated Community Resilience Project",
+    "detail": "World Bank · Approved 14 March 2025 · includes $9M from the IDA Window for Host Communities and Refugees",
+    "amount": "$31M",
+    "money": true,
+    "text": "A World Bank project of US$31 million, including US$9 million from IDA’s Window for Host Communities and Refugees, to improve basic infrastructure and services, strengthen social safety nets and widen economic opportunities for vulnerable communities. It targets the Dikhil region and the refugee-hosting regions of Obock and Ali Sabieh, and serves the livelihood standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/14/new-project-to-strengthen-communities-and-support-vulnerable-groups-in-djibouti",
+    "note": "Dikhil, Obock and Ali Sabieh"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Economic and Financial Governance Project",
+    "detail": "World Bank · IDA grant · Approved 16 January 2025",
+    "amount": "$20M",
+    "money": true,
+    "text": "An IDA grant of US$20 million to make tax collection more efficient, make public spending more transparent and give citizens easier access to online government services. Stronger revenue and spending systems are the base from which a state finances the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/01/16/new-project-will-help-djibouti-enhance-public-finance-and-develop-digital-services",
+    "note": "Tax, public spending and online public services"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Roads, urban adaptation and food systems",
+    "detail": "African Development Fund and Green Climate Fund · Signed 5 February 2026 · ADF grants $22M and $30M · GCF grant $14M and loan $14M",
+    "amount": "$80M",
+    "money": true,
+    "text": "Four agreements with the African Development Bank Group: a US$22 million ADF grant to rehabilitate seven kilometres of urban roads in Djibouti city, a US$30 million ADF grant for a key road axis of the Djibouti–Ethiopia–South Sudan Regional Transport Corridor, and a US$14 million grant and a US$14 million loan from the Green Climate Fund under the Building Resilience around Food and Livelihoods (BREFOL) programme. BREFOL serves the food and livelihood standards.",
+    "by": [
+     "African Development Bank",
+     "Green Climate Fund"
+    ],
+    "url": "https://www.financialafrik.com/en/2026/02/10/african-development-bank-and-djibouti-sign-80-million-financing-agreements-to-strengthen-infrastructure-and-food-security/",
+    "note": "Includes $28 million from the Green Climate Fund"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "National Oncology Center",
+    "detail": "Islamic Development Bank · Signed 3 February 2026 · Jeddah · total project cost $28.35M",
+    "amount": "$26.1M",
+    "money": true,
+    "text": "A US$26.10 million financing agreement with the Islamic Development Bank to establish Djibouti’s first National Oncology Center, in a project of US$28.35 million. The centre is expected to provide outpatient cancer services to 6,000 people and inpatient services to 1,200 people each year, which serves the health standard.",
+    "by": [
+     "Islamic Development Bank"
+    ],
+    "url": "https://www.isdb.org/news/isdb-and-djibouti-sign-agreement-to-build-first-national-oncology-center",
+    "note": "Djibouti’s first national oncology centre"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Djibouti City sanitation networks, five neighbourhoods (PERRAD)",
+    "detail": "AFD and European Union · Works launched 16 June 2025 · ONEAD · neighbourhoods 5, 6, 7, 7-bis and Cité Stade",
+    "amount": "€40M",
+    "money": true,
+    "text": "The Djibouti City Sanitation Networks Extension and Rehabilitation Project, co-financed by AFD and the European Union with the national water and sanitation office ONEAD as owner and operator, launched work on about twenty kilometres of collective sewers in five neighbourhoods and inaugurated a second wastewater treatment plant at Douda. Nearly 30,000 people are to gain access to the collective sanitation service, which serves the shelter standard, measured on this page by safely managed sanitation.",
+    "by": [
+     "AFD",
+     "European Union"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/djibouti/republic-djibouti-afd-and-european-union-are-partners-strengthening-sanitation-djibouti-city_en",
+    "note": "Total budget for the sewer works; the AFD and EU shares are not stated"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Health system reform support (Parss)",
+    "detail": "AFD · grant · Signed March 2023",
+    "amount": "€7M",
+    "money": true,
+    "text": "A €7 million AFD grant for the project to support reform of the health system, which backs Djibouti’s health strategy. The quality of care in six public polyclinics is to be strengthened, with the steering, regulation and planning capacity of the Ministry of Health; it serves the health standard.",
+    "by": [
+     "AFD"
+    ],
+    "url": "https://www.afd.fr/fr/actualites/djibouti-renforcer-secteurs-sante-energie-finance",
+    "note": "Quality of care in six public polyclinics"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Energy efficiency in administrative buildings (Peeba)",
+    "detail": "AFD · grant · 16 March 2023 to 16 March 2028",
+    "amount": "€7M",
+    "money": true,
+    "text": "A €7 million AFD grant to cut energy use in about ten administrative buildings, with works such as roof insulation and solar panels, and a revolving fund so that the project can be replicated. It serves the energy standard.",
+    "by": [
+     "AFD"
+    ],
+    "url": "https://www.afd.fr/fr/projets/soutenir-lefficacite-energetique-dans-les-batiments-administratifs",
+    "note": "About ten public buildings and a revolving fund"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Performance of the water service of ONEAD (Prospero)",
+    "detail": "AFD · grant · Signed October 2022 · with €5M of EU funds delegated to AFD",
+    "amount": "€10M",
+    "money": true,
+    "text": "A €10 million AFD grant, with €5 million of European Union funds delegated to AFD, to improve the performance and operating conditions of the water service of ONEAD, the national water and sanitation office. A stronger utility serves the water standard.",
+    "by": [
+     "AFD",
+     "European Union"
+    ],
+    "url": "https://www.afd.fr/fr/actualites/assainissement-djibouti-ue-et-afd-sengagent",
+    "note": "Plus €5 million of EU funds"
+   },
+   {
+    "cat": "bilat",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Ghoubet wind farm, 60 MW (Red Sea Power)",
+    "detail": "FMO · senior secured loan · effective 21 December 2022 · refinancing",
+    "amount": "$16.67M",
+    "money": true,
+    "text": "An FMO senior secured loan of US$16.67 million to Red Sea Power to refinance the wind farm of about 60 MW at Ghoubet, with a 220 MVA substation and a five-kilometre overhead line. The developers are FMO Private Equity, Climate Investor One, Africa Finance Corporation and Great Horn Investment Holdings; wind power serves the energy standard.",
+    "by": [
+     "FMO",
+     "Red Sea Power"
+    ],
+    "url": "https://www.fmo.nl/project-detail/61244",
+    "note": "Refinances the wind farm at Ghoubet"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Ghoubet wind farm guarantee",
+    "detail": "MIGA · fiscal year 2019 · guarantee holder Djibouti Wind LP · term of up to 20 years",
+    "amount": "$250M",
+    "money": true,
+    "text": "A MIGA guarantee of US$250 million, held by Djibouti Wind LP for a term of up to 20 years, for the 60-megawatt wind farm at Ghoubet; MIGA lists it as active. It supports private investment in a power plant that serves the energy standard.",
+    "by": [
+     "MIGA"
+    ],
+    "url": "https://miga.org/project/ghoubet-djibouti-windfarm-project",
+    "note": "Guarantee cover, not lending"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "$91.6M",
+    "money": true,
+    "title": "The country’s first independent power producer",
+    "text": "MIGA guarantees for Djibouti’s first utility-scale wind project, 58.9 MW at Ghoubet, which is also the country’s first independent power producer.",
+    "source": "MIGA, 2020",
+    "url": "https://www.miga.org/press-release/amid-global-uncertainty-miga-backs-djibouti-wind-company-ltd-investment-countrys"
+   },
+   {
+    "year": "2021",
+    "figure": "$70M",
+    "money": true,
+    "title": "A corridor road to Addis Ababa",
+    "text": "An IDA credit approved on 16 December 2021 to rehabilitate and upgrade 42 kilometres of the Djibouti–Addis Ababa southern corridor, with customs and transit improvements.",
+    "source": "World Bank, 2021",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/12/16/djibouti-new-project-to-improve-trade-connectivity-and-boost-regional-integration"
+   },
+   {
+    "year": "2025",
+    "figure": "$31M",
+    "money": true,
+    "title": "Resilience for refugees and their hosts",
+    "text": "A World Bank project for Dikhil and the refugee-hosting regions of Obock and Ali Sabieh, with $9 million from IDA’s Window for Host Communities and Refugees.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/14/new-project-to-strengthen-communities-and-support-vulnerable-groups-in-djibouti"
+   },
+   {
+    "year": "2026",
+    "figure": "$26.10M",
+    "money": true,
+    "title": "Djibouti’s first National Oncology Center",
+    "text": "Signed with the Islamic Development Bank in Jeddah on 3 February 2026, in a US$28.35 million project, for cancer care for 6,000 outpatients and 1,200 inpatients a year.",
+    "source": "IsDB, 2026",
+    "url": "https://www.isdb.org/news/isdb-and-djibouti-sign-agreement-to-build-first-national-oncology-center"
+   },
+   {
+    "year": "2026",
+    "figure": "$25.75M",
+    "money": true,
+    "title": "The country’s first Program-for-Results",
+    "text": "An IDA grant and the first operation in the region co-led by the World Bank and IFC, in an envelope of US$75.75 million for 2026–2034 to widen economic opportunity.",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/30/world-bank-group-financing-of-over-us-25-million-to-support-economic-diversification-in-djibouti"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Corridor",
+    "figure": "$205M",
+    "money": true,
+    "label": "World Bank financing for the corridor to Addis Ababa",
+    "text": "The road and the port that carry Ethiopia’s trade: an asset that earns from every container.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-corridor-djibouti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-corridor-djibouti-300x225.jpg",
+    "alt": "A container port in Djibouti with cranes and a container ship, and a railway and highway running inland across the arid plain."
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "35.4%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "A third of the power is already renewable; desert sun and geothermal heat can carry the rest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-djibouti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-djibouti-300x225.jpg",
+    "alt": "A solar park on the arid volcanic plain of Djibouti, with wind turbines on the ridge and power lines crossing the desert."
+   },
+   {
+    "name": "The Land",
+    "figure": "23,180 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "A small territory on one of the world’s busiest sea lanes.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-djibouti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-djibouti-300x225.jpg",
+    "alt": "The rugged volcanic coast of the Gulf of Tadjoura in Djibouti, with sandy bays, a turquoise sea and ships on the horizon."
+   },
+   {
+    "name": "The Farmland",
+    "figure": "73.5%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Pasture across most of the land: livestock that feeds the region.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-djibouti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-djibouti-300x225.jpg",
+    "alt": "Dry pastureland in Djibouti with acacia trees, goats and camels grazing below low rocky hills."
+   },
+   {
+    "name": "The People",
+    "figure": "1.2m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "28.8% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-djibouti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-djibouti-300x225.jpg",
+    "alt": "A square in Djibouti City with white arcaded buildings, palm trees and an open market, people in the distance."
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-08",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI that maps the nation’s schools",
+    "who": "Giga (UNICEF and ITU), with the Ministry of Education",
+    "status": "In use",
+    "text": "Machine learning finds schools in satellite imagery, a first step to connecting them to the internet; over 80% of schools nationwide were mapped in under five months.",
+    "figure": "374",
+    "label": "schools mapped",
+    "source": "UNICEF, 9 December 2025",
+    "url": "https://www.unicef.org/innovation/stories/innovation-across-borders-djibouti"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Djibouti.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Agricultural cooperative of Antar",
+    "text": "A cooperative in Damerjog whose members received solar irrigation pumps, which allow production all year and cut losses after harvest; it has become a regular supplier to catering companies. Of the 40 beneficiaries supported, 70% are women, and sales rose by 50% and household income by 80%.",
+    "source": "UNDP Djibouti, 2026",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-04/undp_djibouti_annual_report2025.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Agricultural cooperative of Dafenaytou",
+    "text": "A cooperative of more than 70 members in northern Djibouti, most of them women, who hold half the seats on its board. With simple irrigation, resistant seeds and training from a regional climate project of IGAD funded by the African Development Bank’s Africa Climate Change Fund, members grow family vegetable gardens and forage plots, and a member reports a small surplus to sell.",
+    "source": "AfDB, Ecofin Agency, 2025",
+    "url": "https://www.ecofinagency.com/news/2005-46881-the-land-is-life-a-regional-project-supported-by-the-afdb-boosts-rural-womens-climate-resilience-in-djibouti"
+   },
+   {
+    "standard": "Health",
+    "name": "Medyc",
+    "text": "A Djiboutian e-health company, launched in 2019, that offers online consultations, home care and real-time glucose monitoring for people with diabetes, and delivers medicines and test strips to 300 to 500 patients. 1,200 people are registered on its online platform.",
+    "source": "Gavi, 2024",
+    "url": "https://www.gavi.org/fr/vaccineswork/doucement-mais-surement-sante-devient-numerique-djibouti"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Caisse Populaire d’Épargne et de Crédit (CPEC)",
+    "text": "A cooperative of solidarity finance, created in 2008, that offers savings and small loans to micro-enterprises and to people without access to banks, so that they can start income-generating activities. The World Bank Group strengthened the CPEC microfinance network in its programme for women’s and youth entrepreneurship, under which about 4,000 people, 55% of them women, gained access to financing from 2018 to March 2024.",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/results/2026/06/19/a-winning-bet-on-women-s-and-youth-entrepreneurship-in-djibouti"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Women’s agricultural cooperative of Guirori",
+    "text": "A women’s cooperative in Guirori, in the Tadjourah region, that grows fodder for livestock on communal land it manages, with members sharing the benefits equally. In December 2025 an IGAD project set out to equip 30 of its beneficiaries, mostly women, with tools, drought-resistant seeds and training in sustainable fodder production.",
+    "source": "IGAD, 2025",
+    "url": "https://igad.int/?p=23123"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "60.3%",
+  "gap_text": "Of Djiboutians lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 50.8,
+   "display": "50.8%",
+   "note": "Not food insecure; 49.2% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=DJ"
+  },
+  {
+   "name": "Water",
+   "value": 79.7,
+   "display": "79.7%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=DJ"
+  },
+  {
+   "name": "Shelter",
+   "value": 39.7,
+   "display": "39.7%",
+   "note": "Safely managed sanitation; 48.7% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2023",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DJ"
+  },
+  {
+   "name": "Energy",
+   "value": 46.0,
+   "display": "46%",
+   "note": "46% cook with clean fuels and technology; 69.2% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=DJ"
+  },
+  {
+   "name": "Education",
+   "value": null,
+   "display": "Not measured",
+   "note": "Neither learning outcomes nor lower-secondary completion is published for Djibouti",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=DJ"
+  },
+  {
+   "name": "Health",
+   "value": 47.0,
+   "display": "47",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~DJI"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 56.3,
+   "display": "56.3%",
+   "note": "Above US$4.20 a day; 43.7% live below it, dated",
+   "source": "World Bank, 2017",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=DJ"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-15",
+   "label": "15 Oct 2026",
+   "title": "African Development Bank extends an $8 million guarantee to Exim Bank Djibouti to support businesses",
+   "highlight": "$8 million",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-extends-8-million-97562",
+   "source": "African Development Bank"
+  },
+  {
+   "date": "2026-06-20",
+   "label": "20 Jun 2026",
+   "title": "Djibouti et l’ITFC concluent un accord-cadre de 750 millions USD pour financer l’économie",
+   "title_en": "Djibouti and the ITFC conclude a US$750 million framework agreement to finance the economy",
+   "lang": "fr",
+   "highlight_en": "US$750 million",
+   "highlight": "750 millions USD",
+   "url": "https://www.financialafrik.com/2026/06/20/djibouti-et-litfc-concluent-un-accord-cadre-de-750-millions-usd-pour-financer-leconomie/",
+   "source": "Financial Afrik"
+  },
+  {
+   "date": "2026-06-18",
+   "title": "Additional Financing to Strengthen Djibouti’s Regional Economic Corridor",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/18/additional-financing-to-strengthen-djibouti-s-regional-economic-corridor",
+   "source": "World Bank",
+   "label": "18 Jun 2026"
+  },
+  {
+   "date": "2026-05-07",
+   "title": "Djibouti’s Economy Shows Resilience Amid Global Uncertainty",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/05/07/djibouti-s-economy-shows-resilience-amid-global-uncertainty",
+   "source": "World Bank",
+   "label": "7 May 2026"
+  },
+  {
+   "date": "2026-03-30",
+   "label": "30 Mar 2026",
+   "title": "World Bank Group Financing of Over US$25 Million to Support Economic Diversification in Djibouti",
+   "highlight": "US$25 Million",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/03/30/world-bank-group-financing-of-over-us-25-million-to-support-economic-diversification-in-djibouti",
+   "source": "World Bank"
+  },
+  {
+   "date": "2026-03-24",
+   "label": "24 Mar 2026",
+   "title": "Saudi fund launches $30m housing project in Djibouti",
+   "highlight": "$30m",
+   "url": "https://www.arabnews.pk/node/2637485",
+   "source": "Arab News"
+  },
+  {
+   "date": "2026-03-16",
+   "label": "16 Mar 2026",
+   "title": "$35 million Grant to Expand Safe Water Access for Rural Communities in Djibouti",
+   "highlight": "$35 million",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/03/16/35-million-grant-to-expand-safe-water-access-for-rural-communities-in-djibouti",
+   "source": "World Bank"
+  },
+  {
+   "date": "2026-02-10",
+   "title": "African Development Bank and Djibouti sign $80 million financing agreements to strengthen infrastructure and food security",
+   "highlight": "$80 million",
+   "url": "https://www.financialafrik.com/en/2026/02/10/african-development-bank-and-djibouti-sign-80-million-financing-agreements-to-strengthen-infrastructure-and-food-security/",
+   "source": "Financial Afrik",
+   "label": "10 Feb 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-20T04:29Z",
+ "reviewed": "2026-11-18T00:51Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/dj.svg",
+   "alt": "The flag of Djibouti: two horizontal bands of equal width, light blue over green, with a white triangle at the hoist bearing a red five-pointed star",
+   "flag": true
+  },
+  {
+   "kicker": "On the seal of the Republic",
+   "title": "The shield and the spear",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/djibouti-shield.svg",
+   "alt": "A shield before a spear crowned by a five-pointed star, from the seal of the Republic, engraved in gold on deep teal",
+   "source": "Law 91/AN/00/4ème L on the seal of the Republic, Presidency of the Republic, 2000",
+   "url": "https://www.presidence.dj/page/les-symboles"
+  },
+  {
+   "kicker": "On the seal of the Republic",
+   "title": "The two daggers",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/djibouti-daggers.svg",
+   "alt": "Two hands, each holding the traditional Djiboutian dagger, from the seal of the Republic, engraved in gold on deep teal",
+   "source": "Law 91/AN/00/4ème L on the seal of the Republic, Presidency of the Republic, 2000",
+   "url": "https://www.presidence.dj/page/les-symboles"
+  },
+  {
+   "kicker": "Unité – Égalité – Paix",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/djibouti-laurel.svg",
+   "alt": "The crown of laurels that encircles the seal of the Republic, the sign of peace, tied with a ribbon, engraved in gold on deep teal",
+   "source": "Constitution, Article 1, Presidency of the Republic, 2010",
+   "url": "https://www.presidence.dj/page/la-constitution-de-la-republique-de-djibouti"
+  },
+  {
+   "kicker": "1977",
+   "title": "27 June",
+   "mark": "27"
+  }
+ ],
+ "brief": {
+  "about": "The Djibouti Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Djibouti Blueprint · In brief",
+  "heading": "A corridor for the region. Shelter still out of reach.",
+  "text": "Djibouti has drawn finance to its corridor, its power and its firms: MIGA guarantees in 2020 for a wind farm at Ghoubet, the country’s first independent power producer; a World Bank credit of $70 million in 2021 for the corridor road to Addis Ababa; and in 2026 its first Program-for-Results, co-led by the World Bank and IFC. 79.7% have basic drinking water (2024), 50.8% are free of moderate or severe food insecurity (2023) and 46% cook with clean fuels (2024); the WHO service coverage index stands at 47 (2023). Shelter is furthest from reach: 39.7% have safely managed sanitation (2023). The Blueprint: finance built on Djibouti’s port, corridor and desert sun can bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Djibouti",
+   "url": "https://perfectnations.com/blueprints/djibouti/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "MIGA, 2020 (guarantees for Djibouti’s first independent power producer, the Ghoubet wind farm)",
+    "url": "https://www.miga.org/press-release/amid-global-uncertainty-miga-backs-djibouti-wind-company-ltd-investment-countrys"
+   },
+   {
+    "text": "World Bank, 2021 (the $70 million IDA credit for the corridor to Addis Ababa)",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/12/16/djibouti-new-project-to-improve-trade-connectivity-and-boost-regional-integration"
+   },
+   {
+    "text": "World Bank, 2026 (the country’s first Program-for-Results, co-led with IFC)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/30/world-bank-group-financing-of-over-us-25-million-to-support-economic-diversification-in-djibouti"
+   },
+   {
+    "text": "WHO/UNICEF, 2023 (safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DJ"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

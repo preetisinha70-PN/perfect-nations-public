@@ -1,0 +1,652 @@
+{
+ "nation": "Serbia",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Milica Jovanović",
+  "role": "Nation Steward of Serbia"
+ },
+ "population": 6549143,
+ "hero": {
+  "lead": "A nation of 6.5 million with €1.59 billion earmarked under the EU Growth Plan, the largest envelope in the Western Balkans, and growth of 3.3% projected this year.",
+  "stats": [
+   {
+    "value": "€1.59bn",
+    "label": "EU Growth Plan allocation, 2024-2027"
+   },
+   {
+    "value": "3.3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "42.2%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From its first green bond to the metro.",
+  "record": [
+   {
+    "value": "€1.59bn",
+    "money": true,
+    "text": "Preliminary allocation under the EU Reform and Growth Facility for the Western Balkans, 2024-2027",
+    "source": "WeBalkans (EU), 2026",
+    "url": "https://webalkans.eu/en/growth-plan-for-the-western-balkans-progress-is-being-made-but-at-different-speeds/"
+   },
+   {
+    "value": "€167.5M",
+    "money": true,
+    "text": "Received under the Growth Plan by August 2026",
+    "source": "WeBalkans (EU), 2026",
+    "url": "https://webalkans.eu/en/growth-plan-for-the-western-balkans-progress-is-being-made-but-at-different-speeds/"
+   },
+   {
+    "value": "€1.1bn",
+    "money": true,
+    "text": "Proceeds of the June 2024 sustainable bond allocated by September 2025: 25.5% to healthcare and 14.3% to education",
+    "source": "Public Debt Administration, 2025",
+    "url": "https://www.javnidug.gov.rs/static/uploads/Green%20and%20Social%20Bond%20Report.pdf"
+   },
+   {
+    "value": "3.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SRB"
+   },
+   {
+    "value": "42.2%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Twelve-year green Eurobond",
+    "detail": "Ministry of Finance · traded 28 April 2026 · settled 6 May 2026 · matures 6 May 2038 · coupon 4.875% · yield 5.173% · 200 bp over mid-swaps · issue price 97.384%",
+    "amount": "€900M",
+    "money": true,
+    "note": "One of three tranches sold together, with €1bn due 2031 to repay bonds due in 2027 and €1.25bn due 2036; demand above €8bn",
+    "text": "A twelve-year green bond of the Republic of Serbia in euros, sold in the first issue Serbia has made in three tranches. Its proceeds go only to green projects; the Ministry names railway improvements and the Belgrade metro, so it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Republic of Serbia",
+     "Ministry of Finance"
+    ],
+    "url": "https://javnidug.gov.rs/static/uploads/Statistika-eng-2038.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Ten-year sustainable bond in US dollars",
+    "detail": "Ministry of Finance · issued 12 June 2024 · coupon 6.00% · swapped into euros at a fixed 4.754% · net proceeds €1.38bn · about 20.3% unallocated in September 2025",
+    "amount": "$1.5bn",
+    "money": true,
+    "note": "Allocated by September 2025: 25.5% to healthcare, 14.3% to education and 2.5% to water and wastewater",
+    "text": "A ten-year sustainable bond of the Republic of Serbia under its Sustainable Finance Framework of 2024. By September 2025 its proceeds had gone to healthcare, education, socioeconomic advancement, clean transport and water and wastewater, which carry the health, education and water standards.",
+    "by": [
+     "Republic of Serbia",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.javnidug.gov.rs/static/uploads/Green%20and%20Social%20Bond%20Report.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Seven-year green Eurobond",
+    "detail": "Ministry of Finance · issued September 2021 (trade date 16 September 2021, settlement 23 September 2021) · Green Notes due 23 September 2028 · coupon 1% · issue price 98.255 · yield 1.26% · 140 bps over mid-swaps · ISIN XS2388561677 (Reg S) and XS2388558889 (144A) · listed on the London Stock Exchange regulated market · joint lead managers BNP Paribas, Deutsche Bank AG, London Branch, Citigroup Global Markets Limited, J.P. Morgan Securities plc and Raiffeisen Bank International AG · more than three times oversubscribed",
+    "amount": "€1bn",
+    "money": true,
+    "note": "The first green bond Serbia issued on international markets; an older instrument, due 23 September 2028. Terms from the Public Debt Administration’s term sheet (EUR 7Y Green Bond, yield 1,262%): https://www.javnidug.gov.rs/static/uploads/1661_EB2028%20eng.pdf",
+    "text": "The first green bond of the Republic of Serbia on international markets. By the third quarter of 2022, 28% of the allocated proceeds had gone to sustainable water and wastewater management, which carries the water and shelter standards, and 2% to energy efficiency; none went to renewable energy.",
+    "by": [
+     "Republic of Serbia",
+     "Ministry of Finance"
+    ],
+    "url": "https://javnidug.gov.rs/static/uploads/GREEN%20BOND%20REPORT.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Inclusive Primary Education Improvement Project",
+    "detail": "World Bank (IBRD) · approved 29 July 2025 · €66.3M ($75M equivalent) · project P181557",
+    "amount": "€66.3M",
+    "money": true,
+    "note": "For a quarter of a million primary pupils, among them rural, Roma and disabled children, and at least 20,000 teachers",
+    "text": "A World Bank loan to improve school buildings, especially in disadvantaged areas, and to move primary schools gradually to a whole-day model. It carries the education standard for a quarter of a million primary pupils.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/07/29/serbia-to-advance-primary-education-reforms-through-better-schools-and-curriculum-with-world-bank-support"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Green Transition Development Policy Loan",
+    "detail": "World Bank · approved 6 March 2025 · €153.7M ($160M equivalent) · second of a series begun in 2023",
+    "amount": "€153.7M",
+    "money": true,
+    "note": "Budget support paid against reforms; not earmarked to any one standard",
+    "text": "A World Bank loan to the state budget, paid against reforms that raise the share of renewables in energy production, align environmental law with the EU and tag green and gender spending in the budget. It bears on the energy standard; its funds are not earmarked.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/06/world-bank-approves-160-million-loan-to-support-reforms-in-serbia"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Policy Coordination Instrument",
+    "detail": "IMF · 36 months, non-financing · approved December 2024 · second review December 2025 · third review concluded June 2026",
+    "amount": "",
+    "money": false,
+    "note": "No IMF financing; the IMF projects growth of about 2.8% in 2026",
+    "text": "A non-financing IMF programme that anchors Serbia’s fiscal policy and reforms; the 2026 budget keeps the programme’s deficit ceiling of 3% of GDP. It lends nothing, but the IMF states that targeted energy support for vulnerable households should continue, which bears on the energy standard.",
+    "by": [
+     "International Monetary Fund"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26201-serbia-imf-concludes-the-third-review-under-pci"
+   },
+   {
+    "cat": "regional",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Reform and Growth Facility (EU Growth Plan)",
+    "detail": "European Commission · Reform Agenda approved October 2024 · €111M pre-financing · first tranche of €56.5M approved January 2026 · fourth payment request July 2026",
+    "amount": "€1.59bn",
+    "money": true,
+    "note": "€167.5 million received by August 2026; €6 billion in all for the Western Balkans: €2 billion in grants, €4 billion in loans",
+    "text": "Grants and concessional loans from the EU, paid against reforms under Serbia’s Reform Agenda: €111 million of pre-financing, then a first tranche of €56.5 million approved in January 2026. Serbia submitted a fourth payment request of more than €108 million in July 2026; its reforms include modernising the electricity grid and strengthening energy security.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://webalkans.eu/en/growth-plan-for-the-western-balkans-progress-is-being-made-but-at-different-speeds/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Renovation of health centres (additional loan)",
+    "detail": "Council of Europe Development Bank · approved 16 March 2026 · borrower the Government · additional financing, scope unchanged",
+    "amount": "€110M",
+    "money": true,
+    "note": "For citizens of Serbia, medical professionals and the surrounding community",
+    "text": "An additional CEB loan to complete planned upgrades and renovations of healthcare facilities across Serbia, covering higher costs on existing sub-projects. It carries the health standard.",
+    "by": [
+     "Council of Europe Development Bank",
+     "Republic of Serbia"
+    ],
+    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/renovation-of-health-centres/"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Clinical centres of Belgrade, Novi Sad, Kragujevac and Niš",
+    "detail": "EIB Global · signed 3 November 2025 in Belgrade · backed by an EU guarantee under EFSD+",
+    "amount": "€157M",
+    "money": true,
+    "note": "Signed with a €35.5 million EU grant for sewerage in Palilula: €192.5 million in all",
+    "text": "An EIB loan to rebuild and extend four major clinical centres, in Belgrade, Novi Sad, Kragujevac and Niš, to strengthen access to quality healthcare. It carries the health standard.",
+    "by": [
+     "European Investment Bank",
+     "European Union"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-429-serbia-to-upgrade-medical-centres-and-wastewater-infrastructure-with-eib-global-financing-of-over-eur192-million"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sewerage network for Palilula, Belgrade",
+    "detail": "EU grant through the Western Balkans Investment Framework · signed 3 November 2025 · treated wastewater discharged into the Danube",
+    "amount": "€35.5M",
+    "money": true,
+    "note": "About 86,000 residents; a project of €85.4 million with an EIB loan and the City of Belgrade, as the minister stated",
+    "text": "An EU grant to build a sewerage network in the Belgrade municipality of Palilula, improving sanitation for around 86,000 residents. It carries the shelter standard, measured by safely managed sanitation, the standard furthest from reach in Serbia.",
+    "by": [
+     "European Union",
+     "Western Balkans Investment Framework"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-429-serbia-to-upgrade-medical-centres-and-wastewater-infrastructure-with-eib-global-financing-of-over-eur192-million"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Multiannual Operational Programme on Environment and Energy",
+    "detail": "Financing Agreement with the EU · signed 7 August 2025 in Belgrade · €240M in non-repayable EU grants from IPA funds · co-financing rate 26.2%",
+    "amount": "€325.2M",
+    "money": true,
+    "note": "Water supply and sewage, wastewater treatment, waste, air quality and energy efficiency in public buildings and households",
+    "text": "An EU programme of €325.2 million, of which €240 million is grants, for public water supply and sewage systems, wastewater treatment and energy efficiency in public buildings and households. It carries the water, shelter and energy standards.",
+    "by": [
+     "European Union",
+     "Republic of Serbia"
+    ],
+    "url": "https://www.mei.gov.rs/eng/news/2357/more/w/0/serbia-and-the-european-union-sign-eur-325-million-agreement-for-environmental-protection-and-energy"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Clean heating: replacing polluting boiler houses",
+    "detail": "EBRD · signed 12 June 2025 · loan agreement signed by the Minister of Finance · funds passed on by the Ministry of Environmental Protection",
+    "amount": "€50M",
+    "money": true,
+    "note": "Up to €50 million, for Belgrade, Niš, Valjevo, Zaječar, Novi Pazar and Smederevo",
+    "text": "An EBRD loan to close environmentally harmful boiler houses in six municipalities, with heat pumps, connections to district heating where feasible and energy retrofits of public buildings. It carries the energy standard through cleaner heat and reduces air pollution in Serbian cities.",
+    "by": [
+     "EBRD",
+     "Ministry of Finance",
+     "Ministry of Environmental Protection"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2025/ebrd-supports-serbia-in-transition-to-clean-heating.html"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "€35M",
+    "money": true,
+    "title": "A sewerage loan for Palilula",
+    "text": "Signed on 16 October 2019: an EIB loan for the sewerage system of the City of Belgrade and a wastewater treatment plant in Palilula, for approximately 170,000 people.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/2019-270-eib-helps-to-improve-sanitation-and-sewerage-systems-in-belgrade"
+   },
+   {
+    "year": "2021",
+    "figure": "€1B",
+    "money": true,
+    "title": "Serbia’s first green Eurobond",
+    "text": "Issued in 2021: Serbia’s green Eurobond, the first in its history, in the amount of €1 billion and with a maturity of seven years.",
+    "source": "Government of Serbia",
+    "url": "https://www.srbija.gov.rs/vest/en/190111/serbia-wins-award-sovereign-green-market-pioneer-in-2021.php"
+   },
+   {
+    "year": "2022",
+    "figure": "€2.4B",
+    "money": true,
+    "title": "IMF support in the energy crisis",
+    "text": "Approved on 20 December 2022: a two-year Stand-By Arrangement for financing needs related to the energy crisis, about €1 billion of it available immediately.",
+    "source": "International Monetary Fund",
+    "url": "https://www.imf.org/en/News/Articles/2022/12/20/pr22447-serbia-imf-executive-board-approves-a-24-billion-eur-stand-by-arrangement"
+   },
+   {
+    "year": "2024",
+    "figure": "$1.5B",
+    "money": true,
+    "title": "Sustainable bonds in dollars",
+    "text": "Issued on 5 June 2024: Serbia’s first sustainable bonds on the international market, ten-year bonds at a coupon of 6% in dollars, with investor demand of US$6.5 billion.",
+    "source": "Government of Serbia",
+    "url": "https://www.srbija.gov.rs/vest/788689/srbija-uspesno-emitovala-odrzive-obveznice.php"
+   },
+   {
+    "year": "2025",
+    "figure": "€157M",
+    "money": true,
+    "title": "Clinical centres and Belgrade sewers",
+    "text": "Signed on 3 November 2025: an EIB loan for clinical centres in four cities and a €35.5 million EU grant for a sewerage network in Palilula, for around 86,000 residents.",
+    "source": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/2025-429-serbia-to-upgrade-medical-centres-and-wastewater-infrastructure-with-eib-global-financing-of-over-eur192-million"
+   },
+   {
+    "year": "2026",
+    "figure": "€900M",
+    "money": true,
+    "title": "A green bond for rail",
+    "text": "Announced on 29 April 2026: a green bond due 2038, coupon 4.875%, its funds exclusively for green projects such as railway infrastructure, trains and the Belgrade metro.",
+    "source": "Government of Serbia",
+    "url": "https://www.srbija.gov.rs/vest/en/276398/serbia-successfully-completes-another-government-bond-issue.php"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "40.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-serbia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-serbia-300x225.jpg",
+    "alt": "Golden wheat beside a field of sunflowers on a flat plain, a red-roofed farmhouse and a row of poplars beyond, Serbia"
+   },
+   {
+    "name": "The Forest",
+    "figure": "39.2%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-serbia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-serbia-300x225.jpg",
+    "alt": "Forested mountains in early autumn colour above a winding river canyon, morning mist in the valleys, Serbia"
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "6.6%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-serbia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-diaspora-serbia-300x225.jpg",
+    "alt": "A wide airport arrivals hall at dusk, a glass wall onto the evening sky and runway lights, a few travellers far off, Serbia"
+   },
+   {
+    "name": "The People",
+    "figure": "6.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "14.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-serbia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-serbia-300x225.jpg",
+    "alt": "A tree-lined square of cream and ochre nineteenth-century facades in evening light, cafe tables under plane trees, Belgrade, Serbia"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "1,261 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-serbia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-serbia-300x225.jpg",
+    "alt": "The wide, calm Danube between steep forested cliffs in a gorge, low mist on the water in morning light, Serbia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-23",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "AI assistant on eUprava",
+    "who": "Office for Information Technologies and eGovernment",
+    "status": "In use",
+    "text": "An assistant based on artificial intelligence on the eUprava Portal gives citizens basic information about its services and directs them to the service itself.",
+    "source": "eUprava, Office for Information Technologies and eGovernment, 15 June 2025",
+    "url": "https://euprava.gov.rs/digitalni-asistent"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Serbia.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Radanska ruža",
+    "text": "A social enterprise in Lebane, begun by five women with disabilities, single mothers or women who had never worked, that now employs 15 women full time and about 20 more each season making organic ajvar, jams and peppers, and exported 280,000 jars last year.",
+    "source": "Biznis.rs, 2026",
+    "url": "https://biznis.rs/vesti/srbija/kako-je-jedno-socijalno-preduzece-u-srbiji-postalo-najveci-izvoznik-organskog-ajvara/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Liceulice",
+    "text": "A street magazine published ten times a year by a Belgrade non-profit and sold by more than 180 homeless people, Roma, people with disabilities, users of psychiatric services and older people in Belgrade, Kikinda and Novi Sad, who keep half the earnings from each copy.",
+    "source": "Balkan Diskurs, 2024",
+    "url": "https://balkandiskurs.com/en/2024/02/27/liceulice-magazine-hires-people-on-the-margins-were-all-the-same-we-just-didnt-have-the-same-chances"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Avlija održivog razvoja",
+    "text": "A social enterprise of Caritas Šabac in Bogatić that runs a restaurant, kitchen, distillery and vegetable greenhouses and sells jams, award-winning rakija and catering; with its sister enterprise it employs 90 people, more than 70% of them people with disabilities.",
+    "source": "Biznis.rs, 2025",
+    "url": "https://biznis.rs/vesti/srbija/avlija-bogatic-od-zapustenog-imanja-do-mesta-za-novi-pocetak/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Socijalna sinergija",
+    "text": "A social enterprise of Caritas Šabac that sells dry-cleaning, washing, drying and ironing and the upkeep of commercial and residential premises; with its sister enterprise it employs 90 people, more than 70% of them people with disabilities.",
+    "source": "Biznis.rs, 2025",
+    "url": "https://biznis.rs/vesti/srbija/avlija-bogatic-od-zapustenog-imanja-do-mesta-za-novi-pocetak/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Naša kuća",
+    "text": "A social enterprise in which more than 30 people with developmental disabilities work and earn, and which caters events.",
+    "source": "Biznis.rs, 2024",
+    "url": "https://biznis.rs/vesti/srbija/u-srbiji-za-dve-godine-registrovano-24-socijalna-preduzeca/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Zvuci srca",
+    "text": "A café, workshop and shop of the Dečje srce association, run by and employing people with developmental disabilities, alongside a week-long school of life skills and a planned work centre.",
+    "source": "Danas, 2024",
+    "url": "https://www.danas.rs/vesti/ekonomija/liceulice-i-decje-srce-zaposljavanje-osoba-sa-invaliditetom/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kafe bar 16",
+    "text": "A café in Belgrade run as a social enterprise within the employment support programme of the Centre for Youth Integration, where young people who grew up in hard circumstances learn, work and earn an income for an independent life.",
+    "source": "Kurir, 2026",
+    "url": "https://biznis.kurir.rs/info-biz/10093405/nova-baza-socijalnih-preduzeca-u-srbiji"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "75.9%",
+  "gap_text": "Of people in Serbia lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 90.5,
+   "display": "90.5%",
+   "note": "Not food insecure; 9.5% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=RS"
+  },
+  {
+   "name": "Water",
+   "value": 75.0,
+   "display": "75%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=RS"
+  },
+  {
+   "name": "Shelter",
+   "value": 24.1,
+   "display": "24.1%",
+   "note": "Safely managed sanitation; 1.4% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=RS"
+  },
+  {
+   "name": "Energy",
+   "value": 89.0,
+   "display": "89%",
+   "note": "89% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RS"
+  },
+  {
+   "name": "Education",
+   "value": 91.2,
+   "display": "91.2",
+   "note": "91.2% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RS"
+  },
+  {
+   "name": "Health",
+   "value": 73.0,
+   "display": "73",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SRB"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 80.3,
+   "display": "80.3%",
+   "note": "Above the national poverty line; 19.7% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RS"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-28",
+   "label": "28 Oct 2026",
+   "title": "EBRD and Raiffeisen Bank Serbia expand EU-backed risk-sharing to unlock up to €70 million for MSMEs",
+   "highlight": "€70 million",
+   "url": "https://news.fundsforngos.org/2026/10/30/ebrd-raiffeisen-serbia-expand-eu-backed-msme-loans-risk-sharing/",
+   "source": "fundsforNGOs News"
+  },
+  {
+   "date": "2026-09-24",
+   "label": "24 Sep 2026",
+   "title": "World Bank Group to Support Serbia’s Sustainable Gas Sector Development and Greater Energy Security",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-to-support-serbia-s-sustainable-gas-sector-and-energy-security",
+   "source": "World Bank"
+  },
+  {
+   "date": "2026-09-21",
+   "label": "21 Sep 2026",
+   "title": "€22 million EIB-Erste Bank initiative to support digital and green investments by Serbian businesses",
+   "highlight": "€22 million",
+   "url": "https://www.eib.org/en/press/all/2026-303-eur22-million-eib-erste-bank-initiative-to-support-digital-and-green-investments-by-serbian-businesses",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-09-21",
+   "label": "21 Sep 2026",
+   "title": "Serbian businesses to get financing boost of €56 million under EIB-UniCredit Serbia initiative to expand inclusive employment",
+   "highlight": "€56 million",
+   "url": "https://www.eib.org/en/press/all/2026-302-serbian-businesses-to-get-financing-boost-of-eur56-million-under-eib-unicredit-serbia-initiative-to-expand-inclusive-employment",
+   "source": "European Investment Bank"
+  },
+  {
+   "date": "2026-07-23",
+   "label": "23 Jul 2026",
+   "title": "UniCredit Serbia, KfW launch €43mn green financing scheme",
+   "highlight": "€43mn",
+   "url": "https://www.intellinews.com/unicredit-serbia-kfw-launch-43mn-green-financing-scheme-456307/",
+   "source": "bne IntelliNews"
+  },
+  {
+   "date": "2026-07-18",
+   "label": "18 Jul 2026",
+   "title": "Srbija se kod Banke za razvoj Saveta Evrope zadužuje za 110 miliona evra",
+   "title_en": "Serbia borrows €110 million from the Council of Europe Development Bank",
+   "lang": "sr",
+   "highlight_en": "€110 million",
+   "highlight": "110 miliona evra",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/srbija-se-kod-banke-za-razvoj-saveta-evrope-zaduzuje-za-110-miliona-evra",
+   "source": "Nova Ekonomija"
+  },
+  {
+   "date": "2026-05-28",
+   "label": "28 May 2026",
+   "title": "Serbia takes a loan of 264 million euros for the purchase of 30 trains",
+   "highlight": "264 million euros",
+   "url": "https://vreme.com/en/ekonomija/srbija-uzima-kredit-od-264-miliona-evra-za-nabavku-30-vozova/",
+   "source": "Vreme"
+  },
+  {
+   "date": "2026-01-22",
+   "label": "22 Jan 2026",
+   "title": "Serbia to enhance road connectivity with €150 million loan from EIB Global",
+   "highlight": "€150 million",
+   "url": "https://www.eib.org/en/press/all/2026-020-serbia-to-enhance-road-connectivity-with-eur150-million-loan-from-eib-global",
+   "source": "European Investment Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T04:30Z",
+ "reviewed": "2026-11-20T07:30Z",
+ "symbols": [
+  {
+   "kicker": "The State Flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/rs.svg",
+   "alt": "The State Flag of Serbia: three equal horizontal bands of red, blue and white, red at the top, with the Lesser Coat of Arms, a crowned red shield bearing the silver double-headed eagle",
+   "flag": true
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The double-headed eagle",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/serbia-eagle.svg",
+   "alt": "The double-headed eagle of the coat of arms, its wings spread, a shield with a cross on its breast and a lily at each foot, engraved in gold on deep teal",
+   "source": "Government of Serbia, 2026",
+   "url": "https://www.srbija.gov.rs/tekst/en/130128/national-symbols.php"
+  },
+  {
+   "kicker": "From the coat of arms",
+   "title": "The cross and four firesteels",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/serbia-cross.svg",
+   "alt": "A shield bearing a cross between four firesteels, from the coat of arms, engraved in gold on deep teal",
+   "source": "Law on the Appearance and Use of the Coat of Arms, Flag and Anthem, Article 12, Government of Serbia, 2023",
+   "url": "https://www.gs.gov.rs/extfile/sr/1507/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D1%83%20%D0%B8%20%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8%20%D0%B3%D1%80%D0%B1%D0%B0,%20%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%B8%20%D1%85%D0%B8%D0%BC%D0%BD%D0%B5%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5.pdf"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Bože pravde",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/serbia-anthem.svg",
+   "alt": "An unrolled scroll of music, its staves carrying a treble clef and notes, for “Bože pravde” (“God of Justice”), the national anthem, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Serbia, Article 7, National Assembly, 2006",
+   "url": "https://www.parlament.gov.rs/upload/documents/Constitution_%20of_Serbia_pdf.pdf"
+  },
+  {
+   "kicker": "1804",
+   "title": "15 February",
+   "mark": "15"
+  }
+ ],
+ "brief": {
+  "about": "The Serbia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Serbia Blueprint · In brief",
+  "heading": "Green bonds on world markets. Shelter still out of reach.",
+  "text": "Serbia finances its development on world markets and with its partners. In 2021 it issued its first green Eurobond, worth €1 billion with a maturity of seven years, and on 5 June 2024 it issued US$1.5 billion of ten-year sustainable bonds. Water reaches most homes: 75% of people in Serbia have safely managed drinking water (2024). Shelter is furthest from reach of the BASE standards: only 24.1% have safely managed sanitation (2024). The Blueprint: finance built on Serbia’s farmland, forests and fresh water, raised through the green bonds Serbia already issues, could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Serbia",
+   "url": "https://perfectnations.com/blueprints/serbia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Government of Serbia, 2022 (in 2021 Serbia issued a green Eurobond for the first time in its history, €1 billion with a maturity of seven years)",
+    "url": "https://www.srbija.gov.rs/vest/en/190111/serbia-wins-award-sovereign-green-market-pioneer-in-2021.php"
+   },
+   {
+    "text": "Government of Serbia, 2024 (US$1.5 billion of ten-year sustainable bonds issued on 5 June 2024)",
+    "url": "https://www.srbija.gov.rs/vest/788689/srbija-uspesno-emitovala-odrzive-obveznice.php"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (75% have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=RS"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (24.1% have safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=RS"
+   }
+  ],
+  "checked": "2026-12-23"
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "nation": "Dominican Republic",
+ "page_version": "1.0",
+ "updated": "2026-12-16",
+ "steward": {
+  "name": "Rosanna Peralta",
+  "role": "Nation Steward of Dominican Republic"
+ },
+ "population": 11520487,
+ "hero": {
+  "lead": "A nation of 11.5 million in the Caribbean, where visitors and citizens abroad bring in steady income and investors bid more than $7.2 billion for $2.75 billion of its bonds in February 2026.",
+  "stats": [
+   {
+    "value": "$2.75bn",
+    "label": "Sovereign bonds sold, February 2026"
+   },
+   {
+    "value": "4.6%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "9.7%",
+    "label": "Remittances, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a disaster credit line to a green bond.",
+  "record": [
+   {
+    "value": "$2.75bn",
+    "money": true,
+    "text": "Two sovereign bonds of 8 and 12¼ years at 5.750% and 6.150%, February 2026, financing the 2026 Budget",
+    "source": "Presidency of the Dominican Republic, 2026",
+    "url": "https://presidencia.gob.do/noticias/rd-completa-exitosa-emision-externa-por-usd-2750-millones"
+   },
+   {
+    "value": "$1.6bn",
+    "money": true,
+    "text": "Ten-year sovereign bond at 5.875%, October 2025",
+    "source": "Presidency of the Dominican Republic, 2025",
+    "url": "https://presidencia.gob.do/noticias/la-republica-dominicana-concreta-emision-internacional-por-usd-1600-millones-10-anos"
+   },
+   {
+    "value": "$1.49bn",
+    "money": true,
+    "text": "World Bank portfolio in the Dominican Republic, 12 operations, October 2026 (US$1,488 million)",
+    "source": "World Bank, 2026",
+    "url": "https://www.bancomundial.org/es/country/dominicanrepublic/overview"
+   },
+   {
+    "value": "4.6%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/DOM"
+   },
+   {
+    "value": "59%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DOM"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Global bond due 2039, with a repurchase of bonds due 2027",
+    "detail": "Dominican Republic · closed 28 September 2026 · $1.6bn due 2039 at 6.85% · $1.39bn of 5.95% bonds due 2027 repurchased",
+    "amount": "$1.6bn",
+    "money": true,
+    "note": "A liability-management operation: new bonds due 2039 with a concurrent tender offer for bonds due 2027",
+    "text": "A Rule 144A/Reg S offering of $1.6 billion of 6.85% bonds due 2039, made together with a tender offer for the Republic’s 5.95% bonds due 2027, of which $1.39 billion was tendered and repurchased. The operation closed on 28 September 2026.",
+    "by": [
+     "Dominican Republic"
+    ],
+    "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/dominican-republic-in-1-6-billion-bond-offering-and-concurrent-tender-offer-sept-2026"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sovereign bonds, two tranches",
+    "detail": "Ministry of Finance and Economy · 11 February 2026",
+    "amount": "$2.75bn",
+    "money": true,
+    "text": "$1.25 billion due in 8 years at 5.750% and $1.5 billion due in 12¼ years at 6.150%, with demand above $7.2 billion; proceeds finance infrastructure, transport, energy, water, health and education.",
+    "by": [
+     "Dominican Republic"
+    ],
+    "url": "https://presidencia.gob.do/noticias/rd-completa-exitosa-emision-externa-por-usd-2750-millones"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Distribution Efficiency Improvement and Utility Strengthening",
+    "detail": "World Bank · Approved 13 December 2023",
+    "amount": "$225M",
+    "money": true,
+    "text": "Fewer losses on the power grid.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180512"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening the National Health System",
+    "detail": "World Bank · Approved 6 December 2023",
+    "amount": "$190M",
+    "money": true,
+    "text": "Primary care and health services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180349"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Water Sector Modernization Program",
+    "detail": "World Bank (IBRD) · Loan 9490-DO · Approved 24 March 2023 · closing date 31 December 2027",
+    "amount": "$250M",
+    "money": true,
+    "note": "US$60.68 million disbursed at the third restructuring, June 2026",
+    "text": "An IBRD loan of US$250 million, a US$225 million Program-for-Results and a US$25 million investment project financing, to improve the planning and efficiency of selected water institutions and to increase access to safely managed water and sanitation services in selected water-stressed areas. US$60.68 million had been disbursed by its third restructuring, in June 2026; it serves the water and shelter standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177823"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Support to the National Housing Program",
+    "detail": "World Bank (IBRD) · Loan 9392-DO · loan agreement of 26 July 2022 · closing date extended to 30 June 2027",
+    "amount": "",
+    "money": false,
+    "note": "Amount not stated in the letter opened; implementation to move to the Ministry of Housing, Habitat and Buildings",
+    "text": "An IBRD loan to the Dominican Republic in support of its National Housing Program, under a loan agreement of 26 July 2022. In a letter of 16 October 2025 the World Bank extended its closing date to 30 June 2027 and agreed, subject to conditions, to amend the agreement so that the Ministry of Housing, Habitat and Buildings (MIVHED) implements it. It serves the shelter standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099043026152028649/pdf/P176581-18d78a4a-a75b-4931-9b04-728d80d3e749.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sustainable finance and trade package for Banco BHD",
+    "detail": "IFC · 13 August 2026 · two subordinated loans of up to $75M and $50M · GTFP trade line of up to $30M",
+    "amount": "$155M",
+    "money": true,
+    "note": "Up to $155 million in all; the subordinated loans include capital mobilised from other commercial investors",
+    "text": "An IFC package of up to US$155 million for Banco BHD: two subordinated loans, with capital mobilised from other commercial investors, and a trade line under the Global Trade Finance Program. The long-term finance goes to distributed solar energy, renewable generation and storage, sustainable construction and blue finance, and the trade line supports firms, including small and medium-sized enterprises, that import and export; it serves the energy and livelihood standards.",
+    "by": [
+     "IFC",
+     "Banco BHD"
+    ],
+    "url": "https://www.ifc.org/es/pressroom/2026/ifc-y-bhd-firman-acuerdo-para-fortalecer-el-financiamiento-sostenible-en-rd"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Financing for small businesses and climate, Banco Promerica RD",
+    "detail": "IDB Invest · 15 January 2026 · $20M senior loan · $5M subordinated loan · $10M blended loan from the Finland-LAC Blended Finance Climate Fund",
+    "amount": "$80M",
+    "money": true,
+    "note": "A package of up to $80 million, including $45 million mobilised from FMO, the Eco.business Fund and Enabling Qapital",
+    "text": "A financing package of up to US$80 million approved by IDB Invest for Banco Múltiple Promerica de la República Dominicana, to expand credit to small and medium-sized enterprises and to finance sustainability projects. The blended loan carries performance-based incentives tied to the growth of the bank’s green portfolio; it serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banco Promerica RD"
+    ],
+    "url": "https://idbinvest.org/en/news-media/idb-invest-and-banco-promerica-rd-expand-financing-small-businesses-dominican-republic"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Long-term financing for small businesses, Banco Caribe",
+    "detail": "IDB Invest · 10 June 2025 · senior loan of up to $25M · tenor of up to five years · We-Fi incentives of up to $150,000",
+    "amount": "$25M",
+    "money": true,
+    "note": "With performance-based incentives to grow lending to women-owned or led small and medium-sized enterprises",
+    "text": "Up to US$25 million in long-term financing from IDB Invest to Banco Múltiple Caribe Internacional, to increase access to capital for micro, small and medium-sized enterprises in the Dominican Republic. A blended component of up to US$150,000 from We-Fi rewards growth in the bank’s portfolio of women-owned or led businesses; it serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "We-Fi",
+     "Banco Caribe"
+    ],
+    "url": "https://idbinvest.org/en/news-media/idb-invest-increases-access-capital-msmes-dominican-republic-banco-caribe"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Subordinated loan for women-led businesses, Banco BHD",
+    "detail": "IDB Invest · 8 January 2024 · $75M subordinated loan · tenor of up to seven years",
+    "amount": "$75M",
+    "money": true,
+    "note": "Loans in Dominican pesos to micro, small and medium-sized businesses led or owned by women",
+    "text": "A US$75 million subordinated loan from IDB Invest to Banco BHD, with a tenor of up to seven years, to increase access to credit through loans in Dominican pesos for micro, small and medium-sized businesses led or owned by women. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banco BHD"
+    ],
+    "url": "https://www.idbinvest.org/en/news-media/idb-invest-and-banco-bhd-promote-women-led-msmes-dominican-republic"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$150M",
+    "money": true,
+    "title": "A Caribbean first: credit before disaster",
+    "text": "A World Bank Cat DDO, “the first operation of its kind in the Caribbean”, for use in the event of a natural disaster or a public health emergency.",
+    "source": "World Bank, 2017",
+    "url": "https://www.worldbank.org/en/news/press-release/2017/09/28/world-bank-supports-the-dominican-republic-to-better-prepare-for-hurricanes-and-other-natural-disasters"
+   },
+   {
+    "year": "2020",
+    "figure": "$650M",
+    "money": true,
+    "title": "Emergency support from the IMF",
+    "text": "Rapid Financing Instrument support approved on 29 April 2020 for essential COVID-19 health spending and support to the vulnerable population.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/news/articles/2020/04/30/pr-20195-dominican-republic-imf-executive-board-approves-us-650-million-in-emergency-assistance"
+   },
+   {
+    "year": "2022",
+    "figure": "$230M",
+    "money": true,
+    "title": "Disaster response, financed in advance",
+    "text": "A World Bank Development Policy Loan with a Catastrophe Deferred Drawdown Option, which can be disbursed quickly after a natural disaster or a health-related event.",
+    "source": "World Bank, 2022",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/11/30/banco-mundial-apoya-a-republica-dominicana-para-estar-mejor-preparada-ante-riesgos-de-desastres"
+   },
+   {
+    "year": "2023",
+    "figure": "$250M",
+    "money": true,
+    "title": "Safe water, a ten-year programme",
+    "text": "The first phase of a 10-year Multiphase Programmatic Approach, the first of its kind in the Dominican Republic, for water and sanitation services.",
+    "source": "World Bank, 2023",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/03/24/banco-mundial-aportara-250-millones-dolares-programa-modernizacion-servicios-de-agua-saneamiento-republica-dominicana"
+   },
+   {
+    "year": "2024",
+    "figure": "$750M",
+    "money": true,
+    "title": "The nation’s first sovereign green bond",
+    "text": "Issued in international markets on 25 June 2024: 12 years at a 6.6% coupon, six times oversubscribed, at a cost 15 basis points below conventional bonds.",
+    "source": "World Bank, 2024",
+    "url": "https://blogs.worldbank.org/en/latinamerica/invertir-futuro-debut-bono-verde-republica-dominicana"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "37.7%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-dominican-republic-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-dominican-republic-300x225.jpg",
+    "alt": "A palm-fringed bay in the Dominican Republic with pale sand, turquoise water, fishing boats and green hills behind."
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "9.7%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-dominican-republic-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-dominican-republic-300x225.jpg",
+    "alt": "An airport arrivals hall in the Dominican Republic at dusk, travellers with suitcases seen from behind against tall windows and palm trees."
+   },
+   {
+    "name": "The Farmland",
+    "figure": "55.4%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-dominican-republic-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-dominican-republic-300x225.jpg",
+    "alt": "Green rice paddies and fields in the Cibao Valley of the Dominican Republic, with palm trees and mountains behind."
+   },
+   {
+    "name": "The Forest",
+    "figure": "46.7%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-dominican-republic-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-dominican-republic-300x225.jpg",
+    "alt": "Pine forest on the mountain slopes of the Dominican Republic, with morning mist filling the valleys below."
+   },
+   {
+    "name": "The People",
+    "figure": "11.5m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "26.2% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-dominican-republic-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-dominican-republic-300x225.jpg",
+    "alt": "A cobbled street in the colonial old town of Santo Domingo, Dominican Republic, with pastel houses, balconies and bougainvillea."
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-08",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "An AI chatbot in Libro Abierto",
+    "who": "Ministry of Education (MINERD)",
+    "status": "In use",
+    "text": "An AI chatbot in Libro Abierto, the ministry’s education platform, answers students’ specific questions and suggests teaching strategies and topics to teachers.",
+    "source": "Ministry of Education, 17 March 2024",
+    "url": "https://www.ministeriodeeducacion.gob.do/comunicaciones/noticias/el-minerd-incorpora-la-inteligencia-artificial-a-su-plataforma-educativa-libro-abierto"
+   },
+   {
+    "standard": "Health",
+    "name": "Mía, the health service’s AI assistant",
+    "who": "National Health Service (SNS)",
+    "status": "In use",
+    "text": "An AI virtual assistant on the SNS website gives quick answers on the mandatory medical internship: its openings, requirements and processes.",
+    "figure": "20,000+",
+    "label": "queries in its first two months",
+    "source": "Servicio Nacional de Salud, 12 February 2025",
+    "url": "https://sns.gob.do/publicaciones/mia-la-asistente-virtual-del-sns-logra-mas-20-mil-consultas-en-tiempo-record/"
+   },
+   {
+    "standard": "Enablers",
+    "name": "AI contact centre for social security",
+    "who": "DIDA, the social security members’ information and defence office",
+    "status": "Rolling out",
+    "text": "An AI-driven contact centre sorts and routes requests: a virtual assistant resolves frequent ones at once, and complex cases go to specialist human agents.",
+    "source": "DIDA, 11 November 2025",
+    "url": "https://www.dida.gob.do/noticias/dida-moderniza-su-atencion-ciudadana-con-la-implementacion-de-un-contact-center-omnicanal-impulsado-por-ia/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in the Dominican Republic.",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "DREAM Project",
+    "text": "A non-profit on the north coast, founded in 1995, that provides educational opportunities to children, youth and families, from early childhood education and literacy to youth leadership, and in 2023 served more than 7,000 children and youth a year. It was one of six winners of the UNESCO International Literacy Prizes in 2023, and in 2025 took its My Very Own Library reading programme to rural public schools.",
+    "source": "DREAM Project, 2025",
+    "url": "https://www.dominicandream.org/news/tag/Development+Social+Impact"
+   },
+   {
+    "standard": "Education",
+    "name": "Instituto 512",
+    "text": "An institute for school leadership and teacher training that, with Mentu, has launched Lucero, a platform of six tools based on artificial intelligence (four for teachers, two for management teams) to plan lessons, guide teaching strategies and involve families in learning. It is piloted in 25 schools of the Modelo FARO in the 2025–2026 school year, for an estimated 189 teachers and more than 4,500 students.",
+    "source": "El Nuevo Diario, 2025",
+    "url": "https://elnuevodiario.com.do/instituto-512-y-mentu-impulsan-lucero-para-fortalecer-la-ensenanza-y-la-gestion-educativa/"
+   },
+   {
+    "standard": "Education",
+    "name": "Perfecto Labs",
+    "text": "A non-profit headquartered in Yamasá, a rural town, that runs the Perfectico AI Incubator, where young people aged 10 to 18 in underserved communities learn artificial intelligence and programming by building low-cost answers to problems they face, such as a cacao bean sorting machine. It was a semi-finalist in MIT Solve’s 2025 Global Learning Challenge.",
+    "source": "MIT Solve, 2025",
+    "url": "https://solve.mit.edu/solutions/95823"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Hábitat para la Humanidad República Dominicana",
+    "text": "The Dominican affiliate of Habitat for Humanity, which replaces dirt floors with concrete (2,476 by fiscal year 2024) and connects homes to sewers; its housing microfinance programme has mobilised US$25.6 million and reached more than 8,000 families renovating their homes. With IDB Lab it has signed an agreement to bring pay-for-results financing to sanitation in the Dominican Republic.",
+    "source": "Habitat for Humanity, 2024",
+    "url": "https://www.habitat.org/lac-es/node/58721"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Banco Adopem",
+    "text": "A savings and credit bank, operating since 2004, that grew out of ADOPEM, an association founded in 1982 to give microcredit to Dominican women ready to start a business. In an IDB Invest analysis of more than 170,000 of its loans, 89% of its women clients were considered economically vulnerable, and women held 67% of the active loans in its small-business portfolio.",
+    "source": "IDB Invest, 2025",
+    "url": "https://www.idbinvest.org/en/download/25278"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "77.7%",
+  "gap_text": "Of children in the Dominican Republic cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 56.2,
+   "display": "56.2%",
+   "note": "Not food insecure; 43.8% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=DO"
+  },
+  {
+   "name": "Water",
+   "value": 45.3,
+   "display": "45.3%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=DO"
+  },
+  {
+   "name": "Shelter",
+   "value": 43.0,
+   "display": "43%",
+   "note": "Safely managed sanitation; 11.3% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DO"
+  },
+  {
+   "name": "Energy",
+   "value": 93.0,
+   "display": "93%",
+   "note": "93% cook with clean fuels and technology; 99.5% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=DO"
+  },
+  {
+   "name": "Education",
+   "value": 22.3,
+   "display": "22.3",
+   "note": "22.3% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=DO"
+  },
+  {
+   "name": "Health",
+   "value": 73.0,
+   "display": "73",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~DOM"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 82.7,
+   "display": "82.7%",
+   "note": "Above the national poverty line; 17.3% live below it",
+   "source": "World Bank, 2025",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=DO"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-14",
+   "label": "14 Dec 2026",
+   "title": "CAF aprueba US$380 millones para RD: cuánto va a la Autopista del Ámbar y cuánto recibe Infotep",
+   "highlight": "US$380 millones",
+   "url": "https://revistamercado.do/money-invest/caf-aprueba-380-millones-autopista-del-ambar-infotep/",
+   "source": "Revista Mercado",
+   "dn": 184,
+   "dn_title": "CAF approves up to US$380 million for the Ámbar highway and Infotep",
+   "dn_figure": "US$380m"
+  },
+  {
+   "date": "2026-11-10",
+   "label": "10 Nov 2026",
+   "title": "IFC and Banreservas Partner to Strengthen Trade Finance in the Dominican Republic",
+   "highlight": "",
+   "url": "https://www.ifc.org/en/pressroom/2026/ifc-and-banreservas-partner-to-strengthen-trade-finance-in-the-dominican-republic",
+   "source": "IFC"
+  },
+  {
+   "date": "2026-11-06",
+   "label": "6 Nov 2026",
+   "title": "Proparco and Banesco Banco Múltiple Support Inclusive and Sustainable Financing in the Dominican Republic",
+   "highlight": "",
+   "url": "https://www.proparco.fr/en/news/proparco-and-banesco-banco-multiple-support-inclusive-and-sustainable-financing-dominican",
+   "source": "Proparco"
+  },
+  {
+   "date": "2026-09-24",
+   "label": "24 Sep 2026",
+   "title": "Reorganización financiera: El Gobierno coloca US$1,600 millones en bonos para recomprar deuda de RD",
+   "title_en": "Financial reorganization: the Government places US$1.6 billion in bonds to buy back Dominican Republic debt",
+   "lang": "es",
+   "highlight_en": "US$1.6 billion",
+   "highlight": "US$1,600 millones",
+   "url": "https://revistamercado.do/money-invest/daily-news/reorganizacion-financiera-el-gobierno-coloca-us1600-millones-en-bonos-para-recomprar-deuda-de-rd",
+   "source": "Revista Mercado"
+  },
+  {
+   "date": "2026-08-13",
+   "label": "13 Aug 2026",
+   "title": "IFC y BHD firman acuerdo para fortalecer el financiamiento sostenible y promover el comercio exterior en República Dominicana",
+   "title_en": "IFC and BHD sign an agreement to strengthen sustainable finance and promote foreign trade in the Dominican Republic",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://www.ifc.org/es/pressroom/2026/ifc-y-bhd-firman-acuerdo-para-fortalecer-el-financiamiento-sostenible-en-rd",
+   "source": "IFC"
+  },
+  {
+   "date": "2026-07-24",
+   "label": "24 Jul 2026",
+   "title": "Los senadores aprueban préstamos por US$465 millones provenientes de la Cámara Baja",
+   "title_en": "Senators approve US$465 million in loans sent from the Lower House",
+   "lang": "es",
+   "highlight_en": "US$465 million",
+   "highlight": "US$465 millones",
+   "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/07/24/rd-recibe-prestamos-bid-para-seguridad-vial-y-medio/3609699",
+   "source": "Diario Libre"
+  },
+  {
+   "date": "2026-05-20",
+   "label": "20 May 2026",
+   "title": "Diputados PRM aprueban dos préstamos por 600 millones de dólares para Punta Cana y cambio climático",
+   "title_en": "PRM deputies approve two loans of US$600 million for Punta Cana and climate change",
+   "lang": "es",
+   "highlight_en": "US$600 million",
+   "highlight": "600 millones de dólares",
+   "url": "https://cdn.com.do/nacionales/diputados-prm-aprueban-dos-prestamos-por-600-millones-de-dolares-para-punta-cana-y-cambio-climatico",
+   "source": "CDN"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "RD completa exitosa emisión externa por USD 2,750 millones",
+   "title_en": "Dominican Republic completes a successful US$2.75 billion external issue",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://presidencia.gob.do/noticias/rd-completa-exitosa-emision-externa-por-usd-2750-millones",
+   "source": "Presidency of the Dominican Republic",
+   "label": "11 Feb 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T20:31Z",
+ "reviewed": "2026-11-18T00:53Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/do.svg",
+   "alt": "The flag of the Dominican Republic: a white cross dividing it into four quarters, ultramarine blue and vermilion red above, vermilion red and ultramarine blue below, with the coat of arms at its centre",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The Bayahíbe rose",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominican-republic-bayahibe.svg",
+   "alt": "A Bayahíbe rose (rosa de Bayahíbe), the many-petalled flower of a leafy cactus, above a branch with leaves and clusters of spines, engraved in gold on deep teal",
+   "source": "Senate of the Dominican Republic, 2018 (Law 146-11)",
+   "url": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/b02daf61-ad7e-4139-8b2b-18e0cfadc5be/content"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The palmchat",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominican-republic-palmchat.svg",
+   "alt": "A palmchat (cigua palmera), its breast streaked, perched on a palm frond, engraved in gold on deep teal",
+   "source": "Senate of the Dominican Republic, 2018 (Decree 31-87)",
+   "url": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/b02daf61-ad7e-4139-8b2b-18e0cfadc5be/content"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The mahogany tree",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominican-republic-mahogany.svg",
+   "alt": "A mahogany tree (caoba), its broad rounded crown spread over a buttressed trunk, engraved in gold on deep teal",
+   "source": "Senate of the Dominican Republic, 2018 (Law 146-11)",
+   "url": "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/b02daf61-ad7e-4139-8b2b-18e0cfadc5be/content"
+  },
+  {
+   "kicker": "1844",
+   "title": "27 February",
+   "mark": "27"
+  }
+ ],
+ "brief": {
+  "about": "The Dominican Republic Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Dominican Republic Blueprint · In brief",
+  "heading": "Ready for disasters, trusted by markets. Education still out of reach.",
+  "text": "The Dominican Republic has financed its development with foresight: a World Bank contingency line of credit for disasters in 2017, the first operation of its kind in the Caribbean; emergency support from the IMF in 2020; and its first sovereign green bond in 2024. 93% cook with clean fuels (2024) and 82.7% live above the national poverty line (2025), but 45.3% have safely managed drinking water (2024). Education is furthest from reach: 77.7% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: finance built on its visitors, its citizens abroad and its standing in the bond markets can make every child a reader.",
+  "link": {
+   "text": "The Data Room for the Dominican Republic",
+   "url": "https://perfectnations.com/blueprints/dominican-republic/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, 2017 (the Cat DDO, “the first operation of its kind in the Caribbean”)",
+    "url": "https://www.worldbank.org/en/news/press-release/2017/09/28/world-bank-supports-the-dominican-republic-to-better-prepare-for-hurricanes-and-other-natural-disasters"
+   },
+   {
+    "text": "IMF, 2020 (US$650 million in emergency assistance to address the COVID-19 pandemic)",
+    "url": "https://www.imf.org/en/news/articles/2020/04/30/pr-20195-dominican-republic-imf-executive-board-approves-us-650-million-in-emergency-assistance"
+   },
+   {
+    "text": "World Bank, 2024 (the first sovereign green bond, issued on 25 June 2024)",
+    "url": "https://blogs.worldbank.org/en/latinamerica/invertir-futuro-debut-bono-verde-republica-dominicana"
+   },
+   {
+    "text": "World Bank, 2019 (learning poverty at the end of primary school)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=DO"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

@@ -1,0 +1,1003 @@
+{
+  "nation": "Ecuador",
+  "page_version": "9.0",
+  "updated": "2026-11-23",
+  "steward": {
+    "name": "Paola Andrade",
+    "role": "Nation Steward of Ecuador"
+  },
+  "population": 18289896,
+  "hero": {
+    "lead": "A nation of 18.3 million from the Galapagos to the Amazon, backed by a $5 billion IMF programme and $1.55 billion of new World Bank finance in 2026.",
+    "stats": [
+      {
+        "value": "18.3m",
+        "label": "Citizens, 2025"
+      },
+      {
+        "value": "$5B",
+        "label": "IMF programme, 2024"
+      },
+      {
+        "value": "$1.55B",
+        "label": "World Bank finance, 2026"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From the Galápagos to the Amazon.",
+    "record": [
+      {
+        "value": "$5B",
+        "money": true,
+        "text": "Extended Fund Facility: About $3.7 billion disbursed; about $394 million released in April 2026",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/04/22/pr26126-ecuador-the-imf-concludes-5th-review-of-eff-arrangement"
+      },
+      {
+        "value": "$4B",
+        "money": true,
+        "text": "International bonds 2034 and 2039, January 2026, at an average interest rate of 8.98%; $3 billion used to buy back earlier bonds",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ecuea2026001-source-pdf.pdf"
+      },
+      {
+        "value": "$800M",
+        "money": true,
+        "text": "Subnational infrastructure finance through Banco de Desarrollo del Ecuador, approved September 2026: three phases over ten years, the first of $200 million",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-expands-subnational-infrastructure-finance-in-ecuador"
+      },
+      {
+        "value": "$750M",
+        "money": true,
+        "text": "Second Job Creation and Fiscal Sustainability Development Policy Financing: IBRD budget support, approved 28 July 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/28/world-bank-group-supports-reforms-to-promote-investment-and-jobs-in-ecuador"
+      },
+      {
+        "value": "$68.1B",
+        "money": true,
+        "text": "Public debt and other obligations of the non-financial public sector and social security, 31 August 2026: 50.05% of GDP (provisional)",
+        "source": "Ministry of Economic and Productive Development, 2026",
+        "url": "https://www.economicoproductivo.gob.ec/https-wwwdeuda-publica-nueva-metodologia/"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Priced",
+        "tone": "active",
+        "name": "International bonds 2034 and 2039",
+        "detail": "Issued January 2026 · average interest rate 8.98% · $3 billion used to buy back earlier bonds",
+        "amount": "$4B",
+        "money": true,
+        "note": "Net $1 billion for fiscal financing",
+        "text": "Ecuador’s return to the international bond market, with new bonds maturing in 2034 and 2039. Three-quarters of the proceeds bought back earlier bonds, and the rest financed the budget that carries the BASE standards.",
+        "by": [
+          "Republic of Ecuador"
+        ],
+        "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ecuea2026001-source-pdf.pdf"
+      },
+      {
+        "cat": "govt",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Amazon Biocorridor debt conversion",
+        "detail": "Announced 17 December 2024 · $1 billion of DFC political risk insurance · IDB liquidity guarantee",
+        "amount": "$1.53B",
+        "money": true,
+        "note": "About $1.53 billion of international bonds refinanced",
+        "text": "A debt conversion that refinanced international bonds and is expected to generate about $460 million for Amazon conservation over 17 years. It aims to improve the management of 4.6 million hectares of protected areas and protect 1.8 million more hectares of forests and wetlands, the source of the water and livelihoods of the Amazon.",
+        "by": [
+          "Republic of Ecuador",
+          "U.S. International Development Finance Corporation",
+          "Inter-American Development Bank"
+        ],
+        "url": "https://dfc.gov/media/press-releases/dfc-announces-1-billion-political-risk-insurance-ecuadors-first-debt"
+      },
+      {
+        "cat": "govt",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Galapagos debt-for-nature swap",
+        "detail": "11 May 2023 · $656 million blue loan · $656 million of DFC political risk insurance · $85 million IDB guarantee",
+        "amount": "$1.63B",
+        "money": true,
+        "note": "Global bonds of 2030, 2035 and 2040 exchanged",
+        "text": "Ecuador exchanged about $1.63 billion of global bonds for a $656 million blue loan, freeing more than $18 million a year for 18.5 years for marine conservation in the Galapagos through the Galapagos Life Fund. Healthy fisheries sustain food and livelihood on the islands.",
+        "by": [
+          "Republic of Ecuador",
+          "U.S. International Development Finance Corporation",
+          "Inter-American Development Bank",
+          "Galapagos Life Fund"
+        ],
+        "url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Subnational infrastructure finance",
+        "detail": "Approved 24 September 2026 · Multiphase programme, three phases over ten years · first phase $200 million",
+        "amount": "$800M",
+        "money": true,
+        "note": "Through Banco de Desarrollo del Ecuador; $50 million of parallel cofinancing from AECID",
+        "text": "A ten-year programme that finances energy, transport and sustainable mobility, urban development, disaster-risk management and affordable housing for local governments. Local roads, power and homes carry the shelter and energy standards to towns that national budgets reach last.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-expands-subnational-infrastructure-finance-in-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Second Job Creation and Fiscal Sustainability Development Policy Financing",
+        "detail": "Approved 28 July 2026 · IBRD · budget support",
+        "amount": "$750M",
+        "money": true,
+        "note": "IBRD financing",
+        "text": "Budget support that strengthens fiscal sustainability through more efficient public spending, better social transfers and stronger management of revenues and fiscal risks, and that fosters a better investment climate and access to finance for firms. The World Bank Group estimates that the reforms could help create more than 180,000 additional jobs by 2031, for the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/28/world-bank-group-supports-reforms-to-promote-investment-and-jobs-in-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "FORECCSA+, community resilience and food security (SAP069)",
+        "detail": "Approved 28 March 2026 · grant · 115 parishes in 11 provinces",
+        "amount": "$23.36M",
+        "money": true,
+        "note": "$12.3 million of in-kind co-financing; implemented by IICA",
+        "text": "A grant for climate adaptation in 115 parishes in 11 provinces: reducing climate risk, strengthening farm production for market access and consolidating local governance. It is expected to benefit 347,482 people directly, at least 30 per cent of them women, for the food and livelihood standards.",
+        "by": [
+          "Green Climate Fund",
+          "Instituto Interamericano de Cooperación para la Agricultura"
+        ],
+        "url": "https://www.greenclimate.fund/portfolio/projects/sap069"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "First Job Creation and Fiscal Sustainability DPF and Disaster Risk Management DPF with a Cat-DDO",
+        "detail": "Approved 26 November 2025 · $900 million financing programme (P512397) · $200 million Cat DDO (P510158)",
+        "amount": "$1.1B",
+        "money": true,
+        "note": "Two operations in one package",
+        "text": "Budget support for sound fiscal management, private-sector growth and jobs while protecting the most vulnerable, and a contingent credit line for climate, geophysical and public health risks. It keeps health and livelihood financed when a shock strikes.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/26/world-bank-supports-economic-reform-agenda-and-disaster-risk-management-efforts-in-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Social Safety Net Project Additional Financing",
+        "detail": "11 February 2025 · includes a $10 million grant from the Global Concessional Financing Facility",
+        "amount": "$110M",
+        "money": true,
+        "note": "Cash transfers for the first 1,000 days of life",
+        "text": "Cash transfers, conditional on health and child development services, for poor households with young children, with an updated Social Registry. It aims to reduce chronic child malnutrition, for the food and health standards.",
+        "by": [
+          "World Bank",
+          "Global Concessional Financing Facility"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/11/ecuador-and-the-world-bank-join-forces-to-strengthen-social-protection-programs"
+      },
+      {
+        "cat": "multi",
+        "status": "Under implementation",
+        "tone": "active",
+        "name": "Mangroves for Climate (FP235)",
+        "detail": "Approved 18 July 2024 · grant · estimated completion 15 August 2030",
+        "amount": "$36.4M",
+        "money": true,
+        "note": "30% disbursed: $4 million in October 2024 and $6.8 million in January 2026",
+        "text": "Restores and manages mangroves on Ecuador’s coast with local communities and shrimp farms, with results-based payments to end deforestation. Mangroves protect the fisheries and livelihoods of the coast.",
+        "by": [
+          "Green Climate Fund",
+          "Conservation International"
+        ],
+        "url": "https://www.greenclimate.fund/project/fp235"
+      },
+      {
+        "cat": "multi",
+        "status": "Disbursing",
+        "tone": "active",
+        "name": "Extended Fund Facility",
+        "detail": "Approved May 2024, augmented July 2025 · Fifth review 22 April 2026",
+        "amount": "$5B",
+        "money": true,
+        "note": "About $3.7 billion disbursed; about $394 million released in April 2026",
+        "text": "Ecuador’s 48-month arrangement, approved in May 2024 and augmented in July 2025 to SDR 3.75 billion, about $5 billion. It finances the budget that carries the public services behind the BASE standards; the IMF expects growth of 2.5 percent in 2026.",
+        "by": [
+          "International Monetary Fund"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/04/22/pr26126-ecuador-the-imf-concludes-5th-review-of-eff-arrangement"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "IDB CLIMA National Water Security Program",
+        "detail": "Approved 21 October 2026 · $124.76 million IDB and GCF loans · $3.72 million GCF grant",
+        "amount": "$128.48M",
+        "money": true,
+        "note": "Green lending through Banco de Desarrollo del Ecuador",
+        "text": "A programme to improve water security for the population groups it targets, by expanding the green lending of the Development Bank of Ecuador. It is aimed at the water standard.",
+        "by": [
+          "Inter-American Development Bank",
+          "Green Climate Fund"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1318"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Program to Strengthen Macroeconomic Stabilization",
+        "detail": "Approved 2 September 2026 · Special Development Lending, multi-tranche",
+        "amount": "$500M",
+        "money": true,
+        "note": "Budget support",
+        "text": "Budget support to reinforce fiscal sustainability and stability in monetary markets. A stable budget keeps the public services behind the BASE standards funded.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1348"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Quito Metro Line 1 expansion and national electricity transmission",
+        "detail": "Approved 16 December 2025 · two projects",
+        "amount": "$303M",
+        "money": true,
+        "note": "Part of $3.175 billion approved by CAF that day for the region",
+        "text": "CAF financing for the expansion of Line 1 of the Quito Metro and of Ecuador’s national electricity transmission system. It is aimed at the energy and livelihood standards.",
+        "by": [
+          "CAF"
+        ],
+        "url": "https://www.caf.com/en/currently/news/caf-approves-usd-3175-billion-to-boost-sustainable-development-in-latin-america-and-the-caribbean"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Financing Low-Income Housing in Ecuador II",
+        "detail": "Approved 10 December 2025 · partial credit guarantee",
+        "amount": "$250M",
+        "money": true,
+        "note": "Affordable mortgages through financial intermediaries",
+        "text": "A guarantee that expands affordable mortgage credit for middle-income households, to reduce the housing deficit. It is aimed at the shelter standard.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-U0010"
+      },
+      {
+        "cat": "regional",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Program to Improve Macrofiscal Stability and Help Boost Growth in Ecuador",
+        "detail": "Approved 3 December 2025 · signed 12 December 2025 · policy-based loan · closed",
+        "amount": "$200M",
+        "money": true,
+        "note": "Budget support",
+        "text": "A policy-based loan to support economic growth through greater fiscal sustainability and the promotion of investment in strategic sectors. A stable budget keeps the public services behind the BASE standards funded.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1310"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Resilient Investments in Electric Power Transmission and Distribution in Ecuador",
+        "detail": "Approved 26 November 2025 · first operation under a $1 billion conditional credit line · IDB $270 million, 22.5 years · Clean Technology Fund $30 million at 1.19%",
+        "amount": "$300M",
+        "money": true,
+        "note": "$78.3 million local counterpart; in implementation",
+        "text": "The first operation of a $1 billion IDB credit line that improves the reliability and capacity of the transmission and distribution grid, upgrades more than 700 km of lines and extends the grid in rural areas of the Amazon. It is expected to connect more than 5,600 new households in the Amazon to the grid by 2031, for the energy standard.",
+        "by": [
+          "Inter-American Development Bank",
+          "Clean Technology Fund"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1306"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Better care for chronic noncommunicable diseases",
+        "detail": "Announced 6 November 2025 by the Ministry of Public Health · approved by the IDB Board of Executive Directors · 25 years · 5.5-year grace period · SOFR-based rate",
+        "amount": "$250M",
+        "money": true,
+        "note": "For an estimated 10.2 million people served by the Ministry of Public Health",
+        "text": "A loan that equips primary and specialised care for chronic diseases and cancer, trains health staff and funds a patient follow-up system, with clinical protocols and monitoring of chronic disease. It is aimed at the health standard.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/news/ecuador-enhance-care-chronic-diseases-idb-support"
+      },
+      {
+        "cat": "regional",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Institution-Strengthening Program to Prevent and Respond to Violence and Crime (IS-PREVIC)",
+        "detail": "Approved 25 June 2025 · policy-based loan · closed",
+        "amount": "$400M",
+        "money": true,
+        "note": "Budget support",
+        "text": "A policy-based loan to strengthen the State’s capacity to reduce criminal violence and illicit financial flows. Safety is the condition for a livelihood.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1301"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Guarantee for Non-Conventional Renewable Energy Projects in Ecuador",
+        "detail": "Approved 18 June 2025 · partial credit guarantee",
+        "amount": "$77M",
+        "money": true,
+        "note": "In implementation",
+        "text": "A partial credit guarantee for non-conventional renewable energy projects, with the aim of reducing greenhouse gas emissions from Ecuador’s energy sector. It is aimed at the energy standard.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-U0006"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Institutional Strengthening for a Just and Sustainable Energy Transition",
+        "detail": "Approved 18 June 2025 · technical cooperation loan · $450,000 local counterpart",
+        "amount": "$3M",
+        "money": true,
+        "note": "For Ecuador’s energy regulators",
+        "text": "A loan that strengthens the institutional capacity and environmental management of Ecuador’s energy regulators, so that they can manage investment in a just and sustainable energy transition. It supports the energy standard.",
+        "by": [
+          "Inter-American Development Bank"
+        ],
+        "url": "https://www.iadb.org/en/project/EC-L1300"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Power Distribution Reinforcement Program for the Aquaculture Sector",
+        "detail": "Loan agreement signed 15 September 2023 · Government of Ecuador and CAF",
+        "amount": "$200M",
+        "money": true,
+        "note": "Clean power for shrimp farms and 135 rural electrification initiatives",
+        "text": "A loan to replace fossil fuel with clean electricity in the industrial shrimp sector, expected to give farms on about 42,000 hectares in five coastal provinces access to renewable energy. It also funds 135 rural electrification initiatives for 5,025 homes without power and 1,378 with unreliable service, for the energy and livelihood standards.",
+        "by": [
+          "CAF",
+          "Republic of Ecuador"
+        ],
+        "url": "https://www.caf.com/en/currently/news/caf-and-ecuadors-government-sign-usd-200-million-loan-agreement-for-clean-energy-in-shrimp-sector/"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Caja Central Financoop, bond for women-led microenterprises",
+        "detail": "29 September 2026 · bond of up to $20 million",
+        "amount": "$10M",
+        "money": true,
+        "note": "IDB Invest share; the rest from other investors",
+        "text": "Financing for microenterprises owned or led by women, lent through the savings and credit cooperatives affiliated with Financoop. It is aimed at the livelihood standard.",
+        "by": [
+          "IDB Invest"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-and-financoop-expand-access-financing-microenterprises-ecuador"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Banco Internacional, syndicated loan for small and medium enterprises",
+        "detail": "24 September 2026 · IDB Invest up to $50 million · JICA TADAC fund up to $25 million",
+        "amount": "$100M",
+        "money": true,
+        "note": "With technical assistance to digitise SME lending",
+        "text": "A syndicated loan of up to $100 million that widens credit for small and medium enterprises. It is aimed at the livelihood standard.",
+        "by": [
+          "IDB Invest",
+          "JICA"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-supports-growth-smes-ecuador-together-banco-internacional"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "pipeline",
+        "name": "Villonaco III wind farm",
+        "detail": "Approved 2026 · loan · not yet signed · about 112 MW in Loja",
+        "amount": "$100M",
+        "money": true,
+        "note": "Sponsor: Cobra Group",
+        "text": "A loan for a wind farm of about 112 MW in the province of Loja, developed by Villonacoenergy. New wind power adds to the renewable electricity that already carries most of the grid, for the energy standard.",
+        "by": [
+          "IDB Invest"
+        ],
+        "url": "https://idbinvest.org/en/projects/villonaco-iii-wind-project-financing-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "pipeline",
+        "name": "Interoc, rice and maize seed",
+        "detail": "Approved 6 August 2026 · pending signing · IFC loan for its own account",
+        "amount": "$20M",
+        "money": true,
+        "note": "IFC figures are indicative until signing",
+        "text": "An IFC loan to Interoc, an Ecuadorian agribusiness group of more than 30 years that specialises in high-yield maize and rice seed, to develop a rice germplasm programme and distribute the first hybrid rice seed in the Andean Region. Better seed raises the harvests behind the food standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/50797/interoc-lt-loan"
+      },
+      {
+        "cat": "regional",
+        "status": "Disbursing",
+        "tone": "active",
+        "name": "Produbanco, subordinated loan",
+        "detail": "29 April 2026 · $20 million already disbursed",
+        "amount": "$50M",
+        "money": true,
+        "note": "Small businesses, including those of older adults",
+        "text": "A subordinated loan that strengthens Produbanco’s capital so that it can lend more to small and medium enterprises, and to agriculture, construction, water efficiency and energy projects. It is aimed at the livelihood standard.",
+        "by": [
+          "IDB Invest"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-supports-produbanco-boost-financing-small-businesses-ecuador"
+      },
+      {
+        "cat": "regional",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Banco Bolivariano biodiversity bond",
+        "detail": "6 March 2026 · IDB Invest $50 million · IFC $50 million · FMO $20 million",
+        "amount": "$120M",
+        "money": true,
+        "note": "Ecuador’s first biodiversity bond",
+        "text": "A bond whose proceeds finance projects under Banco Bolivariano’s Biodiversity Financing Framework. It puts private credit behind the land and water that sustain livelihoods.",
+        "by": [
+          "IDB Invest",
+          "IFC",
+          "FMO"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-and-banco-bolivariano-launch-ecuadors-first-biodiversity-bond"
+      },
+      {
+        "cat": "regional",
+        "status": "Announced",
+        "tone": "active",
+        "name": "Millennium Med hospital, Guayaquil",
+        "detail": "11 September 2025 · IDB Invest $38.6 million over 15 years · $28 million mobilised through CIFI",
+        "amount": "$66.6M",
+        "money": true,
+        "note": "First phase estimated at $105 million; 113 beds",
+        "text": "A loan for the construction and operation of the first phase of a high-complexity hospital in Guayaquil, sponsored by Grupo Campana: a hospital tower, a consultation tower and advanced medical equipment. It is aimed at the health standard.",
+        "by": [
+          "IDB Invest",
+          "CIFI"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-grupo-campana-and-cifi-drive-new-high-complexity-hospital-ecuador"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Banco Solidario, loans for women-owned microenterprises",
+        "detail": "28 April 2025 · IDB Invest senior loan of up to $10 million · JICA parallel loan of up to $10 million",
+        "amount": "$20M",
+        "money": true,
+        "note": "With advisory services to strengthen how it collects and reports the impact of its lending",
+        "text": "Financing that grows Banco Solidario’s loan portfolio for women-owned microenterprises in Ecuador. It is aimed at the livelihood standard.",
+        "by": [
+          "IDB Invest",
+          "JICA"
+        ],
+        "url": "https://idbinvest.org/en/news-media/idb-invest-and-jica-announce-financing-banco-solidario-support-women-entrepreneurs-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Banco Pichincha, subordinated loan",
+        "detail": "20 January 2025 · IFC $55 million · $45 million mobilised",
+        "amount": "$100M",
+        "money": true,
+        "note": "Women-led microenterprises and climate-resilient farming and fishing",
+        "text": "A subordinated loan that expands lending to women-led microenterprises and to sustainable, climate-resilient agriculture and fishing. It is aimed at the livelihood and food standards.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://www.ifc.org/es/pressroom/2025/ifc-and-banco-pichincha-support-sustainable-development-in-ecuador"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Produbanco, loan for biodiversity and women-owned firms",
+        "detail": "29 October 2024 · loan of up to $100 million",
+        "amount": "$100M",
+        "money": true,
+        "note": "The first loan in Ecuador with a component earmarked for biodiversity",
+        "text": "A loan for projects that conserve and restore biodiversity, climate-smart projects and credit for women-owned small and medium enterprises. It is aimed at the livelihood standard.",
+        "by": [
+          "IFC"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2024/ifc-invests-us-100-million-in-produbanco-to-promote-sustainable-development-in-ecuador-including-biodiversity"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Jardín Azuayo social bond of diversity and inclusion, IDB Invest anchor investor",
+        "detail": "signed 11 July 2023 · approved 9 December 2022 (IDB Invest project 13943-01) · Senior Social Bond of Diversity and Inclusion of Cooperativa de Ahorro y Crédito Jardín Azuayo Ltda · total amount of up to US$20 million with a four-year term · IDB Invest anchor investor with up to US$10 million; other potential investors up to US$10 million",
+        "amount": "up to US$20 million",
+        "money": true,
+        "note": "Financing amount field USD $ 20,000,000; syndicated amount USD $ 15,210,000. The page gives no coupon, maturity date or arranger; status In implementation. Dates as the page prints them, month first. Found during the watch, not on record",
+        "text": "A social bond of Jardín Azuayo, a savings and credit cooperative in Ecuador, anchored by IDB Invest, for diversity and inclusion. It serves the livelihood standard.",
+        "by": [
+          "IDB Invest",
+          "Cooperativa Jardín Azuayo"
+        ],
+        "url": "https://idbinvest.org/en/projects/social-bond-diversity-and-inclusion-cooperativa-jardin-azuayo"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2020",
+        "figure": "$6.5B",
+        "money": true,
+        "title": "A 27-month IMF programme",
+        "text": "A 27-month IMF Extended Fund Facility of $6.5 billion, with an immediate disbursement of $2 billion available to the budget.",
+        "source": "IMF, 2020",
+        "url": "https://www.imf.org/en/news/articles/2020/10/01/pr20302-ecuador-imf-executive-board-approves-27-month-extended-fund-facility"
+      },
+      {
+        "year": "2023",
+        "figure": "$656M",
+        "money": true,
+        "title": "The Galápagos debt-for-nature conversion",
+        "text": "$656 million of DFC political-risk insurance and an $85 million IDB guarantee, for what the IDB then called the largest debt-for-nature conversion completed in the world.",
+        "source": "IDB, 2023",
+        "url": "https://www.iadb.org/en/news/ecuador-completes-worlds-largest-debt-nature-conversion-idb-and-dfc-support"
+      },
+      {
+        "year": "2024",
+        "figure": "$1.5B",
+        "money": true,
+        "title": "Debt exchanged for the Amazon",
+        "text": "$1.5 billion of commercial debt exchanged at a large discount for a new $1 billion loan, with a $155 million IDB guarantee: a first of its kind for the Amazon region.",
+        "source": "IDB, 2024",
+        "url": "https://www.iadb.org/en/news/innovative-idb-supported-debt-conversion-generate-460-million-amazon-conservation-ecuador"
+      },
+      {
+        "year": "2025",
+        "figure": "$200M",
+        "money": true,
+        "title": "The country’s first catastrophe credit line",
+        "text": "A World Bank Cat DDO, the first operation of its kind in the country, gives immediate access to financing in a major natural or epidemiological disaster.",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/26/world-bank-supports-economic-reform-agenda-and-disaster-risk-management-efforts-in-ecuador"
+      },
+      {
+        "year": "2026",
+        "figure": "$4B",
+        "money": true,
+        "title": "A return to the bond markets",
+        "text": "Ecuador returned to international capital markets in January 2026 with a $4 billion bond issuance, including a $3 billion debt buy-back operation.",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/04/22/pr26126-ecuador-the-imf-concludes-5th-review-of-eff-arrangement"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "18.3m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "63 in every hundred live in towns and cities; the rest live on the land they farm and fish.",
+        "alt": "A market in an Andean town in Ecuador",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Ecuador-768x560.png"
+        ],
+        "tint": [
+          "#C7684A",
+          "#5A2414"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Ecuador-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "20.3%",
+        "money": false,
+        "label": "Of land in farms and pasture",
+        "text": "The land that feeds the nation, and the first place a citizen dividend can be earned.",
+        "alt": "Banana plantations in the coastal lowlands of Ecuador",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Ecuador-768x560.png"
+        ],
+        "tint": [
+          "#B9A04A",
+          "#4E4216"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Ecuador-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "49.7%",
+        "money": false,
+        "label": "Of land under forest",
+        "text": "Standing forest holds the water, soil and carbon that the world will pay to keep.",
+        "alt": "Cloud forest in the Andes of Ecuador, mist among the trees",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Ecuador-768x560.png"
+        ],
+        "tint": [
+          "#2F6B3F",
+          "#0F2A18"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Ecuador-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Water",
+        "figure": "24,821 m³",
+        "money": false,
+        "label": "Renewable fresh water per person",
+        "text": "Enough to supply every home, once it is stored, treated and piped.",
+        "alt": "A river in the Ecuadorian Amazon",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Ecuador-768x560.png"
+        ],
+        "tint": [
+          "#3FB3A5",
+          "#14596A"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Water-Ecuador-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Power",
+        "figure": "73%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "Sun, wind, water and biomass already carry part of the load; the rest is the opportunity.",
+        "alt": "A hydropower dam in the Andes of Ecuador",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Ecuador-768x560.png"
+        ],
+        "tint": [
+          "#E0A33A",
+          "#6A3E0C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Power-Ecuador-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-08",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "AI drones that guard banana crops",
+        "who": "Agrocalidad, Ecuador’s plant and animal health agency",
+        "status": "In use",
+        "text": "Drone photographs of banana and plantain fields go to a platform where AI analyses them to detect possible plant-health alerts early.",
+        "figure": "13",
+        "label": "drones active in the 9 main banana-producing provinces",
+        "source": "Agrocalidad, 28 June 2023",
+        "url": "https://www.agrocalidad.gob.ec/ecuador-usa-inteligencia-artificial-para-monitorear-musaceas/"
+      },
+      {
+        "standard": "Enablers",
+        "name": "Virtual assistant 119 for citizens",
+        "who": "Registro Civil, Ecuador’s civil registry",
+        "status": "In use",
+        "text": "A virtual assistant designed with AI answers citizens’ questions 24 hours a day, 365 days a year.",
+        "source": "Registro Civil, 29 October 2026",
+        "url": "https://www.registrocivil.gob.ec/el-registro-civil-cumple-126-anos-con-servicios-mas-accesibles-y-avances-digitales-impulsados-por-el-gobierno-de-daniel-noboa"
+      },
+      {
+        "standard": "Enablers",
+        "name": "AI cameras at Quito’s junctions",
+        "who": "Municipality of Quito (EPMMOP)",
+        "status": "Under way",
+        "text": "Smart cameras with AI and deep learning, now installed at all 250 planned junctions, are being linked to Quito’s traffic lights, sending data on queues and pedestrians.",
+        "figure": "899",
+        "label": "smart cameras installed",
+        "source": "EPMMOP Quito, 28 August 2026",
+        "url": "https://epmmop.quito.gob.ec/quito-se-adapta-al-nuevo-sistema-de-camaras-inteligentes-de-la-red-semaforica/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Ecuador.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Omarsa",
+        "text": "One of Ecuador’s two largest shrimp exporters, farming, processing and exporting shrimp since 1977; IFC lent up to $20 million in 2023 for a new 536-hectare farm in Guayas.",
+        "source": "IFC, 2023",
+        "url": "https://ifc.org/en/pressroom/2023/ifc-grants-loan-to-omarsa-to-boost-shrimp-production-in-ecuador"
+      },
+      {
+        "standard": "Water",
+        "name": "Interagua",
+        "text": "The private company that runs water and sanitation for Guayaquil under a 30-year concession, financed to raise water and wastewater coverage to 95% of the population by 2031.",
+        "source": "IDB Invest, 2018",
+        "url": "https://idbinvest.org/es/medios-y-prensa/bid-invest-financia-interagua-para-mejorar-el-sistema-de-agua-y-saneamiento-de-guayaquil"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Compañía de Titularización Hipotecaria (CTH)",
+        "text": "Buys home mortgages from lenders and sells them as securities on Ecuador’s stock market, widening finance for housing.",
+        "source": "IDB Invest, 2019",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-supports-growth-mortgage-financing-housing-ecuador"
+      },
+      {
+        "standard": "Energy",
+        "name": "Hidroquest",
+        "text": "A private 45 MW hydroelectric plant in Morona Santiago, owned by Barka Capital, delivering power to the national grid since 1 October 2026.",
+        "source": "Primicias, 2026",
+        "url": "https://www.primicias.ec/economia/hidroquest-nueva-hidroelectrica-privada-minera-lundin-gold-ecuador-operativa-135503/"
+      },
+      {
+        "standard": "Education",
+        "name": "Universidad de Las Américas (UDLA)",
+        "text": "A private university in Quito with about 15,700 students, financed to build a new campus for up to 2,000 more.",
+        "source": "IDB Invest, 2019",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-provides-financing-universidad-de-las-americas-build-its-new-campus-quito"
+      },
+      {
+        "standard": "Health",
+        "name": "Grupo Conclina",
+        "text": "Ecuador’s leading health services group and owner of the Hospital Metropolitano, the largest private hospital in the country; IFC lent $25 million in 2024 for a new hospital in Cumbayá.",
+        "source": "IFC, 2024",
+        "url": "https://www.ifc.org/en/pressroom/2024/ifc-grants-us25-million-loan-to-grupo-conclina-to-promote-health-services-in-ecuador"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Caja Central Financoop",
+        "text": "A cooperative second-tier lender with 27 years of experience, financing women-led microenterprises through savings and credit cooperatives across Ecuador.",
+        "source": "IDB Invest, 2026",
+        "url": "https://idbinvest.org/en/news-media/idb-invest-and-financoop-expand-access-financing-microenterprises-ecuador"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 34.1,
+    "set_by": "Education",
+    "gap": "66%",
+    "gap_text": "Of Ecuadorian children could not read a simple text by the end of primary school in 2019.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 68.9,
+      "display": "68.9%",
+      "note": "Not food insecure; 31.1% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=EC"
+    },
+    {
+      "name": "Water",
+      "value": 69.9,
+      "display": "69.9%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=EC"
+    },
+    {
+      "name": "Shelter",
+      "value": 49.3,
+      "display": "49.3%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=EC"
+    },
+    {
+      "name": "Energy",
+      "value": 95.0,
+      "display": "95",
+      "note": "95% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=EC"
+    },
+    {
+      "name": "Education",
+      "value": 34.1,
+      "display": "34.1",
+      "note": "34.1% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=EC"
+    },
+    {
+      "name": "Health",
+      "value": 78.0,
+      "display": "78",
+      "note": "WHO service coverage index",
+      "source": "WHO and World Bank, 2023",
+      "url": "https://documents1.worldbank.org/curated/en/099819212012531233/pdf/IDU-9485b9d9-c08e-4a82-906e-6529db818e15.pdf"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 69.9,
+      "display": "69.9%",
+      "note": "Above US$8.30 a day; 30.1% live below it",
+      "source": "World Bank, 2025",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=EC"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-11-16",
+      "label": "16 Nov 2026",
+      "title": "Ecuador secures World Bank Group backing for climate finance and carbon market participation",
+      "highlight": "",
+      "url": "https://www.developmentaid.org/news-stream/post/215066/ecuador-secures-world-bank-group-backing-for-climate-finance-and-carbon-market-participation",
+      "source": "World Bank (DevelopmentAid)"
+    },
+    {
+      "date": "2026-11-09",
+      "label": "9 Nov 2026",
+      "title": "FMI acuerda nuevo crédito de USD 710 millones para Ecuador para temas de energía y clima",
+      "title_en": "IMF agrees a new US$710 million credit for Ecuador for energy and climate",
+      "lang": "es",
+      "highlight_en": "US$710 million",
+      "highlight": "USD 710 millones",
+      "url": "https://www.teleamazonas.com/actualidad/noticias/economia/fmi-acuerda-nuevo-credito-usd-710-millones-ecuador-temas-energia-clima-132573/",
+      "source": "Teleamazonas"
+    },
+    {
+      "date": "2026-11-09",
+      "label": "9 Nov 2026",
+      "title": "FMI acuerda desembolso de USD 380 millones para Ecuador tras sexta revisión de su programa",
+      "title_en": "IMF agrees a US$380 million disbursement for Ecuador after the sixth review of its program",
+      "lang": "es",
+      "highlight_en": "US$380 million",
+      "highlight": "USD 380 millones",
+      "url": "https://www.teleamazonas.com/actualidad/noticias/economia/fmi-acuerda-desembolso-ecuador-sexta-revision-programa-132562/",
+      "source": "Teleamazonas"
+    },
+    {
+      "date": "2026-11-04",
+      "label": "4 Nov 2026",
+      "title": "Proparco and Banco de Machala join forces to support Women entrepreneurs in Ecuador",
+      "highlight": "",
+      "url": "https://www.proparco.fr/en/news/proparco-and-banco-de-machala-join-forces-support-women-entrepreneurs-ecuador",
+      "source": "Proparco"
+    },
+    {
+      "date": "2026-10-26",
+      "label": "26 Oct 2026",
+      "title": "BID aprueba US$ 128,48 millones para mejorar el acceso al agua en Ecuador",
+      "title_en": "IDB approves US$128.48 million to improve access to water in Ecuador",
+      "lang": "es",
+      "highlight_en": "US$128.48 million",
+      "highlight": "US$ 128,48 millones",
+      "url": "https://www.eloriente.com/articulo/bid-aprueba-us-12848-millones-para-mejorar-el-acceso-al-agua-en-ecuador/59837",
+      "source": "El Oriente"
+    },
+    {
+      "date": "2026-09-24",
+      "label": "24 Sep 2026",
+      "title": "World Bank approves USD 800m for local infrastructure",
+      "highlight": "USD 800m",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-expands-subnational-infrastructure-finance-in-ecuador",
+      "source": "World Bank"
+    },
+    {
+      "date": "2026-09-04",
+      "label": "4 Sep 2026",
+      "title": "Ecuador suma 500 millones de financiamiento del BID para fortalecer su economía",
+      "title_en": "Ecuador adds 500 million in IDB financing to strengthen its economy",
+      "lang": "es",
+      "highlight_en": "500 million",
+      "highlight": "500 millones",
+      "url": "https://www.eldiario.ec/negocios/ecuador-suma-500-millones-de-financiamiento-del-bid-para-fortalecer-su-economia-04092026",
+      "source": "El Diario"
+    },
+    {
+      "date": "2026-08-11",
+      "label": "11 Aug 2026",
+      "title": "Ecuador ha recibido USD 11.353 millones en préstamos hasta julio de 2026; ¿en qué se ha usado el dinero?",
+      "title_en": "Ecuador has received US$11.353 billion in loans through July 2026: how has the money been used?",
+      "lang": "es",
+      "highlight_en": "US$11.353 billion",
+      "highlight": "USD 11.353 millones",
+      "url": "https://www.primicias.ec/economia/deuda-externa-interna-prestamos-desembolsos-gobierno-noboa-inversion-129692/",
+      "source": "Primicias"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-28T04:24Z",
+  "reviewed": "2026-11-14T00:32Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ec.svg",
+      "alt": "The flag of Ecuador: three horizontal bands, yellow over blue over red, the yellow as deep as the other two together, with the coat of arms at the centre",
+      "flag": true
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "The Andean condor",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/ecuador-condor.svg",
+      "alt": "An Andean condor with its wings spread, from the coat of arms of Ecuador, engraved in gold on deep teal",
+      "source": "National Assembly of Ecuador, 2012",
+      "url": "https://www.asambleanacional.gob.ec/es/noticia/legisladores_resaltan_importancia_historica_del_escudo_nacional"
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "Chimborazo and the Guayas",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/ecuador-chimborazo.svg",
+      "alt": "The snow-capped Chimborazo above the Guayas river and the steamship Guayas, from the coat of arms of Ecuador, engraved in gold on deep teal",
+      "source": "National Assembly of Ecuador, 2012",
+      "url": "https://www.asambleanacional.gob.ec/es/noticia/legisladores_resaltan_importancia_historica_del_escudo_nacional"
+    },
+    {
+      "kicker": "1809",
+      "title": "10 August",
+      "mark": "10"
+    }
+  ],
+  "brief": {
+    "about": "The Ecuador Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Ecuador Blueprint · In brief",
+    "heading": "Debt turned into conservation. Education still out of reach.",
+    "text": "Ecuador has turned debt into conservation: IDB guarantees of $85 million and $155 million backed the Galápagos conversion of 2023, which the IDB then called the largest debt-for-nature conversion completed in the world, and a $1.5 billion debt exchange for the Amazon in 2024. In 2026 it returned to international capital markets with $4 billion of bonds. 95% cook with clean fuels, 69.9% have safely managed drinking water and 49.3% safely managed sanitation (2024). Education is furthest from reach: 66% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: finance built on Ecuador’s forest, water and land can make every child a reader.",
+    "link": {
+      "text": "The Data Room for Ecuador",
+      "url": "https://perfectnations.com/blueprints/ecuador/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IDB, 2023 (the Galápagos debt-for-nature conversion and its $85 million IDB guarantee)",
+        "url": "https://www.iadb.org/en/news/ecuador-completes-worlds-largest-debt-nature-conversion-idb-and-dfc-support"
+      },
+      {
+        "text": "IDB, 2024 (the Amazon debt conversion: $1.5 billion exchanged, $155 million IDB guarantee)",
+        "url": "https://www.iadb.org/en/news/innovative-idb-supported-debt-conversion-generate-460-million-amazon-conservation-ecuador"
+      },
+      {
+        "text": "IMF, 2026 (the return to international capital markets, January 2026)",
+        "url": "https://www.imf.org/en/news/articles/2026/04/22/pr26126-ecuador-the-imf-concludes-5th-review-of-eff-arrangement"
+      },
+      {
+        "text": "World Bank, Ecuador Learning Poverty Brief, 2024 (learning poverty, LLECE 2019 data)",
+        "url": "https://documents1.worldbank.org/curated/en/099060124164560776/pdf/P17920916495dc00419d501043a62e99500.pdf"
+      }
+    ],
+    "checked": "2026-12-08"
+  }
+}

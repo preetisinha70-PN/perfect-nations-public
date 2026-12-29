@@ -1,0 +1,785 @@
+{
+ "nation": "El Salvador",
+ "page_version": "1.0",
+ "updated": "2026-12-29",
+ "steward": {
+  "name": "Gabriela Alvarado",
+  "role": "Nation Steward of El Salvador"
+ },
+ "population": 6365503,
+ "hero": {
+  "lead": "A nation of 6.4 million where citizens abroad send home 27.5% of the economy, almost all power is renewable, and the IMF approved a $1.4 billion programme in February 2025.",
+  "stats": [
+   {
+    "value": "$1.4bn",
+    "label": "IMF Extended Fund Facility, February 2025"
+   },
+   {
+    "value": "27.5%",
+    "label": "Remittances, share of GDP, 2025"
+   },
+   {
+    "value": "4.5%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From the Lempa river to every classroom.",
+  "record": [
+   {
+    "value": "$1.4bn",
+    "money": true,
+    "text": "IMF Extended Fund Facility of 40 months, approved 26 February 2025 (SDR 1,033.92 million)",
+    "source": "IMF, 2025",
+    "url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+   },
+   {
+    "value": "$150M",
+    "money": true,
+    "text": "Promoting Job Opportunities and Skills Development, November 2023",
+    "source": "World Bank, 2023",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179829"
+   },
+   {
+    "value": "27.5%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=SV"
+   },
+   {
+    "value": "87.6%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SLV"
+   },
+   {
+    "value": "$501M",
+    "money": true,
+    "text": "AprendES, a World Bank results-based loan to accelerate learning in basic education, March 2026",
+    "source": "World Bank, 2026",
+    "url": "https://www.bancomundial.org/es/news/press-release/2026/03/31/banco-mundial-apoya-modernizacion-educativa-el-salvador-habilidades-ampliar-empleo"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Extended Fund Facility",
+    "detail": "IMF · Approved 26 February 2025 · 40 months · SDR 1,033.92M · second and third reviews completed, 1 October 2026",
+    "amount": "$1.4bn",
+    "money": true,
+    "note": "SDR 101.96 million (about US$138 million) released on the second and third reviews",
+    "text": "A 40-month IMF Extended Fund Facility of SDR 1,033.92 million (about US$1.4 billion, 360 percent of quota), approved on 26 February 2025. The first review, in June 2025, released SDR 86.16 million (about US$118 million); the second and third reviews, completed together in October 2026, released SDR 101.96 million (about US$138 million).",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Programme to Accelerate Learning through Digital Innovation (AprendES)",
+    "detail": "World Bank (IBRD) · Approved 31 March 2026 · Program-for-Results · P511960 · Ministry of Education, Science and Technology",
+    "amount": "$501M",
+    "money": true,
+    "note": "The first results-based loan introduced in El Salvador",
+    "text": "A World Bank loan of US$501 million to improve learning in basic education, with a focus on reading and mathematics, teaching with digital resources, assessments and connectivity, in public schools from grades 2 to 11. Its disbursements are tied to results. It serves the education standard, the one furthest from reach.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.bancomundial.org/es/news/press-release/2026/03/31/banco-mundial-apoya-modernizacion-educativa-el-salvador-habilidades-ampliar-empleo"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthened Financial Intermediation for Employment",
+    "detail": "World Bank (IBRD) · Approved 31 March 2026 · P513645 · to BANDESAL, with a sovereign guarantee · five years",
+    "amount": "$100M",
+    "money": true,
+    "note": "About 5,000 MSMEs to receive longer-term loans; about 8,300 jobs created or improved, close to 30% for women",
+    "text": "A World Bank loan of US$100 million to the Banco de Desarrollo de la República de El Salvador (BANDESAL), with a sovereign guarantee, for a credit line that lets more micro, small and medium enterprises borrow for longer terms, with a scheme of partial credit guarantees. IFC is to facilitate complementary private investment. It serves the livelihood standard.",
+    "by": [
+     "World Bank",
+     "BANDESAL"
+    ],
+    "url": "https://www.bancomundial.org/es/news/press-release/2026/03/31/grupo-banco-mundial-aprueba-financiamiento-impulsar-credito-mipymes-generar-empleos-el-salvador"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Promoting Job Opportunities and Skills Development",
+    "detail": "World Bank · Approved 28 November 2023",
+    "amount": "$150M",
+    "money": true,
+    "text": "Skills and jobs for young people.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179829"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Transport and Resilient Infrastructure",
+    "detail": "World Bank · Approved 30 October 2023",
+    "amount": "$150M",
+    "money": true,
+    "text": "Roads and bridges built to withstand storms.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178720"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Water Sector Resilience",
+    "detail": "World Bank · Approved 27 April 2023",
+    "amount": "$100M",
+    "money": true,
+    "text": "Reliable water supply.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178734"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "RECLIMA: climate resilience in the dry corridor agroecosystems",
+    "detail": "Green Climate Fund · FAO · FP089 · Approved 20 October 2018 · completion date 17 July 2026",
+    "amount": "$35.8M",
+    "money": true,
+    "note": "Fully disbursed; a project of US$128 million in all, for 1.3 million people with increased resilience",
+    "text": "Green Climate Fund financing of US$35,849,612, fully disbursed, for a US$128 million project led by FAO that restores and reforests degraded land in El Salvador’s Dry Corridor to protect water sources and recharge aquifers, and helps small-scale farmers withstand climate change. It serves the food and water standards.",
+    "by": [
+     "Green Climate Fund",
+     "FAO"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp089"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Scholarships for higher and technical studies",
+    "detail": "CABEI · 9 November 2026 · partial scholarships for the first cycle of 2027 · 14 institutions",
+    "amount": "$1.725M",
+    "money": true,
+    "note": "For 5,194 young Salvadorans, with psychosocial, academic and vocational support",
+    "text": "CABEI is to allocate up to US$1.725 million to partial scholarships for 5,194 young Salvadorans in higher and technical education enrolled in the first cycle of 2027, with psychosocial, academic and vocational support. The Dirección de Integración de El Salvador has signed agreements with 14 higher-education and technical-training institutions to carry it out; it serves the education standard.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.bcie.org/noticias/mas-de-5000-jovenes-salvadorenos-ampliaran-sus-oportunidades-de-continuar-estudios-superiores-y-tecnicos-con-apoyo-del-bcie"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Global credit line to the Fondo Social para la Vivienda, increase",
+    "detail": "CABEI · 28 July 2026 · increase of US$50M · line of US$103.7M in all · social-interest housing",
+    "amount": "$50M",
+    "money": true,
+    "note": "About 1,250 home loans expected, half for women, benefiting some 3,875 people",
+    "text": "CABEI increased by US$50 million its global credit line to El Salvador’s Fondo Social para la Vivienda, bringing the line to US$103.7 million, for subloans to buy new or used social-interest homes and reduce the housing shortfall. About 1,250 loans are expected, half of them for women; so far the line has lent to 2,403 women and 3,591 men. It serves the shelter standard.",
+    "by": [
+     "CABEI",
+     "Fondo Social para la Vivienda"
+    ],
+    "url": "https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador"
+   },
+   {
+    "cat": "regional",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Academic and community integration programme for young people",
+    "detail": "IDB · Approved 24 June 2026 · ES-L1175 · sovereign-guaranteed investment loan",
+    "amount": "$100M",
+    "money": true,
+    "note": "To improve the continuity of young Salvadorans into upper-secondary and post-secondary education",
+    "text": "An IDB investment loan of US$100 million to improve the continuity of young Salvadoran students in upper-secondary and post-secondary education: support services in upper-secondary schools, wider access to post-secondary education and stronger capacity to follow the paths of students after school. It serves the education standard.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/es/proyecto/ES-L1175"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Road Infrastructure and Urban Mobility Programme, Phase II",
+    "detail": "CABEI · Approved 28 April 2026 · RN13W, Atiquizaya to Ahuachapán · northern corridor of the San Salvador ring road",
+    "amount": "$155M",
+    "money": true,
+    "note": "More than 1.17 million people to benefit; travel times cut by an estimated 45.6% on the sections",
+    "text": "CABEI financing of US$155 million for the second phase of El Salvador’s road infrastructure and urban mobility programme: 7.05 km of the RN13W highway widened to four lanes, 8.17 km of new roads and 30.4 km of cycle lanes, with designs for the northern and eastern corridors of the San Salvador metropolitan ring road. Roads that bring homes closer to work and markets serve the livelihood standard.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.bcie.org/noticias/bcie-aprueba-financiamiento-de-usdollar155-millones-para-dar-continuidad-al-fortalecimiento-de-la-infraestructura-vial-y-la-movilidad-urbana-en-el-salvador"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Guluchapa drinking water system, San Salvador metropolitan area",
+    "detail": "CABEI · Approved 25 February 2026 · ANDA · treatment plant of 650 litres per second · 25,000 household connections",
+    "amount": "$185M",
+    "money": true,
+    "note": "More than 156,000 people to benefit; coverage in the area to rise from 61.5% to 100%",
+    "text": "CABEI financing of US$185 million for the Republic of El Salvador, carried out by ANDA, for new water intake works, a treatment plant at Joya Grande of 650 litres per second, 37.14 km of distribution pipes, 25,000 household connections and a water quality laboratory. It is to benefit more than 156,000 people in seven districts of San Salvador and La Paz, and it serves the water standard.",
+    "by": [
+     "CABEI",
+     "ANDA"
+    ],
+    "url": "https://www.bcie.org/noticias/bcie-aprueba-usdollar185-millones-para-mejorar-el-sistema-de-agua-potable-guluchapa-en-el-area-metropolitana-de-san-salvador"
+   },
+   {
+    "cat": "regional",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Programme to Support Macroeconomic and Fiscal Sustainability",
+    "detail": "IDB · Approved 19 March 2025 · ES-L1153 · special development lending · closed",
+    "amount": "$500M",
+    "money": true,
+    "note": "To ensure fiscal sustainability and improve financial integrity and stability",
+    "text": "An IDB special development loan of US$500 million, with a sovereign guarantee, to strengthen El Salvador’s macroeconomic stability: to ensure fiscal sustainability and to improve the integrity and stability of the financial system. The operation is now closed.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/ES-L1153"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Credit facility for SMEs, women-led SMEs and green financing, Banco Davivienda Salvadoreño",
+    "detail": "IDB Invest · Approved 25 November 2025 · signed 12 December 2025 · loan of up to eight years · project 15665-01",
+    "amount": "$70M",
+    "money": true,
+    "note": "A loan of up to US$70 million, which participants may supplement with about US$50 million",
+    "text": "An IDB Invest loan of up to US$70 million, for up to eight years, to Banco Davivienda Salvadoreño to finance small and medium enterprises, SMEs led by women and green financing in El Salvador, with possible technical assistance in digitalisation and innovation. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banco Davivienda Salvadoreño"
+    ],
+    "url": "https://idbinvest.org/en/projects/davivienda-credit-facility-smes-women-led-smes-and-green-financing-el-salvador"
+   },
+   {
+    "cat": "multi",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Financing for MSMEs, Bancoagrícola",
+    "detail": "IFC · 6 November 2025 · US$115M from IFC · US$35M mobilised",
+    "amount": "$150M",
+    "money": true,
+    "note": "Priority for small businesses led by women and by people over 50. Status unchanged at the IFC release of 6 November 2025, checked 23 December 2026.",
+    "text": "A US$150 million financing for Bancoagrícola, of which US$115 million from IFC and US$35 million mobilised from others, to expand its lending to formal and informal micro, small and medium enterprises, with priority for small businesses led by women and by people over 50. IFC is also to advise the bank on its MSME credit processes; it serves the livelihood standard.",
+    "by": [
+     "IFC",
+     "Bancoagrícola"
+    ],
+    "url": "https://www.ifc.org/es/pressroom/2025/nueva-inversi-n-de-ifc-en-bancoagr-cola-potenciar-mipymes-y-empleo-en-el-salvador"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sustainable SME financing, Banco Agrícola",
+    "detail": "signed 9 June 2025 (IDB Invest project 15434-01) · approved 3 June 2025 · announced 29 July 2025 · status in implementation · up to US$40M from IDB Invest · up to US$10M from the Canadian Accelerator Fund · US$100M from private investors",
+    "amount": "$150M",
+    "money": true,
+    "note": "The whole operation; IDB Invest’s own loan is up to US$40 million. Approval, signing and status from IDB Invest’s project page, which describes an A Loan of up to US$40 million financed by IDB Invest, an A Loan of up to US$10 million from a blended finance component and B Loans of approximately US$100 million; the release of 29 July 2025: https://idbinvest.org/en/news-media/idb-invest-announces-financing-bancoagricola-boost-small-businesses-el-salvador. Moved from Announced to Signed on 22 December 2026",
+    "text": "A financing operation of up to US$150 million for Banco Agrícola to expand its lending to small and medium enterprises, particularly for sustainable projects: up to US$40 million from IDB Invest, up to US$10 million from the Canadian Accelerator Fund for Net Zero Emissions and Climate Resilience, and the rest from private investors. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banco Agrícola"
+    ],
+    "url": "https://idbinvest.org/en/projects/banco-agricola-loan-expand-financing-focus-impact-el-salvador"
+   },
+   {
+    "cat": "impact",
+    "status": "Active",
+    "tone": "active",
+    "name": "Debt conversion for the conservation of the Lempa river",
+    "detail": "DFC · CAF · JPMorgan · completed 16 October 2024 · US$1bn political risk insurance · US$200M standby letter of credit · 20 years",
+    "amount": "$1.031bn",
+    "money": true,
+    "note": "Bonds repurchased; US$350 million of the savings go to the Rio Lempa Conservation and Restoration Program over 20 years",
+    "text": "El Salvador repurchased US$1.031 billion of its outstanding bonds at discounts to par, financed by a loan arranged and made by JPMorgan Chase Bank, with US$1 billion of DFC political risk insurance and a US$200 million CAF standby letter of credit. US$350 million of the savings go over 20 years to the Rio Lempa Conservation and Restoration Program, co-managed by Catholic Relief Services and FIAES, for conservation, water security and ecosystem restoration in the Lempa watershed; it serves the water standard.",
+    "by": [
+     "DFC",
+     "CAF",
+     "JPMorgan",
+     "Republic of El Salvador"
+    ],
+    "url": "https://www.dfc.gov/media/press-releases/worlds-largest-debt-conversion-conservation-river-and-its-watershed-completed"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "pipeline",
+    "name": "Banco Industrial El Salvador domestic bond in senior debt tokens",
+    "detail": "disclosed by IDB Invest 10 August 2026 (project 16172-01) · status Proposed · investment type: domestic bond · IDB Invest would subscribe unsecured senior debt tokens issued by Banco Industrial El Salvador, S.A., in US dollars, as potential lead investor · tokens to be placed on the Digital Exchange (DAX) platform under the Salvadoran digital assets framework · proceeds for the bank’s loan portfolio in El Salvador, mainly small and medium-sized enterprises and possibly women-led SMEs",
+    "amount": "USD $ 50,000,000",
+    "money": true,
+    "note": "IDB Invest gives a projected board date of 15 December 2026. Amount as IDB Invest writes it (up to US$50 million); the page gives no tenor, coupon or arranger",
+    "text": "IDB Invest would buy digital debt tokens issued by Banco Industrial El Salvador, so that the bank can lend more to small and medium-sized enterprises, among them firms led by women. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banco Industrial El Salvador"
+    ],
+    "url": "https://idbinvest.org/en/projects/banco-industrial-debt-token-issuance-el-salvador"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Bancoagrícola first blue bonds, with IDB Invest",
+    "detail": "announced by IDB Invest 22 January 2026 · signed 15 December 2025 · approved 26 November 2025 (IDB Invest project 15562-01) · the first blue bond issuance in El Salvador, under a programme of up to $200 million of Banco Agrícola, S.A., in US dollars, to be listed on the Salvadoran Stock Exchange · first issuance in three tranches: $10 million subscribed by IDB Invest, $10 million, and $5 million with international co-investors such as the LAGreen Fund, managed by Finance in Motion · for responsible water management and marine ecosystem conservation",
+    "amount": "USD $ 10,000,000",
+    "money": true,
+    "note": "Amount as IDB Invest writes it, for its own subscription; status on the page: In implementation. The same page says IDB Invest may subscribe up to a total of US$15 million of the first issuance, and up to US$25 million alongside co-investors. No coupon, tenor or arranger is given. Release of 22 January 2026: https://idbinvest.org/en/news-media/idb-invest-and-bancoagricola-drive-first-blue-bond-issuance-el-salvador",
+    "text": "IDB Invest anchors the first blue bonds of Bancoagrícola, the first in El Salvador, whose proceeds finance responsible water use and the conservation of marine ecosystems. It serves the water standard.",
+    "by": [
+     "IDB Invest",
+     "Banco Agrícola"
+    ],
+    "url": "https://idbinvest.org/en/projects/banco-agricola-leading-way-first-blue-bond-issuance-el-salvador"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$35.8M",
+    "money": true,
+    "title": "Climate finance for the Dry Corridor",
+    "text": "Green Climate Fund financing approved on 20 October 2018 for a US$128 million FAO-led project to restore degraded ecosystems and help farmers withstand climate change.",
+    "source": "Green Climate Fund, 2018",
+    "url": "https://www.greenclimate.fund/project/fp089"
+   },
+   {
+    "year": "2020",
+    "figure": "$389M",
+    "money": true,
+    "title": "Emergency IMF financing for the pandemic",
+    "text": "IMF emergency financing under the Rapid Financing Instrument, approved on 14 April 2020, for liquidity in the COVID-19 crisis and higher health spending.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/news/articles/2020/04/14/pr20155-el-salvador-imf-executive-board-approves-a-us-389-million-disbursement-to-address-covid-19"
+   },
+   {
+    "year": "2023",
+    "figure": "$100M",
+    "money": true,
+    "title": "Water for the capital’s metropolitan area",
+    "text": "World Bank financing approved in April 2023 to make the Torogoz system, which serves about 40% of the Metropolitan Area’s population, more resilient and cut water losses.",
+    "source": "World Bank, 2023",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/04/24/banco-mundial-aprobo-100-millones-dolares-para-fortalecer-y-mejorar-los-servicios-de-agua-potable-el-salvador"
+   },
+   {
+    "year": "2024",
+    "figure": "$1.031B",
+    "money": true,
+    "title": "Debt converted for the Lempa river",
+    "text": "Bonds of $1.031 billion repurchased at discounts to par, with $1 billion of DFC political risk insurance and $350 million committed to the Lempa river over 20 years.",
+    "source": "DFC, 2024",
+    "url": "https://www.dfc.gov/media/press-releases/worlds-largest-debt-conversion-conservation-river-and-its-watershed-completed"
+   },
+   {
+    "year": "2025",
+    "figure": "$1.4B",
+    "money": true,
+    "title": "A 40-month IMF programme",
+    "text": "An Extended Fund Facility, approved on 26 February 2025, to strengthen public finances, rebuild external and financial buffers, and improve governance and transparency.",
+    "source": "IMF, 2025",
+    "url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+   },
+   {
+    "year": "2026",
+    "figure": "$501M",
+    "money": true,
+    "title": "The country’s first Program-for-Results loan",
+    "text": "AprendES, approved on 31 March 2026: a World Bank loan for reading, mathematics and digital learning in grades 2 to 11, the first Program-for-Results loan in the country.",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/banco-mundial-apoya-modernizacion-educativa-el-salvador-habilidades-ampliar-empleo"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "27.5%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-el-salvador-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-el-salvador-300x225.jpg",
+    "alt": "An airport arrivals hall in El Salvador at dusk, travellers seen from behind against tall windows looking onto volcanoes."
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "95.6%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-el-salvador-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-el-salvador-300x225.jpg",
+    "alt": "A hydroelectric dam and reservoir in El Salvador, water pouring through the spillway, power lines and a volcano behind."
+   },
+   {
+    "name": "The Farmland",
+    "figure": "57.7%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-el-salvador-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-el-salvador-300x225.jpg",
+    "alt": "Shade-grown coffee on the slopes of a volcano in El Salvador, with green fields in the valley below."
+   },
+   {
+    "name": "The People",
+    "figure": "6.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "24.4% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-el-salvador-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-el-salvador-300x225.jpg",
+    "alt": "A sunny plaza in the historic centre of San Salvador, El Salvador, with palm trees, a fountain and a volcano behind."
+   },
+   {
+    "name": "The Visitors",
+    "figure": "12.3%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-el-salvador-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-el-salvador-300x225.jpg",
+    "alt": "A deep blue crater lake in El Salvador ringed by green slopes, with boats on the water and a volcano beyond."
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-09",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "An AI tutor in public schools",
+    "who": "Government of El Salvador",
+    "status": "Rolling out",
+    "text": "An AI tutor guides each student with questions and step-by-step hints, and dashboards show teachers in real time where pupils need support.",
+    "figure": "Nearly 1,000",
+    "label": "schools reached by the AI-supported reform, from a 10-school pilot in 2024",
+    "source": "World Bank, 12 October 2026",
+    "url": "https://www.worldbank.org/en/news/feature/2026/10/08/aprender-futuro-el-salvador-utiliza-inteligencia-artificial-transformar-educacion"
+   },
+   {
+    "standard": "Health",
+    "name": "DoctorSV, virtual care with AI",
+    "who": "Government of El Salvador",
+    "status": "Rolling out",
+    "text": "An app for virtual medical care with the assistance of artificial intelligence, launched by the President of the Republic.",
+    "source": "Consejo Superior de Salud Pública, 15 November 2025",
+    "url": "https://cssp.gob.sv/lanzamiento-de-la-app-doctorsv-para-atencion-medica-virtual/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in El Salvador.",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "FUSAL (Fundación Salvadoreña para la Salud y el Desarrollo Humano)",
+    "text": "A Salvadoran foundation that runs early-childhood, education-quality and reading programmes, with more than 600 volunteers leading learning spaces for children in their communities; it reports that 91% of the children it serves improve their reading, comprehension and fluency. It works directly in 223 communities in all 14 departments and benefits more than 100,000 people a year.",
+    "source": "El Diario de Hoy, 2026",
+    "url": "https://www.eldiariodehoy.com/gente-y-empresa/fusal-educacion-primera-infancia/95252/2026/"
+   },
+   {
+    "standard": "Education",
+    "name": "Glasswing International",
+    "text": "A non-profit that turns schools into community centres, with after-school clubs run by volunteer mentors, clubs for adolescent girls, a FabLab for young people and SanaMente, a mental-health programme for teachers and other frontline workers. It has worked with a school in Las Palmas, San Salvador, since 2010.",
+    "source": "Glasswing International, 2025",
+    "url": "https://glasswing.org/?p=3653"
+   },
+   {
+    "standard": "Education",
+    "name": "Kodigo",
+    "text": "A technology academy founded in 2017 that trains Salvadorans in programming and artificial intelligence, with an AI tutor available around the clock; more than 1,780 people had taken part in its AI programmes by October 2026. With IDB Lab it ran a programming bootcamp for people in vulnerable situations, who paid nothing until they found a job in the technology sector.",
+    "source": "Estrategia & Negocios, 2026",
+    "url": "https://www.revistaeyn.com/empresasymanagement/kodigo-lanza-herramientas-de-ia-y-bootcamps-para-capacitar-talento-en-el-salvador-BM32496351"
+   },
+   {
+    "standard": "Shelter",
+    "name": "FUNDASAL (Fundación Salvadoreña de Desarrollo y Vivienda Mínima)",
+    "text": "A non-profit founded in 1968 that builds and improves homes with rural and urban communities through mutual aid, in which each family gives about 24 hours of work a week, which it says cuts costs by 55% against social housing built with industrial materials. It won a World Habitat Award in 2025 for work in 12 rural communities and two rural housing cooperatives, where 640 earth houses were built or improved for 2,708 people.",
+    "source": "World Habitat Awards 2025, IDEASS",
+    "url": "https://www.ideassonline.org/public/pdf/FUNDASALWinnerHabitat2025Award-ESP.pdf"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Hábitat para la Humanidad El Salvador",
+    "text": "A housing organisation at work in El Salvador since 1992 that builds and improves homes to each family’s needs, financed by credit, credit with subsidy or subsidy. It served 106,322 people in its 2025 fiscal year, including 14,645 through incremental building and 2,170 through new homes.",
+    "source": "Habitat for Humanity, 2025",
+    "url": "https://www.habitat.org/sites/default/files/documents/ESP_El%20Salvador%20AF25.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "SAC Optima",
+    "text": "A lender to small businesses since 2009 that became a savings and credit society in 2024, able to take deposits under the supervision of the Superintendency of the Financial System; it serves about 20,000 clients through 16 branches, mostly micro, small and medium enterprises and informal sector workers. The Belgian development investor BIO, which lent it US$5 million in 2021, granted it technical assistance in October 2025.",
+    "source": "BIO, 2025",
+    "url": "https://www.bio-invest.be/en/investments/optima-servicios-financieros-s-a-de-c-v-2"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Apoyo Integral",
+    "text": "A microfinance institution, regulated since 2009, that lends to the upper micro segment and small enterprises through 26 branches and more than 440 payment points: 55% of its credit clients have no credit history in the regulated financial system, and 55% of its portfolio is in rural areas. BIO lent it US$10 million in 2020.",
+    "source": "BIO, 2020",
+    "url": "https://www.bio-invest.be/en/investments/sociedad-de-ahorro-y-cr%C3%A9dito-apoyo-integral"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "69.1%",
+  "gap_text": "Of children in El Salvador cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 54.5,
+   "display": "54.5%",
+   "note": "Not food insecure; 45.5% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SV"
+  },
+  {
+   "name": "Water",
+   "value": 91.6,
+   "display": "91.6%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SV"
+  },
+  {
+   "name": "Shelter",
+   "value": 36.0,
+   "display": "36%",
+   "note": "Safely managed sanitation; 16.5% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SV"
+  },
+  {
+   "name": "Energy",
+   "value": 95.0,
+   "display": "95%",
+   "note": "95% cook with clean fuels and technology; 98.7% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SV"
+  },
+  {
+   "name": "Education",
+   "value": 30.9,
+   "display": "30.9",
+   "note": "30.9% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SV"
+  },
+  {
+   "name": "Health",
+   "value": 79.0,
+   "display": "79",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SLV"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 70.1,
+   "display": "70.1%",
+   "note": "Above US$8.30 a day; 29.9% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SV"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-14",
+   "label": "14 Dec 2026",
+   "title": "El Salvador podría recibir hasta $214 millones para modernizar aduanas y servicios digitales",
+   "highlight": "$214 millones",
+   "url": "https://www.eldiariodehoy.com/noticias/nacionales/el-salvador-aduanas-servicios-digitales-caf-bukele/103695/2026/",
+   "source": "El Diario de Hoy",
+   "dn": 185,
+   "dn_title": "CAF approves up to $214 million for El Salvador’s customs and digital services",
+   "dn_figure": "$214m"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+   "highlight": "US$1.85 billion+",
+   "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+   "source": "OPEC Fund",
+   "dn": 270,
+   "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+   "dn_figure": "US$1.85bn+"
+  },
+  {
+   "date": "2026-12-04",
+   "label": "4 Dec 2026",
+   "title": "El Salvador, Bolivia pick up IDB funds",
+   "highlight": "",
+   "url": "https://latinfinance.com/daily-brief/2026/12/04/el-salvador-bolivia-pick-up-idb-funds/",
+   "source": "LatinFinance",
+   "dn": 121,
+   "dn_title": "IDB approves three loans for El Salvador worth US$643 million, including a new hospital",
+   "dn_figure": "US$643m"
+  },
+  {
+   "date": "2026-12-02",
+   "label": "2 Dec 2026",
+   "title": "Asamblea autoriza préstamo de $230 millones del Banco Mundial para el programa de vivienda HogarES",
+   "highlight": "$230 millones",
+   "url": "https://croniosv.com/nacionales/economia/asamblea-autoriza-prestamo-de-230-millones-del-banco-mundial-para-el-programa-de-vivienda-hogares/",
+   "source": "Diario Digital Cronio",
+   "dn": 79,
+   "dn_title": "El Salvador authorises a US$230 million World Bank loan for affordable housing",
+   "dn_figure": "US$230m"
+  },
+  {
+   "date": "2026-11-19",
+   "label": "19 Nov 2026",
+   "title": "Asamblea ratifica préstamo de $50 millones para ejecutar el Censo Económico",
+   "title_en": "Assembly ratifies a $50 million loan to carry out the Economic Census",
+   "lang": "es",
+   "highlight_en": "$50 million",
+   "highlight": "$50 millones",
+   "url": "https://www.eldiariodehoy.com/noticias/nacionales/asamblea-ratifica-prestamo-censo-economico/101008/2026/",
+   "source": "El Diario de Hoy"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "Asamblea aprueba emisión de $860 millones en títulos valores: ¿cuál será el destino?",
+   "title_en": "Assembly approves an $860 million securities issue: where will the money go?",
+   "lang": "es",
+   "highlight_en": "$860 million",
+   "highlight": "$860 millones",
+   "url": "https://diario.elmundo.sv/politica/asamblea-aprueba-emision-de-860-millones-en-titulos-valores-cual-sera-el-destino",
+   "source": "Diario El Mundo"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "¿Qué aprobó la Asamblea Legislativa? Estos son los puntos clave de la sesión plenaria 135",
+   "title_en": "What did the Legislative Assembly approve? The key points of plenary session 135",
+   "lang": "es",
+   "highlight": "",
+   "url": "https://www.elsalvador.com/noticias/nacional/asamblea-aprueba-prestamos-beneficios/1304596/2026/",
+   "source": "El Diario de Hoy"
+  },
+  {
+   "date": "2026-10-01",
+   "label": "1 Oct 2026",
+   "title": "IMF Executive Board Concludes the Second and Third Reviews Under the Extended Fund Facility for El Salvador",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff",
+   "source": "IMF"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-20T04:29Z",
+ "reviewed": "2026-11-18T00:54Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/sv.svg",
+   "alt": "The flag of El Salvador: three horizontal bands, blue, white and blue, with the coat of arms at the centre of the white band",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The flor de izote",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/el-salvador-izote.svg",
+   "alt": "A flor de izote, a tall spike of hanging bell-shaped flowers rising from a rosette of sword-shaped yucca leaves, engraved in gold on deep teal",
+   "source": "Ministry of Culture of El Salvador, 2023",
+   "url": "https://www.cultura.gob.sv/nuestra-flor-nacional-es-la-pieza-del-mes-del-muhnes/"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The torogoz",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/el-salvador-torogoz.svg",
+   "alt": "A torogoz, the turquoise-browed motmot, perched on a branch, with its dark eye mask, long bill and long tail ending in a racket-shaped tip, engraved in gold on deep teal",
+   "source": "Ministry of Culture of El Salvador, 2021",
+   "url": "https://www.cultura.gob.sv/los-simbolos-patrios-son-la-pieza-del-mes-del-museo-regional-de-occidente/"
+  },
+  {
+   "kicker": "A national tree",
+   "title": "The maquilishuat",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/el-salvador-maquilishuat.svg",
+   "alt": "A maquilishuat tree in flower, its spreading crown covered in five-lobed blossoms, with a few blossoms falling to the ground, engraved in gold on deep teal",
+   "source": "Ministry of Culture of El Salvador, 2021",
+   "url": "https://www.cultura.gob.sv/los-simbolos-patrios-son-la-pieza-del-mes-del-museo-regional-de-occidente/"
+  },
+  {
+   "kicker": "1821",
+   "title": "15 September",
+   "mark": "15"
+  }
+ ],
+ "brief": {
+  "about": "The El Salvador Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The El Salvador Blueprint · In brief",
+  "heading": "A debt conversion for a river. Education still out of reach.",
+  "text": "El Salvador has drawn finance to its river, its reforms and its schools: in 2024 it repurchased $1.031 billion of bonds at a discount, with $350 million committed to the Lempa watershed; in 2025 the IMF approved a US$1.4 billion programme; and in 2026 the World Bank approved US$501 million for AprendES, the first Program-for-Results loan in the country. 95% cook with clean fuels and 91.6% have basic drinking water (2024). Education is furthest from reach: 69% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: finance built on El Salvador’s diaspora, clean grid and farmland can make every child a reader.",
+  "link": {
+   "text": "The Data Room for El Salvador",
+   "url": "https://perfectnations.com/blueprints/el-salvador/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "DFC, 2024 (the Lempa river debt conversion: $1.031 billion of bonds repurchased, $350 million committed to the watershed)",
+    "url": "https://www.dfc.gov/media/press-releases/worlds-largest-debt-conversion-conservation-river-and-its-watershed-completed"
+   },
+   {
+    "text": "IMF, 2025 (the 40-month US$1.4 billion Extended Fund Facility)",
+    "url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+   },
+   {
+    "text": "World Bank, 2026 (AprendES, US$501 million, the first Program-for-Results loan in the country)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/banco-mundial-apoya-modernizacion-educativa-el-salvador-habilidades-ampliar-empleo"
+   },
+   {
+    "text": "World Bank, El Salvador Learning Poverty Brief, 2024 (learning poverty, LLECE 2019 data)",
+    "url": "https://documents1.worldbank.org/curated/en/099060124163630082/pdf/P179209-3c140c28-1a54-4d82-9bb7-429cc7ddaaf9.pdf"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "nation": "Honduras",
+ "page_version": "1.0",
+ "updated": "2026-12-05",
+ "steward": {
+  "name": "Karla Mejía",
+  "role": "Nation Steward of Honduras"
+ },
+ "population": 11005850,
+ "hero": {
+  "lead": "A nation of 11.0 million where citizens abroad send home three tenths of the economy, two thirds of the power is renewable, and the World Bank finances roads and transparency.",
+  "stats": [
+   {
+    "value": "30.1%",
+    "label": "Remittances, share of GDP, 2025"
+   },
+   {
+    "value": "3.3%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "40.3%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From IMF support to roads and transparency.",
+  "record": [
+   {
+    "value": "$187M",
+    "money": true,
+    "text": "Sustainable Connectivity Project, December 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181166"
+   },
+   {
+    "value": "$145M",
+    "money": true,
+    "text": "Financing for transparency and sustainability, February 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/17/banco-mundial-impulsa-transparencia-sostenibilidad-honduras"
+   },
+   {
+    "value": "SDR 456.9M",
+    "money": false,
+    "text": "IMF credit outstanding at 31 March 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/Countries/HND"
+   },
+   {
+    "value": "30.1%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=HN"
+   },
+   {
+    "value": "$725M",
+    "money": true,
+    "text": "Disbursed under the IMF Extended Fund Facility and Extended Credit Facility by 29 June 2026, of about US$847 million approved in September 2023",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1hndea2026001.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sovereign bond, 6.4% due July 2036",
+    "detail": "Secretaría de Finanzas · 6.4% notes due July 2036 · Legislative Decree 62-2026 · offering circular of 2026",
+    "amount": "",
+    "money": false,
+    "note": "Listed by the Secretaría de Finanzas with its 2026 offering circular and placement presentation",
+    "text": "An international bond of the Republic of Honduras paying 6.4% and maturing in July 2036, authorised by Legislative Decree 62-2026 and listed by the Secretaría de Finanzas with its 2026 offering circular. The proceeds go to the central government, whose budget carries public spending on the BASE standards.",
+    "by": [
+     "Government of Honduras",
+     "Secretaría de Finanzas"
+    ],
+    "url": "https://www.sefin.gob.hn/inversionistas/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Thematic green, social and sustainable sovereign bond, reopening",
+    "detail": "Secretaría de Finanzas · 8.625% notes due November 2034 · reopened in 2025 for US$200M · US$900M outstanding at 30 June 2026",
+    "amount": "$200M",
+    "money": true,
+    "note": "Proceeds for government programmes and projects with positive social and environmental impacts, in line with the Sustainable Development Goals",
+    "text": "The Government reopened its thematic green, social and sustainable sovereign bond, the 8.625% notes due November 2034, for US$200 million in 2025; the issue stood at US$900 million at 30 June 2026. The Secretaría de Finanzas states that the reopening finances government programmes and projects meant to generate positive social and environmental impacts, in line with the United Nations Sustainable Development Goals. It links sovereign borrowing to social and environmental results.",
+    "by": [
+     "Government of Honduras",
+     "Secretaría de Finanzas"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/liquidacion2025/2025/index_html_files/4-Deuda%20Publica%20de%20la%20Administracion%20Central%202025.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Supplementary financing, Development Policy Financing on Fiscal and Climate Transparency and Sustainability",
+    "detail": "World Bank · signed in the second quarter of 2026 · executed by the Secretaría de Finanzas",
+    "amount": "$125M",
+    "money": true,
+    "note": "Adds to the US$145.3M first operation of February 2025",
+    "text": "Supplementary financing from the World Bank to the first development policy financing on fiscal and climate transparency and sustainability, signed by the Secretaría de Finanzas in the second quarter of 2026. It is budget support: the funds go to the general budget, which carries public spending on the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/08/Informe_Deuda_Publica_Honduras_II_Trimestre_2026_publicacion_web.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Resilient Management of the CA-13 Road Corridor, La Ceiba to Puerto Castilla",
+    "detail": "World Bank · loan 7879-HN · press release 10 July 2025 · contract start 13 August 2025 · disbursement deadline 31 December 2033",
+    "amount": "$100M",
+    "money": true,
+    "note": "Co-financed by Spain (ICO, FONPRODE) with US$79.9M",
+    "text": "A US$100 million World Bank loan for the resilient management of the CA-13 road corridor between La Ceiba and Puerto Castilla in northern Honduras, executed by SIT; no disbursement was recorded by the end of 2025. It serves livelihood, by connecting people to work, markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/07/10/banco-mundial-apoya-mejor-gestion-infraestructura-vial-norte-honduras"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Gender Equality and Social Inclusion Programme",
+    "detail": "OPEC Fund · loan 16404PL · contract start 1 July 2025 · disbursement deadline 29 May 2026 · executed by the Secretaría de Finanzas",
+    "amount": "$50M",
+    "money": true,
+    "note": "The OPEC Fund disbursed US$50.8M to Honduras in the first half of 2026",
+    "text": "A US$50 million sector loan from the OPEC Fund for International Development for the Gender Equality and Social Inclusion Programme, executed by the Secretaría de Finanzas. It finances the budget in support of policies for women and excluded groups, and bears on livelihood.",
+    "by": [
+     "OPEC Fund for International Development"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "First Development Policy Financing on Fiscal and Climate Transparency and Sustainability",
+    "detail": "World Bank · loans 7703-HN and 7702-HN · press release and contract start 17 February 2025 · US$145.3M · disbursement deadline 29 May 2026",
+    "amount": "$145M",
+    "money": true,
+    "note": "Supplementary financing of US$125M signed in the second quarter of 2026",
+    "text": "A US$145.3 million development policy financing from the World Bank, with a contract start of 17 February 2025, executed by the Secretaría de Finanzas, to promote fiscal and climate transparency and sustainability. It is budget support: the funds go to the general budget, which carries public spending on the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/17/banco-mundial-impulsa-transparencia-sostenibilidad-honduras"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Sustainable Connectivity Project",
+    "detail": "World Bank · loan 7672-HN · approved 17 December 2024 · contract start 18 December 2024 · disbursement deadline 31 December 2031",
+    "amount": "$187M",
+    "money": true,
+    "note": "US$0.3M disbursed by the end of 2025",
+    "text": "A US$187 million World Bank loan for the connectivity and resilience of the road network of north-western Honduras, executed by SIT. It serves livelihood, by connecting people to work, markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181166"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "INNOVASAN: innovation, resilience and sustainability of agrifood systems in the north-centre",
+    "detail": "IFAD · loan 2000005030 · contract start 4 September 2024 · disbursement deadline 4 March 2034",
+    "amount": "$7.7M",
+    "money": true,
+    "note": "A further IFAD loan of US$10.0M (2000005029) starts the same day",
+    "text": "A US$7.7 million loan from the International Fund for Agricultural Development for the Project to Strengthen Innovation, Resilience and Sustainability of Agrifood Systems in the North-Centre of Honduras (INNOVASAN). It serves the food and livelihood standards; no disbursement was recorded by the end of 2025.",
+    "by": [
+     "IFAD"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Extended Fund Facility and Extended Credit Facility",
+    "detail": "IMF · approved 21 September 2023 · 36 months · SDR 624.5M · fourth and fifth reviews completed 29 June 2026 · about US$725M (SDR 535.3M) disbursed",
+    "amount": "$847M",
+    "money": true,
+    "note": "The authorities requested a short extension to complete the sixth and final reviews",
+    "text": "Two 36-month IMF arrangements totalling about US$847 million (SDR 624.5 million), approved on 21 September 2023. On 29 June 2026 the Executive Board completed the fourth and fifth reviews, releasing about US$242 million (SDR 178.4 million) and bringing disbursements to about US$725 million. The programme supports fiscal discipline, the reorganisation of social spending to protect vulnerable households and climate resilience.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1hndea2026001.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Towards More Inclusive Education: Transforming the Rural School",
+    "detail": "IDB · signed in the second quarter of 2026 · executed by the Secretaría de Educación",
+    "amount": "$55M",
+    "money": true,
+    "note": "Education is the standard furthest from reach in Honduras",
+    "text": "A US$55 million loan from the Inter-American Development Bank, signed in the second quarter of 2026 and executed by the Secretaría de Educación, for the programme Towards More Inclusive Education: Transforming the Rural School. It serves education, the standard furthest from reach: on 2019 data, 79.3% of children in Honduras could not read a simple text by the end of primary school.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/08/Informe_Deuda_Publica_Honduras_II_Trimestre_2026_publicacion_web.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Fiscal Strengthening Programme for Inclusive Growth",
+    "detail": "IDB · signed in the second quarter of 2026 · executed by the Secretaría de Finanzas",
+    "amount": "$100M",
+    "money": true,
+    "note": "Signed with the World Bank supplementary financing: US$280M of external loans in the quarter",
+    "text": "A US$100 million loan from the Inter-American Development Bank for the Fiscal Strengthening Programme for Inclusive Growth, signed in the second quarter of 2026 and executed by the Secretaría de Finanzas. It is budget support: the funds go to the general budget, which carries public spending on the BASE standards.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/08/Informe_Deuda_Publica_Honduras_II_Trimestre_2026_publicacion_web.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Western Corridor CA-4, Chamelecón to Naco: widening, rehabilitation and improvement",
+    "detail": "CAF · contract start 16 October 2025 · disbursement deadline 22 October 2031 · executed by SIT",
+    "amount": "$160M",
+    "money": true,
+    "note": "No disbursement recorded by the end of 2025",
+    "text": "A US$160 million loan from CAF, the development bank of Latin America and the Caribbean, to widen, rehabilitate and improve the CA-4 Western Corridor between Chamelecón and Naco. It serves livelihood, by connecting people to work, markets and services.",
+    "by": [
+     "CAF"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Coffee Bonus Programme for Small and Medium Producers",
+    "detail": "CAF · contract start 16 October 2025 · disbursement deadline 16 April 2027 · executed by the Secretaría de Agricultura y Ganadería",
+    "amount": "$10M",
+    "money": true,
+    "note": "Programa Bono Cafetero",
+    "text": "A US$10 million loan from CAF for the Programa Bono Cafetero, in support of small and medium coffee producers, executed by the Secretaría de Agricultura y Ganadería. It serves livelihood for coffee-farming families.",
+    "by": [
+     "CAF"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Sustainable Recovery of Lake Yojoa Programme",
+    "detail": "CABEI · loan 2336 · contract start 20 December 2024 · disbursement deadline 5 July 2031",
+    "amount": "$80M",
+    "money": true,
+    "note": "No disbursement recorded by the end of 2025",
+    "text": "A US$80 million loan from the Central American Bank for Economic Integration for the Programme for the Sustainable Recovery of Lake Yojoa. It serves the water standard, through the recovery of the lake and its basin.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "El Tablón Multipurpose Dam, Stage I",
+    "detail": "CABEI · loan 2342 · contract start 17 December 2024 · disbursement deadline 18 February 2031",
+    "amount": "$300M",
+    "money": true,
+    "note": "No disbursement recorded by the end of 2025",
+    "text": "A US$300 million loan from the Central American Bank for Economic Integration for the construction of the first stage of the El Tablón multipurpose dam. A multipurpose dam stores water for several uses, such as supply, irrigation, flood control and power, and so bears on the water, food and energy standards.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Honduras Resilient Roads Programme (PCR-HN)",
+    "detail": "CABEI · loan 2333 · contract start 14 December 2023 · disbursement deadline 31 October 2029 · 12.5% disbursed at the end of 2025",
+    "amount": "$607M",
+    "money": true,
+    "note": "A further US$96.3M (loan 2335) finances section B-1, the El Progreso bypass, from 5 August 2024",
+    "text": "A US$607 million loan from the Central American Bank for Economic Integration for the Honduras Resilient Roads Programme; US$75.9 million had been disbursed by the end of 2025. It serves livelihood, by connecting people to work, markets and services.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Hospital Network Support Programme (PARH)",
+    "detail": "CABEI · loan 2329 · contract start 14 December 2023 · disbursement deadline 31 July 2028 · 43.7% disbursed at the end of 2025",
+    "amount": "$125.4M",
+    "money": true,
+    "note": "US$54.8M disbursed by the end of 2025",
+    "text": "A US$125.4 million loan from the Central American Bank for Economic Integration for the Programme of Support to the Hospital Network of the Republic of Honduras. It serves the health standard.",
+    "by": [
+     "CABEI"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Resilient Management of the CA-13 Road Corridor, co-financing",
+    "detail": "Spain, ICO (FONPRODE) · contract start 7 August 2025 · disbursement deadline 31 December 2033 · alongside World Bank loan 7879-HN",
+    "amount": "$79.9M",
+    "money": true,
+    "note": "The Secretaría de Finanzas annual debt report gives US$79.8M",
+    "text": "Spain’s FONPRODE, through the Instituto de Crédito Oficial (ICO), co-finances with the World Bank the resilient management of the CA-13 road corridor between La Ceiba and Puerto Castilla. It serves livelihood, by connecting people to work, markets and services.",
+    "by": [
+     "ICO",
+     "FONPRODE",
+     "Spain"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Hospital Network Strengthening Project",
+    "detail": "JICA · loan HO-P7 · contract start 20 March 2024 · disbursement deadline 20 March 2030 · 0.2% disbursed at the end of 2025",
+    "amount": "$75M",
+    "money": true,
+    "note": "Amount as recorded in US dollars by the Secretaría de Finanzas",
+    "text": "A US$75 million loan from the Japan International Cooperation Agency to strengthen the hospital network of Honduras. It serves the health standard.",
+    "by": [
+     "JICA"
+    ],
+    "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/04/Informe-de-Cartera-IV-Trimestre-2025-DGCP-FEMS.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$311.3M",
+    "money": true,
+    "title": "A precautionary IMF programme",
+    "text": "A Stand-By Arrangement and a Standby Credit Facility, approved on 15 July 2019, that the authorities intended to treat as precautionary, protecting social spending.",
+    "source": "IMF, 2019",
+    "url": "https://www.imf.org/en/News/Articles/2019/07/16/pr19284-honduras-imf-executive-board-approves-stand-by-arrangement-and-standby-credit-facility"
+   },
+   {
+    "year": "2020",
+    "figure": "$223M",
+    "money": true,
+    "title": "More IMF support for the pandemic",
+    "text": "The IMF Executive Board raised access under both arrangements by about US$223 million, to mitigate the pandemic’s impact and support more health care and social spending.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/News/Articles/2020/06/01/pr20230-honduras-imf-execboard-completes-2nd-rev-under-sba-scf-arrange-approves-support-covid19"
+   },
+   {
+    "year": "2023",
+    "figure": "$822M",
+    "money": true,
+    "title": "A three-year IMF programme",
+    "text": "Extended Fund Facility and Extended Credit Facility arrangements of SDR 624.5 million, to improve governance and transparency and build a well-targeted social safety net.",
+    "source": "IMF, 2023",
+    "url": "https://www.imf.org/en/news/articles/2023/09/21/pr23321-honduras-imf-executive-board-approve-under-eff-and-ecf-for-honduras"
+   },
+   {
+    "year": "2024",
+    "figure": "$187M",
+    "money": true,
+    "title": "A resilient road for the north-west",
+    "text": "World Bank financing approved in December 2024 for a new road corridor in north-western Honduras, from the CA-4 near Macuelizo to Corinto, benefiting 194,000 people.",
+    "source": "World Bank, 2024",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/12/16/banco-mundial-honduras-conectividad-resiliencia-red-vial-region-noroccidental"
+   },
+   {
+    "year": "2025",
+    "figure": "$145M",
+    "money": true,
+    "title": "Finance for fiscal and climate transparency",
+    "text": "World Bank development policy financing, approved in February 2025, for tax reporting standards, sustainable bond rules and small farmers meeting EU deforestation rules.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/17/banco-mundial-impulsa-transparencia-sostenibilidad-honduras"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "30.1%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-honduras-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-honduras-300x225.jpg",
+    "alt": "A passenger ferry at the quay of a Caribbean harbour on the coast of Honduras at dusk, with green mountains behind"
+   },
+   {
+    "name": "The Forest",
+    "figure": "52.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-honduras-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-honduras-300x225.jpg",
+    "alt": "Forested mountain ridges of pine and broadleaf trees in Honduras, with morning mist in the valleys and a stream below"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "64.9%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-honduras-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-honduras-300x225.jpg",
+    "alt": "A concrete arch hydroelectric dam in a forested mountain canyon in Honduras, with its reservoir behind and power lines on the ridge"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "32%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-honduras-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-honduras-300x225.jpg",
+    "alt": "Rows of bananas, sugar cane and maize with irrigation channels across a green valley in northern Honduras, with forested mountains behind"
+   },
+   {
+    "name": "The People",
+    "figure": "11.0m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "30.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-honduras-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-honduras-300x225.jpg",
+    "alt": "A hillside street of colourful houses and an open-air fruit market in Tegucigalpa, Honduras, with the city and mountains beyond in late-afternoon light"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-10",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "MARIA, a virtual assistant",
+    "who": "Secretaría de Seguridad and Policía Nacional, with UNDP",
+    "status": "In use",
+    "text": "A free, confidential assistant uses artificial intelligence to help anyone identify signs of risk of violence against women, as a first contact with emergency numbers.",
+    "figure": "More than 2,000",
+    "label": "messages since it was presented in mid-2024",
+    "source": "UNDP, 19 March 2025",
+    "url": "https://www.undp.org/es/node/513771"
+   },
+   {
+    "standard": "Enablers",
+    "name": "MDC en tus Manos, on WhatsApp",
+    "who": "Mayor’s Office of the Central District (AMDC)",
+    "status": "Rolling out",
+    "text": "Called Honduras’s first municipal AI agent, it gives residents of the capital water and rubbish collection schedules and routes reports of leaks and potholes.",
+    "source": "Televisión Nacional de Honduras, 18 August 2026",
+    "url": "https://tnh.gob.hn/television/con-mdc-en-tus-manos-la-amdc-le-apuesta-a-modernizar-sus-servicios"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Honduras.",
+  "items": [
+   {
+    "standard": "Shelter",
+    "name": "Hábitat para la Humanidad Honduras",
+    "text": "A non-profit that builds and improves homes and offers credit for homes and land repaid in affordable instalments: between 2022 and December 2025 it laid 2,972 concrete floors in Honduras for 14,860 people, at an estimated L13,000 a floor with families contributing unskilled labour, and it aims at 9,160 floors by 2028.",
+    "source": "La Prensa, 2026",
+    "url": "https://www.laprensa.hn/premium/vivienda-social-credito-habitat-humanidad-honduras-IN29535814"
+   },
+   {
+    "standard": "Energy",
+    "name": "Proyecto Mirador",
+    "text": "A clean cooking non-profit, begun in 2004, that builds improved cookstoves in homes from materials the families provide and earns carbon credits under the Gold Standard for its Honduras programme; it has installed 400,000 stoves in Honduras and Guatemala, reaching more than 1.6 million people, and in 2026 received an AA rating from Calyx Global.",
+    "source": "Business Wire, 2026",
+    "url": "https://www.businesswire.com/news/home/20260407434068/en/Proyecto-Mirador-Becomes-First-Latin-American-Cookstove-Project-to-Earn-AA-Rating-from-Calyx-Global"
+   },
+   {
+    "standard": "Health",
+    "name": "ASHONPLAFA (Asociación Hondureña de Planificación de Familia)",
+    "text": "A non-governmental organisation that provides sexual and reproductive health care, including family planning, through clinical medical programmes, social marketing and community services; it has committed to serve 400,000 women and 60,000 young people and adolescents with family planning, 15% more than it serves now.",
+    "source": "FP2030, 2025",
+    "url": "https://www.fp2030.org/?p=38581"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Café Orgánico Marcala (COMSA)",
+    "text": "A social enterprise of coffee growers in Marcala, La Paz, focused on environmental stewardship, economic justice and human development; in 2025 it began work with Lutheran World Relief to bring training, equipment and advice on sustainable production and crop diversification to 1,500 farming families in La Paz and Intibucá.",
+    "source": "Corus International, 2025",
+    "url": "https://corusinternational.org/story-hub/strengthening-coffee-farmers-honduras-new-partnerships-molina-de-honduras-and-comsa"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Cooperativa ELGA (Coopelga)",
+    "text": "A savings and credit cooperative, described by IDB Invest as the cooperative with the most assets in Honduras, with a majority female membership; it supports women to become micro-entrepreneurs and in 2024 began work with IDB Invest on a strategy to finance small and medium enterprises led or owned by women.",
+    "source": "IDB Invest, 2024",
+    "url": "https://idbinvest.org/en/news-media/idb-invest-partners-coopelga-promote-honduran-women-entrepreneurs-3"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "79.3%",
+  "gap_text": "Of children in Honduras cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 58.7,
+   "display": "58.7%",
+   "note": "Not food insecure; 41.3% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=HN"
+  },
+  {
+   "name": "Water",
+   "value": 65.5,
+   "display": "65.5%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=HN"
+  },
+  {
+   "name": "Shelter",
+   "value": 68.5,
+   "display": "68.5%",
+   "note": "City dwellers outside slums; 31.5% live in slums; safely managed sanitation is not measured, dated",
+   "source": "UN-Habitat, 2018",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=HN"
+  },
+  {
+   "name": "Energy",
+   "value": 57.0,
+   "display": "57%",
+   "note": "57% cook with clean fuels and technology; 95.5% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=HN"
+  },
+  {
+   "name": "Education",
+   "value": 20.7,
+   "display": "20.7",
+   "note": "20.7% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=HN"
+  },
+  {
+   "name": "Health",
+   "value": 64.0,
+   "display": "64",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~HND"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 39.9,
+   "display": "39.9%",
+   "note": "Above the national poverty line; 60.1% live below it",
+   "source": "World Bank, 2025",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HN"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-24",
+   "label": "24 Nov 2026",
+   "title": "Honduras obtiene préstamo de $150 millones del CAF para financiar viviendas sociales",
+   "title_en": "Honduras obtains a $150 million CAF loan to finance social housing",
+   "lang": "es",
+   "highlight_en": "$150 million",
+   "highlight": "$150 millones",
+   "url": "https://centroamerica360.com/economia/honduras-obtiene-prestamo-de-150-millones-del-caf-para-financiar-viviendas-sociales",
+   "source": "Centroamérica 360",
+   "dn": 119,
+   "dn_title": "Honduras signs a US$150 million CAF loan, first of three, for social housing",
+   "dn_figure": "US$150m"
+  },
+  {
+   "date": "2026-11-06",
+   "label": "6 Nov 2026",
+   "title": "IDB approves US$101.68mn financing to improve road connectivity and strengthen Honduras’ production chains",
+   "highlight": "US$101.68mn",
+   "url": "https://www.bnamericas.com/en/news/idb-approves-us10168mn-financing-to-improve-road-connectivity-and-strengthen-honduras-production-chains",
+   "source": "BNamericas"
+  },
+  {
+   "date": "2026-11-06",
+   "label": "6 Nov 2026",
+   "title": "IFC, DEG and Norfund Invest in Banpaís to Support SMEs, Promote Sustainable Investments and Create Jobs in Honduras",
+   "highlight": "",
+   "url": "https://nextbillion.net/news/ifc-deg-and-norfund-invest-in-banpais-to-support-smes-promote-sustainable-investments-and-create-jobs-in-honduras/",
+   "source": "IFC (NextBillion)"
+  },
+  {
+   "date": "2026-11-04",
+   "label": "4 Nov 2026",
+   "title": "AMDC coloca bonos por $375 millones en el mercado internacional",
+   "title_en": "AMDC places $375 million in bonds on the international market",
+   "lang": "es",
+   "highlight_en": "$375 million",
+   "highlight": "$375 millones",
+   "url": "https://www.laprensa.hn/honduras/amdc-bonos-millones-mercado-internacional-proyectos-PH32539251",
+   "source": "La Prensa"
+  },
+  {
+   "date": "2026-08-06",
+   "label": "6 Aug 2026",
+   "title": "Aprueban créditos por $225 millones para fortalecer la gestión de las finanzas públicas",
+   "title_en": "$225 million in loans approved to strengthen public financial management",
+   "lang": "es",
+   "highlight_en": "$225 million",
+   "highlight": "$225 millones",
+   "url": "https://www.laprensa.hn/honduras/aprueban-creditos-225-millones-fortalecer-lgestion-finanzas-publicas-NH31634933",
+   "source": "La Prensa"
+  },
+  {
+   "date": "2026-07-22",
+   "label": "22 Jul 2026",
+   "title": "Honduras coloca bono soberano por $815 millones para manejo de deuda y presupuesto nacional",
+   "title_en": "Honduras places an $815 million sovereign bond for debt management and the national budget",
+   "lang": "es",
+   "highlight_en": "$815 million",
+   "highlight": "$815 millones",
+   "url": "https://www.elheraldo.hn/honduras/honduras-coloca-bono-soberano-815-millones-dolares-manejo-deuda-presupuesto-nacional-EP31494303",
+   "source": "El Heraldo"
+  },
+  {
+   "date": "2025-07-10",
+   "title": "World Bank Supports Better Road Infrastructure Management in Northern Honduras",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/07/10/banco-mundial-apoya-mejor-gestion-infraestructura-vial-norte-honduras",
+   "source": "World Bank",
+   "label": "10 Jul 2025"
+  },
+  {
+   "date": "2025-02-17",
+   "title": "The World Bank and Honduras to Promote Transparency and Sustainability in the Country",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/02/17/banco-mundial-impulsa-transparencia-sostenibilidad-honduras",
+   "source": "World Bank",
+   "label": "17 Feb 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-22T04:21Z",
+ "reviewed": "2026-11-18T19:22Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/hn.svg",
+   "alt": "The flag of Honduras: three horizontal bands of equal width, turquoise blue, white and turquoise blue, with five blue five-pointed stars arranged in an X at the centre of the white band",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The orchid Rhyncholaelia digbyana",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/honduras-orchid.svg",
+   "alt": "A Rhyncholaelia digbyana orchid in full bloom, its narrow sepals and petals spread in a star behind a large round lip with a deeply fringed edge, engraved in gold on deep teal",
+   "source": "Ministry of Education of Honduras, 2014",
+   "url": "https://www.se.gob.hn/media/files/prebasica/MODULO_1_FORMATIVO_PARA_EDUCADORES.pdf"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The scarlet macaw",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/honduras-macaw.svg",
+   "alt": "A scarlet macaw, the guara roja, perched on a branch, with its great hooked bill, folded wing and long tapering tail, engraved in gold on deep teal",
+   "source": "Ministry of Education of Honduras, 2014",
+   "url": "https://www.se.gob.hn/media/files/prebasica/MODULO_1_FORMATIVO_PARA_EDUCADORES.pdf"
+  },
+  {
+   "kicker": "National mammal",
+   "title": "The white-tailed deer",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/honduras-deer.svg",
+   "alt": "A white-tailed deer stag standing in profile, with branched antlers and its short tail raised, engraved in gold on deep teal",
+   "source": "Ministry of Education of Honduras, 2014",
+   "url": "https://www.se.gob.hn/media/files/prebasica/MODULO_1_FORMATIVO_PARA_EDUCADORES.pdf"
+  },
+  {
+   "kicker": "1821",
+   "title": "15 September",
+   "mark": "15"
+  }
+ ],
+ "brief": {
+  "about": "The Honduras Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Honduras Blueprint · In brief",
+  "heading": "Reforms backed by the IMF. Education still out of reach.",
+  "text": "Honduras has financed its development through reform: the IMF approved about US$311.3 million in precautionary support in 2019 and US$822 million over three years in 2023, and the World Bank approved US$187 million for north-western roads in 2024 and US$145 million for fiscal and climate transparency in 2025. 95.5% have electricity, but 57% cook with clean fuels and 65.5% have safely managed drinking water (2024); 60.1% live below the national poverty line (2025). Education is furthest from reach: only 20.7% of children read a simple text by the end of primary school (2019). The Blueprint: finance built on Honduras’s diaspora, forests and clean grid can make every child a reader.",
+  "link": {
+   "text": "The Data Room for Honduras",
+   "url": "https://perfectnations.com/blueprints/honduras/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "IMF, 2019 (a Stand-By Arrangement and a Standby Credit Facility of about US$311.3 million, treated as precautionary)",
+    "url": "https://www.imf.org/en/News/Articles/2019/07/16/pr19284-honduras-imf-executive-board-approves-stand-by-arrangement-and-standby-credit-facility"
+   },
+   {
+    "text": "IMF, 2023 (Extended Fund Facility and Extended Credit Facility arrangements of US$822 million over three years)",
+    "url": "https://www.imf.org/en/news/articles/2023/09/21/pr23321-honduras-imf-executive-board-approve-under-eff-and-ecf-for-honduras"
+   },
+   {
+    "text": "World Bank, 2025 (the First Fiscal and Climate Transparency and Sustainability Development Policy Financing, $145 million)",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/17/banco-mundial-impulsa-transparencia-sostenibilidad-honduras"
+   },
+   {
+    "text": "World Bank, 2019 (children who read a simple text by the end of primary school)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=HN"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">The bald eagle, the national bird of the United States, perched at rest on a bare branch, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="g-united-states-eagle" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#g-united-states-eagle)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M34 178C70 172 120 170 206 178M172 177C182 168 192 164 200 162" fill="none" stroke="#E3C258" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M98 168L84 210L96 214L104 208L112 214L120 174Z" fill="#F6EBC0"/>
+<path d="M122 92C104 96 90 112 88 134C86 156 96 172 112 180C130 184 148 174 154 152C160 130 158 106 148 94Z" fill="#C9A846"/>
+<path d="M124 100C104 106 90 130 90 154C90 172 94 188 98 202C110 188 124 166 132 142C138 122 136 106 124 100Z" fill="#B2913A"/>
+<path d="M126 164L130 180M140 162L142 180" fill="none" stroke="#C9A846" stroke-width="7" stroke-linecap="round"/>
+<path d="M120 98C112 84 114 66 126 58C134 52 148 52 156 58L160 64C158 76 156 90 152 100L146 94L142 104L136 96L130 106L126 96Z" fill="#F6EBC0"/>
+<path d="M157 61C166 61 175 63 181 68C187 73 187 83 181 89C179 84 176 81 170 81L158 82C155 76 155 68 157 61Z" fill="#E3C258"/>
+</g>
+<g fill="none" stroke-linecap="round">
+<path d="M124 181l-4 6M129 181v7M134 181l4 6M138 181l-4 6M143 181v7M148 181l4 6" stroke="#E3C258" stroke-width="2.4"/>
+<g stroke="#0B3D45">
+<path d="M159 76C166 76 172 77 179 81" stroke-width="1.4"/>
+<path d="M142 63C149 60 156 61 161 64" stroke-width="2.6"/>
+<path d="M104 120C108 134 110 150 106 168M114 110C118 126 120 144 114 162M98 140C100 156 100 172 100 188" stroke-width="1.4"/>
+<path d="M136 108C146 116 150 130 150 144" stroke-width="1.2" opacity=".8"/>
+<path d="M95 186L91 210M105 186L103 212M113 182L113 212" stroke-width="1.2" opacity=".8"/>
+</g>
+</g>
+<circle cx="151" cy="69" r="2.8" fill="#0B3D45"/>
+</svg>

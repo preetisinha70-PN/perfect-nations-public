@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t">
+<title id="t">The oak, the national tree of the United States: a broad, spreading oak above an oak leaf and acorns, engraved in gold on deep teal</title>
+<defs>
+<radialGradient id="g-united-states-oak" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#14606F"/><stop offset="1" stop-color="#0B3D45"/></radialGradient>
+<g id="us-ol"><path d="M0 0C4-6 8-4 10-8C13-12 17-6 20-9C23-13 28-7 30-9C34-11 38-5 40 0C38 5 34 11 30 9C28 7 23 13 20 9C17 6 13 12 10 8C8 4 4 6 0 0Z"/><path d="M2 0H36" fill="none" stroke-width="1.1"/></g>
+<g id="us-ac"><ellipse cy="8" rx="5.5" ry="7.5"/><path d="M-7 2C-7-5 7-5 7 2Z"/><path d="M0-4V-8" fill="none" stroke="#E3C258" stroke-width="2"/></g>
+</defs>
+<circle cx="120" cy="120" r="120" fill="url(#g-united-states-oak)"/>
+<circle cx="120" cy="120" r="111" fill="none" stroke="#E3C258" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M50 172C80 166 160 166 190 172" fill="none" stroke="#E3C258" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+<g fill="#E3C258" stroke="#0B3D45" stroke-width="1.6" stroke-linejoin="round">
+<path d="M44 124C30 120 28 102 40 94C36 80 48 68 62 72C66 58 82 52 96 58C104 46 124 44 134 54C146 46 164 50 170 62C184 60 198 72 194 86C206 94 206 114 194 120C192 132 176 136 166 128C160 136 148 138 140 130L132 134C124 140 116 140 108 134C100 140 88 138 82 130C74 138 58 136 54 126C50 128 46 127 44 124Z"/>
+<path d="M98 170C108 164 110 150 110 140C100 134 84 130 66 122L70 118C86 124 100 128 111 132L113 124C107 118 100 114 92 110L96 106C104 110 112 114 118 120L122 118C128 112 138 108 148 106L150 110C140 114 132 118 127 126L129 132C141 126 156 122 174 118L176 122C160 128 144 134 132 140C132 152 134 164 144 170Z"/>
+<use href="#us-ol" transform="translate(114 194) rotate(205) scale(1.1)"/>
+<use href="#us-ol" transform="translate(126 194) rotate(-25) scale(1.1)"/>
+<use href="#us-ac" transform="translate(111 192) scale(1.35)"/><use href="#us-ac" transform="translate(129 195) scale(1.35)"/>
+</g>
+<g fill="none" stroke="#0B3D45" stroke-linecap="round">
+<path d="M58 104C64 98 72 96 80 98M86 76C92 70 100 70 106 74M132 66C138 60 148 60 154 66M162 90C170 86 178 88 184 94M98 96C104 90 112 90 118 94M140 92C146 88 154 88 160 92M180 110C184 106 190 106 194 110M46 112C50 108 56 108 60 112" stroke-width="1.4" opacity=".85"/>
+<path d="M118 160C118 152 119 146 119 140M126 162C125 154 125 148 126 142" stroke-width="1.3" opacity=".8"/>
+<path d="M104 193.5h14M122 196.5h14" stroke-width="1.1"/>
+</g>
+</svg>

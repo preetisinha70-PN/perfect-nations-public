@@ -1,0 +1,679 @@
+{
+ "nation": "Maldives",
+ "page_version": "1.0",
+ "updated": "2026-12-29",
+ "steward": {
+  "name": "Aishath Shifa",
+  "role": "Nation Steward of Maldives"
+ },
+ "population": 529676,
+ "hero": {
+  "lead": "An island nation of 530,000 in the Indian Ocean, where visitors earn four fifths of export income, public debt reached 129% of GDP in 2025, and a $500 million sukuk was repaid in full in April 2026.",
+  "stats": [
+   {
+    "value": "78.9%",
+    "label": "Tourism, share of exports, 2020"
+   },
+   {
+    "value": "129.4%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "$500M",
+    "label": "Sukuk repaid in full, April 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a first bond to homes for Malé.",
+  "record": [
+   {
+    "value": "78.9%",
+    "money": false,
+    "text": "Tourism receipts, share of export earnings, 2020",
+    "source": "World Bank, 2020",
+    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=MV"
+   },
+   {
+    "value": "129.4%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/MDV"
+   },
+   {
+    "value": "$524.7M",
+    "money": true,
+    "text": "Paid to settle the 2021 sukuk in April 2026, with its final obligations",
+    "source": "Manohar Parrikar IDSA, 2026",
+    "url": "https://idsa.in/publisher/issuebrief/maldivian-economy-under-muizzu-administration"
+   },
+   {
+    "value": "INR 30bn",
+    "money": true,
+    "text": "Rupee swap line from the Reserve Bank of India, signed October 2024, first drawn in April 2026 and rolled over in October 2026",
+    "source": "Reserve Bank of India, 2024",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58839"
+   },
+   {
+    "value": "$1.6bn",
+    "money": true,
+    "text": "External debt service in 2026, an estimated record; public and publicly guaranteed debt 123.9% of GDP at the end of June 2026",
+    "source": "World Bank, December 2026",
+    "url": "https://www.worldbank.org/en/country/maldives/publication/maldives-development-update-2026"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Sovereign sukuk, repaid in full",
+    "detail": "Maldives Monetary Authority · settlement completed 2 April 2026, with the associated coupon payments · met from official reserves and the Sovereign Development Fund",
+    "amount": "$500M",
+    "money": true,
+    "note": "US$524.68 million paid in all, according to the Manohar Parrikar IDSA",
+    "text": "The US$500 million sovereign sukuk, settled in full by the Maldives Monetary Authority on 2 April 2026, ahead of its due date of 8 April, from official reserves and the Sovereign Development Fund. Its repayment concerns the public finances as a whole: official reserves fell from $1.3 billion in March to $547.8 million at the end of September 2026, after large debt repayments and weaker tourism receipts, according to the World Bank.",
+    "by": [
+     "Government of Maldives",
+     "Maldives Monetary Authority"
+    ],
+    "url": "https://www.finance.gov.mv/media/press-releases/press-release-settlement-of-usd-500-million-sukuk"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Maldives Emergency Support for Critical Services Project",
+    "detail": "World Bank · approved 4 May 2026 · principal US$40 million · reallocated from existing projects to support fuel imports, according to Atoll Times",
+    "amount": "$40M",
+    "money": true,
+    "note": "With the ADB’s US$50 million emergency loan, US$90 million arranged for fuel supplies and related services",
+    "text": "World Bank financing approved in May 2026 to support fuel imports, for the purpose the ADB names for its own emergency loan: keeping power and water running. Imported fuel produces 94% of the country’s electricity and runs the desalination plants that supply drinking water, so it bears on the energy and water standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/maldives"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Multi-Island Harbour Development Project",
+    "detail": "OPEC Fund · project loan · approved 25 March 2026 · signed 14 April 2026 · transportation",
+    "amount": "$40M",
+    "money": true,
+    "note": "The OPEC Fund has provided more than US$440 million in development finance to the Maldives since 1977",
+    "text": "An OPEC Fund project loan for harbour development on several islands, signed in April 2026, three months after the OPEC Fund and the Maldives signed a new country partnership framework. Harbours carry people, food and goods between the islands, so it bears on the livelihood standard.",
+    "by": [
+     "OPEC Fund"
+    ],
+    "url": "https://opecfund.org/where-we-work/list/multi-island-habour-development-project"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Toward Risk-Aware and Climate-resilienT communities (TRACT)",
+    "detail": "Green Climate Fund · SAP050 · grant approved 3 July 2025 (B.42) · accredited entity UNEP · to July 2030 · 15% disbursed",
+    "amount": "$25M",
+    "money": true,
+    "note": "US$248,570 of co-financing in kind; total project value US$25.2 million",
+    "text": "A Green Climate Fund grant that strengthens climate services and impact-based multi-hazard early warning across the Maldives, so that communities on its dispersed islands can prepare for sea-level rise and extreme weather. Earlier warning protects homes and livelihoods, which bears on the shelter and livelihood standards.",
+    "by": [
+     "Green Climate Fund",
+     "UNEP"
+    ],
+    "url": "https://www.greenclimate.fund/project/sap050"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Atoll Education Development Project, additional financing",
+    "detail": "World Bank · Global Partnership for Education Multiplier grant · announced 30 October 2024 · P181581 · total project financing $12.775 million",
+    "amount": "$2.7M",
+    "money": true,
+    "note": "The original project, approved in September 2022, carries a $4.5 million IDA grant and a $4.5 million IDA credit",
+    "text": "A grant from the Global Partnership for Education, through the World Bank, added to a project that improves teacher effectiveness and student learning at secondary level in mathematics, science and English, with special focus on the outer atolls. It reaches nearly all of the 100 target schools and serves the education standard.",
+    "by": [
+     "World Bank",
+     "Global Partnership for Education"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/10/30/world-bank-approves-additional-financing-to-improve-secondary-education-in-maldives"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy Security Emergency Assistance Project",
+    "detail": "ADB · 60245-001 · approved 11 August 2026 · signed 16 August 2026, with the State Trading Organisation · 1.0% a year · 40 years, including 10 years’ grace · ordinary capital resources",
+    "amount": "$50M",
+    "money": true,
+    "note": "Complements US$40 million from the World Bank for the same purpose",
+    "text": "An ADB emergency loan that funds critical diesel imports to keep power and water running, and also covers food and health-care logistics, the movement of people and cargo between islands and waste management, after the Middle East conflict raised fuel prices and reduced tourist arrivals. Imported fuel produces 94% of the country’s electricity and runs the desalination plants that supply drinking water, so it serves the energy and water standards.",
+    "by": [
+     "ADB",
+     "State Trading Organisation"
+    ],
+    "url": "https://www.adb.org/news/adb-backs-philippines-maldives-800-million-middle-east-conflict-strains-public-services"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Community-based Mangrove Protection and Regeneration in the Maldives",
+    "detail": "European Union · financing agreement signed in Malé, 20 May 2026 · grant",
+    "amount": "€4M",
+    "money": true,
+    "note": "Signed for the Maldives by the Minister of State for Foreign Affairs",
+    "text": "A European Union grant for community-based initiatives that protect and regenerate mangroves across the Maldives, for biodiversity, coastal protection and adaptation to climate change. Mangroves protect the coasts of low islands, which bears on the shelter standard.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/sri-lanka/maldives-and-european-union-sign-financing-agreement-%E2%80%98community-based-mangrove-protection-and_en"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Enhancing Climate Resilience and Food Security Project",
+    "detail": "ADB · 57002-001 · approved 8 November 2024 · signed 9 December 2024 · US$21.95 million in grants and a US$4 million concessional loan · to 30 June 2031",
+    "amount": "$25.95M",
+    "money": true,
+    "note": "Grants from the Asian Development Fund ($17.95M), the Japan Fund for Prosperous and Resilient Asia and the Pacific ($3M) and the Ocean Resilience and Coastal Adaptation Trust Fund ($1M), plus $1.5M of technical assistance",
+    "text": "ADB grants and a concessional loan, executed by the Ministry of Finance and Public Enterprises, that build climate resilience where island settlements and food systems meet, to reduce the vulnerability of island communities to climate risks. It aims at long-term food and nutrition security and serves the food and shelter standards.",
+    "by": [
+     "ADB"
+    ],
+    "url": "https://www.adb.org/projects/57002-001/main"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Fiscal Management and Sustainability Program",
+    "detail": "AIIB · P000815 · sovereign results-based loan · approved 28 August 2024 · implementation Q3 2024 to Q2 2027 · interest buy-down of about US$2.74 million from the Special Fund Window",
+    "amount": "$15M",
+    "money": true,
+    "note": "Supports the policy actions under ADB’s US$18.7 million policy-based grant of September 2023",
+    "text": "A results-based loan from the AIIB to the Republic of Maldives to strengthen fiscal sustainability and promote climate-resilient investment, with results areas in green taxation and in climate mitigation and adaptation. It finances the public finances as a whole; the Special Fund grant reduces its interest rate by 100 basis points.",
+    "by": [
+     "AIIB",
+     "ADB"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2024/approved/Maldives-Strengthening-Fiscal-Management-and-Sustainability-Program.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Interest-free loan for 504 homes in Malé",
+    "detail": "Government of China · interest-free loan agreement signed 3 December 2026 · 504 two- and three-bedroom homes across 55,000 square metres, in three residential towers · project minutes signed with the China International Development Cooperation Agency in Beijing, 21 to 22 April 2026",
+    "amount": "CNY 300M",
+    "money": true,
+    "note": "About US$45 million, according to the Ministry of Finance and Public Enterprises; signed by the Minister of State for Finance and Public Enterprises and the Chargé d’affaires a.i. of China",
+    "text": "An interest-free loan of RMB 300 million from China to build 504 homes in three residential towers in Malé, after the project minutes signed with the China International Development Cooperation Agency in April 2026. It serves the shelter standard, the standard furthest from reach in the Maldives.",
+    "by": [
+     "Government of China",
+     "China International Development Cooperation Agency"
+    ],
+    "url": "https://www.finance.gov.mv/index.php/media/news/maldives-and-china-sign-rmb-yuan-300-million-interest-free-loan-agreement-for-504-homes"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Currency swap facility, INR Swap Window",
+    "detail": "Reserve Bank of India and the Maldives Monetary Authority · INR 30 billion (Rs 3,000 crore) · agreement signed in New Delhi, 7 October 2024, valid to 18 June 2027 · first withdrawal 23 April 2026 · rollover approved by India, announced 16 October 2026 · SAARC Currency Swap Framework, 2024 to 2027",
+    "amount": "INR 30bn",
+    "money": true,
+    "note": "Rolled over at the request of the Government of Maldives, according to All India Radio",
+    "text": "A rupee swap line from the Reserve Bank of India to the Maldives Monetary Authority, a backstop for short-term foreign exchange liquidity, signed in October 2024, first drawn in April 2026 as the US$400 million swap under the same agreement was settled, and rolled over in October 2026. It supports the reserves and the public finances as a whole.",
+    "by": [
+     "Reserve Bank of India",
+     "Maldives Monetary Authority"
+    ],
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58839"
+   },
+   {
+    "cat": "bilat",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Currency swap facility, US Dollar/Euro Swap Window, settled",
+    "detail": "Reserve Bank of India and the Maldives Monetary Authority · US$400 million · availed October 2024, under the agreement of 7 October 2024 · settled by the Maldives Monetary Authority, announced 23 April 2026",
+    "amount": "$400M",
+    "money": true,
+    "note": "Settled as India approved the first INR 30 billion withdrawal under the same agreement",
+    "text": "A US dollar swap from the Reserve Bank of India to the Maldives Monetary Authority, a backstop for short-term foreign exchange liquidity, availed in October 2024 and settled by the Maldives Monetary Authority in April 2026. It supported the reserves and the public finances as a whole.",
+    "by": [
+     "Reserve Bank of India",
+     "Maldives Monetary Authority"
+    ],
+    "url": "https://blogs.presidency.gov.mv/daily-blogs/maldives-settles-usd-400m-swap-welcomes-new-inr-30b-facility-from-india"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Project for Disaster Resilience Enhancement in the Malé Island",
+    "detail": "JICA · grant agreement signed in Malé, 9 September 2025 · maximum grant ¥1,555 million · seawall rehabilitation and stormwater drainage equipment",
+    "amount": "¥1,555M",
+    "money": true,
+    "note": "About US$10.5 million, according to Atoll Times",
+    "text": "A Japanese grant, through JICA, to rehabilitate the seawall of Malé and to procure and install equipment for stormwater drainage, to reduce damage from waves and heavy rain. It protects the homes of the capital from flooding and serves the shelter standard.",
+    "by": [
+     "JICA",
+     "Government of Japan"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20250904_12.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Line of credit from the Government of India",
+    "detail": "Government of India · INR 4,850 crore · agreement exchanged 25 July 2025, during the state visit of the Prime Minister of India · with an amendatory agreement on earlier Indian lines of credit",
+    "amount": "INR 48.5bn",
+    "money": true,
+    "note": "Annual repayments on Indian lines of credit cut by 40%, from US$51 million to US$29 million, according to All India Radio",
+    "text": "A new line of credit from the Government of India for infrastructure, to be used in sectors including defence, ports, health care, education and housing, according to All India Radio. It was exchanged with an amendatory agreement that reduces the Maldives’ annual debt repayments on Government of India-funded lines of credit, which eases the public finances as a whole.",
+    "by": [
+     "Government of India"
+    ],
+    "url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-state-visit-of-pm-to-maldives/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Velana International Airport expansion, additional loan",
+    "detail": "Saudi Fund for Development · Signed 14 April 2025 in Malé · Brings the Fund’s financing for the project to US$217 million",
+    "amount": "$17M",
+    "money": true,
+    "note": "Signed by the Minister of Finance and Planning and the Fund’s Chief Executive",
+    "text": "A further Saudi Fund for Development loan for the expansion of Velana International Airport, including its international, domestic and seaplane terminals. The airport is the gateway for the visitors who earn four fifths of export income, so it bears on the livelihood standard.",
+    "by": [
+     "Saudi Fund for Development"
+    ],
+    "url": "https://www.sfd.gov.sa/en/n902"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Velana International Airport, completion loan",
+    "detail": "Abu Dhabi Fund for Development · Additional loan of AED 147 million · Financing agreement signed, announced 25 December 2024 · After AED 183.5 million (US$50 million) in 2017",
+    "amount": "$40M",
+    "money": true,
+    "note": "Signed by the Minister of Finance of the Maldives",
+    "text": "An additional Abu Dhabi Fund for Development loan to complete the Velana International Airport project, after an earlier loan of AED 183.5 million in 2017. The airport is the gateway for the visitors who earn four fifths of export income, so it bears on the livelihood standard.",
+    "by": [
+     "Abu Dhabi Fund for Development"
+    ],
+    "url": "https://www.adfd.ae/en/media-center/news/adfd-extends-additional-aed147-million-loan-to-complete-velana-international-airport-development"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$200M",
+    "money": true,
+    "title": "The first international sovereign bond",
+    "text": "Listed in Singapore on 31 May 2017: a five-year bond at 7% a year, oversubscribed by double, the nation’s first international sovereign bond issuance.",
+    "source": "Ministry of Finance",
+    "url": "https://finance.gov.mv/media/news/international-sovereign-bond-issuance-for-the-maldives"
+   },
+   {
+    "year": "2021",
+    "figure": "$200M",
+    "money": true,
+    "title": "A debut sukuk, tapped twice",
+    "text": "Issued in April 2021 under a $1 billion sukuk programme: the debut five-year sukuk, followed that year by two taps that raised an additional $300 million.",
+    "source": "Ministry of Finance",
+    "url": "https://www.finance.gov.mv/public/attachments/2cfqLqZkklHUEEAu2pqbKkwssrXyh2GL6iiMArox.pdf"
+   },
+   {
+    "year": "2024",
+    "figure": "$15M",
+    "money": true,
+    "title": "Results-based financing from AIIB",
+    "text": "Approved 28 August 2024: AIIB results-based financing to strengthen fiscal sustainability and promote climate-resilient investments.",
+    "source": "AIIB",
+    "url": "https://www.aiib.org/en/projects/details/2024/approved/Maldives-Strengthening-Fiscal-Management-and-Sustainability-Program.html"
+   },
+   {
+    "year": "2025",
+    "figure": "¥1,555M",
+    "money": true,
+    "title": "A grant to guard Malé’s seawall",
+    "text": "Signed in Malé on 9 September 2025: a Japanese grant of up to ¥1,555 million, through JICA, to rehabilitate the seawall and install stormwater drainage equipment.",
+    "source": "JICA",
+    "url": "https://www.jica.go.jp/english/information/press/2025/20250904_12.html"
+   },
+   {
+    "year": "2026",
+    "figure": "$500M",
+    "money": true,
+    "title": "The $500 million sukuk, settled",
+    "text": "Announced 2 April 2026: the Government of Maldives successfully settled the $500 million sukuk.",
+    "source": "Ministry of Finance and Public Enterprises",
+    "url": "https://www.finance.gov.mv/media/press-releases/press-release-settlement-of-usd-500-million-sukuk"
+   },
+   {
+    "year": "2026",
+    "figure": "RMB 300M",
+    "money": true,
+    "title": "504 homes for Malé, interest-free",
+    "text": "Signed 3 December 2026: an interest-free loan of RMB 300 million from China for 504 two- and three-bedroom homes in three residential towers in Malé.",
+    "source": "Ministry of Finance and Public Enterprises",
+    "url": "https://www.finance.gov.mv/index.php/media/news/maldives-and-china-sign-rmb-yuan-300-million-interest-free-loan-agreement-for-504-homes"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "78.9%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Coral atolls, resorts and reefs: visitors earn four fifths of export income.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-maldives-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-maldives-300x225.jpg",
+    "alt": "Aerial view of a coral atoll in the Maldives, a small wooded island with white sand, overwater villas on a jetty, reefs and turquoise lagoons in the deep blue ocean"
+   },
+   {
+    "name": "The People",
+    "figure": "529,676",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "19% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-maldives-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-maldives-300x225.jpg",
+    "alt": "A quiet paved lane in Malé, Maldives, between colourful buildings with balconies, potted plants and bougainvillea, the turquoise sea at its end"
+   },
+   {
+    "name": "The Forest",
+    "figure": "12.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Coconut palms and mangroves on low coral islands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-maldives-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-maldives-300x225.jpg",
+    "alt": "Coconut palms leaning over a white sand shore on a low coral island in the Maldives, dense green vegetation and a clear turquoise lagoon"
+   },
+   {
+    "name": "The Land",
+    "figure": "298 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Less than 300 square kilometres of land across a vast ocean territory.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-maldives-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-maldives-300x225.jpg",
+    "alt": "Aerial view of a chain of tiny palm-covered coral islands along the rim of an atoll in the Maldives, ringed by turquoise shallows in a vast deep blue ocean"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "19.8%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "A fifth of the land farmed: coconuts, fruit and vegetables, with most food imported.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-maldives-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-maldives-300x225.jpg",
+    "alt": "Small farm plots on an island in the Maldives, with vegetables, papaya and banana plants in pale sandy soil among coconut palms and the lagoon beyond"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Maldives.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Vaadhoo Green Farm",
+    "text": "A community-led hydroponic farm on Vaadhoo, powered by rooftop solar and rainwater harvesting, where 18 women were trained in hydroponic farming; it can grow up to 600 kilograms of cucumbers and 400 kilograms of leafy greens a harvest, for an estimated income of MVR 80,000 a month.",
+    "source": "UNDP Maldives, 2026",
+    "url": "https://www.undp.org/maldives/press-releases/government-and-undp-supports-community-led-green-farm-advancing-womens-empowerment-and-renewable-energy-r-vaadhoo"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Housing Development Finance Corporation (HDFC Maldives)",
+    "text": "The Maldives’ only dedicated housing finance institution, owned by the Government, the ADB, IFC and HDFC Bank, which lends for home construction, purchase and improvement, with conventional, Islamic and Lite financing, and has funded more than 24,000 housing units and created more than 6,000 homeowners.",
+    "source": "HDFC Maldives, 2026",
+    "url": "https://hdfc.com.mv/about-us"
+   },
+   {
+    "standard": "Education",
+    "name": "Syllabi",
+    "text": "A Maldivian education technology company, founded in 2018, whose exam practice platform gives O-Level and A-Level students revision notes, practice questions and instant feedback on phones, tablets and laptops, and is used by more than 70 schools across the Maldives.",
+    "source": "Maldives Voice, 2026",
+    "url": "https://maldivesvoice.mv/3191"
+   },
+   {
+    "standard": "Water",
+    "name": "Zero Waste Maldives",
+    "text": "A registered NGO and social enterprise working on waste reduction across the Maldives, funded by its shop of reusables such as menstrual cups and cloth diapers, which installs public fountains to rebuild trust in Malé’s tap water and trains island councils, resorts and the public in waste segregation and menstrual health.",
+    "source": "Zero Waste Maldives, 2026",
+    "url": "https://zerowastemaldives.com/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "34.8%",
+  "gap_text": "Of city dwellers in Maldives live in slums.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 86.6,
+   "display": "86.6%",
+   "note": "Not food insecure; 13.4% are moderately or severely food insecure",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MV"
+  },
+  {
+   "name": "Water",
+   "value": 99.8,
+   "display": "99.8%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=MV"
+  },
+  {
+   "name": "Shelter",
+   "value": 65.2,
+   "display": "65.2%",
+   "note": "City dwellers outside slums; 34.8% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MV"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MV"
+  },
+  {
+   "name": "Education",
+   "value": 94.6,
+   "display": "94.6",
+   "note": "94.6% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MV"
+  },
+  {
+   "name": "Health",
+   "value": 71.0,
+   "display": "71",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MDV"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 88.8,
+   "display": "88.8%",
+   "note": "Above US$8.30 a day; 11.2% live below it, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MV"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec 2026",
+   "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+   "highlight": "US$1.85 billion+",
+   "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+   "source": "OPEC Fund",
+   "dn": 270,
+   "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+   "dn_figure": "US$1.85bn+"
+  },
+  {
+   "date": "2026-12-03",
+   "label": "3 Dec 2026",
+   "title": "Maldives and China Sign RMB Yuan 300 Million Interest-Free Loan Agreement for 504 Homes",
+   "highlight": "RMB Yuan 300 Million",
+   "url": "https://www.finance.gov.mv/index.php/media/news/maldives-and-china-sign-rmb-yuan-300-million-interest-free-loan-agreement-for-504-homes",
+   "source": "Ministry of Finance and Public Enterprises, Maldives",
+   "dn": 125,
+   "dn_title": "China lends the Maldives RMB 300 million, interest-free, to build 504 homes in Malé",
+   "dn_figure": "RMB 300m"
+  },
+  {
+   "date": "2026-09-06",
+   "label": "6 Sep 2026",
+   "title": "Maldives and ITFC sign USD1.5 billion trade finance framework",
+   "highlight": "USD1.5 billion",
+   "url": "https://mfr.mv/financial-sector/maldives-and-itfc-sign-usd1-5-billion-trade-finance-framework",
+   "source": "Maldives Financial Review"
+  },
+  {
+   "date": "2026-08-11",
+   "label": "11 Aug 2026",
+   "title": "ADB Backs Philippines, Maldives with $800 Million as Middle East Conflict Strains Public Services",
+   "highlight": "$800 Million",
+   "url": "https://www.adb.org/news/adb-backs-philippines-maldives-800-million-middle-east-conflict-strains-public-services",
+   "source": "ADB"
+  },
+  {
+   "date": "2026-05-20",
+   "label": "20 May 2026",
+   "title": "The Maldives and the European Union sign the Financing Agreement for ‘Community-based Mangrove Protection and Regeneration in the Maldives.’",
+   "highlight": "",
+   "url": "https://www.eeas.europa.eu/delegations/sri-lanka/maldives-and-european-union-sign-financing-agreement-%E2%80%98community-based-mangrove-protection-and_en",
+   "source": "EEAS (EU Delegation)"
+  },
+  {
+   "date": "2026-04-22",
+   "title": "Maldivian Economy under Muizzu Administration",
+   "highlight": "",
+   "url": "https://idsa.in/publisher/issuebrief/maldivian-economy-under-muizzu-administration",
+   "source": "Manohar Parrikar IDSA",
+   "label": "22 Apr 2026"
+  },
+  {
+   "date": "2026-04-03",
+   "label": "3 Apr 2026",
+   "title": "MMA announces the settlement of USD 500 million Sukuk",
+   "highlight": "USD 500 million",
+   "url": "https://mfr.mv/financial-sector/mma-announces-the-settlement-of-usd-500-million-sukuk",
+   "source": "Maldives Financial Review"
+  },
+  {
+   "date": "2025-09-18",
+   "label": "18 Sep 2025",
+   "title": "Maldives Secures One-Year Extension on $50M Indian Treasury Bill",
+   "highlight": "$50M",
+   "url": "https://standard.mv/maldives-secures-one-year-extension-on-50m-indian-treasury-bill/",
+   "source": "The Standard Maldives"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T11:44Z",
+ "reviewed": "2026-12-24T09:56Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/mv.svg",
+   "alt": "The flag of the Maldives: a white crescent on a green panel, framed by a broad red border",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The pink rose",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/maldives-rose.svg",
+   "alt": "A rose in full bloom on a thorned stem with paired leaves, engraved in gold on deep teal",
+   "source": "Visit Maldives, 2026",
+   "url": "https://visitmaldives.com/en/news/art-with-purpose-the-artists-behind-kandima-maldives-first-biodiversity-exhibition"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The Maldivian waterhen",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/maldives-waterhen.svg",
+   "alt": "A white-breasted waterhen on long legs, its pale face and breast set against a dark back, engraved in gold on deep teal",
+   "source": "Visit Maldives, 2025",
+   "url": "https://visitmaldives.com/en/news/celebrating-world-wetlands-day-at-canareef-resort-maldives-a-sanctuary-of-nature-and-biodiversity"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The coconut palm",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/maldives-palm.svg",
+   "alt": "A coconut palm leaning over the sea, its fronds arching above a cluster of nuts, engraved in gold on deep teal",
+   "source": "Visit Maldives, 2025",
+   "url": "https://visitmaldives.com/en/experience/the-life-and-legacy-of-the-maldivian-coconut-palm"
+  },
+  {
+   "kicker": "1965",
+   "title": "26 July",
+   "mark": "26"
+  }
+ ],
+ "brief": {
+  "about": "The Maldives Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Maldives Blueprint · In brief",
+  "heading": "A first sovereign bond, a sukuk settled. Shelter still out of reach.",
+  "text": "Maldives finances its development in the markets and with its partners: in 2017 it issued its first international sovereign bond, $200 million at 7%, oversubscribed by double; in April 2026 it settled its $500 million sukuk; and in December 2026 it signed an interest-free loan of RMB 300 million from China for 504 homes in Malé. Most of the BASE standards are high: 100% have electricity and cook with clean fuels and technology, and 99.8% have basic drinking water. Shelter is furthest from reach: 34.8% of city dwellers live in slums (UN-Habitat, 2022). The Blueprint: finance built on the atolls that draw the world’s visitors can give every family in Malé and the outer islands a safe, decent home.",
+  "link": {
+   "text": "The Data Room for Maldives",
+   "url": "https://perfectnations.com/blueprints/maldives/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance, 2017 (US$200 million at 7%, the first international sovereign bond issuance, oversubscribed by double, listed in Singapore on 31 May 2017)",
+    "url": "https://finance.gov.mv/media/news/international-sovereign-bond-issuance-for-the-maldives"
+   },
+   {
+    "text": "Ministry of Finance and Public Enterprises, 2026 (the Government of Maldives settles the USD 500 million sukuk, 2 April 2026)",
+    "url": "https://www.finance.gov.mv/media/press-releases/press-release-settlement-of-usd-500-million-sukuk"
+   },
+   {
+    "text": "Ministry of Finance and Public Enterprises, 2026 (RMB 300 million interest-free loan from China for 504 homes in Malé, signed 3 December 2026)",
+    "url": "https://www.finance.gov.mv/index.php/media/news/maldives-and-china-sign-rmb-yuan-300-million-interest-free-loan-agreement-for-504-homes"
+   },
+   {
+    "text": "UN-Habitat, 2022 (34.8% of city dwellers live in slums)",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MV"
+   }
+  ],
+  "checked": "2026-12-16"
+ }
+}

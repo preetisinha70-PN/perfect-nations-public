@@ -1,0 +1,553 @@
+{
+ "nation": "Singapore",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Tan Hui Min",
+  "role": "Nation Steward of Singapore"
+ },
+ "population": 6111175,
+ "hero": {
+  "lead": "A city-state of 6.1 million that finances nationally significant infrastructure with long-dated green bonds: S$25.8 billion of public sector green bonds by March 2026, and a new 20-year green bond of S$2.6 billion in July.",
+  "stats": [
+   {
+    "value": "S$25.8bn",
+    "label": "Public sector green bonds issued, to March 2026"
+   },
+   {
+    "value": "5%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "S$2.6bn",
+    "label": "New 20-year green bond, July 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "A green bond curve out to fifty years.",
+  "landmarks": [
+   {
+    "year": "2021",
+    "figure": "S$1.65bn",
+    "money": true,
+    "title": "The first statutory board green bonds",
+    "text": "Raised on 15 September 2021 in NEA’s inaugural debt issuance, in two tranches due 2031 and 2051, and allocated to sustainable waste management infrastructure.",
+    "source": "National Environment Agency",
+    "url": "https://www.nea.gov.sg/docs/default-source/green-bond-framework/nea-green-bond-report-dec-2022.pdf"
+   },
+   {
+    "year": "2022",
+    "figure": "S$2.4bn",
+    "money": true,
+    "title": "A 50-year sovereign green bond",
+    "text": "Priced at 3.04% on 4 August 2022: Singapore’s inaugural sovereign green bond and the first 50-year bond issued by the Singapore Government.",
+    "source": "Monetary Authority of Singapore",
+    "url": "https://www.mas.gov.sg/news/media-releases/2022/singapore-prices-2-4-billion-50-year-inaugural-sovereign-green-bond-public-offer-now-open-for-individual-investors"
+   },
+   {
+    "year": "2022",
+    "figure": "S$800M",
+    "money": true,
+    "title": "Green bonds for water reclamation",
+    "text": "Issued on 31 August 2022 for 30 years: PUB’s first tranche of green bonds, fully allocated to the Tuas Water Reclamation Plant and Tuas NEWater Factory 1.",
+    "source": "PUB, Singapore’s National Water Agency",
+    "url": "https://www.pub.gov.sg/-/media/PUB/PDF/PUB-Green-Bond-Report-for-FY2024.pdf"
+   },
+   {
+    "year": "2024",
+    "figure": "S$2.5bn",
+    "money": true,
+    "title": "A 30-year green bond for rail",
+    "text": "Priced at 3.30% on 21 May 2024: a new 30-year Green SGS (Infrastructure) for Singapore Green Plan 2030 expenditures, including the Jurong Region and Cross Island Lines.",
+    "source": "Monetary Authority of Singapore",
+    "url": "https://www.mas.gov.sg/-/media/mas/sgs/sgs-announcements-pdf/bonds-pdf/green-sgs-infrastructure-and-syndication/20240521-pricing-of-the-new-30y-green-sgsinfrastructure-jun54.pdf"
+   },
+   {
+    "year": "2025",
+    "figure": "S$950M",
+    "money": true,
+    "title": "HDB green bonds for green buildings",
+    "text": "Issued on 21 January 2025 at 3.120%: as at 31 March 2025, one of nine outstanding HDB green bonds, S$8.455 billion in all, fully allocated to green buildings.",
+    "source": "Housing & Development Board",
+    "url": "https://www.hdb.gov.sg/cs/infoweb/-/media/doc/FIN/Green-Finance/Green-Finance-Report-2025.pdf"
+   },
+   {
+    "year": "2026",
+    "figure": "S$2.6bn",
+    "money": true,
+    "title": "A 20-year green bond",
+    "text": "Issued on 3 August 2026 and due 2046, at a coupon of 2.375%: a new 20-year Green SGS (Infrastructure), its placement 1.83 times subscribed.",
+    "source": "Monetary Authority of Singapore",
+    "url": "https://www.mas.gov.sg/bonds-and-bills/auctions-and-issuance-calendar/syndication-green-sgs-infrastructure-bonds-nz26300e"
+   }
+  ],
+  "lead": "Six landmarks in how Singapore finances green infrastructure, from 2021 to 2026, each with its source.",
+  "record": [
+   {
+    "value": "S$2.6bn",
+    "money": true,
+    "text": "New 20-year Green Singapore Government Securities (Infrastructure), priced July 2026",
+    "source": "Monetary Authority of Singapore, 2026",
+    "url": "https://www.mas.gov.sg/-/media/mas/sgs/sgs-announcements-pdf/bonds-pdf/green-sgs-infrastructure-and-syndication/pricing-of-the-new-20y-green-sgs-infrastructure-aug46-public-offer-now-open-for-individual-investors.pdf"
+   },
+   {
+    "value": "S$25.8bn",
+    "money": true,
+    "text": "Public sector green bonds issued as at 31 March 2026, toward S$35 billion by 2030",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.gov.sg/news-resources/newsroom/singapore-green-bond-report-fy2025/"
+   },
+   {
+    "value": "S$10.5bn",
+    "money": true,
+    "text": "Green bonds issued by the Housing & Development Board for green buildings, as at 31 March 2026",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.gov.sg/news-resources/newsroom/singapore-green-bond-report-fy2025/"
+   },
+   {
+    "value": "165.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SGP"
+   },
+   {
+    "value": "5%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SGP"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green SGS (Infrastructure), August 2046",
+    "detail": "Monetary Authority of Singapore for the Government · new 20-year bond · priced 22 July 2026 · issued 3 August 2026 · coupon 2.375% · yield 2.40%",
+    "amount": "S$2.6bn",
+    "money": true,
+    "note": "Placement orderbook of more than S$4.6 billion, 1.83 times the amount offered; S$50 million offered to individual investors",
+    "text": "A new 20-year green bond of the Government of Singapore, a third tenor after the 50-year green bond of 2022 and the 30-year green bond of 2024, issued under the Significant Infrastructure Government Loan Act 2021 and the Singapore Green Bond Framework. Its proceeds finance expenditures in support of the Singapore Green Plan 2030, including the Jurong Region Line and the Cross Island Line. It finances electric rail; no one of the BASE standards is named.",
+    "by": [
+     "Government of Singapore",
+     "Monetary Authority of Singapore"
+    ],
+    "url": "https://www.mas.gov.sg/-/media/mas/sgs/sgs-announcements-pdf/bonds-pdf/green-sgs-infrastructure-and-syndication/pricing-of-the-new-20y-green-sgs-infrastructure-aug46-public-offer-now-open-for-individual-investors.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "HDB green notes due January 2030",
+    "detail": "Housing & Development Board · issued 21 January 2025 · 5 years · coupon 3.120%",
+    "amount": "S$950M",
+    "money": true,
+    "note": "HDB had issued S$10.5 billion of green bonds, all for green buildings, by 31 March 2026",
+    "text": "A green note of the Housing & Development Board, whose proceeds are used exclusively to finance or refinance eligible green projects in the Green Buildings category. The proceeds of HDB’s nine green bonds outstanding at 31 March 2025, S$8.455 billion in all, were fully allocated on a portfolio basis, with 98 eligible green projects on its register. It serves the shelter standard through public housing.",
+    "by": [
+     "Housing & Development Board"
+    ],
+    "url": "https://www.hdb.gov.sg/cs/infoweb/-/media/doc/FIN/Green-Finance/Green-Finance-Report-2025.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "HDB green notes of 2024, four issues",
+    "detail": "Housing & Development Board · S$800M due January 2029 at 2.977%, issued 23 January 2024 · S$800M due April 2027 at 3.409%, issued 30 April 2024 · S$965M due July 2026 at 3.244%, issued 23 July 2024 · S$900M due October 2028 at 2.757%, issued 30 October 2024",
+    "amount": "",
+    "money": false,
+    "note": "The S$965M note reached its maturity date on 23 July 2026",
+    "text": "Four green notes of the Housing & Development Board issued in 2024, whose proceeds finance or refinance eligible green projects in the Green Buildings category. For its green bonds, HDB reports 22 projects certified BCA Green Mark GoldPlus, solar panels generating an estimated 3,618,000 kWh a year and an estimated 19,499,000 kg of CO2 saved a year. They serve the shelter standard through public housing.",
+    "by": [
+     "Housing & Development Board"
+    ],
+    "url": "https://www.hdb.gov.sg/cs/infoweb/-/media/doc/FIN/Green-Finance/Green-Finance-Report-2025.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "PUB green notes due October 2031",
+    "detail": "PUB, Singapore’s National Water Agency · issued 1 October 2024 · 7 years · coupon 2.502%",
+    "amount": "S$325M",
+    "money": true,
+    "note": "S$231.2 million, or 71%, allocated by 31 March 2025",
+    "text": "A green note of PUB, Singapore’s National Water Agency, for sustainable water and wastewater management. By 31 March 2025, S$214.8 million had been allocated to the Tuas Water Reclamation Plant, with 800 million litres a day of used water treatment capacity, and S$16.4 million to Tuas NEWater Factory 1, with 25 million gallons a day of NEWater capacity. It serves the water standard and, through the treatment of used water, the shelter standard.",
+    "by": [
+     "PUB, Singapore’s National Water Agency"
+    ],
+    "url": "https://www.pub.gov.sg/-/media/PUB/PDF/PUB-Green-Bond-Report-for-FY2024.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Green SGS (Infrastructure), June 2054",
+    "detail": "Monetary Authority of Singapore for the Government · new 30-year bond by syndication · priced 21 May 2024 · issued 3 June 2024 · coupon 3.25% · yield 3.30%",
+    "amount": "S$2.5bn",
+    "money": true,
+    "note": "Placement subscribed 2.45 times; reopened by auction for S$1.8bn in April 2025 and S$1.5bn in March 2026",
+    "text": "The first 30-year Green Singapore Government Securities (Infrastructure) bond, sold by syndication with a public offer to individual investors, due 1 June 2054. Sovereign green bond proceeds finance the Jurong Region Line and the Cross Island Line, the only projects the Ministry of Finance names as meeting the criteria. It finances electric rail; no one of the BASE standards is named.",
+    "by": [
+     "Government of Singapore",
+     "Monetary Authority of Singapore"
+    ],
+    "url": "https://www.mas.gov.sg/bonds-and-bills/auctions-and-issuance-calendar/syndication-green-sgs-infrastructure-bonds-na24300e"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "PUB green bond due August 2052",
+    "detail": "PUB, Singapore’s National Water Agency · issued 31 August 2022 · 30 years · coupon 3.433%",
+    "amount": "S$800M",
+    "money": true,
+    "note": "Issued in 2022; listed as an older instrument still outstanding",
+    "text": "The first of PUB’s two green bonds reported to 31 March 2025, fully allocated: S$752.7 million to the Tuas Water Reclamation Plant and S$47.3 million to Tuas NEWater Factory 1. It serves the water standard and, through the treatment of used water, the shelter standard.",
+    "by": [
+     "PUB, Singapore’s National Water Agency"
+    ],
+    "url": "https://www.pub.gov.sg/-/media/PUB/PDF/PUB-Green-Bond-Report-for-FY2024.pdf"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The People",
+    "figure": "6.1m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "A workforce of 6.1 million that runs one of the world’s great ports and financial centres.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-singapore-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-singapore-300x225.jpg",
+    "alt": "A quiet street of restored pastel shophouses with shuttered windows and a covered walkway, rain trees and towers beyond, Singapore"
+   },
+   {
+    "name": "The Green Bond Programme",
+    "figure": "S$25.8bn",
+    "money": true,
+    "label": "Public sector green bonds, to March 2026",
+    "text": "A sovereign curve of green bonds to 50 years: infrastructure financed across generations.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-green-bond-programme-singapore-1-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-green-bond-programme-singapore-1-300x225.jpg",
+    "alt": "The lit towers of the central business district reflected in the calm bay at sunset, trees and palms on the promenade in front, Singapore"
+   },
+   {
+    "name": "The Forest",
+    "figure": "21.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Nature reserves and park connectors across a fifth of a small island.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-singapore-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-singapore-300x225.jpg",
+    "alt": "A wooden boardwalk curving through misty equatorial rainforest of tall trees, ferns and palms, a still reservoir beyond, Singapore"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "3%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-singapore-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-singapore-300x225.jpg",
+    "alt": "Tree-like vertical gardens and glass conservatory domes lit at blue hour among landscaped gardens beside the bay, Singapore"
+   },
+   {
+    "name": "The Land",
+    "figure": "718 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "An island of little more than 700 square kilometres, much of it reclaimed from the sea.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-singapore-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-singapore-300x225.jpg",
+    "alt": "An aerial view of reclaimed coastal land with green parks, a container port and ships in the strait, the city and green interior beyond, Singapore"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-24",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "Adaptive Learning System for Mathematics",
+    "who": "Ministry of Education, in the Student Learning Space",
+    "status": "Rolling out",
+    "text": "Launched by MOE in June 2023 for three Primary 5 topics: the AI-enabled system uses machine learning to make customised learning recommendations for each student.",
+    "source": "Ministry of Education, 20 September 2023",
+    "url": "https://www.moe.gov.sg/news/press-releases/20230920-more-support-for-schools-and-students-to-shape-the-future-of-learning"
+   },
+   {
+    "standard": "Health",
+    "name": "SELENA+ diabetic eye screening",
+    "who": "Ministry of Health, in polyclinics",
+    "status": "Pilot",
+    "text": "In a national AI pilot, SELENA+ processed the retinal photographs of 38,215 patient cases at six polyclinics; a second phase began in December 2020.",
+    "figure": "38,215",
+    "label": "patient cases in the first phase",
+    "source": "Ministry of Health, 5 July 2021",
+    "url": "https://www.moh.gov.sg/newsroom/efficacy-of-the-selena-system/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "CareersFinder on MyCareersFuture",
+    "who": "Workforce Singapore",
+    "status": "In use",
+    "text": "Launched in July 2023: a jobs and training recommender that harnesses government data and AI to give jobseekers personalised jobs and skills insights.",
+    "figure": "55,000+",
+    "label": "individuals had used it by December 2024",
+    "source": "Ministry of Manpower, 7 March 2025",
+    "url": "https://www.mom.gov.sg/-/media/mom/documents/budget2025/cos-2025-factsheet-on-career-health.pdf"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Singapore.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "S17 Community Kitchen",
+    "text": "A social enterprise kitchen at Lengkok Bahru, among 1,200 rental flats, that serves the community through food, employment and care, with jobs for nearby residents and up to 500 meals a week for seniors.",
+    "source": "raiSE, 2026",
+    "url": "https://www.raise.sg/directory/s17-community-kitchens/"
+   },
+   {
+    "standard": "Health",
+    "name": "The Straits Eye Centre",
+    "text": "A business for impact that expands access to quality healthcare for elderly and vulnerable groups through a community-based, specialist-led care model, selected for DBS Foundation grant funding in March 2026.",
+    "source": "DBS Foundation, 2026",
+    "url": "https://www.dbs.com/newsroom/DBS_Foundation_commits_SGD_4_9_million_to_22_impact_entrepreneurs_tackling_emerging_societal_challenges_for_vulnerable_communities_in_Asia"
+   },
+   {
+    "standard": "Education",
+    "name": "InSchool",
+    "text": "A business for impact that addresses gaps in after-school care for neurodivergent children with low-cost, structured programmes that build life skills and confidence, selected for DBS Foundation grant funding in March 2026.",
+    "source": "DBS Foundation, 2026",
+    "url": "https://www.dbs.com/newsroom/DBS_Foundation_commits_SGD_4_9_million_to_22_impact_entrepreneurs_tackling_emerging_societal_challenges_for_vulnerable_communities_in_Asia"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Project Dignity",
+    "text": "A social enterprise started in 2010 that runs Dignity Kitchen, Singapore’s first social enterprise food court, with a training centre for food and beverage skills and second-hand book shops, to return dignity to disadvantaged and disabled people through vocation.",
+    "source": "raiSE, 2026",
+    "url": "https://www.raise.sg/directory/project-dignity-pte-ltd/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "The Social Space",
+    "text": "A café, fair-trade shop and catering business that gives inclusive employment to incarcerated individuals, persons with disabilities and persons managing mental health conditions, with 12 beneficiaries in permanent roles in 2024.",
+    "source": "raiSE, 2026",
+    "url": "https://www.raise.sg/directory/the-social-space-pte-ltd/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Dajie Makan Place",
+    "text": "A halal restaurant business with four outlets, in Bedok, Bukit Batok, Clementi and Yishun, that gives priority in hiring to persons with disabilities and ex-offenders.",
+    "source": "raiSE, 2026",
+    "url": "https://www.raise.sg/directory/nom-nom-pte-ltd/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "9.5%",
+  "gap_text": "Of Singaporeans are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 90.5,
+   "display": "90.5%",
+   "note": "Not food insecure; 9.5% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SG"
+  },
+  {
+   "name": "Water",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SG"
+  },
+  {
+   "name": "Shelter",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SG"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SG"
+  },
+  {
+   "name": "Education",
+   "value": 96.6,
+   "display": "96.6",
+   "note": "96.6% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=SG"
+  },
+  {
+   "name": "Health",
+   "value": 88.0,
+   "display": "88",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SGP"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Singapore is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SG"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-19",
+   "title": "Issue of S$1.2 billion fixed rate green notes by Housing and Development Board",
+   "highlight": "S$1.2 billion",
+   "url": "https://www.allenandgledhill.com/sg/perspectives/articles/34667/issue-of-s-12-billion-fixed-rate-green-notes-by-housing-and-development-board-2",
+   "source": "Allen & Gledhill",
+   "label": "19 Oct 2026"
+  },
+  {
+   "date": "2026-09-21",
+   "title": "Singapore Green Bond Report for Financial Year 2025: S$25.8 billion of public sector green bonds issued across four green categories as at 31 March 2026",
+   "highlight": "S$25.8 billion",
+   "url": "https://www.mof.gov.sg/news-resources/newsroom/singapore-green-bond-report-fy2025/",
+   "source": "Ministry of Finance, Singapore",
+   "label": "21 Sep 2026"
+  },
+  {
+   "date": "2026-08-03",
+   "title": "Temasek prices S$750 million Temasek Bond",
+   "highlight": "S$750 million",
+   "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-prices-s-750-million-temasek-bond",
+   "source": "Temasek",
+   "label": "3 Aug 2026"
+  },
+  {
+   "date": "2026-07-22",
+   "title": "Pricing of the New 20Y Green SGS (Infrastructure) (Aug-46); Public Offer Now Open for Individual Investors",
+   "highlight": "",
+   "url": "https://www.mas.gov.sg/-/media/mas/sgs/sgs-announcements-pdf/bonds-pdf/green-sgs-infrastructure-and-syndication/pricing-of-the-new-20y-green-sgs-infrastructure-aug46-public-offer-now-open-for-individual-investors.pdf",
+   "source": "Monetary Authority of Singapore",
+   "label": "22 Jul 2026"
+  },
+  {
+   "date": "2026-06-24",
+   "title": "Energy Transition Acceleration Finance Partnership under Singapore’s FAST-P Initiative raises US$250 Million in First Close",
+   "highlight": "US$250 Million",
+   "url": "https://www.mas.gov.sg/news/media-releases/2026/etaf-partnership-under-singapores-fastp-initiative-raises-usd250-million-in-first-close",
+   "source": "Monetary Authority of Singapore",
+   "label": "24 Jun 2026"
+  },
+  {
+   "date": "2026-05-20",
+   "title": "Pentagreen hits second close of Green Investments Partnership at $800m",
+   "highlight": "$800m",
+   "url": "https://www.dealstreetasia.com/stories/pentagreen-green-investments-partnership-482980",
+   "source": "DealStreetAsia",
+   "label": "20 May 2026"
+  },
+  {
+   "date": "2026-05-18",
+   "title": "Issue of S$1.115 billion fixed rate green notes by Housing and Development Board",
+   "highlight": "S$1.115 billion",
+   "url": "https://www.allenandgledhill.com/sg/perspectives/articles/32944/issue-of-s-1115-billion-fixed-rate-green-notes-by-housing-and-development-board",
+   "source": "Allen & Gledhill",
+   "label": "18 May 2026"
+  },
+  {
+   "date": "2025-10-13",
+   "title": "Issue of S$1.2 billion fixed rate green notes by Housing and Development Board",
+   "highlight": "S$1.2 billion",
+   "url": "https://www.allenandgledhill.com/sg/perspectives/articles/31349/issue-of-s-12-billion-fixed-rate-green-notes-by-housing-and-development-board-1",
+   "source": "Allen & Gledhill",
+   "label": "13 Oct 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T20:32Z",
+ "reviewed": "2026-11-20T07:30Z",
+ "symbols": [
+  {
+   "kicker": "National flower",
+   "title": "Vanda Miss Joaquim",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/singapore-vanda.svg",
+   "alt": "A Vanda Miss Joaquim orchid in bloom on an arching stem, its broad lip spotted at the throat, engraved in gold on deep teal",
+   "source": "National Symbols Act 2022, First Schedule, Part 7, Singapore Statutes Online, 2023",
+   "url": "https://sso.agc.gov.sg/Act/NSA2022"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Majulah Singapura",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/singapore-anthem.svg",
+   "alt": "A rising ribbon of music, its stave carrying a treble clef and notes, for “Majulah Singapura”, the national anthem, engraved in gold on deep teal",
+   "source": "National Symbols Act 2022, section 4, Singapore Statutes Online, 2023",
+   "url": "https://sso.agc.gov.sg/Act/NSA2022"
+  },
+  {
+   "kicker": "1965",
+   "title": "9 August",
+   "mark": "9"
+  }
+ ],
+ "brief": {
+  "about": "The Singapore Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Singapore Blueprint · In brief",
+  "heading": "Green bonds to fifty years. Food still out of reach.",
+  "text": "Singapore finances its green infrastructure through the bond markets. In August 2022 it priced its inaugural sovereign green bond, S$2.4 billion for 50 years, and by 31 March 2026 its public sector had issued S$25.8 billion of green bonds for clean transportation, green buildings, waste management, and sustainable water and wastewater management. Water reaches everyone: 100% of people have safely managed drinking water (2024). Food is furthest from reach of the BASE standards: 10.1% of people in Singapore were moderately or severely food insecure in 2024, so food stands at 89.9%; livelihood is not measured. The Blueprint: finance built on Singapore’s own assets, raised through the green bonds it already issues, could bring food security within reach of every household.",
+  "link": {
+   "text": "The Data Room for Singapore",
+   "url": "https://perfectnations.com/blueprints/singapore/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance, 2026 (S$25.8 billion of public sector green bonds issued as at 31 March 2026, for clean transportation, green buildings, waste management, and sustainable water and wastewater management)",
+    "url": "https://www.mof.gov.sg/news-resources/newsroom/singapore-green-bond-report-fy2025/"
+   },
+   {
+    "text": "Monetary Authority of Singapore, 2022 (Singapore’s S$2.4 billion inaugural sovereign green bond, a 50-year bond, priced at 3.04%)",
+    "url": "https://www.mas.gov.sg/news/media-releases/2022/singapore-prices-2-4-billion-50-year-inaugural-sovereign-green-bond-public-offer-now-open-for-individual-investors"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (100% have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SG"
+   },
+   {
+    "text": "FAO, 2024 (10.1% are moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SG"
+   }
+  ],
+  "checked": "2026-12-24"
+ }
+}

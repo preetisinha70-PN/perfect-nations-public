@@ -1,0 +1,775 @@
+{
+ "nation": "Tunisia",
+ "page_version": "1.0",
+ "updated": "2026-12-16",
+ "steward": {
+  "name": "Yasmine Gharbi",
+  "role": "Nation Steward of Tunisia"
+ },
+ "population": 12348573,
+ "hero": {
+  "lead": "A nation of 12.3 million that repays its debts on time and finances itself at home, with public debt of 82.2% of GDP in 2025 and a $500 million Afreximbank loan in June 2026.",
+  "stats": [
+   {
+    "value": "$500M",
+    "label": "Afreximbank term loan, June 2026"
+   },
+   {
+    "value": "82.2%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "5.86%",
+    "label": "Rate negotiated on the Afreximbank loan, from 9%"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Cash, wheat, water and a cable to Europe.",
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "SDR 2.046bn",
+    "money": true,
+    "title": "A 48-month Extended Fund Facility",
+    "text": "Approved on 20 May 2016: support for a reform programme that aims to promote stronger and more inclusive growth while protecting the most vulnerable households.",
+    "source": "IMF",
+    "url": "https://www.imf.org/external/np/country/notes/tunisia.htm"
+   },
+   {
+    "year": "2021",
+    "figure": "$300M",
+    "money": true,
+    "title": "Cash transfers for vulnerable households",
+    "text": "Approved on 31 March 2021: financing for cash transfers to approximately 1 million vulnerable households and to protect more than 100,000 vulnerable children under five.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/03/31/tunisia-world-bank-funds-us-300-million-to-consolidate-social-safety-nets-for-children-and-poor-households"
+   },
+   {
+    "year": "2022",
+    "figure": "$130M",
+    "money": true,
+    "title": "Soft wheat, seeds for smallholder farmers",
+    "text": "Approved on 28 June 2022: a loan financing soft wheat imports, with emergency support for barley imports for dairy production and seeds for smallholder farmers.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/06/28/new-world-bank-project-addresses-food-security-challenges-in-tunisia"
+   },
+   {
+    "year": "2023",
+    "figure": "$268.4M",
+    "money": true,
+    "title": "Linking Tunisia’s energy grids with Europe",
+    "text": "Approved on 21 June 2023: financing for ELMED, to connect Tunisia’s power grid to the much larger European network through a 600-megawatt undersea cable.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/06/22/world-bank-approves-268-million-project-linking-tunisia-s-energy-grids-with-europe"
+   },
+   {
+    "year": "2025",
+    "figure": "$430M",
+    "money": true,
+    "title": "Energy reliability, efficiency and governance",
+    "text": "Signed on 3 November 2025: an IBRD loan plus $30 million from the Clean Technology Fund; Tunisia is the first country to use the Framework for Financial Incentives.",
+    "source": "World Bank",
+    "url": "https://thedocs.worldbank.org/en/doc/62e5fb8fb823ed645d702b255ab9bd0e-0340012026/original/Case-Study-Tunisia-FFI.pdf"
+   },
+   {
+    "year": "2026",
+    "figure": "$332.5M",
+    "money": true,
+    "title": "Potable and irrigation water security",
+    "text": "Approved on 31 March 2026: two projects to expand the Zarat seawater desalination plant in Gabès and improve irrigation water service for nearly 4,000 farmers.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience"
+   }
+  ],
+  "record": [
+   {
+    "value": "$500M",
+    "money": true,
+    "text": "Afreximbank term loan to the Central Bank of Tunisia for the Ministry of Finance, signed June 2026",
+    "source": "TXF, 2026",
+    "url": "https://www.txfnews.com/news/74157/afreximbank-signs-500m-term-loan-with-central-bank-of-tunisia"
+   },
+   {
+    "value": "82.2%",
+    "money": false,
+    "text": "Public debt, share of GDP, 2025, down from 84.9% in 2024",
+    "source": "World Bank, 2026",
+    "url": "https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf"
+   },
+   {
+    "value": "5.86%",
+    "money": false,
+    "text": "Interest rate on the Afreximbank loan after negotiation, from 9%",
+    "source": "La Presse, 2026",
+    "url": "https://www.lapresse.tn/2026/07/31/pret-afreximbank-un-taux-ramene-de-9-a-586-apres-negociations/"
+   },
+   {
+    "value": "TND 9.8bn",
+    "money": true,
+    "text": "Interest-free central bank facility in the draft 2027 budget, the fourth year running",
+    "source": "Enterprise, 2026",
+    "url": "https://enterpriseam.com/menaplus/2026/11/02/tunisia-is-funding-a-32-bigger-deficit-next-year-by-leaning-harder-on-domestic-borrowing-crowding-out-smes/"
+   },
+   {
+    "value": "$332.5M",
+    "money": true,
+    "text": "World Bank financing for drinking and irrigation water, approved 31 March 2026: phase 1 of the Tunisia Water Security and Resilience Program, a US$700 million envelope over 10 years",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Proposed",
+    "tone": "pipeline",
+    "name": "Central bank interest-free facility, 2027",
+    "detail": "Central Bank of Tunisia · Draft 2027 budget",
+    "amount": "TND 9.8bn",
+    "money": true,
+    "note": "Interest-free, the fourth year running",
+    "text": "Direct financing of the budget by the central bank, about $3.3 billion, proposed in the draft 2027 budget. It is the fourth year running that the budget relies on an interest-free central bank facility.",
+    "by": [
+     "Central Bank of Tunisia"
+    ],
+    "url": "https://enterpriseam.com/menaplus/2026/11/02/tunisia-is-funding-a-32-bigger-deficit-next-year-by-leaning-harder-on-domestic-borrowing-crowding-out-smes/"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Potable Water Security and Resilience Project (P514340)",
+    "detail": "World Bank · Approved 31 March 2026 · phase 1 of the Tunisia Water Security and Resilience Program, US$700 million over 10 years · SONEDE",
+    "amount": "$208.5M",
+    "money": true,
+    "note": "2.3 million people expected to benefit",
+    "text": "Improves the quality and resilience of drinking water services and strengthens the national water utility, SONEDE. It expands the Zarat seawater desalination plant in Gabès from 50,000 to 100,000 cubic metres a day. It serves the water standard, where 65% of Tunisians have safely managed drinking water.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Irrigation Water Security, Resilience and Value-Addition Project (P511719)",
+    "detail": "World Bank · Approved 31 March 2026 · phase 1 of the Tunisia Water Security and Resilience Program · Jendouba, Béja, Bizerte and Siliana",
+    "amount": "$124M",
+    "money": true,
+    "note": "Nearly 4,000 farmers expected to benefit directly",
+    "text": "Aims to improve irrigation water services, rehabilitating key irrigation infrastructure in the governorates of Jendouba, Béja, Bizerte and Siliana. It serves the food and livelihood standards, where 24.2% of Tunisians are moderately or severely food insecure.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Tunisia Social Development Promotion Support Project, additional financing",
+    "detail": "World Bank (IBRD) · Additional financing approved by the Board, release of 27 March 2026 · builds on the original $700 million project",
+    "amount": "$90M",
+    "money": true,
+    "note": "Family allowances for about 450,000 children aged 6 to 18",
+    "text": "Expands family allowances to approximately 450,000 children aged 6 to 18 from poor and low-income households, and supports the establishment of a national disability fund. It serves the livelihood and education standards, where 16.6% of Tunisians live below the national poverty line.",
+    "by": [
+     "World Bank (IBRD)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/27/tunisia-strengthens-social-protection-for-vulnerable-families-with-new-world-bank-support"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Tunisia Energy Reliability, Efficiency, and Governance Improvement Program (TEREG)",
+    "detail": "World Bank · Financing agreement concluded, release of 11 November 2025 · five-year program · includes US$30 million of concessional financing from the Climate Investment Funds",
+    "amount": "$430M",
+    "money": true,
+    "note": "Guarantee agreements for STEG under IBRD and Clean Technology Fund financing were referred to Parliament on 22 June 2026",
+    "text": "Supports renewable energy deployment, the performance of the national electricity utility STEG, energy efficiency and the governance of the sector. The release cites the aim to add 2.8 gigawatts of new solar and wind capacity by 2028 and to create over 30,000 jobs; it serves the energy and livelihood standards.",
+    "by": [
+     "World Bank (IBRD)",
+     "Climate Investment Funds"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/11/world-bank-approves-new-project-to-power-tunisia-s-energy-transformation"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Tataouine solar and battery storage",
+    "detail": "EBRD · Approved by the Board 22 July 2026 · sovereign-guaranteed loans to STEG · tenor up to 18 years · Beni Mhira, Governorate of Tataouine",
+    "amount": "€50M",
+    "money": true,
+    "note": "EBRD loan of up to €30 million and a €20 million concessional loan from the Clean Technology Fund; signature reported in November 2026",
+    "text": "Finances a 50 MWac solar photovoltaic plant with a 10 MW / 20 MWh battery storage system, built for the national utility STEG in southern Tunisia. It serves the energy standard.",
+    "by": [
+     "EBRD",
+     "Clean Technology Fund",
+     "STEG"
+    ],
+    "url": "https://www.ebrd.com/content/dam/ebrd_dxp/documents/project/56916/Tataouine%20BESS%20and%20Solar%20Board%20Report.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Highway Network Extension Project to the El Kef and Jendouba regions",
+    "detail": "IsDB · Approved at the 368th meeting of the Board of Executive Directors · release of 29 September 2026",
+    "amount": "€335.49M",
+    "money": true,
+    "note": "One of six member countries in a US$938 million approval",
+    "text": "Extends the motorway network to the El Kef and Jendouba regions, to promote economic integration and regional development through improved accessibility and connectivity. It serves the livelihood standard.",
+    "by": [
+     "Islamic Development Bank"
+    ],
+    "url": "https://www.isdb.org/news/isdb-board-approves-us938million-for-clean-energy-food-security-health-transport-and-water-and-sanitation-in-six-member-countries"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Technical and energy efficiency of the Greater Tunis drinking water network",
+    "detail": "African Development Bank Group · Approved by the Board, release of 25 November 2025 · guarantee agreement signed in Tunis, 22 September 2026 · SONEDE",
+    "amount": "€111.5M",
+    "money": true,
+    "note": "About 150 km of water pipes renewed, in a zone of nearly 2.7 million people",
+    "text": "Modernises and strengthens the technical and energy performance of the drinking water network of Greater Tunis, run by SONEDE, starting with the renewal of about 150 km of pipes to cut losses. It serves the water standard for nearly 2.7 million people.",
+    "by": [
+     "African Development Bank Group",
+     "SONEDE"
+    ],
+    "url": "https://fr.allafrica.com/stories/202511250643.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Environmental upgrading and rehabilitation of the Tunisian Chemical Group (PAER-GCT)",
+    "detail": "African Development Bank Group · Approved by the Board 28 January 2026 · guarantee agreement signed in Tunis, 22 September 2026 · Gabès, Skhira and M’Dhilla",
+    "amount": "$110M",
+    "money": true,
+    "note": "Signed with the Greater Tunis water financing: more than TND 698 million together",
+    "text": "Finances the environmental upgrading of the Tunisian Chemical Group’s plants in Gabès, Skhira and M’Dhilla, to reduce air pollution sustainably and improve their environmental, energy and operational performance. It serves the health and livelihood standards.",
+    "by": [
+     "African Development Bank Group",
+     "Tunisian Chemical Group"
+    ],
+    "url": "https://africa-energy-portal.org/news/african-development-bank-group-approves-us110-million-environmental-upgrading-tunisian-chemical-group"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Afreximbank second additional financing",
+    "detail": "Afreximbank · Amendment No. 2 to the loan contract, 15 June 2026 · approved by Law No. 20 of 30 July 2026 · Central Bank of Tunisia, for the State",
+    "amount": "$500M",
+    "money": true,
+    "note": "Adopted by Parliament on 29 July 2026; published in the Official Gazette No. 78 of 31 July 2026",
+    "text": "A second additional financing of US$500 million from the African Export-Import Bank, contracted by the Central Bank of Tunisia on behalf of the State. It finances part of the state budget for 2026.",
+    "by": [
+     "Afreximbank",
+     "Central Bank of Tunisia"
+    ],
+    "url": "https://www.arp.tn/document/download/121007"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Murabaha financing for the Tunisian Chemical Group’s fertiliser inputs",
+    "detail": "ITFC · two murabaha agreements guaranteed by the State, 1 and 2 December 2025 · approved by Parliament 29 July 2026 · up to 12 months for each drawdown",
+    "amount": "$120M",
+    "money": true,
+    "note": "US$70 million and US$50 million; the second approved by Law No. 19 of 30 July 2026",
+    "text": "Short-term Islamic trade finance for the Tunisian Chemical Group to secure sulphur and ammonia, the raw materials of its fertilisers, guaranteed by the Republic of Tunisia. Fertiliser for farms serves the food standard.",
+    "by": [
+     "International Islamic Trade Finance Corporation (ITFC)",
+     "Tunisian Chemical Group"
+    ],
+    "url": "https://www.arp.tn/blog/1/post/29-2026-9740"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Gafsa Phosphate Company investment programme (CAPSA)",
+    "detail": "EBRD · State guarantee agreement of 3 November 2025 · approved by Parliament 28 July 2026 · 10 years, with 3 years’ grace",
+    "amount": "€110M",
+    "money": true,
+    "note": "With a €7 million technical grant; water reuse to rise from 60% to 90%",
+    "text": "A state-guaranteed EBRD loan to the Gafsa Phosphate Company for modern drilling and haulage equipment and an advanced high-pressure filtration unit to treat wastewater, raising extraction capacity by about 30%. It serves the livelihood standard in the mining basin and saves water through reuse.",
+    "by": [
+     "EBRD",
+     "Gafsa Phosphate Company"
+    ],
+    "url": "https://www.arp.tn/blog/1/post/28-2026-49-2026-9739"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Afreximbank term loan",
+    "detail": "Afreximbank · Approved by decree 8 June 2026 · Signed June 2026",
+    "amount": "$500M",
+    "money": true,
+    "note": "Contracted by the Central Bank of Tunisia for the Ministry of Finance",
+    "text": "A term loan from the African Export-Import Bank to the Central Bank of Tunisia for the Ministry of Finance. It is budget support within the 2026 budget law.",
+    "by": [
+     "Afreximbank",
+     "Central Bank of Tunisia"
+    ],
+    "url": "https://www.txfnews.com/news/74157/afreximbank-signs-500m-term-loan-with-central-bank-of-tunisia"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Renewal and development of the phosphate rail lines",
+    "detail": "Arab Fund for Economic and Social Development · loan agreement of 16 October 2025 · approved by Parliament 21 April 2026 · fixed rate 3.75%, 30 years with 4 years’ grace",
+    "amount": "KWD 16M",
+    "money": true,
+    "note": "190.5 km of track renewed and a concrete sleeper factory; total cost $165.5 million",
+    "text": "A loan to the Republic of Tunisia to renew and develop the rail lines that carry phosphate, including civil works on 190.5 km of track and a factory for concrete sleepers. It serves the livelihood standard in the mining regions.",
+    "by": [
+     "Arab Fund for Economic and Social Development"
+    ],
+    "url": "https://arp.tn/blog/1/post/21-2026-9565"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "EU grants for solar grid connections, Sidi Bouzid and Gafsa",
+    "detail": "European Union · Neighbourhood Investment Platform · release of 16 January 2026 · €20.4 million through the EBRD and €15.4 million through EIB Global · Global Gateway",
+    "amount": "€35.8M",
+    "money": true,
+    "note": "For a 100 MW solar plant in Sidi Bouzid (Scatec and Aeolus) and a 300 MW solar portfolio in Gafsa (Qair)",
+    "text": "EU grants that make large-scale renewable energy projects more bankable and support investment in grid connections and transmission infrastructure. Together the two projects total 400 MW of solar power, which serves the energy standard.",
+    "by": [
+     "European Union",
+     "EBRD",
+     "European Investment Bank (EIB Global)"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-012-l-ue-renforce-les-energies-propres-en-tunisie-avec-une-subvention-de-35-8-millions-d-euros-accordee-a-ses-partenaires-dans-le-cadre-de-global-gateway"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "ELMED technical assistance grant for STEG",
+    "detail": "European Union, through the EIB · signed in Tunis, release of 3 October 2025 · about TND 41 million",
+    "amount": "€12M",
+    "money": true,
+    "note": "Expertise for STEG to oversee and manage the ELMED interconnector",
+    "text": "An EU technical assistance grant, through the European Investment Bank, that finances the expertise STEG needs to oversee and manage ELMED, the undersea power link to Italy. It serves the energy standard.",
+    "by": [
+     "European Union",
+     "European Investment Bank",
+     "STEG"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-361-l-ue-et-la-bei-renforcent-le-partenariat-energetique-tunisie%E2%80%93europe-avec-un-appui-de-12-millions-d-euros-a-la-steg"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Youth and Women MSMEs and Entrepreneurship Support Project (YWESP)",
+    "detail": "IsDB · Approved at the 358th meeting of the Board of Executive Directors, 15 December 2024 · blended line of financing",
+    "amount": "€48.04M",
+    "money": true,
+    "note": "Especially for micro, small and medium enterprises in agri-food systems",
+    "text": "A blended line of financing to create jobs for young women and men and to improve access to affordable finance for micro, small and medium enterprises, especially in agri-food systems. It serves the livelihood and food standards.",
+    "by": [
+     "Islamic Development Bank"
+    ],
+    "url": "https://www.isdb.org/news/isdb-approves-us-57563-million-in-financing-to-accelerate-job-creation-food-security-quality-education-energy-access-and-regional-transport-infrastructure-in-member-countries"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "ELMED Tunisia–Italy electricity interconnector",
+    "detail": "Team Europe · CEF grant agreement signed 7 August 2023 · €125 million of EBRD, EIB and KfW loans signed December 2023 · co-implemented by STEG and TERNA · operational in 2028",
+    "amount": "",
+    "money": false,
+    "note": "Team Europe mobilises €472.6 million, including €334.6 million of EU grants, for a project shared by Tunisia and Italy; the share of Tunisia is not stated",
+    "text": "A 600 MW undersea power link between Tunisia and Italy, under construction and set to become operational in 2028. EU grants from the Connecting Europe Facility and loans for the undersea cable finance it; it serves the energy standard.",
+    "by": [
+     "European Union (Connecting Europe Facility)",
+     "European Investment Bank",
+     "EBRD",
+     "KfW",
+     "STEG",
+     "TERNA"
+    ],
+    "url": "https://www.eib.org/en/press/all/2024-205-team-europe-commits-eur472-million-to-support-the-elmed-electricity-project-and-its-ecosystem"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Gafsa-Khobna Solar",
+    "detail": "EIB · Approved 15 July 2026 · promoter Qair International · total cost about €235 million",
+    "amount": "€66M",
+    "money": true,
+    "note": "About 120 MWp in Gafsa and about 237 MWp at Khobna, Sidi Bouzid",
+    "text": "EIB finance for two solar photovoltaic plants developed by Qair: about 120 MWp in the Gafsa governorate and about 237 MWp at Khobna in the Sidi Bouzid governorate, with overhead lines to the grid. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "Qair"
+    ],
+    "url": "https://www.eib.org/en/projects/all/20250608#pipeline"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sidi Bouzid solar plant, Scatec and Aeolus",
+    "detail": "EBRD and EIB · EIB approval 19 November 2025, signature 17 June 2026 · Scatec Khobna PV Power · EU grant of €5.5 million for transmission",
+    "amount": "€61.3M",
+    "money": true,
+    "note": "EIB signed €33.15 million, including €2.5 million of investment grants",
+    "text": "A loan package to the Scatec-Aeolus joint venture for a 100 MW solar photovoltaic plant in the Sidi Bouzid region, a large privately financed renewable energy project expected to generate an average of 252 GWh of electricity a year. It serves the energy standard.",
+    "by": [
+     "EBRD",
+     "European Investment Bank",
+     "Scatec",
+     "Aeolus"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd--eib-and-eu-support-tunisia-s-energy-transition-and-resilie.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Enda Tamweel, Youth in Business loan",
+    "detail": "EBRD · Approved 17 June 2025 · Youth in Business programme · supported by the EU through EFSD+",
+    "amount": "TND 15M",
+    "money": true,
+    "note": "About €4.5 million, for businesses owned or led by entrepreneurs under 35",
+    "text": "A loan of up to TND 15 million to Enda Tamweel, the country’s oldest and largest microfinance institution, for micro, small and medium enterprises owned or led by entrepreneurs under the age of 35. It serves the livelihood standard.",
+    "by": [
+     "EBRD",
+     "Enda Tamweel"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2025/tnd-15-million-loan-to-tunisia-s-leading-microfinance-institutio.html"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Farmland",
+    "figure": "62.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Six tenths of the land in agriculture: olive groves, cereals and dates.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-tunisia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-tunisia-300x225.jpg",
+    "alt": "Rows of old olive trees on red earth beside a field of golden wheat, with date palms on the horizon at dawn, Tunisia"
+   },
+   {
+    "name": "The Grid",
+    "figure": "100%",
+    "money": false,
+    "label": "Of citizens with electricity, 2024",
+    "text": "Every household connected and every kitchen on clean fuel: a base for sun and wind to export power north.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-grid-tunisia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-grid-tunisia-300x225.jpg",
+    "alt": "Rows of solar panels on a dry plain with pylons and power lines running toward distant hills, Tunisia"
+   },
+   {
+    "name": "The Schools",
+    "figure": "82.4%",
+    "money": false,
+    "label": "Complete lower secondary school, 2021",
+    "text": "One of the most educated workforces in Africa, ready for industry and services.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-schools-tunisia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-schools-tunisia-300x225.jpg",
+    "alt": "A whitewashed school building with arched arcades and blue shutters around an empty courtyard shaded by trees, seen through an open blue gate, Tunisia"
+   },
+   {
+    "name": "The Land",
+    "figure": "155,360 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, mine, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-tunisia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-tunisia-300x225.jpg",
+    "alt": "Rocky mountain ridges above a wide plain of dry grass, cereal fields and scattered olive trees in late-afternoon light, Tunisia"
+   },
+   {
+    "name": "The People",
+    "figure": "12.3m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "23.6% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-tunisia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-tunisia-300x225.jpg",
+    "alt": "A whitewashed lane of an old medina with studded blue doors, stone arches and bougainvillea, with people far off, Tunisia"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Tunisia.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Seabex",
+    "text": "An agritech company whose AI-based, sensorless platform gives farmers precise irrigation recommendations, at work in Tunisia and France. It manages over 50,000 hectares, saving an average of 30% in water use.",
+    "source": "Water Unite Impact, 2024",
+    "url": "https://waterunite.org/blog/post/22202/agri-tech-startup-seabex-closes-successful-seed-funding-round-led-by-water-unite-impact"
+   },
+   {
+    "standard": "Water",
+    "name": "Kumulus Water",
+    "text": "Designs and manufactures atmospheric water generators that extract safe drinking water from air humidity, in use in schools, hotels and remote communities. It raised $3.5 million in seed funding in 2025 to scale operations in Tunisia, France and Spain.",
+    "source": "Wamda, 2025",
+    "url": "https://www.wamda.com/2025/06/tunisia-kumulus-water-closes-3-5-million-seed-round"
+   },
+   {
+    "standard": "Education",
+    "name": "GoMyCode",
+    "text": "An edtech company that trains young people in new technologies, especially coding, to help them find a job. With the DROSOS Foundation it works with young Tunisian graduates from disadvantaged backgrounds in Sousse and the interior regions, where their unemployment rate is 50%.",
+    "source": "DROSOS Foundation",
+    "url": "https://drosos.org/projekte/tunisia-digital-factory"
+   },
+   {
+    "standard": "Health",
+    "name": "Cure Bionics",
+    "text": "A Tunisian company producing smart, CE-certified bionic hands, with 3D-printed sockets that clinicians scan, fit and print on site, financed by direct sales, training subscriptions and international grants. Between 2023 and 2025 more than 50 users were fitted and over 150 clinicians trained.",
+    "source": "Zero Project, 2025",
+    "url": "https://zeroproject.org/view/project/020b3a07-1851-f011-877b-7c1e527683f1"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Enda Tamweel",
+    "text": "A microfinance institution whose mission is to meet the microcredit needs of people with very low or no income, supporting the most vulnerable, notably women, young people and the rural population. It had more than 502,000 active clients at the end of 2024.",
+    "source": "Enda Tamweel, 2024 report",
+    "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/rapports-societes/rapport_enda_tamweel_2024.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "65.5%",
+  "gap_text": "Of children in Tunisia cannot read a simple text by the end of primary school, on 2011 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 75.8,
+   "display": "75.8%",
+   "note": "Not food insecure; 24.2% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TN"
+  },
+  {
+   "name": "Water",
+   "value": 65.0,
+   "display": "65%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=TN"
+  },
+  {
+   "name": "Shelter",
+   "value": 79.8,
+   "display": "79.8%",
+   "note": "Safely managed sanitation; 7.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=TN"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TN"
+  },
+  {
+   "name": "Education",
+   "value": 34.5,
+   "display": "34.5",
+   "note": "34.5% of children read a simple text by the end of primary school; 2011, dated",
+   "source": "World Bank, 2011",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=TN"
+  },
+  {
+   "name": "Health",
+   "value": 76.0,
+   "display": "76",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~TUN"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 83.4,
+   "display": "83.4%",
+   "note": "Above the national poverty line; 16.6% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TN"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-16",
+   "label": "16 Dec 2026",
+   "title": "AfDB approves €154 million loan to modernize Tunis-Bizerte railway line",
+   "highlight": "€154 million",
+   "url": "https://en.africanmanager.com/afdb-approves-e154-million-loan-to-modernize-tunis-bizerte-railway-line/",
+   "source": "African Manager",
+   "dn": 197,
+   "dn_title": "AfDB approves €154 million to rebuild Tunisia’s Tunis–Bizerte railway",
+   "dn_figure": "€154m"
+  },
+  {
+   "date": "2026-12-01",
+   "label": "1 Dec 2026",
+   "title": "Tunisie-AFD : 72,5 millions d’euros de nouveaux financements pour le rail, l’assainissement et la formation touristique",
+   "title_en": "Tunisia-AFD: 72.5 million euros of new financing for rail, sanitation and tourism training",
+   "lang": "fr",
+   "highlight": "72,5 millions d’euros",
+   "highlight_en": "72.5 million euros",
+   "url": "https://businessnews.com.tn/2026/12/01/tunisie-afd-725-millions-deuros-de-nouveaux-financements-pour-le-rail-lassainissement-et-la-formation-touristique/1431597/",
+   "source": "Business News"
+  },
+  {
+   "date": "2026-11-19",
+   "label": "19 Nov 2026",
+   "title": "EBRD and EU promote renewable energy solutions for Tunisian MSMEs",
+   "highlight": "",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-promote-renewable-energy-solutions-for-tunisian-msme.html",
+   "source": "EBRD"
+  },
+  {
+   "date": "2026-11-18",
+   "label": "18 Nov 2026",
+   "title": "La Tunisie et le Japon ont signé un accord de prêt portant sur un financement complémentaire dédié au projet de la station de dessalement d’eau de mer de Sfax",
+   "title_en": "Tunisia and Japan signed a loan agreement for additional financing for the Sfax seawater desalination plant project",
+   "lang": "fr",
+   "highlight": "",
+   "url": "https://letemps.news/2026/11/18/la-tunisie-et-le-japon-ont-signe-un-accord-de-pret-portant-sur-un-financement-complementaire-dedie-au-projet-de-la-station-de-dessalement-deau-de-mer-de-sfax/",
+   "source": "Le Temps News (TAP)"
+  },
+  {
+   "date": "2026-11-12",
+   "label": "12 Nov 2026",
+   "title": "Tunisia and EBRD sign €50 million financing agreements for solar power plant in Tataouine",
+   "highlight": "€50 million",
+   "url": "https://en.africanmanager.com/tunisia-and-ebrd-sign-e50-million-financing-agreements-for-solar-power-plant-in-tataouine/",
+   "source": "African Manager"
+  },
+  {
+   "date": "2026-11-10",
+   "label": "10 Nov 2026",
+   "title": "Les Pays-Bas accordent un don de 60,9 millions d’euros pour protéger le littoral tunisien",
+   "title_en": "The Netherlands grants €60.9 million to protect the Tunisian coastline",
+   "lang": "fr",
+   "highlight_en": "€60.9 million",
+   "highlight": "60,9 millions d’euros",
+   "url": "https://www.lapresse.tn/2026/11/10/les-pays-bas-accordent-un-don-de-609-millions-deuros-pour-proteger-le-littoral-tunisien/",
+   "source": "La Presse de Tunisie"
+  },
+  {
+   "date": "2026-11-03",
+   "label": "3 Nov 2026",
+   "title": "Tunisie : un prêt de 30 millions de dollars à la STEG soumis au Parlement",
+   "title_en": "Tunisia: a US$30 million loan to STEG submitted to Parliament",
+   "lang": "fr",
+   "highlight_en": "US$30 million",
+   "highlight": "30 millions de dollars",
+   "url": "https://www.lapresse.tn/2026/11/03/tunisie-un-pret-de-30-millions-de-dollars-a-la-steg-soumis-au-parlement/",
+   "source": "La Presse de Tunisie"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Tunisia is funding a 32% bigger deficit next year by leaning harder on domestic borrowing, crowding out SMEs",
+   "highlight": "32%",
+   "url": "https://enterpriseam.com/menaplus/2026/11/02/tunisia-is-funding-a-32-bigger-deficit-next-year-by-leaning-harder-on-domestic-borrowing-crowding-out-smes/",
+   "source": "Enterprise",
+   "label": "2 Nov 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-17T04:25Z",
+ "reviewed": "2026-11-17T04:11Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/tn.svg",
+   "alt": "The flag of Tunisia: red, with a white circle at its centre bearing a red five-pointed star surrounded by a red crescent",
+   "flag": true
+  },
+  {
+   "kicker": "Liberté, Ordre, Justice",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/tunisia-motto.svg",
+   "alt": "The crescent and star of the flag on their circle, above a ribbon scroll in three folds, one for each word of the motto “Liberté, Ordre, Justice”, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Tunisia, Article 9, FAOLEX, 2022",
+   "url": "https://faolex.fao.org/docs/pdf/tun128749.pdf"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Humat Al Hima",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/tunisia-anthem.svg",
+   "alt": "A sheet of music, its staves carrying treble clefs and notes, for “Humat Al Hima”, the official anthem of the Republic, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Tunisia, Article 11, FAOLEX, 2022",
+   "url": "https://faolex.fao.org/docs/pdf/tun128749.pdf"
+  },
+  {
+   "kicker": "1956",
+   "title": "20 March",
+   "mark": "20"
+  }
+ ],
+ "brief": {
+  "about": "The Tunisia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Tunisia Blueprint · In brief",
+  "heading": "Energy for all. Education still out of reach.",
+  "text": "Tunisia has financed its basics with the World Bank: cash transfers for vulnerable households in 2021, soft wheat imports in 2022 and, on 31 March 2026, two projects financed by a US$332.5 million commitment for potable and irrigation water. Energy reaches everyone: 100% of people cook with clean fuels and technology (2024). Water lags: 65% use safely managed drinking water (2024). Education is furthest from reach of the BASE standards: 65.5% of children are in learning poverty at the end of primary school (2011), a World Bank measure that also counts children out of school. The Blueprint: finance built on Tunisia’s grid, its farmland and its schools could help every child read by the end of primary school.",
+  "link": {
+   "text": "The Data Room for Tunisia",
+   "url": "https://perfectnations.com/blueprints/tunisia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, 2026 (two projects approved on 31 March 2026, financed by a US$332.5 million commitment: the Potable Water Security and Resilience Project and the Irrigation Water Security, Resilience and Value-Addition Project)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience"
+   },
+   {
+    "text": "World Bank, 2024 (100% of people in Tunisia have access to clean fuels and technologies for cooking)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TN"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (65% of people in Tunisia use safely managed drinking water services)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=TN"
+   },
+   {
+    "text": "World Bank, 2011 (learning poverty: 65.5% of children at the end-of-primary age in Tunisia are below minimum reading proficiency, adjusted for out-of-school children)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=TN"
+   }
+  ],
+  "checked": "2026-12-25"
+ }
+}

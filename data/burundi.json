@@ -1,0 +1,788 @@
+{
+  "nation": "Burundi",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Aline Iradukunda",
+    "role": "Nation Steward of Burundi"
+  },
+  "population": 14390003,
+  "hero": {
+    "lead": "A nation of 14.4 million on the shore of the second-largest freshwater lake on Earth by volume, where one citizen in five has electricity.",
+    "stats": [
+      {
+        "value": "20.1%",
+        "label": "With electricity, 2024"
+      },
+      {
+        "value": "1,470 m",
+        "label": "Deepest point of Lake Tanganyika"
+      },
+      {
+        "value": "74.2%",
+        "label": "Of land farmed"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From hydropower to human capital.",
+    "record": [
+      {
+        "value": "42%",
+        "money": false,
+        "text": "Public debt, share of GDP, 2025, down from 53% in 2024",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/fr/news/articles/2026/06/17/imf-pr-26210-burundi-imf-executive-board-concludes-2026-article-iv-consultation-with-burundi"
+      },
+      {
+        "value": "$227.6M",
+        "money": true,
+        "text": "Human Capital Development Project: nutrition, health care and basic education, a record for Burundi",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/a-three-in-one-project-to-foster-human-capital-development-in-burundi-afe"
+      },
+      {
+        "value": "$190M",
+        "money": true,
+        "text": "ASCENT Burundi: electricity for about 2.4 million people, with AFD, the European Union and the EIB",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/accelerating-access-to-clean-afe-and-reliable-electricity-in-burundi"
+      },
+      {
+        "value": "$150M",
+        "money": true,
+        "text": "Jiji and Mulembwe hydropower: a $100 million IDA grant in 2014 and $50 million more in 2024",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/01/10/world-bank-provides-continued-support-for-energy-access-in-afe-burundi"
+      },
+      {
+        "value": "$80M",
+        "money": true,
+        "text": "Water Supply and Sanitation Access Project: clean water for 615,000 people",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi Integrated Community Development Project, 2026 financing",
+        "detail": "Approved 30 September 2026 · World Bank Finances One · First approved February 2020 at $60 million",
+        "amount": "$52M",
+        "money": true,
+        "note": "Nutrition, basic services and economic opportunity",
+        "text": "World Bank financing for the Integrated Community Development Project, whose objective is to improve nutrition, access to basic services and economic opportunities in its target areas, among them communes that host refugee camps. The project was first approved in February 2020 for $60 million. It bears on food, health and livelihood.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Solar Energy in Local Communities (SOLEIL-Nyakiriza), 2026 financing",
+        "detail": "Approved 4 September 2026 · World Bank Finances One",
+        "amount": "$5M",
+        "money": true,
+        "note": "Solar power for local communities",
+        "text": "World Bank financing for the national project that brings solar power to local communities, known as SOLEIL-Nyakiriza. The ASCENT Burundi programme was designed to complement it. It bears on the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Water Supply and Sanitation Access Project (PAEPA)",
+        "detail": "Approved 10 December 2025 · IDA grant · Government adds $10 million",
+        "amount": "$80M",
+        "money": true,
+        "note": "Bujumbura water plant, rural sanitation",
+        "text": "A new treatment plant adds 60,000 m³ of water a day to Bujumbura. Clean water for 615,000 people, about 490,000 of them piped at home, and basic sanitation for 55,000 people in rural areas: the Bank’s first water and sanitation operation in Burundi in more than 15 years.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi Colline Climate Resilience Project (NAGURA)",
+        "detail": "Announced 19 December 2024 · IDA $70 million · Global Environment Facility $18.3 million",
+        "amount": "$70M",
+        "money": true,
+        "note": "$88.3 million in all, with the GEF",
+        "text": "Restores degraded land and builds climate resilience in 80 collines across 87 sub-watersheds, reaching 1.3 million people and 213,320 households directly. It is expected to bring work to 309,680 residents, 40% of them young people and 51% women, and 42,000 indirect jobs.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/12/19/new-land-productivity-and-climate-resilience-project-supports-jobs-creation-in-afe-burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Issued",
+        "tone": "active",
+        "name": "MIGA guarantee for Weza Power",
+        "detail": "Issued 19 December 2024 · Breach of contract cover · Up to three years",
+        "amount": "$10.9M",
+        "money": true,
+        "note": "Covers the feasibility phase for now",
+        "text": "Covers Anzana Electric Group’s investment in Weza Power against breach of the project agreement. Weza Power is a new private utility in a public-private partnership to extend electricity distribution and rural electrification, the energy standard. In December 2025 MIGA disclosed a proposed amendment extending the cover to the construction of Lot 3 (Poste Sud–Ijenda), expected to connect about 10,400 new customers.",
+        "by": [
+          "MIGA",
+          "Anzana Electric Group"
+        ],
+        "url": "https://www.miga.org/press-release/miga-guarantee-support-rural-electrification-burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Human Capital Development Project",
+        "detail": "Announced 30 July 2024 · IDA grant · $27.6 million from the Global Partnership for Education",
+        "amount": "$200M",
+        "money": true,
+        "note": "$227.6 million in all, a record for Burundi",
+        "text": "One project for nutrition, health care and basic education, with early childhood development, health teams in schools and performance-based financing in education. It is expected to reach an estimated 13.2 million people over five years, including 1.9 million refugees and members of host communities.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/a-three-in-one-project-to-foster-human-capital-development-in-burundi-afe"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi Urban Resilience Emergency Project (IBISAGARA BIRAMA)",
+        "detail": "Announced 1 July 2024 · $60 million IDA grant · $53 million from the Crisis Response Window Plus",
+        "amount": "$113M",
+        "money": true,
+        "note": "Flood protection for Bujumbura",
+        "text": "Emergency flood response, flood defences, early warning and risk-informed land-use plans for Bujumbura, where more than 200,000 people were directly affected by the flood emergency. It also protects key water-supply infrastructure.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/burundi-combatting-flood-risk-afe-and-building-resilience"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT Burundi)",
+        "detail": "Announced 26 June 2024 · IDA grant · $90 million more from AFD, the European Union and the EIB",
+        "amount": "$100M",
+        "money": true,
+        "note": "$190 million in all",
+        "text": "Supports the Government’s Universal Access Program: the medium-voltage network, Bujumbura’s distribution network, and a distribution pilot led by Weza Power, the new private utility. It aims to bring electricity to about 2.4 million people, 1,200 public institutions and 6,000 small and medium enterprises.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/accelerating-access-to-clean-afe-and-reliable-electricity-in-burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Access to Finance to Import Strategic Commodities (AFISC)",
+        "detail": "Announced 10 January 2024 · IDA grant · Two-year trade facility at the central bank",
+        "amount": "$40M",
+        "money": true,
+        "note": "Fertilizer and medicine imports",
+        "text": "Backs commercial banks’ letters of credit for imports of fertilizer and pharmaceuticals while the currency is liberalised, through the Banque de la République du Burundi. About 2 million smallholder farmers are expected to benefit from the fertilizer.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/01/10/world-bank-to-help-avert-acute-shortages-of-critical-and-lifesaving-commodities-in-afe-burundi"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi Jobs and Economic Transformation Project (JET)",
+        "detail": "Announced 1 December 2023 · IDA grant · Five years",
+        "amount": "$100M",
+        "money": true,
+        "note": "Credit and markets for small firms",
+        "text": "Makes credit easier, cheaper and more secure for micro, small and medium enterprises, through credit infrastructure, bank guarantee products and digital financial services, and supports the reforms and equipment firms need. It aims at 4,228 direct and 113,000 indirect jobs, with a focus on firms owned by women and refugees.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2023/12/01/improving-afe-burundi-s-business-climate-to-boost-economic-growth"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi Transport Resilience Project",
+        "detail": "Announced 6 October 2022 · IDA financing · Five years",
+        "amount": "$120M",
+        "money": true,
+        "note": "National Road 3, the corridor to Tanzania",
+        "text": "Makes the main road corridor from Burundi to Tanzania, National Road 3, efficient, safe and climate resilient, with social infrastructure for the communities along it in Bujumbura, Kabezi and Muhuta. It also builds road management capacity and trains future transport specialists, with a focus on bringing more women into the sector.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/10/06/burundi-to-strengthen-climate-resilient-transport-and-road-infrastructure-with-world-bank-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Cash for Jobs Project (Merankabandi)",
+        "detail": "Announced 14 December 2021 · IDA grant · All 18 provinces · Closing 31 December 2027",
+        "amount": "$150M",
+        "money": true,
+        "note": "Plus $50 million of additional financing, $200 million in all",
+        "text": "Cash transfers, measures that lead to jobs, stronger social protection systems and the inclusion of refugees, across all 18 provinces. The World Bank reports that the national programme has reached over 1.5 million people with cash transfers, startup capital and crisis response.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2021/12/14/world-bank-provides-a-boost-to-burundi-s-social-protection-system"
+      },
+      {
+        "cat": "multi",
+        "status": "Inaugurated",
+        "tone": "active",
+        "name": "Jiji and Mulembwe Hydropower",
+        "detail": "Approved 22 April 2014 · IDA grants of $100 million (2014) and $50 million (2024) · Jiji inaugurated June 2025, Mulembwe June 2026",
+        "amount": "$150M",
+        "money": true,
+        "note": "Plus a $33.1 million EU trust fund grant",
+        "text": "Two hydropower plants in the south of the country, 32.5 MW at Jiji and 17 MW at Mulembwe, producing about 239 GWh a year together; the African Development Bank says they will help nearly double national generation capacity. Clean power for a grid that reaches one citizen in five.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2014/04/22/world-bank-to-finance-new-hydropower-development-in-burundi"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Burundi–Rwanda Integrated Development Project (BRIDEP), Burundian component",
+        "detail": "Launch announced 16 November 2026 · Two grants: African Development Fund and Transition Support Facility · With IFAD",
+        "amount": "$77.98M",
+        "money": true,
+        "note": "1,735 hectares of irrigated land on the Ruzizi Plain",
+        "text": "African Development Bank Group grants for the Burundian component of BRIDEP: 1,735 hectares of irrigated land at Randa, Gifurwe and Bugoma, watershed protection and 60 km of rural roads, carried out with IFAD. About 120,000 rural households, nearly 600,000 people, are expected to benefit directly, with about 22,000 jobs, particularly for young people and women. It bears on food and livelihood.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202611170088.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Water Sector and Climate Resilience Building Support Programme (PASEREC), Phase 1",
+        "detail": "Additional grant announced 24 October 2025 · African Development Fund, Climate Action Window · To 2029",
+        "amount": "$8.6M",
+        "money": true,
+        "note": "Adds to about $13.3m approved in 2023",
+        "text": "Safe drinking water for about 500,000 people in Bubanza, Cibitoke, Cankuzo, Rutana and Ruyigi, with 17 solar-powered water systems, eco-friendly sanitation and irrigation. About 2,700 jobs, 80% of them for young people and women.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202510240475.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Granted",
+        "tone": "granted",
+        "name": "SEFA project preparation grant to Weza Power",
+        "detail": "Announced 5 June 2025 · Sustainable Energy Fund for Africa",
+        "amount": "$0.6M",
+        "money": true,
+        "note": "Preparation of the public-private utility",
+        "text": "Speeds the preparation of Weza Power, the public-private utility planned to extend electricity across Burundi, including its environmental and social work before full operations begin.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202506060125.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Tanzania–Burundi standard gauge railway, Phase II",
+        "detail": "Announced 13 December 2023 · African Development Bank Group grants to Burundi · Malagarasi–Musongati section, 84 km",
+        "amount": "$98.62M",
+        "money": true,
+        "note": "Burundi’s share of $696.41 million for Burundi and Tanzania",
+        "text": "Phase II of the joint Tanzania–Burundi–DR Congo standard gauge railway: a single electrified track, with the Bank Group’s financing of $696.41 million covering 651 km on the Tanzania–Burundi line. Burundi receives $98.62 million in grants for its 84 km section; Tanzania receives loans and guarantees. A rail link to the region’s markets bears on livelihood.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://africa.com/media/african-development-bank-approves-696-41-million-of-financing-for-burundi-and-tanzania-to-build-650-kilometers-of-rail-infrastructure-to-develop-the-central-corridor-network"
+      },
+      {
+        "cat": "bilat",
+        "status": "Ongoing",
+        "tone": "active",
+        "name": "Amagara mu Muryango, Team Europe initiative for maternal and child health",
+        "detail": "EU Delegation page of 31 August 2026 · Funded by the European Union · Implemented by Enabel",
+        "amount": "€48.5M",
+        "money": true,
+        "note": "Care in about 970 health facilities",
+        "text": "A programme funded by the European Union and implemented by Enabel that supports Burundi’s health reform, which combines performance-based financing with free care for women of reproductive age and children under five. It sustains care in about 970 health facilities and more than 477,000 assisted deliveries a year. It bears on the health standard.",
+        "by": [
+          "European Union",
+          "Enabel"
+        ],
+        "url": "https://www.eeas.europa.eu/node/466863_en"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "U.S.–Burundi health cooperation memorandum of understanding",
+        "detail": "Signed 6 February 2026 · Five years · More than $129 million from the United States · $26 million more from Burundi",
+        "amount": "$156M",
+        "money": true,
+        "note": "Nearly $156 million in all",
+        "text": "Health assistance from the United States for HIV/AIDS, malaria and infectious disease surveillance and response: laboratory commodities, frontline health workers, data systems, malaria prevention and treatment, HIV tests and antiretroviral treatment. Burundi raises its own health spending by $26 million over the same five years.",
+        "by": [
+          "United States",
+          "Government of Burundi"
+        ],
+        "url": "https://allafrica.com/stories/202602090124.html"
+      },
+      {
+        "cat": "bilat",
+        "status": "Granted",
+        "tone": "granted",
+        "name": "Technical assistance grant to Weza Power",
+        "detail": "Announced 15 October 2024 · Grant",
+        "amount": "$3.1M",
+        "money": true,
+        "note": "Pilot of 40,000 new connections",
+        "text": "Funds a pilot to connect more than 40,000 new households and businesses from 2025, and the preparation of a national network expansion under the public-private partnership.",
+        "by": [
+          "U.S. International Development Finance Corporation"
+        ],
+        "url": "https://www.dfc.gov/media/press-releases/dfc-announces-31-million-grant-weza-power-expand-electricity-access-and"
+      },
+      {
+        "cat": "regional",
+        "status": "Financial close",
+        "tone": "active",
+        "name": "Songa Energy hydropower: Upper Ruvyironza and Upper Mulembwe",
+        "detail": "Announced 11 February 2025 · Long-term project finance debt · ATIDI political risk cover",
+        "amount": "$35M",
+        "money": true,
+        "note": "10.65 MW in two small hydropower plants",
+        "text": "Project finance for two run-of-the-river plants in south-central Burundi, 1.65 MW and 9.0 MW, expected on the grid in 2025 and 2027. Private power for a grid that reaches one citizen in five.",
+        "by": [
+          "TDB Group",
+          "ATIDI",
+          "Anzana Electric Group"
+        ],
+        "url": "https://www.atidi.africa/?p=11162"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2013",
+        "figure": "$340M",
+        "money": true,
+        "title": "Three nations, one power plant",
+        "text": "The first project of the Great Lakes Regional Initiative: $113.30 million in IDA funds to each of Burundi, Rwanda and Tanzania for an 80-megawatt plant at Rusumo Falls.",
+        "source": "World Bank, 2013",
+        "url": "https://www.worldbank.org/en/news/press-release/2013/08/06/world-bank-approves-rusumo-falls-hydropower-plant"
+      },
+      {
+        "year": "2014",
+        "figure": "$100M",
+        "money": true,
+        "title": "Jiji and Mulembwe hydropower",
+        "text": "A grant approved by the World Bank’s Board on 22 April 2014 for two hydropower stations of 48 megawatts in all, designed to almost double installed capacity.",
+        "source": "World Bank, 2014",
+        "url": "https://www.worldbank.org/en/news/feature/2014/04/22/world-bank-to-finance-new-hydropower-development-in-burundi"
+      },
+      {
+        "year": "2021",
+        "figure": "$150M",
+        "money": true,
+        "title": "A safety net scaled up",
+        "text": "An IDA grant over five years for Cash for Jobs, scaling up parts of the Merankabandi safety net from 4 provinces, designed to cover all 18 provinces of Burundi.",
+        "source": "World Bank, 2021",
+        "url": "https://www.worldbank.org/en/news/press-release/2021/12/14/world-bank-provides-a-boost-to-burundi-s-social-protection-system"
+      },
+      {
+        "year": "2023",
+        "figure": "$98.62M",
+        "money": true,
+        "title": "A railway corridor to Tanzania",
+        "text": "African Development Bank Group grants to Burundi, within $696.41 million for 651 km of the Tanzania–Burundi railway, including the 84 km Malagarasi–Musongati section.",
+        "source": "African Development Bank, 2023",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-69641-million-financing-burundi-and-tanzania-build-650-kilometers-rail-infrastructure-develop-central-corridor-network-67028"
+      },
+      {
+        "year": "2024",
+        "figure": "$227.6M",
+        "money": true,
+        "title": "A record for human capital",
+        "text": "A first human capital project for Burundi: a $200 million IDA grant and $27.6 million from the Global Partnership for Education for nutrition, health and basic education.",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/a-three-in-one-project-to-foster-human-capital-development-in-burundi-afe"
+      },
+      {
+        "year": "2025",
+        "figure": "$80M",
+        "money": true,
+        "title": "Water and sanitation return",
+        "text": "An IDA grant, with $10 million from the Government, for the World Bank’s first water and sanitation engagement in Burundi in over 15 years.",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Lake",
+        "figure": "18,880 km³",
+        "money": false,
+        "label": "Volume of Lake Tanganyika",
+        "text": "The second-largest single body of fresh water on Earth, shared with three neighbours.",
+        "alt": "Lake Tanganyika from the Burundian shore",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Lake-Burundi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Lake-Burundi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Hills",
+        "figure": "74.2%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Coffee and tea on steep, densely farmed hills.",
+        "alt": "Terraced hills in Burundi",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Hills-Burundi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Hills-Burundi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Rivers",
+        "figure": "96%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "The Jiji and Mulembwe hydropower plants, 49.5 MW together, were inaugurated in June 2025 and June 2026.",
+        "alt": "A river valley in Burundi",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Rivers-Burundi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Rivers-Burundi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Ground",
+        "figure": "14.0%",
+        "money": false,
+        "label": "Natural resource rents, share of GDP, 2021",
+        "text": "Minerals and forest rents that are not yet linked to a standard of living.",
+        "alt": "Rock and soil in the Burundian highlands",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Ground-Burundi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Ground-Burundi-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "14.4m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Three in four live in the countryside. Remittances equal 8.1% of GDP.",
+        "alt": "A market in Bujumbura",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Burundi-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Burundi-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "enterprises": {
+    "heading": "Already working in Burundi.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "One Acre Fund (Tubura)",
+        "text": "Working in Burundi as Tubura since 2011: seed and fertilizer on credit, training from field officers and tree seedlings for smallholders; it reports 383,000 farmers served.",
+        "source": "One Acre Fund",
+        "url": "https://oneacrefund.org/what-we-do/countries-we-serve/burundi"
+      },
+      {
+        "standard": "Water",
+        "name": "Water For Development (Water4Dev)",
+        "text": "A Burundian social enterprise that makes liquid chlorine locally from salt, water and electricity and installs chlorine dispensers and dosing pumps for community and piped water, working in Cibitoke with the national rural water agency; it reports more than 240,000 people reached.",
+        "source": "RUFORUM, 2026",
+        "url": "https://news.ruforum.org/?p=3404"
+      },
+      {
+        "standard": "Energy",
+        "name": "ReNewGen Burundi",
+        "text": "Sells stand-alone solar energy kits to rural households, farms and shops through trained young sales agents, with microloans for members of village savings groups through microfinance partners and pay-as-you-go payment.",
+        "source": "GET.invest, 2025",
+        "url": "https://www.get-invest.eu/?p=191192"
+      },
+      {
+        "standard": "Energy",
+        "name": "Kaze Green Economy (KAGE)",
+        "text": "Makes Kabiof briquettes in Bujumbura from corn cobs, rice husks and coffee husks, sold as a cooking fuel in place of firewood and charcoal; it produces up to 20 tonnes a day and employs 40 people full time.",
+        "source": "Planet Forward, 2025",
+        "url": "https://planetforward.org/story/delphin-kaze-burundi/"
+      },
+      {
+        "standard": "Health",
+        "name": "The Village Microclinic",
+        "text": "Started in 2019 in a two-room rental on the outskirts of Bujumbura, it is now a 20-bed facility with a maternity ward and an outpatient clinic, with trained community health workers who educate residents, diagnose illness and map disease.",
+        "source": "Segal Family Foundation",
+        "url": "https://www.segalfamilyfoundation.org/fellows/tharcisse-nshimirimana/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Interbank Burundi",
+        "text": "A Burundian bank that built a product, a credit scorecard and staff training for micro, small and medium enterprises with IFC advice from 2022 to 2023; IFC reports 1,102 micro loans outstanding.",
+        "source": "IFC, 2026",
+        "url": "https://disclosures.ifc.org/project-detail/AS/607146/interbank-burundi-msme-banking-advisory"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 0.0,
+    "set_by": "Energy",
+    "gap": "14.4m",
+    "gap_text": "Burundians who cook without clean fuel or technology: almost everyone.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 29.2,
+      "display": "29.2%",
+      "note": "Not food insecure; 70.8% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BI"
+    },
+    {
+      "name": "Water",
+      "value": 65.9,
+      "display": "65.9%",
+      "note": "Basic water; safely managed water is not measured",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BI"
+    },
+    {
+      "name": "Shelter",
+      "value": 90.6,
+      "display": "90.6%",
+      "note": "Outside urban slums; 36.8% of city dwellers live in slums; safe sanitation not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=BI"
+    },
+    {
+      "name": "Energy",
+      "value": 0.0,
+      "display": "0",
+      "note": "0% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BI"
+    },
+    {
+      "name": "Education",
+      "value": 4.2,
+      "display": "4.2",
+      "note": "4.2% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BI"
+    },
+    {
+      "name": "Health",
+      "value": 48.0,
+      "display": "48",
+      "note": "WHO service coverage index",
+      "source": "WHO and World Bank, 2023",
+      "url": "https://documents1.worldbank.org/curated/en/099819212012531233/pdf/IDU-9485b9d9-c08e-4a82-906e-6529db818e15.pdf"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 25.8,
+      "display": "25.8%",
+      "note": "Above US$3.00 a day; 74.2% live below it, dated",
+      "source": "World Bank, 2020",
+      "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BI"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "source": "World Bank",
+      "dn": 240,
+      "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+      "dn_figure": "$2.1bn",
+      "dn_an": 27
+    },
+    {
+      "date": "2026-10-18",
+      "label": "18 Oct 2026",
+      "title": "Anzana Electric Makes History in Burundi with $1.4 Billion Deal to Power Eight Million People",
+      "highlight": "$1.4 Billion",
+      "url": "https://panafricanvisions.com/2026/10/anzana-electric-makes-history-in-burundi-with-1-4-billion-deal-to-power-eight-million-people/",
+      "source": "Pan African Visions"
+    },
+    {
+      "date": "2026-08-24",
+      "label": "24 Aug 2026",
+      "title": "Burundi Sets Up $100.5 Million Credit Facility for Agribusiness Investors",
+      "highlight": "$100.5 Million",
+      "url": "https://www.ecofinagency.com/news-agriculture/2408-58263-burundi-sets-up-100-5-million-credit-facility-for-agribusiness-investors",
+      "source": "Ecofin Agency"
+    },
+    {
+      "date": "2026-06-21",
+      "label": "21 Jun 2026",
+      "title": "Burundi cuts reliance on Central Bank financing as debt and inflation ease",
+      "highlight": "",
+      "url": "https://www.burunditimes.com/burundi-cuts-reliance-on-central-bank-financing-as-debt-and-inflation-ease/",
+      "source": "Burundi Times"
+    },
+    {
+      "date": "2026-06-14",
+      "label": "14 Jun 2026",
+      "title": "Burundi Passes Largest Budget in History, Betting on a Massive Revenue Surge",
+      "highlight": "",
+      "url": "https://www.burunditimes.com/burundi-passes-largest-budget-in-history-betting-on-a-massive-revenue-surge/",
+      "source": "Burundi Times"
+    },
+    {
+      "date": "2026-04-17",
+      "label": "17 Apr 2026",
+      "title": "Burundi Secures $100 Million BADEA Financing to Cushion Rising Import Costs",
+      "highlight": "$100 Million",
+      "url": "https://www.ecofinagency.com/news/1704-54791-burundi-secures-100-million-badea-financing-to-cushion-rising-import-costs",
+      "source": "Ecofin Agency"
+    },
+    {
+      "date": "2025-12-10",
+      "label": "10 Dec 2025",
+      "title": "World Bank Group Helps Expand Access to Clean Water and Sanitation for Healthy Communities in Burundi",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi",
+      "source": "World Bank"
+    },
+    {
+      "date": "2024-12-19",
+      "label": "19 Dec 2024",
+      "title": "World Bank approves USD 70m for hillside climate resilience",
+      "highlight": "USD 70m",
+      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P180864",
+      "source": "World Bank"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-11-28T04:24Z",
+  "reviewed": "2026-11-30T07:20Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bi.svg",
+      "alt": "The flag of Burundi: a white saltire dividing red (top and bottom) and green (hoist and fly), with a white central disc bearing three red six-pointed stars edged in green",
+      "flag": true
+    },
+    {
+      "kicker": "National symbol",
+      "title": "The royal drum",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/burundi-drum.svg",
+      "alt": "A royal drum, Karyenda, with its pegged skin and two crossed drumsticks, engraved in gold on deep teal",
+      "source": "Presidency of the Republic of Burundi, 2026",
+      "url": "https://presidence.gov.bi/le-pays/"
+    },
+    {
+      "kicker": "Coat of arms",
+      "title": "The lion’s head",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/burundi-lion.svg",
+      "alt": "A lion’s head on a gold-bordered shield, from the coat of arms, engraved in gold on deep teal",
+      "source": "Presidency of the Republic of Burundi, 2026",
+      "url": "https://presidence.gov.bi/le-pays/"
+    },
+    {
+      "kicker": "Unité, Travail, Progrès",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/burundi-spears.svg",
+      "alt": "Three traditional spears crossed above the motto ribbon, from the coat of arms, engraved in gold on deep teal",
+      "source": "Presidency of the Republic of Burundi, 2026",
+      "url": "https://presidence.gov.bi/le-pays/"
+    },
+    {
+      "kicker": "1962",
+      "title": "1 July",
+      "mark": "1"
+    }
+  ],
+  "brief": {
+    "about": "The Burundi Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Burundi Blueprint · In brief",
+    "heading": "Backed by grants. Energy still out of reach.",
+    "text": "Grants back Burundi’s development: a record $227.6 million in 2024 for nutrition, healthcare and basic education, and $80 million in 2025 for water and sanitation. Public debt fell from 53% of GDP in 2024 to 42% in 2025. Across the BASE standards, 90.6% live outside urban slums, 65.9% have basic water, 29.2% are free of moderate or severe food insecurity, the WHO service coverage index is 48, 25.8% live above US$3.00 a day (2020) and 4.2% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 0% cook with clean fuels and technology. The Blueprint: finance built on its rivers, hills and lake can bring clean cooking to every home.",
+    "link": {
+      "text": "The Data Room for Burundi",
+      "url": "https://perfectnations.com/blueprints/burundi/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2024 (the record human capital project)",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/a-three-in-one-project-to-foster-human-capital-development-in-burundi-afe"
+      },
+      {
+        "text": "World Bank, 2025 (the water and sanitation project)",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi"
+      },
+      {
+        "text": "IMF, 2026 (public debt, 2024 and 2025)",
+        "url": "https://www.imf.org/en/news/articles/2026/06/17/imf-pr-26210-burundi-imf-executive-board-concludes-2026-article-iv-consultation-with-burundi"
+      },
+      {
+        "text": "World Bank, 2024 (clean cooking)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BI"
+      }
+    ],
+    "checked": "2026-12-07"
+  }
+}

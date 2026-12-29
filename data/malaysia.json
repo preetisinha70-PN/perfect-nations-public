@@ -1,0 +1,615 @@
+{
+ "nation": "Malaysia",
+ "page_version": "1.0",
+ "updated": "2026-12-10",
+ "steward": {
+  "name": "Nurul Aisyah Hamid",
+  "role": "Nation Steward of Malaysia"
+ },
+ "population": 35977838,
+ "hero": {
+  "lead": "A nation of 36 million and a leading sukuk market, which raised $1.5 billion in a global sukuk in July 2026 against its urban rail network, with orders of more than $9.5 billion.",
+  "stats": [
+   {
+    "value": "$1.5bn",
+    "label": "Global sukuk, July 2026"
+   },
+   {
+    "value": "5.2%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "70.5%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From the first green sukuk to rail sukuk.",
+  "record": [
+   {
+    "value": "$1.5bn",
+    "money": true,
+    "text": "Global sukuk of 5.75 and 10 years, structured on rights to urban rail services, July 2026; orders above $9.5 billion",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://mof.gov.my/portal/en/news/press-release/malaysia-global-sukuk-240726"
+   },
+   {
+    "value": "1.7%",
+    "money": false,
+    "text": "Offshore debt as a share of federal government debt after the sukuk",
+    "source": "Bernama, 2026",
+    "url": "https://www.nst.com.my/amp/news/nation/2026/11/1570168/malaysias-global-sukuk-attracts-us95bil-demand-reflecting-investor"
+   },
+   {
+    "value": "70.5%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/MYS"
+   },
+   {
+    "value": "5.2%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/MYS"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Global sukuk, July 2026",
+    "detail": "Ministry of Finance · priced 24 July 2026 · US$850 million of 5.75 years at 4.612%, 15 basis points over US Treasuries · US$650 million of 10 years at 4.949%, 25 basis points over · 4.7 times oversubscribed, peak order book above US$9.5 billion",
+    "amount": "$1.5bn",
+    "money": true,
+    "note": "Structured on service rights in the urban public rail network, under the Manafae concept",
+    "text": "A global sovereign sukuk of the Government of Malaysia in two tranches, priced at the lowest spreads ever recorded for Malaysia’s global sukuk. Proceeds are for general Shariah-compliant purposes, including development expenditure and the refinancing of existing obligations, which bears on the public finances that pay for public services.",
+    "by": [
+     "Government of Malaysia",
+     "Ministry of Finance"
+    ],
+    "url": "https://mof.gov.my/portal/en/news/press-release/malaysia-global-sukuk-240726"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "SME Stabilisation Relief Facility",
+    "detail": "Bank Negara Malaysia · announced 28 April 2026 · financing of up to RM750,000 a business · at most 3.75% a year, guarantee fee included · up to five years",
+    "amount": "RM5bn",
+    "money": true,
+    "note": "A further RM5 billion was added because of strong uptake (Budget 2027 speech, 9 October 2026); RM3.8 billion approved by 30 September 2026 (The Star)",
+    "text": "A financing facility of Bank Negara Malaysia for small and medium enterprises, including microenterprises, affected by the West Asia conflict, giving viable businesses working capital to meet cash-flow difficulties. It protects the jobs and incomes that small firms provide, which bears on the livelihood standard.",
+    "by": [
+     "Bank Negara Malaysia"
+    ],
+    "url": "https://www.bnm.gov.my/-/sme-srf-bm"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Housing Credit Guarantee Scheme (SJKP)",
+    "detail": "Ministry of Finance · Budget 2026 allocation, launched in 2026 · financing guarantees of up to RM20 billion for first-time home buyers without a fixed income · contract staff added · continued in Budget 2027, 9 October 2026",
+    "amount": "RM20bn",
+    "money": true,
+    "note": "88,000 first-time home buyers helped from 2023 to 2025; more than 80,000 targeted",
+    "text": "A government scheme that guarantees home financing for first-time buyers without a fixed income, particularly the self-employed, who would otherwise struggle to obtain a loan. It opens home ownership to households that banks would turn away, which bears on the shelter standard.",
+    "by": [
+     "Government of Malaysia",
+     "Ministry of Finance"
+    ],
+    "url": "https://mof.gov.my/portal/images/2026/10/09/Budget-2027-Speech.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "BNM’s Fund for SMEs, additional allocation",
+    "detail": "Bank Negara Malaysia · announced 6 January 2026 · additional RM2.5 billion, focused on first-time borrowers · fund raised to RM34.9 billion · RM10 billion of guaranteed financing targeted with Credit Guarantee Corporation Malaysia",
+    "amount": "RM2.5bn",
+    "money": true,
+    "note": "Concessional financing through participating financial institutions, now RM34.9 billion in all",
+    "text": "An additional allocation to Bank Negara Malaysia’s Fund for SMEs, focused on first-time borrowers, with a shift toward guarantee-based support run with Credit Guarantee Corporation Malaysia Berhad and the financial institutions. It serves viable micro and small enterprises facing financing constraints, which bears on the livelihood standard.",
+    "by": [
+     "Bank Negara Malaysia",
+     "Credit Guarantee Corporation Malaysia"
+    ],
+    "url": "https://www.bnm.gov.my/en/-/addfund"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sustainability Malaysian Government Investment Issue",
+    "detail": "Ministry of Finance · inaugural domestic issue (MGII Lestari Sukuk) · 30 September 2022 · profit rate 4.662% · bids of RM10.7 billion, 2.38 times",
+    "amount": "RM4.5bn",
+    "money": true,
+    "note": "Issued under the Government of Malaysia SDG Sukuk Framework",
+    "text": "The Government’s first sustainability sukuk in the domestic ringgit market. Its proceeds finance or refinance eligible social and green projects defined by the SDG Sukuk Framework, which bears on the BASE standards.",
+    "by": [
+     "Government of Malaysia",
+     "Ministry of Finance"
+    ],
+    "url": "https://mof.gov.my/portal/en/news/press-release/mgii-sukuk"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Sustainability sukuk, April 2021",
+    "detail": "Ministry of Finance · 22 April 2021 · US$800 million of 10 years at 2.07%, 50 basis points over US Treasuries · US$500 million of 30 years at 3.075%, 80 basis points over · upsized from US$1.0 billion · 6.4 times oversubscribed",
+    "amount": "$1.3bn",
+    "money": true,
+    "note": "The world’s first sovereign US dollar sustainability sukuk",
+    "text": "Trust certificates issued under the Government of Malaysia SDG Sukuk Framework, assessed by Sustainalytics. The Government’s allocation and impact report states that all proceeds financed 2021 projects, including about US$261 million for health facilities, US$114 million for education facilities and US$52 million for rural water supply, which bears on the BASE standards and on education, the standard furthest from reach.",
+    "by": [
+     "Government of Malaysia",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.gov.my/portal/en/news/press-citations/malaysia-s-sustainability-sukuk-oversubscribed-by-6-4-times-allocation-well-spread-globally"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Quadria Capital Fund III co-investment: Apex Healthcare",
+    "detail": "AIIB · nonsovereign · project 000690-CI02 (Project Portofino) · approved 7 July 2026 · take-private acquisition of Apex Healthcare Berhad",
+    "amount": "$4.8M",
+    "money": true,
+    "note": "Health infrastructure: affordable generic medicines across Southeast Asia",
+    "text": "An AIIB co-investment alongside Quadria Capital Fund III in the take-private acquisition of Apex Healthcare Berhad, a Malaysia-headquartered maker and distributor of branded off-patent generic medicines. It supports wider treatment areas and greater availability of affordable generic medicines, which bears on the health standard.",
+    "by": [
+     "AIIB",
+     "Quadria Capital"
+    ],
+    "url": "https://www.aiib.org/en/projects/details/2026/approved/malaysia-quadria-capital-fund-iii-co-investment-project-portofino.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Invested",
+    "tone": "active",
+    "name": "Cornerstone investment in Sunway Healthcare",
+    "detail": "IFC · 18 March 2026 · RM60 million ($15 million) as a cornerstone investor in the IPO of Sunway Healthcare Holdings Berhad · new hospitals in Seremban, Putrajaya and Iskandar Puteri",
+    "amount": "$15M",
+    "money": true,
+    "note": "The network expects over 3,400 beds across its hospitals by 2032",
+    "text": "An IFC cornerstone investment in the listing of one of Malaysia’s leading providers of integrated healthcare, whose proceeds expand its hospital network. It adds bed capacity and jobs, and IFC states that it aligns with broader access to healthcare services in Malaysia, which bears on the health standard.",
+    "by": [
+     "IFC",
+     "Sunway Healthcare"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2026/world-bank-group-s-ifc-invests-in-sunway-healthcare-to-increase-access-to-healthca"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "RM250M",
+    "money": true,
+    "title": "The world’s first green sukuk",
+    "text": "Issued 27 July 2017 by Tadau Energy to finance a solar power plant in Sabah: the first green sukuk in the world, under the Securities Commission’s SRI sukuk framework.",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/586751546962364924/Helping-Malaysia-Develop-the-Green-Sukuk-Market-Facilitating-Sustainable-Financing-Case-Study.pdf"
+   },
+   {
+    "year": "2019",
+    "figure": "¥200bn",
+    "money": true,
+    "title": "A Samurai bond, guaranteed by JBIC",
+    "text": "Issued 15 March 2019: a 10-year Samurai bond at 0.53%, guaranteed by JBIC, the Government’s return to the Japanese bond market after a 30-year absence.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.gov.my/portal/arkib/revenue/2020/section4.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "$1.3bn",
+    "money": true,
+    "title": "A sovereign first in sustainability sukuk",
+    "text": "Announced 22 April 2021: the world’s first US dollar sustainability sukuk issued by a sovereign, upsized from US$1.0 billion and oversubscribed 6.4 times.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/world-s-first-sovereign-u-s-dollar-sustainability-sukuk-issuance-by-the-government-of-malaysia"
+   },
+   {
+    "year": "2022",
+    "figure": "RM4.5bn",
+    "money": true,
+    "title": "A sustainability sukuk in ringgit",
+    "text": "Announced 30 September 2022: the first domestic Sustainability MGII, priced at 4.662% on bids of MYR10.7 billion, for eligible social and green projects.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/mgii-sukuk"
+   },
+   {
+    "year": "2026",
+    "figure": "$1.5bn",
+    "money": true,
+    "title": "A global sukuk on urban rail",
+    "text": "Announced 24 July 2026: priced at record-low spreads, on rights to urban rail services, in 5.75-year and 10-year tranches, 4.7 times oversubscribed.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/malaysia-global-sukuk-240726"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "57.7%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Rainforest across more than half the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-malaysia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-malaysia-300x225.jpg",
+    "alt": "Lowland rainforest of Peninsular Malaysia seen from a ridge, tall trees above the canopy, morning mist in the valleys and a river below"
+   },
+   {
+    "name": "The People",
+    "figure": "36.0m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "21.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-malaysia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-malaysia-300x225.jpg",
+    "alt": "A street of restored pastel shophouses with lanterns and covered walkways in Kuala Lumpur, Malaysia, with towers rising beyond at dusk"
+   },
+   {
+    "name": "The Oil and Gas",
+    "figure": "5.2%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Oil and gas offshore, and the national energy company built on them.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-malaysia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-oil-and-gas-malaysia-300x225.jpg",
+    "alt": "An offshore oil and gas platform in the calm South China Sea off Sarawak, Malaysia, at dawn, with a supply vessel nearby"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "24.8%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Palm oil, rubber and rice across a quarter of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-malaysia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-malaysia-300x225.jpg",
+    "alt": "Green rice paddies on the plain of Kedah, Malaysia, with a farm road, tree plantations and limestone hills beyond in evening light"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "16,717 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-malaysia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-malaysia-300x225.jpg",
+    "alt": "The Kinabatangan River winding through lowland forest in Sabah, Malaysia, under heavy rain clouds, the green banks reflected on the water"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-16",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "SiPKPM, an AI early warning system",
+    "who": "Ministry of Education, with UNICEF",
+    "status": "At scale",
+    "text": "Machine learning scores each student on seven indicators and alerts counsellors and teachers to those at risk of dropping out, in more than 10,000 schools.",
+    "figure": "9,000+",
+    "label": "Students back in school after interventions, 2025",
+    "source": "UNICEF, 1 June 2026",
+    "url": "https://www.unicef.org/digitaleducation/stories/future-ready-and-resilient-how-ai-keeping-malaysian-students-school"
+   },
+   {
+    "standard": "Health",
+    "name": "LungShield, AI-assisted lung screening",
+    "who": "National Cancer Society of Malaysia, with MCIS Life",
+    "status": "Rolling out",
+    "text": "AI-assisted chest X-ray screening, with diagnosis and insurance cover, offers Malaysians affordable lung cancer checks; launched in Petaling Jaya in September 2025.",
+    "source": "Ministry of Health, 30 September 2025",
+    "url": "https://www.moh.gov.my/images/kenyataan-media/2025/September%202025%201/30092025%20SM%20NCSM%20Partners%20with%20MCIS%20Life%20to%20Launch%20NCSM%20Lung%20Shield%20Strengthening%20Lung%20Cancer.pdf"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Malaysia.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Langit Collective",
+    "text": "A social enterprise that partners with indigenous smallholder farmers in East Malaysia to revive traditional rice growing, buying heirloom rice and crops directly from them, returning at least 35% of retail proceeds to the farmers and reinvesting 30% of profits in training workshops.",
+    "source": "AirAsia Foundation",
+    "url": "https://airasiafoundation.com/social_enterprise/langit-collective/"
+   },
+   {
+    "standard": "Education",
+    "name": "Pandai",
+    "text": "A learning app accredited as a social enterprise by the Ministry of Entrepreneur Development and Cooperatives, with paid Pandai Premium access and company-sponsored devices, data plans and scholarships that bring it to students who cannot afford it, from SPM candidates to PPR communities in three states.",
+    "source": "Pandai",
+    "url": "https://my.pandai.org/corporate"
+   },
+   {
+    "standard": "Education",
+    "name": "MYReaders",
+    "text": "A community-driven reading programme that runs English literacy interventions, small reading groups, teacher training and Orang Asli parent mentors, and has reached over 36,000 students, 2,000 parents and 1,100 teachers in 144 schools and 67 communities.",
+    "source": "Free Malaysia Today, 2025",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2025/02/10/how-myreaders-is-closing-literacy-gaps-across-malaysia"
+   },
+   {
+    "standard": "Shelter",
+    "name": "EPIC Homes",
+    "text": "An award-winning social enterprise that builds homes with the indigenous Orang Asli of Peninsular Malaysia through team-building programmes for companies, and has provided safe homes for over 350 families, mobilising more than 9,000 people and 200 organisations since 2010.",
+    "source": "Malay Mail, 2026",
+    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/10/02/msig-malaysia-reinforces-long-term-commitment-to-community-resilience-through-partnership-with-epic-homes/491486"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "PichaEats",
+    "text": "A social enterprise, founded in 2016, that turns the home cooking of refugee families into catering income; it has partnered with over 40 refugee chefs, served more than 1,000 clients and channelled over MYR 7 million back to the community.",
+    "source": "Asia Food Journal, 2025",
+    "url": "https://asiafoodjournal.com/?p=15431"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Batik Boutique",
+    "text": "A B Corp-certified social enterprise that sells handcrafted batik apparel and works with low-income women, refugees and artisans from marginalised communities, employing around 400 artisans who made over 20,000 pieces in 2025 for its four stores in the Klang Valley.",
+    "source": "Free Malaysia Today, 2026",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/03/08/the-american-building-livelihoods-with-malaysian-batik"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "The Asli Co.",
+    "text": "A social enterprise whose pots, soaps, tote bags and other goods are made at home by indigenous Orang Asli mothers, more than 60 from eight villages, who earn about RM600 a month on average.",
+    "source": "The Edge Malaysia, 2023",
+    "url": "https://www.optionstheedge.com/node/3211"
+   },
+   {
+    "standard": "Energy",
+    "name": "SOLS Energy",
+    "text": "A residential and small-business solar company with a mission to address energy poverty: for every customer who installs solar with it, SOLS Foundation installs a pico solar home system in an off-grid Orang Asli home, a programme that had served more than 5,270 rural homes and 17 NGO centres by the third quarter of 2026.",
+    "source": "SOLS Foundation, 2026",
+    "url": "https://sols.foundation/energy-access"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Education",
+  "gap": "42%",
+  "gap_text": "Of children in Malaysia cannot read a simple text by the end of primary school, on 2019 data.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 84.6,
+   "display": "84.6%",
+   "note": "Not food insecure; 15.4% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MY"
+  },
+  {
+   "name": "Water",
+   "value": 94.7,
+   "display": "94.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MY"
+  },
+  {
+   "name": "Shelter",
+   "value": 85.8,
+   "display": "85.8%",
+   "note": "Safely managed sanitation; 0.2% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MY"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MY"
+  },
+  {
+   "name": "Education",
+   "value": 58.0,
+   "display": "58",
+   "note": "58% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MY"
+  },
+  {
+   "name": "Health",
+   "value": 80.0,
+   "display": "80",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MYS"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 94.9,
+   "display": "94.9%",
+   "note": "Above the national poverty line; 5.1% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MY"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "title": "Govt Approves MRL’s Fifth Sukuk Programme Worth RM19.05 Bln To Finance ECRL Project",
+   "highlight": "RM19.05 Bln",
+   "url": "https://mof.gov.my/portal/en/news/press-citations/govt-approves-mrls-fifth-sukuk-programme-worth-rm19-05-bln-to-finance-ecrl-project",
+   "source": "Ministry of Finance Malaysia (Bernama)"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Malaysia’s Global Sukuk attracts US$9.5bil demand, reflecting investor confidence",
+   "highlight": "",
+   "url": "https://www.nst.com.my/amp/news/nation/2026/11/1570168/malaysias-global-sukuk-attracts-us95bil-demand-reflecting-investor",
+   "source": "New Straits Times",
+   "label": "4 Nov 2026"
+  },
+  {
+   "date": "2026-07-28",
+   "label": "28 Jul 2026",
+   "title": "ADB Commits MYR300 Million to Malaysia’s First Data Center Sukuk",
+   "highlight": "MYR300 Million",
+   "url": "https://www.adb.org/news/adb-commits-myr-300-million-malaysia-first-data-center-sukuk",
+   "source": "ADB"
+  },
+  {
+   "date": "2026-07-24",
+   "title": "Malaysia’s Global Sukuk 4.7 Times Oversubscribed, Priced at Record-Low Spreads",
+   "highlight": "",
+   "url": "https://mof.gov.my/portal/en/news/press-release/malaysia-global-sukuk-240726",
+   "source": "Ministry of Finance, Malaysia",
+   "label": "24 Jul 2026"
+  },
+  {
+   "date": "2026-04-30",
+   "label": "30 Apr 2026",
+   "title": "Khazanah launches first tokenised RM100mil sukuk issuance",
+   "highlight": "RM100mil",
+   "url": "https://www.thestar.com.my/business/business-news/2026/04/30/khazanah-launches-first-tokenised-rm100mil-sukuk-issuance",
+   "source": "The Star"
+  },
+  {
+   "date": "2026-04-23",
+   "label": "23 Apr 2026",
+   "title": "Malaysia: Project Mercury - Malaysia Green Data Center Financing",
+   "highlight": "",
+   "url": "https://www.aiib.org/en/projects/details/2026/approved/malaysia-project-mercury-malaysia-green-data-center-financing.html",
+   "source": "AIIB"
+  },
+  {
+   "date": "2025-10-13",
+   "label": "13 Oct 2025",
+   "title": "BPMB Group Spearheads Over RM9 Billion in Strategic Mandates Under Budget 2026 to Accelerate Malaysia’s Economic Transformation",
+   "highlight": "RM9 Billion",
+   "url": "https://www.exim.com.my/press_release/bpmb-group-spearheads-over-rm9-billion-in-strategic-mandates-under-budget-2026-to-accelerate-malaysias-economic-transformation/",
+   "source": "EXIM Bank Malaysia"
+  },
+  {
+   "date": "2025-10-10",
+   "label": "10 Oct 2025",
+   "title": "Budget 2026: Housing Credit Guarantee Scheme doubles to RM20bil to help first-time homebuyers",
+   "highlight": "RM20bil",
+   "url": "https://www.thestar.com.my/news/nation/2025/10/10/budget-2026-housing-credit-guarantee-scheme-doubles-to-rm20bil-to-help-first-time-homebuyers",
+   "source": "The Star"
+  }
+ ],
+ "dispatches": [
+  {
+   "no": 56,
+   "date": "2026-11-16",
+   "label": "16 Nov 2026",
+   "author": "steward",
+   "title": "Malaysia approves a RM19.05 billion SDG sukuk programme for the ECRL",
+   "summary": "The Government of Malaysia has approved Malaysia Rail Link’s fifth sukuk programme, worth RM19.05 billion, issued as SDG sukuk to help finance the RM52.43 billion East Coast Rail Link, weeks before commercial operations are due to begin.",
+   "body": [
+    "On 16 November 2026 the Government of Malaysia approved Malaysia Rail Link’s fifth sukuk programme, worth RM19.05 billion. Finance Minister II Datuk Seri Amir Hamzah Azizan announced it at a Tokenised Sukuk Initiative ceremony held with CIMB Group at the ECRL Gombak Integrated Terminal Station, as reported by Bernama and carried by the Ministry of Finance.",
+    "The sukuk will be issued as United Nations Sustainable Development Goals (SDG) sukuk, following Malaysia Rail Link’s third and fourth SDG sukuk programmes. The report does not state the tenor, the profit rate or the terms of any guarantee; those will be known when the programme is issued.",
+    "The programme helps finance the East Coast Rail Link, a RM52.43 billion project undertaken by the Malaysian government. A RM37.40 billion term loan from the Export-Import Bank of China carries a 3.25 per cent interest rate; local banking institutions finance the remainder through sukuk. The Kota Bharu to Gombak alignment was 98.5 per cent complete as of October 2026, and commercial operations are targeted to begin on 12 December 2026.",
+    "Of the BASE standards, the line moves livelihood first: it links the east coast states to the Klang Valley, widening access to jobs and markets for the communities along its route.",
+    "The structure could work for another nation. Kenya, which financed its own standard gauge railway largely with bilateral loans, could refinance or extend such a line by pairing its domestic Islamic and green bond markets with a long-dated SDG-labelled issue placed with local banks."
+   ],
+   "sources": [
+    {
+     "label": "Ministry of Finance Malaysia (Bernama), Govt Approves MRL’s Fifth Sukuk Programme Worth RM19.05 Bln To Finance ECRL Project, 16 Nov 2026",
+     "url": "https://mof.gov.my/portal/en/news/press-citations/govt-approves-mrls-fifth-sukuk-programme-worth-rm19-05-bln-to-finance-ecrl-project"
+    },
+    {
+     "label": "Malay Mail, report of 16 Nov 2026 on the MRL sukuk programme",
+     "url": "https://www.malaymail.com/news/malaysia/2026/11/16/government-approves-rm1905b-mrl-sukuk-programme-to-finance-ecrl-project/243512"
+    }
+   ]
+  }
+ ],
+ "checked": "2026-11-19T11:39Z",
+ "reviewed": "2026-12-10T10:17Z",
+ "symbols": [
+  {
+   "kicker": "Jalur Gemilang",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/my.svg",
+   "alt": "The flag of Malaysia, the Jalur Gemilang: fourteen red and white stripes, with a yellow crescent and fourteen-pointed star on a dark blue canton",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The hibiscus",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/malaysia-hibiscus.svg",
+   "alt": "A hibiscus, the bunga raya, with five broad overlapping petals and its long staminal column, engraved in gold on deep teal",
+   "source": "Government of Malaysia, declared 1960",
+   "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/national-flower"
+  },
+  {
+   "kicker": "National animal",
+   "title": "The Malayan tiger",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/malaysia-tiger.svg",
+   "alt": "A striped Malayan tiger on the prowl, its long tail curled, engraved in gold on deep teal",
+   "source": "Department of Wildlife and National Parks (PERHILITAN), 2020",
+   "url": "https://harimau.gov.my/10-fakta-menarik-tentang-harimau-malaya/"
+  },
+  {
+   "kicker": "National tree",
+   "title": "The merbau",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/malaysia-merbau.svg",
+   "alt": "A merbau, a tall rainforest tree with a broad crown on flared buttress roots, engraved in gold on deep teal",
+   "source": "Ministry of Natural Resources and Environmental Sustainability, declared 2019",
+   "url": "https://www.nres.gov.my/ms-my/HutanKita/Pages/InfografikMerbau.aspx"
+  },
+  {
+   "kicker": "1957",
+   "title": "31 August",
+   "mark": "31"
+  }
+ ],
+ "brief": {
+  "about": "The Malaysia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Malaysia Blueprint · In brief",
+  "heading": "A sovereign first in sustainability sukuk. Education still out of reach.",
+  "text": "Malaysia finances its development in Islamic capital markets: in April 2021 it issued the world’s first US dollar sustainability sukuk by a sovereign, US$1.3 billion; in 2022 its first domestic sustainability sukuk raised RM4.5 billion; and in July 2026 a US$1.5 billion global sukuk drew peak orders above US$9.5 billion. Most of the BASE standards are high: 100% have electricity and cook with clean fuels and technology, and 94.7% have safely managed drinking water (2024). Education is furthest from reach: 42% of children are in learning poverty at the end of primary school (2019), a World Bank measure that also counts children out of school. The Blueprint: sukuk built on Malaysia’s own assets can finance learning until every child reads.",
+  "link": {
+   "text": "The Data Room for Malaysia",
+   "url": "https://perfectnations.com/blueprints/malaysia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance, 2021 (the world’s first US dollar sustainability sukuk issued by a sovereign: US$1.3 billion, upsized from US$1.0 billion, oversubscribed 6.4 times, 22 April 2021)",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/world-s-first-sovereign-u-s-dollar-sustainability-sukuk-issuance-by-the-government-of-malaysia"
+   },
+   {
+    "text": "Ministry of Finance, 2022 (the inaugural RM4.5 billion domestic Sustainability MGII, 30 September 2022)",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/mgii-sukuk"
+   },
+   {
+    "text": "Ministry of Finance, 2026 (the US$1.5 billion global sukuk, announced 24 July 2026, peak orders above US$9.5 billion)",
+    "url": "https://www.mof.gov.my/portal/en/news/press-release/malaysia-global-sukuk-240726"
+   },
+   {
+    "text": "World Bank, Malaysia Learning Poverty Brief, April 2024 (42% of children in learning poverty, SEA-PLM 2019 data)",
+    "url": "https://documents1.worldbank.org/curated/en/099083024104547950/pdf/P179209-2745aeea-e51f-4cf8-95c9-1a0c490805c3.pdf"
+   }
+  ],
+  "checked": "2026-12-16"
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "nation": "Dominica",
+ "page_version": "1.0",
+ "updated": "2026-12-18",
+ "steward": {
+  "name": "Joelle Lestrade",
+  "role": "Nation Steward of Dominica"
+ },
+ "population": 65871,
+ "hero": {
+  "lead": "An island of 66,000 people in the eastern Caribbean, with forest across three quarters of the land, where the World Bank finances geothermal power and protection from disasters.",
+  "stats": [
+   {
+    "value": "99.9%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "3.1%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "75.1%",
+    "label": "Tourism, share of exports, 2018"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From a hurricane payout to geothermal power.",
+  "record": [
+   {
+    "value": "$24.5M",
+    "money": true,
+    "text": "Green Climate Fund grant for farmers, agro-processors and disaster preparedness (DOMCREP), approved October 2025",
+    "source": "Green Climate Fund, 2025",
+    "url": "https://www.greenclimate.fund/project/sap062"
+   },
+   {
+    "value": "$40M",
+    "money": true,
+    "text": "Third additional financing, Disaster Vulnerability Reduction Project, December 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181645"
+   },
+   {
+    "value": "$38.5M",
+    "money": true,
+    "text": "Geothermal Risk Mitigation, second phase, January 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179845"
+   },
+   {
+    "value": "99.9%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DMA"
+   },
+   {
+    "value": "75.1%",
+    "money": false,
+    "text": "Tourism receipts, share of export earnings, 2018",
+    "source": "World Bank, 2018",
+    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=DM"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Second Strengthening Fiscal and Climate Resilience Programmatic Development Policy Credit",
+    "detail": "World Bank · development policy credit · P509384 · approved 4 September 2026",
+    "amount": "$25M",
+    "money": true,
+    "note": "Follows the US$24 million Strengthening Fiscal and Climate Resilience credit approved in 2025 (P508114)",
+    "text": "The second World Bank development policy credit in the programmatic series for Dominica’s fiscal and climate resilience, approved on 4 September 2026 for US$25 million. It follows the first credit, of US$24 million, which supports domestic revenue mobilisation, financial sector resilience, biodiversity and disaster preparedness. Stronger public finances are the base from which a state finances the BASE standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/dominica"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Geothermal Risk Mitigation II, additional financing and guarantee (GEF)",
+    "detail": "Global Environment Facility · GEF ID 11865 · World Bank as GEF agency · approved for implementation 19 December 2025",
+    "amount": "$11.4M",
+    "money": true,
+    "note": "GEF project grant of US$11,422,215; co-financing of US$112,450,000 in all, as the GEF lists it",
+    "text": "Financing from the Global Environment Facility, with the World Bank as its agency, for the development of geothermal power generation and for strengthening the resilience of Dominica’s national grid, as additional financing and a guarantee for the second Geothermal Risk Mitigation project. It serves one of the BASE standards, energy, directly.",
+    "by": [
+     "Global Environment Facility",
+     "World Bank"
+    ],
+    "url": "https://www.thegef.org/projects-operations/projects/11865"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Dominica Community Resilience Enhancement Project (DOMCREP)",
+    "detail": "Green Climate Fund · SAP062 · Approved 30 October 2025 · in effect 17 March 2026 · grant · Caribbean Community Climate Change Centre",
+    "amount": "$24.5M",
+    "money": true,
+    "note": "US$24,526,669 grant; about US$26 million in all with co-financing; completion due 17 March 2031",
+    "text": "A Green Climate Fund grant for climate-resilient farming methods and technologies, stronger early warning systems and the retrofit of critical disaster management infrastructure, with the Caribbean Community Climate Change Centre as accredited entity. The Government of Dominica says it will support more than 520 farmers and agro-processors with climate-smart technology, irrigation and greenhouses, and that more than half of the total goes to agriculture and agro-processing. It serves the food standard, the furthest from reach.",
+    "by": [
+     "Green Climate Fund",
+     "Caribbean Community Climate Change Centre"
+    ],
+    "url": "https://www.greenclimate.fund/project/sap062"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Fiscal and Climate Resilience Programmatic Development Policy Credit",
+    "detail": "World Bank · IDA development policy credit · P508114 · approved 2 April 2025 · release of 28 April 2025",
+    "amount": "$24M",
+    "money": true,
+    "note": "Budget support tied to reforms in revenue, the financial sector, biodiversity and disaster preparedness",
+    "text": "A World Bank development policy credit, an envelope of US$24 million from IDA, that supports Dominica in strengthening domestic revenue mobilisation and financial sector resilience, and in promoting biodiversity and disaster preparedness. The reforms it backs include higher excise taxes, stronger supervision of the AID Bank and the credit unions, the first marine protected area for sperm whale conservation and risk-based management of public buildings.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/28/world-bank-supports-dominica-s-fiscal-and-disaster-resilience"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Vulnerability Reduction, third additional financing",
+    "detail": "World Bank · Approved 6 December 2024",
+    "amount": "$40M",
+    "money": true,
+    "text": "Protection against storms, floods and landslides.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181645"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Emergency Agricultural Livelihoods and Climate Resilience, second additional financing",
+    "detail": "World Bank · Approved 30 April 2024",
+    "amount": "$8M",
+    "money": true,
+    "text": "Farmers’ livelihoods and climate resilience.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181137"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Geothermal Risk Mitigation, second phase",
+    "detail": "World Bank · Approved 23 January 2024",
+    "amount": "$38.5M",
+    "money": true,
+    "text": "Drilling risk shared so that geothermal power can replace imported fuel.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179845"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Risk Management Development Policy Financing with a Catastrophe Deferred Drawdown Option",
+    "detail": "World Bank · P177807 · Board approval announced 3 June 2022 · contingent financing for disasters and health-related events",
+    "amount": "$20M",
+    "money": true,
+    "note": "Approved with the Second Covid-19 Response and Recovery Programmatic Development Policy Credit, of US$30 million (P175847)",
+    "text": "A World Bank development policy financing with a Catastrophe Deferred Drawdown Option that, in the Bank’s words, “will allow the government access to US$20 million in financing to respond to disasters and health-related events”. The reforms it backs include guidelines for a Vulnerability, Risk, and Resilience Fund. It serves the BASE standards indirectly, as money ready when a disaster strikes.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2022/06/01/dominica-s-resilience-and-sustainable-growth-to-be-strengthened-by-the-world-bank"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Vulnerability Reduction and Emergency Agricultural Livelihoods, additional financing",
+    "detail": "World Bank · IDA, interest-free, 40-year maturity, 10-year grace period · Board approval announced 30 June 2020 · US$12.8M for disaster vulnerability reduction · US$3.6M for agricultural livelihoods",
+    "amount": "$16.4M",
+    "money": true,
+    "note": "The US$3.6 million replenishes funds redirected to the COVID-19 response; the 2024 additional financings of both projects are shown separately",
+    "text": "Additional financing from the International Development Association for two projects: US$12.8 million to rehabilitate and upgrade part of the East Coast Road to resilient standards, and US$3.6 million to restore the livelihoods of farmers and fisherfolk affected by Hurricane Maria. It serves the food and livelihood standards directly, through farmers and fisherfolk.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2020/06/30/world-bank-provides-additional-financing-of-us164-million-for-agricultural-livelihoods-food-security-and-climate-resilience-in-dominica"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Disaster Vulnerability Reduction, additional financing after Hurricane Maria",
+    "detail": "World Bank · IDA credit · P166540 · approved 1 October 2018 · part of a US$115 million World Bank package for the hurricane response",
+    "amount": "$31M",
+    "money": true,
+    "note": "The additional financings of 2020 and 2024 to the same project are shown separately",
+    "text": "Additional financing from the International Development Association for building resilient infrastructure and strengthening the government’s capacity to manage disaster risks, including the rehabilitation of the East Coast road, the construction of the West Coast water tanks, hazard risk mapping and a hydrometeorological network. It serves the water standard directly and the others indirectly, by protecting the roads and services they depend on.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2018/10/01/world-bank-provides-us31-million-additional-financing-for-disaster-prevention-in-dominica"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Integrated physical adaptation and community resilience, enhanced direct access pilot (FP061)",
+    "detail": "Green Climate Fund · Approved 1 March 2018 · grant · completion due 16 June 2027 · Department of Environment, Antigua and Barbuda",
+    "amount": "$20M",
+    "money": true,
+    "note": "For Antigua and Barbuda, Dominica and Grenada together; Dominica’s share is not stated",
+    "text": "A Green Climate Fund grant for three Eastern Caribbean island states, with the Department of Environment of Antigua and Barbuda as accredited entity. It offers small grants to community organisations and revolving loans to households and businesses so that buildings and infrastructure can withstand Category 5 hurricanes, and finances public infrastructure such as drainage and irrigation. It serves the shelter and water standards.",
+    "by": [
+     "Green Climate Fund",
+     "Government of Antigua and Barbuda"
+    ],
+    "url": "https://www.greenclimate.fund/project/FP061"
+   },
+   {
+    "cat": "multi",
+    "status": "Triggered",
+    "tone": "completed",
+    "name": "CCRIF tropical cyclone payout, Hurricane Maria",
+    "detail": "CCRIF SPC · tropical cyclone policy · announced 22 September 2017 · to be made within 14 days of the hurricane",
+    "amount": "$19.3M",
+    "money": true,
+    "note": "US$19,294,800",
+    "text": "A parametric insurance payout of US$19,294,800 under Dominica’s tropical cyclone policy with CCRIF SPC, after Hurricane Maria passed on 19 September 2017, to be made within 14 days of the hurricane. Insurance that pays within days gives a government cash for relief while other finance is arranged; it serves the BASE standards indirectly.",
+    "by": [
+     "CCRIF SPC"
+    ],
+    "url": "https://www.ccrif.org/node/11921"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Policy-based loan for economic and climate resilience",
+    "detail": "Caribbean Development Bank · announced 30 October 2026 · policy-based loan to the Government of the Commonwealth of Dominica",
+    "amount": "",
+    "money": false,
+    "note": "Second and final loan under the US$30 million programme shown as the Climate financing package, 2025, where its amount is counted, not twice; the first loan, of US$20 million, was disbursed in April 2025",
+    "text": "A US$10 million policy-based loan approved by the Caribbean Development Bank for the Government of the Commonwealth of Dominica, to back reforms that strengthen public financial management, improve debt sustainability, enhance financial sector stability and advance climate resilience. Stronger public finances are the base from which a state finances the BASE standards.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us10-million-loan-strengthen-dominicas-economic-and-climate-resilience"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Enhancing Sustainable and Resilient Agriculture Infrastructure Project",
+    "detail": "Caribbean Development Bank · financing received by the Government of the Commonwealth of Dominica · procurement January to September 2026 · Ministry of Agriculture, Fisheries, Blue and Green Economy",
+    "amount": "$0.75M",
+    "money": true,
+    "note": "USD 749,619; the procurement notice states neither the approval date nor whether loan or grant",
+    "text": "Financing from the Caribbean Development Bank for agriculture infrastructure in Dominica: on-farm irrigation and water storage equipment, soil testing equipment, an upgraded quarantine station, and specialists in land management, value chains and climate change adaptation. It serves the food standard, the furthest from reach.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/node/11752"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Climate financing package, 2025",
+    "detail": "Caribbean Development Bank · approved in 2025 · one of two packages of US$30M, with Saint Vincent and the Grenadines",
+    "amount": "$30M",
+    "money": true,
+    "note": "Similar to the Bank’s environmental policy-based loan to Guyana; reforms in biodiversity, climate action and water",
+    "text": "A financing package of US$30 million approved by the Caribbean Development Bank for Dominica in 2025, part of the Bank’s US$226.7 million of approvals for climate action that year. The Bank’s policy-based loans of 2025 support reforms in biodiversity conservation, climate action and water resource management, among other areas.",
+    "by": [
+     "Caribbean Development Bank"
+    ],
+    "url": "https://www.caribank.org/node/11842"
+   },
+   {
+    "cat": "regional",
+    "status": "Financial close",
+    "tone": "active",
+    "name": "Debt financing for the Dominica Geothermal Plant Construction Project",
+    "detail": "CARICOM Development Fund · financial close 1 September 2025 · part of a US$49.8M facility with the Caribbean Development Bank",
+    "amount": "$15M",
+    "money": true,
+    "note": "With the CDB loan of US$34.8 million, it makes up the US$49.8 million debt facility",
+    "text": "The CARICOM Development Fund’s contribution to a US$49.8 million debt financing facility, arranged with the Caribbean Development Bank, for the construction of Dominica’s geothermal power plant. The facility reached financial close on 1 September 2025. It serves the energy standard.",
+    "by": [
+     "CARICOM Development Fund",
+     "Caribbean Development Bank"
+    ],
+    "url": "https://caricomdevelopmentfund.org/2025-report/"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Loan for a 10 MW geothermal power plant",
+    "detail": "Caribbean Development Bank · Approved 20 December 2024 · loan to the Geothermal Power Company of Dominica · plant in commercial operation, November 2026",
+    "amount": "$34.8M",
+    "money": true,
+    "note": "51% of a project of about US$68 million; the CARICOM Development Fund provides 22%",
+    "text": "A Caribbean Development Bank loan to the Geothermal Power Company of Dominica to build a 10-megawatt geothermal power plant, drawing on resources from the Inter-American Development Bank, through the Green Climate Fund, and from the Government of Canada. The loan covers 51% of total project costs of about US$68 million; the CARICOM Development Fund provides 22% and the company’s equity the rest. The Bank reported in November 2026 that the 10.3 MW plant had achieved commercial operations and is expected to supply up to 70% of Dominica’s annual electricity needs, which serves the energy standard.",
+    "by": [
+     "Caribbean Development Bank",
+     "Inter-American Development Bank",
+     "Green Climate Fund",
+     "Government of Canada"
+    ],
+    "url": "https://www.caribank.org/node/11165"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Loubiere to Grand Bay road, rehabilitation",
+    "detail": "UK Caribbean Infrastructure Fund · grant through the Caribbean Development Bank · 10.4 km of road and bridges · completion due December 2026",
+    "amount": "£25.7M",
+    "money": true,
+    "note": "US$33.9 million; with a CDB loan of US$5.5 million and US$10.7 million from the Government of Dominica",
+    "text": "A UK Caribbean Infrastructure Fund grant of £25.7 million (US$33.9 million), with a Caribbean Development Bank loan of US$5.5 million and US$10.7 million from the Government of Dominica, to upgrade 10.4 km of road and bridges between Loubiere and Grand Bay. The road is the key link between Roseau and the southern communities, and its construction is due to be completed in December 2026.",
+    "by": [
+     "UK Caribbean Infrastructure Fund",
+     "Caribbean Development Bank",
+     "Government of Dominica"
+    ],
+    "url": "https://www.caribank.org/sites/default/files/publication-resources/CDB%20Briefs%20July%202026%20Dominica%20Road.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Dominica Water Sector Strategic Development Project",
+    "detail": "UK Caribbean Infrastructure Fund · grant administered by the Caribbean Development Bank · project coordinated at DOWASCO · construction completion October 2026 (CDB Briefs, July 2026)",
+    "amount": "£24.1M",
+    "money": true,
+    "note": "US$31.3 million; with US$9.2 million from the Government of Dominica",
+    "text": "A UK Caribbean Infrastructure Fund grant of £24.1 million (US$31.3 million), with US$9.2 million from the Government of Dominica, for a major upgrade of the water supply and wastewater network that makes targeted water supply and distribution infrastructure more efficient and resilient to the climate, for better drinking water quality and sanitation services. It serves one of the BASE standards, water, directly.",
+    "by": [
+     "UK Caribbean Infrastructure Fund",
+     "Caribbean Development Bank",
+     "Government of Dominica"
+    ],
+    "url": "https://www.caribank.org/sites/default/files/publication-resources/CDB%20Briefs%20%20July%202026%20Dominica%20Water.pdf"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Strengthening Community Resilience within the Kalinago Territory (SCR-K)",
+    "detail": "Government of India · India-UN Development Partnership Fund · UNDP · with the Kalinago Council",
+    "amount": "$2M",
+    "money": true,
+    "note": "India’s total investment across its two projects in the Kalinago Territory",
+    "text": "A project funded by the Government of India through the India-UN Development Partnership Fund and carried out by UNDP with the Government of Dominica and the Kalinago Council. It strengthens climate-resilient agriculture and food security, forest and watershed restoration and Indigenous tourism; in May 2026 backyard gardening kits were handed to vulnerable households. It serves the food standard.",
+    "by": [
+     "Government of India",
+     "UNDP"
+    ],
+    "url": "https://www.undp.org/barbados/press-releases/indias-minister-state-external-affairs-visits-undp-supported-initiatives-kalinago-territory-during-high-level-mission"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Smart Sustainable Agriculture and Agro-Processing for Climate Resilience (ESSAA-1)",
+    "detail": "Government of Italy · UNDP · October 2024 to March 2028 · Phase 1",
+    "amount": "$0.72M",
+    "money": true,
+    "note": "Phase 1 budget of US$724,172.85, for a community-owned agro-processing centre co-designed with farmers",
+    "text": "A UNDP project funded by the Government of Italy for smart, sustainable agriculture and agro-processing in Dominica. It is co-designing an Agro-Processing Technology Centre with farmers, beginning with more than 40 farmers of the Grand Bay Farmers Cooperative. It serves the food standard.",
+    "by": [
+     "Government of Italy",
+     "UNDP"
+    ],
+    "url": "https://www.undp.org/barbados/projects/enhancing-smart-sustainable-agriculture-and-agro-processing-climate-resilience-dominica"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Roseau Enhancement Project loan",
+    "detail": "Saudi Fund for Development · signed 14 September 2024 · 2.5% interest · repaid over 28 years · eight-year grace period",
+    "amount": "$41M",
+    "money": true,
+    "note": "EC$111 million; approved by Parliament before signing",
+    "text": "A loan from the Saudi Fund for Development to rehabilitate seven key streets in Roseau, the capital. The signing on 14 September 2024 marked the formal start of the Roseau Enhancement Project. It serves the livelihood standard.",
+    "by": [
+     "Saudi Fund for Development"
+    ],
+    "url": "https://pressroomopm.gov.dm/government-finalises-loan-agreement-with-saudi-fund-for-development-to-advance-roseau-enhancement-project/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$19M",
+    "money": true,
+    "title": "Hurricane insurance that paid out",
+    "text": "After Hurricane Maria, CCRIF announced on 22 September 2017 a payout of US$19,294,800 to Dominica under its tropical cyclone policy.",
+    "source": "CCRIF SPC, 2017",
+    "url": "https://www.ccrif.org/node/11921"
+   },
+   {
+    "year": "2018",
+    "figure": "$31M",
+    "money": true,
+    "title": "Rebuilding stronger after Maria",
+    "text": "Additional IDA financing approved on 1 October 2018 for resilient infrastructure, for a project in a US$115 million World Bank package for the hurricane response.",
+    "source": "World Bank, 2018",
+    "url": "https://www.worldbank.org/en/news/press-release/2018/10/01/world-bank-provides-us31-million-additional-financing-for-disaster-prevention-in-dominica"
+   },
+   {
+    "year": "2022",
+    "figure": "$20M",
+    "money": true,
+    "title": "Credit on standby for disasters",
+    "text": "A World Bank financing with a Catastrophe Deferred Drawdown Option, giving access to US$20 million to respond to disasters and health-related events.",
+    "source": "World Bank, 2022",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/06/01/dominica-s-resilience-and-sustainable-growth-to-be-strengthened-by-the-world-bank"
+   },
+   {
+    "year": "2024",
+    "figure": "$34.8M",
+    "money": true,
+    "title": "A loan for geothermal power",
+    "text": "A CDB loan to the Geothermal Power Company of Dominica to build a 10-megawatt plant, covering 51% of total project costs of approximately US$68 million.",
+    "source": "Caribbean Development Bank, 2024",
+    "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-usd-348-million-loan-build-geothermal-energy-plant-dominica"
+   },
+   {
+    "year": "2025",
+    "figure": "$24.5M",
+    "money": true,
+    "title": "Climate finance for farmers",
+    "text": "A Green Climate Fund grant approved on 30 October 2025 for climate-resilient farming, stronger early warning systems and retrofits of disaster management infrastructure.",
+    "source": "Green Climate Fund, 2025",
+    "url": "https://www.greenclimate.fund/project/sap062"
+   },
+   {
+    "year": "2026",
+    "figure": "$25M",
+    "money": true,
+    "title": "A second credit for resilience",
+    "text": "The second World Bank development policy credit for fiscal and climate resilience, approved on 4 September 2026, after the first, of US$24 million, in April 2025.",
+    "source": "World Bank, 2026",
+    "url": "https://financesone.worldbank.org/countries/dominica"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "76.4%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-dominica-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-dominica-300x225.jpg",
+    "alt": "Dense rainforest with tree ferns on the misty volcanic mountains of Dominica, with a waterfall in the valley."
+   },
+   {
+    "name": "The Visitors",
+    "figure": "75.1%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Visitors already pay for the coast and the culture; their spending can finance what lasts.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-dominica-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-visitors-dominica-300x225.jpg",
+    "alt": "Green volcanic mountains of Dominica falling to a turquoise Caribbean bay, with a sailing boat on the water."
+   },
+   {
+    "name": "The Diaspora",
+    "figure": "5.5%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2025",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-dominica-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-dominica-300x225.jpg",
+    "alt": "A passenger ferry at the harbour quay in Dominica at dusk, with waterfront lights and dark green mountains behind."
+   },
+   {
+    "name": "The Farmland",
+    "figure": "32.6%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-dominica-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-dominica-300x225.jpg",
+    "alt": "Small hillside farms in Dominica with banana plants and terraced plots of crops, below misty forested mountains."
+   },
+   {
+    "name": "The People",
+    "figure": "65,871",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.6% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-dominica-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-dominica-300x225.jpg",
+    "alt": "A street in Roseau, Dominica, lined with colourful Creole houses with balconies, green hills behind and people in the distance."
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Dominica.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Dominica Essential Oils and Spices Cooperative",
+    "text": "A cooperative of Dominica’s essential oil and spice producers. After it reported a slowdown in bay oil exports, the national export agency bought 3,094 pounds of bay oil from 78 farmers by February 2024, with World Bank financing, to support their livelihoods.",
+    "source": "Government of Dominica, 2024",
+    "url": "https://pressroomopm.gov.dm/dexia-supporting-livelihoods-of-dominicas-bay-oil-farmers/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "National Co-operative Credit Union",
+    "text": "A credit union formed through the merger of seven credit unions that serves more than 54,000 members, describes itself as Dominica’s leading financial cooperative and the largest credit union in the Eastern Caribbean, and in January 2026 broke ground on a new La Salette branch at Pointe Michel.",
+    "source": "National Co-operative Credit Union, 2026",
+    "url": "https://natureisle.news/wp-content/uploads/2026/01/NCCU-Breaks-Ground-on-New-La-Salette-Branch-.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Dominica Youth Business Trust",
+    "text": "A trust established in May 2004 that offers young Dominicans aged 18 to 35 business training, a loan guarantee facility, mentorship and business plan support, and that had trained more than 1,500 young Dominicans in entrepreneurship by June 2024.",
+    "source": "Government of Dominica, 2024",
+    "url": "https://pressroomopm.gov.dm/dybt-20-years-of-youth-entrepreneurship/"
+   },
+   {
+    "standard": "Food",
+    "name": "Fond Cole Fisheries Cooperative",
+    "text": "A fisheries cooperative that pools its members’ resources, coordinates the distribution of their catch and runs a retail and storage outlet beside the Edward Oliver Leblanc Highway, with shared fuel subsidy schemes, coordinated ice and cold storage and fixed retail pricing for its members.",
+    "source": "DOM767, 2026",
+    "url": "https://www.dom767.com/dompedia/fond-cole-fisheries-cooperative-dominica/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "34.4%",
+  "gap_text": "Of people in Dominica are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 65.6,
+   "display": "65.6%",
+   "note": "Not food insecure; 34.4% are moderately or severely food insecure",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=DM"
+  },
+  {
+   "name": "Water",
+   "value": 97.0,
+   "display": "97%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=DM"
+  },
+  {
+   "name": "Shelter",
+   "value": null,
+   "display": "Not measured",
+   "note": "Neither safely managed sanitation nor urban slums is measured for Dominica",
+   "source": "WHO/UNICEF",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DM"
+  },
+  {
+   "name": "Energy",
+   "value": 94.0,
+   "display": "94%",
+   "note": "94% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=DM"
+  },
+  {
+   "name": "Education",
+   "value": 90.4,
+   "display": "90.4",
+   "note": "90.4% of young people complete lower secondary school",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=DM"
+  },
+  {
+   "name": "Health",
+   "value": 75.0,
+   "display": "75",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~DMA"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Dominica is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=DM"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-30",
+   "label": "30 Oct 2026",
+   "title": "CDB Approves US$10 Million Loan to Strengthen Dominica’s Economic and Climate Resilience",
+   "highlight": "US$10 Million",
+   "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us10-million-loan-strengthen-dominicas-economic-and-climate-resilience",
+   "source": "Caribbean Development Bank"
+  },
+  {
+   "date": "2025-11-07",
+   "label": "7 Nov 2025",
+   "title": "Dominica Signs EC$70 Million Climate Resilience Project with Green Climate Fund",
+   "highlight": "EC$70 Million",
+   "url": "https://pressroomopm.gov.dm/dominica-signs-ec70-million-climate-resilience-project-with-green-climate-fund/",
+   "source": "Office of the Prime Minister of Dominica"
+  },
+  {
+   "date": "2025-09-01",
+   "label": "1 Sep 2025",
+   "title": "CDB Marks Major Milestone with Financial Close on Dominica Geothermal Energy Project",
+   "highlight": "",
+   "url": "https://www.caribank.org/node/11560",
+   "source": "Caribbean Development Bank"
+  },
+  {
+   "date": "2025-06-12",
+   "title": "Dominica: 2025 Article IV Consultation",
+   "highlight": "",
+   "url": "https://www.imf.org/en/publications/cr/issues/2025/06/12/dominica-2025-article-iv-consultation-press-release-and-staff-report-567677",
+   "source": "IMF",
+   "label": "12 Jun 2025"
+  },
+  {
+   "date": "2025-05-20",
+   "label": "20 May 2025",
+   "title": "Dominica Parliament Approves IDA Credit Facility for Budget Support and Relocation of Residents from Vulnerable Communities",
+   "highlight": "",
+   "url": "https://pressroomopm.gov.dm/dominica-parliament-approves-ida-credit-facility-for-budget-support-and-relocation-of-residents-from-vulnerable-communities/",
+   "source": "Office of the Prime Minister of Dominica"
+  },
+  {
+   "date": "2025-04-28",
+   "label": "28 Apr 2025",
+   "title": "World Bank Supports Dominica’s Fiscal and Disaster Resilience",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/04/28/world-bank-supports-dominica-s-fiscal-and-disaster-resilience",
+   "source": "World Bank"
+  },
+  {
+   "date": "2024-12-20",
+   "label": "20 Dec 2024",
+   "title": "CDB Approves USD 34.8 Million Loan to Build Geothermal Energy Plant in Dominica",
+   "highlight": "USD 34.8 Million",
+   "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-usd-348-million-loan-build-geothermal-energy-plant-dominica",
+   "source": "Caribbean Development Bank"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-17T20:30Z",
+ "reviewed": "2026-12-18T08:56Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/dm.svg",
+   "alt": "The flag of Dominica: forest green, with a cross of yellow, black and white stripes and, at its centre, a red disc bearing a sisserou parrot within a ring of ten lime green stars",
+   "flag": true
+  },
+  {
+   "kicker": "National flower",
+   "title": "The bwa kwaib",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominica-bwa-kwaib.svg",
+   "alt": "A flowering branch of the bwa kwaib, the Carib wood, with three clusters of pea-shaped blossoms and small pinnate leaves, engraved in gold on deep teal",
+   "source": "Government of Dominica, 2026",
+   "url": "https://dominica.gov.dm/about-dominica/national-symbols/national-flower"
+  },
+  {
+   "kicker": "National bird",
+   "title": "The sisserou parrot",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominica-sisserou.svg",
+   "alt": "A sisserou parrot perched on a twig, with its hooked beak and long tail, engraved in gold on deep teal",
+   "source": "Government of Dominica, 2026",
+   "url": "https://dominica.gov.dm/about-dominica/national-symbols/national-bird"
+  },
+  {
+   "kicker": "Apres Bondie C’est La Ter",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/dominica-banana.svg",
+   "alt": "A banana tree bearing a bunch of fruit on a rocky mount, from the shield of the coat of arms whose motto means “after God the Earth”, engraved in gold on deep teal",
+   "source": "Government of Dominica, 2026",
+   "url": "https://dominica.gov.dm/about-dominica/national-symbols/coat-of-arms"
+  },
+  {
+   "kicker": "1978",
+   "title": "3 November",
+   "mark": "3"
+  }
+ ],
+ "ratings": {
+  "about": "Sovereign credit rating of Dominica, as the Government of the Commonwealth of Dominica published it. Shown at the top of the Dominica Data Room (tools/build_data_room.py).",
+  "checked": "2026-12-18",
+  "items": [
+   {
+    "agency": "CariCRIS",
+    "rating": "CariBB",
+    "outlook": "Stable",
+    "scale": "Regional rating scale (Caribbean), foreign and local currency ratings",
+    "action": "Reaffirmed",
+    "date": "2025-07-10",
+    "source": "Government of the Commonwealth of Dominica, 2026 RGSM Prospectus (October 2025), on CariCRIS’s media release of 10 July 2025",
+    "url": "https://www.ecseonline.com/wp-content/uploads/2025/12/ECCBLIB-1470714-v1-Approved_-Gov_t_of_Dominica_2026_RGSM_Prospectus_.pdf"
+   }
+  ],
+  "note": "CariCRIS, the Caribbean Information and Credit Rating Services Limited, rates on a regional scale for the Caribbean, which is not the global scale of Moody’s, S&P Global Ratings or Fitch Ratings. The Ministry of Finance’s Debt Report 2023/2024 (June 2025, section 6.3.2) records the previous reaffirmation, CariBB with a stable outlook, on 28 June 2024. No rating of Dominica by Moody’s, S&P Global Ratings or Fitch Ratings was found on an official Dominica page."
+ },
+ "brief": {
+  "about": "The Dominica Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Dominica Blueprint · In brief",
+  "heading": "Finance built for hurricanes. Food still out of reach.",
+  "text": "Dominica has drawn finance for hurricanes and clean power: a CCRIF payout of US$19,294,800 after Hurricane Maria in 2017, World Bank financing with a Catastrophe Deferred Drawdown Option giving access to US$20 million in 2022, and a Caribbean Development Bank loan of US$34.8 million in 2024 for a 10-megawatt geothermal plant. 97% have basic drinking water, 94% cook with clean fuels and 100% have electricity (2024), and 90.4% of young people complete lower secondary school (2023); shelter and livelihood are not measured. Food is furthest from reach: 34.4% are moderately or severely food insecure, so food stands at 65.6% (2022). The Blueprint: finance built on Dominica’s geothermal heat, forests and farmland can bring enough food within every family’s reach.",
+  "link": {
+   "text": "The Data Room for Dominica",
+   "url": "https://perfectnations.com/blueprints/dominica/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "CCRIF SPC, 2017 (the US$19,294,800 tropical cyclone payout after Hurricane Maria)",
+    "url": "https://www.ccrif.org/node/11921"
+   },
+   {
+    "text": "World Bank, 2022 (development policy financing with a Catastrophe Deferred Drawdown Option, US$20 million)",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/06/01/dominica-s-resilience-and-sustainable-growth-to-be-strengthened-by-the-world-bank"
+   },
+   {
+    "text": "Caribbean Development Bank, 2024 (the US$34.8 million loan for a 10-megawatt geothermal plant)",
+    "url": "https://www.caribank.org/newsroom/news-and-events/cdb-approves-usd-348-million-loan-build-geothermal-energy-plant-dominica"
+   },
+   {
+    "text": "FAO, 2022 (moderate or severe food insecurity)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=DM"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+}

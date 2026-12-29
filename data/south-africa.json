@@ -1,0 +1,798 @@
+{
+  "nation": "South Africa",
+  "page_version": "9.0",
+  "updated": "2026-12-18",
+  "steward": {
+    "name": "Sizwe Khumalo",
+    "role": "Nation Steward of South Africa"
+  },
+  "population": 64747319,
+  "hero": {
+    "lead": "A nation of 64.7 million that pioneered a first-of-its-kind wildlife conservation bond, and still makes more than nine-tenths of its electricity from non-renewable sources, most of it coal.",
+    "stats": [
+      {
+        "value": "$13.7B",
+        "label": "Just Energy Transition Partnership pledges, 2025"
+      },
+      {
+        "value": "74",
+        "label": "Health service coverage index, 2023"
+      },
+      {
+        "value": "8%",
+        "label": "Of electricity from renewables, 2023"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Firsts in nature, cities and infrastructure.",
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$180M",
+        "money": true,
+        "title": "Grid links for renewable power",
+        "text": "Approved on 13 April 2016: a New Development Bank loan to Eskom for grid connection infrastructure, to integrate a total of 670 MW of renewable energy.",
+        "source": "New Development Bank",
+        "url": "https://www.ndb.int/project/project-finance-facility-for-eskom/"
+      },
+      {
+        "year": "2022",
+        "figure": "$150M",
+        "money": true,
+        "title": "The Rhino Bond",
+        "text": "Priced on 23 March 2022: a first-of-its-kind, outcome-based instrument with no coupons; its success payment, at most $13.76M, depends on the rhino population growth rate.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities"
+      },
+      {
+        "year": "2022",
+        "figure": "$497M",
+        "money": true,
+        "title": "Repurposing the Komati coal plant",
+        "text": "Approval announced on 3 November 2022: financing to decommission and repurpose the Komati coal-fired power plant using renewables and batteries.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/11/04/world-bank-approves-497-million-in-financing-to-lower-south-africa-s-greenhouse-gas-emissions-and-support-a-just-transit"
+      },
+      {
+        "year": "2025",
+        "figure": "$925M",
+        "money": true,
+        "title": "The first Program-for-Results in the country",
+        "text": "Approval announced on 7 November 2025: a World Bank loan for water supply and sanitation, electricity and solid waste management in eight metropolitan municipalities.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/world-bank-supports-first-program-for-results-in-south-africa-to-boost-urban-service-delivery"
+      },
+      {
+        "year": "2025",
+        "figure": "R11.795bn",
+        "money": true,
+        "title": "The Infrastructure and Development Finance Bond",
+        "text": "Announced on 9 December 2025: raised under South Africa’s first such bond, its proceeds to be used exclusively for projects under the Budget Facility for Infrastructure.",
+        "source": "National Treasury",
+        "url": "https://www.gov.za/news/media-statements/treasury-issues-south-africa%E2%80%99s-first-sovereign-infrastructure-and-development"
+      },
+      {
+        "year": "2026",
+        "figure": "$500M",
+        "money": true,
+        "title": "AIIB’s first investment in South Africa",
+        "text": "Signing announced on 7 August 2026: a sovereign-backed loan to support the South Africa Metro Trading Services Program, co-financed with the World Bank.",
+        "source": "Asian Infrastructure Investment Bank",
+        "url": "https://www.aiib.org/en/news-events/news/2026/aiib-first-investment-in-south-africa-usd500-million-strengthen-climate-resilient-urban-services.html"
+      }
+    ],
+    "record": [
+      {
+        "value": "$13.7B",
+        "money": true,
+        "text": "Just Energy Transition Partnership pledges, with the multilateral development banks, December 2025; the initial mobilisation was $8.5 billion",
+        "source": "UK Government, 2025",
+        "url": "https://www.gov.uk/government/news/12-month-just-energy-transition-partnership-leaders-update-2025"
+      },
+      {
+        "value": "78.4%",
+        "money": false,
+        "text": "Gross loan debt stabilised at 78.4% of GDP in 2025/26, and Treasury expects the ratio to decline over the rest of the decade",
+        "source": "National Treasury, 2026",
+        "url": "https://www.sanews.gov.za/node/85113"
+      },
+      {
+        "value": "$1.5B",
+        "money": true,
+        "text": "World Bank Infrastructure Modernization and Job Creation Development Policy Loan, signed July 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/16/south-africa-world-bank-group-support-to-boost-infrastructure-modernization-and-create-nearly-600-000-jobs"
+      },
+      {
+        "value": "$925M",
+        "money": true,
+        "text": "World Bank Metro Trading Services Program, the first Program-for-Results in South Africa, for about 22 million people",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/world-bank-supports-first-program-for-results-in-south-africa-to-boost-urban-service-delivery"
+      },
+      {
+        "value": "$150M",
+        "money": true,
+        "text": "Wildlife Conservation Bond: success payment up to $13.76 million, tied to black rhino population growth",
+        "source": "World Bank, 2022",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Priced",
+        "tone": "active",
+        "name": "International bonds due 2037 and 2055",
+        "detail": "Announced 5 December 2025 · US$1.75 billion each · re-offer yields 6.25% (2037) and 7.375% (2055)",
+        "amount": "$3.5B",
+        "money": true,
+        "note": "Order book of US$13.1 billion, about 3.7 times covered",
+        "text": "Two US dollar bonds of US$1.75 billion each, sold in international capital markets to fund managers, insurers, pension funds and banks from the United Kingdom, North America, Europe, Asia and Africa. Demand reached US$13.1 billion.",
+        "by": [
+          "National Treasury"
+        ],
+        "url": "https://www.gov.za/news/media-statements/treasury-successfully-issueing-us35-billion-05-dec-2025"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Infrastructure and Development Finance Bond",
+        "detail": "Issued 9 December 2025 · RI2036 (10 years, 8.575%) R6.996 billion and RI2041 (15 years, 9.13%) R4.799 billion · bids above R26 billion",
+        "amount": "R11.795bn",
+        "money": true,
+        "note": "South Africa’s first bond of its kind",
+        "text": "Proceeds may be used only for projects under the Budget Facility for Infrastructure. It ties borrowing directly to public infrastructure investment.",
+        "by": [
+          "National Treasury"
+        ],
+        "url": "https://www.sanews.gov.za/node/78706"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Infrastructure Modernization and Job Creation Development Policy Loan",
+        "detail": "Release of 16 July 2026 · IBRD · signed, announced 21 July 2026 · 15 years, 3 years’ grace, six-month SOFR plus 1.35%",
+        "amount": "$1.5B",
+        "money": true,
+        "note": "The fourth development policy loan since 2022",
+        "text": "Supports a competitive wholesale electricity market, private investment in transmission, 300,000 new household connections by December 2027, competition among rail operators, the first port terminal concession in Durban and private water service providers. World Bank Group modelling points to almost 600,000 more and better-paid jobs by 2032.",
+        "by": [
+          "World Bank (IBRD)",
+          "National Treasury"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/16/south-africa-world-bank-group-support-to-boost-infrastructure-modernization-and-create-nearly-600-000-jobs"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "South Africa Metro Trading Services Program",
+        "detail": "Announced 7 November 2025 · Program-for-Results, the first in South Africa · part of a $3 billion (R55 billion) government effort",
+        "amount": "$925M",
+        "money": true,
+        "note": "Water, sanitation, electricity and waste in eight metros",
+        "text": "Pays on results for better water, sanitation, electricity and waste services in Buffalo City, Cape Town, Ekurhuleni, Johannesburg, Tshwane, eThekwini, Mangaung and Nelson Mandela Bay, home to about 22 million people.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/world-bank-supports-first-program-for-results-in-south-africa-to-boost-urban-service-delivery"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Infrastructure Modernization for South Africa Development Policy Loan",
+        "detail": "Approved, announced 5 June 2025 · signed, announced 23 June 2025 · 16 years, 3 years’ grace, six-month SOFR plus 1.49%",
+        "amount": "$1.5B",
+        "money": true,
+        "note": "Energy transmission, freight transport and a low-carbon transition",
+        "text": "Budget support for reforms that draw investment into power transmission, widen grid access, create an independent freight transport regulator and restructure Transnet. It builds on the energy transition loan of 2023.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/09/world-bank-supports-improved-energy-and-freight-transport-services-in-afe-south-africa"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sustainable and Low-Carbon Energy Transition Development Policy Loan",
+        "detail": "Approved, announced 25 October 2023 · development policy loan",
+        "amount": "$1B",
+        "money": true,
+        "note": "Budget support for energy reform",
+        "text": "Supports the unbundling of Eskom, competition in the electricity market, private investment in renewable energy, including by households and small businesses, and stronger carbon pricing.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2023/10/25/south-africa-afe-world-bank-backs-reforms-to-advance-energy-security-and-low-carbon-transition"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Komati Just Energy Transition Project",
+        "detail": "Approved, announced 4 November 2022 · World Bank loan $439.5 million, Canadian concessional loan $47.5 million, ESMAP grant $10 million",
+        "amount": "$497M",
+        "money": true,
+        "note": "Repurposing a coal plant with 220 MW of renewables and 150 MW of batteries",
+        "text": "Decommissions the Komati coal-fired power plant and repurposes it with solar, wind and battery storage, with a transition plan for workers and business support expected to benefit about 15,000 people in the community.",
+        "by": [
+          "World Bank",
+          "Canadian Clean Energy and Forest Climate Facility",
+          "ESMAP"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/11/04/world-bank-approves-497-million-in-financing-to-lower-south-africa-s-greenhouse-gas-emissions-and-support-a-just-transit"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Wildlife Conservation Bond",
+        "detail": "Priced 23 March 2022 · issued by IBRD · outcome bond, matures 31 March 2027",
+        "amount": "$150M",
+        "money": true,
+        "note": "Success payment up to $13.76m, tied to black rhino population growth",
+        "text": "A first-of-its-kind, outcome-based bond issued by the World Bank. Investors forgo coupons and, at maturity, receive a success payment of up to US$13.76 million, funded by a grant from the Global Environment Facility, if black rhino numbers grow in Addo Elephant National Park and the Great Fish River Nature Reserve.",
+        "by": [
+          "World Bank",
+          "Global Environment Facility"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Infrastructure Governance Reform Program",
+        "detail": "Approved by the AfDB Board, release of 11 November 2026 · follows the 2023 Energy Governance and Climate Resilience Support Program and the 2025 Infrastructure Governance and Green Growth Program",
+        "amount": "$503.75M",
+        "money": true,
+        "note": "AfDB budget support to South Africa since 2023: over USD 1.2 billion",
+        "text": "Supports reforms that open electricity, freight rail and ports to competition and private investment: a wholesale electricity market beyond Eskom as sole buyer and seller, slot licences for private train operators, and the 25-year concession for Durban Container Terminal Pier 2. The targets are rail freight of 180 million tonnes a year, up from 161 million, and a wholesale market carrying 10% of electricity transactions by December 2027.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-usd-50375-98491"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "New Development Bank loan for the Olifants Management Model Program, Stage 1",
+        "detail": "Announced 25 September 2026 · sovereign loan",
+        "amount": "$200M",
+        "money": true,
+        "note": "Bulk water from Flag Boshielo Dam",
+        "text": "Funds the public share of a bulk water scheme drawing on the Olifants River, which will supply raw water to industry and potable water to communities in Mogalakwena, Limpopo. It is a public-private partnership with industrial users.",
+        "by": [
+          "New Development Bank",
+          "National Treasury"
+        ],
+        "url": "https://www.sanews.gov.za/node/84549"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "New Development Bank loan for the Metro Trading Services Reform Programme",
+        "detail": "Concluded, announced 15 September 2026 · 16 years, 3 years’ grace, daily SOFR plus 1.18508%",
+        "amount": "$1B",
+        "money": true,
+        "note": "Performance-based, with the World Bank, AIIB, KfW and AFD",
+        "text": "Finances upgrades to metropolitan water and sanitation, electricity and solid waste services, paid against independently verified targets approved by metro councils.",
+        "by": [
+          "New Development Bank",
+          "National Treasury"
+        ],
+        "url": "https://www.gov.za/news/media-statements/treasury-concludes-1-billion-loan-new%C2%A0development-bank-ndb-15-sep-2026"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "New Development Bank loans for the Limpopo Central Hospital and the Magalies Bulk Water Supply Scheme",
+        "detail": "Announced 28 August 2026 · 10 years including 4 years’ grace · daily SOFR plus 0.93508%",
+        "amount": "$405M",
+        "money": true,
+        "note": "US$200 million for the hospital and US$205 million for water",
+        "text": "Builds a 488-bed tertiary hospital in Polokwane, the province’s main referral hospital, and improves the supply of drinking water in Bela-Bela, Modimolle-Mookgophong, Mogalakwena, Moretele, Moses Kotane and Rustenburg.",
+        "by": [
+          "New Development Bank",
+          "National Treasury"
+        ],
+        "url": "https://sanews.gov.za/south-africa/ndb-and-south-africa-sign-us405m-loan-agreements-infrastructure-projects"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "AIIB co-financing of the South Africa Metro Trading Services Program",
+        "detail": "Approved 24 June 2026 · signed, release of 7 August 2026 · sovereign-backed · World Bank lead co-financier under its Program-for-Results policy",
+        "amount": "$500M",
+        "money": true,
+        "note": "AIIB’s first investment in South Africa",
+        "text": "AIIB’s sovereign loan alongside the World Bank programme for water, sanitation, electricity and waste services in the eight metros.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://aiib.org/en/news-events/news/2026/aiib-first-investment-in-south-africa-usd500-million-strengthen-climate-resilient-urban-services.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Mpumalanga Municipal Utility Reform Programme",
+        "detail": "Approved, release of 16 July 2026 · backed by a UK FCDO guarantee under the Just Energy Transition Partnership",
+        "amount": "$400M",
+        "money": true,
+        "note": "About 1.2 million people in four municipalities",
+        "text": "Makes electricity and water services more efficient and reliable in eMalahleni, Lekwa, Govan Mbeki and Mbombela, in the coal region at the centre of the energy transition. Disbursements follow verified results.",
+        "by": [
+          "African Development Bank",
+          "UK Foreign, Commonwealth and Development Office"
+        ],
+        "url": "https://allafrica.com/stories/202607170472.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Infrastructure Governance and Green Growth Programme",
+        "detail": "Signed, announced 25 July 2025 · third development policy operation · 15 years, 3 years’ grace, daily SOFR plus 1.22%",
+        "amount": "$474.6M",
+        "money": true,
+        "note": "Supports the Just Energy Transition",
+        "text": "Budget support for reforms that make energy and transport infrastructure more efficient, resilient and sustainable. Co-financiers of the operation include the World Bank, KfW, JICA and the OPEC Fund.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://www.sanews.gov.za/node/76241"
+      },
+      {
+        "cat": "bilat",
+        "status": "Secured",
+        "tone": "active",
+        "name": "KfW and AFD concessional loan for the Metro Trading Services Reform programme",
+        "detail": "SAnews of 3 September 2026 · KfW €200 million, AFD €100 million · concessional",
+        "amount": "€300M",
+        "money": true,
+        "note": "Equivalent to R5.6 billion",
+        "text": "A concessional loan from Germany’s KfW and France’s AFD for National Treasury’s Metro Trading Services Reform programme, which supports the turnaround of electricity, water supply and sanitation, and solid waste services in the eight metropolitan municipalities. It also contributes to the municipal component of the Just Energy Transition Investment Plan.",
+        "by": [
+          "KfW",
+          "Agence Française de Développement",
+          "National Treasury"
+        ],
+        "url": "https://www.sanews.gov.za/node/84015"
+      },
+      {
+        "cat": "bilat",
+        "status": "Active",
+        "tone": "active",
+        "name": "Just Energy Transition Partnership",
+        "detail": "Investment plan published 7 November 2022 · 12-month leaders’ update, 9 December 2025 · the United States withdrew on 28 February 2025",
+        "amount": "$13.7B",
+        "money": true,
+        "note": "Pledges with multilateral development banks; the initial mobilisation was $8.5 billion",
+        "text": "Finance from the United Kingdom, Denmark, the European Union, France, Germany and the Netherlands, other bilateral partners and multilateral development banks for the shift away from coal. Partner pledges stand at $10 billion, $12.4 billion with other bilateral pledges and $13.7 billion with the multilateral development banks.",
+        "by": [
+          "International Partners Group",
+          "Government of South Africa"
+        ],
+        "url": "https://www.gov.uk/government/news/12-month-just-energy-transition-partnership-leaders-update-2025"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "IFC and EIB Group financing for Biovac",
+        "detail": "Release of 16 April 2026 · IFC senior loan $20 million, with further mobilisation in progress · EIB Group quasi-equity €75 million under the HDX guarantee programme",
+        "amount": "€75M and $20M",
+        "money": true,
+        "note": "Up to 30 to 40 million doses a year once operational",
+        "text": "Finances what IFC and the EIB Group call Africa’s first end-to-end multi-vaccine manufacturing site, for Biovac, the Cape Town vaccine maker. It will first produce oral cholera vaccine, then polio, pneumonia and meningitis vaccines, for the health standard across the continent.",
+        "by": [
+          "IFC",
+          "EIB Group",
+          "European Commission"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-eib-group-and-european-commission-back-biovac"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "IFC and FirstRand Bank (FNB)",
+        "detail": "Release of 18 September 2025 · loan of about R1.8 billion",
+        "amount": "$100M",
+        "money": true,
+        "note": "For underserved micro, small and medium enterprises. Status unchanged at the IFC release of 18 September 2025, checked 22 December 2026.",
+        "text": "A loan that FNB will lend on to underserved small businesses in high-impact sectors that have long struggled to find finance.",
+        "by": [
+          "IFC",
+          "FirstRand Bank"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-firstrand-bank-partner-to-widen-access-to-finance-for-small-businesses-in-"
+      },
+      {
+        "cat": "multi",
+        "status": "Announced",
+        "tone": "active",
+        "name": "IFC and Balwin Properties",
+        "detail": "Release of 15 April 2025 · local-currency loan, about $58 million",
+        "amount": "R1bn",
+        "money": true,
+        "note": "16,468 homes at Mooikloof City, east of Pretoria",
+        "text": "Finances homes for lower-to-middle income buyers in EDGE Advanced certified apartments. It adds certified resource-efficient homes for families on modest incomes.",
+        "by": [
+          "IFC",
+          "Balwin Properties"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-invests-zar-1-billion-in-balwin-properties-to-support-quality-housing-in-south-africa"
+      },
+      {
+        "cat": "impact",
+        "status": "Invested",
+        "tone": "active",
+        "name": "Vertice MedTech, investment by Amethis, Proparco and ccap.ai",
+        "detail": "Completion announced 23 April 2026, Cape Town · Investors: Amethis, Proparco, ccap.ai and management · Amount not disclosed",
+        "amount": "",
+        "money": false,
+        "note": "Specialised medical devices that enable more than 7,000 surgeries a month",
+        "text": "Amethis, Proparco, ccap.ai and management completed their investment in Vertice MedTech, a leading independent distributor of specialised medical products in southern Africa, which also builds digital health software. Its devices enable more than 7,000 surgeries every month. It goes to health, one of the BASE standards.",
+        "by": [
+          "Amethis",
+          "Proparco",
+          "ccap.ai"
+        ],
+        "url": "https://amethis.com/en/amethis-proparco-ccap-ai-and-management-announce-the-acquisition-of-vertice-medtech-a-leading-independent-distributor-of-specialised-medical-products-in-southern-africa/"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Wildlife",
+        "figure": "$150M",
+        "money": false,
+        "label": "Wildlife Conservation Bond, March 2022",
+        "text": "Investors receive a success payment at maturity, in 2027, only if the black rhino population grows.",
+        "alt": "A black rhino in the Eastern Cape",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Wildlife-South-Africa-768x512.jpg"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Wildlife-South-Africa-300x200.jpg",
+        "ai": true
+      },
+      {
+        "name": "The Sun and Wind",
+        "figure": "8%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "Among the strongest solar and wind resources anywhere, on a grid still run mostly on coal.",
+        "alt": "Solar and wind farms in the Northern Cape",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-and-Wind-South-Africa-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-and-Wind-South-Africa-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Ground",
+        "figure": "7.3%",
+        "money": false,
+        "label": "Natural resource rents, share of GDP, 2021",
+        "text": "Platinum, gold, coal and manganese.",
+        "alt": "A platinum mine in the Bushveld",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Ground-South-Africa-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Ground-South-Africa-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "79.4%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Farms and rangeland across four-fifths of the country.",
+        "alt": "Vineyards in the Western Cape",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-South-Africa-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-South-Africa-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "64.7m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Nearly two in three live in cities.",
+        "alt": "Johannesburg at dusk",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-South-Africa-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-South-Africa-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "enterprises": {
+    "heading": "Already working in South Africa.",
+    "items": [
+      {
+        "standard": "Shelter",
+        "name": "Balwin Properties",
+        "text": "A property developer building homes for lower-to-middle income buyers. With an IFC loan of ZAR 1 billion it is building 16,468 units at Mooikloof City, east of Pretoria.",
+        "source": "IFC, 2025",
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-invests-zar-1-billion-in-balwin-properties-to-support-quality-housing-in-south-africa"
+      },
+      {
+        "standard": "Energy",
+        "name": "Kenhardt solar and battery project (Scatec)",
+        "text": "540 MW of solar with 225 MW / 1,140 MWh of battery storage, in commercial operation since December 2023. It delivers 150 MW of dispatchable power to Eskom every day from 5 am to 9:30 pm under a 20-year agreement.",
+        "source": "Scatec, 2023",
+        "url": "https://www.inderes.dk/en/releases/energising-tomorrow-scatec-ignites-one-of-the-worlds-largest-hybrid-solar-and-battery-project-in-south-africa"
+      },
+      {
+        "standard": "Education",
+        "name": "SPARK Schools",
+        "text": "A network of 26 affordable private schools serving more than 17,000 scholars, with monthly fees from about R3,000 for primary school.",
+        "source": "SPARK Schools, 2025",
+        "url": "https://www.sparkschools.co.za/post/private-schools-south-africa-affordable-quality"
+      },
+      {
+        "standard": "Health",
+        "name": "Biovac",
+        "text": "A Cape Town vaccine manufacturer that already makes routine paediatric vaccines. In April 2026 IFC and the EIB Group backed its new site, to make oral cholera vaccine first and then polio, pneumonia and meningitis vaccines, up to 30 to 40 million doses a year.",
+        "source": "IFC, 2026",
+        "url": "https://www.ifc.org/en/pressroom/2026/ifc-eib-group-and-european-commission-back-biovac"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "FNB (FirstRand Bank)",
+        "text": "Lends to micro, small and medium enterprises across South Africa, and will on-lend a US$100 million IFC loan to underserved small businesses in high-impact sectors.",
+        "source": "IFC, 2025",
+        "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-firstrand-bank-partner-to-widen-access-to-finance-for-small-businesses-in-"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 18.0,
+    "set_by": "Education",
+    "gap": "82%",
+    "gap_text": "Of South African children could not read for meaning by the end of primary school in 2021.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 79.1,
+      "display": "79.1%",
+      "note": "Not food insecure; 20.9% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ZA"
+    },
+    {
+      "name": "Water",
+      "value": 68.0,
+      "display": "68%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=ZA"
+    },
+    {
+      "name": "Shelter",
+      "value": 73.8,
+      "display": "73.8%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ZA"
+    },
+    {
+      "name": "Energy",
+      "value": 90.0,
+      "display": "90",
+      "note": "90% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ZA"
+    },
+    {
+      "name": "Education",
+      "value": 18.0,
+      "display": "18",
+      "note": "18% of children read a simple text by the end of primary school; 2021",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=ZA"
+    },
+    {
+      "name": "Health",
+      "value": 74.0,
+      "display": "74",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~ZAF"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 40.4,
+      "display": "40.4%",
+      "note": "Above US$8.30 a day; 59.6% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=ZA"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "$1bn plan to get South Africa’s passenger trains moving faster",
+      "highlight": "$1bn",
+      "url": "https://iol.co.za/business/2026-12-10-1bn-plan-to-get-south-africas-passenger-trains-moving-faster/",
+      "source": "IOL",
+      "dn": 156,
+      "dn_title": "South Africa signs US$1 billion NDB loan to renew passenger rail signalling",
+      "dn_figure": "US$1bn"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "1 Dec 2026",
+      "title": "African Development Bank Group approves up to US$250 million to accelerate green mobility and catalyse private investment",
+      "highlight": "US$250 million",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-approves-us250-99086",
+      "source": "African Development Bank",
+      "dn": 73,
+      "dn_title": "AfDB earmarks up to US$250 million for a green mobility facility across Africa",
+      "dn_figure": "US$250m"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "1 Dec 2026",
+      "title": "EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa",
+      "highlight": "€433 Million",
+      "url": "https://www.vodafone.com/news/newsroom/public-policy/eu-eib-expansion",
+      "source": "Vodafone",
+      "dn": 102,
+      "dn_title": "EIB and EU back Vodafone’s African networks with €433 million",
+      "dn_figure": "EUR 433m"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "26 Nov 2026",
+      "title": "European Investment Bank and IDC sign €300m minerals pact",
+      "highlight": "€300m",
+      "url": "https://www.ewn.co.za/2026/11/26/european-investment-bank-and-idc-sign-300m-minerals-pact",
+      "source": "EWN"
+    },
+    {
+      "date": "2026-11-11",
+      "label": "11 Nov 2026",
+      "title": "African Development Bank Approves USD 503.75 Million to Back South Africa’s Infrastructure Reforms",
+      "highlight": "USD 503.75 Million",
+      "url": "https://allafrica.com/stories/202611120387.html",
+      "source": "AfDB (allAfrica)"
+    },
+    {
+      "date": "2026-10-21",
+      "label": "21 Oct 2026",
+      "title": "MTBPS 2026: Treasury cuts 2026 growth forecast to 1.2%, unveils R5.1bn for GBV and temporary fuel relief",
+      "highlight": "R5.1bn",
+      "url": "https://www.ewn.co.za/2026/10/21/treasury-cuts-2026-growth-forecast-to-12-unveils-r51bn-for-gbv-and-temporary-fuel-relief",
+      "source": "Eyewitness News"
+    },
+    {
+      "date": "2026-10-21",
+      "label": "21 Oct 2026",
+      "title": "MTBPS 2026 | Land Bank’s guarantee prayers answered with R10bn",
+      "highlight": "R10bn",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-10-21-mtbps-2026-land-banks-guarantee-prayers-answered-with-r10bn/",
+      "source": "TimesLIVE"
+    },
+    {
+      "date": "2026-09-30",
+      "label": "30 Sep 2026",
+      "title": "Afreximbank DBSA facility bridges Southern Africa infrastructure gap",
+      "highlight": "",
+      "url": "https://furtherafrica.com/2026/09/30/afreximbank-dbsa-facility-bridges-southern-africa-infrastructure-gap/",
+      "source": "FurtherAfrica"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-08T04:28Z",
+  "reviewed": "2026-11-16T19:12Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/za.svg",
+      "alt": "The flag of South Africa: a green band that begins at the hoist in a V form and flows into a single horizontal band to the fly, edged in white against the chilli red above and the blue below, and in gold against the black triangle at the hoist",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The king protea",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/south-africa-protea.svg",
+      "alt": "A king protea in bloom, its crown of pointed bracts around a broad domed centre, on a stout stem with two leaves, engraved in gold on deep teal",
+      "source": "The Presidency, Republic of South Africa, 2026",
+      "url": "https://www.thepresidency.gov.za/national-symbols-0"
+    },
+    {
+      "kicker": "National animal",
+      "title": "The springbok",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/south-africa-springbok.svg",
+      "alt": "A springbok standing in profile, with its lyre-shaped horns and the dark band along its flank, engraved in gold on deep teal",
+      "source": "The Presidency, Republic of South Africa, 2026",
+      "url": "https://www.thepresidency.gov.za/national-symbols-0"
+    },
+    {
+      "kicker": "National bird",
+      "title": "The blue crane",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/south-africa-crane.svg",
+      "alt": "A blue crane standing in profile, its long wing plumes trailing almost to the ground, engraved in gold on deep teal",
+      "source": "The Presidency, Republic of South Africa, 2026",
+      "url": "https://www.thepresidency.gov.za/national-symbols-0"
+    },
+    {
+      "kicker": "1994",
+      "title": "27 April",
+      "mark": "27"
+    }
+  ],
+  "brief": {
+    "about": "The South Africa Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The South Africa Blueprint · In brief",
+    "heading": "Bond firsts for nature and infrastructure. Education furthest from reach.",
+    "text": "South Africa’s development draws on new kinds of bonds. On 23 March 2022 the World Bank priced the $150 million Rhino Bond, a first-of-its-kind, outcome-based instrument to help protect and increase black rhino populations; on 9 December 2025 the National Treasury announced R11.795 billion raised under South Africa’s first Infrastructure and Development Finance Bond. Of the BASE standards, energy stands nearest: 90% cook with clean fuels and technology (2024). Education is furthest from reach: 18% of children read a simple text by the end of primary school (2021). The Blueprint: finance built on South Africa’s sun and wind and its ground, raised through the bonds it already issues, could help every child read by the end of primary school.",
+    "link": {
+      "text": "The Data Room for South Africa",
+      "url": "https://perfectnations.com/blueprints/south-africa/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2022 (the $150 million Rhino Bond, priced on 23 March 2022, a first-of-its-kind, outcome-based instrument for black rhino populations)",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities"
+      },
+      {
+        "text": "National Treasury, 2025 (R11.795 billion raised under South Africa’s first Infrastructure and Development Finance Bond, announced on 9 December 2025)",
+        "url": "https://www.gov.za/news/media-statements/treasury-issues-south-africa%E2%80%99s-first-sovereign-infrastructure-and-development"
+      },
+      {
+        "text": "World Bank, 2024 (90% cook with clean fuels and technology)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ZA"
+      },
+      {
+        "text": "World Bank, 2021 (18% of children read a simple text by the end of primary school)",
+        "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=ZA"
+      }
+    ],
+    "checked": "2026-12-24"
+  }
+}

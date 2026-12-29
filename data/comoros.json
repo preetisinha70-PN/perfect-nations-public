@@ -1,0 +1,722 @@
+{
+ "nation": "Comoros",
+ "page_version": "1.0",
+ "updated": "2026-12-25",
+ "steward": {
+  "name": "Faiza Said Ali",
+  "role": "Nation Steward of Comoros"
+ },
+ "population": 882847,
+ "hero": {
+  "lead": "Three volcanic islands and 880,000 people in the Mozambique Channel, where citizens abroad send home a fifth of the economy and an IMF programme anchors the public finances.",
+  "stats": [
+   {
+    "value": "20.8%",
+    "label": "Remittances, share of GDP, 2023"
+   },
+   {
+    "value": "30.5%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "2.9%",
+    "label": "Growth projected for 2026, IMF"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From cyclone recovery to ports and power.",
+  "record": [
+   {
+    "value": "20.8%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2023",
+    "source": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=KM"
+   },
+   {
+    "value": "30.5%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/COM"
+   },
+   {
+    "value": "$43M",
+    "money": true,
+    "text": "Extended Credit Facility approved by the IMF in June 2023, which the IMF calls its first financing engagement with the Comoros since 2013",
+    "source": "IMF, 2023",
+    "url": "https://www.imf.org/en/News/Articles/2023/06/01/pr23194-comoros-imf-executive-board-approves-extended-credit-facility-arrangement-for-comoros"
+   },
+   {
+    "value": "$12.5M",
+    "money": true,
+    "text": "IDA grant to finish the Mtsangadjou to Foumbouni road after Cyclone Kenneth, July 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/07/07/safer-climate-resilient-roads-set-to-improve-lives-of-13-000-people-in-afe-comoros"
+   },
+   {
+    "value": "$57M",
+    "money": true,
+    "text": "IDA grant to accelerate sustainable and clean energy access, including clean cooking, 2026",
+    "source": "World Bank, 2026",
+    "url": "https://documents1.worldbank.org/curated/en/099040226025014292/pdf/P515127-ea5f4c20-7899-46dc-ae0a-ac9183b11aa6.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Shock Responsive and Resilient Social Safety Net Project",
+    "detail": "World Bank · P179291 · US$11M approved 29 June 2026 · first approved February 2023 with a US$30M grant",
+    "amount": "$11M",
+    "money": true,
+    "note": "Cash transfers for chronically poor and vulnerable households",
+    "text": "World Bank Finances One lists US$11 million for the Shock Responsive and Resilient Social Safety Net Project, approved on 29 June 2026. The project, first approved in February 2023 with a US$30 million grant, provides social cash transfers to chronically poor and vulnerable households to help them meet their immediate needs in the face of multiple crises; the 2023 grant was to benefit 40,000 households, an estimated 200,000 people. It serves the livelihood and food standards.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/Comoros"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT), Comoros",
+    "detail": "World Bank · IDA grant · Approved 4 May 2026 · SONELEC",
+    "amount": "$57M",
+    "money": true,
+    "note": "US$18.7 million for electricity and clean cooking access",
+    "text": "An IDA grant of US$57 million to accelerate access to sustainable, reliable and clean energy on Grande Comore, Anjouan and Mohéli, carried out through the national utility SONELEC. It strengthens and modernises the grid, supports about 42,000 new household connections with grid and off-grid solutions, and pilots scalable clean cooking solutions, where the energy standard is furthest from reach.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099040226025014292/pdf/P515127-ea5f4c20-7899-46dc-ae0a-ac9183b11aa6.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Accelerated Access to Water, Sanitation and Hygiene, multiphase programme",
+    "detail": "World Bank · IDA grant · SDR 21.1M · Approved 24 March 2026",
+    "amount": "$29M",
+    "money": true,
+    "note": "200,900 people, about 40,180 households, to gain new or improved services",
+    "text": "An IDA grant of SDR 21.1 million (US$29 million equivalent), the Comoros phase of a World Bank multiphase programme, to increase access to climate-resilient drinking water supply, sanitation and hygiene services and strengthen the governance of the sector. It serves the water standard and the sanitation measure of the shelter standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099032726095013869/pdf/BOSIB-231f80bd-fb76-4cda-b28d-dba0e351a6ba.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursing",
+    "tone": "active",
+    "name": "Extended Credit Facility, fifth review",
+    "detail": "IMF · Board review completed 11 February 2026",
+    "amount": "$4.9M",
+    "money": true,
+    "text": "The fifth review released SDR 3.56 million, about US$4.87 million, under the four-year arrangement approved in June 2023, bringing total disbursements under it to about US$28.62 million.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/02/11/pr-26045-comoros-imf-completes-5th-rev-under-ecf-arrang-and-concl-2025-art-iv-consult",
+    "note": "Arrangement total SDR 32.04 million, about $43 million"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Comprehensive Approach to Health System Strengthening, second additional financing",
+    "detail": "World Bank · IDA grant E6280-KM · SDR 7M · Approved 5 February 2026 · Signed 16 February 2026 · closing date 30 June 2026 in the agreement",
+    "amount": "$9.5M",
+    "money": true,
+    "note": "Health centres, health workers and community health",
+    "text": "A second additional IDA grant of SDR 7 million (US$9.5 million in World Bank Finances One), signed by the Union of the Comoros on 16 February 2026, for the Comprehensive Approach to Health System Strengthening Project. It aims to improve the use of quality primary health care, financing the rehabilitation of health centres, staff training, performance-based payments and community health, and strengthens the institutions behind primary care and outbreak response. It serves the health standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099021726102021643/pdf/P166013-0c4d1846-ca78-4af0-a0ab-4be07877a65d.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Nature-based climate action",
+    "detail": "Global Environment Facility · UNEP · DGEF · Launched 11 December 2025 · five years",
+    "amount": "$10M",
+    "money": true,
+    "note": "US$54 million in all, with US$44 million of co-financing from partners including the World Bank and AFD",
+    "text": "A US$10 million grant from the Global Environment Facility for a five-year project executed by the General Directorate of Environment and Forests with UNEP, to conserve watersheds, enhance freshwater availability and strengthen food security and livelihoods. An accelerator is to support 300 micro, small and medium enterprises with micro-finance tools, and the project aims to help safeguard 140,000 coastal residents.",
+    "by": [
+     "Global Environment Facility",
+     "UNEP"
+    ],
+    "url": "https://www.unep.org/news-and-stories/press-release/comoros-launches-new-us-54-million-initiative-scale-nature-based"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Post-Kenneth Recovery and Resilience, additional financing",
+    "detail": "IDA grant · additional financing · 7 July 2025",
+    "amount": "$12.5M",
+    "money": true,
+    "text": "Additional financing of US$12.5 million, an IDA grant, to rehabilitate 12 kilometres of climate-resilient roads and complete the Mtsangadjou to Foumbouni corridor, for 13,000 people in one of the most cyclone-affected regions of the Comoros.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/07/07/safer-climate-resilient-roads-set-to-improve-lives-of-13-000-people-in-afe-comoros",
+    "note": "12 kilometres of climate-resilient roads"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "National Water Resilience Project",
+    "detail": "IDA grant · SDR 11.4M · Approved 20 June 2024",
+    "amount": "$15M",
+    "money": true,
+    "text": "An IDA grant of SDR 11.4 million (US$15 million equivalent) to improve access to and maintenance for basic water supply services in Grand Moroni and strengthen the governance of the sector. It targets 84,500 direct beneficiaries for new or improved services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P504691",
+    "note": "Basic water supply for Grand Moroni; 84,500 direct beneficiaries"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Interisland Connectivity Project",
+    "detail": "IDA · Approved 20 March 2024",
+    "amount": "$5M",
+    "money": true,
+    "text": "Sea links between the islands.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179109"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Post-Kenneth Recovery and Resilience Project",
+    "detail": "World Bank · P171361 · IDA credit US$22.5M (maturity 40 years, grace 10 years) and IDA grant US$22.5M · Approved 18 December 2019",
+    "amount": "$45M",
+    "money": true,
+    "note": "Recovery after Cyclone Kenneth; scaled up with a US$12.5 million grant in July 2025",
+    "text": "An IDA credit and an IDA grant of US$22.5 million equivalent each, approved after Cyclone Kenneth struck the Comoros in April 2019, to support recovery and increase the disaster and climate resilience of select public and private infrastructure. Its housing reconstruction serves the shelter standard; in July 2025 the World Bank scaled the project up with additional financing for climate-resilient roads, shown on its own line.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/loans-credits/2019/12/18/comoros-post-kenneth-recovery-and-resilience-project"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Ensuring climate resilient water supplies in the Comoros Islands",
+    "detail": "Green Climate Fund · FP094 · UNDP · Approved 20 October 2018 · estimated completion 25 June 2027",
+    "amount": "$41.9M",
+    "money": true,
+    "note": "GCF grant shown as fully disbursed; US$60.8 million in all with co-financing",
+    "text": "A Green Climate Fund grant of US$41,919,808, with UNDP as accredited entity, to secure climate-resilient water supplies in the Comoros Islands; with US$18.8 million of co-financing, the project totals US$60.8 million. It serves the water standard.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp094"
+   },
+   {
+    "cat": "regional",
+    "status": "Launched",
+    "tone": "active",
+    "name": "Karthala Geothermal Exploration Project",
+    "detail": "African Development Bank · appraisal report P-KM-F00-003 · Launched in Moroni 2 July 2026 · three exploration wells",
+    "amount": "UA33.5M",
+    "money": true,
+    "note": "More than UA 33.5 million in all, financed mainly by the African Development Bank",
+    "text": "A project of more than 33.5 million units of account, financed mainly by the African Development Bank with contributions from the Government, UNDP and the Global Environment Facility, and the African Union, and led by the Bureau Géologique des Comores. It finances the drilling of three exploration wells to characterise the geothermal reservoir of the Karthala volcano, a 15-kilometre access road and water wells: a first step that could open the way to a first geothermal plant of 15 MW. It serves the energy standard, the one furthest from reach.",
+    "by": [
+     "African Development Bank",
+     "UNDP"
+    ],
+    "url": "https://www.undp.org/fr/node/593546"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Project to Support the Digitization of the Comorian Economy",
+    "detail": "African Development Fund €4.02M · Transition Support Facility €5.49M · Approved 30 September 2024 · total cost €22.53M",
+    "amount": "€9.51M",
+    "money": true,
+    "note": "A new data centre, a digital innovation incubator and e-services",
+    "text": "Financing of €9.51 million approved by the Board of the African Development Bank Group: €4.02 million from the African Development Fund and €5.49 million from the Transition Support Facility, for a project with a total cost of €22.53 million. It finances a new data centre and an upgraded secondary data centre, an incubator for digital innovation, a digital administration platform, e-services, a digital public payment system and digital training at the University of the Comoros. It serves the livelihood and education standards through the incubator and digital skills.",
+    "by": [
+     "African Development Bank"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/comoros-african-development-bank-grants-over-9-million-euros-digitizing-comorian-economy-74516"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Maritime Corridor and Regional Trade Facilitation Project (PACMFCR)",
+    "detail": "African Development Fund grant $133M · Transition Support Facility grant $2M · Approval announced 5 August 2024",
+    "amount": "$135M",
+    "money": true,
+    "note": "Ports of Moroni and Boingoma; US$137 million in the Bank Group’s release at the launch in Moroni, 27 October 2025",
+    "text": "A US$135 million package approved by the Board of Directors of the African Development Bank Group: a US$133 million grant from the African Development Fund and a US$2 million grant from the Transition Support Facility. It extends and modernises the ports of Moroni and Boingoma, develops a special economic zone for import and export logistics, modernises the customs administration and builds 10 fisheries product stores, with deep-freezing equipment for women’s cooperatives. It serves the livelihood and food standards through trade and local fisheries and agriculture value chains.",
+    "by": [
+     "African Development Bank"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-fund-grants-union-comoros-135-million-develop-its-ports-and-facilitate-regional-trade-73264"
+   },
+   {
+    "cat": "bilat",
+    "status": "Inaugurated",
+    "tone": "active",
+    "name": "Three solar plants with battery storage, Grande Comore, Anjouan and Mohéli",
+    "detail": "Abu Dhabi Fund for Development · implemented by Masdar · 12.86 MW, 4.05 MW and 3.1 MW · 16 MWh of storage · 6 September 2026",
+    "amount": "AED84.4M",
+    "money": true,
+    "note": "Around 17,500 households; about 13.3% of electricity demand",
+    "text": "Three solar photovoltaic plants of about 20 MW in all, 12.86 MW on Grande Comore, 4.05 MW on Anjouan and 3.1 MW on Mohéli, with battery storage of 16 MWh, financed by the Abu Dhabi Fund for Development at approximately AED84.4 million and implemented by Masdar. They are to meet the needs of around 17,500 households, with expected annual solar generation equal to approximately 13.3% of total electricity demand. They serve the energy standard, the one furthest from reach.",
+    "by": [
+     "Abu Dhabi Fund for Development",
+     "Masdar"
+    ],
+    "url": "https://masdar.ae/en/news/newsroom/president-of-comoros-inaugurates-uae-financed-solar-plants"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Support for Physical Education and Sport (PEPS 2)",
+    "detail": "AFD · grant · 26 June 2025 to 26 June 2028 · Ministry of National Education · PLAY International",
+    "amount": "€1.2M",
+    "money": true,
+    "note": "33,519 secondary pupils; 273 teachers trained",
+    "text": "A €1.2 million AFD grant to the Union of the Comoros, in cooperation with the Ministry of National Education and carried out with PLAY International, to give all secondary school pupils, girls and boys, access to quality, inclusive and safe physical education. It trains 20 students in inclusive physical education, 273 teachers of other subjects, 66 lower-secondary heads and 25 upper-secondary heads, and reaches 33,519 pupils with awareness sessions. It serves the education standard.",
+    "by": [
+     "AFD",
+     "PLAY International"
+    ],
+    "url": "https://www.afd.fr/fr/projets/appui-education-physique-et-sportive-peps-2"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Employment Facility, phase 2 (Facilité Emploi 2)",
+    "detail": "AFD · grant · 15 May 2025 to 15 May 2030 · Union of the Comoros",
+    "amount": "€5M",
+    "money": true,
+    "note": "Jobs for young people, women and rural areas",
+    "text": "A €5 million AFD grant to the Union of the Comoros to promote job creation and the professional integration of the most disadvantaged Comorians, particularly young people, women and people in rural areas, through close to twenty projects carried by the Facility. It serves the livelihood standard.",
+    "by": [
+     "AFD"
+    ],
+    "url": "https://www.afd.fr/fr/projets/projet-facilite-emploi-phase-2"
+   },
+   {
+    "cat": "bilat",
+    "status": "Inaugurated",
+    "tone": "active",
+    "name": "6.3 MW solar power plant, Moroni",
+    "detail": "Abu Dhabi Fund for Development · AED25.7M (US$7M) · inauguration announced 22 April 2025",
+    "amount": "AED25.7M",
+    "money": true,
+    "note": "US$7 million; for Moroni and nearby regions",
+    "text": "A 6.3-megawatt solar power plant funded by the Abu Dhabi Fund for Development with AED25.7 million (US$7 million) and inaugurated to serve Moroni, the capital, and nearby regions. It serves the energy standard, the one furthest from reach.",
+    "by": [
+     "Abu Dhabi Fund for Development"
+    ],
+    "url": "https://www.adfd.ae/en/media-center/news/comoros-inaugurates-63mw-solar-plant-funded-by-adfd-to-enhance-renewable-energy-access"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Primary health care improvement project (SUHA)",
+    "detail": "AFD · grant · 19 March 2024 to 19 March 2027 · French Red Cross with the Ministry of Health",
+    "amount": "€5M",
+    "money": true,
+    "note": "Adolescent girls and women first, with priority on Anjouan",
+    "text": "A €5 million AFD grant, carried out by the French Red Cross in partnership with the Ministry of Health and Social Protection, to improve access to health services for vulnerable people, above all adolescent girls and women, with priority on Anjouan. It upgrades health facilities and the basic package of primary care, and builds the skills of staff in sexual and reproductive health.",
+    "by": [
+     "AFD",
+     "French Red Cross"
+    ],
+    "url": "https://www.afd.fr/fr/projets/projet-amelioration-des-soins-de-sante-primaires-comores"
+   },
+   {
+    "cat": "bilat",
+    "status": "Active",
+    "tone": "active",
+    "name": "Hospital capacity and quality of care",
+    "detail": "AFD · grant · 18 June 2022 to 18 June 2029 · Ministry of Health · Expertise France",
+    "amount": "€29.5M",
+    "money": true,
+    "note": "Five hospitals and the School of Medicine and Public Health",
+    "text": "A €29.5 million AFD grant to the Ministry of Health and Social Protection to strengthen five hospitals (buildings, equipment, governance and the organisation of care), renovate and equip the School of Medicine and Public Health with new training programmes, and improve the steering of the national health system. It serves the health standard.",
+    "by": [
+     "AFD",
+     "Expertise France"
+    ],
+    "url": "https://www.afd.fr/fr/projets/amelioration-capacites-accueil-et-de-la-qualite-des-soins-de-sante-aux-comores"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$41.9M",
+    "money": true,
+    "title": "Climate-resilient water for three islands",
+    "text": "A Green Climate Fund grant, with UNDP, to write climate change into a new water code and build water supplies that hold through longer dry periods.",
+    "source": "Green Climate Fund, 2018",
+    "url": "https://www.greenclimate.fund/project/fp094"
+   },
+   {
+    "year": "2019",
+    "figure": "$45M",
+    "money": true,
+    "title": "Rebuilding after Cyclone Kenneth",
+    "text": "After the 2019 cyclone, an IDA credit and an IDA grant of $22.5M each, from the Crisis Response Window, to rebuild homes and coastal infrastructure.",
+    "source": "World Bank, 2019",
+    "url": "https://documents1.worldbank.org/curated/en/099114002162338647/pdf/P17136102aad7801c0a95406922f30bc7a8.pdf"
+   },
+   {
+    "year": "2023",
+    "figure": "$43M",
+    "money": true,
+    "title": "A four-year IMF programme",
+    "text": "An Extended Credit Facility that the IMF calls its first financing engagement with the Comoros since 2013, to make room for investment in people and infrastructure.",
+    "source": "IMF, 2023",
+    "url": "https://www.imf.org/en/News/Articles/2023/06/01/pr23194-comoros-imf-executive-board-approves-extended-credit-facility-arrangement-for-comoros"
+   },
+   {
+    "year": "2024",
+    "figure": "$135M",
+    "money": true,
+    "title": "Two ports for regional trade",
+    "text": "African Development Fund grants, the Bank Group’s largest ever package for the archipelago, to extend the ports of Moroni and Boingoma and modernise customs.",
+    "source": "African Development Bank, 2024",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-fund-grants-union-comoros-135-million-develop-its-ports-and-facilitate-regional-trade-73264"
+   },
+   {
+    "year": "2026",
+    "figure": "$57M",
+    "money": true,
+    "title": "Power and clean cooking for households",
+    "text": "An IDA grant, carried out by the utility SONELEC, to strengthen the grid, connect about 42,000 households and pilot clean cooking on Grande Comore, Anjouan and Mohéli.",
+    "source": "World Bank, 2026",
+    "url": "https://documents1.worldbank.org/curated/en/099040226025014292/pdf/P515127-ea5f4c20-7899-46dc-ae0a-ac9183b11aa6.pdf"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "20.8%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2023",
+    "text": "Comorians abroad send home a fifth of the economy every year: a flow steady enough to back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Diaspora-Comoros-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Diaspora-Comoros-300x224.jpg",
+    "alt": "The harbour of Moroni at dusk with travellers in the distance, Comoros"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "26.8%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2020",
+    "text": "Volcanic peaks, reefs and the coelacanth’s waters: a visitor economy still at its beginning.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Comoros-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Comoros-300x224.jpg",
+    "alt": "The Karthala volcano above forest, black lava shore and a coral reef, Comoros"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "78.9%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Vanilla, cloves and ylang-ylang: high-value harvests from a small land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Comoros-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Comoros-300x224.jpg",
+    "alt": "Vanilla vines, clove trees and ylang-ylang on green hills above the sea, Comoros"
+   },
+   {
+    "name": "The Forest",
+    "figure": "17.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Comoros-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Comoros-300x224.jpg",
+    "alt": "Misty montane rainforest on the ridges of Mohéli, Comoros"
+   },
+   {
+    "name": "The People",
+    "figure": "882,847",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "36.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-comoros-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-comoros-300x225.jpg",
+    "alt": "A street market in Moroni, Comoros, with fruit, spices and fabrics and the sea at the end of the street"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Comoros.",
+  "items": [
+   {
+    "standard": "Livelihood",
+    "name": "Union des Meck",
+    "text": "A mutualist network of savings and credit banks with 14 local branches across the three islands, and the largest microfinance provider in the Comoros, with 76% of the credit granted by the sector in 2023. Its “Coup de Pouce” product lets members borrow up to set limits without collateral.",
+    "source": "Banque Centrale des Comores, 2025",
+    "url": "https://banque-comores.km/uploads/Stratgie-Nationale-dInclusion-Financire-2025-2030.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Union des Sanduk d’Anjouan",
+    "text": "A union of 32 affiliated savings and credit banks on Anjouan, and the second microfinance network in the Comoros after the Union des Meck, with 16% of the credit granted by the sector in 2023.",
+    "source": "Financial Afrik, 2026",
+    "url": "https://financialafrik.com/2026/09/03/comores-le-reveil-bancaire-dun-archipel-de-la-zone-franc/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Dahari",
+    "text": "A Comorian non-profit on Anjouan that pays farmers to conserve and restore forest on their land: under five-year agreements, farmers receive cash transfers every six months through local micro-credit associations, sized to the area conserved. Thirty farmers signed the first agreements, and about 300 more are planned in a second phase, subject to funding.",
+    "source": "Darwin Initiative, 2024",
+    "url": "https://www.darwininitiative.org.uk/news/2024/09/19/farmers-commit-to-forest-conservation-in-comoros/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Vaniacom",
+    "text": "A vanilla processing company in Moroni, certified organic since 2000, that buys the beans of about 220 farmers on Grande Comore and Mohéli; 84 of them take part in a fair-trade programme whose bonus has been used to develop health insurance.",
+    "source": "Rapunzel, HAND IN HAND partner",
+    "url": "https://en.rapunzel.de/vaniacom.html"
+   },
+   {
+    "standard": "Food",
+    "name": "Hasselemani cooperative",
+    "text": "A cooperative of nearly forty farmers at Ntsinimwapanga, in the south of Grande Comore, that has begun producing maize seed to help build a national seed industry and strengthen food security, with the aim of 4 tonnes of seed from two hectares.",
+    "source": "United Nations in the Comoros, 2026",
+    "url": "https://comoros.un.org/sites/default/files/2026-04/Rapport%20Annuel%202025%20ONU%20Comores%20SD.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "89%",
+  "gap_text": "Of Comorians still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 20.3,
+   "display": "20.3%",
+   "note": "Not food insecure; 79.7% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KM"
+  },
+  {
+   "name": "Water",
+   "value": 85.1,
+   "display": "85.1%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=KM"
+  },
+  {
+   "name": "Shelter",
+   "value": 49.4,
+   "display": "49.4%",
+   "note": "Safely managed sanitation; 48.5% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KM"
+  },
+  {
+   "name": "Energy",
+   "value": 11.0,
+   "display": "11%",
+   "note": "11% cook with clean fuels and technology; 91.7% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KM"
+  },
+  {
+   "name": "Education",
+   "value": 14.0,
+   "display": "14",
+   "note": "14% of children read a simple text by the end of primary school; 2008, dated",
+   "source": "World Bank, 2008",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=KM"
+  },
+  {
+   "name": "Health",
+   "value": 52.0,
+   "display": "52",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~COM"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 53.9,
+   "display": "53.9%",
+   "note": "Above the national poverty line; 46.1% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KM"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-21",
+   "label": "21 Dec 2026",
+   "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+   "source": "World Bank",
+   "dn": 240,
+   "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+   "dn_figure": "$2.1bn",
+   "dn_an": 27
+  },
+  {
+   "date": "2026-09-06",
+   "label": "6 Sep 2026",
+   "title": "President of the Comoros H.E. Azali Assoumani inaugurates UAE-financed solar plants to strengthen energy security and support sustainable development",
+   "highlight": "",
+   "url": "https://www.adfd.ae/en/media-center/news/comoros-inaugurates-uae-financed-solar-plants",
+   "source": "Abu Dhabi Fund for Development"
+  },
+  {
+   "date": "2026-07-28",
+   "label": "28 Jul 2026",
+   "title": "African Development Fund Approves $3.48 million Grant to Boost Industrial and Trade Policy in Five African Countries",
+   "highlight": "$3.48 million",
+   "url": "https://www.afdb.org/en/news-and-events/african-development-fund-approves-348-million-grant-boost-industrial-and-trade-policy-five-african-countries-95805",
+   "source": "African Development Bank"
+  },
+  {
+   "date": "2026-06-11",
+   "label": "11 Jun 2026",
+   "title": "Signature d’une convention de financement d’un million de dollars entre l’AFD et les autorités comoriennes",
+   "title_en": "AFD and the Comorian authorities sign a US$1 million financing agreement",
+   "lang": "fr",
+   "highlight_en": "US$1 million",
+   "highlight": "un million de dollars",
+   "url": "https://www.habarizacomores.com/2026/06/signature-dune-convention-de.html",
+   "source": "HabarizaComores"
+  },
+  {
+   "date": "2026-05-04",
+   "label": "4 May 2026",
+   "title": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT) - Comoros (WB-P515127)",
+   "highlight": "",
+   "url": "https://ewsdata.rightsindevelopment.org/projects/p515127-accelerating-sustainable-and-clean-energy-access-t/",
+   "source": "Early Warning System (World Bank project record)"
+  },
+  {
+   "date": "2026-03-24",
+   "label": "24 Mar 2026",
+   "title": "Comoros - Accelerated Access to Water, Sanitation and Hygiene (WASH) MPA (WB-P514166)",
+   "highlight": "",
+   "url": "https://ewsdata.rightsindevelopment.org/projects/p514166-comoros-accelerated-access-to-water-sanitation/",
+   "source": "Early Warning System (World Bank project record)"
+  },
+  {
+   "date": "2026-02-12",
+   "label": "12 Feb 2026",
+   "title": "Signature de conventions de financement de 3 millions d’euros entre l’AFD et les Comores",
+   "title_en": "AFD and the Comoros sign €3 million in financing agreements",
+   "lang": "fr",
+   "highlight_en": "€3 million",
+   "highlight": "3 millions d’euros",
+   "url": "https://www.habarizacomores.com/2026/02/signature-de-conventions-de-financement.html",
+   "source": "HabarizaComores"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "IMF Executive Board Completes the Fifth Review Under the Extended Credit Facility Arrangement and Concludes the 2025 Article IV Consultation with the Union of the Comoros",
+   "highlight": "",
+   "url": "https://www.imf.org/en/news/articles/2026/02/11/pr-26045-comoros-imf-completes-5th-rev-under-ecf-arrang-and-concl-2025-art-iv-consult",
+   "source": "IMF",
+   "label": "11 Feb 2026"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-26T04:38Z",
+ "reviewed": "2026-12-16T09:43Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/km.svg",
+   "alt": "The flag of the Comoros: four horizontal bands of yellow, white, red and blue, with a green triangle at the hoist bearing a white crescent and four white stars",
+   "flag": true
+  },
+  {
+   "kicker": "Unité – Solidarité – Développement",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/comoros-crescent.svg",
+   "alt": "A crescent with four stars standing in a line, from the national flag, engraved in gold on deep teal",
+   "source": "Constitution of the Union of the Comoros, article 1, WIPO Lex, 2001",
+   "url": "https://www.wipo.int/wipolex/fr/legislation/details/8667"
+  },
+  {
+   "kicker": "1975",
+   "title": "6 July",
+   "mark": "6"
+  }
+ ],
+ "brief": {
+  "about": "The Comoros Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Comoros Blueprint · In brief",
+  "heading": "Partners keep returning. Energy still out of reach.",
+  "text": "The Comoros has drawn partners back: a four-year IMF programme in 2023, $135 million in 2024 for the ports of Moroni and Boingoma, the African Development Bank Group’s largest ever package for the archipelago, and a $57 million IDA grant for power and clean cooking in 2026. Basic drinking water reaches 85.1% (2024), yet 79.7% are moderately or severely food insecure (2023), and on 2008 data only 14% of children read a simple text by the end of primary school. Energy is furthest from reach: only 11% cook with clean fuels and technology (2024). The Blueprint: finance built on the flow from citizens abroad, 20.8% of GDP in 2023, can bring clean power and clean cooking to every home.",
+  "link": {
+   "text": "The Data Room for Comoros",
+   "url": "https://perfectnations.com/blueprints/comoros/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "IMF, 2023 (the four-year Extended Credit Facility)",
+    "url": "https://www.imf.org/en/News/Articles/2023/06/01/pr23194-comoros-imf-executive-board-approves-extended-credit-facility-arrangement-for-comoros"
+   },
+   {
+    "text": "African Development Bank, 2024 (the $135 million ports package, its largest ever for the archipelago)",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-fund-grants-union-comoros-135-million-develop-its-ports-and-facilitate-regional-trade-73264"
+   },
+   {
+    "text": "World Bank, 2026 (the $57 million ASCENT grant for power and clean cooking)",
+    "url": "https://documents1.worldbank.org/curated/en/099040226025014292/pdf/P515127-ea5f4c20-7899-46dc-ae0a-ac9183b11aa6.pdf"
+   },
+   {
+    "text": "World Bank, 2024 (clean cooking)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KM"
+   }
+  ],
+  "checked": "2026-12-07"
+ }
+}

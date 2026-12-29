@@ -1,0 +1,741 @@
+{
+  "nation": "Lesotho",
+  "page_version": "9.0",
+  "updated": "2026-12-23",
+  "steward": {
+    "name": "Thabo Mokoena",
+    "role": "Nation Steward of Lesotho"
+  },
+  "population": 2363325,
+  "hero": {
+    "lead": "A mountain kingdom of 2.36 million that sells about 780 million cubic metres of water a year to its neighbour; its budget of February 2026 put royalties for 2025/26 at M4.78 billion.",
+    "stats": [
+      {
+        "value": "M4.78bn",
+        "label": "Water royalties expected, 2025/26"
+      },
+      {
+        "value": "99.8%",
+        "label": "Renewable share of electricity output"
+      },
+      {
+        "value": "49.7%",
+        "label": "Below the national poverty line, 2017"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From highland water to debt relief.",
+    "record": [
+      {
+        "value": "M4.78bn",
+        "money": true,
+        "text": "Lesotho Highlands Water Project royalties expected for 2025/26, “exceptionally high”; M4.95 billion budgeted for 2026/27",
+        "source": "Budget Speech, 2026",
+        "url": "https://www.rsl.org.ls/sites/default/files/2026-02/2026-27%20Budget%20Speech%2018-02-2026%20.pdf"
+      },
+      {
+        "value": "M21.77bn",
+        "money": true,
+        "text": "Total public debt in May 2026, down 2.3 per cent in the month, 81.4 per cent of it external; the Bank’s Q4 2025 Quarterly Review put it at 52.9% of GDP at end December 2025",
+        "source": "Central Bank of Lesotho, 2026",
+        "url": "https://centralbank.org.ls/wp-content/uploads/Monthly-Economic-Review-May.pdf"
+      },
+      {
+        "value": "$364M",
+        "money": true,
+        "text": "U.S.–Lesotho health cooperation, five years from April 2026, signed December 2025",
+        "source": "Lesotho News Agency, 2025",
+        "url": "https://www.lena.gov.ls/lesotho-usa-sign-health-cooperation-mou/"
+      },
+      {
+        "value": "$78M",
+        "money": true,
+        "text": "Lesotho Lowlands Water Development Project, Phase II: water for about 115,000 people in Maputsoe and Hlotse",
+        "source": "World Bank, 2019",
+        "url": "https://www.worldbank.org/en/news/press-release/2019/05/17/new-world-bank-financing-to-provide-improved-water-supply-to-thousands-of-basotho-and-businesses"
+      },
+      {
+        "value": "$50M",
+        "money": true,
+        "text": "ASCENT–Lesotho: electricity for nearly 147,000 residents and businesses, 2026",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/27/world-bank-group-helps-lesotho-to-expand-energy-access-and-economic-opportunity-for-nearly-147-000-people"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Announced",
+        "tone": "pipeline",
+        "name": "Government of Lesotho bonds, 2026/27 issuance calendar",
+        "detail": "Issued by the Central Bank of Lesotho for the Government · Four auctions, 17 June 2026 to 17 March 2027 · Bonds due 2033, 2037 and 2041",
+        "amount": "M1.5bn",
+        "money": true,
+        "note": "A new seven-year bond of M600 million, with a M500 million reopening planned for December 2026",
+        "text": "The Central Bank of Lesotho, acting on behalf of the Government, plans M1.5 billion of bonds in 2026/27: a new seven-year bond of M600 million (17 June 2026), M200 million more of the 10.75% bond due 2041 (16 September 2026), a M500 million reopening of the seven-year bond (16 December 2026) and a new ten-year bond of M200 million (17 March 2027). The bonds help finance the budget that pays for schools, clinics and water.",
+        "by": [
+          "Government of Lesotho",
+          "Central Bank of Lesotho"
+        ],
+        "url": "https://centralbank.org.ls/wp-content/uploads/Bond-Issuance-Calendar_2026-27.pdf"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "Lesotho Highlands Water Project royalties",
+        "detail": "Treaty with South Africa · Water transfers · Fiscal year 2025/26",
+        "amount": "M4.78bn",
+        "money": true,
+        "note": "Expected for 2025/26; M4.95 billion budgeted for 2026/27",
+        "text": "Royalties paid by South Africa for about 780 million cubic metres of water a year transferred from the highlands. The Budget Speech of 18 February 2026 expects “exceptionally high” royalties of M4.78 billion to give 2025/26 a surplus, and budgets M4.95 billion for 2026/27. In March 2026 Lesotho called for new terms (News24).",
+        "by": [
+          "Government of Lesotho",
+          "Government of South Africa"
+        ],
+        "url": "https://www.rsl.org.ls/sites/default/files/2026-02/2026-27%20Budget%20Speech%2018-02-2026%20.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT–Lesotho)",
+        "detail": "Announced 27 May 2026 · IDA credit · Agreement signed, announced by the Government 19 June 2026",
+        "amount": "$50M",
+        "money": true,
+        "note": "Electricity for nearly 147,000 residents and businesses",
+        "text": "Extends grid connections across selected urban, peri-urban and rural areas, pilots off-grid solar and other renewable options, and supports utility reform, electrification planning and clean cooking. Household access to electricity rose from 7% in 2004 to 59% in 2024; universal access by 2030 needs more than 45,000 connections a year, against about 4,000 a year now.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/05/27/world-bank-group-helps-lesotho-to-expand-energy-access-and-economic-opportunity-for-nearly-147-000-people"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Lesotho Education Improvement Project",
+        "detail": "Approved 1 July 2024 · IDA credit",
+        "amount": "$20M",
+        "money": true,
+        "note": "189 classrooms, 48 laboratories, more than 100,000 students",
+        "text": "Builds 189 classrooms, 1,140 latrines, 48 laboratories and 10 workshops in targeted schools, and strengthens the teaching of foundational skills in the early primary grades. It also funds a national learning assessment in junior secondary school, where education sets Lesotho’s Coverage.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/world-bank-boosts-its-support-to-the-afe-education-sector-in-lesotho"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Competitiveness and Financial Inclusion Project",
+        "detail": "Announced 28 June 2022 · $45 million loan · $7.5 million Global Risk Financing Facility grant",
+        "amount": "$52.5M",
+        "money": true,
+        "note": "At least 500 entrepreneurs and SMEs, half of them owned by women",
+        "text": "Gives micro, small and medium enterprises better access to business services and finance, with a focus on women and young people, and digitalises government services to business. At least 15,000 small firms are to become more resilient to climate and other shocks.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/06/28/world-bank-approves-45-million-to-support-entrepreneurship-and-women-and-youth-owned-smes-in-lesotho"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Pathways to Sustainable Livelihoods Project",
+        "detail": "Approved June 2022 · Loan",
+        "amount": "$26.5M",
+        "money": true,
+        "note": "Livelihoods for poor households",
+        "text": "Makes selected social assistance programmes more efficient and fair, and digitalises the social protection system of the Ministry of Social Development. It helps poor and vulnerable households move from support into productive work.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2022/06/27/lesotho-world-bank-approves-a-26-5-million-loan-to-strengthen-the-livelihoods-of-the-most-vulnerable"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Nutrition and Health System Strengthening Project",
+        "detail": "Approved 25 June 2021 · $22 million IDA credit · $4.4 million grant",
+        "amount": "$26.4M",
+        "money": true,
+        "note": "Nutrition and primary care in high-stunting districts",
+        "text": "Funds community nutrition services where stunting is highest, village health workers who track children’s growth, and quality grants to every public and Christian Health Association of Lesotho facility. It carries the National Food and Nutrition Strategy.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2021/06/25/lesotho-to-strengthen-its-nutrition-and-health-system-with-world-bank-support"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Renewable Energy and Energy Access Project",
+        "detail": "Announced 30 January 2020 · $40 million IDA · $12.9 million Scaling Up Renewable Energy Program",
+        "amount": "$52.9M",
+        "money": true,
+        "note": "Mini-grids for up to 40 communities",
+        "text": "Upgrades the hydro mini-grid at Semonkong, extends the grid to the economic zones and builds mini-grids where they are the least-cost option. It also sets the legal and regulatory frame for private mini-grids.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2020/01/30/new-world-bank-funding-to-boost-lesothos-efforts-to-improve-electricity-access-to-thousands-of-basotho"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Lesotho Lowlands Water Development Project, Botha-Bothe region",
+        "detail": "Approved 11 December 2019 · Signed 22 September 2020 · Total cost $108.7 million",
+        "amount": "$30M",
+        "money": true,
+        "note": "Water for about 118,000 people",
+        "text": "New water delivery and treatment works, house connections and water points in the Botha-Bothe region. Co-financed with the Abu Dhabi Fund for Development, BADEA, the Kuwait Fund and the Saudi Fund for Development.",
+        "by": [
+          "OPEC Fund"
+        ],
+        "url": "https://opecfund.org/operations/list/lesotho-lowlands-water-development-project-botha-bothe-region"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Smallholder Agriculture Development Project II",
+        "detail": "Approved 30 May 2019 · $50 million IDA · $2 million Japan PHRD grant · Closing extended to 31 May 2027",
+        "amount": "$52M",
+        "money": true,
+        "note": "Farm incomes and household nutrition; 76.7% of the IDA credit disbursed by June 2026",
+        "text": "Matching grants for on-farm and post-harvest investment, training in climate-smart farming, and nutrition education for rural households. At least half of the farmers and agro-processors reached are to be women and young people.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2019/05/30/lesothos-efforts-towards-commercial-and-climate-resilient-agriculture-get-a-boost-with-52-million-financing"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Lesotho Lowlands Water Development Project, Phase II",
+        "detail": "Announced 17 May 2019 · IDA · Parallel financing from the EIB and the European Development Fund",
+        "amount": "$78M",
+        "money": true,
+        "note": "Water for about 115,000 people in Maputsoe and Hlotse",
+        "text": "Brings bulk water to the lowland towns of Maputsoe and Hlotse, their industry and the villages along the pipeline. The lowlands are where most Basotho live, and safely managed drinking water reaches 31.3% of citizens.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2019/05/17/new-world-bank-financing-to-provide-improved-water-supply-to-thousands-of-basotho-and-businesses"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Lesotho Tax Modernization Project, supplemental financing",
+        "detail": "African Development Fund loan · 2021 · Original project approved November 2017",
+        "amount": "$4.25M",
+        "money": true,
+        "note": "E-taxation, e-payment and e-invoicing",
+        "text": "Pays for e-taxation, e-payment and e-invoicing systems and links banks and mobile money providers to the Lesotho Revenue Authority. A broader tax base, reaching small businesses and the informal sector, is revenue the nation can spend on the BASE standards.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://www.zawya.com/en/press-release/lesotho-african-development-fund-extends-425-million-loan-to-modernize-tax-collection-boost-revenue-v2kmf9j4"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Lesotho Lowlands Water Supply Scheme",
+        "detail": "Signed 26 April 2019 · EIB loan €82 million · EU grant €41 million",
+        "amount": "€123M",
+        "money": true,
+        "note": "At least 300,000 direct beneficiaries, about 15% of the population",
+        "text": "River intakes, treatment works, pipelines, a pumping station and distribution networks, with small-scale sanitation and hygiene and a cut in water losses. The EIB and the EU cover more than 60% of the cost, alongside World Bank financing.",
+        "by": [
+          "European Investment Bank",
+          "European Union"
+        ],
+        "url": "https://www.eib.org/fr/press/all/2019-111-european-support-gives-lesotho-lowlands-improved-access-to-water"
+      },
+      {
+        "cat": "bilat",
+        "status": "Waived",
+        "tone": "granted",
+        "name": "Waiver of two Chinese interest-free loans",
+        "detail": "Protocol signed 9 April 2026 · Loans of 2011 and 2012, due by the end of 2024",
+        "amount": "M214.466M",
+        "money": true,
+        "note": "Debt relief on loans for the Manthabiseng Convention Centre and a mushroom project",
+        "text": "China waived two interest-free loans with a combined disbursed amount of M214.466 million, under its pledge to cancel such loans due by the end of 2024 for least developed African countries. The Minister of Finance called it crucial relief for the public debt, which carries Lesotho’s spending on schools, clinics and water.",
+        "by": [
+          "Government of China",
+          "Government of Lesotho"
+        ],
+        "url": "https://www.lena.gov.ls/lesotho-china-sign-protocol-on-waiving-partial-loans/"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "U.S.–Lesotho health cooperation memorandum of understanding",
+        "detail": "Signed December 2025 · Five years from April 2026",
+        "amount": "$364M",
+        "money": true,
+        "note": "Planned investment over five years (M6.18 billion)",
+        "text": "Aims to save lives and strengthen Lesotho’s health system over five years. The Budget Speech of February 2026 puts the U.S. disbursement at US$218 million (M3.5 billion) over five years from April 2026. Lesotho has passed the 95-95-95 HIV targets, at 97-97-99.",
+        "by": [
+          "U.S. Department of State",
+          "Government of Lesotho"
+        ],
+        "url": "https://www.lena.gov.ls/lesotho-usa-sign-health-cooperation-mou/"
+      },
+      {
+        "cat": "bilat",
+        "status": "Launched",
+        "tone": "active",
+        "name": "Metsi a Lesotho, rural water and sanitation programme",
+        "detail": "Launched 22 May 2024 · EU funding of €27 million (LSL 540 million) · With UNICEF",
+        "amount": "€27M",
+        "money": true,
+        "note": "Water and sanitation for 250 rural communities, 125 schools and 15 clinics",
+        "text": "Builds or rehabilitates water, sanitation and hygiene facilities, and systems to collect, treat, store and distribute water, in rural communities, schools and clinics, and supports ReNOKA, the national movement to restore land and water. UNICEF oversees the construction and refurbishment. Safely managed drinking water reaches 31.3% of citizens and safely managed sanitation 43.8%.",
+        "by": [
+          "European Union",
+          "Government of Lesotho",
+          "UNICEF"
+        ],
+        "url": "https://www.eeas.europa.eu/delegations/lesotho/lesotho-and-eu-launch-metsi-lesotho-programme-promoting-clean-water-and-sanitation-rural-areas_en"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Butha-Buthe drinking water system",
+        "detail": "Loan agreement announced 11 November 2021 · AED 73 million",
+        "amount": "$20M",
+        "money": true,
+        "note": "350 km of pipelines, 25 pumping stations, 42 tanks",
+        "text": "A barrier and intake on the Hololo River, a treatment plant and about 350 km of transmission and distribution lines for Butha-Buthe District and its industry, designed to supply the district to 2045. The Fund expects water-borne illness to fall by half.",
+        "by": [
+          "Abu Dhabi Fund for Development"
+        ],
+        "url": "https://www.adfd.ae/en/media-center/news/adfd-provides-aed73-million-to-finance-water-supply-system-in-lesotho"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2019",
+        "figure": "€82M",
+        "money": true,
+        "title": "European support for lowland water",
+        "text": "An EIB loan signed in Maseru, with a €41 million EU grant, for lowland water expected to help as many as 300,000 direct beneficiaries, some 15% of the population.",
+        "source": "European Investment Bank",
+        "url": "https://www.eib.org/en/press/all/2019-111-european-support-gives-lesotho-lowlands-improved-access-to-water"
+      },
+      {
+        "year": "2020",
+        "figure": "$49.1M",
+        "money": true,
+        "title": "IMF emergency support for COVID-19",
+        "text": "The IMF Executive Board approved about US$49.1 million under the Rapid Credit Facility and Rapid Financing Instrument, for urgent balance of payment needs from COVID-19.",
+        "source": "IMF",
+        "url": "https://www.imf.org/-/media/files/publications/cr/2020/english/1lsoea2020002.pdf"
+      },
+      {
+        "year": "2021",
+        "figure": "$86.72M",
+        "money": true,
+        "title": "Polihali Dam, financed across the border",
+        "text": "The AfDB Board approved a loan to co-finance the second phase of the Lesotho Highlands Water Project, with funds for a South African state entity to build Polihali Dam.",
+        "source": "African Development Bank",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/multinational-african-development-bank-approves-8672-million-loan-boost-water-security-and-socio-economic-development-south-africa-and-lesotho-46096"
+      },
+      {
+        "year": "2022",
+        "figure": "$45M",
+        "money": true,
+        "title": "Finance for small firms",
+        "text": "A World Bank loan approved to increase access to business support services and financial products for micro, small and medium enterprises, especially women and youth.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2022/06/28/-world-bank-approves-45-million-to-support-entrepreneurship-and-women-and-youth-owned-smes-in-lesotho"
+      },
+      {
+        "year": "2024",
+        "figure": "$20M",
+        "money": true,
+        "title": "Classrooms and foundational skills",
+        "text": "An IDA credit approved on 1 July 2024 for 189 classrooms, 1,140 latrines and 48 laboratories, and stronger teaching of foundational skills in the early primary grades.",
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/07/01/world-bank-boosts-its-support-to-the-afe-education-sector-in-lesotho"
+      },
+      {
+        "year": "2026",
+        "figure": "M214.466M",
+        "money": true,
+        "title": "China waives two loans",
+        "text": "A protocol signed in April 2026 waives two Chinese interest-free loans of 2011 and 2012, due by the end of 2024: “crucial relief” for Lesotho’s public debt.",
+        "source": "Lesotho News Agency",
+        "url": "https://www.lena.gov.ls/lesotho-china-sign-protocol-on-waiving-partial-loans/"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Highland Water",
+        "figure": "780M m³",
+        "money": false,
+        "label": "Supplied to South Africa a year",
+        "text": "Royalties of M4.78 billion expected for 2025/26, which the Budget Speech of February 2026 calls exceptionally high.",
+        "alt": "Katse Dam in the Maloti Mountains",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Highland-Water-Lesotho-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Highland-Water-Lesotho-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Clean Power",
+        "figure": "99.8%",
+        "money": false,
+        "label": "Renewable share of electricity output, 2021",
+        "text": "A grid run on water, with 60.6% of citizens connected.",
+        "alt": "The Muela hydropower station",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Power-Lesotho-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Power-Lesotho-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Mountains",
+        "figure": "92.9%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Rangeland for wool and mohair across almost all of the country.",
+        "alt": "Herders and sheep in the Maloti Mountains",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Mountains-Lesotho-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Mountains-Lesotho-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Diaspora",
+        "figure": "20.8%",
+        "money": false,
+        "label": "Remittances, share of GDP, 2025",
+        "text": "Income earned abroad and sent home: an asset, and a measure of the work missing at home.",
+        "alt": "A border post between Lesotho and South Africa",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Diaspora-Lesotho-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Diaspora-Lesotho-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "2.36m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Most live in the lowlands and foothills.",
+        "alt": "A street in Maseru",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Lesotho-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Lesotho-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-15",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "AI that reads TB X-rays",
+        "who": "Partners In Health Lesotho",
+        "status": "In use",
+        "text": "AI software reads patients’ chest X-rays and shows whether tuberculosis is likely in less than a minute, at seven rural health facilities in Lesotho.",
+        "figure": "7",
+        "label": "rural health facilities using the qTrack AI tool",
+        "source": "Partners In Health, 16 March 2026",
+        "url": "https://www.pih.org/article/6-tech-innovations-improving-tuberculosis-care"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Lesotho.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "Lema Agriventures",
+        "text": "Its Farmflex platform pairs sensors in hydroponic and aquaponic reservoirs with AI advice that helps smallholder farmers save water and raise yields, and has supported more than 160 clients; its founder is in the 2026 cohort of the Africa Prize for Engineering Innovation.",
+        "source": "Royal Academy of Engineering, 2026",
+        "url": "https://africaprize.raeng.org.uk/2026-cohort/mochesane-mpali/"
+      },
+      {
+        "standard": "Energy",
+        "name": "OnePower",
+        "text": "Builds and operates solar mini-grids in rural villages with its partner STG International, and reported eight village mini-grids with 1,560 connections, among them 1,260 households, 205 businesses, 28 schools and 4 clinics, in August 2026.",
+        "source": "GlobalGiving, 2026",
+        "url": "https://www.globalgiving.org/projects/stg-solar-minigrid-manufacturing-lesotho/reports/"
+      },
+      {
+        "standard": "Energy",
+        "name": "Mahleseli Energy",
+        "text": "Supplies and installs solar home systems with pay-as-you-go payment, making solar power affordable for households and small businesses, and works on rural water supply projects; a 2026 finalist of UNDP’s Growth Stage Impact Ventures programme.",
+        "source": "UNDP, 2026",
+        "url": "https://www.undp.org/lesotho/press-releases/growth-stage-basotho-ventures-shaping-tomorrows-sustainable-economy"
+      },
+      {
+        "standard": "Health",
+        "name": "Kick4Life",
+        "text": "A Maseru football club and charity, winner of a 2025 Laureus Sport for Good Award, whose programmes have given health education, counselling and voluntary testing to more than 25,000 young people, and which trains young people for work in its own restaurant and hotel.",
+        "source": "Laureus, 2025",
+        "url": "https://www.laureus.com/news/the-golden-goal-kick4life-receives-2025-laureus-sport-for-good-award"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Select Africa",
+        "text": "A microfinance institution lending to civil servants and other low-income earners in Lesotho, Eswatini and Malawi, for small businesses, farming, school costs and homes. Swedfund lent it up to US$15 million in September 2025.",
+        "source": "Swedfund, 2025",
+        "url": "https://www.swedfund.se/en/investments-and-projects/select-africa"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Pay Lesotho",
+        "text": "Provides secure, affordable and accessible digital payment solutions for individuals, small businesses and street vendors; a 2026 finalist of UNDP’s Growth Stage Impact Ventures programme.",
+        "source": "UNDP, 2026",
+        "url": "https://www.undp.org/lesotho/press-releases/growth-stage-basotho-ventures-shaping-tomorrows-sustainable-economy"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 3.1,
+    "set_by": "Education",
+    "gap": "97%",
+    "gap_text": "Of Basotho children could not read a simple text by the end of primary school, on 2016 data.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 38.4,
+      "display": "38.4%",
+      "note": "Not food insecure; 61.6% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=LS"
+    },
+    {
+      "name": "Water",
+      "value": 31.3,
+      "display": "31.3%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=LS"
+    },
+    {
+      "name": "Shelter",
+      "value": 43.8,
+      "display": "43.8%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LS"
+    },
+    {
+      "name": "Energy",
+      "value": 24.8,
+      "display": "24.8",
+      "note": "About 248 kWh of electricity a person a year, against the Living Line of 1,000; 58% cook with clean fuels (2024)",
+      "source": "Ember, 2024",
+      "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    },
+    {
+      "name": "Education",
+      "value": 3.1,
+      "display": "3.1",
+      "note": "3.1% of children read a simple text by the end of primary school; 2016, dated",
+      "source": "World Bank, 2016",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=LS"
+    },
+    {
+      "name": "Health",
+      "value": 55.0,
+      "display": "55",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~LSO"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 43.2,
+      "display": "43.2%",
+      "note": "Above US$4.20 a day; 56.8% live below it, dated",
+      "source": "World Bank, 2017",
+      "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=LS"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec 2026",
+      "title": "World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa",
+      "source": "World Bank",
+      "dn": 240,
+      "dn_title": "World Bank launches US$2.1 billion SPARK programme for primary health care in ten nations",
+      "dn_figure": "$2.1bn",
+      "dn_an": 27
+    },
+    {
+      "date": "2026-10-14",
+      "label": "14 Oct 2026",
+      "title": "Lesotho : un accord avec l’ALSF pour mieux négocier ses grands contrats",
+      "title_en": "Lesotho: an agreement with the ALSF to negotiate its major contracts better",
+      "lang": "fr",
+      "highlight": "",
+      "url": "https://www.financialafrik.com/2026/10/14/lesotho-un-accord-avec-lalsf-pour-mieux-negocier-ses-grands-contrats/",
+      "source": "Financial Afrik"
+    },
+    {
+      "date": "2026-06-21",
+      "label": "21 Jun 2026",
+      "title": "Lesotho signs M900 million World Bank deal covering electricity, skills and nutrition",
+      "highlight": "M900 million",
+      "url": "https://lesothotribune.co.ls/lesotho-signs-m900-million-world-bank-deal-covering-electricity-skills-and-nutrition/",
+      "source": "Lesotho Tribune"
+    },
+    {
+      "date": "2026-05-27",
+      "label": "27 May 2026",
+      "title": "World Bank Group Helps Lesotho to Expand Energy Access and Economic Opportunity for Nearly 147,000 People",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/05/27/world-bank-group-helps-lesotho-to-expand-energy-access-and-economic-opportunity-for-nearly-147-000-people",
+      "source": "World Bank"
+    },
+    {
+      "date": "2026-04-09",
+      "label": "9 Apr 2026",
+      "title": "Lesotho, China sign protocol on waiving partial loans",
+      "highlight": "",
+      "url": "https://www.lena.gov.ls/lesotho-china-sign-protocol-on-waiving-partial-loans",
+      "source": "Lesotho News Agency"
+    },
+    {
+      "date": "2026-03-28",
+      "label": "28 Mar 2026",
+      "title": "Lesotho wants new deal from SA for its water",
+      "highlight": "",
+      "url": "https://www.news24.com/business/climate-future/news/lesotho-wants-new-deal-from-sa-for-its-water-20260328-0437",
+      "source": "News24"
+    },
+    {
+      "date": "2025-12-14",
+      "label": "14 Dec 2025",
+      "title": "U.S., Lesotho Sign $364 Million Health Deal Aimed at Ending Aid Dependency",
+      "highlight": "$364 Million",
+      "url": "https://lesothotribune.co.ls/u-s-lesotho-sign-364-million-health-deal-aimed-at-ending-aid-dependency/",
+      "source": "Lesotho Tribune"
+    },
+    {
+      "date": "2024-07-01",
+      "label": "1 Jul 2024",
+      "title": "World Bank approves USD 20m for education",
+      "highlight": "USD 20m",
+      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P500587",
+      "source": "World Bank"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-03T04:19Z",
+  "reviewed": "2026-11-23T07:31Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ls.svg",
+      "alt": "The flag of Lesotho: horizontal bands of blue, white and green, the white band the widest, with a black mokorotlo, the Basotho hat, at the centre",
+      "flag": true
+    },
+    {
+      "kicker": "National symbol",
+      "title": "The Basotho hat",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/lesotho-mokorotlo.svg",
+      "alt": "A mokorotlo, the Basotho hat: a cone of woven grass with a flared brim, crowned by its knotted topknot, engraved in gold on deep teal",
+      "source": "Government of Lesotho, 2024",
+      "url": "https://www.gov.ls/about-lesotho/"
+    },
+    {
+      "kicker": "Khotso, Pula, Nala",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/lesotho-rain.svg",
+      "alt": "Rain falling from a cloud on three ripe ears of grain, for the motto “Peace, Rain, Prosperity”, engraved in gold on deep teal",
+      "source": "Government of Lesotho, 2026",
+      "url": "https://www.gov.ls/history/in-the-lead-up-to-lesothos-60th-years-independence-celebration-citizens-recognised-the-countrys-sustained-adherence-to-democratic-principles-constitutional-governance-and-peaceful-transitions-of/"
+    },
+    {
+      "kicker": "1966",
+      "title": "4 October",
+      "mark": "4"
+    }
+  ],
+  "brief": {
+    "about": "The Lesotho Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Lesotho Blueprint · In brief",
+    "heading": "Highland water pays royalties. Education still out of reach.",
+    "text": "Lesotho finances its development with partners and its own water: the EIB signed an €82 million loan in 2019, with a €41 million EU grant, for lowland water; in 2021 the African Development Bank approved $86.72 million to co-finance the Lesotho Highlands Water Project’s second phase; in 2026 China waived two loans totalling M214.466 million. Safely managed drinking water reaches 31.3% and safely managed sanitation 43.8% (both 2024). Education is furthest from reach: 97% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2016 data). The Blueprint: highland water royalties can finance the classrooms and teaching that close it.",
+    "link": {
+      "text": "The Data Room for Lesotho",
+      "url": "https://perfectnations.com/blueprints/lesotho/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "European Investment Bank, 2019 (€82 million loan signed with the Minister of Finance, with a €41 million EU grant, for water in the lowlands)",
+        "url": "https://www.eib.org/en/press/all/2019-111-european-support-gives-lesotho-lowlands-improved-access-to-water"
+      },
+      {
+        "text": "African Development Bank, 2021 ($86.72 million loan approved to co-finance the second phase of the Lesotho Highlands Water Project)",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/multinational-african-development-bank-approves-8672-million-loan-boost-water-security-and-socio-economic-development-south-africa-and-lesotho-46096"
+      },
+      {
+        "text": "Lesotho News Agency, 2026 (two Chinese interest-free loans with a total disbursed amount of M214.466 million waived)",
+        "url": "https://www.lena.gov.ls/lesotho-china-sign-protocol-on-waiving-partial-loans/"
+      },
+      {
+        "text": "World Bank, Lesotho Learning Poverty Brief, 2024 (97% of children in learning poverty, on National Learning Assessment data of 2016)",
+        "url": "https://documents1.worldbank.org/curated/en/099062624142030567/pdf/P1792091430ab20641adce14af4431415e4.pdf"
+      }
+    ],
+    "checked": "2026-12-15"
+  }
+}

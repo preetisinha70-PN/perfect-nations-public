@@ -1,0 +1,560 @@
+{
+ "nation": "Japan",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Aiko Tanaka",
+  "role": "Nation Steward of Japan"
+ },
+ "population": 123366734,
+ "hero": {
+  "lead": "A nation of 123 million whose government plans ¥183.8 trillion of bond issuance in fiscal 2026, whose public debt is twice its economy, and whose forests cover two thirds of its land.",
+  "stats": [
+   {
+    "value": "204.8%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "¥183.8tn",
+    "label": "Government bond issuance plan, fiscal 2026"
+   },
+   {
+    "value": "68.3%",
+    "label": "Of the land under forest, 2024"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From Tokyo’s green bonds to transition bonds.",
+  "record": [
+   {
+    "value": "¥183.8tn",
+    "money": false,
+    "text": "Government bond issuance planned for fiscal 2026, as revised on 3 June 2026 for the supplementary budget, up 3.1 trillion yen from the initial plan of 180.7 trillion yen",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/debt_management/plan/issuanceplan260603.pdf"
+   },
+   {
+    "value": "¥1,323.4tn",
+    "money": false,
+    "text": "Central government debt (government bonds, borrowings and financing bills) outstanding at 30 September 2026, published 10 November 2026; 1,346.7 trillion yen at the end of June 2026",
+    "source": "Ministry of Finance, 2026",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/gbb/e202609.html"
+   },
+   {
+    "value": "204.8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/JPN"
+   },
+   {
+    "value": "0.7%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/JPN"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "JASSO social bonds, fiscal 2026",
+    "detail": "Japan Student Services Organization · 83rd, 84th and 85th series, ¥30bn each, two-year · 85th series priced 21 October 2026, issued 9 November 2026, coupon 1.961%, due 20 November 2028",
+    "amount": "¥90bn",
+    "money": true,
+    "note": "Every JASSO bond since the 52nd series is issued as a social bond; FILP agency bonds of ¥120bn are planned for fiscal 2026",
+    "text": "Social bonds of the Japan Student Services Organization, the independent administrative agency that mainly offers scholarship programmes to students. Since the 72nd series its bonds follow its Social Finance Framework, with a second-party opinion from Japan Credit Rating Agency. Its scholarships help students meet the cost of study, which serves the education standard.",
+    "by": [
+     "Japan Student Services Organization"
+    ],
+    "url": "https://www.jasso.go.jp/en/about/ir/__icsFiles/afieldfile/2026/11/05/gakuseisien_hakkojisseki_en.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "5-Year Japan Climate Transition Bonds (6)",
+    "detail": "Ministry of Finance · auctioned 2 November 2026 · issued 4 November 2026 · due 20 September 2031 · coupon 2.2% · competitive bids ¥959.9bn",
+    "amount": "¥249.8bn",
+    "money": true,
+    "note": "Issued under the fiscal 2026 JGB issuance plan; five-year and ten-year Climate Transition Bonds were also auctioned on 25 May and 24 August 2026",
+    "text": "The sixth issue of five-year Japan Climate Transition Bonds, sovereign bonds issued under the Japan Climate Transition Bond Framework, revised in June 2025, with a published list of potential allocation projects for fiscal 2026. They finance the Government’s green transformation (GX) investment toward a decarbonised economy, which bears on the energy standard.",
+    "by": [
+     "Government of Japan",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261102.htm"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "5-Year Japan Climate Transition Bonds (4)",
+    "detail": "Ministry of Finance · auctioned 26 January 2026 · issued 27 January 2026 · due 20 December 2030 · coupon 1.6% · highest accepted yield 1.684%",
+    "amount": "299.9 billion yen",
+    "money": true,
+    "note": "Amount of bids accepted, as the Ministry of Finance gives it. Added to the refinancing wall on 23 December 2026, not on record before",
+    "text": "The fourth issue of five-year Japan Climate Transition Bonds, sovereign bonds issued under the Japan Climate Transition Bond Framework. They finance the Government’s green transformation (GX) investment toward a decarbonised economy, which bears on the energy standard.",
+    "by": [
+     "Government of Japan",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20260126.htm"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "5-Year Japan Climate Transition Bonds (3)",
+    "detail": "Ministry of Finance · auctioned 15 July 2025 · issued 16 July 2025 · due 20 June 2030 · coupon 1.0% · highest accepted yield 1.098%",
+    "amount": "299.8 billion yen",
+    "money": true,
+    "note": "Amount of bids accepted, as the Ministry of Finance gives it. Added to the refinancing wall on 23 December 2026, not on record before",
+    "text": "The third issue of five-year Japan Climate Transition Bonds, sovereign bonds issued under the Japan Climate Transition Bond Framework. They finance the Government’s green transformation (GX) investment toward a decarbonised economy, which bears on the energy standard.",
+    "by": [
+     "Government of Japan",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20250715.htm"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "5-Year Japan Climate Transition Bonds (2)",
+    "detail": "Ministry of Finance · auctioned 18 July 2024 · issued 19 July 2024 · due 20 June 2029 · coupon 0.5% · highest accepted yield 0.595%",
+    "amount": "349.6 billion yen",
+    "money": true,
+    "note": "Amount of bids accepted at the first auction. The issue was reopened on 29 January 2025 (issued 30 January 2025, due 20 June 2029, coupon 0.5%), with 349.8 billion yen accepted, named here and not added in: https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20250129.htm. Added to the refinancing wall on 23 December 2026, not on record before",
+    "text": "The second issue of five-year Japan Climate Transition Bonds, sovereign bonds issued under the Japan Climate Transition Bond Framework. They finance the Government’s green transformation (GX) investment toward a decarbonised economy, which bears on the energy standard.",
+    "by": [
+     "Government of Japan",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20240718.htm"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "5-Year Japan Climate Transition Bonds (1)",
+    "detail": "Ministry of Finance · auctioned 27 February 2024 · issued 28 February 2024 · due 20 December 2028 · coupon 0.3% · highest accepted yield 0.339%",
+    "amount": "799.8 billion yen",
+    "money": true,
+    "note": "Amount of bids accepted, as the Ministry of Finance gives it; competitive bids 2,714.5 billion yen. The first five-year Climate Transition Bonds. Added to the refinancing wall on 23 December 2026, not on record before",
+    "text": "The first issue of five-year Japan Climate Transition Bonds, sovereign bonds issued under the Japan Climate Transition Bond Framework. They finance the Government’s green transformation (GX) investment toward a decarbonised economy, which bears on the energy standard.",
+    "by": [
+     "Government of Japan",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20240227.htm"
+   },
+   {
+    "cat": "govt",
+    "status": "Budgeted",
+    "tone": "annual",
+    "name": "Fiscal Investment and Loan Program, fiscal 2026",
+    "detail": "Ministry of Finance · FILP plan for fiscal 2026 · up ¥6.8tn on fiscal 2025 · education ¥838.3bn · housing ¥708.4bn · welfare and medical care ¥440.5bn · SMEs and micro enterprises ¥1,933.6bn",
+    "amount": "¥19.0tn",
+    "money": true,
+    "note": "Most of the increase supports the Japan-U.S. Strategic Investment Initiative: overseas investments and loans of ¥10,393.0bn",
+    "text": "The programme of long-term public loans and investment for fiscal 2026 totals ¥19,018.0 billion, an increase of ¥6.8 trillion on fiscal 2025. Within it, education receives ¥838.3 billion, housing ¥708.4 billion, welfare and medical care ¥440.5 billion and small, medium and micro enterprises ¥1,933.6 billion, which serve the education, shelter, health and livelihood standards.",
+    "by": [
+     "Ministry of Finance"
+    ],
+    "url": "https://www.mof.go.jp/english/policy/filp/filp_report/FILP_overview2026.pdf"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "",
+    "money": false,
+    "title": "Japan’s first local green bonds",
+    "text": "In fiscal 2017 the Tokyo Metropolitan Government issued Tokyo Green Bonds and became the first local government in Japan to issue green bonds.",
+    "source": "Tokyo Metropolitan Government",
+    "url": "https://www.zaimu.metro.tokyo.lg.jp/documents/d/zaimu/gbimpactreport20231002_en"
+   },
+   {
+    "year": "2018",
+    "figure": "¥30.0bn",
+    "money": true,
+    "title": "Social bonds for student scholarships",
+    "text": "On 7 September 2018 the Japan Student Services Organization issued its 52nd bond, a ¥30.0 billion social bond, to fund part of its scholarship loans to students.",
+    "source": "Japan Student Services Organization",
+    "url": "https://www.jasso.go.jp/en/about/ir/__icsFiles/afieldfile/2021/03/25/2018_impact_report_en.pdf"
+   },
+   {
+    "year": "2019",
+    "figure": "",
+    "money": false,
+    "title": "Green bonds for housing loans",
+    "text": "In January 2019 the Japan Housing Finance Agency issued Japan’s first green bond for funding housing loans; by 2025 its green bonds totalled 1.3 trillion yen.",
+    "source": "Japan Housing Finance Agency",
+    "url": "https://www.jhf.go.jp/files/topics/8305_ext_99_0.pdf"
+   },
+   {
+    "year": "2024",
+    "figure": "¥799.5bn",
+    "money": true,
+    "title": "The world’s first sovereign transition bonds",
+    "text": "On 14 February 2024 Japan auctioned its first 10-year Climate Transition Bonds, the world’s first sovereign transition bonds: 799.5 billion yen at a 0.7% coupon.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/topics/JapanClimateTransitionBonds/Climate_Transition_Bond_Impact_Report_FY2023_Allocation_Report_FY2024_eng.pdf"
+   },
+   {
+    "year": "2026",
+    "figure": "¥249.8bn",
+    "money": true,
+    "title": "The sixth five-year transition bond",
+    "text": "On 2 November 2026 Issue No. 6 of the 5-year Climate Transition JGBs was auctioned at a 2.2% coupon: 249.8 billion yen accepted from bids of 959.9 billion yen.",
+    "source": "Ministry of Finance",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261102.htm"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "68.3%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest across two thirds of the land: timber, water and carbon in a crowded nation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-japan-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-forest-japan-300x225.jpg",
+    "alt": "An old forest of tall Japanese cedar and cypress on misty mountain slopes in central Japan, with moss and a clear stream below"
+   },
+   {
+    "name": "The People",
+    "figure": "123.4m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "11.2% are under fifteen: an ageing nation whose people hold one of the world’s great stores of savings.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-japan-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-japan-300x225.jpg",
+    "alt": "A wide avenue of golden ginkgo trees in autumn in central Tokyo, Japan, with low modern buildings and a broad pavement in early-morning light"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "3,437 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-japan-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-japan-300x225.jpg",
+    "alt": "A clear mountain river running over pale boulders through a green valley in the Japanese Alps, below forested slopes and high rocky peaks"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "21.1%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "A fifth of the power renewable, with offshore wind and geothermal still to come.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-japan-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-japan-300x225.jpg",
+    "alt": "A geothermal power plant releasing white steam in the green volcanic mountains of Kyushu, Japan, with power lines running down the valley"
+   },
+   {
+    "name": "The Land",
+    "figure": "364,569 km²",
+    "money": false,
+    "label": "Land area, 2023",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-land-japan-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-land-japan-300x225.jpg",
+    "alt": "Terraced rice fields of young green rice on a hillside in the countryside of central Japan, with traditional farmhouses and forested mountains beyond"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-12",
+  "items": [
+   {
+    "standard": "Water",
+    "name": "AI leak surveys for water pipes",
+    "who": "Nagaoka City Water Bureau, Niigata",
+    "status": "Under way",
+    "text": "Since fiscal 2023, AI reads signals sent from a satellite and reflected from the ground to tell tap water from other water, narrowing each leak search to a 100m radius.",
+    "figure": "2,400km",
+    "label": "of water pipes across the city",
+    "source": "Niigata Prefecture, 6 February 2024",
+    "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/395455.pdf"
+   },
+   {
+    "standard": "Education",
+    "name": "Generative AI pilot schools",
+    "who": "Ministry of Education, Culture, Sports, Science and Technology",
+    "status": "Pilot",
+    "text": "Since fiscal 2024, pupils in pilot schools use generative AI in class: it suggests fixes to their English essays, helps write Python code and offers new viewpoints.",
+    "figure": "33",
+    "label": "pilot schools for educational use, fiscal 2026",
+    "source": "Ministry of Education, Culture, Sports, Science and Technology, 30 June 2026",
+    "url": "https://www.mext.go.jp/content/20260630-mxt_shuukyo01-000050664_2.pdf"
+   },
+   {
+    "standard": "Health",
+    "name": "AI questionnaires before a hospital visit",
+    "who": "Murakami General Hospital, Niigata Koseiren",
+    "status": "In use",
+    "text": "Since April 2021 an AI questionnaire has replaced paper forms: patients answer it on a tablet in the hospital, or on their own smartphone at home before a visit.",
+    "source": "Niigata Prefecture, 20 June 2025",
+    "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/465443.pdf"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Japan.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Second Harvest Japan",
+    "text": "Japan’s first food bank, a certified non-profit that collects donated food and passes it to people in need through its own pantries and 472 partner organisations; in 2024 it handled 1,318,744 kg of donated food, equal to 2,491,155 meals, for 1.03 million people, and in July 2026 it was one of the first four food banks certified by the Consumer Affairs Agency.",
+    "source": "Second Harvest Japan, annual report 2024",
+    "url": "https://2hj.org/wp/wp-content/themes/2hj/pdf/2hj_AR_Numbers_2024.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Kuradashi",
+    "text": "A company founded in 2014 that buys surplus food and goods from manufacturers before their best-by dates and sells them online at a discount, giving a portion of proceeds to social causes; since January 2025 it also offers a logistics service with over 150 partner warehouses to cut food loss in supply chains.",
+    "source": "Zenbird, 2025",
+    "url": "https://zenbird.media/kuradashi-expands-logistics-services-to-tackle-food-loss-in-supply-chains/"
+   },
+   {
+    "standard": "Water",
+    "name": "WOTA",
+    "text": "A company founded in 2014 that builds small-scale decentralised systems to regenerate and reuse household wastewater; after the 2024 Noto Peninsula earthquake it deployed 100 WOTA BOX units and 207 handwashing stands, supporting 89% of evacuation centres with prolonged water outages and 68 medical and welfare facilities.",
+    "source": "WOTA, 2026",
+    "url": "https://wota.co.jp/en/news-260101/"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Homedoor",
+    "text": "A certified non-profit in Osaka working to end homelessness, which runs a shelter of 42 rooms in two buildings and HUBchari, a bike-share service at about 700 locations that gives work to people experiencing homelessness; it has supported the lives of more than 7,000 people and given employment support to more than 500.",
+    "source": "Homedoor and Docomo Bike Share, 2026",
+    "url": "https://prtimes.jp/main/html/rd/p/000000031.000016497.html"
+   },
+   {
+    "standard": "Education",
+    "name": "Katariba",
+    "text": "A certified non-profit founded in 2001 that provides learning opportunities and support to children who do not attend school, including Room K, an online programme run with participating municipalities and public funding; in October 2025 it agreed a pilot with The Nippon Foundation and four local governments to reduce non-attendance.",
+    "source": "The Nippon Foundation, 2025",
+    "url": "https://en.nippon-foundation.or.jp/news/articles/2025/20251006-109455.html"
+   },
+   {
+    "standard": "Health",
+    "name": "Florence",
+    "text": "One of Japan’s largest certified non-profits in child welfare, whose main revenue is its own business income: its home-visit care for sick children, with 150,000 cases to date and no serious accident, serves 34 cities and 23 wards around Tokyo from April 2026, and it also runs medical day care and a children’s food outreach programme.",
+    "source": "Florence, 2026",
+    "url": "https://resemom.jp/release/prtimes/20260401/177001.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Ory Laboratory (OryLab)",
+    "text": "A company that makes OriHime avatar robots and runs DAWN, a café in Nihonbashi, Tokyo, where people with severe disabilities or intractable diseases who have difficulty going out serve customers by operating the robots remotely; in 2025 it trained people facing mobility challenges in Aarhus, Denmark, as pilots.",
+    "source": "OryLab, 2025",
+    "url": "https://orylab.com/the-first-overseas-store-opens-in-aarhus-denmark-en/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "5.8%",
+  "gap_text": "Of people in Japan are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 94.2,
+   "display": "94.2%",
+   "note": "Not food insecure; 5.8% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=JP"
+  },
+  {
+   "name": "Water",
+   "value": 98.7,
+   "display": "98.7%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=JP"
+  },
+  {
+   "name": "Shelter",
+   "value": 98.0,
+   "display": "98%",
+   "note": "City dwellers outside slums; 2% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=JP"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=JP"
+  },
+  {
+   "name": "Education",
+   "value": 96.4,
+   "display": "96.4",
+   "note": "96.4% of children read a simple text by the end of primary school; 2019, dated",
+   "source": "World Bank, 2019",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=JP"
+  },
+  {
+   "name": "Health",
+   "value": 86.0,
+   "display": "86",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~JPN"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 96.7,
+   "display": "96.7%",
+   "note": "Above US$8.30 a day; 3.3% live below it, dated",
+   "source": "World Bank, 2020",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=JP"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-02",
+   "label": "2 Nov 2026",
+   "title": "Auction Result of 5-Year Climate Transition JGBs on November 2, 2026",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261102.htm",
+   "source": "Ministry of Finance, Japan"
+  },
+  {
+   "date": "2026-08-24",
+   "label": "24 Aug 2026",
+   "title": "Auction Result of 10-year Climate Transition JGBs on August 24, 2026",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20260824.htm",
+   "source": "Ministry of Finance, Japan"
+  },
+  {
+   "date": "2026-06-05",
+   "label": "5 Jun 2026",
+   "title": "Japan Enacts 3.1-T.-Yen Extra Budget for FY 2026",
+   "highlight": "3.1-T.-Yen",
+   "url": "https://www.nippon.com/en/news/yjj2026060500100/",
+   "source": "Nippon.com (Jiji Press)"
+  },
+  {
+   "date": "2026-05-25",
+   "label": "25 May 2026",
+   "title": "Auction Result of 5-year Climate Transition JGBs on May 25, 2026",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20260525.htm",
+   "source": "Ministry of Finance, Japan"
+  },
+  {
+   "date": "2026-03-13",
+   "label": "13 Mar 2026",
+   "title": "Auction Result of 10-year Climate Transition JGBs on March 13, 2026",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20260313.htm",
+   "source": "Ministry of Finance, Japan"
+  },
+  {
+   "date": "2026-01-26",
+   "label": "26 Jan 2026",
+   "title": "Auction Result of 5-Year Climate Transition JGBs on January 26, 2026",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20260126.htm",
+   "source": "Ministry of Finance, Japan"
+  },
+  {
+   "date": "2025-12-26",
+   "title": "Highlights of FY2026 Debt Management Policy",
+   "highlight": "",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/debt_management/plan/highlight251226.pdf",
+   "source": "Ministry of Finance, Japan",
+   "label": "26 Dec 2025"
+  },
+  {
+   "date": "2025-12-16",
+   "label": "16 Dec 2025",
+   "title": "Diet Enacts 18.3-T.-Yen Extra Budget for Stimulus Package",
+   "highlight": "18.3-T.-Yen",
+   "url": "https://www.nippon.com/en/news/yjj2025121600785",
+   "source": "Nippon.com (Jiji Press)"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T04:32Z",
+ "reviewed": "2026-11-18T19:27Z",
+ "symbols": [
+  {
+   "kicker": "Hinomaru",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/jp.svg",
+   "alt": "The flag of Japan: white, with a deep red disc, the rising sun, at the centre",
+   "flag": true
+  },
+  {
+   "kicker": "Emblem of the Government",
+   "title": "The 5-7 paulownia",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/japan-paulownia.svg",
+   "alt": "The 5-7 paulownia: three leaves beneath three flower stalks, seven blossoms on the centre stalk and five on each side stalk, engraved in gold on deep teal",
+   "source": "Cabinet Office of Japan, 2026",
+   "url": "https://www.geihinkan.go.jp/en/kyoto/kiri_no_ma/"
+  },
+  {
+   "kicker": "1960",
+   "title": "23 February",
+   "mark": "23"
+  }
+ ],
+ "brief": {
+  "about": "The Japan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Japan Blueprint · In brief",
+  "heading": "The world’s first sovereign transition bonds. Food still out of reach.",
+  "text": "On 14 February 2024 Japan auctioned the world’s first sovereign transition bonds, ¥799.5 billion over ten years at 0.7%, against competitive bids of ¥2,321.2 billion; on 2 November 2026 a sixth five-year issue drew bids of ¥959.9 billion for ¥249.8 billion; and in fiscal 2018 the Japan Student Services Organization issued three ¥30.0 billion social bonds for scholarship loans. Everyone has electricity and clean cooking fuels, and 98.7% have safely managed drinking water (2024). Food is furthest from reach: 94.2% are not food insecure (2023), so 5.8% are moderately or severely food insecure. The Blueprint: finance built on Japan’s forests, fresh water, land and people can bring food security to every household.",
+  "link": {
+   "text": "The Data Room for Japan",
+   "url": "https://perfectnations.com/blueprints/japan/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance, 2024 (the world’s first sovereign transition bonds: 10-year Climate Transition Bonds auctioned on 14 February 2024, 799.5 billion yen accepted at a 0.7% coupon, competitive bids of 2,321.2 billion yen)",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/topics/JapanClimateTransitionBonds/Climate_Transition_Bond_Impact_Report_FY2023_Allocation_Report_FY2024_eng.pdf"
+   },
+   {
+    "text": "Ministry of Finance, 2026 (5-year Climate Transition JGBs, Issue No. 6, auctioned on 2 November 2026: competitive bids of 959.9 billion yen, 249.8 billion yen accepted)",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261102.htm"
+   },
+   {
+    "text": "Japan Student Services Organization, 2018 (social bonds of fiscal 2018: the 52nd, 53rd and 54th series, ¥30.0 billion each, for scholarship loans)",
+    "url": "https://www.jasso.go.jp/en/about/ir/__icsFiles/afieldfile/2021/03/25/2018_impact_report_en.pdf"
+   },
+   {
+    "text": "FAO, 2023 (moderate or severe food insecurity: 5.8%)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=JP"
+   }
+  ],
+  "checked": "2026-12-12"
+ }
+}

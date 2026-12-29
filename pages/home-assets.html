@@ -1,0 +1,351 @@
+<!-- ===========================================================================
+PERFECT NATIONS - ABOUT - 01 ASSETS: SOVEREIGN ASSETS, THE CUP - v9.0 LIGHT - 2026-11-10
+v9.0: light reading sections, Earthrise accents (the Steward-General, 10 Nov 2026).
+v8.3:fewer words, the Steward-General, 9 Nov 2026: one headline, one line; the World Bank total (US$1,152 trillion,
+146 nations, 2018) and the sources move into a Read more under the five cards (the 64% stays on the People card).
+v8.2: the eyebrow reads Assets - The cup - Sovereign Assets: the cup is the symbol for Assets (the Steward-General,
+9 Nov 2026).
+v8.1 (About v11.0, homepage v10.0): the section moves from the homepage to the About page (written in by
+tools/build_about.py, under What we do); the gold chip 01 is read as "Back to What we do", as on Capital
+and Solutions. Nothing else changes.
+v8.0: the Steward-General's decisions of 8 Nov 2026 (evening): the steps are Assets, Capital, Solutions,
+so this is step 01, Assets; and no images for the assets (the only images on Perfect Nations are the
+nation portraits). The five cards are typographic: number, gold figure, name, one line; People carries a
+bar filled to 64 per cent. "Counts" becomes "values".
+Part of the one-file homepage (pages/home.html, built by tools/build_home.py). Root id pn-assets.
+v7.0: the Steward-General's request of 8 Nov 2026: "make the top 5 assets more like what are generally
+the most valuable assets of a nation". The five famous places become the five greatest asset classes,
+in the World Bank's own wealth accounts, each with one sourced figure in gold:
+  01 People: 64% of the wealth of nations, 2018 (human capital; CWON 2021, press release 27 Oct 2021)
+  02 Infrastructure: a quarter of global wealth, 2014 (produced capital; CWON 2018, press release 31 Jan 2018,
+     "produced capital accounts for a quarter of wealth")
+  03 Land, farms and forests: 23% of the wealth of low-income nations, 2018 (renewable natural capital;
+     CWON 2021 press release)
+  04 Minerals and energy: people are only 34% of the wealth of nations heavily dependent on fossil fuels
+     (CWON 2021 press release)
+  05 Ocean and coast: mangroves' value for coastal flood protection, over US$547 billion in 2018
+     (CWON 2021 press release)
+  Lead: US$1,152 trillion, the wealth of 146 nations in 2018 (CWON 2021, chapter 3, main messages).
+(v7.0, the same day, was step 02 Count, after a Govern step that was then dropped.)
+Laptops: People large on the left, four beside it. Phones: People across the full width, then two by two.
+v6.0 (8 Nov 2026): five world assets (the Congo Basin, Mosi-oa-Tunya, the Okavango, the Namib, the
+Great Migration) as one calm grid.
+=========================================================================== -->
+<style>
+#pn-assets{
+  --er:#0B3D45; --er2:#0F4C5C; --er3:#082A30;
+  --iv:#F5F1E8; --tm:rgba(245,241,232,.84); --td:rgba(245,241,232,.62); --hair:rgba(245,241,232,.16);
+  --g:#E3C258; --gs:#F0D68F; --onacc:#1A140C;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  position:relative; isolation:isolate;
+  width:100vw; margin-left:calc(50% - 50vw);
+  overflow-x:hidden; overflow-x:clip;
+  padding:clamp(30px,5vh,56px) 0 clamp(28px,4.6vh,52px);
+  box-sizing:border-box; color:var(--iv); font-family:var(--bd); line-height:1.5;
+  background:
+    radial-gradient(50% 60% at 100% 0%, rgba(110,200,196,.12) 0%, transparent 70%),
+    linear-gradient(180deg,var(--er2) 0%,var(--er) 40%,var(--er3) 100%);
+}
+#pn-assets *,#pn-assets *::before,#pn-assets *::after{ box-sizing:border-box; }
+.elementor-widget-html:has(#pn-assets),
+.elementor-widget:has(#pn-assets),
+.e-con-inner:has(#pn-assets),
+.e-con:has(#pn-assets){
+  padding-top:0 !important; padding-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+#pn-assets h2,#pn-assets h3,#pn-assets p{ text-shadow:none !important; }
+#pn-assets .pna-in{ width:100%; max-width:1240px; margin:0 auto; padding:0 clamp(18px,4vw,48px); }
+
+/* the head */
+#pn-assets .pna-head{ display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:14px clamp(28px,4vw,64px); align-items:end; }
+#pn-assets .pna-eb{
+  display:flex; align-items:center; gap:12px; margin:0;
+  font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.3em; text-transform:uppercase; color:var(--tm);
+}
+#pn-assets .pna-ch{
+  display:inline-flex; align-items:center; justify-content:center; flex:none; width:32px; height:32px; border-radius:50%;
+  border:1.5px solid var(--g); color:var(--g) !important; text-decoration:none !important;
+  font-family:var(--hd); font-size:.76rem; font-weight:700; letter-spacing:.02em; line-height:1;
+  transition:background .2s ease, color .2s ease;
+}
+#pn-assets .pna-ch:hover{ background:var(--g); color:var(--onacc) !important; }
+#pn-assets .pna-ch:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+#pn-assets .pna-eb b{ font-weight:700; color:var(--g); }
+#pn-assets h2.pna-h2{
+  margin:14px 0 0; max-width:none; font-family:var(--hd); font-weight:600; text-transform:none;
+  font-size:clamp(2.3rem,4.2vw,4rem); line-height:.93; letter-spacing:-.025em; color:var(--iv) !important; text-wrap:balance;
+}
+#pn-assets .pna-lead{ margin:0; max-width:46ch; font-size:clamp(1rem,1.25vw,1.14rem); line-height:1.55; color:var(--tm); }
+#pn-assets .pna-lead b{ font-weight:600; color:var(--iv); }
+
+/* the five assets */
+#pn-assets .pna-grid{
+  display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto auto;
+  gap:clamp(12px,1.4vw,18px); margin:clamp(20px,3vh,30px) 0 0; padding:0; list-style:none;
+}
+#pn-assets .pna-c{
+  position:relative; display:flex; flex-direction:column; margin:0; overflow:hidden;
+  border-radius:16px; background:var(--er3); border:1px solid var(--hair);
+  box-shadow:0 18px 40px rgba(0,0,0,.24);
+}
+#pn-assets .pna-c:first-child{ grid-row:1 / 3; }
+#pn-assets .pna-ph{ position:relative; display:block; aspect-ratio:16/8; overflow:hidden; background:var(--tint,linear-gradient(160deg,#2E6E5A,#0B3D45)); }
+#pn-assets .pna-c:first-child .pna-ph{ aspect-ratio:auto; flex:1 1 auto; min-height:260px; }
+#pn-assets .pna-ph img{
+  position:absolute; inset:0; display:block; width:100% !important; height:100% !important; max-width:none !important;
+  object-fit:cover; transition:transform 1.2s cubic-bezier(.22,1,.36,1);
+}
+#pn-assets .pna-c:hover .pna-ph img{ transform:scale(1.045); }
+#pn-assets .pna-n{
+  position:absolute; left:12px; top:12px; z-index:2; display:inline-flex; align-items:center; justify-content:center;
+  min-width:30px; height:24px; padding:0 8px; border-radius:999px; background:rgba(8,42,48,.86); border:1px solid rgba(227,194,88,.6);
+  font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.08em; color:var(--g);
+}
+#pn-assets .pna-b{ padding:12px 16px 14px; }
+#pn-assets .pna-c:first-child .pna-b{ padding:16px 20px 18px; }
+#pn-assets h3.pna-h3{ margin:0; font-family:var(--hd); font-weight:600; font-size:clamp(1.25rem,1.6vw,1.5rem); line-height:1.05; letter-spacing:-.01em; color:var(--iv) !important; text-transform:none; }
+#pn-assets .pna-c:first-child h3.pna-h3{ font-size:clamp(1.6rem,2.4vw,2.2rem); }
+#pn-assets .pna-p{ margin:5px 0 0; font-size:.94rem; line-height:1.42; color:var(--tm); }
+#pn-assets .pna-c:first-child .pna-p{ font-size:clamp(1rem,1.2vw,1.1rem); }
+#pn-assets .pna-w{ display:block; margin-top:8px; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--td); }
+
+#pn-assets .pna-foot{ margin:clamp(18px,2.8vh,26px) 0 0; }
+#pn-assets .pna-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:14px; min-height:44px;
+  padding:13px 26px 11px; border-radius:999px; text-decoration:none !important;
+  font-family:var(--hd); font-size:.74rem; font-weight:700; letter-spacing:.19em; text-transform:uppercase;
+  background:var(--g); color:var(--onacc) !important; border:1px solid var(--g); box-shadow:0 12px 30px rgba(227,194,88,.26);
+  transition:transform .22s ease, background .22s ease;
+}
+#pn-assets .pna-btn::after{ content:"\2192"; font-family:Arial,sans-serif; font-size:1rem; letter-spacing:0; transition:transform .3s cubic-bezier(.22,1,.36,1); }
+#pn-assets .pna-btn:hover{ transform:translateY(-2px); background:var(--gs); }
+#pn-assets .pna-btn:hover::after{ transform:translateX(6px); }
+#pn-assets .pna-btn:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+
+@media (prefers-reduced-motion:no-preference){
+  #pn-assets.is-armed .pna-c{ opacity:0; transform:translateY(18px); }
+  #pn-assets.is-in .pna-c{ opacity:1; transform:none; transition:opacity .7s ease, transform .8s cubic-bezier(.22,1,.36,1); transition-delay:calc(var(--i) * .1s); }
+}
+
+@media (max-width:899px){
+  #pn-assets .pna-head{ grid-template-columns:minmax(0,1fr); }
+  #pn-assets .pna-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; }
+  #pn-assets .pna-c:first-child{ grid-row:auto; grid-column:1 / -1; }
+  #pn-assets .pna-c:first-child .pna-ph{ aspect-ratio:16/9; flex:none; min-height:0; }
+}
+@media (max-width:760px){
+  #pn-assets{ padding:26px 0 26px; }
+  #pn-assets .pna-in{ padding:0 18px; }
+  #pn-assets .pna-eb{ font-size:.64rem; letter-spacing:.22em; gap:10px; }
+  #pn-assets .pna-ch{ width:28px; height:28px; font-size:.68rem; }
+  #pn-assets h2.pna-h2{ margin-top:10px; font-size:clamp(2.1rem,9.8vw,2.7rem); }
+  #pn-assets .pna-lead{ font-size:.98rem; line-height:1.5; }
+  #pn-assets .pna-grid{ gap:10px; margin-top:16px; }
+  #pn-assets .pna-b{ padding:9px 11px 11px; }
+  #pn-assets .pna-c:first-child .pna-b{ padding:12px 14px 14px; }
+  #pn-assets h3.pna-h3{ font-size:1.08rem; }
+  #pn-assets .pna-c:first-child h3.pna-h3{ font-size:1.5rem; }
+  #pn-assets .pna-p{ font-size:.84rem; line-height:1.36; }
+  #pn-assets .pna-c:first-child .pna-p{ font-size:.96rem; }
+  #pn-assets .pna-w{ margin-top:6px; font-size:.56rem; letter-spacing:.14em; }
+  #pn-assets .pna-n{ left:8px; top:8px; height:22px; min-width:26px; font-size:.62rem; }
+  #pn-assets .pna-foot{ margin-top:16px; }
+  #pn-assets .pna-btn{ width:100%; }
+}
+@media (prefers-reduced-motion:reduce){
+  #pn-assets *{ transition:none !important; animation:none !important; }
+}
+/* v7.0: the figure on each card, and the sources */
+#pn-assets .pna-fig{ margin:0 0 4px; display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 8px; }
+#pn-assets .pna-fig b{ font-family:var(--hd); font-weight:600; font-size:clamp(1.6rem,2.2vw,2.1rem); line-height:1; letter-spacing:-.02em; color:var(--g); }
+#pn-assets .pna-c:first-child .pna-fig b{ font-size:clamp(2.6rem,4.4vw,4rem); }
+#pn-assets .pna-fig span{ font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--td); }
+#pn-assets .pna-srcs{ margin:12px 0 0; font-size:.78rem; line-height:1.45; color:var(--td); }
+#pn-assets .pna-srcs a{ color:var(--tm) !important; text-decoration:none !important; border-bottom:1px solid var(--hair); }
+#pn-assets .pna-srcs a:hover{ color:var(--g) !important; border-color:var(--g); }
+#pn-assets .pna-srcs a:focus-visible{ outline:2px solid var(--gs); outline-offset:2px; }
+@media (max-width:760px){
+  #pn-assets .pna-fig b{ font-size:1.4rem; }
+  #pn-assets .pna-c:first-child .pna-fig b{ font-size:2.6rem; }
+  #pn-assets .pna-fig span{ font-size:.56rem; letter-spacing:.1em; }
+  #pn-assets .pna-srcs{ font-size:.7rem; }
+}
+/* v8.0: no images. The five assets are typographic cards: number, figure, name, line */
+#pn-assets .pna-c{
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(227,194,88,.10) 0%, rgba(227,194,88,0) 60%),
+    linear-gradient(165deg,rgba(18,88,106,.55) 0%,var(--er3) 70%);
+  border-color:rgba(227,194,88,.22);
+}
+#pn-assets .pna-c::before{ content:""; position:absolute; left:0; right:0; top:0; height:2px; background:linear-gradient(90deg,var(--g),rgba(227,194,88,0) 80%); }
+#pn-assets .pna-b{ position:relative; display:flex; flex-direction:column; flex:1 1 auto; padding:16px 18px 18px; }
+#pn-assets .pna-c:first-child .pna-b{ justify-content:flex-end; padding:22px 26px 26px; }
+#pn-assets .pna-n{ position:static; align-self:flex-start; margin:0 0 auto; }
+#pn-assets .pna-fig{ margin-top:22px; }
+#pn-assets .pna-c:first-child .pna-fig b{ font-size:clamp(4.6rem,9vw,8.4rem); letter-spacing:-.04em; }
+#pn-assets .pna-bar{ display:block; height:8px; margin:12px 0 2px; border-radius:99px; background:rgba(245,241,232,.12); overflow:hidden; }
+#pn-assets .pna-bar i{ display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,#D4AF37,#FBE391); }
+@media (prefers-reduced-motion:no-preference){
+  #pn-assets.is-armed .pna-bar i{ transform:scaleX(0); transform-origin:left center; }
+  #pn-assets.is-in .pna-bar i{ transform:none; transition:transform 1.6s cubic-bezier(.22,1,.36,1) .5s; }
+}
+@media (max-width:899px){
+  #pn-assets .pna-c:first-child .pna-fig b{ font-size:clamp(3.6rem,16vw,5rem); }
+}
+@media (max-width:760px){
+  #pn-assets .pna-b{ padding:11px 12px 13px; }
+  #pn-assets .pna-c:first-child .pna-b{ padding:14px 16px 16px; }
+  #pn-assets .pna-fig{ margin-top:12px; }
+  #pn-assets .pna-c:first-child .pna-fig b{ font-size:3.6rem; }
+  #pn-assets .pna-n{ height:22px; min-width:26px; font-size:.62rem; }
+}
+/* v8.3: Read more, the detail one click away */
+#pn-assets details.pna-rm{ margin:12px 0 0; }
+#pn-assets .pna-rm summary{
+  display:inline-flex; align-items:center; gap:9px; min-height:40px; cursor:pointer; list-style:none;
+  font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--g);
+}
+#pn-assets .pna-rm summary::-webkit-details-marker{ display:none; }
+#pn-assets .pna-rm summary::before{
+  content:"+"; display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; border-radius:50%;
+  border:1px solid rgba(227,194,88,.6); font-family:Arial,sans-serif; font-size:.9rem; font-weight:400; letter-spacing:0; line-height:1;
+}
+#pn-assets .pna-rm[open] summary::before{ content:"\2212"; }
+#pn-assets .pna-rm summary:hover{ color:var(--gs); }
+#pn-assets .pna-rm summary:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; border-radius:4px; }
+#pn-assets .pna-rm > p{ margin:2px 0 0; max-width:72ch; font-size:.9rem; line-height:1.5; color:var(--tm); }
+#pn-assets .pna-rm > p b{ font-weight:600; color:var(--iv); }
+#pn-assets .pna-rm .pna-srcs{ margin-top:6px; }
+#pn-assets details.pna-rm + .pna-foot{ margin-top:10px; }
+@media (max-width:760px){
+  #pn-assets .pna-rm > p{ font-size:.84rem; }
+}
+
+/* ---------- v9.0 LIGHT (the Steward-General, 10 Nov 2026: "the site is a little dark and heavy to read ...
+   make sections the lighter colour with the Earthrise for the accents"). A paper ground and white cards with
+   ink type; Earthrise for the headline, the numbers and the People card, which stays an Earthrise card, the
+   key figure of the band; terracotta for the eyebrow; gold only for the button and money (a deep gold on light). */
+#pn-assets{
+  --iv:#0B3D45; --tm:#34464A; --td:#5C696C; --hair:rgba(16,38,43,.13);
+  color:#10262B;
+  background:
+    radial-gradient(48% 60% at 96% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 70%),
+    radial-gradient(40% 60% at 0% 100%, rgba(11,61,69,.06) 0%, rgba(11,61,69,0) 70%),
+    linear-gradient(180deg,#FBF8F1 0%,#F6EFE0 100%);
+}
+#pn-assets .pna-eb,#pn-assets .pna-eb b{ color:#8A3A22; }
+#pn-assets .pna-ch{ border-color:rgba(11,61,69,.6); color:#0B3D45 !important; }
+#pn-assets .pna-ch:hover{ background:#0B3D45; color:#F5F1E8 !important; }
+#pn-assets .pna-ch:focus-visible{ outline-color:#0B3D45; }
+#pn-assets .pna-c{
+  background:#FFFDF8; border-color:rgba(16,38,43,.12);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 10px 26px rgba(16,38,43,.08);
+}
+#pn-assets .pna-c::before{ background:linear-gradient(90deg,#0B3D45,rgba(11,61,69,0) 80%); }
+#pn-assets .pna-n{ background:transparent; border-color:rgba(11,61,69,.45); color:#0B3D45; }
+#pn-assets .pna-fig b{ color:#0B3D45; }
+#pn-assets .pna-fig.is-money b{ color:#8C6A12; }
+/* the People card: an Earthrise card, the accent of the band */
+#pn-assets .pna-c:first-child{
+  --iv:#F5F1E8; --tm:rgba(245,241,232,.86); --td:rgba(245,241,232,.66); --hair:rgba(245,241,232,.16);
+  color:#F5F1E8; border-color:rgba(227,194,88,.38);
+  background:
+    radial-gradient(70% 90% at 0% 0%, rgba(227,194,88,.16) 0%, rgba(227,194,88,0) 62%),
+    linear-gradient(165deg,#10505F 0%,#0B3D45 48%,#09313A 100%);
+  box-shadow:0 18px 44px rgba(11,61,69,.28);
+}
+#pn-assets .pna-c:first-child::before{ background:linear-gradient(90deg,#E3C258,rgba(227,194,88,0) 80%); }
+#pn-assets .pna-c:first-child .pna-n{ background:rgba(8,42,48,.86); border-color:rgba(227,194,88,.6); color:#E3C258; }
+#pn-assets .pna-c:first-child .pna-fig b{ color:#F5F1E8; }
+#pn-assets .pna-rm summary{ color:#0B3D45; }
+#pn-assets .pna-rm summary::before{ border-color:rgba(11,61,69,.5); }
+#pn-assets .pna-rm summary:hover{ color:#8A3A22; }
+#pn-assets .pna-rm summary:focus-visible{ outline-color:#0B3D45; }
+#pn-assets .pna-srcs a{ border-bottom-color:rgba(16,38,43,.25); }
+#pn-assets .pna-srcs a:hover{ color:#0B3D45 !important; border-color:#0B3D45; }
+#pn-assets .pna-srcs a:focus-visible{ outline-color:#0B3D45; }
+#pn-assets .pna-btn{ background:#E3C258; border-color:#E3C258; color:#1A140C !important; box-shadow:0 10px 24px rgba(140,106,18,.22); }
+#pn-assets .pna-btn:hover{ background:#F0D68F; border-color:#F0D68F; }
+#pn-assets .pna-btn:focus-visible{ outline-color:#0B3D45; }
+</style>
+
+<section id="pn-assets" aria-labelledby="pna-h">
+  <div class="pna-in">
+    <div class="pna-head">
+      <div>
+        <p class="pna-eb"><a class="pna-ch" href="#pn-steps" aria-label="Step 01 of 03, Assets. Back to What we do">01</a><span><b>Assets</b> &middot; The cup &middot; Sovereign Assets</span></p>
+        <h2 class="pna-h2" id="pna-h">Every nation is richer than its balance sheet.</h2>
+      </div>
+      <p class="pna-lead">Perfect Nations values each nation&rsquo;s five greatest assets, so that what it owns can finance what its people need.</p>
+    </div>
+
+    <ul class="pna-grid">
+      <li class="pna-c" style="--i:0">
+        <div class="pna-b">
+          <span class="pna-n" aria-hidden="true">01</span>
+          <p class="pna-fig"><b>64%</b> <span>of the wealth of nations, 2018</span></p>
+          <h3 class="pna-h3">People</h3>
+          <span class="pna-bar" role="img" aria-label="People: 64 per cent of the wealth of nations"><i style="width:64%"></i></span>
+          <p class="pna-p">Human capital, the lifetime earnings of a nation&rsquo;s people: the largest asset in every income group.</p>
+        </div>
+      </li>
+      <li class="pna-c" style="--i:1">
+        <div class="pna-b">
+          <span class="pna-n" aria-hidden="true">02</span>
+          <p class="pna-fig"><b>1 in 4</b> <span>dollars of the world&rsquo;s wealth, 2014</span></p>
+          <h3 class="pna-h3">Infrastructure</h3>
+          <p class="pna-p">Roads, rail, ports, power and buildings: produced capital.</p>
+        </div>
+      </li>
+      <li class="pna-c" style="--i:2">
+        <div class="pna-b">
+          <span class="pna-n" aria-hidden="true">03</span>
+          <p class="pna-fig"><b>23%</b> <span>of the wealth of low-income nations, 2018</span></p>
+          <h3 class="pna-h3">Land, farms and forests</h3>
+          <p class="pna-p">Farmland, pasture, forests and fisheries: renewable natural capital.</p>
+        </div>
+      </li>
+      <li class="pna-c" style="--i:3">
+        <div class="pna-b">
+          <span class="pna-n" aria-hidden="true">04</span>
+          <p class="pna-fig"><b>34%</b> <span>people&rsquo;s share of the wealth of fossil-fuel nations</span></p>
+          <h3 class="pna-h3">Minerals and energy</h3>
+          <p class="pna-p">Oil, gas, coal and metals: wealth below ground, to be turned into people.</p>
+        </div>
+      </li>
+      <li class="pna-c" style="--i:4">
+        <div class="pna-b">
+          <span class="pna-n" aria-hidden="true">05</span>
+          <p class="pna-fig is-money"><b>$547bn</b> <span>the value of mangroves as flood defence, 2018</span></p>
+          <h3 class="pna-h3">Ocean and coast</h3>
+          <p class="pna-p">Fisheries, reefs and mangroves: the blue wealth of a nation.</p>
+        </div>
+      </li>
+    </ul>
+
+    <details class="pna-rm">
+      <summary>Read more</summary>
+      <p>The World Bank valued the wealth of 146 nations at <b>US$1,152 trillion</b> in 2018, and people alone are 64% of it.</p>
+      <p class="pna-srcs">Sources: World Bank, <a href="https://www.worldbank.org/en/news/press-release/2021/10/27/global-wealth-has-grown-but-at-the-expense-of-future-prosperity-world-bank" target="_blank" rel="noopener noreferrer">The Changing Wealth of Nations 2021</a> (2018 data) and <a href="https://www.worldbank.org/en/news/press-release/2018/01/30/world-bank-report-finds-rise-in-global-wealth-but-inequality-persists" target="_blank" rel="noopener noreferrer">2018</a> (2014 data).</p>
+    </details>
+    <p class="pna-foot"><a class="pna-btn" href="https://perfectnations.com/sovereign-assets/">The sovereign asset ledger</a></p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var root = document.getElementById('pn-assets');
+  if (!root || root.getAttribute('data-pna-on')) { return; }
+  root.setAttribute('data-pna-on', '1');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) { return; }
+  root.classList.add('is-armed');
+  var io = new IntersectionObserver(function(list){
+    list.forEach(function(e){ if (e.isIntersecting) { root.classList.add('is-in'); io.disconnect(); } });
+  }, { threshold: 0.12 });
+  io.observe(root);
+  setTimeout(function(){ root.classList.add('is-in'); }, 9000);
+})();
+</script>

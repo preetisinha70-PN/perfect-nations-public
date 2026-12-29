@@ -1,0 +1,1099 @@
+{
+  "nation": "China",
+  "page_version": "1.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Lin Xiaoyu",
+    "role": "Nation Steward of China"
+  },
+  "population": 1406585000,
+  "hero": {
+    "lead": "A nation of 1.41 billion that raised 1.3 trillion yuan through ultra-long special treasury bonds in 2026 alone, and still borrows from the World Bank for clean heating, clean rivers and low-carbon cities.",
+    "stats": [
+      {
+        "value": "CNY 1.3tn",
+        "label": "Ultra-long special treasury bonds, 2026"
+      },
+      {
+        "value": "4.5%",
+        "label": "Growth projected for 2026, IMF"
+      },
+      {
+        "value": "98.6%",
+        "label": "Public debt, share of GDP, 2025"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From clean air to green sovereign bonds.",
+    "record": [
+      {
+        "value": "CNY 1.3tn",
+        "money": true,
+        "text": "Ultra-long special treasury bonds in the 2026 budget, for major national strategies, security capacity in key areas, equipment upgrades and consumer goods trade-ins; CNY 572 billion issued in the first half",
+        "source": "Ministry of Finance, budget report, March 2026",
+        "url": "https://www.gov.cn/yaowen/liebiao/202603/content_7062689.htm"
+      },
+      {
+        "value": "CNY 300bn",
+        "money": true,
+        "text": "Special treasury bonds in the 2026 budget to replenish the core tier-one capital of the large state-owned commercial banks",
+        "source": "Ministry of Finance, budget report, March 2026",
+        "url": "https://www.gov.cn/yaowen/liebiao/202603/content_7062689.htm"
+      },
+      {
+        "value": "$1.05bn",
+        "money": true,
+        "text": "Four World Bank loans approved in 2024: clean heating in Shaanxi, the Yellow River, urban mobility in Yichang and low-methane livestock",
+        "source": "World Bank, 2024",
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177841"
+      },
+      {
+        "value": "98.6%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CHN"
+      },
+      {
+        "value": "$70.1bn",
+        "money": true,
+        "text": "Total commitment amounts of World Bank (IBRD/IDA) projects in China, 454 projects, as of 30 November 2026",
+        "source": "World Bank, FinancesOne, 2026",
+        "url": "https://financesone.worldbank.org/countries/china"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "RMB treasury bonds issued in Hong Kong: sixth issue of 2026",
+        "detail": "Ministry of Finance · tender to institutional investors in Hong Kong, 9 December 2026 · 2-year CNY 3bn at 1.18% · 3-year CNY 3bn at 1.20% · 5-year CNY 2bn at 1.31% · 15-year CNY 1bn at 1.83% · subscriptions 3.59 times the amount",
+        "amount": "CNY 9bn",
+        "money": true,
+        "note": "The sixth issue of 2026 of RMB treasury bonds in Hong Kong, as the Ministry of Finance numbers it",
+        "text": "Yuan-denominated treasury bonds that the Ministry of Finance issues in Hong Kong on a regular schedule, here in four tenors from two to fifteen years. They finance the central budget, which pays for the public services behind the BASE standards.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "US dollar sovereign bonds issued in Hong Kong, November 2026",
+        "detail": "Ministry of Finance, on behalf of the central government · issued in Hong Kong on 19 November 2026 · 3-year at 4.821% · subscriptions of US$72.3bn, 36 times the amount issued",
+        "amount": "$2bn",
+        "money": true,
+        "note": "Reported by People’s Daily Online on the website of the Hong Kong and Macao Affairs Office, 22 November 2026",
+        "text": "Three-year US dollar sovereign bonds of the People’s Republic of China, issued in Hong Kong by the Ministry of Finance on behalf of the central government. They finance the central budget, which pays for the public services behind the BASE standards.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.hmo.gov.cn/2026/11/23/ARTIRUrtPwvAewqyaH09rvc1261123.shtml"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "RMB green sovereign bonds issued in Canada",
+        "detail": "Ministry of Finance, on behalf of the central government · issued in Canada on 9 November 2026 · 3-year CNY 2bn at 1.40% · 5-year CNY 2bn at 1.50% · bids of CNY 54.04bn, 13.5 times the amount issued · to be listed on the Hong Kong stock exchange",
+        "amount": "CNY 4bn",
+        "money": true,
+        "note": "The Ministry of Finance’s first issue of RMB green sovereign bonds in Canada",
+        "text": "Yuan-denominated green sovereign bonds of the People’s Republic of China, issued in Canada in two tranches of three and five years. They follow the Ministry’s green sovereign issue in Hong Kong of May 2026.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202611/t20261110_4004375.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "RMB sovereign bonds issued in Hong Kong: further issue of October 2026",
+        "detail": "Ministry of Finance, through the HKMA Central Moneymarkets Unit · tender 23 October 2026 · issued 27 October 2026 · 1.38% due 2028, CNY 4bn · 1.40% due 2029, CNY 5bn · 1.57% due 2031, CNY 4bn · 1.87% due 2036, CNY 2.5bn",
+        "amount": "CNY 15.5bn",
+        "money": true,
+        "note": "Amounts offered at the tender; the four bonds were first issued on 13 February 2026",
+        "text": "A further issue, by tender in Hong Kong, of four yuan-denominated treasury bonds maturing between 2028 and 2036. It is part of the Ministry of Finance’s regular issuance of RMB treasury bonds in Hong Kong, which finances the central budget behind the public services of the BASE standards.",
+        "by": [
+          "Ministry of Finance",
+          "Hong Kong Monetary Authority"
+        ],
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261020e3a2.pdf"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Ultra-long special treasury bonds, 2026",
+        "detail": "Ministry of Finance · in the 2026 budget approved on 12 March 2026 · issuance began in April 2026 · CNY 572bn issued in the first half, 44% of the year’s task",
+        "amount": "CNY 1.3tn",
+        "money": true,
+        "note": "CNY 250bn set aside for consumer goods trade-ins and CNY 105.049bn for high-standard farmland in 2026",
+        "text": "Long-dated central government bonds for major national strategies and security capacity in key areas, large-scale equipment upgrades and consumer goods trade-ins. In the first half of 2026 the Ministry of Finance allocated CNY 606.46 billion of them to 936 major projects, and CNY 105.049 billion, with other funds, to build or upgrade 61.08 million mu of high-standard farmland, which serves the food standard.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.gov.cn/yaowen/liebiao/202603/content_7062689.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Euro sovereign bonds issued in Luxembourg",
+        "detail": "Ministry of Finance · issued in Luxembourg, June 2026",
+        "amount": "€5bn",
+        "money": true,
+        "note": "The largest euro bond issue in Asia-Pacific history, at the lowest issue spread, as the Ministry of Finance reports",
+        "text": "Euro-denominated sovereign bonds of the People’s Republic of China, issued in Luxembourg. They finance the central budget, which pays for the public services behind the BASE standards.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "RMB treasury bonds issued in Hong Kong, first half of 2026",
+        "detail": "Ministry of Finance · regular issuance in Hong Kong · January to June 2026",
+        "amount": "CNY 50.5bn",
+        "money": true,
+        "note": "Issued on a regular schedule through the year",
+        "text": "Yuan-denominated treasury bonds that the Ministry of Finance issues in Hong Kong on a regular schedule. They finance the central budget, which pays for the public services behind the BASE standards.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "RMB green sovereign bonds issued in Hong Kong",
+        "detail": "Ministry of Finance, on behalf of the central government · issued 28 May 2026 · 3-year CNY 3bn at 1.42%, due June 2029 · 5-year CNY 3bn at 1.56%, due June 2031 · subscriptions CNY 62.4bn, 10.4 times the amount issued",
+        "amount": "CNY 6bn",
+        "money": true,
+        "note": "Subscriptions 9.8 times for the three-year tranche and 11.0 times for the five-year, as the Ministry of Finance reports. Maturities from the Hong Kong exchange notices of stock codes 89022 (“1.42 per cent. bonds due June 2029”) and 89023 (“the 1.56 per cent. bonds due June 2031”), dealings from 5 June 2026: https://www.hkex.com.hk/eng/market/sec_tradinfo/tradarng/tradarng_news/premonth/e89022a_260603.htm",
+        "text": "Yuan-denominated green sovereign bonds of the People’s Republic of China, issued in Hong Kong by the Ministry of Finance on behalf of the central government in three- and five-year tranches, all to be listed on the Hong Kong stock exchange. They follow the first RMB green sovereign bonds, issued in London in April 2025.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202605/t20260529_3990821.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Approved",
+        "tone": "pipeline",
+        "name": "Special treasury bonds for bank capital, 2026",
+        "detail": "Ministry of Finance · in the 2026 budget approved on 12 March 2026 · for the core tier-one capital of the large state-owned commercial banks",
+        "amount": "CNY 300bn",
+        "money": true,
+        "note": "The Ministry’s report of 9 October 2026 speaks of special treasury bonds to add capital to eight central financial enterprises",
+        "text": "Special treasury bonds to replenish the capital of the large state-owned commercial banks, after CNY 500 billion issued for the same purpose in 2025. The Ministry of Finance states that the added capital strengthens their capacity to operate soundly, withstand risk and serve the real economy.",
+        "by": [
+          "Ministry of Finance"
+        ],
+        "url": "https://www.gov.cn/yaowen/liebiao/202603/content_7062689.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Local government special-purpose bonds, 2026 quota",
+        "detail": "Ministry of Finance · new quota in the 2026 budget approved on 12 March 2026 · CNY 2.07tn issued in the first half",
+        "amount": "CNY 4.4tn",
+        "money": true,
+        "note": "More than 17,000 projects supported in the first half, with over CNY 170bn used as project capital",
+        "text": "The new borrowing quota for local governments, for major projects, the replacement of hidden debt and the clearing of government payment arrears. In the first half of 2026 local governments issued CNY 2.07 trillion of new special bonds, supporting more than 17,000 construction projects.",
+        "by": [
+          "Ministry of Finance",
+          "Local governments"
+        ],
+        "url": "https://www.gov.cn/yaowen/liebiao/202603/content_7062689.htm"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Green sovereign bond issued in London, 1.88% due 2028",
+        "detail": "issued 10 April 2025 · RMB3,000,000,000 1.88 per cent. Bonds due 2028 · issue price 100.00 per cent · interest semi-annually on 10 April and 10 October · matures on the interest payment date falling on or nearest to 10 April 2028 · admitted to the International Securities Market of the London Stock Exchange and shown on its Sustainable Bond Market; also listed in Hong Kong (stock code 89013) · joint lead managers and bookrunners Bank of China, Bank of Communications, Barclays, China International Capital Corporation, Crédit Agricole CIB, HSBC, ICBC and Standard Chartered Bank · green structuring advisors Crédit Agricole CIB and Bank of China",
+        "amount": "RMB3,000,000,000",
+        "money": true,
+        "note": "Amount at issue (offering circular of 2 April 2025, announced in Hong Kong on 11 April 2025). Issued with RMB3,000,000,000 1.93 per cent. Bonds due 2030. No source read states the amount outstanding",
+        "text": "The three-year tranche of the inaugural green sovereign bonds of the People’s Republic of China, issued in London. An amount equal to the net proceeds finances eligible green expenditures from the Ministry of Finance’s budget; a refinancing need in April 2028.",
+        "by": [
+          "Ministry of Finance",
+          "Bank of China",
+          "Bank of Communications",
+          "Barclays",
+          "China International Capital Corporation",
+          "Crédit Agricole CIB",
+          "HSBC",
+          "ICBC",
+          "Standard Chartered"
+        ],
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0411/2025041100189.pdf"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Green sovereign bond issued in London, 1.93% due 2030",
+        "detail": "issued 10 April 2025 · RMB3,000,000,000 1.93 per cent. Bonds due 2030 · issue price 100.00 per cent · interest semi-annually on 10 April and 10 October · matures on the interest payment date falling on or nearest to 10 April 2030 · admitted to the International Securities Market of the London Stock Exchange and shown on its Sustainable Bond Market; also listed in Hong Kong (stock code 89014) · joint lead managers and bookrunners Bank of China, Bank of Communications, Barclays, China International Capital Corporation, Crédit Agricole CIB, HSBC, ICBC and Standard Chartered Bank · green structuring advisors Crédit Agricole CIB and Bank of China",
+        "amount": "RMB3,000,000,000",
+        "money": true,
+        "note": "Amount at issue (offering circular of 2 April 2025, announced in Hong Kong on 11 April 2025). Issued with RMB3,000,000,000 1.88 per cent. Bonds due 2028. No source read states the amount outstanding",
+        "text": "The five-year tranche of the inaugural green sovereign bonds of the People’s Republic of China, issued in London. An amount equal to the net proceeds finances eligible green expenditures from the Ministry of Finance’s budget; a refinancing need in April 2030.",
+        "by": [
+          "Ministry of Finance",
+          "Bank of China",
+          "Bank of Communications",
+          "Barclays",
+          "China International Capital Corporation",
+          "Crédit Agricole CIB",
+          "HSBC",
+          "ICBC",
+          "Standard Chartered"
+        ],
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0411/2025041100189.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Hubei Yichang Energy Transition and Industrial Decarbonization Project",
+        "detail": "World Bank (IBRD) · P512669 · approved 30 July 2026",
+        "amount": "$220M",
+        "money": true,
+        "note": "",
+        "text": "An IBRD loan for the energy transition and the decarbonisation of industry in Yichang, Hubei province. It serves the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/china"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Hainan Integrated Coastal Ecosystems Management PforR",
+        "detail": "World Bank (IBRD) · P512663 · Program-for-Results · approved 24 July 2026",
+        "amount": "$215.3M",
+        "money": true,
+        "note": "",
+        "text": "An IBRD Program-for-Results loan, which disburses against agreed results, for the integrated management of coastal ecosystems in Hainan province.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/china"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Green Urban Development Project",
+        "detail": "World Bank (IBRD) · P506807 · approved 27 June 2025",
+        "amount": "$250M",
+        "money": true,
+        "note": "",
+        "text": "An IBRD loan for green urban development in China, approved in June 2025.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/china"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sustainable Ecosystem Restoration and Biodiversity Conservation Project",
+        "detail": "World Bank (IBRD) · P177450 · approved 24 June 2025",
+        "amount": "$100M",
+        "money": true,
+        "note": "",
+        "text": "An IBRD loan for the restoration of ecosystems and the conservation of biodiversity in China, approved in June 2025.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/china"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Shaanxi Energy Transition and Innovation Demonstration in the Heating Sector",
+        "detail": "World Bank · Approved 28 June 2024",
+        "amount": "$300M",
+        "money": true,
+        "text": "Clean heating for northern cities.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177841",
+        "note": ""
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sustainable Fodder Production and Low Methane Livestock Development",
+        "detail": "World Bank · Approved 27 June 2024",
+        "amount": "$200M",
+        "money": true,
+        "text": "Lower methane from livestock, more sustainable fodder.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181021",
+        "note": ""
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Low Carbon Transition of Urban Mobility in Yichang (Hubei)",
+        "detail": "World Bank · Approved 31 May 2024",
+        "amount": "$250M",
+        "money": true,
+        "text": "Low-carbon transport for a river city.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P172388",
+        "note": ""
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Yellow River Basin Ecological Protection and Pollution Control (Gansu and Shandong)",
+        "detail": "World Bank · Approved 29 March 2024",
+        "amount": "$300M",
+        "money": true,
+        "text": "A cleaner Yellow River.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178401",
+        "note": ""
+      },
+      {
+        "cat": "multi",
+        "status": "Completed",
+        "tone": "completed",
+        "name": "Hebei Air Pollution Prevention and Control Program",
+        "detail": "World Bank (IBRD) · P154672 · Program-for-Results · approved 6 June 2016 · closed 31 December 2019 · US$500 million disbursed",
+        "amount": "$500M",
+        "money": true,
+        "note": "The Program deployed 1,221,500 stoves, against an implied target of 800,000",
+        "text": "An IBRD Program-for-Results loan to the People’s Republic of China, which disbursed against agreed results, to cut air pollution in Hebei province. Among its results, coal stoves were replaced with electric and gas ones, which serves the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/746591593402580377/pdf/China-Hebei-Air-Pollution-Prevention-and-Control-Project.pdf"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Chishui River Basin nature credit mechanism and ecological protection",
+        "detail": "ADB · approved 11 December 2025 · Gulin County, Sichuan · $150 million equivalent",
+        "amount": "CNY 1.068bn",
+        "money": true,
+        "note": "The pilot of ADB’s first nature credit mechanism; about 265,000 residents to benefit directly, 50.5% of them women",
+        "text": "An ADB loan to pilot a results-based eco-compensation mechanism and a nature credit system, supported by digital monitoring and blockchain, in Gulin County in the Chishui River basin. It also finances forest, wetland and soil restoration, rural–urban environmental infrastructure, integrated catchment management, low-emissions agriculture and green small businesses, which serve the water and livelihood standards.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-approves-loan-pilot-nature-credit-mechanism-and-strengthen-ecological-protection-chishui"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Anhui Province Green Port and Shipping Demonstration Project",
+        "detail": "ADB · approved 1 December 2025 · $106.05 million equivalent",
+        "amount": "CNY 755.64M",
+        "money": true,
+        "note": "About 1.17 million residents to benefit, including women, low-income groups and persons with disabilities",
+        "text": "An ADB loan to build green, climate-resilient inland river ports in Anhui province, with energy-efficient loading, smart port operations and flood protection, and to replace diesel ships with clean-fuel container vessels. It serves the BASE standards only indirectly.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-supports-green-port-and-shipping-development-anhui-province-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Sichuan Climate-Smart Low-Carbon Agriculture Development Demonstration Program",
+        "detail": "ADB · approved 28 November 2025 · $140.89 million equivalent",
+        "amount": "CNY 1bn",
+        "money": true,
+        "note": "More than 750,000 residents to benefit",
+        "text": "An ADB loan to modernise farms and farming practices in Sichuan province with climate-smart and low-carbon technologies and digital advisory services for farmers. It also rehabilitates farmland and replaces inefficient irrigation systems, which serves the food standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-accelerate-low-carbon-agriculture-development-sichuan-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Emergency Assistance to China Public Health Infrastructure Project",
+        "detail": "AIIB · sovereign · project 000367 · approved 3 April 2020 · implemented by the Beijing and Chongqing municipal health commissions",
+        "amount": "$355M",
+        "money": true,
+        "note": "AIIB lists the project as approved; its page gives no closing date",
+        "text": "An AIIB loan to the People’s Republic of China to strengthen the public health emergency response infrastructure in Chongqing and Beijing, through emergency supplies and the upgrading of public health infrastructure. It serves the health standard.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://aiib.org/en/projects/details/2020/approved/China-Emergency-Assistance-to-China-Public-Health-Infrastructure-Project.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Nature Finance Accelerator Program: Bank of Huzhou",
+        "detail": "AIIB · nonsovereign · approved 28 August 2026",
+        "amount": "$100M",
+        "money": true,
+        "note": "The second bank in the programme, after the Bank of Jiangsu",
+        "text": "An AIIB loan to the Bank of Huzhou to catalyse private capital for nature finance in support of China’s ecological transition, linked to the Kunming-Montreal Global Biodiversity Framework.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/china-nature-finance-accelerator-program-bank-of-huzhou.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Nature Finance Accelerator Program: Bank of Jiangsu",
+        "detail": "AIIB · nonsovereign, senior unsecured loan · concept review 28 May 2026 · approved 24 June 2026",
+        "amount": "$300M",
+        "money": true,
+        "note": "AIIB plans to work with other partner banks through its on-lending facilities",
+        "text": "An AIIB loan to the Bank of Jiangsu to catalyse private capital for nature finance in support of China’s ecological transition, linked to the Kunming-Montreal Global Biodiversity Framework and to cross-border green finance.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/china-nature-finance-accelerator-program-bank-of-jiangsu.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Health care and elderly care finance: Bank of Tianjin",
+        "detail": "ADB · loan agreement signed 21 May 2026 · in yuan equivalent",
+        "amount": "$50M",
+        "money": true,
+        "note": "ADB’s first private sector loan to a commercial bank for health care and elderly care finance",
+        "text": "An ADB loan to the Bank of Tianjin, a city commercial bank, to finance health care and elderly care providers: facilities, equipment, IT systems and working capital. It serves the health standard; it is also the bank’s first long-term borrowing from an international financial institution.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-bank-tianjin-sign-loan-support-health-care-and-elderly-care-development-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Project Azure: China Education Group",
+        "detail": "AIIB · nonsovereign · concept review April 2026 · approved 11 May 2026",
+        "amount": "$50M",
+        "money": true,
+        "note": "China Education Group manages 14 schools serving over 300,000 students",
+        "text": "AIIB financing for China Education Group Holdings to support integrated urban development in Zhaoqing New City by improving access to application-oriented higher education. It serves the education standard beyond school age.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/china-project-azure.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Transition finance in financial leasing: Far East Horizon",
+        "detail": "ADB · loan signed 30 April 2026 · proceeds through International Far Eastern Leasing · $100 million equivalent",
+        "amount": "CNY 709M",
+        "money": true,
+        "note": "ADB’s first transition finance loan in the financial leasing sector",
+        "text": "An ADB loan to Far East Horizon for financial leasing that helps client companies in China cut greenhouse gas emissions, widening access to green technologies such as smart and flexible energy systems and high-efficiency solutions. It finances cleaner energy for industry rather than for households.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-far-east-horizon-sign-loan-accelerate-transition-finance-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Project Forest: ZData data centres",
+        "detail": "AIIB · nonsovereign · equity in ZData’s Series C round · concept review 20 August 2025 · approved 23 April 2026",
+        "amount": "$35M",
+        "money": true,
+        "note": "A potential equity investment of up to US$35 million",
+        "text": "An AIIB equity investment in ZData to expand digital infrastructure in Asia by financing high-performance, energy-efficient data centres. It serves the digital economy rather than one of the BASE standards directly.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2026/approved/china-project-forest.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Out-of-hospital pharmaceutical distribution: Yaodou",
+        "detail": "ADB · senior secured loan signed 27 January 2026 · equivalent to $20 million",
+        "amount": "CNY 141.4M",
+        "money": true,
+        "note": "Most of Yaodou’s products go to inland provinces, including central and southern regions",
+        "text": "An ADB loan to Zhejiang Xinghan Bona Pharmaceutical Technology (Yaodou) for working capital to expand the distribution of medicines to pharmacies and community health centres. It serves the health standard.",
+        "by": [
+          "Asian Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-and-yaodou-sign-loan-expand-out-hospital-pharmaceutical-distribution-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Greener Shanghai Project: Shanghai Rural Commercial Bank",
+        "detail": "New Development Bank · approved by the NDB Board in September 2025 · loan agreement signed 22 January 2026 · in yuan",
+        "amount": "$100M",
+        "money": true,
+        "note": "US$100 million equivalent in yuan; expected to benefit 25 million residents of Shanghai",
+        "text": "An NDB loan to Shanghai Rural Commercial Bank, which on-lends it to wind and solar power facilities, environmental conservation infrastructure and digital infrastructure in Shanghai. Its wind and solar sub-projects serve the energy standard.",
+        "by": [
+          "New Development Bank"
+        ],
+        "url": "https://www.ndb.int/news/new-development-bank-and-shanghai-rural-commercial-bank-signed-loan-agreement-for-greener-shanghai-project/"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Wastewater and water supply: China Water Affairs Group",
+        "detail": "ADB · signed 18 December 2025 in Ningxiang · ADB local currency offshore loan of $100 million · $50 million mobilised from the New Development Bank · in Chinese yuan equivalent",
+        "amount": "$150M",
+        "money": true,
+        "note": "China Water Affairs serves 25 provincial-level regions with an estimated population of more than 30 million, as ADB reports",
+        "text": "A financing package for China Water Affairs Group to build a new 100,000-cubic-metre-a-day smart wastewater treatment plant and rehabilitate a 50,000-cubic-metre-a-day plant in Ningxiang City, and to rehabilitate water supply pipelines in tier 3 to 5 cities within its concession areas. Its wastewater treatment serves sanitation, which this page counts under the shelter standard, and its pipelines serve the water standard.",
+        "by": [
+          "Asian Development Bank",
+          "New Development Bank"
+        ],
+        "url": "https://www.adb.org/news/adb-cwa-sign-deal-improve-wastewater-management-system-prc"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Green leasing syndicated loan: Haitong Unitrust International Financial Leasing",
+        "detail": "New Development Bank with Bank of China · syndicated loan agreement announced 6 June 2025 · NDB CNY 717.32M · Bank of China CNY 500M",
+        "amount": "CNY 1.2bn",
+        "money": true,
+        "note": "The first time NDB mobilises private capital in a syndicated operation",
+        "text": "A syndicated loan for green leasing sub-projects: Haitong Unitrust uses the funds to acquire and lease equipment for wastewater treatment, solid waste management and power from metallurgical waste gas, outside China’s four tier-one cities. Its wastewater treatment serves sanitation, which this page counts under the shelter standard.",
+        "by": [
+          "New Development Bank",
+          "Bank of China"
+        ],
+        "url": "https://www.ndb.int/news/new-development-bank-bank-of-china-and-haitong-unitrust-financial-leasing-sign-rmb-1-2-billion-syndicated-loan-agreement-to-support-environmental-projects-in-china/"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Health insurance: Fosun United Health Insurance",
+        "detail": "IFC · equity · approved 15 October 2024 · signed 31 March 2025 · invested 24 July 2025 · US$37 million equivalent",
+        "amount": "CNY 270M",
+        "money": true,
+        "note": "Up to RMB270 million of new shares; IFC board-approved amount US$40 million",
+        "text": "An IFC equity investment in Fosun United Health Insurance, a health insurer headquartered in Guangzhou. Its aim is increased access to health insurance to help bridge the coverage gap, which serves the health standard.",
+        "by": [
+          "International Finance Corporation"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/47554/fosun-health"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Sustainability bond: Ping An International Financial Leasing",
+        "detail": "IFC · subscription to a senior sustainability bond · approved 7 August 2024 · signed 3 September 2024 · invested 13 September 2024 · about US$250 million equivalent",
+        "amount": "CNY 1.8bn",
+        "money": true,
+        "note": "Up to CNY 1.8 billion; recorded by IFC as US$253.86 million",
+        "text": "IFC’s subscription to an ICMA-aligned sustainability bond of Ping An Leasing, to expand its climate and social finance portfolio, with a focus on clean transport and on-lending to small and medium enterprises, including women-owned firms. Its lending to small firms serves the livelihood standard.",
+        "by": [
+          "International Finance Corporation"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/42159/dcm-ping-an-leasing-sustainability-bond"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Green consumer finance: BON BNPP Consumer Finance",
+        "detail": "IFC · equity · approved 7 June 2024 · signed 25 June 2024 · invested 2 August 2024",
+        "amount": "$40M",
+        "money": true,
+        "note": "Up to US$40 million, an amount IFC describes as indicative",
+        "text": "An IFC equity investment in BON BNPP Consumer Finance, a consumer finance company in China that aims to provide affordable consumer loans. The expected outcome is increased access to climate finance for consumers; it serves the BASE standards only indirectly.",
+        "by": [
+          "International Finance Corporation"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/48533/boncfc-equity"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Beijing Air Quality Improvement and Coal Replacement: Beijing Gas",
+        "detail": "AIIB · nonsovereign · project 000037 · approved 8 December 2017",
+        "amount": "$250M",
+        "money": true,
+        "note": "AIIB lists the project as approved; its page gives no closing date. Filed as private: a nonsovereign loan to Beijing Gas",
+        "text": "An AIIB loan to Beijing Gas to replace coal with gas in and around 510 rural villages of Beijing, with household connections and gas meters, to improve air quality; AIIB expects annual energy savings of around 113,000 tons of standard coal equivalent. It serves the energy standard.",
+        "by": [
+          "Asian Infrastructure Investment Bank"
+        ],
+        "url": "https://www.aiib.org/en/projects/details/2017/approved/China-Beijing-Air-Quality-Improvement-and-Coal-Replacement.html"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2016",
+        "figure": "$500M",
+        "money": true,
+        "title": "A results-based loan for clean air",
+        "text": "A World Bank Program-for-Results loan to cut air pollution in Hebei; by October 2018, 1,221,500 clean gas and electric stoves had replaced coal stoves.",
+        "source": "World Bank, 2020",
+        "url": "https://documents1.worldbank.org/curated/en/746591593402580377/pdf/China-Hebei-Air-Pollution-Prevention-and-Control-Project.pdf"
+      },
+      {
+        "year": "2017",
+        "figure": "$250M",
+        "money": true,
+        "title": "AIIB’s first investment in China",
+        "text": "A loan to connect about 216,750 households in some 510 rural villages of Beijing to natural gas, to cut coal use by about 650,000 tons a year.",
+        "source": "AIIB, 2017",
+        "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Invests-to-Reduce-Coal-Use-and-Improve-Air-Quality-in-Beijing.html"
+      },
+      {
+        "year": "2020",
+        "figure": "RMB2,485M",
+        "money": true,
+        "title": "An emergency loan for public health",
+        "text": "AIIB’s first emergency assistance loan, about $355 million equivalent, to upgrade disease control centres in Beijing and Chongqing and add treatment capacity.",
+        "source": "AIIB, 2020",
+        "url": "https://www.aiib.org/en/news-events/news/2020/AIIB-Approves-Emergency-Loan-to-Support-China-Public-Health-Infrastructure.html"
+      },
+      {
+        "year": "2024",
+        "figure": "$300M",
+        "money": true,
+        "title": "Clean heat for Shaanxi",
+        "text": "A World Bank loan for heat from geothermal, waste heat, electricity and other low-carbon sources in Shaanxi, with a pilot reform of heat pricing and billing.",
+        "source": "World Bank, 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/06/28/world-bank-loan-supports-energy-transition-and-reform-in-china-s-heating-sector-in-shaanxi-province"
+      },
+      {
+        "year": "2025",
+        "figure": "CNY 6bn",
+        "money": true,
+        "title": "First RMB green sovereign bond",
+        "text": "China’s first RMB green sovereign bond, issued in London in three- and five-year tranches at 1.88% and 1.93%; orders reached 6.9 times the issue.",
+        "source": "Ministry of Finance, 2025",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202504/t20250403_3961408.htm"
+      },
+      {
+        "year": "2026",
+        "figure": "CNY 6bn",
+        "money": true,
+        "title": "Green sovereign bonds in Hong Kong",
+        "text": "Three- and five-year RMB green sovereign bonds at 1.42% and 1.56%, issued in Hong Kong on 28 May 2026; orders of CNY 62.4 billion, 10.4 times the issue.",
+        "source": "Ministry of Finance, 2026",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202605/t20260529_3990821.htm"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The People",
+        "figure": "1406.6m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "A workforce and a market of 1.41 billion: the scale behind every Chinese industry.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-China-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-China-300x224.jpg",
+        "alt": "A hutong lane of grey brick courtyard houses in Beijing with people in the distance, China"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "28.4%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "More than a quarter of the power already renewable, from dams, wind and sun.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-China-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-China-300x224.jpg",
+        "alt": "A large hydroelectric dam in a river gorge with power lines, China"
+      },
+      {
+        "name": "The Farmland",
+        "figure": "41.7%",
+        "money": false,
+        "label": "Of the land in agriculture, 2024",
+        "text": "More than two-fifths of the land farmed or grazed.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-China-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-China-300x224.jpg",
+        "alt": "Rice terraces filled with water on steep hillsides in Yunnan, China"
+      },
+      {
+        "name": "The Forest",
+        "figure": "24%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Forest across a quarter of the land.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-China-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-China-300x224.jpg",
+        "alt": "Bamboo and mixed forest on misty mountain slopes in Sichuan, China"
+      },
+      {
+        "name": "The Land",
+        "figure": "9.39M km²",
+        "money": false,
+        "label": "Land area, 2024",
+        "text": "Territory to farm, power and protect.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-China-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-China-300x224.jpg",
+        "alt": "Karst peaks above the Li River and farmland in Guangxi, China"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-07",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "An AI adviser for lychee growers",
+        "who": "Maoming city, Guangdong",
+        "status": "In use",
+        "text": "Since February 2025 the city’s AI assistant, built on DeepSeek with a lychee disease database and local weather records, gives growers tailored management plans.",
+        "source": "Xinhua, on the State Council’s English website, 23 March 2025",
+        "url": "https://english.www.gov.cn/news/202503/23/content_WS67dfd013c6d0868f4e8f1146.html"
+      },
+      {
+        "standard": "Education",
+        "name": "AI lessons in every Beijing school",
+        "who": "Beijing Municipal Education Commission",
+        "status": "At scale",
+        "text": "Every primary and secondary student in Beijing takes AI courses each school year, taught with a team of experts from universities, research institutes and companies.",
+        "source": "China Daily, on the State Council’s English website, 15 April 2026",
+        "url": "https://english.www.gov.cn/news/202604/15/content_WS69df29e6c6d00ca5f9a0a6b1.html"
+      },
+      {
+        "standard": "Enablers",
+        "name": "AI weather forecasts nationwide",
+        "who": "China Meteorological Administration, National Meteorological Center",
+        "status": "In use",
+        "text": "AI models forecast the weather: Fengqing is rolled out nationwide, and the Fenglei now-casting system forecasts sudden severe storms and extreme downpours.",
+        "source": "China Daily, on the China Meteorological Administration’s website, 22 December 2025",
+        "url": "https://www.cma.gov.cn/en/research/news/202512/t20251222_7506498.html"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in China.",
+    "items": [
+      {
+        "standard": "Livelihood",
+        "name": "Xi Han Er car washes",
+        "text": "Car washes that train and employ people with intellectual and developmental disabilities, begun in Shenzhen in 2015 and backed by the China Disabled Persons’ Federation for nationwide expansion. By the end of 2025, 63 Xi Han Er car washes had opened across China, giving stable jobs to nearly 700 workers.",
+        "source": "China Daily, 2026",
+        "url": "https://regional.chinadaily.com.cn/CDPF/2026-04/13/c_1176414.htm"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Inclusion Factory",
+        "text": "A factory in Taicang, Jiangsu, founded in 2014, where workers with intellectual and mental disabilities, including Down syndrome and autism, assemble automotive parts for wages. It began with 12 workers and now employs more than 40, and its consultancy helps a further 30-plus into jobs at mainstream companies (2025).",
+        "source": "China Daily, 2025",
+        "url": "https://regional.chinadaily.com.cn/jiangsu/taicang/2025-12/04/c_1146200.htm"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Starstart",
+        "text": "A bakery-and-coffee chain in Wenzhou, Zhejiang, built as a supportive workplace for autistic young people. It has eight outlets, with two more planned, and employs 18 autistic young people (2026).",
+        "source": "China Daily, 2026",
+        "url": "https://regional.chinadaily.com.cn/CDPF/2026-04/13/c_1176414.htm"
+      },
+      {
+        "standard": "Health",
+        "name": "Fosun United Health Insurance",
+        "text": "A health insurer headquartered in Guangzhou, in which IFC signed an equity investment of up to RMB270 million in 2025 to increase access to health insurance and help bridge the coverage gap.",
+        "source": "IFC, 2025",
+        "url": "https://disclosures.ifc.org/project-detail/SII/47554/fosun-health"
+      },
+      {
+        "standard": "Food",
+        "name": "Xishi Magic Bag",
+        "text": "A digital marketplace in which food retailers sell surplus products in discounted packages instead of discarding them. It works with more than 30,000 merchants, and its founder, Weihao Xu, is a finalist for the Schwab Foundation’s 2027 awards for social entrepreneurs (2026).",
+        "source": "World Economic Forum, 2026",
+        "url": "https://www.weforum.org/stories/circular-economy/the-2027-schwab-foundation-awards-finalists"
+      },
+      {
+        "standard": "Health",
+        "name": "VoiceChanger",
+        "text": "Therapy and rehabilitation, in centres and online, for children with speech impairments, autism spectrum disorder and hearing impairments, offered as a low-cost way to help those with speech problems; its leader, Du Xintong, is a finalist for the Schwab Foundation’s 2027 awards for social entrepreneurs (2026).",
+        "source": "South China Morning Post, 2024",
+        "url": "https://www.scmp.com/lifestyle/health-wellness/article/3266234/speech-impaired-children-find-their-voice-voicechanger-it-began-one-little-girl"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Shelter",
+    "gap": "31.1%",
+    "gap_text": "Of people in China lack safely managed sanitation.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": null,
+      "display": "Not measured",
+      "note": "No FAO measure of food insecurity is published for China",
+      "source": "FAO",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CN"
+    },
+    {
+      "name": "Water",
+      "value": 96.1,
+      "display": "96.1%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=CN"
+    },
+    {
+      "name": "Shelter",
+      "value": 68.9,
+      "display": "68.9%",
+      "note": "Safely managed sanitation; 26.3% of city dwellers live in slums (UN-Habitat, 2022)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CN"
+    },
+    {
+      "name": "Energy",
+      "value": 90.0,
+      "display": "90%",
+      "note": "90% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CN"
+    },
+    {
+      "name": "Education",
+      "value": 81.8,
+      "display": "81.8",
+      "note": "81.8% of children read a simple text by the end of primary school; 2016, dated",
+      "source": "World Bank, 2016",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CN"
+    },
+    {
+      "name": "Health",
+      "value": 85.0,
+      "display": "85",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~CHN"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 78.7,
+      "display": "78.7%",
+      "note": "Above US$8.30 a day; 21.3% live below it",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CN"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+      "highlight": "US$1.85 billion+",
+      "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+      "source": "OPEC Fund",
+      "dn": 270,
+      "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+      "dn_figure": "US$1.85bn+"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "9 Dec 2026",
+      "title": "Result of the tenders of RMB Sovereign Bonds held on 09 December 2026",
+      "highlight": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-4/",
+      "source": "Hong Kong Monetary Authority"
+    },
+    {
+      "date": "2026-11-21",
+      "label": "21 Nov 2026",
+      "title": "China’s US$2 billion bond was 36 times oversubscribed, with yields matching US Treasuries",
+      "highlight": "US$2 billion",
+      "url": "https://www.thailand-business-news.com/china/341596-chinas-us2-billion-bond-was-36-times-oversubscribed-with-yields-matching-us-treasuries",
+      "source": "Thailand Business News",
+      "dn": 120,
+      "dn_title": "China sells a US$2 billion three-year dollar bond in Hong Kong, 36 times covered",
+      "dn_figure": "US$2bn"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "12 Nov 2026",
+      "title": "China Sells USD599.3 Million in First Green Sovereign Bonds in Canada",
+      "highlight": "USD599.3 Million",
+      "url": "https://www.yicaiglobal.com/news/china-sells-usd5993-million-in-first-green-sovereign-bonds-in-canada",
+      "source": "Yicai Global"
+    },
+    {
+      "date": "2026-10-23",
+      "label": "23 Oct 2026",
+      "title": "Result of the tenders of RMB Sovereign Bonds held on 23 October 2026",
+      "highlight": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/10/20261023-3/",
+      "source": "Hong Kong Monetary Authority"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "China Finishes Issuing USD194.4 Billion of Ultra-Long Special Treasury Bonds for 2026",
+      "highlight": "USD194.4 Billion",
+      "url": "https://www.yicaiglobal.com/news/china-finishes-issuing-usd1944-billion-of-ultra-long-special-treasury-bonds-for-2026",
+      "source": "Yicai",
+      "label": "16 Oct 2026"
+    },
+    {
+      "date": "2026-09-09",
+      "label": "9 Sep 2026",
+      "title": "China Starts Deploying USD119.3 Billion Through New Financing Tool",
+      "highlight": "USD119.3 Billion",
+      "url": "https://www2.yicaiglobal.com/news/china-deploys-first-tranche-of-this-years-usd1193-billion-policy-financing-tool",
+      "source": "Yicai Global"
+    },
+    {
+      "date": "2026-09-07",
+      "label": "7 Sep 2026",
+      "title": "China to issue 300 bln yuan in special treasury bonds to boost capital of financial firms",
+      "highlight": "300 bln yuan",
+      "url": "https://english.news.cn/20260907/440294e65f97491dad0f4fa402f73d49/c.html",
+      "source": "Xinhua"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-26T04:38Z",
+  "reviewed": "2026-12-16T09:28Z",
+  "symbols": [
+    {
+      "kicker": "The Five-Star Red Flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cn.svg",
+      "alt": "The flag of China: red, with one large yellow five-pointed star and four smaller yellow stars in an arc beside it in the upper hoist corner",
+      "flag": true
+    },
+    {
+      "kicker": "National emblem",
+      "title": "Tiananmen",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/china-tiananmen.svg",
+      "alt": "Tiananmen beneath five stars, from the national emblem, engraved in gold on deep teal",
+      "source": "Constitution of the People’s Republic of China, Article 142, State Council, 2019",
+      "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html"
+    },
+    {
+      "kicker": "National emblem",
+      "title": "The ears of grain",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/china-grain.svg",
+      "alt": "Three ears of grain bound in a sheaf, from the national emblem, engraved in gold on deep teal",
+      "source": "Law of the People’s Republic of China on the National Emblem, Article 2, Supreme People’s Court, 2016",
+      "url": "https://english.court.gov.cn/2016-04/14/c_761452.htm"
+    },
+    {
+      "kicker": "National emblem",
+      "title": "The cogwheel",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/china-cogwheel.svg",
+      "alt": "A cogwheel, from the national emblem, engraved in gold on deep teal",
+      "source": "Constitution of the People’s Republic of China, Article 142, State Council, 2019",
+      "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html"
+    },
+    {
+      "kicker": "1949",
+      "title": "1 October",
+      "mark": "1"
+    }
+  ],
+  "ratings": {
+    "about": "Sovereign credit rating of China, as the Ministry of Finance of the People’s Republic of China stated it. Shown at the top of the China Data Room (tools/build_data_room.py). Preeti Sinha, Founder, 3 Dec 2026: “Add the sovereign ratings from all 3 rating agencies on the top of the data room.”",
+    "checked": "2026-12-16",
+    "items": [
+      {
+        "agency": "Fitch Ratings",
+        "rating": "A",
+        "outlook": "",
+        "scale": "Sovereign credit rating",
+        "action": "Lowered from A+",
+        "date": "2025-04-03",
+        "source": "Ministry of Finance of the People’s Republic of China, statement of 3 April 2025",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202504/t20250403_3961394.htm"
+      }
+    ],
+    "note": "The Ministry of Finance’s statement of 3 April 2025 reports Fitch Ratings’ decision to lower China’s sovereign credit rating from “A+” to “A”; it does not state an outlook, and the Ministry said that it regretted the decision and did not accept it. No official Chinese page giving Moody’s or S&P Global Ratings’ rating was found. Investment grade begins at BBB− at Fitch and S&P, and at Baa3 at Moody’s."
+  },
+  "brief": {
+    "about": "The China Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The China Blueprint · In brief",
+    "heading": "A green sovereign issuer. Shelter still out of reach.",
+    "text": "China has financed clean air and public health with the development banks: a $500 million World Bank programme for Hebei’s air in 2016, the AIIB’s first investment in China in 2017 and an emergency public health loan in 2020. In 2025 it issued its first RMB green sovereign bond, CNY 6 billion, in London. Electricity reaches 100%, clean cooking 90% and basic drinking water 96.1% (2024), and the WHO service coverage index is 85 (2023). Shelter is furthest from reach: only 68.9% have safely managed sanitation (2024). The Blueprint: finance built on the clean grid, the farmland and the green sovereign bonds China already issues can bring safely managed sanitation to every home.",
+    "link": {
+      "text": "The Data Room for China",
+      "url": "https://perfectnations.com/blueprints/china/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2020 (the Hebei air pollution programme, approved in 2016)",
+        "url": "https://www.worldbank.org/en/results/2020/05/07/breathing-easier-supporting-chinas-ambitious-air-pollution-control-targets"
+      },
+      {
+        "text": "AIIB, 2017 (its first investment in China)",
+        "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Invests-to-Reduce-Coal-Use-and-Improve-Air-Quality-in-Beijing.html"
+      },
+      {
+        "text": "Ministry of Finance, 2025 (the first RMB green sovereign bond, in London)",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202504/t20250403_3961408.htm"
+      },
+      {
+        "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+        "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CN"
+      }
+    ],
+    "checked": "2026-12-07"
+  }
+}

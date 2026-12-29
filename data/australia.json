@@ -1,0 +1,589 @@
+{
+  "nation": "Australia",
+  "page_version": "1.0",
+  "updated": "2026-12-19",
+  "steward": {
+    "name": "Charlotte Nguyen",
+    "role": "Nation Steward of Australia"
+  },
+  "population": 27614411,
+  "hero": {
+    "lead": "A continent of 27.6 million, rich in minerals and farmland, whose Treasury plans about A$125 billion of bonds in 2026-27, including green bonds, with A$975 billion of government securities on issue.",
+    "stats": [
+      {
+        "value": "A$125bn",
+        "label": "Treasury bond issuance planned, 2026-27"
+      },
+      {
+        "value": "51.9%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "1.9%",
+        "label": "Growth projected for 2026, IMF"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "Green bonds, and homes for those in need.",
+    "record": [
+      {
+        "value": "A$125bn",
+        "money": true,
+        "text": "Treasury Bonds, including Green Treasury Bonds, planned for 2026-27: about A$79 billion to refinance and A$46 billion net",
+        "source": "AOFM, 2026",
+        "url": "https://www.aofm.gov.au/node/1446"
+      },
+      {
+        "value": "A$975.3bn",
+        "money": true,
+        "text": "Australian Government Securities on issue at 5 June 2026",
+        "source": "AOFM, 2026",
+        "url": "https://www.aofm.gov.au/node/1440"
+      },
+      {
+        "value": "A$9.1bn",
+        "money": true,
+        "text": "Committed by the Clean Energy Finance Corporation in 2025-26 (1 July 2025 to 30 June 2026), of A$27.1 billion committed over its life",
+        "source": "CEFC, 2026",
+        "url": "https://www.cefc.com.au/media/media-release/from-ambition-to-execution-cefc-mobilises-105-billion-in-clean-energy-project-value/"
+      },
+      {
+        "value": "51.9%",
+        "money": false,
+        "text": "General government gross debt, share of GDP, 2025",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/AUS"
+      },
+      {
+        "value": "1.9%",
+        "money": false,
+        "text": "Real GDP growth projected for 2026",
+        "source": "IMF, WEO Oct 2026",
+        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/AUS"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Committed",
+        "tone": "active",
+        "name": "Distribution Connected Accelerator Program, with Infradebt",
+        "detail": "Clean Energy Finance Corporation · announced 3 August 2026 · up to 16 hybrid solar, battery and battery retrofit projects of up to 5MW",
+        "amount": "A$100M",
+        "money": true,
+        "note": "Mid-scale projects connected to the distribution network, the “missing middle” of the energy transition",
+        "text": "A CEFC commitment of A$100 million to a programme with Infradebt, an infrastructure debt fund manager, to develop up to 16 hybrid solar, battery and battery retrofit projects. It finances distribution-connected assets of up to 5MW and serves the energy standard.",
+        "by": [
+          "Clean Energy Finance Corporation",
+          "Infradebt"
+        ],
+        "url": "https://www.cefc.com.au/media/media-release/new-cefc-infradebt-program-to-unlock-missing-middle-of-clean-energy-transition/"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Green Treasury Bond due June 2036",
+        "detail": "AOFM · coupon 5.00% · matures 21 June 2036 · syndicated May 2026, settled 26 May 2026 · yield 5.065%",
+        "amount": "A$7.5bn",
+        "money": true,
+        "note": "A$24.4 billion of bids at the final clearing price",
+        "text": "A Green Treasury Bond of the Commonwealth of Australia, issued by syndication in May 2026. The Commonwealth allocates an amount equal to its net proceeds to eligible green expenditures under three goals: climate change mitigation, climate change adaptation and improved environmental outcomes.",
+        "by": [
+          "AOFM"
+        ],
+        "url": "https://www.aofm.gov.au/node/1438"
+      },
+      {
+        "cat": "govt",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Housing Australia Future Fund Facility and National Housing Accord Facility, Rounds One and Two",
+        "detail": "Housing Australia · 279 projects · 9,284 social and 9,366 affordable homes · rounds completed 30 June 2025 · Round Three opened January 2026",
+        "amount": "A$14.0bn",
+        "money": true,
+        "note": "Round One A$10,230 million and Round Two A$3,791 million",
+        "text": "Availability payments, concessional loans and grants from Housing Australia, with contracts signed, that support a pipeline of more than 18,650 social and affordable homes across Australia. It serves the shelter standard.",
+        "by": [
+          "Housing Australia"
+        ],
+        "url": "https://www.housingaustralia.gov.au/media/contracts-signed-support-18650-social-and-affordable-homes-under-housing-australia-future"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "Household Energy Upgrades Fund",
+        "detail": "Clean Energy Finance Corporation · A$1 billion fund · lenders include Brighte, Commonwealth Bank, ING, Plenti, Plico and Westpac",
+        "amount": "A$535M",
+        "money": true,
+        "note": "Committed by the CEFC through the fund, supporting more than A$1 billion of discounted household lending (11 August 2026)",
+        "text": "Low-interest loans through banks and lenders for solar panels, batteries, heat pumps, insulation and other upgrades to existing homes. CSIRO analysis of fund data finds that households save an average of A$1,700 to A$2,300 a year on electricity bills, which serves the energy standard at home.",
+        "by": [
+          "Clean Energy Finance Corporation"
+        ],
+        "url": "https://www.cefc.com.au/media/media-release/from-ambition-to-execution-cefc-mobilises-105-billion-in-clean-energy-project-value/"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "National Agreement on Social Housing and Homelessness",
+        "detail": "Australian Government with the states and territories · five years from 1 July 2024 · announced 26 June 2024",
+        "amount": "A$9.3bn",
+        "money": true,
+        "note": "Doubles Commonwealth funding for homelessness, which the states and territories must match",
+        "text": "Commonwealth funding shared by the states and territories over five years for social housing and homelessness services. It serves the shelter standard for people without a secure home.",
+        "by": [
+          "Australian Government",
+          "State and territory governments"
+        ],
+        "url": "https://www.pm.gov.au/media/delivering-more-homes-australia"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Green Treasury Bond due June 2034 (inaugural)",
+        "detail": "AOFM · coupon 4.25% · matures 21 June 2034 · priced 4 June 2024 · yield 4.295%",
+        "amount": "A$7bn",
+        "money": true,
+        "note": "Final order book of A$22.89 billion, more than three times the size; 91 unique investors",
+        "text": "The first Green Treasury Bond of the Commonwealth of Australia, sold by syndication in June 2024. Its proceeds are matched to eligible green expenditures, with annual allocation and impact reports from the AOFM from 2025.",
+        "by": [
+          "AOFM"
+        ],
+        "url": "https://www.aofm.gov.au/node/1358"
+      },
+      {
+        "cat": "govt",
+        "status": "Active",
+        "tone": "active",
+        "name": "Remote housing in the Northern Territory",
+        "detail": "Australian and Northern Territory Governments · announced 12 March 2024 · up to 2,700 new homes by mid-2034 · 300 built by 12 January 2026",
+        "amount": "A$4bn",
+        "money": true,
+        "note": "A joint investment over 10 years; a separate A$120 million Commonwealth contribution over three years for homelands",
+        "text": "A joint investment of the Australian and Northern Territory Governments in new homes for remote First Nations communities and town camps. It serves the shelter standard and the national commitment to Close the Gap.",
+        "by": [
+          "Australian Government",
+          "Northern Territory Government"
+        ],
+        "url": "https://ministers.pmc.gov.au/mccarthy/2026/300-new-homes-built-first-nations-remote-communities-northern-territory"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Sustainability bond, 15 years",
+        "detail": "Housing Australia · Affordable Housing Bond Aggregator · issued 8 November 2023 · 15-year tenor · AAA-rated, Government-guaranteed",
+        "amount": "A$582M",
+        "money": true,
+        "note": "Housing Australia has issued over A$2.8 billion of social and sustainability bonds since March 2019",
+        "text": "A bond whose net proceeds are used to provide loans to registered community housing providers. At issue, Housing Australia announced its largest lending deal, A$517 million to the Building Communities consortium for 1,370 new homes in Melbourne, of which up to A$422 million through the bond aggregator; it serves the shelter standard.",
+        "by": [
+          "Housing Australia"
+        ],
+        "url": "https://www.housingaustralia.gov.au/investor-relations"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2024",
+        "figure": "A$4B",
+        "money": true,
+        "title": "Homes for remote communities",
+        "text": "A ten-year commitment of the Federal and Northern Territory Governments: up to 270 homes a year, with the goal of halving overcrowding.",
+        "source": "Prime Minister of Australia",
+        "url": "https://www.pm.gov.au/media/landmark-4-billion-investment-remote-housing-northern-territory-help-close-gap"
+      },
+      {
+        "year": "2024",
+        "figure": "A$1B",
+        "money": true,
+        "title": "Cheaper loans for home energy",
+        "text": "A$1 billion from the Government to the CEFC to make home energy cheaper; its first commitment, in May 2024, backed discounted green loans for solar and batteries.",
+        "source": "Clean Energy Finance Corporation",
+        "url": "https://www.cefc.com.au/media/media-release/cefc-identifies-850m-in-potential-green-loans-announces-plenti-as-first-heuf-commitment/"
+      },
+      {
+        "year": "2024",
+        "figure": "A$7B",
+        "money": true,
+        "title": "The first Green Treasury Bond",
+        "text": "The initial issue of the June 2034 Green Treasury Bond, in June 2024, for climate change mitigation, adaptation and better environmental outcomes.",
+        "source": "AOFM",
+        "url": "https://www.aofm.gov.au/sites/default/files/2026-03-30/Australian%20Government%20Green%20Treasury%20Bond%20Allocation%20and%20Impact%20Report%202026.pdf"
+      },
+      {
+        "year": "2024",
+        "figure": "A$9.3B",
+        "money": true,
+        "title": "A national housing agreement",
+        "text": "Five years from 1 July 2024, shared among the states and territories, for homelessness services and for building and repairing social housing.",
+        "source": "Prime Minister of Australia",
+        "url": "https://www.pm.gov.au/media/delivering-more-homes-australia"
+      },
+      {
+        "year": "2026",
+        "figure": "A$7.5B",
+        "money": true,
+        "title": "A second green bond",
+        "text": "A 5.00% Green Treasury Bond due June 2036, syndicated in May 2026 with an order book of A$24 billion, the largest green syndication on record.",
+        "source": "AOFM",
+        "url": "https://www.aofm.gov.au/sites/default/files/2026-10-23/AOFM%20Annual%20Report%202025-26.pdf"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Minerals",
+        "figure": "10.5%",
+        "money": false,
+        "label": "Of GDP from mineral rents, 2021",
+        "text": "Iron ore, lithium, gold and coal: mineral rents worth a tenth of the economy.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Minerals-Australia-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Minerals-Australia-300x224.jpg",
+        "alt": "Iron ore mine in the red earth of the Pilbara, Australia"
+      },
+      {
+        "name": "The Farmland",
+        "figure": "47.2%",
+        "money": false,
+        "label": "Of the land in agriculture, 2023",
+        "text": "Grazing and grain across almost half the continent.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Australia-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Australia-300x224.jpg",
+        "alt": "Wheat fields and grazing sheep under a wide sky in Australia"
+      },
+      {
+        "name": "The Land",
+        "figure": "7.69M km²",
+        "money": false,
+        "label": "Land area, 2023",
+        "text": "A continent of sun and wind, with room for the energy of a region.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Australia-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Australia-300x224.jpg",
+        "alt": "Red plains and desert oaks of the outback under a clear sky, Australia"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "26.7%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "A quarter of the power renewable in 2021, and rising fast with sun and wind.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Australia-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Australia-300x224.jpg",
+        "alt": "Solar farm and wind turbines with power lines in Australia"
+      },
+      {
+        "name": "The People",
+        "figure": "27.6m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "17.7% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Australia-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Australia-300x224.jpg",
+        "alt": "Tree-lined street with sandstone buildings in central Melbourne, Australia"
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-06",
+    "items": [
+      {
+        "standard": "Health",
+        "name": "An AI scribe for clinicians",
+        "who": "Metro South Health, Queensland",
+        "status": "Rolling out",
+        "text": "At Metro South Health, an AI scribe listens to consultations, keeps no recording and drafts notes and referral letters, so clinicians can spend more time on patient care.",
+        "figure": "92%",
+        "label": "of clinicians in the pilot reported reduced administrative burden",
+        "source": "Metro South Health, Annual Report 2025–2026",
+        "url": "https://www.metrosouth.health.qld.gov.au/__data/assets/pdf_file/0027/509940/annual-report-2025-2026.pdf"
+      },
+      {
+        "standard": "Education",
+        "name": "AI that guides pupils’ thinking",
+        "who": "NSW Department of Education",
+        "status": "At scale",
+        "text": "Every NSW public school pupil in Years 5 to 12 can use a department-owned AI tool that guides them with open-ended questions instead of handing over full answers.",
+        "source": "NSW Department of Education, 2 June 2026",
+        "url": "https://education.nsw.gov.au/teaching-and-learning/education-for-a-changing-world/nsweduchat"
+      },
+      {
+        "standard": "Enablers",
+        "name": "AI cameras that spot bushfires early",
+        "who": "Green Triangle Fire Alliance, co-funded by the South Australian Government",
+        "status": "In use",
+        "text": "Eight AI-powered cameras watch more than a million hectares of the Limestone Coast and send real-time alerts at the earliest signs of smoke and fire.",
+        "figure": "87",
+        "label": "unplanned fires detected since 2023",
+        "source": "Premier of South Australia, 1 May 2026",
+        "url": "https://premier.sa.gov.au/media-releases/news-items/high-tech-network-supports-early-bushfire-responses"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Australia.",
+    "items": [
+      {
+        "standard": "Food",
+        "name": "OzHarvest",
+        "text": "A food rescue organisation that collects surplus food and delivers it to charities: 35,096,144 meals and 1,544 charities supported in 2025, with hampers now reaching remote communities such as Jabiru in the Northern Territory. Income from its catering, Refettorio and OzHarvest Ventures products supports the work.",
+        "source": "OzHarvest Impact Report 2025",
+        "url": "https://2025impactreport.ozharvest.org/wp-content/uploads/2026/06/OzHarvest-Impact-Report-2025.pdf"
+      },
+      {
+        "standard": "Food",
+        "name": "SecondBite",
+        "text": "One of Australia’s largest food relief organisations, which rescues surplus food from growers, manufacturers and retailers for charities and community groups. Since its merger with FareShare on 1 July 2024 it also cooks rescued food into ready-to-eat meals: more than 2.8 million in the first year.",
+        "source": "SecondBite | FareShare, 2025",
+        "url": "https://www.fareshare.net.au/latest-news/secondbite-and-fareshare-merger-marks-first-anniversary/"
+      },
+      {
+        "standard": "Health",
+        "name": "Purple House",
+        "text": "An Indigenous owned and operated health service that has brought people with kidney failure home to Country for dialysis for more than 20 years, across 20 remote communities in the Northern Territory, Western Australia and South Australia, with more than 11,000 treatments a year. It also runs Bush Balm, a bush medicine social enterprise.",
+        "source": "Purple House, 2026",
+        "url": "https://www.purplehouse.org.au/dialysis-on-country-helping-close-the-gap-for-remote-communities/"
+      },
+      {
+        "standard": "Shelter",
+        "name": "Nightingale Housing",
+        "text": "A not-for-profit that delivers homes sold to residents and community housing providers, not investors, at prices set to recover the costs of funding, land, design and building.",
+        "source": "Nightingale Housing",
+        "url": "https://nightingalehousing.org/"
+      },
+      {
+        "standard": "Energy",
+        "name": "Pingala",
+        "text": "A community energy organisation helping renters and people living in apartments and social housing to access renewable energy. In March 2026 it launched the Goulburn Community Solar Farm, which it describes as the first community-owned solar and battery farm in New South Wales, expected to power about 500 homes.",
+        "source": "Pingala, 2026",
+        "url": "https://www.pingala.org.au/news/out-in-the-community"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Vanguard Laundry",
+        "text": "A work-integrated social enterprise laundry, established in Toowoomba, Queensland, in 2016, that employs people facing complex barriers to work in a commercial laundry for hospitals, motels and mining camps. It creates around seventy new employment opportunities each year, and about thirty staff move into long-term employment in the open market each year.",
+        "source": "Impact Boom, 2025",
+        "url": "https://www.impactboom.org/blog/2025/05/15/ryan-salzke-on-creating-employment-opportunities-and-uplifting-people-with-barriers-to-work"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Food",
+    "gap": "13.8%",
+    "gap_text": "Of Australians are moderately or severely food insecure.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 86.2,
+      "display": "86.2%",
+      "note": "Not food insecure; 13.8% are moderately or severely food insecure",
+      "source": "FAO, 2023",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AU"
+    },
+    {
+      "name": "Water",
+      "value": 100.0,
+      "display": "100%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=AU"
+    },
+    {
+      "name": "Shelter",
+      "value": 95.8,
+      "display": "95.8%",
+      "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AU"
+    },
+    {
+      "name": "Energy",
+      "value": 100.0,
+      "display": "100%",
+      "note": "100% cook with clean fuels and technology; 100% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AU"
+    },
+    {
+      "name": "Education",
+      "value": 90.9,
+      "display": "90.9",
+      "note": "90.9% of children read a simple text by the end of primary school",
+      "source": "World Bank, 2021",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AU"
+    },
+    {
+      "name": "Health",
+      "value": 89.0,
+      "display": "89",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~AUS"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 98.5,
+      "display": "98.5%",
+      "note": "Above US$8.30 a day; 1.5% live below it, dated",
+      "source": "World Bank, 2020",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AU"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-11",
+      "label": "11 Dec 2026",
+      "title": "Aboriginal Investment NT unlocks $4 m investment in Australia’s largest First Nations-led carbon initiative",
+      "highlight": "$4 m",
+      "url": "https://nit.com.au/11-12-2026/28011/aboriginal-investment-nt-unlocks-4-m-investment-in-australias-largest-first-nations-led-carbon-initiative",
+      "source": "National Indigenous Times"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "16 Nov 2026",
+      "title": "Cheaper, cleaner energy for South Australia’s apartment residents",
+      "highlight": "",
+      "url": "https://www.pv-magazine-australia.com/press-releases/cheaper-cleaner-energy-for-south-australias-apartment-residents/",
+      "source": "pv magazine Australia (press release)"
+    },
+    {
+      "date": "2026-11-02",
+      "label": "2 Nov 2026",
+      "title": "Neoen secures AU$1.8 billion to finance 1.2GW Australian solar, wind and storage portfolio",
+      "highlight": "AU$1.8 billion",
+      "url": "https://www.pv-tech.org/neoen-secures-au1-8-billion-to-finance-1-2gw-australian-solar-wind-and-storage-portfolio/",
+      "source": "PV Tech"
+    },
+    {
+      "date": "2026-08-18",
+      "label": "18 Aug 2026",
+      "title": "CEFC commits $150m to help small business cut energy costs",
+      "highlight": "$150m",
+      "url": "https://www.sustainabilitymatters.net.au/content/sustainability/news/cefc-commits-150m-to-help-small-business-cut-energy-costs-578844990",
+      "source": "Sustainability Matters"
+    },
+    {
+      "date": "2026-08-03",
+      "label": "3 Aug 2026",
+      "title": "New CEFC, Infradebt program to unlock ‘missing middle’ of clean energy transition",
+      "highlight": "",
+      "url": "https://www.cefc.com.au/media/media-release/new-cefc-infradebt-program-to-unlock-missing-middle-of-clean-energy-transition/",
+      "source": "Clean Energy Finance Corporation"
+    },
+    {
+      "date": "2026-07-02",
+      "label": "2 Jul 2026",
+      "title": "CEFC commits $22 million to electric truck rollout for Zenobē Australia",
+      "highlight": "$22 million",
+      "url": "https://www.cefc.com.au/media/media-release/cefc-commits-22-million-to-electric-truck-rollout-for-zenobe-australia/",
+      "source": "Clean Energy Finance Corporation"
+    },
+    {
+      "date": "2026-06-26",
+      "title": "Issuance Program Update: June 2026",
+      "highlight": "",
+      "url": "https://www.aofm.gov.au/node/1018",
+      "source": "AOFM",
+      "label": "26 Jun 2026"
+    },
+    {
+      "date": "2026-05-19",
+      "label": "19 May 2026",
+      "title": "Pricing of new June 2036 Green Treasury Bond",
+      "highlight": "",
+      "url": "https://www.aofm.gov.au/node/1438",
+      "source": "AOFM"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-17T04:27Z",
+  "reviewed": "2026-11-17T07:42Z",
+  "brief": {
+    "about": "The Australia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Australia Blueprint · In brief",
+    "heading": "Strong capital markets. Food still out of reach.",
+    "text": "Australia finances its transition and its housing through its own markets and agencies: A$7 billion in its first Green Treasury Bond in June 2024, a second of A$7.5 billion in May 2026 that drew orders of A$24 billion, and A$9.3 billion over five years for social housing and homelessness. Everyone has basic drinking water and electricity, 95.8% have safely managed sanitation and, when last measured in 2020, 98.5% lived above US$8.30 a day. Food is furthest from reach: 13.8% of Australians are moderately or severely food insecure, so food stands at 86.2%. The Blueprint: bring the discipline of its green bonds to food, financed against Australia’s own farmland and water, so that every household can afford a healthy diet.",
+    "link": {
+      "text": "The Data Room for Australia",
+      "url": "https://perfectnations.com/blueprints/australia/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "AOFM, 2026 (the first Green Treasury Bond)",
+        "url": "https://www.aofm.gov.au/sites/default/files/2026-03-30/Australian%20Government%20Green%20Treasury%20Bond%20Allocation%20and%20Impact%20Report%202026.pdf"
+      },
+      {
+        "text": "AOFM, Annual Report 2025–26 (the second green bond)",
+        "url": "https://www.aofm.gov.au/sites/default/files/2026-10-23/AOFM%20Annual%20Report%202025-26.pdf"
+      },
+      {
+        "text": "Prime Minister of Australia, 2024 (the housing agreement)",
+        "url": "https://www.pm.gov.au/media/delivering-more-homes-australia"
+      },
+      {
+        "text": "FAO, 2023 (food insecurity)",
+        "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AU"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/au.svg",
+      "alt": "The flag of Australia: deep blue, with the Union Jack in the upper hoist, the seven-pointed Commonwealth Star beneath it and the five white stars of the Southern Cross in the fly",
+      "flag": true
+    },
+    {
+      "kicker": "National flower",
+      "title": "The golden wattle",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/australia-wattle.svg",
+      "alt": "A sprig of golden wattle, with its round, fluffy flower heads and long curved leaves, engraved in gold on deep teal",
+      "source": "Department of the Prime Minister and Cabinet, 2026",
+      "url": "https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-floral-emblem"
+    },
+    {
+      "kicker": "On the coat of arms",
+      "title": "The kangaroo and the emu",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/australia-kangaroo-emu.svg",
+      "alt": "A kangaroo and an emu facing each other beneath the seven-pointed Commonwealth Star, the supporters of the Commonwealth Coat of Arms, engraved in gold on deep teal",
+      "source": "Department of the Prime Minister and Cabinet, 2026",
+      "url": "https://www.pmc.gov.au/honours-and-symbols/commonwealth-coat-arms"
+    },
+    {
+      "kicker": "National gemstone",
+      "title": "The opal",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/australia-opal.svg",
+      "alt": "An oval opal in a beaded setting, its play of colour shown as a mosaic of facets, with sparkles around it, engraved in gold on deep teal",
+      "source": "Department of the Prime Minister and Cabinet, 2026",
+      "url": "https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-gemstone"
+    },
+    {
+      "kicker": "1788",
+      "title": "26 January",
+      "mark": "26"
+    }
+  ]
+}

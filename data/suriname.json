@@ -1,0 +1,709 @@
+{
+ "nation": "Suriname",
+ "page_version": "1.0",
+ "updated": "2026-12-16",
+ "steward": {
+  "name": "Sharda Ramdin",
+  "role": "Nation Steward of Suriname"
+ },
+ "population": 639850,
+ "hero": {
+  "lead": "A nation of 640,000 with forest across nine tenths of its land, where TotalEnergies took a $10.5 billion decision in October 2024 to develop the GranMorgu oil field, with first oil expected in 2028.",
+  "stats": [
+   {
+    "value": "$10.5bn",
+    "label": "GranMorgu offshore oil investment, decided 2024"
+   },
+   {
+    "value": "4%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "96.9%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From restructuring to the bond markets.",
+  "landmarks": [
+   {
+    "year": "2021",
+    "figure": "SDR 472.8M",
+    "money": true,
+    "title": "IMF support for fiscal sustainability",
+    "text": "Announced on 22 December 2021: the IMF Executive Board approved a 36-month arrangement to restore fiscal sustainability and expand social safety net programmes.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2021/12/22/pr21400-imf-executive-board-approves-extended-arrangement-under-the-extended-fund-facility-suriname"
+   },
+   {
+    "year": "2022",
+    "figure": "$150M",
+    "money": true,
+    "title": "Budget support for fiscal reform",
+    "text": "Approved by the IDB on 2 November 2022: a policy-based loan to restore fiscal sustainability and promote higher growth, with stronger tax systems and spending control.",
+    "source": "IDB",
+    "url": "https://www.iadb.org/en/project/SU-L1065"
+   },
+   {
+    "year": "2023",
+    "figure": "$912M",
+    "money": true,
+    "title": "A restructuring tied to oil royalties",
+    "text": "Completed on 6 December 2023: two Eurobonds totalling $912 million exchanged for a $660 million bond and an instrument tied to Block 58 oil royalties.",
+    "source": "Ministry of Finance and Planning",
+    "url": "https://gov.sr/restructuring-of-bondholders-finalized/"
+   },
+   {
+    "year": "2024",
+    "figure": "$45M",
+    "money": true,
+    "title": "Power, water and telecoms for villages",
+    "text": "Approved by the IDB on 2 October 2024: a loan for renewable electricity, potable water, telecommunications and a bioeconomy in villages of Suriname’s Amazon rural areas.",
+    "source": "IDB",
+    "url": "https://www.iadb.org/en/project/SU-L1076"
+   },
+   {
+    "year": "2025",
+    "figure": "$1.575bn",
+    "money": true,
+    "title": "New bonds end the oil link",
+    "text": "Reported in November 2025: bonds of $525M due 2030 and $1.05bn due 2035 issued, over $4.7bn subscribed, to repay the 2033 bonds and abolish the oil-linked instrument.",
+    "source": "Ministry of Finance and Planning",
+    "url": "https://gov.sr/verantwoorde-herfinanciering-en-nieuw-vertrouwen-in-het-economisch-beleid/"
+   },
+   {
+    "year": "2026",
+    "figure": "$15M",
+    "money": true,
+    "title": "Equity for lending to small firms",
+    "text": "Signed on 7 December 2026: IDB Invest equity in Finabank, approved on 19 May, to strengthen its capital base for more loans to small and medium-sized enterprises.",
+    "source": "IDB Invest",
+    "url": "https://idbinvest.org/en/projects/finabank-equity-0"
+   }
+  ],
+  "record": [
+   {
+    "value": "$10.5bn",
+    "money": true,
+    "text": "Final investment decision on the GranMorgu development, Block 58, 1 October 2024; first oil expected in 2028",
+    "source": "TotalEnergies, 2024",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159363_20241001.pdf"
+   },
+   {
+    "value": "$1.6bn",
+    "money": true,
+    "text": "Bank loan concluded by Staatsolie, the state oil company, on 14 May 2025 with 18 banks and financial institutions, to finance its 20% participation in GranMorgu",
+    "source": "Staatsolie, 2025",
+    "url": "https://www.staatsolie.com/en/news/staatsolie-and-the-granmorgu-project-backed-by-broad-inter-national-confidence/"
+   },
+   {
+    "value": "SDR 430.7M",
+    "money": false,
+    "text": "IMF credit outstanding at 31 March 2026",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/en/Countries/SUR"
+   },
+   {
+    "value": "96.9%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SUR"
+   },
+   {
+    "value": "4%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/SUR"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Follow-on 8.50% dollar bond due 2035",
+    "detail": "Ministry of Finance and Planning · a further issue of the 8.50% notes due 2035 · notes outstanding $1,315M in the notice of 7 April 2026, up from $1,050M in January 2026 (arithmetic: $265M)",
+    "amount": "$265M",
+    "money": true,
+    "note": "The Ministry of Finance and Planning states that the Republic issued a Social Bond in February 2026, to finance eligible social expenditures and priority social projects",
+    "text": "A further issue of the Republic’s 8.50% notes due 2035, which took the notes outstanding from $1.05 billion to $1.315 billion in early 2026. The Ministry of Finance and Planning states that the Republic issued a Social Bond in February 2026 to finance eligible social expenditures and priority social projects, and the Republic’s legal adviser states that a portion of the net proceeds of this follow-on issue goes to them. What the spending delivers for the BASE standards is to be confirmed project by project.",
+    "by": [
+     "Republic of Suriname",
+     "Ministry of Finance and Planning"
+    ],
+    "url": "https://gov.sr/?p=153870"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Two dollar bonds due 2030 and 2035",
+    "detail": "Ministry of Finance and Planning · closed 6 November 2025 · $525M of 7.70% notes due 2030 · $1,050M of 8.50% notes due 2035 · indenture of 6 November 2025",
+    "amount": "$1.575bn",
+    "money": true,
+    "note": "Funded the purchase of $419.8M of the 7.95% Cash/PIK notes due 2033 tendered in October 2025 and the redemption of the rest",
+    "text": "Two bonds of the Republic of Suriname that refinanced its 7.95% Cash/PIK notes due 2033: the proceeds bought back and redeemed those notes, retire part of the Oil-Linked Securities and may prepay bilateral debt. A refinancing, it is not earmarked to any one of the BASE standards.",
+    "by": [
+     "Republic of Suriname",
+     "Ministry of Finance and Planning",
+     "Suriname Debt Management Office"
+    ],
+    "url": "https://gov.sr/?p=148876"
+   },
+   {
+    "cat": "govt",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Staatsolie bank loan for its GranMorgu participation",
+    "detail": "Staatsolie · concluded 14 May 2025 · 18 banks and financial institutions · finances a 20% participation in GranMorgu · repays an outstanding $130M bank loan",
+    "amount": "$1.6bn",
+    "money": true,
+    "note": "Staatsolie estimates that $2.4bn is required for its 20% participation",
+    "text": "A loan from a consortium of international, regional and local banks to Staatsolie, the state oil company, to finance its twenty percent participation in the GranMorgu development and to repay an outstanding bank loan of $130 million. The participation gives a company owned by the state a direct share of the field, whose earnings could one day finance the BASE standards.",
+    "by": [
+     "Staatsolie"
+    ],
+    "url": "https://www.staatsolie.com/en/news/staatsolie-and-the-granmorgu-project-backed-by-broad-inter-national-confidence/"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Staatsolie bonds for its GranMorgu participation",
+    "detail": "Staatsolie · issued March 2025 · for its 20% participation in GranMorgu",
+    "amount": "$516M",
+    "money": true,
+    "note": "With the $1.6bn bank loan, own cash and cash flow, part of a $2.4bn requirement",
+    "text": "Bonds issued by Staatsolie in 2025 to finance its twenty percent participation in the GranMorgu project, alongside the bank loan, its own cash and the cash flow of its business. With the loan, they give a company owned by the state a fifth of the field.",
+    "by": [
+     "Staatsolie"
+    ],
+    "url": "https://www.staatsolie.com/en/news/staatsolie-2025-financial-statements-approved-strong-results-and-us-400-million-contribution-to-the-state-treasury/"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Trade finance facility and credit line for TrustBank Amanah",
+    "detail": "Afreximbank · signed in Paramaribo, announced 30 November 2026 · $5M trade finance facility · $10M credit line · tenor not stated",
+    "amount": "$15M",
+    "money": true,
+    "note": "The first bank in Suriname to sign financing facilities with Afreximbank",
+    "text": "Two Afreximbank facilities, a $5 million trade finance facility and a $10 million credit line, that give TrustBank Amanah $15 million to support its corporate clients with letters of credit and bank guarantees, in sectors that include export, manufacturing, agriculture, ICT and energy. It serves the BASE standards only indirectly, through credit to Surinamese firms.",
+    "by": [
+     "Afreximbank",
+     "TrustBank Amanah"
+    ],
+    "url": "https://africa.com/apo/trustbank-amanah-signs-usd-15-million-financing-facilities-with-afreximbank"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Trade finance facility with Finabank",
+    "detail": "IFC Global Trade Finance Program · signed in Paramaribo 15 May 2026 · guarantees to international banks for trade transactions originated by Finabank · amount not disclosed",
+    "amount": "",
+    "money": false,
+    "note": "For local businesses, especially small and medium enterprises, that import inputs and export",
+    "text": "IFC guarantees to international banks for letters of credit and other trade transactions that Finabank originates. The facility helps local businesses, especially small and medium enterprises, import the inputs they need, expand exports and create jobs, which carries the livelihood standard.",
+    "by": [
+     "IFC",
+     "Finabank"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2026/new-trade-finance-partnership-to-help-surinamese-businesses-grow-create-jobs"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Extended Fund Facility arrangement",
+    "detail": "IMF · the Fund-supported programme concluded in March 2025 · 2025 Article IV consultation concluded by the Executive Board on 26 January 2026 · no current arrangement",
+    "amount": "SDR 430.7M",
+    "money": false,
+    "note": "IMF credit outstanding at 31 March 2026; engagement continues under the IMF’s Post-Financing Assessment framework",
+    "text": "The IMF arrangement that supported Suriname’s stabilisation ended in March 2025, and no new arrangement is in place. In its 2025 Article IV consultation the IMF asks Suriname to raise the primary surplus while safeguarding priority investment in human capital, and to build the institutions to manage oil wealth once production begins.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/01/28/pr-26025-suriname-imf-executive-board-concludes-2025-article-iv-consultation"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Suriname Preparedness and Enhancing Resilient Communities Project",
+    "detail": "World Bank (IDA) · approved 28 February 2025 · concessional loan · project P504548 · the first IDA financing for Suriname, a member since October 2024",
+    "amount": "$22.2M",
+    "money": true,
+    "note": "Directly benefits 50,000 residents in and around Paramaribo and supports 35 communities, at least half of the initiatives women-led",
+    "text": "A concessional IDA loan that upgrades drainage in Greater Paramaribo, home to 67 percent of the population, improves emergency preparedness and funds community-led resilience projects in Paramaribo, Saramacca and Wanica. Better drainage protects homes and sanitation from flooding, which carries the shelter standard, the furthest from reach in Suriname.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/02/28/suriname-signs-novel-project-to-strengthen-resilience-against-environmental-shocks"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Equity investment in Finabank",
+    "detail": "IDB Invest · approved 19 May 2026 · signed 7 December 2026 · equity · project 15568-01",
+    "amount": "$15M",
+    "money": true,
+    "note": "To strengthen Finabank’s capital base and widen access to finance for small and medium enterprises",
+    "text": "An IDB Invest equity investment that strengthens the capital base of Finabank, a Surinamese commercial bank. A stronger base lets the bank increase access to finance for small and medium enterprises and make larger loans to corporate clients, in line with the growth of the economy expected from 2028. Credit for small firms carries the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Finabank"
+    ],
+    "url": "https://idbinvest.org/en/projects/finabank-equity-0"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Strengthening Flood Early Warning Systems in Suriname",
+    "detail": "Caribbean Development Bank · 13 May 2026 · grant financed by the European Union under the Intra-ACP EU Disaster Risk Reduction Programme",
+    "amount": "$698,700",
+    "money": true,
+    "note": "For flood-prone areas including Brokopondo, Sipaliwini, parts of Paramaribo, the Boven-Suriname watershed and coastal zones",
+    "text": "A grant that upgrades weather and river monitoring and forecasting, maps flood risk in 3D and sends timelier warnings through a Common Alerting Protocol, with public education. Earlier warnings protect lives, homes, food security and jobs in the areas most exposed to floods.",
+    "by": [
+     "Caribbean Development Bank",
+     "European Union"
+    ],
+    "url": "https://www.caribank.org/newsroom/news-and-events/eu-support-cdb-approves-financing-advance-flood-resilience-suriname"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Senior loan to Finabank for small enterprises",
+    "detail": "IDB Invest · approved 7 January 2025 · signed 19 March 2025 · seven-year senior loan · project 15068-01",
+    "amount": "$15M",
+    "money": true,
+    "note": "For loans to micro, small and medium enterprises, with a special focus on women-led firms",
+    "text": "A seven-year IDB Invest loan of up to $15 million that lets Finabank expand its lending to small and medium-sized enterprises in Suriname. Credit for small firms, women-led ones above all, carries the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Finabank"
+    ],
+    "url": "https://idbinvest.org/en/projects/debt-financing-finabank-nv"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Bio-SWEET: water, energy and telecommunications for Indigenous villages",
+    "detail": "IDB · approved 2 October 2024 · first $45M loan of a $135M conditional credit line in two tranches · 23.5 years, seven years’ grace · with a $1.5M grant · project SU-L1076",
+    "amount": "$45M",
+    "money": true,
+    "note": "Expected to benefit 1,200 households, 25 health centres, 30 schools and 50 commercial activities, and 400 women with bioeconomy jobs",
+    "text": "An IDB loan for disaster-resilient solar mini-grids, water collection, treatment and distribution systems and telecommunications in villages of the Amazon interior, with support for the bioeconomy. It carries the water, energy and livelihood standards where the national grid and piped water do not reach.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/SU-L1076"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Skills for Growth: Improving Education Opportunities and Competitiveness",
+    "detail": "IDB · approved 26 June 2024 · sovereign-guaranteed investment loan · five-year disbursement period · grace period of 5.5 years · project SU-L1072",
+    "amount": "$40M",
+    "money": true,
+    "note": "Expected to benefit about 66,000 students, the IDB release says",
+    "text": "An IDB loan that develops English language skills, digital skills and skills for work in tourism, ICT, agriculture and industrial maintenance, with updated English curricula, technology kits for classrooms and about ten technical and vocational programmes. It carries the education standard and, through skills for work, the livelihood standard.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/SU-L1072"
+   },
+   {
+    "cat": "regional",
+    "status": "Financing",
+    "tone": "active",
+    "name": "Expansion of Transmission and Distribution Systems",
+    "detail": "IsDB Group $47.685M · OPEC Fund $25.3M · Saudi Fund for Development $20.24M · Government of Suriname $12.47M · financing begun, release of 4 June 2024 · completion scheduled for the third quarter of 2028",
+    "amount": "$105.7M",
+    "money": true,
+    "note": "Expected to connect 4,350 new households and 470 new commercial units in Paramaribo and Nickerie",
+    "text": "A project that expands the electricity transmission and distribution network of the utility Energie Bedrijven Suriname (EBS) in Paramaribo and Nickerie, to raise capacity, stability and reliability. The IsDB Group, the OPEC Fund and the Saudi Fund for Development finance it with the Government of Suriname. New connections for 4,350 households carry the energy standard.",
+    "by": [
+     "IsDB Group",
+     "OPEC Fund for International Development",
+     "Saudi Fund for Development",
+     "Government of Suriname"
+    ],
+    "url": "https://www.isdb.org/news/us1057-million-boost-from-isdb-for-power-grid-in-suriname"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Financing Program for Productive and Sustainable Development",
+    "detail": "IDB · approved 16 February 2024 · sovereign-guaranteed loan · credit through the National Development Bank of Suriname (NOB) · project SU-L1069",
+    "amount": "$10M",
+    "money": true,
+    "note": "Working capital and investment credit for about 500 micro and small businesses; the IDB signing release gives $12 million",
+    "text": "An IDB loan that strengthens the National Development Bank of Suriname so that it can lend to micro, small and medium enterprises for working capital and productive investment, with an emphasis on bio-businesses in agriculture and ecotourism. It carries the livelihood standard.",
+    "by": [
+     "IDB",
+     "National Development Bank of Suriname"
+    ],
+    "url": "https://www.iadb.org/en/project/SU-L1069"
+   },
+   {
+    "cat": "private",
+    "status": "Investment decision",
+    "tone": "active",
+    "name": "GranMorgu development, Block 58",
+    "detail": "TotalEnergies (operator) and APA Corporation, 50% each at the decision · decision 1 October 2024 · production unit of 220,000 barrels of oil a day",
+    "amount": "$10.5bn",
+    "money": true,
+    "text": "Offshore oil development on Block 58, with a production unit of 220,000 barrels of oil a day; first oil is expected in 2028. Staatsolie, owned by the state, is financing a twenty percent participation in it.",
+    "by": [
+     "TotalEnergies",
+     "APA Corporation"
+    ],
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159363_20241001.pdf",
+    "note": "Staatsolie, the state oil company, is financing a twenty percent participation"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Kuldipsingh Port Phase 2 expansion, IDB Invest loan",
+    "detail": "approved by IDB Invest 23 November 2026 (project 16333-01) · disclosed 19 June 2026 · no signing date on the page · loan to KULDIPSINGH PORT FACILITY N.V. · sponsor Handelmaatschappij Kuldipsingh N.V. · additional financing to an existing transaction · Phase 2 extends the existing quay by 80 meters and refurbishes an aging wharf at a separate location",
+    "amount": "USD $ 15,000,000",
+    "money": true,
+    "note": "Financing amount as IDB Invest gives it; syndicated amount N/A. The page gives no tenor, rate, guarantee, co-lender or project cost. Found during the watch, not on record",
+    "text": "An IDB Invest loan that lets Kuldipsingh Port, a private port in Suriname, take more vessels: a longer quay and a refurbished wharf. Port capacity carries trade and jobs, the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Kuldipsingh Port Facility N.V."
+    ],
+    "url": "https://idbinvest.org/en/projects/kuldipsingh-port-phase-2-expansion-project"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "91.5%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-suriname-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-suriname-300x225.jpg",
+    "alt": "A granite dome rising out of unbroken rainforest with mist in the valleys, seen from above, Suriname"
+   },
+   {
+    "name": "The Oil and Gas",
+    "figure": "7.9%",
+    "money": false,
+    "label": "Of GDP from oil and gas rents, 2021",
+    "text": "Oil and gas already earn; the task is to turn the rent into assets that outlast it.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-suriname-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-oil-and-gas-suriname-300x225.jpg",
+    "alt": "An offshore production vessel far out on the calm Atlantic at dusk, off Suriname"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "158,867 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-suriname-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-suriname-300x225.jpg",
+    "alt": "Rapids on a rainforest river flowing over dark granite boulders, Suriname"
+   },
+   {
+    "name": "The People",
+    "figure": "639,850",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "25.3% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-suriname-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-suriname-300x225.jpg",
+    "alt": "White wooden houses and palms around a green square in Paramaribo at dusk, the river beyond, Suriname"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "41.9%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-suriname-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-suriname-300x225.jpg",
+    "alt": "A hydroelectric dam holding a wide reservoir of forested islands, with pylons over the rainforest, Suriname"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-25",
+  "items": [
+   {
+    "standard": "Enablers",
+    "name": "AI chatbot for visa applicants",
+    "who": "Ministry of Foreign Affairs, International Business and International Cooperation, with VFS Global",
+    "status": "In use",
+    "text": "Launched on 30 April 2025 with Suriname’s new e-visa application: an AI chatbot that answers travellers’ questions about the visa process automatically.",
+    "source": "Government of Suriname, 30 April 2025",
+    "url": "https://gov.sr/nieuwe-e-visa-applicatie-en-chatbot-gelanceerd-tijdens-ai-bewustwordingssessie/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Suriname.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Surivit",
+    "text": "A social cooperative enterprise that turns fruit and cassava into cassava flour, baby porridge, pancake mixes and flakes for local use and export, with women’s empowerment, especially of Indigenous women, at the heart of its mission; a $300,000 grant from the World Bank-financed SURGE project paid for a processing line, freezing facility and dry storage.",
+    "source": "World Bank, 2024",
+    "url": "https://www.worldbank.org/en/news/feature/2024/04/25/growth-and-new-opportunities-follow-boost-to-surinamese-small-businesses"
+   },
+   {
+    "standard": "Water",
+    "name": "BOSAQ",
+    "text": "A Belgian water-technology company whose solar-powered, remotely monitored units purify surface water into drinking water; the systems it built gave more than 600 residents of Gunsi, Akwaukonde and Gran Slee in Upper Suriname continuous access to clean, safe water from February 2025.",
+    "source": "Government of Suriname, 2025",
+    "url": "https://gov.sr/ruim-600-bewoners-van-boven-suriname-hebben-continu-toegang-tot-schoon-drinkwater/"
+   },
+   {
+    "standard": "Health",
+    "name": "Lobi Health Center Foundation",
+    "text": "A non-profit health centre in Paramaribo that promotes sexual and reproductive health, with comprehensive sexuality education run in recent years with UNFPA; its out-of-school training reached about 102 adolescent parents, caregivers and teachers in a year.",
+    "source": "United Nations Suriname, 2024",
+    "url": "https://suriname.un.org/en/264662-empowering-women-mahalia-somedjo-%E2%80%93-bridging-path-progress"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Wi! Uma fu Sranan",
+    "text": "A women’s cooperative that supports Indigenous women in agricultural enterprise, and from which the cassava and fruit processor Surivit was formed.",
+    "source": "World Bank, 2024",
+    "url": "https://www.worldbank.org/en/news/feature/2024/04/25/growth-and-new-opportunities-follow-boost-to-surinamese-small-businesses"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "74.9%",
+  "gap_text": "Of Surinamese lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 64.1,
+   "display": "64.1%",
+   "note": "Not food insecure; 35.9% are moderately or severely food insecure",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SR"
+  },
+  {
+   "name": "Water",
+   "value": 55.8,
+   "display": "55.8%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SR"
+  },
+  {
+   "name": "Shelter",
+   "value": 25.1,
+   "display": "25.1%",
+   "note": "Safely managed sanitation; 15.8% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SR"
+  },
+  {
+   "name": "Energy",
+   "value": 95.0,
+   "display": "95%",
+   "note": "95% cook with clean fuels and technology; 99% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SR"
+  },
+  {
+   "name": "Education",
+   "value": 42.3,
+   "display": "42.3",
+   "note": "42.3% of young people complete lower secondary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SR"
+  },
+  {
+   "name": "Health",
+   "value": 74.0,
+   "display": "74",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SUR"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 79.1,
+   "display": "79.1%",
+   "note": "Above US$8.30 a day; 20.9% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SR"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-04",
+   "label": "4 Dec 2026",
+   "title": "IDB Invest Makes First-Ever Equity Investment in Suriname to Expand Financing with Finabank",
+   "highlight": "",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-makes-first-ever-equity-investment-suriname-expand-financing-finabank",
+   "source": "IDB Invest",
+   "dn": 199,
+   "dn_title": "IDB Invest takes up to US$20 million equity in Suriname’s Finabank, a first",
+   "dn_figure": "US$20m"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "TrustBank Amanah sluit financieringsovereenkomst van USD 15 miljoen met Afreximbank",
+   "title_en": "TrustBank Amanah concludes a US$15 million financing agreement with Afreximbank",
+   "lang": "nl",
+   "highlight_en": "US$15 million",
+   "highlight": "USD 15 miljoen",
+   "url": "https://dwtonline.com/trustbank-amanah-sluit-financieringsovereenkomst-van-usd-15-miljoen-met-afreximbank/",
+   "source": "de Ware Tijd",
+   "label": "19 Nov 2026"
+  },
+  {
+   "date": "2026-05-13",
+   "title": "With EU Support, CDB Approves Financing to Advance Flood Resilience in Suriname",
+   "highlight": "",
+   "url": "https://www.caribank.org/newsroom/news-and-events/eu-support-cdb-approves-financing-advance-flood-resilience-suriname",
+   "source": "Caribbean Development Bank",
+   "label": "13 May 2026"
+  },
+  {
+   "date": "2026-03-02",
+   "title": "Regering haalt extra US$ 265 miljoen op voor sociale projecten",
+   "title_en": "Government raises an extra US$265 million for social projects",
+   "lang": "nl",
+   "highlight_en": "US$265 million",
+   "highlight": "US$ 265 miljoen",
+   "url": "https://www.srherald.com/suriname/2026/03/02/regering-haalt-extra-us-265-miljoen-op-voor-sociale-projecten/",
+   "source": "Suriname Herald",
+   "label": "2 Mar 2026"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "Suriname: 2025 Article IV Consultation",
+   "highlight": "",
+   "url": "https://www.imf.org/en/publications/cr/issues/2026/02/11/suriname-2025-article-iv-consultation-press-release-staff-report-and-statement-by-the-573924",
+   "source": "IMF",
+   "label": "11 Feb 2026"
+  },
+  {
+   "date": "2025-11-07",
+   "title": "Morgan Lewis Advises Republic of Suriname on $1.575 Billion Sovereign Bond Offering",
+   "highlight": "$1.575 Billion",
+   "url": "https://www.morganlewis.com/news/2025/11/morgan-lewis-advises-republic-of-suriname-on-1-575-billion-sovereign-bond-offering",
+   "source": "Morgan Lewis",
+   "label": "7 Nov 2025"
+  },
+  {
+   "date": "2025-10-31",
+   "title": "THE REPUBLIC OF SURINAME ANNOUNCES THE RESULTS OF ITS INVITATION FOR OFFERS TO TENDER FOR CASH ITS 7.95% CASH/PIK SECURITIES DUE 2033",
+   "highlight": "",
+   "url": "https://finance.yahoo.com/news/republic-suriname-announces-results-invitation-183300015.html",
+   "source": "Republic of Suriname (PR Newswire)",
+   "label": "31 Oct 2025"
+  },
+  {
+   "date": "2025-05-14",
+   "title": "Staatsolie and the GranMorgu Project backed by broad (inter)national confidence",
+   "highlight": "",
+   "url": "https://www.staatsolie.com/en/news/staatsolie-and-the-granmorgu-project-backed-by-broad-inter-national-confidence/",
+   "source": "Staatsolie",
+   "label": "14 May 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T20:32Z",
+ "reviewed": "2026-12-09T10:05Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/sr.svg",
+   "alt": "The flag of Suriname: five horizontal bands of green, white, red, white and green, with a yellow five-pointed star at the centre of the broad red band",
+   "flag": true
+  },
+  {
+   "kicker": "Justitia Pietas Fides",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/suriname-palm.svg",
+   "alt": "The palm tree on its mound from the shield of the coat of arms, where it stands for the present and the future, above the ribbon that carries the motto (justice, faith and loyalty), engraved in gold on deep teal",
+   "source": "Ministry of Education, Science and Culture, 2022",
+   "url": "https://gov.sr/wp-content/uploads/2023/10/Reader-SWO-leerjaar-10_Final.pdf"
+  },
+  {
+   "kicker": "National anthem",
+   "title": "God zij met ons Suriname",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/suriname-anthem.svg",
+   "alt": "Two sheets of music side by side, their staves carrying treble clefs and notes, for the two versions of “God zij met ons Suriname”, in Dutch and in Sranan Tongo, the national anthem, engraved in gold on deep teal",
+   "source": "Government of the Republic of Suriname, 2025",
+   "url": "https://gov.sr/suriname/"
+  },
+  {
+   "kicker": "1975",
+   "title": "25 November",
+   "mark": "25"
+  }
+ ],
+ "brief": {
+  "about": "The Suriname Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Suriname Blueprint · In brief",
+  "heading": "Debt restructured and refinanced. Shelter still out of reach.",
+  "text": "Suriname has restructured and refinanced its debt. On 6 December 2023 it completed the restructuring of two Eurobonds totalling $912 million, exchanged for a $660 million bond and an instrument tied to oil royalties from Block 58; in November 2025 the Ministry of Finance and Planning reported two new bonds of $1.575 billion, with over $4.7 billion subscribed, that buy out and abolish that instrument. Energy is almost there: 95% of people cook with clean fuels and technology (2024). Shelter is furthest from reach of the BASE standards: 25.1% have safely managed sanitation (2024). The Blueprint: finance built on Suriname’s oil and gas, its standing forest and its fresh water could bring safely managed sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Suriname",
+   "url": "https://perfectnations.com/blueprints/suriname/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Ministry of Finance and Planning, 2023 (the restructuring of two Eurobonds totalling $912 million, completed on 6 December 2023: a new $660 million bond and a value recovery instrument linked to oil royalties from Block 58)",
+    "url": "https://gov.sr/restructuring-of-bondholders-finalized/"
+   },
+   {
+    "text": "Ministry of Finance and Planning, 2025 (two new bonds totalling $1.575 billion, with over $4.7 billion subscribed; the value recovery instrument bought out and fully abolished)",
+    "url": "https://gov.sr/verantwoorde-herfinanciering-en-nieuw-vertrouwen-in-het-economisch-beleid/"
+   },
+   {
+    "text": "World Bank, 2024 (95% of people have access to clean fuels and technologies for cooking)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SR"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (25.1% of people use safely managed sanitation services)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SR"
+   }
+  ],
+  "checked": "2026-12-25"
+ }
+}

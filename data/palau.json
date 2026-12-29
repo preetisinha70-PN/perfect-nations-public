@@ -1,0 +1,608 @@
+{
+ "nation": "Palau",
+ "page_version": "1.0",
+ "updated": "2026-12-20",
+ "steward": {
+  "name": "Ngirasol Remengesau",
+  "role": "Nation Steward of Palau"
+ },
+ "population": 17663,
+ "hero": {
+  "lead": "An island nation of 17,700 in the western Pacific, where visitors once earned nine tenths of export income, forest covers 91% of the land, and the United States committed $889 million through 2043.",
+  "stats": [
+   {
+    "value": "$889M",
+    "label": "US Compact assistance, 2024 to 2043"
+   },
+   {
+    "value": "93.5%",
+    "label": "Tourism, share of exports, 2017"
+   },
+   {
+    "value": "52.8%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From disaster financing to the Compact.",
+  "record": [
+   {
+    "value": "$889M",
+    "money": true,
+    "text": "United States economic assistance to Palau under the Compact of Free Association Amendments Act of 2024, through 2043",
+    "source": "U.S. Department of the Interior, 2024",
+    "url": "https://www.doi.gov/pressreleases/interior-department-applauds-renewed-economic-assistance-compacts-free-association"
+   },
+   {
+    "value": "93.5%",
+    "money": false,
+    "text": "Tourism receipts, share of export earnings, 2017",
+    "source": "World Bank, 2017",
+    "url": "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS?locations=PW"
+   },
+   {
+    "value": "52.8%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/PLW"
+   },
+   {
+    "value": "4.3%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PLW"
+   }
+  ],
+  "register": [
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Regional Programmatic Approach on Climate Action (FP318)",
+    "detail": "Green Climate Fund · Asian Development Bank · approved by the GCF Board at its 46th meeting, 26 to 29 October 2026 (decision B.46/04) · GCF financing $250M of $1.06B in all · 14 Pacific island economies, Palau among them · launched 11 November 2026 · ten-year programme",
+    "amount": "",
+    "money": false,
+    "note": "No share for Palau is published; the GCF financing covers all 14 economies",
+    "text": "A ten-year regional programme, led by the Asian Development Bank, that combines $250 million from the Green Climate Fund with co-financing, $1.06 billion in all, for 14 Pacific island economies, Palau among them. It is to strengthen roads, water supplies, power systems, coastal defences and urban infrastructure, which bears on the water, energy and shelter standards.",
+    "by": [
+     "Green Climate Fund",
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities"
+   },
+   {
+    "cat": "multi",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Adapting tuna-dependent Pacific Island communities and economies to climate change (FP259)",
+    "detail": "Green Climate Fund · Conservation International · approved 20 February 2025 (B.41) · GCF grant $107.4M and co-financing $49.4M · 14 Pacific island countries, Palau among them",
+    "amount": "",
+    "money": false,
+    "note": "No share for Palau is published; the GCF financing covers all 14 countries",
+    "text": "A regional programme, led by Conservation International with a $107.4 million Green Climate Fund grant, to adapt tuna-dependent Pacific island communities and economies to climate change in 14 countries, Palau among them. Communities that depend on tuna for food and income stand to gain, so it bears on the food and livelihood standards; food is the standard furthest from reach in Palau.",
+    "by": [
+     "Green Climate Fund",
+     "Conservation International"
+    ],
+    "url": "https://www.greenclimate.fund/project/fp259"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Strengthening Fiscal Resilience for Sustainable Development Program, Subprogram 2",
+    "detail": "Asian Development Bank · 57121-002 · approved July 2026 · signed in Koror, 1 September 2026 · concessional loan · cofinanced by New Zealand (US$1.17 million)",
+    "amount": "$12.5M",
+    "money": true,
+    "note": "Completes a programme that has reduced public debt and rebuilt fiscal buffers",
+    "text": "An ADB concessional loan that completes a programme supporting Palau’s fiscal resilience, which has reduced public debt, strengthened revenue collection and rebuilt fiscal buffers, and set up a Debt and Investment Office, funds to cushion the economy against downturns and disasters, and a National Planning Office. It strengthens the public finances that carry the BASE standards.",
+    "by": [
+     "Asian Development Bank",
+     "New Zealand"
+    ],
+    "url": "https://www.adb.org/news/adb-backs-palau-fiscal-and-energy-resilience-amid-global-shocks-expands-north-pacific"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "Koror–Airai Sanitation Project, grant cofinancing",
+    "detail": "Asian Development Bank · Urban Resilience Trust Fund · 2025 · to complete the remaining work of the project",
+    "amount": "$2M",
+    "money": true,
+    "note": "The tender to complete pump stations SPS1 and SPS2 ran from January to May 2025",
+    "text": "A $2 million grant from the Urban Resilience Trust Fund, through ADB, to complete the remaining work of the Koror–Airai Sanitation Project, which is rebuilding the sewer networks and pump stations of Koror, Malakal and Meyuns. Safe sanitation serves the shelter, water and health standards.",
+    "by": [
+     "Asian Development Bank",
+     "Urban Resilience Trust Fund"
+    ],
+    "url": "https://www.adb.org/where-we-work/palau/overview"
+   },
+   {
+    "cat": "regional",
+    "status": "Committed",
+    "tone": "active",
+    "name": "Clean energy access, additional financing",
+    "detail": "Asian Development Bank · committed 2024 · Japan Fund for the Joint Crediting Mechanism · through the National Development Bank of Palau",
+    "amount": "$5M",
+    "money": true,
+    "note": "Lent on through the National Development Bank of Palau",
+    "text": "Additional ADB financing from the Japan Fund for the Joint Crediting Mechanism to give communities access to clean energy and to accelerate clean energy investment through the National Development Bank of Palau. It serves the energy standard.",
+    "by": [
+     "Asian Development Bank",
+     "Japan Fund for the Joint Crediting Mechanism",
+     "National Development Bank of Palau"
+    ],
+    "url": "https://www.adb.org/where-we-work/palau/overview"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Fiscal Resilience for Sustainable Development Program, Subprogram 1",
+    "detail": "Asian Development Bank · approved 2024 · programmatic approach · loan to enhance fiscal discipline",
+    "amount": "$12.5M",
+    "money": true,
+    "note": "The first of two loans; the second, of the same size, followed in July 2026",
+    "text": "An ADB loan under a programmatic approach to enhance fiscal discipline, the first stage of the fiscal resilience programme completed in 2026. It strengthens the public finances that carry the BASE standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/where-we-work/palau/overview"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Koror–Airai Sanitation Project, loans",
+    "detail": "Asian Development Bank · signed 28 March 2014 · $26.9M from ordinary capital resources and $1.9M from Special Funds resources · Government of Palau $1.2M · Loans 3060(SF)/3061-PAL · completion works tendered in 2025",
+    "amount": "$28.8M",
+    "money": true,
+    "note": "About 80% of Palau’s people live in Koror and Airai, according to ADB",
+    "text": "Two ADB loans, signed in 2014, that finance the Koror–Airai Sanitation Project: better sewage treatment and sewer networks in Koror, a new sewerage system in Airai, and public toilets in Koror. About 80% of Palau’s people live in Koror and Airai, so safe sanitation here serves the shelter, water and health standards.",
+    "by": [
+     "Asian Development Bank",
+     "Government of Palau"
+    ],
+    "url": "https://www.adb.org/news/palau-signs-288-million-loan-sewage-system-improvement"
+   },
+   {
+    "cat": "bilat",
+    "status": "Enacted",
+    "tone": "active",
+    "name": "Compact of Free Association, economic assistance",
+    "detail": "United States · Compact of Free Association Amendments Act of 2024 · in force March 2024 · through 2043 · fiscal year 2027: more than $41 million, announced 12 November 2026",
+    "amount": "$889M",
+    "money": true,
+    "text": "Twenty years of US grant assistance and trust fund contributions to Palau under the renewed Compact, through 2043; $6.5 billion in all for Micronesia, the Marshall Islands and Palau. For fiscal year 2027, the Department of the Interior announced more than $41 million for Palau for health care, education, infrastructure, the Infrastructure Maintenance Fund and the Fiscal Consolidation Fund.",
+    "by": [
+     "United States",
+     "U.S. Department of the Interior"
+    ],
+    "url": "https://www.doi.gov/pressreleases/interior-department-applauds-renewed-economic-assistance-compacts-free-association",
+    "note": "All three nations: $6.5 billion over 20 years"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Development loan for the local economy",
+    "detail": "Saudi Fund for Development · signed in Ngerulmud, April 2026 · channelled through the National Development Bank of Palau",
+    "amount": "$15M",
+    "money": true,
+    "note": "The President named affordable, climate-resilient housing as a priority",
+    "text": "A US$15 million development loan from the Saudi Fund for Development, channelled through the National Development Bank of Palau, for projects led by Palauan developers, businesses and entrepreneurs. Affordable, climate-resilient housing is among its stated priorities, serving the shelter and livelihood standards.",
+    "by": [
+     "Saudi Fund for Development",
+     "Government of Palau",
+     "National Development Bank of Palau"
+    ],
+    "url": "https://www.businesswire.com/news/home/20260406306007/en"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Energy support grant, Economic and Social Development Programme",
+    "detail": "Government of Japan · Exchange of Notes signed 9 February 2026 · up to ¥300 million (about $2 million) · power sector",
+    "amount": "¥300M",
+    "money": true,
+    "note": "About $2 million, for a reliable energy source in the power sector",
+    "text": "A Japanese grant of up to 300 million yen, about $2 million, under the Economic and Social Development Programme, to ensure a reliable energy source for the smooth operation and sustainability of Palau’s power sector. It serves the energy standard.",
+    "by": [
+     "Japan"
+    ],
+    "url": "https://www.palau.emb-japan.go.jp/itpr_en/11_000001_02452.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Palau Renewable Energy Integration Project",
+    "detail": "Australian Infrastructure Financing Facility for the Pacific · grant · announced July 2025 · with the Government of Palau and the Palau Public Utilities Corporation · battery expansion to be commissioned before the end of 2026, grid upgrades by mid-2027",
+    "amount": "A$16.38M",
+    "money": true,
+    "note": "Aims to raise renewables to up to 25% of Palau’s electricity demand",
+    "text": "An Australian grant of A$16.38 million to upgrade Palau’s electricity grid and add battery storage, so that the grid can take more solar power. It aims to raise renewables to up to 25% of Palau’s electricity demand and to reduce the reliance on imported diesel, which serves the energy standard.",
+    "by": [
+     "Australia",
+     "Australian Infrastructure Financing Facility for the Pacific",
+     "Palau Public Utilities Corporation"
+    ],
+    "url": "https://www.aiffp.gov.au/investments/investment-list/palau-renewable-energy-integration-project"
+   },
+   {
+    "cat": "bilat",
+    "status": "Under construction",
+    "tone": "active",
+    "name": "Project for the Improvement of Water Supply System in Koror and Airai States",
+    "detail": "Government of Japan · grant aid · up to about ¥2.54 billion · groundbreaking 19 November 2026 · completion scheduled April 2028",
+    "amount": "¥2.54B",
+    "money": true,
+    "note": "Aims to cut non-revenue water by an estimated 14.3%, about 630,000 gallons a day",
+    "text": "A Japanese grant of up to about 2.54 billion yen to replace ageing water distribution pipelines and install smart water meters in Koror and Airai, where most of Palau’s people and economic activity are concentrated. It serves the water standard, with less water lost from the network and a safer, more reliable supply.",
+    "by": [
+     "Japan"
+    ],
+    "url": "https://www.palau.emb-japan.go.jp/itpr_en/11_000001_02991.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Palau Solar Plant",
+    "detail": "Australian Infrastructure Financing Facility for the Pacific · A$25.7M loan at a fixed 4.75% and A$5.7M grant · 15.28 MW of solar and a 12.9 MWh battery · opened June 2023 · power sold to PPUC under a 20-year agreement",
+    "amount": "A$31.4M",
+    "money": true,
+    "note": "Provides up to 20% of Palau’s power needs, according to AIFFP",
+    "text": "Australian loan and grant financing for a solar power plant with 15.28 megawatts of solar and 12.9 megawatt-hours of battery storage, developed by Solar Pacific Pristine Power. It sells power to the Palau Public Utilities Corporation under a 20-year agreement and provides up to a fifth of Palau’s power needs, which serves the energy standard.",
+    "by": [
+     "Australia",
+     "Australian Infrastructure Financing Facility for the Pacific",
+     "Solar Pacific Pristine Power"
+    ],
+    "url": "https://www.aiffp.gov.au/investments/investment-list/palau-solar-plant-investment"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2018",
+    "figure": "$15M",
+    "money": true,
+    "title": "A loan for disaster resilience",
+    "text": "Announced 16 October 2018: ADB Board approval of a $15 million policy-based loan, the first time ADB has provided disaster contingent financing to Palau.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-support-boost-palaus-resilience-natural-disasters"
+   },
+   {
+    "year": "2021",
+    "figure": "$25M",
+    "money": true,
+    "title": "Loans for the recovery from COVID-19",
+    "text": "Announced 26 April 2021: ADB approval of policy-based loans amounting to $25 million to help Palau’s economy rebound from the COVID-19 pandemic.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-25-million-help-palau-recovery-covid-19"
+   },
+   {
+    "year": "2022",
+    "figure": "$22M",
+    "money": true,
+    "title": "Financing for solar and battery storage",
+    "text": "Signed on 31 January 2022: a USD22 million financing package from Australia to Solar Pacific Pristine Power for a solar and battery energy storage facility in Palau.",
+    "source": "Australian Infrastructure Financing Facility for the Pacific",
+    "url": "https://www.aiffp.gov.au/news/financing-agreements-improve-renewable-energy-infrastructure-palau"
+   },
+   {
+    "year": "2024",
+    "figure": "$889M",
+    "money": true,
+    "title": "Twenty years of Compact assistance",
+    "text": "Signed into US law on 9 March 2024: $889 million to Palau over the span of 20 years through 2043, under the Compacts of Free Association.",
+    "source": "US Department of the Interior",
+    "url": "https://www.doi.gov/oia/press/Interior-Department-Applauds-Renewed-Economic-Assistance-for-Compacts-of-Free-Association"
+   },
+   {
+    "year": "2025",
+    "figure": "¥2.546B",
+    "money": true,
+    "title": "Improving the water supply system",
+    "text": "Signed on 9 May 2025: notes on Japan’s grant assistance of up to 2.546 billion yen, aiming to replace deteriorating plumbing and install smart meters in Koror and Airai.",
+    "source": "Ministry of Foreign Affairs of Japan",
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_01243.html"
+   },
+   {
+    "year": "2026",
+    "figure": "$12.5M",
+    "money": true,
+    "title": "Concessional financing for fiscal resilience",
+    "text": "Announced 6 July 2026: ADB approved $12.5 million in concessional financing for subprogram 2 of the Strengthening Fiscal Resilience for Sustainable Development Program.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-12-5-million-financing-strengthen-fiscal-resilience-and-sustainable-planning-palau"
+   }
+  ],
+  "lead": "Six landmarks in how grants, loans and the Compact finance Palau’s development, from 2018 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Visitors",
+    "figure": "93.5%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2017",
+    "text": "The Rock Islands, Jellyfish Lake and a national marine sanctuary: visitors earned nine tenths of exports in 2017.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-palau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-palau-300x225.jpg",
+    "alt": "Green mushroom-shaped limestone islands rising from a turquoise lagoon over coral reefs, seen from above, Palau"
+   },
+   {
+    "name": "The Forest",
+    "figure": "90.8%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Forest across nine tenths of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-palau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-palau-300x225.jpg",
+    "alt": "Dense tropical rainforest over rolling hills, with a brown river winding through the canopy towards mangroves and the sea, Palau"
+   },
+   {
+    "name": "The People",
+    "figure": "17,663",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-palau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-palau-300x225.jpg",
+    "alt": "The waterfront of Koror at evening, low houses among coconut palms along a calm bay, people walking far off on the seawall and green islands across the water, Palau"
+   },
+   {
+    "name": "The Land",
+    "figure": "460 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-palau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-palau-300x225.jpg",
+    "alt": "An aerial view of green hills and grassy uplands, small farm clearings, mangrove estuaries and a turquoise reef lagoon along the coast, Palau"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "9.3%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-palau-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-palau-300x225.jpg",
+    "alt": "A wet taro garden of large heart-shaped leaves in flooded soil, edged by coconut palms and breadfruit trees below a forested hill, Palau"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Palau.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Northern Reef Fisheries Cooperative",
+    "text": "A fisheries cooperative in Ollei, Ngarchelong, that works to recover and sustainably manage the reef fish of Ngarchelong and Kayangel and, with a boat funded by a Japanese grassroots grant, carries the catch of Kayangel fishers to market.",
+    "source": "Embassy of Japan in Palau, 2020",
+    "url": "https://www.palau.emb-japan.go.jp/itpr_en/00_000275.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Watson and Sons Aquaculture Palau",
+    "text": "A third-generation giant clam farming business that sells clams for food and ornamental shells and, with the Palau Aquaculture Alliance and Conservation International, opened a community hatchery in Aimeliik in June 2026, set up to supply community farmers with about 25,000 juvenile clams a year.",
+    "source": "Conservation International, 2026",
+    "url": "https://www.conservation.org/news/to-save-the-reef-this-island-is-raising-clams-by-hand"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "28.1%",
+  "gap_text": "Of Palauans are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 71.9,
+   "display": "71.9%",
+   "note": "Not food insecure; 28.1% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PW"
+  },
+  {
+   "name": "Water",
+   "value": 90.8,
+   "display": "90.8%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PW"
+  },
+  {
+   "name": "Shelter",
+   "value": 99.4,
+   "display": "99.4%",
+   "note": "City dwellers outside slums; 0.6% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PW"
+  },
+  {
+   "name": "Energy",
+   "value": 96.0,
+   "display": "96%",
+   "note": "96% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PW"
+  },
+  {
+   "name": "Education",
+   "value": 91.7,
+   "display": "91.7",
+   "note": "91.7% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
+  },
+  {
+   "name": "Health",
+   "value": 75.0,
+   "display": "75",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~PLW"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 75.1,
+   "display": "75.1%",
+   "note": "Above the national poverty line; 24.9% live below it, dated",
+   "source": "World Bank, 2006",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PW"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec 2026",
+   "title": "ADB Supports Palau’s Energy Security through Grid Services and Power Reliability Strengthening",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-supports-palau-energy-security-through-grid-services-and-power-reliability-strengthening",
+   "source": "Asian Development Bank",
+   "dn": 235,
+   "dn_title": "ADB lends Palau US$10 million for battery storage and new generators",
+   "dn_figure": "US$10m"
+  },
+  {
+   "date": "2026-11-12",
+   "label": "12 Nov 2026",
+   "title": "Interior Announces More than $450 Million in Support for Freely Associated States",
+   "highlight": "$450 Million",
+   "url": "https://www.doi.gov/oiapress/interior-announces-more-450-million-support-freely-associated-states",
+   "source": "U.S. Department of the Interior"
+  },
+  {
+   "date": "2026-11-06",
+   "label": "6 Nov 2026",
+   "title": "COFA Ready to strengthen emergency centers, expand disaster supplies",
+   "highlight": "",
+   "url": "https://islandtimes.org/cofa-ready-to-strengthen-emergency-centers-expand-disaster-supplies/",
+   "source": "Island Times"
+  },
+  {
+   "date": "2026-07-06",
+   "label": "6 Jul 2026",
+   "title": "ADB Approves $12.5 Million Financing to Strengthen Fiscal Resilience and Sustainable Planning in Palau",
+   "highlight": "$12.5 Million",
+   "url": "https://www.adb.org/news/adb-approves-12-5-million-financing-strengthen-fiscal-resilience-and-sustainable-planning-palau",
+   "source": "ADB"
+  },
+  {
+   "date": "2026-04-07",
+   "label": "7 Apr 2026",
+   "title": "Palau Secures First Saudi Loan, Launches $15M Housing Push Through NDBP",
+   "highlight": "$15M",
+   "url": "https://islandtimes.org/palau-secures-first-saudi-loan-launches-15m-housing-push-through-ndbp/",
+   "source": "Island Times"
+  },
+  {
+   "date": "2026-03-03",
+   "label": "3 Mar 2026",
+   "title": "Japan Provides Continued Support to Strengthen Health Screening and Nutrition Initiatives in the Republic of Palau",
+   "highlight": "",
+   "url": "https://www.palau.emb-japan.go.jp/itpr_en/11_000001_02518.html",
+   "source": "Embassy of Japan in Palau"
+  },
+  {
+   "date": "2026-02-09",
+   "label": "9 Feb 2026",
+   "title": "Japan Provides Energy Support Grant through Economic and Social Development Programme (ESDP)",
+   "highlight": "",
+   "url": "https://www.palau.emb-japan.go.jp/itpr_en/11_000001_02452.html",
+   "source": "Embassy of Japan in Palau"
+  },
+  {
+   "date": "2026-01-30",
+   "label": "30 Jan 2026",
+   "title": "Whipps Announces $5.5M ADB Grant to Finish Long-Delayed KASP Project",
+   "highlight": "$5.5M",
+   "url": "https://islandtimes.org/whipps-announces-5-5m-adb-grant-to-finish-long-delayed-kasp-project/",
+   "source": "Island Times"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-18T20:31Z",
+ "reviewed": "2026-12-08T09:14Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/pw.svg",
+   "alt": "The flag of Palau: sky blue, with a golden-yellow full moon set slightly towards the hoist",
+   "flag": true
+  },
+  {
+   "kicker": "National anthem",
+   "title": "Belau rekid",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/palau-anthem.svg",
+   "alt": "A ribbon of music with a treble clef and notes, above the waves of the ocean, for the national anthem, engraved in gold on deep teal",
+   "source": "Republic of Palau National Government, 2026",
+   "url": "https://www.palaugov.pw/about-palau/national-anthem/"
+  },
+  {
+   "kicker": "1994",
+   "title": "1 October",
+   "mark": "1"
+  }
+ ],
+ "brief": {
+  "about": "The Palau Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Palau Blueprint · In brief",
+  "heading": "A Compact through 2043. Food still out of reach.",
+  "text": "Palau finances its development with grants, loans and the Compact: $889 million from the United States over 20 years through 2043, signed into US law on 9 March 2024; ADB policy-based loans, among them $25 million in 2021 to help the economy rebound from COVID-19; and a Japanese grant of up to 2.546 billion yen for water in Koror and Airai (2025). 90.8% have safely managed drinking water and 91.7% of young people complete lower secondary school (2024). Food is furthest from reach: 28.1% are moderately or severely food insecure (2024), so food stands at 71.9%. The Blueprint: finance built on the farmland, the visitors and the people can grow more food in Palau, until every household is food secure.",
+  "link": {
+   "text": "The Data Room for Palau",
+   "url": "https://perfectnations.com/blueprints/palau/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "US Department of the Interior, 2024 ($889 million to Palau over the span of 20 years through 2043; H.R. 4366, the Consolidated Appropriations Act, 2024, signed into law on 9 March 2024)",
+    "url": "https://www.doi.gov/oia/press/Interior-Department-Applauds-Renewed-Economic-Assistance-for-Compacts-of-Free-Association"
+   },
+   {
+    "text": "Asian Development Bank, 2021 (policy-based loans amounting to $25 million to help Palau’s economy rebound from the COVID-19 pandemic, announced 26 April 2021)",
+    "url": "https://www.adb.org/news/adb-approves-25-million-help-palau-recovery-covid-19"
+   },
+   {
+    "text": "Ministry of Foreign Affairs of Japan, 2025 (notes signed and exchanged on 9 May 2025 for the Project for the Improvement of Water Supply System in Koror and Airai States, up to 2.546 billion yen)",
+    "url": "https://www.mofa.go.jp/press/release/pressite_000001_01243.html"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (90.8% have safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=PW"
+   },
+   {
+    "text": "World Bank, 2024 (91.7% of young people complete lower secondary school)",
+    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
+   },
+   {
+    "text": "FAO, 2024 (28.1% moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PW"
+   }
+  ],
+  "checked": "2026-12-20"
+ }
+}

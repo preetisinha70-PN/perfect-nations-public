@@ -1,0 +1,737 @@
+{
+  "nation": "Cabo Verde",
+  "page_version": "1.0",
+  "updated": "2026-12-29",
+  "steward": {
+    "name": "Djamila Tavares",
+    "role": "Nation Steward of Cabo Verde"
+  },
+  "population": 527326,
+  "hero": {
+    "lead": "An island nation of 527,000 whose record tourism lifted growth to 6.3% in 2025, while public debt fell to 100.7% of GDP.",
+    "stats": [
+      {
+        "value": "100.7%",
+        "label": "Public debt, share of GDP, 2025"
+      },
+      {
+        "value": "6.3%",
+        "label": "Growth, 2025"
+      },
+      {
+        "value": "$71.6M",
+        "label": "IMF Extended Credit Facility, total access"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From a disaster credit to youth jobs.",
+    "record": [
+      {
+        "value": "100.7%",
+        "money": false,
+        "text": "Public debt, share of GDP, 2025, still falling; debt service takes 34.2% of government revenue (Cabo Verde Economic Update 2026, 14 July 2026)",
+        "source": "World Bank, 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/07/14/cabo-verde-economic-update-2026-connecting-islands-unlocking-potential"
+      },
+      {
+        "value": "$71.6M",
+        "money": true,
+        "text": "IMF Extended Credit Facility, access of 220% of quota (SDR 52.14 million); Resilience and Sustainability Facility about $32.55 million; eighth review agreed at staff level on 8 May 2026",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/05/08/pr-26146-cabo-verde-imf-reaches-agreement-on-8th-rev-under-ecf-arrang-4th-rev-rsf-arrang"
+      },
+      {
+        "value": "6.3%",
+        "money": false,
+        "text": "Real growth in 2025, supported by record tourist arrivals; near-term growth projected at around 4.7% (IMF staff, 8 May 2026)",
+        "source": "IMF, 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/05/08/pr-26146-cabo-verde-imf-reaches-agreement-on-8th-rev-under-ecf-arrang-4th-rev-rsf-arrang"
+      },
+      {
+        "value": "$1.08bn",
+        "money": true,
+        "text": "World Bank Group commitments to Cabo Verde across 56 projects, as of 30 September 2026",
+        "source": "World Bank, 2026",
+        "url": "https://financesone.worldbank.org/countries/Cabo%20Verde"
+      },
+      {
+        "value": "€147M",
+        "money": true,
+        "text": "For the ports: an EIB framework loan of €114 million (2024) and an EU investment grant of €33.3 million (December 2025), the Blue Economy Sustainable Ports Facility",
+        "source": "EIB, 2026",
+        "url": "https://www.eib.org/en/press/all/2026-015-eib-global-signs-eur34-million-eu-grant-to-support-sustainable-ports-in-cabo-verde-under-global-gateway"
+      }
+    ],
+    "register": [
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Extended Credit Facility",
+        "detail": "IMF · 220% of quota, SDR 52.14 million · seventh review completed 6 February 2026 · eighth review agreed at staff level 8 May 2026, subject to Executive Board approval",
+        "amount": "$71.6M",
+        "money": true,
+        "note": "Board approval of the eighth review would release SDR 2.37 million (about $3.26 million)",
+        "text": "Supports stronger public finances, debt sustainability and the reform of public enterprises. Staff and the authorities agreed the eighth review on 8 May 2026, after growth of 6.3% in 2025.",
+        "by": [
+          "IMF"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/05/08/pr-26146-cabo-verde-imf-reaches-agreement-on-8th-rev-under-ecf-arrang-4th-rev-rsf-arrang"
+      },
+      {
+        "cat": "multi",
+        "status": "Active",
+        "tone": "active",
+        "name": "Resilience and Sustainability Facility",
+        "detail": "IMF · 100% of quota, SDR 23.69 million · third review completed 6 February 2026 · fourth review agreed at staff level 8 May 2026, subject to Executive Board approval",
+        "amount": "$32.6M",
+        "money": true,
+        "note": "Up to SDR 5.276 million (about $7.25 million) on Board approval, depending on reform progress",
+        "text": "Climate resilience reforms for an island nation. Staff and the authorities agreed the fourth review on 8 May 2026.",
+        "by": [
+          "IMF"
+        ],
+        "url": "https://www.imf.org/en/news/articles/2026/05/08/pr-26146-cabo-verde-imf-reaches-agreement-on-8th-rev-under-ecf-arrang-4th-rev-rsf-arrang"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Renewable Energy and Improved Utility Performance Project",
+        "detail": "Announced 12 January 2026 · IDA concessional financing · co-financed by a $1.2 million concessional loan and a $0.41 million grant from the Canada Clean Energy and Forest Climate Facility, and a $0.4 million reimbursable grant from the Global Infrastructure Facility",
+        "amount": "$13.3M",
+        "money": true,
+        "note": "68 MW of new solar and wind, 12 MWh of battery storage and 1,800 household connections",
+        "text": "Scales up support for new solar and wind generation and battery storage, with public investment on the smaller islands and private participation through a government-backed risk mitigation facility expected to mobilise $108 million of private capital. It also funds 1,800 more household connections and stronger water and power utilities, which serves the energy standard.",
+        "by": [
+          "World Bank (IDA)",
+          "Canada Clean Energy and Forest Climate Facility",
+          "Global Infrastructure Facility"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2026/01/12/world-bank-scales-up-support-to-cabo-verde-energy-transition-and-universal-access"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Development Policy Financing, third operation of the series",
+        "detail": "Approved by the Board, announced 11 December 2025 · IDA credit · third operation in a programmatic series",
+        "amount": "$15M",
+        "money": true,
+        "note": "Fiscal resilience; digitalisation and renewable energy; fisheries, tourism and women’s participation in the economy",
+        "text": "Budget support on concessional IDA terms, tied to reforms in three pillars: fiscal resilience, digitalisation and renewable energy, and economic opportunities. They include climate risk assessments for public investment, universal electricity access and wider participation of women in the economy, which reach the energy and livelihood standards.",
+        "by": [
+          "World Bank (IDA)"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-supports-cabo-verde-s-efforts-to-advance-fiscal-resilience-and-sustainable-growth"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Improving Connectivity and Urban Infrastructure in Cabo Verde",
+        "detail": "World Bank · Approved 17 March 2026",
+        "amount": "$40M",
+        "money": true,
+        "note": "",
+        "text": "Roads, urban works and connections between the islands, in two IDA financings of US$30 million and US$10 million.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P514336"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Creating Opportunities and Reaching Results on Employment (CORRE) Program",
+        "detail": "World Bank · Approved 23 June 2026",
+        "amount": "$15M",
+        "money": true,
+        "note": "",
+        "text": "Paid for results: more Cabo Verdeans, women and young people above all, in training and in work.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P508355"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Digital Cabo Verde Project",
+        "detail": "World Bank · Approved 2 May 2025",
+        "amount": "$20M",
+        "money": true,
+        "note": "",
+        "text": "Digital public services and connectivity for an island nation, so a citizen on any island reaches the state online.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P509177"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Cabo Verde Human Capital Project",
+        "detail": "World Bank · Approved 29 March 2025",
+        "amount": "$3.75M",
+        "money": true,
+        "note": "",
+        "text": "Support for health, education and social protection services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P508181"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Blue Economy Sustainable Ports Facility, EU investment grant",
+        "detail": "Signed 18 December 2025 · announced 16 January 2026 · EU grant managed by EIB Global · Global Gateway",
+        "amount": "€33.3M",
+        "money": true,
+        "note": "The release gives 34 million euros; the EIB project page lists €33,333,333 signed",
+        "text": "An EU grant that complements €114 million of EIB financing signed in 2024, in a package of about €148 million to rehabilitate and expand Cabo Verde’s main ports and its main shipyard. Works include a new breakwater and quay at Porto Grande in Mindelo and upgrades at Palmeira and Porto Novo, the ports through which food and goods reach the islands.",
+        "by": [
+          "European Union",
+          "European Investment Bank (EIB Global)"
+        ],
+        "url": "https://www.eib.org/en/press/all/2026-015-eib-global-signs-eur34-million-eu-grant-to-support-sustainable-ports-in-cabo-verde-under-global-gateway"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "E-Governance and Public Financial Management Reform Programme, phase 2",
+        "detail": "Approved by the Board, announced 3 December 2025 · loan, budget support · second phase",
+        "amount": "€17.7M",
+        "money": true,
+        "note": "€17.71 million; a PEFA assessment is funded by the Middle Income Countries grant",
+        "text": "Budget support for digital government and public finance reforms, including e-Justice to digitise judicial processes, a call for private operators at the technology park, and a plan to rationalise tax expenditures. Sound public finances pay for the schools, clinics and services behind the BASE standards.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/cabo-verde-african-development-bank-group-approves-eu177-million-advance-public-sector-digitisation-89282"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Blue Economy Sustainable Ports Facility, framework loan",
+        "detail": "Approved 20 June 2024 · €80 million signed 2 September 2024 · €34 million signed 27 December 2024",
+        "amount": "€114M",
+        "money": true,
+        "note": "Porto Grande (Mindelo), Porto Novo, Palmeira and the CABNAVE shipyard",
+        "text": "An EIB framework loan to rehabilitate and expand ports across the archipelago and the main shipyard in São Vicente, to make them a regional centre of excellence. With the EU grant of December 2025 the package reaches about €148 million.",
+        "by": [
+          "European Investment Bank (EIB Global)"
+        ],
+        "url": "https://www.eib.org/en/projects/pipelines/all/20220860"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Cape Verde Green Energy framework loan",
+        "detail": "Approved 28 November 2023 · €120 million signed 29 December 2023 · €23.6 million signed 11 September 2024 · works 2023 to 2029",
+        "amount": "€143.6M",
+        "money": true,
+        "note": "Under the National Electricity Masterplan 2018–2040; total project cost €240 million",
+        "text": "Finances linked generation, network and storage works under the National Electricity Masterplan, to help phase out the islands’ reliance on fossil fuels by 2040. The EIB release of 4 September 2024 presents €159 million of Team Europe support for this electricity system from the EIB, the EU and Luxembourg; it serves the energy standard.",
+        "by": [
+          "European Investment Bank (EIB Global)"
+        ],
+        "url": "https://www.eib.org/en/projects/all/20220821"
+      },
+      {
+        "cat": "regional",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Digital connectivity: submarine and inter-island cables",
+        "detail": "Signed, announced 4 September 2024 · EIB financing with an EU financial guarantee · Global Gateway",
+        "amount": "€37M",
+        "money": true,
+        "note": "A new submarine cable system linking Europe with the west coast of Africa, and a new fibre-optic cable between the islands",
+        "text": "EIB financing, backed by an EU guarantee, to help the private sector and the country become a digital hub for West Africa. It funds a new submarine cable system and replaces the fibre-optic cable between the islands, connections on which digital public services and jobs depend.",
+        "by": [
+          "European Investment Bank (EIB Global)",
+          "European Union"
+        ],
+        "url": "https://www.eib.org/en/press/all/2024-319-global-gateway-l-equipe-europe-renforce-son-soutien-au-secteur-numerique-aux-infrastructures-portuaires-et-aux-energies-renouvelables-de-cabo-verde"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Debt-for-climate conversion: Palmarejo solar plant",
+        "detail": "Communiqué of 1 November 2024 · Cabo Verdean debt to Portugal converted into the Climate and Environmental Fund · plus €2 million of Cabo Verdean investment",
+        "amount": "€12M",
+        "money": true,
+        "note": "Repowers the Palmarejo plant on Santiago from 4.4 MWp to 10 MWp",
+        "text": "Under the debt conversion agreement signed by the two governments, Cabo Verdean debt to Portugal becomes investment through the Climate and Environmental Fund. This project, financed in full by the Fund, more than doubles the capacity of the Palmarejo solar plant on Santiago, which serves the energy standard.",
+        "by": [
+          "Government of Portugal",
+          "Government of Cabo Verde"
+        ],
+        "url": "https://portugal.gov.pt/gc24/comunicacao/comunicados/conversao-da-divida-impulsiona-transicao-energetica-em-cabo-verde"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Cabo Verde Airports, second sustainability-linked loan",
+        "detail": "Signed 3 December 2025 · approved 23 October 2025 · invested 8 January 2026 · IFC sustainability linked A loan of up to EUR60 million",
+        "amount": "€60M",
+        "money": true,
+        "note": "Borrower: Cabo Verde Airports, a VINCI Airports subsidiary with a 40-year concession since 2023",
+        "text": "IFC’s second sustainability-linked loan to the operator of the national airport network, for terminal expansions and upgrades at Sal, Praia, São Vicente, São Filipe, São Nicolau and Maio, a runway extension at Boa Vista, and new waste and wastewater treatment plants. Airports carry the visitors whose spending supports jobs and livelihoods across the islands.",
+        "by": [
+          "IFC",
+          "Cabo Verde Airports (VINCI Airports)"
+        ],
+        "url": "https://disclosures.ifc.org/project-detail/SII/51098/cv-airports-ii"
+      },
+      {
+        "cat": "regional",
+        "status": "Active",
+        "tone": "active",
+        "name": "Cabeólica wind expansion, EIB loan",
+        "detail": "Release of 1 December 2025, at the inauguration of the new turbines and batteries · EIB Global loan of more than €39 million, backed by EU guarantees",
+        "amount": "€39M",
+        "money": true,
+        "note": "Co-financed by the African Development Bank; the EIB first lent €28 million to Cabeólica in 2010",
+        "text": "Finances the expansion of Cabeólica’s wind farms: 13.5 MW of new wind power on Santiago and 26 MWh of battery storage across four islands. Cabeólica already generates about 20% of the country’s electricity, a share expected to rise to 30%, which serves the energy standard.",
+        "by": [
+          "European Investment Bank (EIB Global)",
+          "European Union",
+          "Cabeólica"
+        ],
+        "url": "https://www.eib.org/en/press/all/2025-483-eib-global-and-eu-under-the-global-gateway-initiative-support-wind-farm-expansion-in-cabo-verde"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Cabeólica phase II, wind and battery storage",
+        "detail": "Approved by the Board, announced 16 June 2025 · AfDB loan of about €12.6 million · SEFA concessional loan of about €7 million",
+        "amount": "€19.6M",
+        "money": true,
+        "note": "13.5 MW of wind and 26 MWh of battery storage on Santiago, Sal, Boa Vista and São Vicente",
+        "text": "Finances the second phase of Cabeólica, the country’s first independent power producer, owned by Africa Finance Corporation, A.P. Moller Capital and Cabo Verdean public entities. It is expected to add over 60 GWh of clean energy a year, sold under a 20-year agreement with the national utility Electra.",
+        "by": [
+          "African Development Bank",
+          "Sustainable Energy Fund for Africa (SEFA)",
+          "Cabeólica"
+        ],
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-eu196-million-financing-scale-cabo-verdes-pioneer-wind-and-battery-storage-capacity-84569"
+      },
+      {
+        "cat": "bilat",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Cabo Verde Airports, concession and refurbishment",
+        "detail": "Signed 7 July 2023 · Proparco loan · alongside IFC and DEG",
+        "amount": "€20M",
+        "money": true,
+        "note": "Supports 397 direct and 1,989 indirect jobs",
+        "text": "Proparco’s loan, alongside IFC and DEG, financed the acquisition of the concession for Cabo Verde’s seven airports and refurbishment focused on safety and the environment. A fifth of Proparco’s financing brings climate co-benefits through renewable energy, LED lighting and new air-conditioning, and the project supports jobs, which serves the livelihood standard.",
+        "by": [
+          "Proparco",
+          "IFC",
+          "DEG",
+          "Cabo Verde Airports (VINCI Airports)"
+        ],
+        "url": "https://proparco.fr/en/carte-des-projets/aeroports-cv"
+      },
+      {
+        "cat": "impact",
+        "status": "Approved",
+        "tone": "granted",
+        "name": "Green Climate Fund readiness support",
+        "detail": "Readiness grants approved 2021 to 2024 · including Enabling Direct Access to GCF Climate Finance for Cabo Verde (LuxDev, 5 February 2024)",
+        "amount": "$5.8M",
+        "money": true,
+        "note": "Also blue economy capacities (FAO, 2021), country programming and sustainable tourism planning (UNIDO, 2022) and the RESIslands project (2024)",
+        "text": "Grants that build Cabo Verde’s capacity to plan for and reach climate finance, from the blue economy and sustainable tourism to direct access to the Fund. They prepare the projects through which climate finance can reach water, energy and food on the islands.",
+        "by": [
+          "Green Climate Fund"
+        ],
+        "url": "https://www.greenclimate.fund/countries/cabo-verde"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2019",
+        "figure": "$10M",
+        "money": true,
+        "title": "Ready money for disasters",
+        "text": "A World Bank financing with a catastrophe deferred drawdown option, a $5M IBRD loan and a $5M IDA credit, gave immediate liquidity for the early response to COVID-19.",
+        "source": "World Bank, 2022",
+        "url": "https://www.worldbank.org/en/results/2022/12/12/cabo-verde-increasing-resilience-to-disasters-and-climate-related-shocks"
+      },
+      {
+        "year": "2022",
+        "figure": "$60M",
+        "money": true,
+        "title": "An IMF programme for the recovery",
+        "text": "A 36-month Extended Credit Facility of 190% of quota, to ease the lingering impact of COVID-19 and the war in Ukraine and preserve debt sustainability.",
+        "source": "IMF, 2022",
+        "url": "https://www.imf.org/en/news/articles/2022/06/15/pr22202-cabo-verde-imf-executive-board-approves-usd60m-ecf-arrangement"
+      },
+      {
+        "year": "2023",
+        "figure": "€12M",
+        "money": true,
+        "title": "Debt turned into a climate fund",
+        "text": "Signed in Lisbon in June 2023: the debt Cabo Verde was to pay Portugal by 2025 goes into an Environmental Climate Fund for its climate transition.",
+        "source": "Government of Portugal, 2023",
+        "url": "https://portugal.gov.pt/en/gc23/communication/news/portugal-supports-cape-verdes-green-and-energy-transition"
+      },
+      {
+        "year": "2024",
+        "figure": "€300M",
+        "money": true,
+        "title": "Energy, ports and cables from Europe",
+        "text": "Team Europe financing signed on 4 September 2024: €159 million for energy, €105 million for strategic ports and €37 million for submarine cables.",
+        "source": "European Investment Bank, 2024",
+        "url": "https://www.eib.org/en/press/all/2024-319-global-gateway-l-equipe-europe-renforce-son-soutien-au-secteur-numerique-aux-infrastructures-portuaires-et-aux-energies-renouvelables-de-cabo-verde"
+      },
+      {
+        "year": "2025",
+        "figure": "€39M",
+        "money": true,
+        "title": "More wind and storage for Cabeólica",
+        "text": "An EIB loan, co-financed by the AfDB, for Cabeólica, a public-private partnership: 13.5 MW of new wind on Santiago and 26 MWh of batteries, inaugurated in December 2025.",
+        "source": "European Investment Bank, 2025",
+        "url": "https://www.eib.org/en/press/all/2025-483-eib-global-and-eu-under-the-global-gateway-initiative-support-wind-farm-expansion-in-cabo-verde"
+      },
+      {
+        "year": "2026",
+        "figure": "$15M",
+        "money": true,
+        "title": "Paid for results in youth jobs",
+        "text": "An IDA credit, mostly paid against results, under SIRA, a regional programme with Côte d’Ivoire and Guinea, to widen young people’s access to jobs.",
+        "source": "World Bank, 2026",
+        "url": "https://documents1.worldbank.org/curated/en/099060326140530170/pdf/BOSIB-aa83efed-2fae-4432-8009-0668f16bc7cd.pdf"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Visitors",
+        "figure": "6.3%",
+        "money": false,
+        "label": "Growth in 2025, led by record tourism",
+        "text": "Record arrivals already earn; the islands can price that demand into lasting infrastructure.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Cabo-Verde-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Visitors-Cabo-Verde-300x224.jpg",
+        "alt": "A long white sand beach and turquoise sea below dry volcanic hills on Sal, Cabo Verde"
+      },
+      {
+        "name": "The Clean Grid",
+        "figure": "18.3%",
+        "money": false,
+        "label": "Of electricity from renewable sources, 2021",
+        "text": "Wind and sun already supply part of the grid of a nation with no fuel of its own.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Cabo-Verde-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Clean-Grid-Cabo-Verde-300x224.jpg",
+        "alt": "Wind turbines and power lines on dry volcanic hills above the sea, Cabo Verde"
+      },
+      {
+        "name": "The Farmland",
+        "figure": "24.8%",
+        "money": false,
+        "label": "Of the land in agriculture, 2024",
+        "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Cabo-Verde-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Cabo-Verde-300x224.jpg",
+        "alt": "Green terraced fields of sugar cane and maize in a steep valley on Santo Antão, Cabo Verde"
+      },
+      {
+        "name": "The Forest",
+        "figure": "12.5%",
+        "money": false,
+        "label": "Of the land under forest, 2024",
+        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Cabo-Verde-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Cabo-Verde-300x224.jpg",
+        "alt": "Pine and cypress forest on misty mountain slopes, Cabo Verde"
+      },
+      {
+        "name": "The People",
+        "figure": "527,326",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "24.7% are under fifteen: the workforce and the market of the next generation.",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Cabo-Verde-768x573.jpg"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Cabo-Verde-300x224.jpg",
+        "alt": "A colourful street of the Plateau quarter in Praia, Cabo Verde, with people in the distance"
+      }
+    ],
+    "pictures": true
+  },
+  "enterprises": {
+    "heading": "Already working in Cabo Verde.",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "Águas de Ponta Preta",
+        "text": "A Cabo Verdean water and energy company, part of the consortium investing €6.8 million to rebuild the Palmarejo solar plant in Praia.",
+        "source": "Lusa, 2025",
+        "url": "https://hrportugal.sapo.pt/consorcio-internacional-para-reabilitar-parque-solar-em-cabo-verde-conta-com-empresa-portuguesa/"
+      },
+      {
+        "standard": "Energy",
+        "name": "Cabeólica",
+        "text": "A wind power company whose four wind farms on different islands generate about 20% of Cabo Verde’s electricity. Its expansion, inaugurated in December 2025, added 13.5 MW of wind on Santiago and 26 MWh of battery storage across four islands.",
+        "source": "EIB, 2025",
+        "url": "https://www.eib.org/en/press/all/2025-483-eib-global-and-eu-under-the-global-gateway-initiative-support-wind-farm-expansion-in-cabo-verde"
+      },
+      {
+        "standard": "Energy",
+        "name": "OMCV, Luz para as Meninas",
+        "text": "The Organisation of Cape Verdean Women puts solar lighting kits in tin houses on São Vicente, so girls can study after dark.",
+        "source": "UNDP",
+        "url": "https://www.undp.org/acceleratorlabs/blog/luz-para-meninas-light-girls"
+      },
+      {
+        "standard": "Health",
+        "name": "NhaBex",
+        "text": "Founded in 2015: queue management for health posts, banks and town halls, so people wait less for public services.",
+        "source": "Startups, 2026",
+        "url": "https://startups.com.br/negocios/inovacao/cabo-verde-investe-em-talento-para-levar-startups-ao-mercado-global/"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Sintaxy",
+        "text": "A software company founded in 2014 in Cabo Verde that now works for clients in the United States, Portugal and England.",
+        "source": "Startups, 2026",
+        "url": "https://startups.com.br/negocios/inovacao/cabo-verde-investe-em-talento-para-levar-startups-ao-mercado-global/"
+      }
+    ]
+  },
+  "coverage": {
+    "set_by": "Livelihood",
+    "gap": "65%",
+    "gap_text": "Of Cabo Verdeans live below US$8.30 a day, on 2015 data.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 67.9,
+      "display": "67.9%",
+      "note": "Not food insecure; 32.1% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CV"
+    },
+    {
+      "name": "Water",
+      "value": 92.3,
+      "display": "92.3%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=CV"
+    },
+    {
+      "name": "Shelter",
+      "value": 53.6,
+      "display": "53.6%",
+      "note": "City dwellers outside slums; 46.4% live in slums; safely managed sanitation is not measured",
+      "source": "UN-Habitat, 2022",
+      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CV"
+    },
+    {
+      "name": "Energy",
+      "value": 89.0,
+      "display": "89%",
+      "note": "89% cook with clean fuels and technology; 98.4% have electricity",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CV"
+    },
+    {
+      "name": "Education",
+      "value": 83.0,
+      "display": "83",
+      "note": "83% of young people complete lower secondary school",
+      "source": "World Bank, 2022",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CV"
+    },
+    {
+      "name": "Health",
+      "value": 71.0,
+      "display": "71",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~CPV"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 35.0,
+      "display": "35%",
+      "note": "Above US$8.30 a day; 65% live below it, dated",
+      "source": "World Bank, 2015",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CV"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec 2026",
+      "title": "OPEC Fund approves record US$1.85 billion+ in fourth quarter financing",
+      "highlight": "US$1.85 billion+",
+      "url": "https://opecfund.org/news-events/press-releases/2026/opec-fund-approves-record-us-1.85-billion-in-fourth-quarter-financing",
+      "source": "OPEC Fund",
+      "dn": 270,
+      "dn_title": "OPEC Fund approves more than US$1.85 billion in fourth-quarter development financing",
+      "dn_figure": "US$1.85bn+"
+    },
+    {
+      "date": "2026-02-11",
+      "label": "11 Feb 2026",
+      "title": "Luxembourg increases cooperation funding to €100 million ‘due to good governance’ – minister",
+      "highlight": "€100 million",
+      "url": "https://www.inforpress.cv/en/luxembourg-increases-cooperation-funding-to-100-million-due-to-good-governance-minister",
+      "source": "Inforpress"
+    },
+    {
+      "date": "2026-02-06",
+      "title": "IMF Executive Board Concludes the 2025 Article IV Consultation, Seventh Review under the Extended Credit Facility Arrangement, and Third Review under the Resilience and Sustainability Facility Arrangement with Cabo Verde",
+      "highlight": "",
+      "url": "https://www.imf.org/en/news/articles/2026/02/07/pr26036-cabo-verde-imf-concl-2025-aiv-consultation-7th-rev-under-ecf-and-3rd-rev-under-rsf",
+      "source": "IMF",
+      "label": "6 Feb 2026"
+    },
+    {
+      "date": "2026-02-04",
+      "label": "4 Feb 2026",
+      "title": "IFC apoia segunda fase de grande modernização dos aeroportos em Cabo Verde, reforçando o turismo e a criação de emprego",
+      "highlight": "",
+      "url": "https://www.ifc.org/pt/pressroom/2026/ifc-backs-second-phase-of-major-airports-upgrade-in-cabo-verde-supporting-tourism-",
+      "source": "International Finance Corporation",
+      "title_en": "IFC supports second phase of major airports modernisation in Cabo Verde, boosting tourism and job creation",
+      "lang": "pt"
+    },
+    {
+      "date": "2026-01-18",
+      "label": "18 Jan 2026",
+      "title": "Cabo Verde fecha acordo de 33,3 milhões de euros com a União Europeia para reforço da economia azul",
+      "title_en": "Cabo Verde closes a €33.3 million agreement with the European Union to strengthen the blue economy",
+      "lang": "pt",
+      "highlight_en": "€33.3 million",
+      "highlight": "33,3 milhões de euros",
+      "url": "https://forbesafricalusofona.com/?p=167740",
+      "source": "Forbes África Lusófona"
+    },
+    {
+      "date": "2026-01-12",
+      "label": "12 Jan 2026",
+      "title": "World Bank Scales Up Support to Cabo Verde’s Energy Transition and Universal Access",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/01/12/world-bank-scales-up-support-to-cabo-verde-energy-transition-and-universal-access",
+      "source": "World Bank"
+    },
+    {
+      "date": "2025-12-11",
+      "label": "11 Dec 2025",
+      "title": "World Bank Supports Cabo Verde's Efforts to Advance Fiscal Resilience and Sustainable Growth",
+      "highlight": "",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/12/15/world-bank-supports-cabo-verde-s-efforts-to-advance-fiscal-resilience-and-sustainable-growth",
+      "source": "World Bank"
+    },
+    {
+      "date": "2025-12-04",
+      "label": "4 Dec 2025",
+      "title": "Cabo Verde: African Development Bank Group approves €17.7 million to advance public sector digitisation",
+      "highlight": "€17.7 million",
+      "url": "https://eu-africa-chamber.org/cabo-verde-african-development-bank-group-approves-e17-7-million-to-advance-public-sector-digitisation/",
+      "source": "African Development Bank Group via APO Group"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-10T04:30Z",
+  "reviewed": "2026-11-17T00:15Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cv.svg",
+      "alt": "The flag of Cabo Verde: blue, with narrow white, red and white stripes below the centre and a circle of ten yellow five-pointed stars",
+      "flag": true
+    },
+    {
+      "kicker": "Arms of the Republic",
+      "title": "The torch",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cabo-verde-torch.svg",
+      "alt": "A torch on an equilateral triangle, from the arms of the Republic, engraved in gold on deep teal",
+      "source": "Constitution of Cabo Verde, article 8, Assembleia Nacional, 2010",
+      "url": "https://www.parlamento.cv/Constituicao/arquivos/CR_CV.pdf"
+    },
+    {
+      "kicker": "Arms of the Republic",
+      "title": "The plumb line",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cabo-verde-plumb.svg",
+      "alt": "A plumb line hanging true above the apex of a triangle, from the arms of the Republic, engraved in gold on deep teal",
+      "source": "Constitution of Cabo Verde, article 8, Assembleia Nacional, 2010",
+      "url": "https://www.parlamento.cv/Constituicao/arquivos/CR_CV.pdf"
+    },
+    {
+      "kicker": "Arms of the Republic",
+      "title": "The palm fronds",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/cabo-verde-palms.svg",
+      "alt": "Two palm fronds rising from three chain links, with the ten stars of the islands, engraved in gold on deep teal",
+      "source": "Constitution of Cabo Verde, article 8, Assembleia Nacional, 2010",
+      "url": "https://www.parlamento.cv/Constituicao/arquivos/CR_CV.pdf"
+    },
+    {
+      "kicker": "1975",
+      "title": "5 July",
+      "mark": "5"
+    }
+  ],
+  "brief": {
+    "about": "The Cabo Verde Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Cabo Verde Blueprint · In brief",
+    "heading": "Backed by Europe and the IMF. Livelihood still out of reach.",
+    "text": "Partners back Cabo Verde’s development: an IMF programme approved in 2022, a debt-for-climate fund agreed with Portugal in 2023 and €300 million signed with Team Europe in 2024 for clean energy, ports and submarine cables. In 2024, 98.4% have electricity, 89% cook with clean fuels, 92.3% have basic drinking water and 67.9% are free of moderate or severe food insecurity; 83% of young people complete lower secondary school (2022), the WHO service coverage index is 71 (2023) and 53.6% of city dwellers live outside slums (2022). Livelihood is furthest from reach: 35% lived above US$8.30 a day (2015). The Blueprint: finance built on its visitors, clean grid and people can turn growth into decent work for every household.",
+    "link": {
+      "text": "The Data Room for Cabo Verde",
+      "url": "https://perfectnations.com/blueprints/cabo-verde/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "IMF, 2022 (the Extended Credit Facility)",
+        "url": "https://www.imf.org/en/news/articles/2022/06/15/pr22202-cabo-verde-imf-executive-board-approves-usd60m-ecf-arrangement"
+      },
+      {
+        "text": "Government of Portugal, 2023 (the debt-for-climate fund)",
+        "url": "https://portugal.gov.pt/en/gc23/communication/news/portugal-supports-cape-verdes-green-and-energy-transition"
+      },
+      {
+        "text": "European Investment Bank, 2024 (€300 million for energy, ports and cables)",
+        "url": "https://www.eib.org/en/press/all/2024-319-global-gateway-l-equipe-europe-renforce-son-soutien-au-secteur-numerique-aux-infrastructures-portuaires-et-aux-energies-renouvelables-de-cabo-verde"
+      },
+      {
+        "text": "World Bank, 2015 (people above US$8.30 a day)",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CV"
+      }
+    ],
+    "checked": "2026-12-07"
+  }
+}

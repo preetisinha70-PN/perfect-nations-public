@@ -1,0 +1,828 @@
+{
+ "nation": "Mongolia",
+ "page_version": "1.0",
+ "updated": "2026-12-07",
+ "steward": {
+  "name": "Oyunchimeg Batbayar",
+  "role": "Nation Steward of Mongolia"
+ },
+ "population": 3568978,
+ "hero": {
+  "lead": "A nation of 3.6 million on the steppe, where minerals earn more than a quarter of the economy, growth is projected at 6.2% in 2026, and fewer than half have safely managed drinking water.",
+  "stats": [
+   {
+    "value": "6.2%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "45%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "26.6%",
+    "label": "Of GDP from mineral rents, 2021"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From IMF credit to a new airport terminal.",
+  "record": [
+   {
+    "value": "$51.8M",
+    "money": true,
+    "text": "Third Energy Sector Project, November 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178190"
+   },
+   {
+    "value": "$225M",
+    "money": true,
+    "text": "ADB loan for provincial hospitals and health centres, its largest health sector investment in Mongolia, approved August 2026",
+    "source": "ADB, 2026",
+    "url": "https://www.adb.org/news/adb-approves-project-expand-access-life-saving-care-mongolia-provinces"
+   },
+   {
+    "value": "45%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/MNG"
+   },
+   {
+    "value": "6.2%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/MNG"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Century-4 sovereign bond",
+    "detail": "Government of Mongolia · issued 25 February 2025 on the international market · coupon 6.625% · 5-year maturity · order book of $3.8 billion, 7.6 times the offering",
+    "amount": "$500M",
+    "money": true,
+    "note": "Refinanced $391.7 million of Nomad bond payments and $108.3 million of Century-2 bond payments",
+    "text": "A five-year US dollar bond of the Government of Mongolia, priced 2.3 percentage points above US Treasury yields, which the Ministry of Finance calls the lowest risk premium among Mongolia’s bond issues to date. Its proceeds refinanced bonds maturing in 2026 and 2028, which bears on the public finances that pay for public services.",
+    "by": [
+     "Government of Mongolia",
+     "Ministry of Finance"
+    ],
+    "url": "https://mof.gov.mn/en/files/uploads/article/MTDS_2026-2028_English.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Mongolia Green Finance Corporation",
+    "detail": "Green Climate Fund · FP153 · approved 13 November 2020 · accredited entity XacBank · institution launched 20 August 2026 · total project $49.7 million",
+    "amount": "$26.7M",
+    "money": true,
+    "note": "Grant, concessional loan and equity for a new public-private green finance institution",
+    "text": "Green Climate Fund concessional finance for the Mongolia Green Finance Corporation, a public-private institution launched in August 2026 to scale up green investment. The project finances thermal insulation of housing, energy efficiency for businesses and mortgages for green affordable housing, which serves the shelter and energy standards.",
+    "by": [
+     "Green Climate Fund",
+     "XacBank",
+     "Mongolia Green Finance Corporation"
+    ],
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp153"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Fourth Energy Sector Project",
+    "detail": "IBRD loan · announced 22 October 2025 · P509161 · 220 kV line from the Mandal substation to a new Uvurkhangai substation · new and expanded substations in Mandalgovi, Arvaikheer and Bayankhongor",
+    "amount": "$78M",
+    "money": true,
+    "note": "Reliable electricity for about 200,000 people in the Central and Western Regions",
+    "text": "An IBRD loan to build a 220 kV transmission line, with substations and 110 kV connection lines, in the Central and Western Regions. It is expected to improve access to reliable electricity services for about 200,000 people, which serves the energy standard.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/10/22/world-bank-supports-improved-reliability-and-security-of-electricity-services-in-mongolia-with-new-transmission-project"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Third Energy Sector Project",
+    "detail": "World Bank · IBRD · approved 13 November 2024 · P178190",
+    "amount": "$51.8M",
+    "money": true,
+    "text": "A World Bank project to increase the capacity and reliability of the transmission grid for renewable energy integration, approved on 13 November 2024. It serves the energy standard in a nation where 59% cook with clean fuels and technology.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178190",
+    "note": "World Bank project P178190"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Fiscal, Financial, and Economic Resilience Program, Subprogram 2",
+    "detail": "ADB · approved 17 November 2026 · $150 million regular loan and $50 million concessional loan · second and final phase of a programme begun in 2023 · all 19 policy actions of the phase completed",
+    "amount": "$200M",
+    "money": true,
+    "note": "The Bank of Mongolia and 11 commercial banks adopted measures to expand finance for women entrepreneurs",
+    "text": "Reform-linked ADB financing for tax administration, oversight of government borrowing, local-currency government bonds and stronger banks. ADB states that it will also help Mongolia maintain priority public spending as energy and transport costs rise, which bears on the public finances that pay for the BASE standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-200-million-strengthen-mongolia-economy-beyond-mining"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Strengthening Mongolia’s Disaster Resilience Capacity Project",
+    "detail": "ADB · approved 28 September 2026 · $48.5 million regular loan and $51.5 million concessional loan · $16.61 million of government counterpart financing · 200 community volunteer groups in 120 soums",
+    "amount": "$100M",
+    "money": true,
+    "note": "Firefighting, search and rescue and an upgraded Integrated Disaster Management System",
+    "text": "An ADB loan to help Mongolia shift from reactive disaster response toward proactive risk reduction, with modern firefighting vehicles and equipment, stronger search and rescue and a national emergency response training centre. Dzuds, droughts, floods, wildfires and earthquakes are among the hazards it addresses, which bears on the shelter and livelihood standards.",
+    "by": [
+     "Asian Development Bank",
+     "Government of Mongolia"
+    ],
+    "url": "https://www.adb.org/news/adb-help-strengthen-proactive-disaster-management-mongolia"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Sustaining Access to and Quality of Education During Economic Difficulties, second additional financing",
+    "detail": "ADB · approved 11 September 2026 · $63 million regular loan and $67 million concessional loan · $34 million of government counterpart financing · 33 schools and kindergartens, 12 in Ulaanbaatar and 21 in rural areas",
+    "amount": "$130M",
+    "money": true,
+    "note": "Places for an additional 11,000 students and preschoolers",
+    "text": "An ADB loan to reduce overcrowding by building and enlarging 33 schools and kindergartens, with new teaching materials, among them 50 interactive digital primary textbooks, and a modern education management information system. It serves the education standard.",
+    "by": [
+     "Asian Development Bank",
+     "Government of Mongolia"
+    ],
+    "url": "https://www.adb.org/news/adb-expands-access-quality-education-mongolia"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Provincial Health Service Strengthening and Modernization Sector Project",
+    "detail": "ADB loan · approved 21 August 2026 · 19 provincial hospitals modernised, among them a new 300-bed hospital in Uvurkhangai Province · 11 new soum health centres along highways and border crossings",
+    "amount": "$225M",
+    "money": true,
+    "note": "ADB’s largest health sector investment in Mongolia",
+    "text": "An ADB loan for emergency, trauma and intensive care, operating theatres, ambulances, diagnostic equipment, telemedicine and health worker training across the provinces. It aims to improve access to life-saving and specialised care for more than half of Mongolia’s provincial population by 2031, which serves the health standard.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-project-expand-access-life-saving-care-mongolia-provinces"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Accelerating Climate Investment Program, Subprogram 1",
+    "detail": "ADB · policy-based loan · approved 18 November 2024 · for the nationally determined contribution and the National Adaptation Plan",
+    "amount": "$100M",
+    "money": true,
+    "note": "Policy actions for renewable energy, building energy efficiency and climate-resilient agriculture",
+    "text": "A policy-based ADB loan to help accelerate and sustain investment in climate action in Mongolia, through stronger climate planning and budgeting, policy actions for renewable energy, building energy efficiency and climate-resilient agriculture, livestock and food processing, and more green bonds and green loans. It bears on the energy, shelter and food standards.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-approves-loan-spur-climate-action-mongolia"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Chinggis Khaan International Airport Expansion Project",
+    "detail": "JICA ODA loan · signed 29 September 2026 in Tokyo · 158,284 million yen · interest 1.10% · repayment period of 40 years",
+    "amount": "¥158.3bn",
+    "money": true,
+    "note": "A new passenger terminal, taxiways, aprons, parking and access roads",
+    "text": "A Japanese ODA loan to the Government of Mongolia to build a new passenger terminal building, with taxiways, aprons, parking facilities and access roads, at the international airport of Ulaanbaatar. It strengthens the connectivity on which trade and tourism depend, which bears on the livelihood standard.",
+    "by": [
+     "JICA",
+     "Government of Mongolia"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260925_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Mongolia Water Compact",
+    "detail": "Millennium Challenge Corporation grant · completed 31 March 2026 · Government of Mongolia contribution of $112 million · 17 structures and 10 miles of pipeline",
+    "amount": "$350M",
+    "money": true,
+    "note": "A purification plant designed to treat up to 50 million cubic metres of water a year",
+    "text": "A United States grant, with $112 million from the Government of Mongolia, that delivered a long-term supply of water to Ulaanbaatar through new groundwater sources, a water purification plant and a wastewater recycling plant, the first of its kind in Mongolia. It serves the water standard, the furthest from reach.",
+    "by": [
+     "Millennium Challenge Corporation",
+     "Government of Mongolia"
+    ],
+    "url": "https://www.mcc.gov/news-and-events/release/release-033126-mongolia-water-compact-completion/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Improvement of Environment for Developing Engineers through Japanese-style Tertiary Education in Engineering",
+    "detail": "JICA grant aid · signed 8 October 2025 · up to 1,869 million yen · practical training facility and equipment for three technical colleges in Ulaanbaatar",
+    "amount": "¥1.87bn",
+    "money": true,
+    "note": "Grant agreement between JICA and the Government of Mongolia",
+    "text": "A Japanese grant to build a practical training facility and to procure and install training equipment for three technical colleges in Ulaanbaatar, with consulting services. It strengthens the training of engineers, which serves the education and livelihood standards.",
+    "by": [
+     "JICA"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20250930_13.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Long-term local-currency loan to LendMN",
+    "detail": "EBRD · 16 November 2026 · up to US$10 million (€8.6 million) · for MSMEs led or owned by people under 35",
+    "amount": "$10M",
+    "money": true,
+    "note": "The EBRD’s first loan to a Mongolian fintech company",
+    "text": "An EBRD loan to LendMN, a fintech company specialising in fully digital lending to micro, small and medium-sized enterprises and consumers. It funds long-term local-currency lending to young entrepreneurs across Mongolia, which serves the livelihood standard.",
+    "by": [
+     "EBRD"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-provides-its-first-loan-to-mongolian-fintech-company.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Khan Bank green loan",
+    "detail": "AIIB · 23 October 2026 · five-year senior unsecured green loan · AIIB $80 million as lead arranger, Korea Development Bank $20 million in parallel, B-loan participants $30 million",
+    "amount": "$130M",
+    "money": true,
+    "note": "AIIB’s first nonsovereign-backed financing in Mongolia",
+    "text": "A green loan to Khan Bank for renewable energy, energy efficiency, green buildings, pollution control, water management and treatment and clean transport. It mobilises $50 million of additional financing and serves the energy and water standards.",
+    "by": [
+     "AIIB",
+     "Korea Development Bank",
+     "Khan Bank"
+    ],
+    "url": "https://aiib.org/en/news-events/news/2026/aiib-marks-first-private-sector-investment-in-mongolia-with-usd130-million-green-loan-khan-bank.html"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Cashmere value chain and food services loans",
+    "detail": "ADB · 18 September 2026 · togrog equivalent · Gobi Joint Stock Company $15 million, Tavan Bogd Foods LLC $10 million, Tavan Bogd Foods Pizza LLC $5 million",
+    "amount": "$30M",
+    "money": true,
+    "note": "367 new jobs expected, at least 220 of them for women",
+    "text": "ADB loans to Gobi for sustainable purchases of raw cashmere from nomadic herders and its processing, and to two food service companies in and around Ulaanbaatar. The 367 jobs expected serve the livelihood standard.",
+    "by": [
+     "Asian Development Bank",
+     "Gobi",
+     "Tavan Bogd Foods"
+    ],
+    "url": "https://www.adb.org/news/adb-signs-private-sector-deal-strengthen-mongolia-cashmere-value-chain-create-inclusive-jobs"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Gerlug Green Apartments",
+    "detail": "ADB · 9 September 2026 · $30 million in togrog equivalent to Tavan Bogd Holdings · four towers, 252 units, Khan-Uul District · EBRD local currency loan of up to €25 million equivalent for the first phase",
+    "amount": "$30M",
+    "money": true,
+    "note": "Targets EDGE certification: 34.6% energy savings and 30.6% water savings",
+    "text": "Loans to Tavan Bogd Holdings for a green residential complex in Ulaanbaatar, which ADB calls Mongolia’s first green-certified residential complex built by the private sector. Its insulation, efficient lighting and smart energy meters are expected to cut the energy and water its homes use, in a city that relies heavily on coal-fired winter heating, which bears on the shelter and energy standards.",
+    "by": [
+     "Asian Development Bank",
+     "EBRD",
+     "Tavan Bogd Holdings"
+    ],
+    "url": "https://www.adb.org/news/adb-supports-mongolias-first-green-certified-residential-complex-built-private-sector"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Social loan to Premium Nexus for food distribution",
+    "detail": "ADB · 7 July 2026 · social loan of $10 million (MNT35.8 billion) · temperature-controlled distribution centre · 240 new CU stores in Ulaanbaatar and rural areas",
+    "amount": "$10M",
+    "money": true,
+    "note": "About 900 jobs expected, employing women and rural workers",
+    "text": "An ADB social loan to Mongolia’s largest convenience store operator for a temperature-controlled distribution centre and retail and logistics upgrades. ADB states that it will improve the consistency and reach of food distribution nationwide, which serves the food and livelihood standards.",
+    "by": [
+     "Asian Development Bank",
+     "Premium Nexus"
+    ],
+    "url": "https://www.adb.org/news/adb-premium-nexus-jsc-sign-social-loan-promote-efficient-and-inclusive-food-distribution-mongolia"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sustainable finance loan to Golomt Bank",
+    "detail": "ADB · 2 July 2026 · $60 million from ordinary capital resources and $4 million of concessional resources from the Canadian Climate and Nature Fund for the Private Sector in Asia",
+    "amount": "$64M",
+    "money": true,
+    "note": "Golomt held about 20% of Mongolia’s green finance market at the end of 2025",
+    "text": "An ADB loan to Golomt Bank, Mongolia’s second-largest bank with 108 branches, for sustainable finance and for lending to micro, small and medium-sized enterprises, women-owned businesses among them. It funds energy efficiency in industry and housing, eco-tourism and waste management, which serves the livelihood, energy and shelter standards.",
+    "by": [
+     "Asian Development Bank",
+     "Canadian Climate and Nature Fund for the Private Sector in Asia",
+     "Golomt Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-golomt-bank-partner-expand-sustainable-and-inclusive-finance-mongolia"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Loans to Khan Bank for small businesses",
+    "detail": "IFC · project 52089 · approved 20 March 2026 · indicative $140 million of loans and $10 million of risk management · a 5-year senior loan of up to $80 million and a 3-year syndicated loan",
+    "amount": "$150M",
+    "money": true,
+    "note": "Use of proceeds 100% MSMEs, among them women-owned SMEs and agri finance",
+    "text": "IFC senior and syndicated loans to Khan Bank for on-lending to micro, small and medium enterprises, women-owned SMEs and farmers. It serves the livelihood standard.",
+    "by": [
+     "IFC",
+     "Khan Bank"
+    ],
+    "url": "https://disclosures.ifc.org/project-detail/SII/52089/mfp-sme-khanbank-osb"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Green, Women in Business and Youth in Business loans to Khan Bank",
+    "detail": "EBRD · 2026 · up to US$170 million (€146.7 million) in three senior loans · green loan up to $80 million under the Green Climate Fund and the EBRD Greening Financial Systems framework · Women in Business up to $50 million · Youth in Business up to $40 million",
+    "amount": "$170M",
+    "money": true,
+    "note": "The EBRD’s largest financing package to a bank in Mongolia",
+    "text": "Three EBRD loans to Khan Bank, payable in US dollars or togrog, for green technologies in small businesses and for MSMEs owned by women and by people under 35. The Green Climate Fund funds the green loan and the Women Entrepreneurs Finance Initiative supports the women’s loan; it serves the energy and livelihood standards.",
+    "by": [
+     "EBRD",
+     "Green Climate Fund",
+     "Women Entrepreneurs Finance Initiative",
+     "Khan Bank"
+    ],
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-providing-us--170-million-to-khan-bank0.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Blue, green and SME finance package for Golomt Bank",
+    "detail": "IFC-led financing package · 2 October 2025 · co-financing from Proparco and the BlueOrchard Microfinance Fund · up to 25% for blue initiatives · up to 60% for green projects",
+    "amount": "$160M",
+    "money": true,
+    "note": "Mongolia’s first blue finance transaction",
+    "text": "A financing package led by IFC for Golomt Bank, with up to a quarter for initiatives that improve water efficiency, water sanitation and water supply, and the rest for green projects and for small and medium enterprises, especially those owned by women or in rural areas. It serves the water standard, the furthest from reach, and the livelihood standard.",
+    "by": [
+     "IFC",
+     "Proparco",
+     "BlueOrchard",
+     "Golomt Bank"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2025/wbg-supports-golomt-bank-to-pilot-blue-finance-promote-green-projects-and-smes"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Equity investment in AND Global",
+    "detail": "IFC · 19 August 2025 · Series B round · IFC’s first equity investment in Mongolia in more than a decade",
+    "amount": "$7M",
+    "money": true,
+    "note": "Its digital lender LendMN has over 1.3 million registered users",
+    "text": "An IFC equity investment in AND Global, the Mongolian fintech company behind the digital lender LendMN, to scale inclusive finance. LendMN reaches more than 80% of Mongolia’s economically active population, which serves the livelihood standard.",
+    "by": [
+     "IFC",
+     "AND Global"
+    ],
+    "url": "https://www.ifc.org/en/pressroom/2025/ifc-invests-in-mongolian-fintech-and-global-to-scale-inclusive-finance0"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Loans to MCS for sustainable food production",
+    "detail": "IFC · project 47487 · approved 7 February 2025 · signed 31 March 2025 · A loan and syndicated loan to MCS Holding",
+    "amount": "$70.5M",
+    "money": true,
+    "note": "An arable farm, a cattle feedlot and downstream processing",
+    "text": "IFC loans to MCS Holding for a sustainable food production project that combines an arable farm, a cattle feedlot and downstream processing. It serves the food and livelihood standards.",
+    "by": [
+     "IFC",
+     "MCS Holding"
+    ],
+    "url": "https://disclosures.ifc.org/project-detail/SII/47487/mcs-agri"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Syndicated loan to XacBank for green and women-owned businesses",
+    "detail": "IFC-led syndicated loan package of $90 million · Finnfund senior loan facility of $10 million, 29 January 2025 · 30% for green projects, 70% for MSMEs",
+    "amount": "$90M",
+    "money": true,
+    "note": "71% of the MSME share earmarked for women-owned enterprises",
+    "text": "An IFC-led syndicated loan to XacBank, with Finnfund among the lenders, for on-lending to green projects and to micro, small and medium enterprises. It serves the livelihood and energy standards.",
+    "by": [
+     "IFC",
+     "Finnfund",
+     "XacBank"
+    ],
+    "url": "https://www.finnfund.fi/en/news-and-publications/news/finnfund-boosts-green-and-women-owned-enterprises-in-mongolia-with-an-investment-in-xacbank/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2017",
+    "figure": "$434.3M",
+    "money": true,
+    "title": "A three-year IMF arrangement",
+    "text": "Announced on 24 May 2017: an Extended Fund Facility arrangement of about US$434.3 million, with safeguards for vulnerable groups and priority to health and education.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2017/05/24/17193-imf-executive-board-approves-financial-arrangement-for-mongolia"
+   },
+   {
+    "year": "2018",
+    "figure": "$350M",
+    "money": true,
+    "title": "Water for the capital",
+    "text": "A Millennium Challenge Corporation compact signed on 27 July 2018 to meet the projected additional demand for water in Ulaanbaatar.",
+    "source": "Millennium Challenge Corporation",
+    "url": "https://assets.mcc.gov/content/uploads/mongolia-water-compact-kpi-q12.pdf"
+   },
+   {
+    "year": "2020",
+    "figure": "$49.7M",
+    "money": true,
+    "title": "The Mongolia Green Finance Corporation",
+    "text": "A $49.7M project, USD 26,654,103 of it from the Green Climate Fund, approved on 13 November 2020 with XacBank as accredited entity, for insulation and green mortgages.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp153"
+   },
+   {
+    "year": "2024",
+    "figure": "$100M",
+    "money": true,
+    "title": "A policy-based loan for climate action",
+    "text": "Announced on 18 November 2024: an ADB policy-based loan to help Mongolia achieve its nationally determined contribution and implement its National Adaptation Plan.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-approves-loan-spur-climate-action-mongolia"
+   },
+   {
+    "year": "2025",
+    "figure": "$500M",
+    "money": true,
+    "title": "The Century-4 bond",
+    "text": "Issued on 25 February 2025 at 6.625% for five years, with an order book 7.6 times the offering and the lowest risk premium among Mongolia’s bond issuances to date.",
+    "source": "Ministry of Finance of Mongolia",
+    "url": "https://mof.gov.mn/en/files/uploads/article/MTDS_2026-2028_English.pdf"
+   },
+   {
+    "year": "2026",
+    "figure": "¥158,284M",
+    "money": true,
+    "title": "A new airport terminal for Ulaanbaatar",
+    "text": "A Japanese ODA loan signed in Tokyo on 29 September 2026, at 1.10% over 40 years, for a new passenger terminal at Chinggis Khaan International Airport.",
+    "source": "JICA",
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260925_11.html"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Minerals",
+    "figure": "26.6%",
+    "money": false,
+    "label": "Of GDP from mineral rents, 2021",
+    "text": "Copper, gold and coal: mineral rents worth more than a quarter of the economy.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-mongolia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-minerals-mongolia-300x225.jpg",
+    "alt": "A terraced open-pit copper and gold mine in the flat gravel desert of the South Gobi, Mongolia"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "69%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Pasture across seven tenths of the land: the herds of a nomadic nation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-mongolia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-mongolia-300x225.jpg",
+    "alt": "Horses, sheep and goats grazing on green summer steppe pasture with white gers in the distance, Mongolia"
+   },
+   {
+    "name": "The Land",
+    "figure": "1.56M km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Steppe, desert and mountains: room for sun and wind power.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-land-mongolia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-land-mongolia-300x225.jpg",
+    "alt": "Gobi sand dunes, dry grassland with solar panels and wind turbines, and snow-capped mountains beyond, Mongolia"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "10,135 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-mongolia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-fresh-water-mongolia-300x225.jpg",
+    "alt": "A clear braided river winding through a green valley below larch forest and mountains in northern Mongolia"
+   },
+   {
+    "name": "The People",
+    "figure": "3.6m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "31.6% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-mongolia-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-mongolia-300x225.jpg",
+    "alt": "A broad plaza in central Ulaanbaatar with glass towers, stone buildings and green hills behind, people walking in the distance, Mongolia"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-17",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI-based online English lessons",
+    "who": "EF Efekta",
+    "status": "Under way",
+    "text": "An AI-based online English course, launched in 2026, sets each learner’s level by test; 7,000 students in grades 8 to 12 in Nalaikh, Bagannuur and Bagakhangai take part.",
+    "figure": "7,000",
+    "label": "students in grades 8 to 12",
+    "source": "Ministry of Education and Science of Mongolia, 4 May 2026",
+    "url": "https://en.moe.gov.mn/post/174751"
+   },
+   {
+    "standard": "Enablers",
+    "name": "AI in E-Mongolia public services",
+    "who": "E-Mongolia Academy",
+    "status": "In use",
+    "text": "E-Mongolia, the unified government service system, introduced version 4.0, built on AI, on 7 May 2024, with chatbots, voice recognition and automatic translation.",
+    "source": "E-Mongolia Academy, 11 February 2025",
+    "url": "https://ema.gov.mn/archives/5897"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Mongolia.",
+  "items": [
+   {
+    "standard": "Energy",
+    "name": "GerHub",
+    "text": "A non-profit founded in 2016 to bring community-based solutions to the ger districts of Ulaanbaatar, among them a Coal to Solar pilot with around 80 households, that also runs ger district tours whose proceeds go to the families who moved to solar panels.",
+    "source": "The Diplomat, 2025",
+    "url": "https://sv7.thediplomat.com/2025/05/under-the-eternal-blue-sky-how-mongolian-families-are-reimagining-ger-living"
+   },
+   {
+    "standard": "Education",
+    "name": "TomYo",
+    "text": "An education technology platform founded in 2019 that offers courses, language learning, mentoring and educational content to young people by subscription, with the aim of making quality education more accessible.",
+    "source": "The Tech, 2026",
+    "url": "https://the-tech.kz/?p=37814"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "XacBank",
+    "text": "A bank founded in 2001, with 73 retail branches across the country, that lends to micro, small and medium enterprises, especially those owned by women, and finances the green transition.",
+    "source": "Finnfund, 2025",
+    "url": "https://www.finnfund.fi/en/news-and-publications/news/finnfund-boosts-green-and-women-owned-enterprises-in-mongolia-with-an-investment-in-xacbank/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "LendMN",
+    "text": "A fully digital lender to small businesses and consumers, listed on the Mongolian Stock Exchange, with over 1.3 million registered users and a reach of more than 80% of Mongolia’s economically active population.",
+    "source": "IFC, 2025",
+    "url": "https://www.ifc.org/en/pressroom/2025/ifc-invests-in-mongolian-fintech-and-global-to-scale-inclusive-finance0"
+   },
+   {
+    "standard": "Food",
+    "name": "Arga Bileg Arvin Sureg Cooperative",
+    "text": "A cooperative formed in 2022 by 11 herder families from Orkhon and Bulgan provinces that processes their milk into curd, butter, ghee and other dairy products under the Surgiin Shim brand and sells them from its own sales point in Erdenet.",
+    "source": "ILO, 2026",
+    "url": "https://www.ilo.org/sites/default/files/2026-07/SSE%20Mongolia%20brief%20V4%20July%2020,%202026.pdf"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Uran Num",
+    "text": "A women-led sewing enterprise founded in 2019 in Khovd Province that makes uniforms and sportswear for schools and public institutions and employs nine women, among them former homemakers and young rural migrants, all covered by health and social insurance.",
+    "source": "ILO, 2026",
+    "url": "https://www.ilo.org/sites/default/files/2026-07/SSE%20Mongolia%20brief%20V4%20July%2020,%202026.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Water",
+  "gap": "56.6%",
+  "gap_text": "Of Mongolians lack safely managed drinking water.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 95.3,
+   "display": "95.3%",
+   "note": "Not food insecure; 4.7% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MN"
+  },
+  {
+   "name": "Water",
+   "value": 43.4,
+   "display": "43.4%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MN"
+  },
+  {
+   "name": "Shelter",
+   "value": 70.0,
+   "display": "70%",
+   "note": "Safely managed sanitation; 17.9% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MN"
+  },
+  {
+   "name": "Energy",
+   "value": 59.0,
+   "display": "59%",
+   "note": "59% cook with clean fuels and technology; 99.1% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MN"
+  },
+  {
+   "name": "Education",
+   "value": 60.5,
+   "display": "60.5",
+   "note": "60.5% of children read a simple text by the end of primary school; 2007, dated",
+   "source": "World Bank, 2007",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MN"
+  },
+  {
+   "name": "Health",
+   "value": 70.0,
+   "display": "70",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MNG"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 72.9,
+   "display": "72.9%",
+   "note": "Above the national poverty line; 27.1% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MN"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "ADB Approves $200 Million to Strengthen Mongolia’s Economy Beyond Mining",
+   "highlight": "$200 Million",
+   "url": "https://www.adb.org/news/adb-approves-200-million-strengthen-mongolia-economy-beyond-mining",
+   "source": "Asian Development Bank"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "17 Nov 2026",
+   "title": "EBRD extends first loan to a Mongolian fintech company",
+   "highlight": "",
+   "url": "https://www.developmentaid.org/news-stream/post/214953/ebrd-extends-first-loan-to-a-mongolian-fintech-company",
+   "source": "EBRD (DevelopmentAid)"
+  },
+  {
+   "date": "2026-10-02",
+   "label": "2 Oct 2026",
+   "title": "Mongolia Signs ADB Loan Agreements for Education and Health Projects",
+   "highlight": "",
+   "url": "https://montsame.mn/en/read/411326",
+   "source": "MONTSAME News Agency"
+  },
+  {
+   "date": "2026-04-09",
+   "title": "World Bank: Mongolia’s Economy Stays Resilient but Faces Rising Uncertainty",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/09/world-bank-mongolia-s-economy-stays-resilient-but-faces-rising-uncertainty",
+   "source": "World Bank",
+   "label": "9 Apr 2026"
+  },
+  {
+   "date": "2025-10-22",
+   "title": "World Bank Supports Improved Reliability and Security of Electricity Services in Mongolia with New Transmission Project",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/10/22/world-bank-supports-improved-reliability-and-security-of-electricity-services-in-mongolia-with-new-transmission-project",
+   "source": "World Bank",
+   "label": "22 Oct 2025"
+  },
+  {
+   "date": "2025-08-04",
+   "title": "World Bank Report Proposes Fiscal Reforms to Sustain Mongolia’s Growth",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/08/04/world-bank-report-proposes-fiscal-reforms-to-sustain-mongolia-s-growth",
+   "source": "World Bank",
+   "label": "4 Aug 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-24T04:29Z",
+ "reviewed": "2026-12-07T11:21Z",
+ "symbols": [
+  {
+   "kicker": "The State Flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/mn.svg",
+   "alt": "The flag of Mongolia: three equal vertical bands, red, blue and red, with the golden Soyombo on the red band nearest the pole",
+   "flag": true
+  },
+  {
+   "kicker": "On the State Flag",
+   "title": "The Soyombo",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mongolia-soyombo.svg",
+   "alt": "The Soyombo, a column of fire, sun and crescent moon above two downward triangles, two bars and the round sign of two fish, between two upright pillars, engraved in gold on deep teal",
+   "source": "Constitution of Mongolia, Article 12, Legalinfo.mn, 1992",
+   "url": "https://legalinfo.mn/en/edtl/16532180497951"
+  },
+  {
+   "kicker": "On the State Emblem",
+   "title": "The Precious Steed",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mongolia-steed.svg",
+   "alt": "A horse at full gallop, its mane and tail flying, the Precious Steed at the centre of the State Emblem, engraved in gold on deep teal",
+   "source": "Constitution of Mongolia, Article 12, Legalinfo.mn, 1992",
+   "url": "https://legalinfo.mn/en/edtl/16532180497951"
+  },
+  {
+   "kicker": "State Banner",
+   "title": "The Great White Banner",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mongolia-banner.svg",
+   "alt": "A tall standard crowned by a flame-shaped trident above a full crown of hanging horsehair, the Great White Banner, engraved in gold on deep teal",
+   "source": "Constitution of Mongolia, Article 12, Legalinfo.mn, 1992",
+   "url": "https://legalinfo.mn/en/edtl/16532180497951"
+  },
+  {
+   "kicker": "1921",
+   "title": "11 July",
+   "mark": "11"
+  }
+ ],
+ "brief": {
+  "about": "The Mongolia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Mongolia Blueprint · In brief",
+  "heading": "Credit from partners and markets. Water still out of reach.",
+  "text": "Mongolia finances its development with partners and with markets. In 2018 it signed a US$350 million compact with the Millennium Challenge Corporation to expand the water supply of Ulaanbaatar, committing US$111.8 million of its own; in February 2025 the Government issued the US$500 million Century-4 bond, with an order book 7.6 times the offering. Food is closest to reach: 95.3% of Mongolians are not moderately or severely food insecure (2024). Water is furthest from reach of the BASE standards: 43.4% have safely managed drinking water (2024). The Blueprint: finance built on Mongolia’s copper, gold and coal, and on its renewable fresh water, can bring safely managed drinking water to every home.",
+  "link": {
+   "text": "The Data Room for Mongolia",
+   "url": "https://perfectnations.com/blueprints/mongolia/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Millennium Challenge Corporation, 2018 (the signing of the US$350 million MCC compact for the water supply of Ulaanbaatar, and US$111.8 million committed by the Government of Mongolia; release of 20 September 2018)",
+    "url": "https://www.mcc.gov/news-and-events/release/release-092018-us-mongolia-joint-declaration/"
+   },
+   {
+    "text": "Ministry of Finance of Mongolia, 2025 (the US$500 million Century-4 bond, issued on 25 February 2025; order book 7.6 times the offering; debt strategy document for 2026–2028)",
+    "url": "https://mof.gov.mn/en/files/uploads/article/MTDS_2026-2028_English.pdf"
+   },
+   {
+    "text": "FAO, 2024 (share of people moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=MN"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MN"
+   }
+  ],
+  "checked": "2026-12-17"
+ }
+}

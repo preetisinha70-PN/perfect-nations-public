@@ -1,0 +1,533 @@
+{
+ "nation": "New Zealand",
+ "page_version": "1.0",
+ "updated": "2026-12-19",
+ "steward": {
+  "name": "Aroha Williams",
+  "role": "Nation Steward of New Zealand"
+ },
+ "population": 5324700,
+ "hero": {
+  "lead": "A nation of 5.3 million whose power is four fifths renewable and whose Treasury cut its 2026/27 bond programme by NZ$4 billion to NZ$30 billion in September 2026 as the budget improved.",
+  "stats": [
+   {
+    "value": "NZ$30bn",
+    "label": "Government bond programme, 2026/27"
+   },
+   {
+    "value": "81.5%",
+    "label": "Of electricity from renewable sources, 2021"
+   },
+   {
+    "value": "54.7%",
+    "label": "Public debt, share of GDP, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Its own green bonds, its own guarantees.",
+  "record": [
+   {
+    "value": "NZ$30bn",
+    "money": true,
+    "text": "Government bond programme for 2026/27 after the pre-election update, down NZ$4 billion from the Budget",
+    "source": "interest.co.nz, 2026",
+    "url": "https://www.interest.co.nz/bonds/140465/nz-utterly-exposed-global-bond-market-says-nicola-willis-treasury-books-predict-net"
+   },
+   {
+    "value": "NZ$124bn",
+    "money": true,
+    "text": "Gross bond issuance planned for the four years to June 2030 at Budget 2026, down from NZ$130 billion",
+    "source": "Budget 2026",
+    "url": "https://budget.govt.nz/budget/forecasts/nzdm-borrowing.htm"
+   },
+   {
+    "value": "NZ$193.2bn",
+    "money": true,
+    "text": "Net core Crown debt at 30 September 2026, 42.3% of GDP, close to the forecast of the pre-election update",
+    "source": "NZ Treasury, 2026",
+    "url": "https://www.treasury.govt.nz/sites/default/files/2026-11/fsgnz-3mths-sep26.pdf"
+   },
+   {
+    "value": "54.7%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/NZL"
+   },
+   {
+    "value": "2%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/NZL"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "New Zealand Sovereign Green Bond Programme",
+    "detail": "New Zealand Debt Management · NZ$9.93bn on issue at 30 June 2025 · NZ$3.33bn issued in 2024/25, fully allocated · NZ$9,720.3M allocated in 2021–2025 · Allocation and Impact Report 2025",
+    "amount": "NZ$9.93bn",
+    "money": true,
+    "note": "Green social housing took NZ$809.6 million of the 2025 allocation and NZ$2,109.5 million in 2021–2025; 1,085 households accommodated in 2025",
+    "text": "Green bonds of the New Zealand Government whose net proceeds are allocated to eligible public spending on clean transport, green buildings, climate change adaptation, biodiversity, energy efficiency and renewable energy, and water and wastewater. Green social housing within the green buildings category serves the shelter standard; the energy and water spending serves the energy and water standards.",
+    "by": [
+     "New Zealand Debt Management",
+     "New Zealand Treasury"
+    ],
+    "url": "https://debtmanagement.treasury.govt.nz/sites/default/files/2025-11/nz-sovereign-green-bond-allocation-report-2025.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Community Housing Provider Loan Guarantee Scheme",
+    "detail": "Minister of Finance and Minister of Housing · announced 1 October 2025 · Crown guarantee of 80% of eligible loans · up to NZ$80M per provider · ANZ, ASB, BNZ, Kiwibank and Westpac · loans available until 30 June 2027",
+    "amount": "NZ$900M",
+    "money": true,
+    "note": "The amount is the new lending and refinancing the scheme can support, not the guarantee itself",
+    "text": "A Crown guarantee of 80 per cent of the loans that five participating banks make to eligible community housing providers, which lowers their cost of borrowing. The Government is working with community housing providers on more than 2,000 new social homes, so the scheme serves the shelter standard.",
+    "by": [
+     "New Zealand Government",
+     "ANZ",
+     "ASB",
+     "BNZ",
+     "Kiwibank",
+     "Westpac"
+    ],
+    "url": "https://www.beehive.govt.nz/release/more-social-homes-less-loan-guarantee"
+   },
+   {
+    "cat": "govt",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Green, Social and Sustainability loans to councils",
+    "detail": "New Zealand Local Government Funding Agency · seven loans approved by June 2025 · NZ$453.9M advanced · Annual Impact Report 2025, 30 September 2025 · Sustainable Financing Bonds of NZ$2.26bn due 2030 and NZ$1bn due 2032",
+    "amount": "NZ$675.3M",
+    "money": true,
+    "note": "Includes up to NZ$55 million borrowed by Christchurch City Council to finance Ōtautahi Community Housing Trust, which had built 312 of 366 homes by 30 June 2025",
+    "text": "Loans from the Local Government Funding Agency, owned 80% by 30 councils and 20% by the New Zealand Government, for council projects that meet green, social or sustainability criteria: green buildings, climate change adaptation, biodiversity and affordable housing. The affordable housing loan serves the shelter standard, and flood protection such as RiverLink in the Hutt Valley protects homes.",
+    "by": [
+     "New Zealand Local Government Funding Agency"
+    ],
+    "url": "https://www.lgfa.co.nz/sites/default/files/2025-09/Annual-Impact-Report-2025-%20FINAL.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Crown lending facilities to the Community Housing Funding Agency",
+    "detail": "Cabinet agreed 24 March 2025 · NZ$100M provided by the Minister of Finance in April 2025 · up to NZ$50M more once the credit rating was well advanced, NZ$30M held as a contingency · final repayment by 30 June 2029",
+    "amount": "NZ$180M",
+    "money": true,
+    "note": "Papers released by the Treasury in November 2026; the Agency had 10 community housing provider borrowers in June 2025",
+    "text": "Commercially priced, revolving Crown lending to the Community Housing Funding Agency, drawn as it lends to community housing providers and repaid from bonds sold to wholesale investors. It widens the providers’ access to debt finance for social homes and serves the shelter standard.",
+    "by": [
+     "New Zealand Government",
+     "New Zealand Treasury"
+    ],
+    "url": "https://www.treasury.govt.nz/sites/default/files/2026-10/cabinet-paper-cab-25-sub-0072.pdf"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Debut social bonds, three and five years",
+    "detail": "Community Housing Funding Agency · NZ$100M of 3-year and NZ$100M of 5-year social bonds · issuer rating A+ from S&P Global · ANZ sole arranger and lead manager · announced 29 September 2025",
+    "amount": "NZ$200M",
+    "money": true,
+    "note": "RNZ reports that the Agency was launched in 2024 by the social enterprise Community Finance",
+    "text": "The first social bonds of the Community Housing Funding Agency, which aggregates the borrowing requirements of community housing providers and issues high-grade debt securities to wholesale investors. The proceeds fund lending to providers that build and run social homes, serving the shelter standard.",
+    "by": [
+     "Community Housing Funding Agency",
+     "ANZ"
+    ],
+    "url": "https://www.anz.com.au/newsroom/new-zealand/2025/09/200m-social-bond-marks-milestone-for-nz-community-housing/"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "NZ$500M",
+    "money": true,
+    "title": "A sustainability bond for state homes",
+    "text": "Issued on 5 April 2019 by Housing New Zealand, now Kāinga Ora: the first Sustainability Bond issued in New Zealand; NZ$248M of it was allocated to the state house build.",
+    "source": "Kāinga Ora",
+    "url": "https://kaingaora.govt.nz/assets/Investors-Centre/Documents/Sustainability-Impact-Report-2019.pdf"
+   },
+   {
+    "year": "2021",
+    "figure": "NZ$227M",
+    "money": true,
+    "title": "Green loans to the councils",
+    "text": "Announced on 19 December 2021: LGFA’s first Green, Social and Sustainability loans; Greater Wellington began borrowing up to NZ$227M for RiverLink flood protection.",
+    "source": "New Zealand Local Government Funding Agency",
+    "url": "https://www.lgfa.co.nz/about-lgfa/news-and-market-announcements/lgfa-undertakes-first-gss-loans-new-zealand-councils"
+   },
+   {
+    "year": "2022",
+    "figure": "NZ$3bn",
+    "money": true,
+    "title": "Sovereign green bonds for climate",
+    "text": "Issued on 15 November 2022: NZ$3 billion of Sovereign Green Bonds due 2034, with a total book above NZ$7.5 billion, for climate change and environmental priorities.",
+    "source": "New Zealand Government",
+    "url": "https://www.beehive.govt.nz/release/new-zealand-sovereign-green-bonds-issued"
+   },
+   {
+    "year": "2025",
+    "figure": "NZ$900M",
+    "money": true,
+    "title": "A Crown guarantee for community housing",
+    "text": "The Crown guarantees 80% of loans from ANZ, ASB, BNZ, Kiwibank and Westpac to eligible community housing providers; the scheme can support up to NZ$900M.",
+    "source": "New Zealand Treasury",
+    "url": "https://www.treasury.govt.nz/information-and-services/other-services/community-housing-provider-loan-guarantee-scheme"
+   },
+   {
+    "year": "2026",
+    "figure": "NZ$12.3bn",
+    "money": true,
+    "title": "Record cover against natural hazards",
+    "text": "Announced on 12 June 2026: NZ$12.3 billion of reinsurance secured for the year ahead, up NZ$2.1 billion, to help settle claims after a major natural hazard event.",
+    "source": "Natural Hazards Commission Toka Tū Ake",
+    "url": "https://www.naturalhazards.govt.nz/news/global-reinsurers-back-new-zealand-with-record-12-3b/"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Clean Grid",
+    "figure": "81.5%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Four fifths of the power from water, geothermal heat and wind.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-new-zealand-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-clean-grid-new-zealand-300x225.jpg",
+    "alt": "A hydroelectric dam and spillway on a turquoise river below a storage lake, tussock hills and snow-capped mountains, with power lines, New Zealand"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "36.9%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Pasture and orchards across more than a third of the land: dairy, meat and fruit for the world.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-new-zealand-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-farmland-new-zealand-300x225.jpg",
+    "alt": "Rolling green dairy pasture with grazing cows, shelter belts, a red-roofed woolshed and an orchard, with a volcanic cone on the horizon, New Zealand"
+   },
+   {
+    "name": "The Forest",
+    "figure": "38.9%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Native bush and planted forest across two fifths of the land.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-new-zealand-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-forest-new-zealand-300x225.jpg",
+    "alt": "Native rainforest with tree ferns, mossy trees and a clear stream, with forested ridges in the mist beyond, New Zealand"
+   },
+   {
+    "name": "The Visitors",
+    "figure": "18.8%",
+    "money": false,
+    "label": "Of export earnings from visitors, 2018",
+    "text": "Mountains, fiords and Māori culture: visitors earned almost a fifth of exports.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-new-zealand-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-visitors-new-zealand-300x225.jpg",
+    "alt": "A deep fiord with sheer peaks and waterfalls mirrored in still water, a small boat far off, New Zealand"
+   },
+   {
+    "name": "The People",
+    "figure": "5.3m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "17.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/12/the-people-new-zealand-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/12/the-people-new-zealand-300x225.jpg",
+    "alt": "The harbour promenade of Wellington at evening, with city buildings and houses on green hills above the water, New Zealand"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-19",
+  "items": [
+   {
+    "standard": "Education",
+    "name": "AI marking of literacy writing",
+    "who": "NZQA",
+    "status": "In use",
+    "text": "An AI-powered tool marked the May 2025 writing literacy assessment, returning results 3.5 weeks earlier than the year before; human markers double-checked over a third.",
+    "figure": "55,000+",
+    "label": "Students sat the writing literacy assessment, May 2025",
+    "source": "NZQA, 27 August 2025",
+    "url": "https://www2.nzqa.govt.nz/about-us/news/embracing-ai-in-student-assessments/"
+   },
+   {
+    "standard": "Health",
+    "name": "AI scribe in emergency departments",
+    "who": "Health New Zealand | Te Whatu Ora",
+    "status": "Rolling out",
+    "text": "An AI scribe records a consultation and creates draft clinical notes; in a Hawke’s Bay and Whanganui pilot, doctors could see on average one additional patient per shift.",
+    "figure": "1,000",
+    "label": "Initial licences for frontline staff in emergency departments",
+    "source": "New Zealand Government, 27 October 2025",
+    "url": "https://www.beehive.govt.nz/release/ai-scribe-speed-emergency-care-patients"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in New Zealand.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Everybody Eats",
+    "text": "A food rescue charity, established in 2017, that serves restaurant-quality meals made from rescued food in three restaurants, two in Auckland and one in Wellington, on a pay-what-you-can system in which diners pay it forward so that others can eat out whatever their circumstances.",
+    "source": "NZ Herald, 2026",
+    "url": "https://www.nzherald.co.nz/northland-age/news/everybody-eats-food-rescue-charity-to-launch-community-dinners-in-northland/HQXTVNYDVVABZH6JI2JLJUWZGQ/"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Community Finance",
+    "text": "A social enterprise that finances community housing and in 2024 launched the Community Housing Funding Agency, which won an A+ credit rating from S&P Global in September 2025 to issue social bonds that fund community housing providers at lower interest rates.",
+    "source": "RNZ, 2025",
+    "url": "https://www.rnz.co.nz/news/political/572213/social-housing-agency-gets-a-credit-rating"
+   },
+   {
+    "standard": "Energy",
+    "name": "Tū Mai Rā Energy",
+    "text": "An energy business owned and operated by Rangitāne iwi that installs solar panels and batteries on marae: five marae from Whanganui to Taumarunui ran on solar in May 2026, eight were due by the end of June, and 32 had registered their interest.",
+    "source": "Awa FM, 2026",
+    "url": "https://awafm.co.nz/marae-solar-project-boosts-sustainability-mana-motuhake/"
+   },
+   {
+    "standard": "Health",
+    "name": "Dignity",
+    "text": "A period equity business that supplies organic cotton period products to workplaces on a buy one, give one basis and donates the same number to community organisations: more than 1.4 million products donated with 140 corporate partners, and free products for nearly 1,000 women apprentices through BCITO from November 2025.",
+    "source": "BCITO and Dignity, 2025",
+    "url": "https://www.scoop.co.nz/stories/BU2511/S00215.htm"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "will&able",
+    "text": "A social enterprise that employs more than 120 neurodivergent and differently abled New Zealanders in assembling, cleaning, packaging and sorting work and in its own product range, creating more than 2,600 hours of paid work every week.",
+    "source": "will&able, 2025",
+    "url": "https://willandable.co.nz/blogs/news/making-procurement-matter"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Food",
+  "gap": "17.3%",
+  "gap_text": "Of New Zealanders are moderately or severely food insecure.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 82.7,
+   "display": "82.7%",
+   "note": "Not food insecure; 17.3% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NZ"
+  },
+  {
+   "name": "Water",
+   "value": 100.0,
+   "display": "100%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NZ"
+  },
+  {
+   "name": "Shelter",
+   "value": 88.8,
+   "display": "88.8%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=NZ"
+  },
+  {
+   "name": "Energy",
+   "value": 99.0,
+   "display": "99%",
+   "note": "99% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NZ"
+  },
+  {
+   "name": "Education",
+   "value": 89.1,
+   "display": "89.1",
+   "note": "89.1% of children read a simple text by the end of primary school",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=NZ"
+  },
+  {
+   "name": "Health",
+   "value": 89.0,
+   "display": "89",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~NZL"
+  },
+  {
+   "name": "Livelihoods",
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for New Zealand is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=NZ"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-06",
+   "label": "6 Nov 2026",
+   "title": "RIF funding to support replacement of key regional bridges and culverts",
+   "highlight": "",
+   "url": "https://www.growregions.govt.nz/about-us/news/rif-funding-to-support-replacement-of-key-regional-bridges-and-culverts",
+   "source": "Kānoa – Regional Infrastructure Fund"
+  },
+  {
+   "date": "2026-04-16",
+   "label": "16 Apr 2026",
+   "title": "Water project for boosting food production",
+   "highlight": "",
+   "url": "https://www.growregions.govt.nz/about-us/news/water-project-for-boosting-food-production",
+   "source": "Kānoa – Regional Infrastructure Fund"
+  },
+  {
+   "date": "2026-04-07",
+   "label": "7 Apr 2026",
+   "title": "Bell Gully advises NIFF on loans to expand NZ EV charger network, support for major housing development",
+   "highlight": "",
+   "url": "https://www.bellgully.com/insights/bell-gully-advises-niff-on-loans-to-expand-nz-ev-charger-network-support-for-major-housing-development/",
+   "source": "Bell Gully"
+  },
+  {
+   "date": "2026-03-23",
+   "label": "23 Mar 2026",
+   "title": "Infrastructure Funding and Financing (Te Awa Lakes Project Levy) Order 2026",
+   "highlight": "",
+   "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/52/en/latest",
+   "source": "New Zealand Legislation"
+  },
+  {
+   "date": "2026-03-17",
+   "label": "17 Mar 2026",
+   "title": "NZ, Tonga Prime Ministers confront fuel crisis, deepen strategic ties",
+   "highlight": "",
+   "url": "https://matangitonga.to/node/39822",
+   "source": "Matangi Tonga"
+  },
+  {
+   "date": "2026-02-04",
+   "label": "4 Feb 2026",
+   "title": "OpenStar lands $35m govt loan aimed at NZ fusion hub",
+   "highlight": "$35m",
+   "url": "https://www.nbr.co.nz/tech/openstar-loan-aimed-at-nz-fusion-hub",
+   "source": "NBR"
+  },
+  {
+   "date": "2025-09-29",
+   "label": "29 Sep 2025",
+   "title": "$200M Social Bond Marks Milestone for NZ Community Housing",
+   "highlight": "$200M",
+   "url": "https://www.anz.com.au/newsroom/new-zealand/2025/09/200m-social-bond-marks-milestone-for-nz-community-housing/",
+   "source": "ANZ New Zealand"
+  },
+  {
+   "date": "2025-04-02",
+   "label": "2 Apr 2025",
+   "title": "BONDS: NZGBS: Bull-Flattener Ahead Of Tariff News, May-32 Syn Tap",
+   "highlight": "May-32 Syn Tap",
+   "url": "https://www.mnimarkets.com/articles/nzgbs-bull-flattener-ahead-of-tariff-news-may-32-syn-tap-1743566753191",
+   "source": "MNI Market News"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-19T11:39Z",
+ "reviewed": "2026-11-19T19:16Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/nz.svg",
+   "alt": "The flag of New Zealand: royal blue, with the Union Jack in the upper hoist quarter and the Southern Cross on the fly, four red five-pointed stars with white borders",
+   "flag": true
+  },
+  {
+   "kicker": "National symbol",
+   "title": "The silver fern",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/new-zealand-fern.svg",
+   "alt": "A silver fern frond, Cyathea dealbata, rising in a gentle curve with paired leaflets tapering to its tip, engraved in gold on deep teal",
+   "source": "New Zealand Story, 2016",
+   "url": "https://www.nzstory.govt.nz/about-us/news/the-history-of-our-national-symbol"
+  },
+  {
+   "kicker": "National icon",
+   "title": "The kiwi",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/new-zealand-kiwi.svg",
+   "alt": "A kiwi standing in profile, with its round body of hair-like feathers, long slender bill and strong legs, engraved in gold on deep teal",
+   "source": "Department of Conservation Te Papa Atawhai, Facts about kiwi",
+   "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts/"
+  },
+  {
+   "kicker": "On the national flag",
+   "title": "The Southern Cross",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/new-zealand-southern-cross.svg",
+   "alt": "The four five-pointed stars of the Southern Cross, as they stand on the fly of the national flag, each with its border, engraved in gold on deep teal",
+   "source": "Ministry for Culture and Heritage, New Zealand flag",
+   "url": "https://www.mch.govt.nz/our-work/flags-anthems-and-emblems/new-zealand-flag"
+  },
+  {
+   "kicker": "1840",
+   "title": "6 February",
+   "mark": "6"
+  }
+ ],
+ "brief": {
+  "about": "The New Zealand Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The New Zealand Blueprint · In brief",
+  "heading": "Its own green finance. Food still out of reach.",
+  "text": "New Zealand finances its development through its own institutions. In April 2019 the first Sustainability Bond issued in New Zealand came from Housing New Zealand, now Kāinga Ora: NZ$500 million. Since its first Green Bond syndication in November 2022, New Zealand Debt Management has issued Green Bonds regularly, with NZ$2,109 million allocated to green social housing in 2021–26. Safely managed drinking water reaches 100% of New Zealanders (2024). Food is furthest from reach of the BASE standards: 17.3% of New Zealanders are moderately or severely food insecure (2023), so food stands at 82.7%. The Blueprint: finance built on the farmland, the clean grid and the forest can make sure every New Zealander has enough to eat.",
+  "link": {
+   "text": "The Data Room for New Zealand",
+   "url": "https://perfectnations.com/blueprints/new-zealand/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "Kāinga Ora, 2019 (the NZ$500 million Sustainability Bond issued by Housing New Zealand on 5 April 2019, the first Sustainability Bond issued in New Zealand; Sustainability Financing Impact Report, year ended 30 June 2019)",
+    "url": "https://kaingaora.govt.nz/assets/Investors-Centre/Documents/Sustainability-Impact-Report-2019.pdf"
+   },
+   {
+    "text": "New Zealand Debt Management, 2026 (Green Bonds issued regularly since the first Green Bond syndication in November 2022, and NZ$2,109 million allocated to green social housing in 2021–26; Sovereign Green Bond Allocation and Impact Report 2026)",
+    "url": "https://debtmanagement.treasury.govt.nz/sites/default/files/2026-11/nz-sovereign-green-bond-allocation-report-2026.pdf"
+   },
+   {
+    "text": "FAO, 2023 (share of people moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NZ"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed drinking water)",
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NZ"
+   }
+  ],
+  "checked": "2026-12-19"
+ }
+}

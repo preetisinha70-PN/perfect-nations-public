@@ -1,0 +1,749 @@
+{
+  "nation": "Eswatini",
+  "page_version": "9.0",
+  "updated": "2026-12-28",
+  "steward": {
+    "name": "Lindiwe Simelane",
+    "role": "Nation Steward of Eswatini"
+  },
+  "population": 1256174,
+  "hero": {
+    "lead": "A nation of 1.26 million that reached the 95-95-95 HIV treatment targets a decade early, and where more than half of citizens still live below the poverty line.",
+    "stats": [
+      {
+        "value": "72",
+        "label": "Health service coverage index, 2023"
+      },
+      {
+        "value": "89.3%",
+        "label": "With electricity, 2024"
+      },
+      {
+        "value": "53.5%",
+        "label": "Below the national poverty line, 2023"
+      }
+    ]
+  },
+  "capital": {
+    "heading": "From clean water to roads and reform.",
+    "record": [
+      {
+        "value": "$53M",
+        "money": true,
+        "text": "Water Supply and Sanitation Access Project: a $45M loan of 2019 and $8M of additional financing, June 2025",
+        "source": "World Bank, 2026",
+        "url": "https://financesone.worldbank.org/countries/Eswatini"
+      },
+      {
+        "value": "$40M",
+        "money": true,
+        "text": "Network Reinforcement and Access Project: Grid and new connections",
+        "source": "World Bank, 2019",
+        "url": "https://www.worldbank.org/en/news/loans-credits/2019/06/27/eswatini-network-reinforcement-and-access-project"
+      },
+      {
+        "value": "$32.1M",
+        "money": true,
+        "text": "Strengthening Early Childhood Development and Basic Education Systems: a $27.35M loan and a $4.75M Global Partnership for Education grant, to June 2027",
+        "source": "World Bank, 2023",
+        "url": "https://documents1.worldbank.org/curated/en/099033023093028875/pdf/P1731510f85d030740ab6b084fe5a6c442e.pdf"
+      },
+      {
+        "value": "$20M",
+        "money": true,
+        "text": "Health System Strengthening for Human Capital Development: Health system",
+        "source": "World Bank, 2020",
+        "url": "https://www.worldbank.org/en/news/press-release/2020/06/23/eswatini-to-increase-coverage-and-quality-of-health-services"
+      },
+      {
+        "value": "44.7%",
+        "money": false,
+        "text": "Public debt, share of GDP, end of fiscal year 2025/26, up from 40% a year earlier",
+        "source": "IMF, August 2026",
+        "url": "https://www.imf.org/en/news/articles/2026/08/05/pr26273-eswatini-imf-staff-completes-2026-aiv-mission"
+      }
+    ],
+    "register": [
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Government bonds on the Johannesburg Stock Exchange",
+        "detail": "Raised during 2025 · ZAR 4 billion JSE-listed bond programme · ZAR 1.184 billion raised on the JSE in all",
+        "amount": "R784M",
+        "money": true,
+        "note": "Borrowing in South Africa’s capital market",
+        "text": "The Government of Eswatini raises funds through a ZAR 4 billion bond programme listed on the Johannesburg Stock Exchange. It raised ZAR 784 million in 2025, bringing the total raised on the JSE to ZAR 1.184 billion, and the Budget Speech says the Government is expected to return to that market.",
+        "by": [
+          "Government of Eswatini"
+        ],
+        "url": "https://www.gov.sz/images/FinanceDocuments/2026BudgetSpeech.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Digital Eswatini Project",
+        "detail": "Approved 15 June 2026 · Three World Bank commitments of $19.3M, $26M and $19.7M",
+        "amount": "$65M",
+        "money": true,
+        "note": "Broadband and digital public services",
+        "text": "A World Bank project to widen access to affordable broadband and to help the government deliver public services online. Digital access supports livelihood and the reach of education and health services.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://financesone.worldbank.org/countries/Eswatini"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Fiscal Management and Competitiveness Development Policy Financing, OPEC Fund co-financing",
+        "detail": "Approved 29 July 2025 · Signed 16 January 2026 · Policy-based loan · Total programme $200M with the IBRD and the AfDB",
+        "amount": "$50M",
+        "money": true,
+        "note": "Co-finances the World Bank reform loan",
+        "text": "The OPEC Fund’s policy-based loan to the reform programme of the same name, co-financed with the IBRD and the African Development Bank and executed by the Ministry of Finance. The World Bank’s part of the programme is the $100 million development policy loan listed here.",
+        "by": [
+          "OPEC Fund for International Development",
+          "World Bank",
+          "African Development Bank"
+        ],
+        "url": "https://opecfund.org/where-we-work/list/fiscal-management-and-competitiveness-development-policy-financing"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Smallholder Agricultural Productivity Enhancement and Marketing Project (SAPEMP), IFAD loan",
+        "detail": "Loan agreement approved by Parliament and signed in the 2025/26 financial year · Eight-year programme",
+        "amount": "$13.57M",
+        "money": true,
+        "note": "Smallholder farming and markets",
+        "text": "A loan from the International Fund for Agricultural Development to an eight-year programme for smallholder agriculture, supported by IFAD, the Green Climate Fund, the Government and private partners. The Ministry of Finance says SAPEMP will uplift 19,600 households, benefiting more than 117,000 citizens: the food and livelihood standards.",
+        "by": [
+          "IFAD",
+          "Green Climate Fund",
+          "Government of Eswatini"
+        ],
+        "url": "https://www.gov.sz/images/FinanceDocuments/2026BudgetSpeech.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Eswatini Youth Employment Opportunities Project (EYEOP)",
+        "detail": "Board approval announced 12 May 2025 · IDA credit · Five years",
+        "amount": "$27M",
+        "money": true,
+        "note": "Income for about 30,000 young people",
+        "text": "An IDA credit to increase income-earning opportunities for young people, through self-employment in farming and related value chains, employable skills for young people out of work and school, and better targeting of social protection. It aims to reach about 30,000 young people in farming, at least half of them women: the livelihood standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099051225180548759/text/P507360-858cdce2-58a3-456f-a0c0-d181b4f9e86b.txt"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Fiscal Management and Competitiveness Development Policy Loan",
+        "detail": "Board approval announced 30 April 2025 · Development policy loan · First of a programmatic series of two",
+        "amount": "$100M",
+        "money": true,
+        "note": "Public debt, private sector and energy reforms",
+        "text": "Budget support for reforms to public debt management and spending arrears, the business climate and digital payments, and the opening of the electricity market to private renewable power. It builds on the 2021 to 2022 series and aims to mobilise private capital and expand energy access.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/30/eswatini-afe-world-bank-supports-fiscal-and-private-sector-reforms-for-resilient-growth"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT) Eswatini",
+        "detail": "Announced 13 February 2025 · $39M IDA, $51M IBRD, $10M Livable Planet Fund grant",
+        "amount": "$100M",
+        "money": true,
+        "note": "Electricity for 200,000 people",
+        "text": "Grid and off-grid electricity for 200,000 people, with 50,000 new household connections over five years, building on the Network Reinforcement and Access Project. It aims at the remaining 12% of citizens without electricity, the energy standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/13/world-bank-expands-support-to-electrify-rural-afe-eswatini-reaching-200-000-people"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Mkhondvo-Ngwavuma Water Augmentation Program, Phase 2",
+        "detail": "Approved 21 June 2023 · Signed 23 December 2024 · Project loan · Total cost $213.5M",
+        "amount": "$20M",
+        "money": true,
+        "note": "Dams and irrigation in the south",
+        "text": "The OPEC Fund’s loan to the second phase of the water augmentation programme, executed by ESWADE, with the Government, BADEA, the DBSA and the African Development Bank. Stored water for irrigated farming supports the food and livelihood standards.",
+        "by": [
+          "OPEC Fund for International Development",
+          "BADEA",
+          "DBSA",
+          "African Development Bank"
+        ],
+        "url": "https://opecfund.org/where-we-work/list/mkhondvo-ngwavuma-water-augmentation-program-phase-2-mnwap-phase-2"
+      },
+      {
+        "cat": "multi",
+        "status": "Signed",
+        "tone": "active",
+        "name": "Strengthening Early Childhood Development and Basic Education Systems",
+        "detail": "Approved May 2022 · Loan agreement signed 30 March 2023 · $27.35M loan and a $4.75M Global Partnership for Education grant · Closing date 30 June 2027",
+        "amount": "$32.1M",
+        "money": true,
+        "note": "Early years and basic schooling",
+        "text": "A World Bank loan, co-financed by a Global Partnership for Education grant, to strengthen education service delivery and management systems in the early years and junior secondary education: the education standard.",
+        "by": [
+          "World Bank",
+          "Global Partnership for Education"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099033023093028875/pdf/P1731510f85d030740ab6b084fe5a6c442e.pdf"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Health System Strengthening for Human Capital Development",
+        "detail": "Approval announced 23 June 2020 · Loan",
+        "amount": "$20M",
+        "money": true,
+        "note": "Health system",
+        "text": "Scales up nutrition, reproductive, maternal, newborn, child and adolescent health services and care for hypertension and diabetes, with more drugs and equipment, digital patient data and training for health workers: the health standard.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/press-release/2020/06/23/eswatini-to-increase-coverage-and-quality-of-health-services"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Water Supply and Sanitation Access Project",
+        "detail": "Approved 10 October 2019 · IBRD loan of $45M · Additional financing of $8M approved 12 June 2025",
+        "amount": "$53M",
+        "money": true,
+        "note": "Water and sanitation in targeted areas",
+        "text": "Increases access to improved water supply and sanitation services in targeted areas, carried out by the Eswatini Water Services Corporation. The World Bank raised its financing from $45 million to $53 million in June 2025: the water standard sets Coverage in Eswatini.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://documents1.worldbank.org/curated/en/099121224061522771/text/P166697-720b9edf-9575-4d29-9658-78fa363cccb8.txt"
+      },
+      {
+        "cat": "multi",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Network Reinforcement and Access Project",
+        "detail": "Approved June 2019 · IBRD loan · 30 years’ maturity, 5 years’ grace",
+        "amount": "$40M",
+        "money": true,
+        "note": "Grid and new connections",
+        "text": "Improves the reliability of electricity supply and increases access to electricity in targeted areas: the energy standard. ASCENT Eswatini, announced in February 2025, builds on it.",
+        "by": [
+          "World Bank"
+        ],
+        "url": "https://www.worldbank.org/en/news/loans-credits/2019/06/27/eswatini-network-reinforcement-and-access-project"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Enhancing Economic Resilience and Competitiveness Program, Phase II",
+        "detail": "Approval announced 17 November 2026 · Loan · General budget support · Second of two operations, for 2025/26 and 2026/27, $115.94M in all",
+        "amount": "$68.44M",
+        "money": true,
+        "note": "Public finances, business costs and energy security",
+        "text": "The African Development Bank loan that completes its two-year reform programme, double the US$34.2 million first planned for this phase. It deepens fiscal and public financial management reforms, reduces the cost and time of doing business and strengthens energy security: the energy and livelihood standards.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202611180195.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Enhancing Economic Resilience and Competitiveness Program, Phase I",
+        "detail": "Approved 25 June 2025 · Loan · First of two general budget support operations, $115.94M in all",
+        "amount": "$47.5M",
+        "money": true,
+        "note": "Public finance and private-sector growth",
+        "text": "African Development Bank budget support for fiscal and public financial management reforms and for private-sector-led, inclusive and green growth. It aims to reduce domestic arrears, raise private-sector growth and increase the renewable share of energy, alongside World Bank financing; the second phase, whose approval was announced in November 2026, completes the programme.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202507210700.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Approved",
+        "tone": "active",
+        "name": "Road links in Lubombo and Shiselweni, first stage",
+        "detail": "Approved December 2024 · Loan · 105.9 km of paved roads on the MR14 and MR21 · Construction launched July 2026",
+        "amount": "$140.6M",
+        "money": true,
+        "note": "Climate-resilient roads in the east and south",
+        "text": "Upgrades 105.9 km of paved road on the MR14 (Siphofaneni to Nsoko) and the MR21 (Maloma to Siphambanweni), with bridges and an axle-load weighing station, and includes training for young people in the Lubombo and Shiselweni regions. The African Development Bank finances 80% of the $175.71 million programme and the Government of Eswatini 20%; construction began in July 2026.",
+        "by": [
+          "African Development Bank"
+        ],
+        "url": "https://allafrica.com/stories/202607300016.html"
+      },
+      {
+        "cat": "regional",
+        "status": "Granted",
+        "tone": "granted",
+        "name": "New Eco-Green City Masterplan, Shiselweni",
+        "detail": "Approved 8 June 2023 · Grant from the Urban and Municipal Development Fund",
+        "amount": "$400K",
+        "money": true,
+        "note": "Planning a new town for an agro-processing zone",
+        "text": "An African Development Bank grant to ESWADE for the vision, master plan and pre-feasibility studies of a new urban area in Shiselweni, linked to the Mkhondvo-Ngwavuma water programme and a planned agro-processing zone. It plans for housing, health and education services for the workers and families the zone would bring.",
+        "by": [
+          "African Development Bank",
+          "ESWADE"
+        ],
+        "url": "https://allafrica.com/stories/202306200681.html"
+      },
+      {
+        "cat": "private",
+        "status": "Financial close",
+        "tone": "active",
+        "name": "Lower Maguduza Hydropower Project, 13.5 MW",
+        "detail": "Financial close announced 3 February 2025 · Standard Bank mandated lead arranger",
+        "amount": "R567M",
+        "money": true,
+        "note": "Private hydropower for the national grid",
+        "text": "Debt financing for a 13.5 MW hydropower plant developed by African Clean Energy Developments, whose shareholders are the IDEAS Fund managed by AIIM and the Eswatini Public Service Pensions Fund. It adds a private renewable source of power, the energy standard.",
+        "by": [
+          "Standard Bank",
+          "African Clean Energy Developments",
+          "IDEAS Fund (AIIM)",
+          "Public Service Pensions Fund"
+        ],
+        "url": "https://corporateandinvestment.standardbank.com/cib/global/deals/standard-bank-supports-eswatinis-green-energy-hydropower-project"
+      }
+    ],
+    "landmarks": [
+      {
+        "year": "2019",
+        "figure": "$45M",
+        "money": true,
+        "title": "Safe water and sanitation",
+        "text": "An IBRD loan approved on 10 October 2019 to widen access to improved water supply and sanitation; three reservoirs and a pump station were complete by May 2025.",
+        "source": "World Bank, 2025",
+        "url": "https://documents1.worldbank.org/curated/en/099051425153593340/pdf/P166697-1263770e-de03-44f5-8fde-bd912ef53281.pdf"
+      },
+      {
+        "year": "2020",
+        "figure": "$110.4M",
+        "money": true,
+        "title": "Emergency support in the pandemic",
+        "text": "Approved by the IMF Executive Board under the Rapid Financing Instrument: SDR78.5 million, 100% of quota, for urgent balance of payments needs from the COVID-19 pandemic.",
+        "source": "IMF, 2020",
+        "url": "https://www.imf.org/en/news/articles/2020/07/29/pr20274-eswatini-imf-executive-board-approves-us-million-emergency-support-covid-19-pandemic"
+      },
+      {
+        "year": "2023",
+        "figure": "$20M",
+        "money": true,
+        "title": "Water augmentation for farming",
+        "text": "An OPEC Fund loan approved on 21 June 2023 and signed on 23 December 2024 for the second phase of the Mkhondvo-Ngwavuma Water Augmentation Program, costing $213.5M.",
+        "source": "OPEC Fund",
+        "url": "https://opecfund.org/where-we-work/list/mkhondvo-ngwavuma-water-augmentation-program-phase-2-mnwap-phase-2"
+      },
+      {
+        "year": "2024",
+        "figure": "$140.6M",
+        "money": true,
+        "title": "Roads to open two regions",
+        "text": "Approved by the AfDB Board to upgrade 105.9 km of paved roads, the MR14 and MR21, in the Lubombo and Shiselweni regions, with training for young people.",
+        "source": "African Development Bank, 2024",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/eswatini-african-development-bank-approves-loan-over-140-million-open-two-major-regions-road-infrastructure-project-79397"
+      },
+      {
+        "year": "2025",
+        "figure": "$100M",
+        "money": true,
+        "title": "Reforms for debt and power",
+        "text": "A development policy loan approved by the World Bank Board for debt transparency, fewer spending arrears and private participation in the electricity market.",
+        "source": "World Bank, 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/04/30/eswatini-afe-world-bank-supports-fiscal-and-private-sector-reforms-for-resilient-growth"
+      },
+      {
+        "year": "2026",
+        "figure": "$68.44M",
+        "money": true,
+        "title": "Completing a reform programme",
+        "text": "The second of two budget support loans totalling US$115.94 million, announced on 17 November 2026, to pay suppliers on time and protect health and education spending.",
+        "source": "African Development Bank, 2026",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-approves-us6844-98665"
+      }
+    ]
+  },
+  "assets": {
+    "heading": "Five assets no balance sheet counts.",
+    "items": [
+      {
+        "name": "The Health System",
+        "figure": "95-95-95",
+        "money": false,
+        "label": "HIV targets met, a decade early",
+        "text": "94% know their status, 97% of them are on treatment, 96% of those are virally suppressed.",
+        "alt": "A clinic in rural Eswatini",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Health-System-Eswatini-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Health-System-Eswatini-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Clean Power",
+        "figure": "99%",
+        "money": false,
+        "label": "Of electricity from renewables, 2023",
+        "text": "640 of the 646 GWh generated in Eswatini came from water, biomass and sun. And 89.3% of citizens connected, among the highest in the region.",
+        "alt": "A hydroelectric dam in Eswatini",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Power-Eswatini-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Clean-Power-Eswatini-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Land",
+        "figure": "69.6%",
+        "money": false,
+        "label": "Of land in agriculture, 2024",
+        "text": "Sugar cane and farms across most of the country, while half of citizens are poor.",
+        "alt": "Sugar cane fields in the Lowveld",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Eswatini-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Eswatini-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The Forest",
+        "figure": "25.3%",
+        "money": false,
+        "label": "Of land under forest, 2024",
+        "text": "Woodland and plantations across a quarter of the kingdom.",
+        "alt": "Forest plantations in the highveld",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Eswatini-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Forest-Eswatini-300x219.png",
+        "ai": true
+      },
+      {
+        "name": "The People",
+        "figure": "1.26m",
+        "money": false,
+        "label": "Citizens, 2025",
+        "text": "Three in four live in the countryside.",
+        "alt": "A street in Mbabane",
+        "images": [
+          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Eswatini-768x560.png"
+        ],
+        "tint": [
+          "#5E7A5A",
+          "#1E2E1C"
+        ],
+        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Eswatini-300x219.png",
+        "ai": true
+      }
+    ],
+    "pictures": true
+  },
+  "ai": {
+    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+    "checked": "2026-12-09",
+    "items": [
+      {
+        "standard": "Livelihood",
+        "name": "AI to time the cane harvest",
+        "who": "Royal Eswatini Sugar Corporation, with SAP",
+        "status": "In use",
+        "text": "A system that harnesses AI and machine learning uses agronomic data, growth measurements and weather forecasts to pinpoint the optimal harvest day for the corporation.",
+        "source": "SAP News, 5 December 2024",
+        "url": "https://news.sap.com/africa/2024/12/the-royal-eswatini-sugar-corporation-sows-sweet-success-in-agriculture/"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Already working in Eswatini.",
+    "items": [
+      {
+        "standard": "Water",
+        "name": "Eswatini Water Services Corporation",
+        "text": "The public enterprise, wholly owned by the Government, that is the sole provider of water services in Eswatini’s urban areas, from water supply to sewage treatment; it carries out the World Bank Water Supply and Sanitation Access Project.",
+        "source": "EWSC",
+        "url": "https://swsc.co.sz/about/profile"
+      },
+      {
+        "standard": "Energy",
+        "name": "Eswatini Electricity Company",
+        "text": "The national power company, which generates, transmits and distributes electricity and runs rural electrification, including a solar mini-grid built for about 26 rural homesteads at Sigcineni, commissioned in August 2020.",
+        "source": "EEC",
+        "url": "https://eec.co.sz/electricity/projects/rural/"
+      },
+      {
+        "standard": "Health",
+        "name": "The Luke Commission",
+        "text": "Provides tertiary and specialised healthcare, from internal medicine, paediatrics and surgery to emergency and critical care, with outreach and community care, and employs nearly 500 staff; its services were free of charge until early 2025.",
+        "source": "The Luke Commission, 2026",
+        "url": "https://www.lukecommission.org/press-statements/may22-2026-statement-of-fact-healthcare-operations"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Gone Rural",
+        "text": "A social enterprise whose model lets rural women earn an income by weaving from their homes, using Eswatini’s ancestral weaving techniques.",
+        "source": "VOA, 2024",
+        "url": "https://www.voazimbabwe.com/a/7764216.html"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Imbita Women’s Finance Trust",
+        "text": "A trust founded in 1991 that provides credit to micro and small enterprises, mainly those run by women, with free training in business skills; it counts over 15,500 loan beneficiaries.",
+        "source": "AFI, 2025",
+        "url": "https://www.afi-global.org/wp-content/uploads/2025/12/Access-to-Finance-Women-MSMEs-Eswatini.pdf"
+      },
+      {
+        "standard": "Livelihood",
+        "name": "Swazi Secrets",
+        "text": "A marula enterprise whose facility at Mpaka, in the Lubombo region, takes in marula seeds brought by rural women; a kilogram of crushed seeds was priced at E58 in February 2024.",
+        "source": "Times of Eswatini, 2024",
+        "url": "https://www.pressreader.com/eswatini/times-of-eswatini/20240224/281792813962898"
+      }
+    ]
+  },
+  "coverage": {
+    "score": 38.2,
+    "set_by": "Water",
+    "gap": "~776,000",
+    "gap_text": "Emaswati without safely managed drinking water at home.",
+    "perfect_capita": "To set"
+  },
+  "guarantees": [
+    {
+      "name": "Food",
+      "value": 38.3,
+      "display": "38.3%",
+      "note": "Not food insecure; 61.7% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SZ"
+    },
+    {
+      "name": "Water",
+      "value": 38.2,
+      "display": "38.2%",
+      "note": "Safely managed drinking water",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SZ"
+    },
+    {
+      "name": "Shelter",
+      "value": 60.8,
+      "display": "60.8%",
+      "note": "Safely managed sanitation",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=SZ"
+    },
+    {
+      "name": "Energy",
+      "value": 56.0,
+      "display": "56",
+      "note": "56% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SZ"
+    },
+    {
+      "name": "Education",
+      "value": 67.6,
+      "display": "67.6",
+      "note": "Lower-secondary completion; reading data not published",
+      "source": "UNESCO, 2023",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SZ"
+    },
+    {
+      "name": "Health",
+      "value": 72.0,
+      "display": "72",
+      "note": "WHO service coverage index",
+      "source": "WHO, 2023",
+      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~SWZ"
+    },
+    {
+      "name": "Livelihoods",
+      "value": 41.7,
+      "display": "41.7%",
+      "note": "Above US$4.20 a day; 58.3% live below it, dated",
+      "source": "World Bank, 2016",
+      "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=SZ"
+    }
+  ],
+  "newswire": [
+    {
+      "date": "2026-12-03",
+      "label": "3 Dec 2026",
+      "title": "World Bank Group, FirstRand to Boost Small Business Lending, Climate Finance and Jobs across Sub-Saharan Africa",
+      "highlight": "",
+      "url": "https://www.miga.org/press-release/world-bank-group-firstrand-boost-small-business-lending-climate-finance-and-jobs",
+      "source": "MIGA",
+      "dn": 268,
+      "dn_title": "MIGA guarantees US$333 million to free FNB capital for small firms in four nations",
+      "dn_figure": "$333m"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "30 Nov 2026",
+      "title": "E480M ARRIVES, GOVT PAYS SUPPLIERS",
+      "highlight": "E480M",
+      "url": "https://eswatinipositivenews.online/e480m-arrives-govt-pays-suppliers/",
+      "source": "Eswatini Positive News"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "17 Nov 2026",
+      "title": "African Development Bank Group Approves U.S.$68.44 Million to Complete Eswatini Reform Programme",
+      "highlight": "U.S.$68.44 Million",
+      "url": "https://allafrica.com/stories/202611180195.html",
+      "source": "AfDB (allAfrica)"
+    },
+    {
+      "date": "2026-11-09",
+      "label": "9 Nov 2026",
+      "title": "MPs GIVE E3.79 BILLION LOAN BILLS THE GREEN LIGHT",
+      "highlight": "E3.79 BILLION",
+      "url": "https://eswatinipositivenews.online/mps-give-e3-79-billion-loan-bills-the-green-light/",
+      "source": "Eswatini Positive News"
+    },
+    {
+      "date": "2026-10-31",
+      "label": "31 Oct 2026",
+      "title": "More debt: Govt seeks E3.79bn loan",
+      "highlight": "E3.79bn",
+      "url": "https://times.co.sz/47495/news/more-debt-govt-seeks-e3-79bn-loan/",
+      "source": "Times of Eswatini"
+    },
+    {
+      "date": "2026-10-14",
+      "label": "14 Oct 2026",
+      "title": "Eswatini Growth Forecast Falls to 3.7%",
+      "highlight": "",
+      "url": "https://www.riotimesonline.com/eswatini-imf-growth-forecast-cut-2026/",
+      "source": "The Rio Times"
+    },
+    {
+      "date": "2026-10-07",
+      "label": "7 Oct 2026",
+      "title": "IMF warns borrowing costs worsen debt dynamics",
+      "highlight": "",
+      "url": "https://times.co.sz/45715/business/imf-warns-borrowing-costs-worsen-debt-dynamics/",
+      "source": "Times of Eswatini"
+    },
+    {
+      "date": "2025-07-02",
+      "label": "2 Jul 2025",
+      "title": "AfDB approves $47.5 million loan to spur Eswatini’s economic growth",
+      "highlight": "$47.5 million",
+      "url": "https://www.ecofinagency.com/news/0207-47517-afdb-approves-47-5-million-loan-to-spur-eswatinis-economic-growth",
+      "source": "Ecofin Agency"
+    }
+  ],
+  "dispatches": [],
+  "checked": "2026-12-01T04:19Z",
+  "reviewed": "2026-11-30T07:18Z",
+  "symbols": [
+    {
+      "kicker": "The national flag",
+      "title": "The flag",
+      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/sz.svg",
+      "alt": "The flag of Eswatini: horizontal bands of blue, yellow, crimson, yellow and blue, with a black and white shield laid over two spears and a staff with tassels in the crimson band",
+      "flag": true
+    },
+    {
+      "kicker": "Ingwenyama",
+      "title": "The lion",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/eswatini-lion.svg",
+      "alt": "A lion walking, its mane spread around its head and its tail raised, the Ingwenyama who stands for the King on the coat of arms, engraved in gold on deep teal",
+      "source": "Eswatini Government, 2026",
+      "url": "https://gov.sz/index.php/national-symbols"
+    },
+    {
+      "kicker": "Indlovukazi",
+      "title": "The elephant",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/eswatini-elephant.svg",
+      "alt": "An elephant standing with its great ear spread and its trunk lowered, the Indlovukazi who stands for the Queen Mother on the coat of arms, engraved in gold on deep teal",
+      "source": "Eswatini Government, 2026",
+      "url": "https://gov.sz/index.php/national-symbols"
+    },
+    {
+      "kicker": "Siyinqaba",
+      "title": "The motto",
+      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/eswatini-shield.svg",
+      "alt": "A Swazi shield of patterned hide beneath the King’s crown of feathers, from the coat of arms that carries the motto “We are the fortress”, engraved in gold on deep teal",
+      "source": "Eswatini Government, 2026",
+      "url": "https://gov.sz/index.php/national-symbols"
+    },
+    {
+      "kicker": "1968",
+      "title": "6 September",
+      "mark": "6"
+    }
+  ],
+  "brief": {
+    "about": "The Eswatini Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+    "eyebrow": "The Eswatini Blueprint · In brief",
+    "heading": "A wide circle of lenders. Water still out of reach.",
+    "text": "Eswatini draws on a wide circle of lenders: a US$45 million World Bank loan for water and sanitation (2019), IMF emergency support of about US$110.4 million (2020) and a US$140.6 million African Development Bank loan for roads in Lubombo and Shiselweni (2024). 60.8% have safely managed sanitation and 56% cook with clean fuels (2024), 67.6% of young people complete lower secondary school (2023) and the WHO service coverage index stands at 72 (2023). Water is furthest from reach, with food close behind: 38.2% have safely managed drinking water and 38.3% are free of moderate or severe food insecurity (2024). The Blueprint: finance built on Eswatini’s rivers, farmland and forests can bring safely managed drinking water to every home.",
+    "link": {
+      "text": "The Data Room for Eswatini",
+      "url": "https://perfectnations.com/blueprints/eswatini/#bp-dataroom"
+    },
+    "sources": [
+      {
+        "text": "World Bank, 2025 (the US$45 million IBRD loan for water supply and sanitation, approved 10 October 2019)",
+        "url": "https://documents1.worldbank.org/curated/en/099051425153593340/pdf/P166697-1263770e-de03-44f5-8fde-bd912ef53281.pdf"
+      },
+      {
+        "text": "IMF, 2020 (about US$110.4 million under the Rapid Financing Instrument)",
+        "url": "https://www.imf.org/en/news/articles/2020/07/29/pr20274-eswatini-imf-executive-board-approves-us-million-emergency-support-covid-19-pandemic"
+      },
+      {
+        "text": "African Development Bank, 2024 (the $140.6 million loan for roads in Lubombo and Shiselweni)",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/eswatini-african-development-bank-approves-loan-over-140-million-open-two-major-regions-road-infrastructure-project-79397"
+      },
+      {
+        "text": "WHO/UNICEF, 2024 (safely managed drinking water)",
+        "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=SZ"
+      }
+    ],
+    "checked": "2026-12-09"
+  }
+}

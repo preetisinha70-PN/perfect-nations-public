@@ -1,0 +1,3283 @@
+{
+  "page": "capital-architecture",
+  "page_version": "6.0",
+  "updated": "2026-11-10",
+  "steward": "The Capital Architecture Steward",
+  "hero": {
+    "eyebrow": "02 Capital · Capital Architecture",
+    "title": "How a nation pays for what its people are owed",
+    "lead": "{n} instruments that can pay for food, water, shelter, energy, education, health and livelihood.",
+    "mark": "The laurels: capital from every source, lifting the cup."
+  },
+  "five": {
+    "label": "The five we lead with",
+    "items": [
+      {
+        "id": "outcome-bond",
+        "tag": "Results-based finance",
+        "name": "Outcome Bonds",
+        "headline": "Investors earn more as verified results arrive.",
+        "where": "Brazil",
+        "year": "2024",
+        "figure": "$225M",
+        "label": "Amazon reforestation, paid in carbon removed",
+        "source": "World Bank, August 2024",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond",
+        "nation": "brazil",
+        "image": "https://perfectnations.com/wp-content/uploads/2026/12/pn-ca-outcome-bond-reforestation-768x432.jpg",
+        "alt": "Forestry workers planting native seedlings at the edge of a rainforest"
+      },
+      {
+        "id": "development-impact-bond",
+        "tag": "Development finance",
+        "name": "Development Impact Bonds",
+        "headline": "Investors fund the work; outcome payers repay them for results.",
+        "where": "India",
+        "year": "2018",
+        "figure": "160%",
+        "label": "of the learning target, met in Rajasthan",
+        "source": "Educate Girls, 2018",
+        "url": "https://www.educategirls.ngo/dib/",
+        "nation": "india",
+        "image": "https://perfectnations.com/wp-content/uploads/2026/12/pn-ca-development-impact-bond-classroom-768x432.jpg",
+        "alt": "Girls in school uniforms listening to their teacher in a village classroom"
+      },
+      {
+        "id": "social-bond",
+        "tag": "Inclusive capital markets",
+        "name": "Social Bonds",
+        "headline": "Bond money ring-fenced for homes, schools and clinics.",
+        "where": "Ecuador",
+        "year": "2020",
+        "figure": "$400M",
+        "label": "for affordable homes for 24,000+ families",
+        "source": "Inter-American Development Bank, 2020",
+        "url": "https://www.iadb.org/en/news/ecuador-issues-worlds-first-sovereign-social-bond-support-idb-guarantee",
+        "nation": "ecuador",
+        "image": "https://perfectnations.com/wp-content/uploads/2026/12/pn-ca-social-bond-family-homes-768x432.jpg",
+        "alt": "A mother and child walking past new family homes"
+      },
+      {
+        "id": "sustainability-linked-bond",
+        "tag": "Performance-linked",
+        "name": "Sustainability-Linked Bonds",
+        "headline": "Miss the national climate target and the coupon rises.",
+        "where": "Chile",
+        "year": "2022",
+        "figure": "$2B",
+        "label": "the first sovereign bond of its kind",
+        "source": "Ministry of Finance of Chile, 2022",
+        "url": "https://biblio.hacienda.cl/chile-s-sustainability-linked-bond-report/2-2022-slb-bond-issuance-and-slb-framework",
+        "nation": "",
+        "image": "https://perfectnations.com/wp-content/uploads/2026/12/pn-ca-sustainability-linked-solar-768x432.jpg",
+        "alt": "Rows of solar panels in a high desert below the Andes"
+      },
+      {
+        "id": "standard-tokens",
+        "tag": "Designed by Perfect Nations",
+        "name": "Standard Tokens",
+        "headline": "A citizen-scale share in one basic living standard.",
+        "where": "Precedent: Kenya",
+        "year": "2017",
+        "figure": "KES 3,000",
+        "label": "to own a Kenyan government bond, by phone",
+        "source": "FSD Kenya, 2017",
+        "url": "https://www.fsdkenya.org/blogs-publications/blog/the-story-of-m-akiba-selling-kenyan-treasury-bonds-via-mobile/",
+        "nation": "kenya",
+        "own": true,
+        "more": "https://perfectnations.com/tokenization/",
+        "image": "https://perfectnations.com/wp-content/uploads/2026/12/pn-ca-standard-tokens-phone-768x432.jpg",
+        "alt": "A shopkeeper checking her phone at her counter"
+      }
+    ]
+  },
+  "index": {
+    "eyebrow": "The toolkit",
+    "title": "{n} instruments, one line each",
+    "lead": "Each family pairs the finance with Perfect Nations Intelligence, which makes it work. Choose a family, or search. Every line is a real deal, dated and sourced; {n_used} are already in use, and Standard Tokens is designed by Perfect Nations. Open a line for how it works and its source.",
+    "families": [
+      {
+        "id": "sovereign",
+        "name": "Sovereign bonds",
+        "short": "Sovereign bonds",
+        "line": "Borrowing on the capital markets in the nation’s own name.",
+        "ai": "Perfect Nations Intelligence reports where every dollar of proceeds goes, project by project, so investors can follow the bond to the citizen.",
+        "items": [
+          {
+            "id": "international-bond",
+            "name": "International Sovereign Bond",
+            "headline": "Borrow dollars or euros from investors worldwide.",
+            "how": "The treasury sells bonds abroad in a hard currency and pays a fixed coupon until it repays in full.",
+            "where": "Pakistan",
+            "year": "2026",
+            "figure": "$3B",
+            "label": "investor demand of nearly $6B",
+            "source": "London Stock Exchange, September 2026",
+            "url": "https://www.londonstockexchange.com/en/news/market-celebrations/2026/pakistan-celebrates-landmark-us3-billion-eurobond-issuance-london-stock-exchange",
+            "nation": "pakistan"
+          },
+          {
+            "id": "debut-eurobond",
+            "name": "Debut Eurobond",
+            "headline": "A nation’s first bond on the international market.",
+            "how": "A first issue sets the nation’s price with global investors and opens the market for every later bond.",
+            "where": "DR Congo",
+            "year": "2026",
+            "figure": "$1.25B",
+            "label": "orders above $5B across two tranches",
+            "source": "Rawbank, April 2026",
+            "url": "https://rawbank.com/wp-content/uploads/2026/04/Rawbank-announces-the-successful-issuance-of-the-DRCs-first-ever-eurobond-for-a-total-amount-of-USD-125-billion.pdf",
+            "nation": "dr-congo"
+          },
+          {
+            "id": "local-currency-bond",
+            "name": "Local-Currency Infrastructure Bond",
+            "headline": "Borrow at home, in the currency the budget earns.",
+            "how": "Sold through the central bank to local banks, pension funds and savers, often tax-free to draw demand.",
+            "where": "Kenya",
+            "year": "2024",
+            "figure": "KSh 240.9B",
+            "label": "accepted, after KSh 288.7B of bids",
+            "source": "Central Bank of Kenya, February 2024",
+            "url": "https://www.centralbank.go.ke/uploads/treasury_bonds_prospectuses/2087959385_February%202024%20IFB1-2024-8.5%20%20DATED%2019-02-2024.pdf",
+            "nation": "kenya"
+          },
+          {
+            "id": "retail-treasury-bond",
+            "name": "Retail Treasury Bond",
+            "headline": "Citizens lend to their own government, in small amounts.",
+            "how": "Sold through banks and apps in small denominations, it turns household savings into public investment.",
+            "where": "Philippines",
+            "year": "2026",
+            "figure": "P84.87B",
+            "label": "awarded at 6.875% a year",
+            "source": "Bureau of the Treasury, September 2026",
+            "url": "https://www.treasury.gov.ph/wp-content/uploads/2026/09/Press-Release-RTB-32-Launch-1.pdf",
+            "nation": "philippines"
+          },
+          {
+            "id": "retail-mobile-bond",
+            "name": "Retail Mobile Bond",
+            "headline": "Any citizen can buy a government bond by phone.",
+            "how": "A government bond sold in small amounts through mobile money, so ordinary savers can own a share of public finance.",
+            "where": "Kenya",
+            "year": "2017",
+            "figure": "KES 3,000",
+            "label": "the minimum to invest, by phone",
+            "source": "FSD Kenya, 2017",
+            "url": "https://www.fsdkenya.org/blogs-publications/blog/the-story-of-m-akiba-selling-kenyan-treasury-bonds-via-mobile/",
+            "nation": "kenya"
+          },
+          {
+            "id": "diaspora-bond",
+            "name": "Diaspora Bond",
+            "headline": "A bond sold to citizens living abroad.",
+            "how": "The nation borrows from its own people overseas, who often accept a lower return to invest at home.",
+            "where": "Nigeria",
+            "year": "2017",
+            "figure": "$300M",
+            "label": "Nigeria’s first diaspora bond",
+            "source": "Debt Management Office, Nigeria",
+            "url": "https://dmo.gov.ng/news-and-events/circulars-releases/2456-nigeria-shines-at-the-emea-awards-wins-3-awards/file",
+            "nation": "nigeria"
+          },
+          {
+            "id": "panda-bond",
+            "name": "Panda Bond",
+            "headline": "Borrow in yuan, in China’s onshore market.",
+            "how": "A foreign government sells yuan bonds inside China and reaches a new pool of investors.",
+            "where": "Indonesia",
+            "year": "2026",
+            "figure": "CNY 7B",
+            "label": "the Republic’s first panda bonds",
+            "source": "Ministry of Finance of Indonesia, July 2026",
+            "url": "https://djppr.kemenkeu.go.id/en/governmentissuesinauguralcny7billionsovereignpandabonds",
+            "nation": "indonesia"
+          },
+          {
+            "id": "samurai-bond",
+            "name": "Samurai Bond",
+            "headline": "Borrow in yen from Japanese investors.",
+            "how": "Bonds in yen, sold in Tokyo, add Japanese investors to the nation’s lenders.",
+            "where": "Egypt",
+            "year": "2026",
+            "figure": "$500M",
+            "label": "sovereign borrowing in Japan",
+            "source": "International Monetary Fund, country report 2026",
+            "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1egyea2026002.pdf",
+            "nation": "egypt"
+          },
+          {
+            "id": "sovereign-sukuk",
+            "name": "Sovereign Sukuk",
+            "headline": "Islamic finance: returns from real assets, not interest.",
+            "how": "Investors receive returns from state assets held in trust, under Islamic law, in place of interest.",
+            "where": "Indonesia",
+            "year": "2024",
+            "figure": "$2.35B",
+            "label": "three tranches, orders of $4.5B",
+            "source": "Ministry of Finance of Indonesia, June 2024",
+            "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/15390EE2-0463-49E9-AC97-C8060D00AF93",
+            "nation": "indonesia"
+          }
+        ]
+      },
+      {
+        "id": "bonds",
+        "name": "Labelled bonds",
+        "short": "Labelled bonds",
+        "line": "Bonds whose money is ring-fenced for a purpose.",
+        "ai": "Perfect Nations Intelligence verifies each project the proceeds reach, from satellite and meter data, so a label is proven rather than promised.",
+        "items": [
+          {
+            "id": "social-bond",
+            "name": "Social Bond",
+            "headline": "Bond money ring-fenced for homes, schools and clinics.",
+            "how": "The proceeds can be spent only on eligible social projects, reported to investors each year.",
+            "where": "Ecuador",
+            "year": "2020",
+            "figure": "$400M",
+            "label": "for affordable homes",
+            "source": "Inter-American Development Bank, 2020",
+            "url": "https://www.iadb.org/en/news/ecuador-issues-worlds-first-sovereign-social-bond-support-idb-guarantee",
+            "nation": "ecuador",
+            "also": [
+              {
+                "where": "France",
+                "year": "2020",
+                "figure": "€18.9B",
+                "label": "of social bonds in five issues, refinancing health and old-age debt",
+                "who": "CADES, the State body that amortises France’s social debt",
+                "source": "CADES, social bond report 2020",
+                "url": "https://www.cades.fr/pdf/investisseurs/uk/rapport_emissions_sociales_2020_va.pdf",
+                "nation": "france"
+              }
+            ]
+          },
+          {
+            "id": "sustainability-linked-bond",
+            "name": "Sustainability-Linked Bond",
+            "headline": "Miss the national climate target and the coupon rises.",
+            "how": "The money is general budget money, but the interest rate steps up if the nation misses targets it set in advance.",
+            "where": "Chile",
+            "year": "2022",
+            "figure": "$2B",
+            "label": "the first of its kind",
+            "source": "Ministry of Finance of Chile, 2022",
+            "url": "https://biblio.hacienda.cl/chile-s-sustainability-linked-bond-report/2-2022-slb-bond-issuance-and-slb-framework",
+            "nation": ""
+          },
+          {
+            "id": "green-bond",
+            "name": "Sovereign Green Bond",
+            "headline": "Bond money ring-fenced for clean energy and climate.",
+            "how": "The proceeds finance eligible green projects under a published framework, with allocation reports to investors.",
+            "where": "India",
+            "year": "2023",
+            "figure": "INR 16,000 cr",
+            "label": "in the first issuance",
+            "source": "Reserve Bank of India, 2023",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55004",
+            "nation": "india"
+          },
+          {
+            "id": "blue-bond",
+            "name": "Sovereign Blue Bond",
+            "headline": "Bond money ring-fenced for oceans and fisheries.",
+            "how": "A green bond for the sea: the proceeds fund marine protection and sustainable fisheries, here with a World Bank guarantee behind it.",
+            "where": "Seychelles",
+            "year": "2018",
+            "figure": "$15M",
+            "label": "the world’s first",
+            "source": "World Bank, October 2018",
+            "url": "https://www.worldbank.org/en/news/press-release/2018/10/29/seychelles-launches-worlds-first-sovereign-blue-bond",
+            "nation": ""
+          },
+          {
+            "id": "green-sukuk",
+            "name": "Sovereign Green Sukuk",
+            "headline": "Green bond finance that complies with Islamic law.",
+            "how": "A sukuk is backed by assets rather than interest; the green sukuk spends every dollar on eligible climate projects.",
+            "where": "Indonesia",
+            "year": "2018",
+            "figure": "$1.25B",
+            "label": "the world’s first",
+            "source": "UNDP Indonesia, April 2018",
+            "url": "https://www.undp.org/indonesia/press-releases/indonesia-tackles-climate-change-through-issuance-green-sukuk-islamic-bond-issuance",
+            "nation": "indonesia"
+          },
+          {
+            "id": "sustainable-bond",
+            "name": "Sustainable Bond",
+            "headline": "One bond for social and environmental spending together.",
+            "how": "The proceeds are tied to both social and environmental spending under the nation’s sustainable bond framework.",
+            "where": "Brazil",
+            "year": "2025",
+            "figure": "$1.5B",
+            "label": "orders three times the size",
+            "source": "National Treasury of Brazil, November 2025",
+            "url": "https://www.gov.br/tesouronacional/en/news/brazil-announces-results-of-its-third-sustainable-u-s-dollar-bond-issuance",
+            "nation": "brazil"
+          },
+          {
+            "id": "city-green-bond",
+            "name": "City Green Bond",
+            "headline": "A city borrows abroad for its own green projects.",
+            "how": "A city issues under its own credit, with development banks as anchor investors to draw others in.",
+            "where": "Colombia (Bogotá)",
+            "year": "2025",
+            "figure": "$600M",
+            "label": "the city’s first international green bond",
+            "source": "IFC, November 2025",
+            "url": "https://www.ifc.org/en/pressroom/2025/bogot-leads-the-way-in-sustainable-finance-with-historic-green-bond-backed-by-ifc-",
+            "nation": "colombia"
+          },
+          {
+            "id": "transition-bond",
+            "name": "Climate Transition Bond",
+            "headline": "Bond money for heavy industry’s path to low carbon.",
+            "how": "The proceeds finance the shift of steel, chemicals and power toward net zero, under a government framework.",
+            "where": "Japan",
+            "year": "2024",
+            "figure": "¥799.5B",
+            "label": "accepted at the first auction, 10 years at 0.7%",
+            "source": "Ministry of Finance of Japan, February 2024",
+            "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20240214.htm",
+            "nation": ""
+          }
+        ]
+      },
+      {
+        "id": "markets",
+        "name": "Capital markets",
+        "short": "Capital markets",
+        "line": "Shares, securitisations and hedges that bring private savings in.",
+        "ai": "Perfect Nations Intelligence scores thousands of small loans and watches currency risk, so private savings can price what they buy.",
+        "items": [
+          {
+            "id": "ipo-cornerstone",
+            "name": "IPO Cornerstone Investment",
+            "headline": "A development bank anchors a listing, so others buy in.",
+            "how": "A cornerstone investor commits before the public offer, giving other investors confidence in the price.",
+            "where": "Philippines",
+            "year": "2025",
+            "figure": "$145M",
+            "label": "Maynilad, water for about 10.5 million people",
+            "source": "Asian Development Bank, November 2025",
+            "url": "https://www.adb.org/news/adb-invests-145-million-improve-water-infrastructure-philippines",
+            "nation": "philippines"
+          },
+          {
+            "id": "state-asset-listing",
+            "name": "State Asset Listing",
+            "headline": "The state sells shares in a company on the stock market.",
+            "how": "Listing part of a state company raises money, widens ownership and brings market discipline.",
+            "where": "Egypt",
+            "year": "2026",
+            "figure": "$200M",
+            "label": "IFC and EBRD in the Banque du Caire offering",
+            "source": "IFC, November 2026",
+            "url": "https://www.ifc.org/en/pressroom/2026/ifc-partners-with-banque-du-caire-to-expand-finance-for-egyptian-businesses",
+            "nation": "egypt"
+          },
+          {
+            "id": "asset-backed-securities",
+            "name": "Asset-Backed Securities",
+            "headline": "Small loans bundled into securities investors can buy.",
+            "how": "A lender pools many small loans and sells securities backed by their repayments, freeing it to lend again.",
+            "where": "Indonesia",
+            "year": "2023",
+            "figure": "$25M",
+            "label": "micro-loans for women entrepreneurs",
+            "source": "IFC disclosure, 2023",
+            "url": "https://disclosures.ifc.org/project-detail/SII/47575/amartha-abs",
+            "nation": "indonesia"
+          },
+          {
+            "id": "joint-issuance",
+            "name": "Joint Bond Issuance",
+            "headline": "Small lenders issue one bond together to reach the market.",
+            "how": "Several lenders pool their issue so investors can buy at a size none could reach alone.",
+            "where": "Mexico",
+            "year": "2024",
+            "figure": "MXN 203.4M",
+            "label": "the first public-market joint issuance",
+            "source": "IDB Invest, October 2024",
+            "url": "https://idbinvest.org/en/news-media/idb-invest-participates-lead-investor-mexicos-first-public-market-joint-issuance",
+            "nation": "mexico"
+          },
+          {
+            "id": "mortgage-refinance-bond",
+            "name": "Mortgage Refinance Bond",
+            "headline": "Long-term money so banks can offer affordable home loans.",
+            "how": "A national refinance company borrows on the bond market and lends long to banks for mortgages.",
+            "where": "Kenya",
+            "year": "2022",
+            "figure": "KSh 1.4B",
+            "label": "first tranche, oversubscribed more than fourfold",
+            "source": "Kenya Mortgage Refinance Company, 2022",
+            "url": "https://kmrc.co.ke/74/kmrc-corporate-bond-begins-trading-nairobi-securities-exchange",
+            "nation": "kenya"
+          },
+          {
+            "id": "fx-hedging",
+            "name": "Currency Hedging Facility",
+            "headline": "Protection from exchange-rate swings, so foreign investors commit.",
+            "how": "A development bank and the central bank offer long-dated currency hedges that markets will not provide.",
+            "where": "Brazil",
+            "year": "2025",
+            "figure": "$3.4B",
+            "label": "of currency hedging, announced at COP30",
+            "source": "Inter-American Development Bank, 2025",
+            "url": "https://www.iadb.org/en/news/idb-brazil-central-bank-agreement-unlocks-34-billion-fx-hedging-mobilize-private-investment",
+            "nation": "brazil"
+          },
+          {
+            "id": "standard-tokens",
+            "name": "Standard Tokens",
+            "headline": "A citizen-scale share in one basic living standard.",
+            "how": "Designed by Perfect Nations: small units of finance, priced by region, each tied to one of the BASE standards. Pending compliance review.",
+            "where": "Designed by Perfect Nations",
+            "year": "",
+            "figure": "",
+            "label": "pending compliance",
+            "source": "How Standard Tokens work",
+            "url": "https://perfectnations.com/tokenization/",
+            "nation": "",
+            "own": true
+          }
+        ]
+      },
+      {
+        "id": "equity",
+        "name": "Equity and funds",
+        "short": "Equity and funds",
+        "line": "Ownership capital: shares, stakes and the funds that hold them.",
+        "ai": "Perfect Nations Intelligence screens firms and projects for the fund and counts the jobs and services each investment creates.",
+        "items": [
+          {
+            "id": "sovereign-wealth-fund",
+            "name": "Sovereign Wealth Fund",
+            "headline": "The nation saves and invests its resource wealth.",
+            "how": "Oil and mineral revenue goes into ring-fenced funds for stability, future generations and infrastructure.",
+            "where": "Nigeria",
+            "year": "2025",
+            "figure": "NGN 4.91T",
+            "label": "total assets, across three ring-fenced funds",
+            "source": "Nigeria Sovereign Investment Authority, 2025 results",
+            "url": "https://nsia.com.ng/download/35/press-release/15336/2025-financial-performance-overview.pdf",
+            "nation": "nigeria"
+          },
+          {
+            "id": "sovereign-ai-dividend-fund",
+            "name": "Sovereign SI Dividend Fund",
+            "headline": "A dividend for every citizen from the super intelligence (SI) the nation hosts.",
+            "how": "Designed by Perfect Nations: a nation that offers its land, energy, water and spectrum to SI data centres takes a share of their gains into a ring-fenced fund, which finances the BASE standards and a dividend for every citizen, as Alaska’s Permanent Fund does from oil.",
+            "where": "Designed by Perfect Nations",
+            "year": "",
+            "figure": "$1,000",
+            "label": "the 2025 dividend to each eligible Alaskan, the model it follows",
+            "source": "Alaska Department of Revenue, September 2025",
+            "url": "https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount",
+            "nation": "",
+            "own": true
+          },
+          {
+            "id": "sovereign-project-stake",
+            "name": "Sovereign Stake in a Project",
+            "headline": "The nation owns part of its flagship project.",
+            "how": "A blended fund pays for the government’s equity, so the nation shares in the profits without new debt.",
+            "where": "Namibia",
+            "year": "2024",
+            "figure": "€23M",
+            "label": "for the Government’s 24% of a green hydrogen project",
+            "source": "Climate Fund Managers, December 2023",
+            "url": "https://climatefundmanagers.com/2023/12/22/hyphen-hydrogen-energy-and-sdg-namibia-one-fund-agree-on-equity-stake-in-countrys-first-gigawatt-scale-green-hydrogen-project/",
+            "nation": "namibia"
+          },
+          {
+            "id": "growth-equity",
+            "name": "Growth Equity",
+            "headline": "A minority stake that funds a company’s expansion.",
+            "how": "Investors buy shares in a fast-growing firm and share in its upside.",
+            "where": "India",
+            "year": "2026",
+            "figure": "$105M",
+            "label": "for green hydrogen and ammonia plants",
+            "source": "IFC, June 2026",
+            "url": "https://www.ifc.org/en/pressroom/2026/hygenco-signs-definitive-agreements-for-us-105-million-equity-investment",
+            "nation": "india"
+          },
+          {
+            "id": "subordinated-loan",
+            "name": "Subordinated Loan",
+            "headline": "Capital that ranks last, so a bank can lend more.",
+            "how": "Repaid after other creditors, it counts toward the bank’s capital and lifts what it can lend.",
+            "where": "Ecuador",
+            "year": "2025",
+            "figure": "$100M",
+            "label": "for women-led microenterprises",
+            "source": "IFC, January 2025",
+            "url": "https://www.ifc.org/es/pressroom/2025/ifc-and-banco-pichincha-support-sustainable-development-in-ecuador",
+            "nation": "ecuador"
+          },
+          {
+            "id": "green-bank",
+            "name": "Green Bank",
+            "headline": "A national bank that keeps green credit flowing locally.",
+            "how": "Public and climate-fund equity capitalise a bank that lends to households and firms for energy, water and resilience.",
+            "where": "Barbados",
+            "year": "2023",
+            "figure": "$15.5M",
+            "label": "Green Climate Fund equity",
+            "source": "Green Climate Fund, FP213",
+            "url": "https://www.greenclimate.fund/project/fp213",
+            "nation": "barbados"
+          }
+        ]
+      },
+      {
+        "id": "projects",
+        "name": "Project finance",
+        "short": "Project finance",
+        "line": "Projects repaid from their own revenues.",
+        "ai": "Perfect Nations Intelligence maps demand from satellite images of settlements and forecasts output, so lenders see a project earn its own way.",
+        "items": [
+          {
+            "id": "project-finance",
+            "name": "Project Finance",
+            "headline": "Lenders are repaid from the project’s own earnings.",
+            "how": "A company set up for one project borrows against its future sales, such as power sold under a long contract.",
+            "where": "Egypt",
+            "year": "2025",
+            "figure": "$703.6M",
+            "label": "senior debt for a 1.1 GW wind farm",
+            "source": "ACWA Power, January 2025",
+            "url": "https://acwapower.com/en/media-center/latest-news/acwa-power-and-hau-energy-achieve-financial-close-for-11gw-suez-wind-farm/",
+            "nation": "egypt"
+          },
+          {
+            "id": "ppp",
+            "name": "Public-Private Partnership",
+            "headline": "A private partner builds and runs a public asset.",
+            "how": "The partner finances, builds and operates under a long concession; the asset then passes to the state.",
+            "where": "Jordan",
+            "year": "2026",
+            "figure": "$407M",
+            "label": "IFC loan and hedging for the national water carrier",
+            "source": "IFC disclosure, February 2026",
+            "url": "https://disclosures.ifc.org/project-detail/SII/47924/aqaba-amman-water-desalination-conveyance-aawdc",
+            "nation": "jordan"
+          },
+          {
+            "id": "mining-project-finance",
+            "name": "Mining Project Finance",
+            "headline": "Loans for a mine, with the state’s share guaranteed.",
+            "how": "Senior loans fund construction; a guarantee covers the province’s equity so it keeps its stake.",
+            "where": "Pakistan",
+            "year": "2025",
+            "figure": "$410M",
+            "label": "Reko Diq copper and gold, first phase",
+            "source": "Asian Development Bank, August 2025",
+            "url": "https://www.adb.org/news/adb-approves-financing-transformative-reko-diq-copper-mining-project-pakistan",
+            "nation": "pakistan"
+          },
+          {
+            "id": "city-loan",
+            "name": "City Loan",
+            "headline": "Development banks lend straight to a city.",
+            "how": "A municipality borrows on its own balance sheet, tied to reforms that raise its revenue.",
+            "where": "Brazil",
+            "year": "2026",
+            "figure": "$177M",
+            "label": "for Fortaleza’s fiscal reform and urban growth",
+            "source": "World Bank, July 2026",
+            "url": "https://www.worldbank.org/en/news/press-release/2026/07/31/brazil-world-bank-group-backs-fiscal-reform-sustainable-urban-growth-fortaleza",
+            "nation": "brazil"
+          },
+          {
+            "id": "blended-infrastructure-loan",
+            "name": "Blended Infrastructure Loan",
+            "headline": "Commercial and concessional money together, for hard places.",
+            "how": "A concessional slice lowers the cost and risk, so commercial money can follow into fragile markets.",
+            "where": "DR Congo",
+            "year": "2026",
+            "figure": "$34.35M",
+            "label": "shared telecom towers, with up to $29M concessional",
+            "source": "IFC disclosure, 2026",
+            "url": "https://disclosures.ifc.org/project-detail/SII/52276/eastcastle-debt-ii",
+            "nation": "dr-congo"
+          }
+        ]
+      },
+      {
+        "id": "impact",
+        "name": "Impact investment",
+        "short": "Impact",
+        "line": "Capital that targets a measured social or environmental return.",
+        "ai": "Perfect Nations Intelligence measures the return household by household, so impact is counted rather than claimed.",
+        "items": [
+          {
+            "id": "impact-fund",
+            "name": "Impact Investment Fund",
+            "headline": "Pooled capital for a nation’s green and social priorities.",
+            "how": "Public and private investors commit to one fund that takes stakes in projects and reports their impact.",
+            "where": "Namibia",
+            "year": "2024",
+            "figure": "€25M",
+            "label": "EU investment toward a $1B blended fund",
+            "source": "Climate Fund Managers, September 2024",
+            "url": "https://climatefundmanagers.com/2024/09/04/nam-h2-fund-managers-secures-eur-25-million-investment-from-the-european-union-to-propel-namibias-green-hydrogen-sector/",
+            "nation": "namibia"
+          },
+          {
+            "id": "blended-finance",
+            "name": "Blended Finance Platform",
+            "headline": "Public capital and currency cover that bring private investors in.",
+            "how": "The state takes the risks private investors will not, such as currency swings, so they invest in the nation’s priorities.",
+            "where": "Brazil",
+            "year": "2024",
+            "figure": "R$75B",
+            "label": "mobilised in the first year",
+            "source": "COP30 Brazil",
+            "url": "https://cop30.br/en/news-about-cop30/eco-invest-brasil-national-program-to-attract-investments-for-ecological-transformation",
+            "nation": "brazil"
+          },
+          {
+            "id": "first-loss",
+            "name": "First-Loss Guarantee",
+            "headline": "Public money takes the first losses, so lenders step in.",
+            "how": "A concessional window absorbs the first share of any defaults, so a bank lends to borrowers it once refused.",
+            "where": "Madagascar",
+            "year": "2025",
+            "figure": "$30M",
+            "label": "in ariary; 30% for women-led firms",
+            "source": "IFC, January 2025",
+            "url": "https://ifc.org/en/pressroom/2025/ifc-and-bni-madagascar-partner-to-expand-access-to-finance-for-smaller-businesses-in-madagascar",
+            "nation": "madagascar"
+          },
+          {
+            "id": "local-currency-microfinance",
+            "name": "Local-Currency Microfinance Loan",
+            "headline": "Small-business credit in the currency borrowers earn.",
+            "how": "Lending in local currency removes exchange-rate risk from the smallest borrowers.",
+            "where": "Ethiopia",
+            "year": "2025",
+            "figure": "$10M",
+            "label": "in birr; half for women-owned firms",
+            "source": "IFC, September 2025",
+            "url": "https://www.ifc.org/en/pressroom/2025/ifc-announces-landmark-local-currency-loan-to-support-small-business-growth-in-eth",
+            "nation": "ethiopia"
+          },
+          {
+            "id": "risk-sharing",
+            "name": "Risk-Sharing Facility",
+            "headline": "A development bank shares the losses on small-business loans.",
+            "how": "The bank keeps lending to small firms because part of any loss falls on the development bank.",
+            "where": "DR Congo",
+            "year": "2026",
+            "figure": "$265M",
+            "label": "senior loan and risk-sharing for small firms",
+            "source": "IFC, March 2026",
+            "url": "https://www.ifc.org/en/pressroom/2026/rawbank-obtient-un-financement-majeur-men-par-la-sfi-soutenu-par-d-autres-partenai",
+            "nation": "dr-congo"
+          },
+          {
+            "id": "gender-finance",
+            "name": "Gender-Lens Investment",
+            "headline": "Capital aimed at closing the gap for women.",
+            "how": "Investment tied to lending for women, such as home loans for women buyers.",
+            "where": "Mexico",
+            "year": "2025",
+            "figure": "$250M",
+            "label": "housing finance for women",
+            "source": "IFC, December 2025",
+            "url": "https://www.ifc.org/en/pressroom/2025/ifc-invierte-en-scotiabank-m-xico-para-ampliar-el-acceso-a-financiamiento-de-vivie",
+            "nation": "mexico"
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "name": "Pay for results",
+        "short": "Pay for results",
+        "line": "Money moves only when results are verified.",
+        "ai": "Perfect Nations Intelligence verifies results at low cost, from reading checks to meter data, so finance can follow results at national scale.",
+        "items": [
+          {
+            "id": "outcome-bond",
+            "name": "Outcome Bond",
+            "headline": "Investors earn more as verified results arrive.",
+            "how": "The principal is protected; the return rises with the result, here the carbon a replanted forest removes.",
+            "where": "Brazil",
+            "year": "2024",
+            "figure": "$225M",
+            "label": "Amazon reforestation",
+            "source": "World Bank, August 2024",
+            "url": "https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond",
+            "nation": "brazil"
+          },
+          {
+            "id": "conservation-outcome-bond",
+            "name": "Conservation Outcome Bond",
+            "headline": "The return rises as an endangered species recovers.",
+            "how": "Investors forgo coupons; a success payment follows the measured growth of the rhino population.",
+            "where": "South Africa",
+            "year": "2022",
+            "figure": "$150M",
+            "label": "tied to black rhino numbers",
+            "source": "World Bank, March 2022",
+            "url": "https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities",
+            "nation": "south-africa"
+          },
+          {
+            "id": "carbon-outcome-bond",
+            "name": "Carbon-Linked Outcome Bond",
+            "headline": "Part of the return comes from carbon credits a project earns.",
+            "how": "The principal is protected; investors earn a fixed coupon plus a variable part linked to the sale of the carbon credits that clean cookstoves generate.",
+            "where": "Ghana",
+            "year": "2025",
+            "figure": "$30.5M",
+            "label": "of private capital for clean cookstoves",
+            "source": "World Bank, December 2025",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/12/05/world-bank-s-new-outcome-bond-supports-clean-cooking-initiative-in-ghana",
+            "nation": "ghana"
+          },
+          {
+            "id": "development-impact-bond",
+            "name": "Development Impact Bond",
+            "headline": "Investors fund the work; outcome payers repay them for results.",
+            "how": "Investors pay for delivery up front. A donor or foundation repays them, with a return, only once an independent evaluator verifies the results.",
+            "where": "India",
+            "year": "2018",
+            "figure": "160%",
+            "label": "of the learning target",
+            "source": "Educate Girls, 2018",
+            "url": "https://www.educategirls.ngo/dib/",
+            "nation": "india"
+          },
+          {
+            "id": "social-impact-bond",
+            "name": "Social Impact Bond",
+            "headline": "The same deal at home, with the government paying for results.",
+            "how": "Investors fund a programme; the government repays them only for the outcomes it wanted, here formal jobs found and kept.",
+            "where": "Colombia",
+            "year": "2017",
+            "figure": "",
+            "label": "paid for jobs found, not for training given",
+            "source": "Inter-American Development Bank",
+            "url": "https://www.iadb.org/en/story/colombias-innovative-strategy-employ-its-youth",
+            "nation": "colombia"
+          },
+          {
+            "id": "program-for-results",
+            "name": "Program-for-Results",
+            "headline": "A loan disbursed only as agreed results are verified.",
+            "how": "Each tranche is tied to a disbursement-linked indicator, such as pupils reaching a learning level, and is released when that result is verified.",
+            "where": "Tanzania",
+            "year": "2021",
+            "figure": "$588M",
+            "label": "for primary school learning",
+            "source": "World Bank, project P169380",
+            "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169380",
+            "nation": "tanzania"
+          },
+          {
+            "id": "results-based-payments",
+            "name": "Results-Based Payments",
+            "headline": "A set price for each verified unit of result.",
+            "how": "A buyer pays a fixed price per verified unit: a tonne of emissions avoided, a child vaccinated, a home connected.",
+            "where": "DR Congo",
+            "year": "2025",
+            "figure": "$19.47M",
+            "label": "paid for 3.89 million tonnes of emissions reduced",
+            "source": "World Bank, June 2025",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/06/06/drc-afe-communities-set-to-benefit-as-country-receives-19-47-million-for-reducing-deforestation-emissions",
+            "nation": "dr-congo"
+          }
+        ]
+      },
+      {
+        "id": "guarantees",
+        "name": "Guarantees and insurance",
+        "short": "Guarantees",
+        "line": "A stronger balance sheet stands behind the deal.",
+        "ai": "Perfect Nations Intelligence prices the risk a guarantee carries from the borrower’s own data, so the same capital can stand behind more loans.",
+        "items": [
+          {
+            "id": "partial-credit-guarantee",
+            "name": "Partial Credit Guarantee",
+            "headline": "A guarantor covers part of the debt, so banks lend more.",
+            "how": "A development bank guarantees part of the repayments, which lowers the lenders’ risk and the borrower’s cost.",
+            "where": "Tanzania",
+            "year": "2026",
+            "figure": "Up to $800M",
+            "label": "behind a $1.2B railway loan",
+            "source": "African Development Bank, November 2026",
+            "url": "https://www.afdb.org/en/news-and-events/press-releases/tanzania-african-development-bank-tanzania-close-98246",
+            "nation": "tanzania"
+          },
+          {
+            "id": "payment-guarantee",
+            "name": "Payment Guarantee",
+            "headline": "A guarantee on a state buyer’s promise to pay.",
+            "how": "Suppliers sell on longer terms because a development bank stands behind the state company’s payments.",
+            "where": "Bangladesh",
+            "year": "2026",
+            "figure": "$350M",
+            "label": "behind LNG import payments",
+            "source": "World Bank, May 2026",
+            "url": "https://www.worldbank.org/en/news/factsheet/2026/05/18/world-bank-support-to-help-navigate-fuel-market-volatility-in-bangladesh",
+            "nation": "bangladesh"
+          },
+          {
+            "id": "policy-based-guarantee",
+            "name": "Policy-Based Guarantee",
+            "headline": "A guarantee that lets a nation borrow commercially, for less.",
+            "how": "A development bank guarantees a commercial loan tied to reforms, cutting the rate and lengthening the term.",
+            "where": "Rwanda",
+            "year": "2026",
+            "figure": "€213M",
+            "label": "15 years; 95% of debt service covered",
+            "source": "Ministry of Finance of Rwanda, 2026",
+            "url": "https://minecofin.gov.rw/news-detail/reinventing-development-finance",
+            "nation": "rwanda"
+          },
+          {
+            "id": "infrastructure-guarantee",
+            "name": "Infrastructure Guarantee",
+            "headline": "A guarantee that draws private lenders into infrastructure.",
+            "how": "The guarantee lets private lenders finance public infrastructure on longer, cheaper terms than they would alone.",
+            "where": "Mexico",
+            "year": "2025",
+            "figure": "$500M",
+            "label": "for infrastructure and private investment",
+            "source": "World Bank, December 2025",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/12/18/banco-mundial-aprueba-garantia-por-us-500-millones-para-impulsar-infraestructura-y-atraer-inversion-privada-en-m-xico",
+            "nation": "mexico"
+          },
+          {
+            "id": "political-risk-insurance",
+            "name": "Political Risk Insurance",
+            "headline": "Cover against expropriation, inconvertibility and unrest.",
+            "how": "An insurer pays investors if a named political risk stops the project, so they invest where they otherwise would not.",
+            "where": "Angola",
+            "year": "2024",
+            "figure": "$150M",
+            "label": "for new water treatment plants",
+            "source": "U.S. International Development Finance Corporation, December 2024",
+            "url": "https://www.dfc.gov/media/press-releases/dfc-announces-investments-supporting-development-along-lobito-corridor",
+            "nation": "angola"
+          },
+          {
+            "id": "breach-of-contract-cover",
+            "name": "Breach-of-Contract Cover",
+            "headline": "Investors are paid if a state breaks its contract.",
+            "how": "MIGA pays the investor if the state fails to honour agreed terms, such as payments for power.",
+            "where": "Burundi",
+            "year": "2024",
+            "figure": "$10.9M",
+            "label": "for rural electrification",
+            "source": "MIGA, December 2024",
+            "url": "https://www.miga.org/press-release/miga-guarantee-support-rural-electrification-burundi",
+            "nation": "burundi"
+          },
+          {
+            "id": "sme-credit-guarantee",
+            "name": "Small-Business Credit Guarantee",
+            "headline": "Guarantees on small-business loans, so banks lend to them.",
+            "how": "The facility guarantees up to 80 percent of each loan, capped at $1 million, through local banks.",
+            "where": "Barbados",
+            "year": "2025",
+            "figure": "$50M",
+            "label": "up to 80% of each loan",
+            "source": "Inter-American Development Bank, July 2025",
+            "url": "https://www.iadb.org/en/news/barbados-expands-msmes-access-financing-us50-million-idb-loan",
+            "nation": "barbados"
+          },
+          {
+            "id": "local-currency-guarantee",
+            "name": "Local-Currency Guarantee",
+            "headline": "Lets a borrower raise money in the currency it earns.",
+            "how": "A guarantor backs a bond in local currency, so the borrower carries no exchange-rate risk.",
+            "where": "Kenya",
+            "year": "2019",
+            "figure": "KSh 4.3B",
+            "label": "Kenya’s first green bond, repaid in full",
+            "source": "PIDG, 2024",
+            "url": "https://pidg.org/guarantco-celebrates-the-redemption-of-the-first-green-bond-issued-in-east-africa/",
+            "nation": "kenya"
+          }
+        ]
+      },
+      {
+        "id": "loans",
+        "name": "Development loans and the IMF",
+        "short": "Loans and IMF",
+        "line": "Long-term, low-cost lending from development banks and the IMF.",
+        "ai": "Perfect Nations Intelligence tracks each disbursement against the results agreed, so a loan released on progress can move faster.",
+        "items": [
+          {
+            "id": "investment-project-financing",
+            "name": "Investment Project Financing",
+            "headline": "A loan for one defined project, paid out as it is built.",
+            "how": "The development bank pays for works and services as they are delivered, under its safeguards.",
+            "where": "Angola",
+            "year": "2022",
+            "figure": "$450M",
+            "label": "climate resilience and water security",
+            "source": "World Bank, project P177004",
+            "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177004",
+            "nation": "angola"
+          },
+          {
+            "id": "budget-support",
+            "name": "Budget Support",
+            "headline": "Budget money released as agreed reforms are passed.",
+            "how": "The money goes to the treasury once prior actions, such as a new law or tariff, are complete.",
+            "where": "Ethiopia",
+            "year": "2024",
+            "figure": "$1.5B",
+            "label": "a $1B grant and a $500M credit",
+            "source": "World Bank, July 2024",
+            "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/world-bank-backs-ethiopia-s-reforms-to-promote-sustainable-and-inclusive-afe-growth",
+            "nation": "ethiopia"
+          },
+          {
+            "id": "concessional-loan",
+            "name": "Concessional Loan",
+            "headline": "Decades to repay, at very low interest.",
+            "how": "Concessional windows lend for decades, with long grace periods, to the nations that need it most.",
+            "where": "Bangladesh",
+            "year": "2026",
+            "figure": "$100M",
+            "label": "home loans for at least 40,000 households",
+            "source": "Asian Development Bank, September 2026",
+            "url": "https://www.adb.org/news/adb-approves-100-million-loan-expand-access-affordable-resilient-housing-finance-bangladesh",
+            "nation": "bangladesh"
+          },
+          {
+            "id": "imf-programme",
+            "name": "IMF Programme",
+            "headline": "IMF money, released review by review, to steady the economy.",
+            "how": "Each tranche follows a review of agreed targets for the budget, debt and reserves.",
+            "where": "Ecuador",
+            "year": "2024",
+            "figure": "$5B",
+            "label": "about $3.7B disbursed by April 2026",
+            "source": "International Monetary Fund, April 2026",
+            "url": "https://www.imf.org/en/news/articles/2026/04/22/pr26126-ecuador-the-imf-concludes-5th-review-of-eff-arrangement",
+            "nation": "ecuador"
+          },
+          {
+            "id": "rsf",
+            "name": "Resilience and Sustainability Facility",
+            "headline": "Long-term IMF money for climate reform.",
+            "how": "Affordable, long-maturity IMF financing that sits beside a core programme and rewards climate reforms.",
+            "where": "DR Congo",
+            "year": "2025",
+            "figure": "$1.038B",
+            "label": "beside its core programme",
+            "source": "International Monetary Fund, January 2025",
+            "url": "https://www.imf.org/en/News/Articles/2025/01/15/pr-25003-democratic-republic-of-congo-imf-apv-38-mth-1729-mill-ecf-arr-and-1038-mill-rsf-arr",
+            "nation": "dr-congo"
+          },
+          {
+            "id": "flexible-credit-line",
+            "name": "Flexible Credit Line",
+            "headline": "A precautionary IMF line, there if a shock comes.",
+            "how": "Strong economies pre-qualify for a large line they can draw at once, and most never draw it.",
+            "where": "Mexico",
+            "year": "2025",
+            "figure": "$24B",
+            "label": "two years, precautionary",
+            "source": "International Monetary Fund, November 2025",
+            "url": "https://www.imf.org/en/news/articles/2025/11/14/pr-25374-mexico-imf-approves-new-2-year-us-24-billion-flexible-credit-line-arrangement",
+            "nation": "mexico"
+          }
+        ]
+      },
+      {
+        "id": "swaps",
+        "name": "Debt conversions",
+        "short": "Debt swaps",
+        "line": "Costly debt refinanced; the savings go to people and nature.",
+        "ai": "Perfect Nations Intelligence follows every saving from a conversion into the schools, clinics or forests it was bound to, and publishes it.",
+        "items": [
+          {
+            "id": "debt-for-nature",
+            "name": "Debt-for-Nature Swap",
+            "headline": "Cheaper debt in exchange for protecting nature.",
+            "how": "Guarantees and insurance let the nation exchange costly bonds for a cheaper loan; the savings fund conservation for years.",
+            "where": "Ecuador",
+            "year": "2023",
+            "figure": "$1.63B",
+            "label": "of bonds exchanged to protect the Galápagos",
+            "source": "Ministry of Economy and Finance of Ecuador, May 2023",
+            "url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+            "nation": "ecuador"
+          },
+          {
+            "id": "debt-for-climate",
+            "name": "Debt-for-Climate-Resilience Swap",
+            "headline": "Savings from cheaper debt build climate defences.",
+            "how": "Multilateral guarantees replace costly debt with cheaper debt, and the savings are spent on resilience: here water and sewerage.",
+            "where": "Barbados",
+            "year": "2024",
+            "figure": "$300M",
+            "label": "the world’s first for resilience",
+            "source": "Inter-American Development Bank, 2024",
+            "url": "https://www.iadb.org/en/news/barbados-launched-worlds-first-debt-climate-resilience-operation",
+            "nation": "barbados"
+          },
+          {
+            "id": "debt-for-education",
+            "name": "Debt-for-Education Swap",
+            "headline": "Savings from cheaper debt build schools.",
+            "how": "A guaranteed commercial loan prepays costlier loans; most of the savings build secondary schools.",
+            "where": "Angola",
+            "year": "2026",
+            "figure": "$400M",
+            "label": "30 more secondary schools",
+            "source": "World Bank, March 2026",
+            "url": "https://www.worldbank.org/en/news/press-release/2026/03/06/new-world-bank-group-financing-supports-angola-s-economic-reforms-to-promote-inclusive-growth-and-job-creation",
+            "nation": "angola"
+          },
+          {
+            "id": "debt-for-development",
+            "name": "Debt-for-Development Swap",
+            "headline": "Costly commercial debt bought back; the savings fund education.",
+            "how": "A World Bank guarantee stands behind a cheaper, longer loan that buys back the most expensive commercial debt.",
+            "where": "Côte d’Ivoire",
+            "year": "2024",
+            "figure": "EUR 500M",
+            "label": "about EUR 330M freed for schools",
+            "source": "World Bank, December 2024",
+            "url": "https://www.worldbank.org/en/news/press-release/2024/12/05/c-te-d-ivoire-s-debt-for-development-swap-enabled-by-the-world-bank-group-will-free-up-funds-for-education",
+            "nation": "cote-divoire"
+          },
+          {
+            "id": "debt-restructuring",
+            "name": "Debt Restructuring",
+            "headline": "Old bonds exchanged for new ones on easier terms.",
+            "how": "Bondholders swap their bonds for new ones with longer maturities or less principal, so the nation can pay.",
+            "where": "Barbados",
+            "year": "2019",
+            "figure": "$774M",
+            "label": "of external debt exchanged",
+            "source": "Cleary Gottlieb, 2019",
+            "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/government-of-barbados-in-774-million-external-debt-restructuring",
+            "nation": "barbados"
+          }
+        ]
+      },
+      {
+        "id": "disaster",
+        "name": "Disaster risk finance",
+        "short": "Disaster risk",
+        "line": "Money agreed before the storm, paid within weeks of it.",
+        "ai": "Perfect Nations Intelligence forecasts floods, droughts and storms and measures the damage from satellites, so triggers are fair and funds move fast.",
+        "items": [
+          {
+            "id": "catastrophe-bond",
+            "name": "Catastrophe Bond",
+            "headline": "Investors pay the nation when a disaster crosses a trigger.",
+            "how": "Investors earn a premium; if a storm or earthquake crosses an agreed threshold, their principal goes to the nation.",
+            "where": "Jamaica",
+            "year": "2024",
+            "figure": "$150M",
+            "label": "paid in full after Hurricane Melissa",
+            "source": "World Bank, November 2025",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/11/07/hurricane-melissa-triggers-100-payout-of-150-million-world-bank-catastrophe-bond-for-jamaica",
+            "nation": "jamaica"
+          },
+          {
+            "id": "risk-pool",
+            "name": "Parametric Risk Pool",
+            "headline": "Nations pool disaster risk and pay less for cover.",
+            "how": "Member governments buy cover together; payouts follow measured wind, rain or quake readings, with no claims process.",
+            "where": "Jamaica",
+            "year": "2025",
+            "figure": "$91.9M",
+            "label": "CCRIF’s largest single payout, after Hurricane Melissa",
+            "source": "CCRIF SPC, November 2025",
+            "url": "https://www.ccrif.org/ccrif-provides-us919-million-payouts-jamaica-following-hurricane-melissa-strengthening-recovery-and",
+            "nation": "jamaica"
+          },
+          {
+            "id": "drought-insurance",
+            "name": "Sovereign Drought Insurance",
+            "headline": "Cover that pays when the rains fail.",
+            "how": "Payouts follow measured rainfall, so food reaches families within weeks of a failed season.",
+            "where": "Malawi",
+            "year": "2024",
+            "figure": "$11.2M",
+            "label": "released after the El Niño drought",
+            "source": "African Development Bank, August 2024",
+            "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-african-risk-capacity-group-issue-112-million-insurance-payout-government-malawi-73593",
+            "nation": "malawi"
+          },
+          {
+            "id": "cat-ddo",
+            "name": "Catastrophe Deferred Drawdown Option",
+            "headline": "A credit line that opens the day disaster strikes.",
+            "how": "The loan is agreed in calm times and drawn the moment a disaster is declared.",
+            "where": "Colombia",
+            "year": "2026",
+            "figure": "$200M",
+            "label": "after the August earthquake",
+            "source": "World Bank, September 2026",
+            "url": "https://www.worldbank.org/en/news/press-release/2026/09/24/world-bank-group-provides-additional-financing-to-support-colombia-earthquake",
+            "nation": "colombia"
+          },
+          {
+            "id": "climate-resilient-debt-clause",
+            "name": "Climate-Resilient Debt Clause",
+            "headline": "Debt payments pause for two years after a disaster.",
+            "how": "A clause in the bond defers payments after a severe hurricane, flood or epidemic, so the budget can go to recovery.",
+            "where": "Barbados",
+            "year": "2025",
+            "figure": "$500M",
+            "label": "a benchmark-size global bond",
+            "source": "Artemis, June 2025",
+            "url": "https://www.artemis.bm/news/barbados-embeds-parametric-nat-cat-clause-in-sovereign-bond-issue/",
+            "nation": "barbados"
+          }
+        ]
+      },
+      {
+        "id": "trade",
+        "name": "Trade and commodity finance",
+        "short": "Trade finance",
+        "line": "Short-term money that keeps food, fuel and exports moving.",
+        "ai": "Perfect Nations Intelligence forecasts harvests and prices and checks goods in transit, so banks can finance the farmers and traders they used to turn away.",
+        "items": [
+          {
+            "id": "trade-finance-facility",
+            "name": "Trade Finance Facility",
+            "headline": "Funds for a nation’s imports of fuel and food.",
+            "how": "A trade finance lender pays for a state buyer’s imports, repaid within months from sales.",
+            "where": "Egypt",
+            "year": "2025",
+            "figure": "$1.5B",
+            "label": "planned for fuel and strategic food imports",
+            "source": "Ministry of Planning, Economic Development and International Cooperation of Egypt, February 2025",
+            "url": "https://moic.gov.eg/news/1989",
+            "nation": "egypt"
+          },
+          {
+            "id": "trade-finance-guarantee",
+            "name": "Trade Finance Guarantee",
+            "headline": "Lets local banks finance small importers and exporters.",
+            "how": "The development bank covers a bank’s risk on trade deals, so small firms get credit.",
+            "where": "Mozambique",
+            "year": "",
+            "figure": "$20M",
+            "label": "up to 100% of eligible trade covered",
+            "source": "African Development Bank",
+            "url": "https://www.afdb.org/en/news-and-events/press-releases/mozambique-african-development-bank-group-approves-20-million-facility-support-smes-91470",
+            "nation": "mozambique"
+          },
+          {
+            "id": "commodity-risk-participation",
+            "name": "Commodity Risk Participation",
+            "headline": "Shares the risk of crop finance, so banks lend to farmers.",
+            "how": "The development bank takes part of the risk on a bank’s loans to crop buyers, without lending itself.",
+            "where": "Ghana",
+            "year": "2026",
+            "figure": "$50M",
+            "label": "traceable cocoa from 139,000+ smallholders",
+            "source": "IFC, September 2026",
+            "url": "https://www.ifc.org/en/pressroom/2026/ifc-partners-with-absa-bank-ghana-and-complete-farmer-to-expand-agricultural-finan",
+            "nation": "ghana"
+          },
+          {
+            "id": "import-finance-facility",
+            "name": "Import Finance Facility",
+            "headline": "Foreign currency set aside for life-saving imports.",
+            "how": "A grant-funded facility at the central bank pays for strategic imports when foreign exchange runs short.",
+            "where": "Burundi",
+            "year": "2024",
+            "figure": "$40M",
+            "label": "for fertiliser and medicine imports",
+            "source": "World Bank, January 2024",
+            "url": "https://www.worldbank.org/en/news/press-release/2024/01/10/world-bank-to-help-avert-acute-shortages-of-critical-and-lifesaving-commodities-in-afe-burundi",
+            "nation": "burundi"
+          }
+        ]
+      },
+      {
+        "id": "grants",
+        "name": "Grants and climate funds",
+        "short": "Grants",
+        "line": "Money that does not have to be repaid.",
+        "ai": "Perfect Nations Intelligence finds the people and places in greatest need and tracks every grant to its result.",
+        "items": [
+          {
+            "id": "development-grant",
+            "name": "Development Grant",
+            "headline": "Grants for the poorest nations, never repaid.",
+            "how": "IDA and similar windows give grants to nations at high risk of debt distress.",
+            "where": "Burundi",
+            "year": "2025",
+            "figure": "$80M",
+            "label": "for water and sanitation",
+            "source": "World Bank, December 2025",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/12/10/world-bank-group-helps-expand-access-to-clean-water-and-sanitation-for-healthy-communities-in-burundi",
+            "nation": "burundi"
+          },
+          {
+            "id": "climate-fund-grant",
+            "name": "Climate Fund Grant",
+            "headline": "Climate funds pay to restore land and forests.",
+            "how": "Funds such as the Green Climate Fund give grants for adaptation and for cutting emissions.",
+            "where": "Ghana",
+            "year": "2020",
+            "figure": "$30.1M",
+            "label": "to restore savanna forest and shea parklands",
+            "source": "UNDP Ghana, August 2020",
+            "url": "https://www.undp.org/ghana/press-releases/green-climate-fund-approves-545m-project-reduce-deforestation-and-carbon-emissions-ghana%E2%80%99s-shea-landscape",
+            "nation": "ghana"
+          },
+          {
+            "id": "forest-fund",
+            "name": "Forest Investment Fund",
+            "headline": "Pays nations every year to keep forests standing.",
+            "how": "A fund invests its capital and pays tropical forest nations for each hectare kept standing.",
+            "where": "Brazil",
+            "year": "2025",
+            "figure": "$7.3B",
+            "label": "committed by September 2026",
+            "source": "Tropical Forest Forever Facility",
+            "url": "https://tfff.earth/news",
+            "nation": "brazil"
+          },
+          {
+            "id": "trust-fund",
+            "name": "Multi-Donor Trust Fund",
+            "headline": "Donors pool grants behind one programme.",
+            "how": "A trust fund run by a development bank pays for basic services under one set of rules.",
+            "where": "Afghanistan",
+            "year": "2022",
+            "figure": "$1.3B+",
+            "label": "for basic services, outside the authorities",
+            "source": "World Bank",
+            "url": "https://www.worldbank.org/en/country/afghanistan/overview",
+            "nation": "afghanistan"
+          },
+          {
+            "id": "humanitarian-appeal",
+            "name": "Humanitarian Appeal",
+            "headline": "Appeals fund food, water and shelter in a crisis.",
+            "how": "The UN and its partners publish what a year of relief will cost, and donors fund it.",
+            "where": "Afghanistan",
+            "year": "2026",
+            "figure": "$1.71B",
+            "label": "for 17.5 million people targeted",
+            "source": "UN OCHA, 2026",
+            "url": "https://humanitarianaction.info/plan/1502/document/humanitarian-needs-and-response-plan-afghanistan-2026/article/glance-23",
+            "nation": "afghanistan"
+          }
+        ]
+      }
+    ]
+  },
+  "record": {
+    "eyebrow": "Capital already committed",
+    "count": 10742,
+    "nations": 194,
+    "by": [
+      {
+        "cat": "multi",
+        "label": "Development banks",
+        "sub": "World Bank, IMF, regional banks",
+        "n": 7472
+      },
+      {
+        "cat": "bilat",
+        "label": "Bilateral",
+        "sub": "Partner governments",
+        "n": 1976
+      },
+      {
+        "cat": "impact",
+        "label": "Impact",
+        "sub": "Impact investors, green banks",
+        "n": 610
+      },
+      {
+        "cat": "govt",
+        "label": "Issued by the nation",
+        "sub": "Its own bonds and programmes",
+        "n": 525
+      },
+      {
+        "cat": "private",
+        "label": "Private",
+        "sub": "Investors, banks and funds",
+        "n": 159
+      }
+    ],
+    "list": [
+      {
+        "slug": "india",
+        "name": "India",
+        "n": 946,
+        "url": "https://perfectnations.com/blueprints/india/",
+        "top": "7.50% GOI Sovereign Green Bond 2056",
+        "amount": "INR 3,000 cr",
+        "money": true
+      },
+      {
+        "slug": "brazil",
+        "name": "Brazil",
+        "n": 385,
+        "url": "https://perfectnations.com/blueprints/brazil/",
+        "top": "Euro bonds 2030, 2033 and 2036",
+        "amount": "EUR 5B",
+        "money": true
+      },
+      {
+        "slug": "turkiye",
+        "name": "Türkiye",
+        "n": 311,
+        "url": "https://perfectnations.com/blueprints/turkiye/",
+        "top": "Green bond in euros due 2034",
+        "amount": "1.25 billion euros",
+        "money": true
+      },
+      {
+        "slug": "china",
+        "name": "China",
+        "n": 274,
+        "url": "https://perfectnations.com/blueprints/china/",
+        "top": "RMB treasury bonds issued in Hong Kong: sixth issue of 2026",
+        "amount": "CNY 9bn",
+        "money": true
+      },
+      {
+        "slug": "mexico",
+        "name": "Mexico",
+        "n": 248,
+        "url": "https://perfectnations.com/blueprints/mexico/",
+        "top": "Results-based payments for forest conservation and sustainable livestock (FP324)",
+        "amount": "$85.3M",
+        "money": true
+      },
+      {
+        "slug": "nigeria",
+        "name": "Nigeria",
+        "n": 239,
+        "url": "https://perfectnations.com/blueprints/nigeria/",
+        "top": "Eurobonds, long 10-year and long 20-year",
+        "amount": "$2.35B",
+        "money": true
+      },
+      {
+        "slug": "colombia",
+        "name": "Colombia",
+        "n": 220,
+        "url": "https://perfectnations.com/blueprints/colombia/",
+        "top": "Global bonds, three new lines",
+        "amount": "$5.2B",
+        "money": true
+      },
+      {
+        "slug": "kenya",
+        "name": "Kenya",
+        "n": 220,
+        "url": "https://perfectnations.com/blueprints/kenya/",
+        "top": "Dual-tranche Eurobond",
+        "amount": "$2.25B",
+        "money": true
+      },
+      {
+        "slug": "egypt",
+        "name": "Egypt",
+        "n": 202,
+        "url": "https://perfectnations.com/blueprints/egypt/",
+        "top": "Sustainability Samurai bond",
+        "amount": "JPY 80B",
+        "money": true
+      },
+      {
+        "slug": "south-africa",
+        "name": "South Africa",
+        "n": 202,
+        "url": "https://perfectnations.com/blueprints/south-africa/",
+        "top": "International bonds due 2037 and 2055",
+        "amount": "$3.5B",
+        "money": true
+      },
+      {
+        "slug": "indonesia",
+        "name": "Indonesia",
+        "n": 183,
+        "url": "https://perfectnations.com/blueprints/indonesia/",
+        "top": "Inaugural sovereign panda bonds",
+        "amount": "CNY 7B",
+        "money": true
+      },
+      {
+        "slug": "pakistan",
+        "name": "Pakistan",
+        "n": 169,
+        "url": "https://perfectnations.com/blueprints/pakistan/",
+        "top": "International bond, two dollar tranches",
+        "amount": "$3B",
+        "money": true
+      },
+      {
+        "slug": "ukraine",
+        "name": "Ukraine",
+        "n": 164,
+        "url": "https://perfectnations.com/blueprints/ukraine/",
+        "top": "GDP-linked warrants restructuring",
+        "amount": "$3.5B",
+        "money": true
+      },
+      {
+        "slug": "vietnam",
+        "name": "Vietnam",
+        "n": 163,
+        "url": "https://perfectnations.com/blueprints/vietnam/",
+        "top": "Sustainable Fisheries Development Project",
+        "amount": "$155.5M",
+        "money": true
+      },
+      {
+        "slug": "bangladesh",
+        "name": "Bangladesh",
+        "n": 160,
+        "url": "https://perfectnations.com/blueprints/bangladesh/",
+        "top": "Learning Enhancement and Acceleration in Primary Education Program",
+        "amount": "$300M",
+        "money": true
+      },
+      {
+        "slug": "philippines",
+        "name": "Philippines",
+        "n": 122,
+        "url": "https://perfectnations.com/blueprints/philippines/",
+        "top": "Retail Treasury Bonds, Tranche 32 (RTB-32)",
+        "amount": "P84.87B",
+        "money": true
+      },
+      {
+        "slug": "russia",
+        "name": "Russia",
+        "n": 121,
+        "url": "https://perfectnations.com/blueprints/russia/",
+        "top": "Far Eastern and Arctic Mortgage, loans to teachers and doctors",
+        "amount": "RUB 271.8bn",
+        "money": true
+      },
+      {
+        "slug": "romania",
+        "name": "Romania",
+        "n": 112,
+        "url": "https://perfectnations.com/blueprints/romania/",
+        "top": "Eurobonds, November 2026",
+        "amount": "€4.5bn",
+        "money": true
+      },
+      {
+        "slug": "united-kingdom",
+        "name": "United Kingdom",
+        "n": 111,
+        "url": "https://perfectnations.com/blueprints/united-kingdom/",
+        "top": "Digital Gilt Instrument (DIGIT), pilot issuance",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "morocco",
+        "name": "Morocco",
+        "n": 106,
+        "url": "https://perfectnations.com/blueprints/morocco/",
+        "top": "International bond, two euro tranches",
+        "amount": "EUR 2.25B",
+        "money": true
+      },
+      {
+        "slug": "ghana",
+        "name": "Ghana",
+        "n": 105,
+        "url": "https://perfectnations.com/blueprints/ghana/",
+        "top": "Four-year fixed-rate bond",
+        "amount": "GH¢3.15B",
+        "money": true
+      },
+      {
+        "slug": "ecuador",
+        "name": "Ecuador",
+        "n": 104,
+        "url": "https://perfectnations.com/blueprints/ecuador/",
+        "top": "International bonds 2034 and 2039",
+        "amount": "$4B",
+        "money": true
+      },
+      {
+        "slug": "argentina",
+        "name": "Argentina",
+        "n": 103,
+        "url": "https://perfectnations.com/blueprints/argentina/",
+        "top": "Resilient Infrastructure for Regional Economic Development and Job Creation, Salta",
+        "amount": "$100M",
+        "money": true
+      },
+      {
+        "slug": "sri-lanka",
+        "name": "Sri Lanka",
+        "n": 98,
+        "url": "https://perfectnations.com/blueprints/sri-lanka/",
+        "top": "International sovereign bond exchange",
+        "amount": "$12.55B",
+        "money": true
+      },
+      {
+        "slug": "peru",
+        "name": "Peru",
+        "n": 97,
+        "url": "https://perfectnations.com/blueprints/peru/",
+        "top": "Sustainable global bonds, 12 and 30 years",
+        "amount": "$4.5bn",
+        "money": true
+      },
+      {
+        "slug": "senegal",
+        "name": "Senegal",
+        "n": 97,
+        "url": "https://perfectnations.com/blueprints/senegal/",
+        "top": "Second public bond offering of 2026",
+        "amount": "FCFA 338.2bn",
+        "money": true
+      },
+      {
+        "slug": "jordan",
+        "name": "Jordan",
+        "n": 95,
+        "url": "https://perfectnations.com/blueprints/jordan/",
+        "top": "Eurobond due 2032",
+        "amount": "$700M",
+        "money": true
+      },
+      {
+        "slug": "cote-divoire",
+        "name": "Côte d’Ivoire",
+        "n": 94,
+        "url": "https://perfectnations.com/blueprints/cote-d-ivoire/",
+        "top": "Treasury bonds by auction, with the first 20-year bond in the Union",
+        "amount": "FCFA 88bn",
+        "money": true
+      },
+      {
+        "slug": "tanzania",
+        "name": "Tanzania",
+        "n": 93,
+        "url": "https://perfectnations.com/blueprints/tanzania/",
+        "top": "Standard Gauge Railway, Lot 6: commercial financing facility",
+        "amount": "$1.2B",
+        "money": true
+      },
+      {
+        "slug": "armenia",
+        "name": "Armenia",
+        "n": 90,
+        "url": "https://perfectnations.com/blueprints/armenia/",
+        "top": "Eurobond due 2035",
+        "amount": "$750M",
+        "money": true
+      },
+      {
+        "slug": "cambodia",
+        "name": "Cambodia",
+        "n": 90,
+        "url": "https://perfectnations.com/blueprints/cambodia/",
+        "top": "Sustainable Energy Transition Project",
+        "amount": "$110M",
+        "money": true
+      },
+      {
+        "slug": "uganda",
+        "name": "Uganda",
+        "n": 90,
+        "url": "https://perfectnations.com/blueprints/uganda/",
+        "top": "Karuma Hydropower Plant",
+        "amount": "600 MW",
+        "money": false
+      },
+      {
+        "slug": "ethiopia",
+        "name": "Ethiopia",
+        "n": 89,
+        "url": "https://perfectnations.com/blueprints/ethiopia/",
+        "top": "Power Sector Reform, Investment and Modernization in Ethiopia (PRIME-1)",
+        "amount": "$200M",
+        "money": true
+      },
+      {
+        "slug": "dr-congo",
+        "name": "DR Congo",
+        "n": 86,
+        "url": "https://perfectnations.com/blueprints/dr-congo/",
+        "top": "Debut Eurobond, dual tranche",
+        "amount": "$1.25B",
+        "money": true
+      },
+      {
+        "slug": "chile",
+        "name": "Chile",
+        "n": 80,
+        "url": "https://perfectnations.com/blueprints/chile/",
+        "top": "Swiss franc bonds, two tranches",
+        "amount": "CHF 380M",
+        "money": true
+      },
+      {
+        "slug": "georgia",
+        "name": "Georgia",
+        "n": 80,
+        "url": "https://perfectnations.com/blueprints/georgia/",
+        "top": "Eurobond of the Government of Georgia, coupon 5.125%",
+        "amount": "$500M",
+        "money": true
+      },
+      {
+        "slug": "uzbekistan",
+        "name": "Uzbekistan",
+        "n": 79,
+        "url": "https://perfectnations.com/blueprints/uzbekistan/",
+        "top": "Sovereign international bonds in soum (three years, 12.25%)",
+        "amount": "UZS 12.2tn",
+        "money": true
+      },
+      {
+        "slug": "mongolia",
+        "name": "Mongolia",
+        "n": 74,
+        "url": "https://perfectnations.com/blueprints/mongolia/",
+        "top": "Century-4 sovereign bond",
+        "amount": "$500M",
+        "money": true
+      },
+      {
+        "slug": "rwanda",
+        "name": "Rwanda",
+        "n": 74,
+        "url": "https://perfectnations.com/blueprints/rwanda/",
+        "top": "Dual-currency commercial loan, euro and yen",
+        "amount": "€82M + JPY 15B",
+        "money": true
+      },
+      {
+        "slug": "nepal",
+        "name": "Nepal",
+        "n": 73,
+        "url": "https://perfectnations.com/blueprints/nepal/",
+        "top": "Extended Credit Facility (seventh and final review)",
+        "amount": "$384.1M",
+        "money": true
+      },
+      {
+        "slug": "zambia",
+        "name": "Zambia",
+        "n": 71,
+        "url": "https://perfectnations.com/blueprints/zambia/",
+        "top": "Buyback of the 2053 Eurobond, a debt-for-development swap for the grid",
+        "amount": "$1.36B",
+        "money": true
+      },
+      {
+        "slug": "thailand",
+        "name": "Thailand",
+        "n": 69,
+        "url": "https://perfectnations.com/blueprints/thailand/",
+        "top": "Fifteen-year sustainability-linked bond with a nature target",
+        "amount": "THB 25bn",
+        "money": true
+      },
+      {
+        "slug": "kazakhstan",
+        "name": "Kazakhstan",
+        "n": 65,
+        "url": "https://perfectnations.com/blueprints/kazakhstan/",
+        "top": "Sovereign Eurobonds in euros, five years",
+        "amount": "700 million euros",
+        "money": true
+      },
+      {
+        "slug": "el-salvador",
+        "name": "El Salvador",
+        "n": 64,
+        "url": "https://perfectnations.com/blueprints/el-salvador/",
+        "top": "Extended Fund Facility",
+        "amount": "$1.4bn",
+        "money": true
+      },
+      {
+        "slug": "tunisia",
+        "name": "Tunisia",
+        "n": 64,
+        "url": "https://perfectnations.com/blueprints/tunisia/",
+        "top": "Central bank interest-free facility, 2027",
+        "amount": "TND 9.8bn",
+        "money": true
+      },
+      {
+        "slug": "cameroon",
+        "name": "Cameroon",
+        "n": 62,
+        "url": "https://perfectnations.com/blueprints/cameroon/",
+        "top": "International bond by private placement",
+        "amount": "$750M",
+        "money": true
+      },
+      {
+        "slug": "kyrgyzstan",
+        "name": "Kyrgyzstan",
+        "n": 61,
+        "url": "https://perfectnations.com/blueprints/kyrgyzstan/",
+        "top": "First sovereign Eurobond",
+        "amount": "$700M",
+        "money": true
+      },
+      {
+        "slug": "palestine",
+        "name": "Palestine",
+        "n": 61,
+        "url": "https://perfectnations.com/blueprints/state-of-palestine/",
+        "top": "Flash Appeal for the Occupied Palestinian Territory 2026",
+        "amount": "$4.06B",
+        "money": true
+      },
+      {
+        "slug": "serbia",
+        "name": "Serbia",
+        "n": 60,
+        "url": "https://perfectnations.com/blueprints/serbia/",
+        "top": "Twelve-year green Eurobond",
+        "amount": "€900M",
+        "money": true
+      },
+      {
+        "slug": "guatemala",
+        "name": "Guatemala",
+        "n": 59,
+        "url": "https://perfectnations.com/blueprints/guatemala/",
+        "top": "Treasury bonds in the international market, maturing 2039",
+        "amount": "$800M",
+        "money": true
+      },
+      {
+        "slug": "mozambique",
+        "name": "Mozambique",
+        "n": 57,
+        "url": "https://perfectnations.com/blueprints/mozambique/",
+        "top": "Agribusiness Value Chains Development Program",
+        "amount": "$250M",
+        "money": true
+      },
+      {
+        "slug": "angola",
+        "name": "Angola",
+        "n": 54,
+        "url": "https://perfectnations.com/blueprints/angola/",
+        "top": "Eurobond, dual tranche",
+        "amount": "$1.5B",
+        "money": true
+      },
+      {
+        "slug": "paraguay",
+        "name": "Paraguay",
+        "n": 54,
+        "url": "https://perfectnations.com/blueprints/paraguay/",
+        "top": "Twelve-year global bond in guaraníes, due 2038",
+        "amount": "$1bn",
+        "money": true
+      },
+      {
+        "slug": "madagascar",
+        "name": "Madagascar",
+        "n": 53,
+        "url": "https://perfectnations.com/blueprints/madagascar/",
+        "top": "Integrated Urban Development and Resilience Project for Jobs (PRODUIRE2)",
+        "amount": "$225M",
+        "money": true
+      },
+      {
+        "slug": "honduras",
+        "name": "Honduras",
+        "n": 52,
+        "url": "https://perfectnations.com/blueprints/honduras/",
+        "top": "Sovereign bond, 6.4% due July 2036",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "tajikistan",
+        "name": "Tajikistan",
+        "n": 52,
+        "url": "https://perfectnations.com/blueprints/tajikistan/",
+        "top": "Resilient Water Systems for All (RWS4All)",
+        "amount": "$61.6M",
+        "money": true
+      },
+      {
+        "slug": "bosnia-and-herzegovina",
+        "name": "Bosnia and Herzegovina",
+        "n": 50,
+        "url": "https://perfectnations.com/blueprints/bosnia-and-herzegovina/",
+        "top": "Eurobond of the Federation of Bosnia and Herzegovina",
+        "amount": "€800M",
+        "money": true
+      },
+      {
+        "slug": "poland",
+        "name": "Poland",
+        "n": 49,
+        "url": "https://perfectnations.com/blueprints/poland/",
+        "top": "Ten-year green bond in Swiss francs",
+        "amount": "CHF 200M",
+        "money": true
+      },
+      {
+        "slug": "malawi",
+        "name": "Malawi",
+        "n": 48,
+        "url": "https://perfectnations.com/blueprints/malawi/",
+        "top": "Integrated Social Protection for Resilience and Opportunity Project (INSPIRE-O)",
+        "amount": "$165.9M",
+        "money": true
+      },
+      {
+        "slug": "azerbaijan",
+        "name": "Azerbaijan",
+        "n": 47,
+        "url": "https://perfectnations.com/blueprints/azerbaijan/",
+        "top": "Azerbaijan Scaling-Up Renewable Energy Project (AZURE)",
+        "amount": "$173.5M",
+        "money": true
+      },
+      {
+        "slug": "mali",
+        "name": "Mali",
+        "n": 47,
+        "url": "https://perfectnations.com/blueprints/mali/",
+        "top": "Mining-backed infrastructure fund",
+        "amount": "$800M",
+        "money": true
+      },
+      {
+        "slug": "burkina-faso",
+        "name": "Burkina Faso",
+        "n": 46,
+        "url": "https://perfectnations.com/blueprints/burkina-faso/",
+        "top": "Diaspora Bonds 2026",
+        "amount": "FCFA 151.5bn",
+        "money": true
+      },
+      {
+        "slug": "myanmar",
+        "name": "Myanmar",
+        "n": 46,
+        "url": "https://perfectnations.com/blueprints/myanmar/",
+        "top": "EU humanitarian aid for Myanmar, 2026",
+        "amount": "€38.6M",
+        "money": true
+      },
+      {
+        "slug": "moldova",
+        "name": "Moldova",
+        "n": 45,
+        "url": "https://perfectnations.com/blueprints/moldova/",
+        "top": "Growth and Resilience Development Policy Loan",
+        "amount": "$250M",
+        "money": true
+      },
+      {
+        "slug": "sierra-leone",
+        "name": "Sierra Leone",
+        "n": 44,
+        "url": "https://perfectnations.com/blueprints/sierra-leone/",
+        "top": "Regional Distributed Access through Renewable Energy Solutions (Regional DARES), first phase",
+        "amount": "$60M",
+        "money": true
+      },
+      {
+        "slug": "dominican-republic",
+        "name": "Dominican Republic",
+        "n": 42,
+        "url": "https://perfectnations.com/blueprints/dominican-republic/",
+        "top": "Global bond due 2039, with a repurchase of bonds due 2027",
+        "amount": "$1.6bn",
+        "money": true
+      },
+      {
+        "slug": "panama",
+        "name": "Panama",
+        "n": 42,
+        "url": "https://perfectnations.com/blueprints/panama/",
+        "top": "Global Bonds due 2034 and 2038, with a repurchase of nine Global Bonds",
+        "amount": "$2.98bn",
+        "money": true
+      },
+      {
+        "slug": "costa-rica",
+        "name": "Costa Rica",
+        "n": 41,
+        "url": "https://perfectnations.com/blueprints/costa-rica/",
+        "top": "First Fiscal Management and Green Growth Development Policy Loan",
+        "amount": "$300M",
+        "money": true
+      },
+      {
+        "slug": "iraq",
+        "name": "Iraq",
+        "n": 41,
+        "url": "https://perfectnations.com/blueprints/iraq/",
+        "top": "Economic stimulus financing package",
+        "amount": "IQD 3.5trn",
+        "money": true
+      },
+      {
+        "slug": "lebanon",
+        "name": "Lebanon",
+        "n": 41,
+        "url": "https://perfectnations.com/blueprints/lebanon/",
+        "top": "Revised Flash Appeal for Lebanon, March to August 2026",
+        "amount": "$639.9M",
+        "money": true
+      },
+      {
+        "slug": "mauritania",
+        "name": "Mauritania",
+        "n": 41,
+        "url": "https://perfectnations.com/blueprints/mauritania/",
+        "top": "Resilience and Productive Safety Nets Program",
+        "amount": "$30M",
+        "money": true
+      },
+      {
+        "slug": "albania",
+        "name": "Albania",
+        "n": 40,
+        "url": "https://perfectnations.com/blueprints/albania/",
+        "top": "Eurobond due 2035",
+        "amount": "€650M",
+        "money": true
+      },
+      {
+        "slug": "benin",
+        "name": "Benin",
+        "n": 39,
+        "url": "https://perfectnations.com/blueprints/benin/",
+        "top": "International bank financing with an African Development Fund guarantee",
+        "amount": "€500M",
+        "money": true
+      },
+      {
+        "slug": "guinea",
+        "name": "Guinea",
+        "n": 38,
+        "url": "https://perfectnations.com/blueprints/guinea/",
+        "top": "Extended Credit Facility and Extended Fund Facility, 38 months",
+        "amount": "SDR 310.59M",
+        "money": true
+      },
+      {
+        "slug": "liberia",
+        "name": "Liberia",
+        "n": 38,
+        "url": "https://perfectnations.com/blueprints/liberia/",
+        "top": "Resilience and Sustainability Facility",
+        "amount": "SDR 193.8M",
+        "money": true
+      },
+      {
+        "slug": "barbados",
+        "name": "Barbados",
+        "n": 37,
+        "url": "https://perfectnations.com/blueprints/barbados/",
+        "top": "Global Bond with Climate Resilient Debt Clauses",
+        "amount": "$500M",
+        "money": true
+      },
+      {
+        "slug": "united-states",
+        "name": "United States",
+        "n": 37,
+        "url": "https://perfectnations.com/blueprints/united-states/",
+        "top": "Section 32 food purchase for food banks (October 2026)",
+        "amount": "$472.5M",
+        "money": true
+      },
+      {
+        "slug": "france",
+        "name": "France",
+        "n": 36,
+        "url": "https://perfectnations.com/blueprints/france/",
+        "top": "Caisse des Dépôts sustainable bond, 2031",
+        "amount": "€1bn",
+        "money": true
+      },
+      {
+        "slug": "montenegro",
+        "name": "Montenegro",
+        "n": 36,
+        "url": "https://perfectnations.com/blueprints/montenegro/",
+        "top": "Seven-year Eurobond (4.875%)",
+        "amount": "€850M",
+        "money": true
+      },
+      {
+        "slug": "togo",
+        "name": "Togo",
+        "n": 36,
+        "url": "https://perfectnations.com/blueprints/togo/",
+        "top": "Five-year Treasury bond on the regional market (UMOA-Titres)",
+        "amount": "XOF 44bn",
+        "money": true
+      },
+      {
+        "slug": "laos",
+        "name": "Laos",
+        "n": 35,
+        "url": "https://perfectnations.com/blueprints/laos/",
+        "top": "US$500 million 9.625% notes due 2032",
+        "amount": "$500M",
+        "money": true
+      },
+      {
+        "slug": "papua-new-guinea",
+        "name": "Papua New Guinea",
+        "n": 35,
+        "url": "https://perfectnations.com/blueprints/papua-new-guinea/",
+        "top": "2026 Supplementary Budget",
+        "amount": "K32,245M",
+        "money": true
+      },
+      {
+        "slug": "haiti",
+        "name": "Haiti",
+        "n": 33,
+        "url": "https://perfectnations.com/blueprints/haiti/",
+        "top": "Humanitarian Response Plan 2026",
+        "amount": "$880M",
+        "money": true
+      },
+      {
+        "slug": "north-macedonia",
+        "name": "North Macedonia",
+        "n": 33,
+        "url": "https://perfectnations.com/blueprints/north-macedonia/",
+        "top": "Tenth Eurobond, two tranches",
+        "amount": "€1bn",
+        "money": true
+      },
+      {
+        "slug": "republic-of-congo",
+        "name": "Republic of the Congo",
+        "n": 33,
+        "url": "https://perfectnations.com/blueprints/republic-of-congo/",
+        "top": "Eurobond, 9.5% amortizing notes due 2036",
+        "amount": "$850M",
+        "money": true
+      },
+      {
+        "slug": "chad",
+        "name": "Chad",
+        "n": 32,
+        "url": "https://perfectnations.com/blueprints/chad/",
+        "top": "Water Security and Resilience Support Project (PASER)",
+        "amount": "$160M",
+        "money": true
+      },
+      {
+        "slug": "jamaica",
+        "name": "Jamaica",
+        "n": 32,
+        "url": "https://perfectnations.com/blueprints/jamaica/",
+        "top": "International bond due 2037",
+        "amount": "$1B",
+        "money": true
+      },
+      {
+        "slug": "saudi-arabia",
+        "name": "Saudi Arabia",
+        "n": 32,
+        "url": "https://perfectnations.com/blueprints/saudi-arabia/",
+        "top": "International sukuk, five and ten years",
+        "amount": "$3.25bn",
+        "money": true
+      },
+      {
+        "slug": "netherlands",
+        "name": "Netherlands",
+        "n": 31,
+        "url": "https://perfectnations.com/blueprints/netherlands/",
+        "top": "New 20-year Dutch State Loan, DSL 2048",
+        "amount": "€5.99bn",
+        "money": true
+      },
+      {
+        "slug": "uruguay",
+        "name": "Uruguay",
+        "n": 31,
+        "url": "https://perfectnations.com/blueprints/uruguay/",
+        "top": "Nominal peso and US dollar bonds",
+        "amount": "$1.7bn",
+        "money": true
+      },
+      {
+        "slug": "belarus",
+        "name": "Belarus",
+        "n": 30,
+        "url": "https://perfectnations.com/blueprints/belarus/",
+        "top": "Government bonds in Belarusian rubles, issue 399",
+        "amount": "BYN 150M",
+        "money": true
+      },
+      {
+        "slug": "gabon",
+        "name": "Gabon",
+        "n": 30,
+        "url": "https://perfectnations.com/blueprints/gabon/",
+        "top": "Eurobond due 2034",
+        "amount": "$580M",
+        "money": true
+      },
+      {
+        "slug": "portugal",
+        "name": "Portugal",
+        "n": 30,
+        "url": "https://perfectnations.com/blueprints/portugal/",
+        "top": "IFRRU 2030 rental housing line",
+        "amount": "€300M",
+        "money": true
+      },
+      {
+        "slug": "bhutan",
+        "name": "Bhutan",
+        "n": 29,
+        "url": "https://perfectnations.com/blueprints/bhutan/",
+        "top": "Bhutan Livable and Resilient Cities Project (FP315)",
+        "amount": "$28M",
+        "money": true
+      },
+      {
+        "slug": "botswana",
+        "name": "Botswana",
+        "n": 29,
+        "url": "https://perfectnations.com/blueprints/botswana/",
+        "top": "Government Bond Issuance Programme, ceiling raised",
+        "amount": "P85bn",
+        "money": true
+      },
+      {
+        "slug": "denmark",
+        "name": "Denmark",
+        "n": 29,
+        "url": "https://perfectnations.com/blueprints/denmark/",
+        "top": "Green government bond under the European Green Bond Standard (DGB 2.25% 2035G)",
+        "amount": "DKK 7bn",
+        "money": true
+      },
+      {
+        "slug": "afghanistan",
+        "name": "Afghanistan",
+        "n": 27,
+        "url": "https://perfectnations.com/blueprints/afghanistan/",
+        "top": "CERF allocation for underfunded emergencies, 2026",
+        "amount": "$18M",
+        "money": true
+      },
+      {
+        "slug": "burundi",
+        "name": "Burundi",
+        "n": 27,
+        "url": "https://perfectnations.com/blueprints/burundi/",
+        "top": "Burundi Integrated Community Development Project, 2026 financing",
+        "amount": "$52M",
+        "money": true
+      },
+      {
+        "slug": "germany",
+        "name": "Germany",
+        "n": 27,
+        "url": "https://perfectnations.com/blueprints/germany/",
+        "top": "Efficiency House 55 funding for new homes (Klimafreundlicher Neubau)",
+        "amount": "€6bn",
+        "money": true
+      },
+      {
+        "slug": "nicaragua",
+        "name": "Nicaragua",
+        "n": 26,
+        "url": "https://perfectnations.com/blueprints/nicaragua/",
+        "top": "El Tortuguero–La Esperanza Rural Electricity Transmission Project",
+        "amount": "$20.5M",
+        "money": true
+      },
+      {
+        "slug": "niger",
+        "name": "Niger",
+        "n": 26,
+        "url": "https://perfectnations.com/blueprints/niger/",
+        "top": "New 38-month Extended Credit Facility",
+        "amount": "$203M",
+        "money": true
+      },
+      {
+        "slug": "bolivia",
+        "name": "Bolivia",
+        "n": 25,
+        "url": "https://perfectnations.com/blueprints/bolivia/",
+        "top": "International sovereign bond",
+        "amount": "$1B",
+        "money": true
+      },
+      {
+        "slug": "croatia",
+        "name": "Croatia",
+        "n": 25,
+        "url": "https://perfectnations.com/blueprints/croatia/",
+        "top": "Disaster Preparedness and Resilience Development Policy Loan with a Catastrophe Deferred Drawdown Option",
+        "amount": "€100M",
+        "money": true
+      },
+      {
+        "slug": "japan",
+        "name": "Japan",
+        "n": 25,
+        "url": "https://perfectnations.com/blueprints/japan/",
+        "top": "JASSO social bonds, fiscal 2026",
+        "amount": "¥90bn",
+        "money": true
+      },
+      {
+        "slug": "malaysia",
+        "name": "Malaysia",
+        "n": 25,
+        "url": "https://perfectnations.com/blueprints/malaysia/",
+        "top": "Global sukuk, July 2026",
+        "amount": "$1.5bn",
+        "money": true
+      },
+      {
+        "slug": "cabo-verde",
+        "name": "Cabo Verde",
+        "n": 24,
+        "url": "https://perfectnations.com/blueprints/cabo-verde/",
+        "top": "Extended Credit Facility",
+        "amount": "$71.6M",
+        "money": true
+      },
+      {
+        "slug": "australia",
+        "name": "Australia",
+        "n": 23,
+        "url": "https://perfectnations.com/blueprints/australia/",
+        "top": "Distribution Connected Accelerator Program, with Infradebt",
+        "amount": "A$100M",
+        "money": true
+      },
+      {
+        "slug": "belize",
+        "name": "Belize",
+        "n": 23,
+        "url": "https://perfectnations.com/blueprints/belize/",
+        "top": "Climate Actions for Building Resilience in Coastal Communities (CABRIC) in the Caribbean (FP325)",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "central-african-republic",
+        "name": "Central African Republic",
+        "n": 23,
+        "url": "https://perfectnations.com/blueprints/central-african-republic/",
+        "top": "Treasury bills and bonds on the regional market, 2025",
+        "amount": "FCFA 166.5bn",
+        "money": true
+      },
+      {
+        "slug": "lesotho",
+        "name": "Lesotho",
+        "n": 23,
+        "url": "https://perfectnations.com/blueprints/lesotho/",
+        "top": "Government of Lesotho bonds, 2026/27 issuance calendar",
+        "amount": "M1.5bn",
+        "money": true
+      },
+      {
+        "slug": "canada",
+        "name": "Canada",
+        "n": 22,
+        "url": "https://perfectnations.com/blueprints/canada/",
+        "top": "Budget 2026: supportive and transitional homes through Build Canada Homes",
+        "amount": "C$10bn",
+        "money": true
+      },
+      {
+        "slug": "mauritius",
+        "name": "Mauritius",
+        "n": 22,
+        "url": "https://perfectnations.com/blueprints/mauritius/",
+        "top": "Rodrigues Airport Project",
+        "amount": "$184M",
+        "money": true
+      },
+      {
+        "slug": "seychelles",
+        "name": "Seychelles",
+        "n": 22,
+        "url": "https://perfectnations.com/blueprints/seychelles/",
+        "top": "Green Energy Incentive Scheme",
+        "amount": "SCR 12M",
+        "money": true
+      },
+      {
+        "slug": "solomon-islands",
+        "name": "Solomon Islands",
+        "n": 22,
+        "url": "https://perfectnations.com/blueprints/solomon-islands/",
+        "top": "New Zealand, early recovery after Tropical Cyclone Maila",
+        "amount": "NZ$750K",
+        "money": true
+      },
+      {
+        "slug": "bulgaria",
+        "name": "Bulgaria",
+        "n": 21,
+        "url": "https://perfectnations.com/blueprints/bulgaria/",
+        "top": "Reopening of three euro bonds due 2032, 2038 and 2045",
+        "amount": "€2.5bn",
+        "money": true
+      },
+      {
+        "slug": "maldives",
+        "name": "Maldives",
+        "n": 21,
+        "url": "https://perfectnations.com/blueprints/maldives/",
+        "top": "Sovereign sukuk, repaid in full",
+        "amount": "$500M",
+        "money": true
+      },
+      {
+        "slug": "somalia",
+        "name": "Somalia",
+        "n": 21,
+        "url": "https://perfectnations.com/blueprints/somalia/",
+        "top": "Humanitarian Needs and Response Plan 2026",
+        "amount": "$852M",
+        "money": true
+      },
+      {
+        "slug": "dominica",
+        "name": "Dominica",
+        "n": 20,
+        "url": "https://perfectnations.com/blueprints/dominica/",
+        "top": "Second Strengthening Fiscal and Climate Resilience Programmatic Development Policy Credit",
+        "amount": "$25M",
+        "money": true
+      },
+      {
+        "slug": "fiji",
+        "name": "Fiji",
+        "n": 20,
+        "url": "https://perfectnations.com/blueprints/fiji/",
+        "top": "Sovereign blue bond",
+        "amount": "FJD 20M",
+        "money": true
+      },
+      {
+        "slug": "greece",
+        "name": "Greece",
+        "n": 20,
+        "url": "https://perfectnations.com/blueprints/greece/",
+        "top": "Dodecanese interconnection, phase 1: EU grant",
+        "amount": "€228.9M",
+        "money": true
+      },
+      {
+        "slug": "gambia",
+        "name": "The Gambia",
+        "n": 20,
+        "url": "https://perfectnations.com/blueprints/gambia/",
+        "top": "Extended Credit Facility",
+        "amount": "SDR 87.08M",
+        "money": true
+      },
+      {
+        "slug": "grenada",
+        "name": "Grenada",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/grenada/",
+        "top": "2-year Treasury note (GDN170228), Regional Government Securities Market",
+        "amount": "EC$10M",
+        "money": true
+      },
+      {
+        "slug": "marshall-islands",
+        "name": "Marshall Islands",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/marshall-islands/",
+        "top": "Trust Fund for the People of the Marshall Islands",
+        "amount": "$1.77bn",
+        "money": true
+      },
+      {
+        "slug": "oman",
+        "name": "Oman",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/oman/",
+        "top": "Government Development Bonds and domestic sovereign sukuk, 2026 borrowing plan",
+        "amount": "RO 850M",
+        "money": true
+      },
+      {
+        "slug": "united-arab-emirates",
+        "name": "United Arab Emirates",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/united-arab-emirates/",
+        "top": "Federal Treasury Bonds and Islamic Treasury Sukuk, 2026 calendar",
+        "amount": "AED 11.15bn",
+        "money": true
+      },
+      {
+        "slug": "zimbabwe",
+        "name": "Zimbabwe",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/zimbabwe/",
+        "top": "African Risk Capacity sovereign drought insurance policy",
+        "amount": "$3.4M",
+        "money": true
+      },
+      {
+        "slug": "guyana",
+        "name": "Guyana",
+        "n": 18,
+        "url": "https://perfectnations.com/blueprints/guyana/",
+        "top": "Natural Resource Fund transfer to Budget 2026",
+        "amount": "G$495bn",
+        "money": true
+      },
+      {
+        "slug": "latvia",
+        "name": "Latvia",
+        "n": 18,
+        "url": "https://perfectnations.com/blueprints/latvia/",
+        "top": "Sustainability bond due 2033",
+        "amount": "€1bn",
+        "money": true
+      },
+      {
+        "slug": "singapore",
+        "name": "Singapore",
+        "n": 18,
+        "url": "https://perfectnations.com/blueprints/singapore/",
+        "top": "Green SGS (Infrastructure), August 2046",
+        "amount": "S$2.6bn",
+        "money": true
+      },
+      {
+        "slug": "syria",
+        "name": "Syria",
+        "n": 18,
+        "url": "https://perfectnations.com/blueprints/syria/",
+        "top": "Humanitarian Needs and Response Plan 2026",
+        "amount": "$2.92bn",
+        "money": true
+      },
+      {
+        "slug": "belgium",
+        "name": "Belgium",
+        "n": 17,
+        "url": "https://perfectnations.com/blueprints/belgium/",
+        "top": "Green OLOs, 2025",
+        "amount": "€2.7bn",
+        "money": true
+      },
+      {
+        "slug": "eswatini",
+        "name": "Eswatini",
+        "n": 17,
+        "url": "https://perfectnations.com/blueprints/eswatini/",
+        "top": "Government bonds on the Johannesburg Stock Exchange",
+        "amount": "R784M",
+        "money": true
+      },
+      {
+        "slug": "suriname",
+        "name": "Suriname",
+        "n": 17,
+        "url": "https://perfectnations.com/blueprints/suriname/",
+        "top": "Follow-on 8.50% dollar bond due 2035",
+        "amount": "$265M",
+        "money": true
+      },
+      {
+        "slug": "algeria",
+        "name": "Algeria",
+        "n": 16,
+        "url": "https://perfectnations.com/blueprints/algeria/",
+        "top": "Sovereign sukuk, first issue",
+        "amount": "DZD 296.65bn",
+        "money": true
+      },
+      {
+        "slug": "namibia",
+        "name": "Namibia",
+        "n": 16,
+        "url": "https://perfectnations.com/blueprints/namibia/",
+        "top": "Eurobond, redeemed",
+        "amount": "$750M",
+        "money": true
+      },
+      {
+        "slug": "timor-leste",
+        "name": "Timor-Leste",
+        "n": 16,
+        "url": "https://perfectnations.com/blueprints/timor-leste/",
+        "top": "Petroleum Fund of Timor-Leste",
+        "amount": "$18.43bn",
+        "money": true
+      },
+      {
+        "slug": "yemen",
+        "name": "Yemen",
+        "n": 16,
+        "url": "https://perfectnations.com/blueprints/yemen/",
+        "top": "EU humanitarian funding for Yemen, 2026",
+        "amount": "€110M",
+        "money": true
+      },
+      {
+        "slug": "bahamas",
+        "name": "Bahamas",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/bahamas/",
+        "top": "International bond, 11 years, 2025",
+        "amount": "$1.067bn",
+        "money": true
+      },
+      {
+        "slug": "kiribati",
+        "name": "Kiribati",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/kiribati/",
+        "top": "Revenue Equalization Reserve Fund",
+        "amount": "A$1,677M",
+        "money": true
+      },
+      {
+        "slug": "south-sudan",
+        "name": "South Sudan",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/south-sudan/",
+        "top": "Humanitarian Needs and Response Plan 2026",
+        "amount": "$1.46B",
+        "money": true
+      },
+      {
+        "slug": "vanuatu",
+        "name": "Vanuatu",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/vanuatu/",
+        "top": "Australia, earthquake humanitarian and recovery assistance",
+        "amount": "A$28M",
+        "money": true
+      },
+      {
+        "slug": "finland",
+        "name": "Finland",
+        "n": 14,
+        "url": "https://perfectnations.com/blueprints/finland/",
+        "top": "Recovery and resilience plan",
+        "amount": "€1.95bn",
+        "money": true
+      },
+      {
+        "slug": "hungary",
+        "name": "Hungary",
+        "n": 14,
+        "url": "https://perfectnations.com/blueprints/hungary/",
+        "top": "US dollar bond tap, 10-year series",
+        "amount": "$1.2bn",
+        "money": true
+      },
+      {
+        "slug": "ireland",
+        "name": "Ireland",
+        "n": 14,
+        "url": "https://perfectnations.com/blueprints/ireland/",
+        "top": "Water and wastewater funding for housing growth",
+        "amount": "€2bn",
+        "money": true
+      },
+      {
+        "slug": "spain",
+        "name": "Spain",
+        "n": 14,
+        "url": "https://perfectnations.com/blueprints/spain/",
+        "top": "Grants for affordable rental homes, CASA 47 concessions",
+        "amount": "€201.7M",
+        "money": true
+      },
+      {
+        "slug": "antigua-and-barbuda",
+        "name": "Antigua and Barbuda",
+        "n": 13,
+        "url": "https://perfectnations.com/blueprints/antigua-and-barbuda/",
+        "top": "Multi-country Project Advancing Early Warnings for All (FP258)",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "comoros",
+        "name": "Comoros",
+        "n": 13,
+        "url": "https://perfectnations.com/blueprints/comoros/",
+        "top": "Shock Responsive and Resilient Social Safety Net Project",
+        "amount": "$11M",
+        "money": true
+      },
+      {
+        "slug": "sweden",
+        "name": "Sweden",
+        "n": 13,
+        "url": "https://perfectnations.com/blueprints/sweden/",
+        "top": "Kommuninvest social sustainability loans, 2025",
+        "amount": "SEK 7bn",
+        "money": true
+      },
+      {
+        "slug": "czechia",
+        "name": "Czechia",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/czechia/",
+        "top": "Social government bonds, first issue",
+        "amount": "CZK 13.9bn",
+        "money": true
+      },
+      {
+        "slug": "djibouti",
+        "name": "Djibouti",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/djibouti/",
+        "top": "Horn of Africa Initiative: Djibouti Regional Economic Corridor",
+        "amount": "$45M",
+        "money": true
+      },
+      {
+        "slug": "iceland",
+        "name": "Iceland",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/iceland/",
+        "top": "Landsvirkjun green bonds, US private placement, 2026",
+        "amount": "$220M",
+        "money": true
+      },
+      {
+        "slug": "lithuania",
+        "name": "Lithuania",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/lithuania/",
+        "top": "Green securitisation of renovation loans (Vytis Reno Loans)",
+        "amount": "€112M",
+        "money": true
+      },
+      {
+        "slug": "sao-tome-and-principe",
+        "name": "São Tomé and Príncipe",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/",
+        "top": "Youth Employment Opportunities Project",
+        "amount": "$21M",
+        "money": true
+      },
+      {
+        "slug": "tuvalu",
+        "name": "Tuvalu",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/tuvalu/",
+        "top": "Regional Programmatic Approach on Climate Action (FP318)",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "austria",
+        "name": "Austria",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/austria/",
+        "top": "Green federal financing, 2025",
+        "amount": "€6.1bn",
+        "money": true
+      },
+      {
+        "slug": "cyprus",
+        "name": "Cyprus",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/cyprus/",
+        "top": "Inaugural sustainable bond, ten years",
+        "amount": "€1bn",
+        "money": true
+      },
+      {
+        "slug": "micronesia",
+        "name": "Micronesia",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/micronesia/",
+        "top": "Compact Trust Fund of the Federated States of Micronesia",
+        "amount": "$1.98bn",
+        "money": true
+      },
+      {
+        "slug": "saint-lucia",
+        "name": "Saint Lucia",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/saint-lucia/",
+        "top": "Eight-year Government bond (LCG080834), Regional Government Securities Market",
+        "amount": "EC$47.3M",
+        "money": true
+      },
+      {
+        "slug": "trinidad-and-tobago",
+        "name": "Trinidad and Tobago",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/trinidad-and-tobago/",
+        "top": "Sovereign bond due 2038",
+        "amount": "$800M",
+        "money": true
+      },
+      {
+        "slug": "equatorial-guinea",
+        "name": "Equatorial Guinea",
+        "n": 10,
+        "url": "https://perfectnations.com/blueprints/equatorial-guinea/",
+        "top": "First Biennial Transparency Report and Second National Communication",
+        "amount": "$1.23M",
+        "money": true
+      },
+      {
+        "slug": "estonia",
+        "name": "Estonia",
+        "n": 10,
+        "url": "https://perfectnations.com/blueprints/estonia/",
+        "top": "Recovery and resilience plan",
+        "amount": "€953M",
+        "money": true
+      },
+      {
+        "slug": "south-korea",
+        "name": "South Korea",
+        "n": 10,
+        "url": "https://perfectnations.com/blueprints/south-korea/",
+        "top": "Social covered bond, Korea Housing Finance Corporation",
+        "amount": "€800M",
+        "money": true
+      },
+      {
+        "slug": "sudan",
+        "name": "Sudan",
+        "n": 10,
+        "url": "https://perfectnations.com/blueprints/sudan/",
+        "top": "Humanitarian Needs and Response Plan 2026",
+        "amount": "$2.9bn",
+        "money": true
+      },
+      {
+        "slug": "italy",
+        "name": "Italy",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/italy/",
+        "top": "CDP social bond, February 2034",
+        "amount": "€750M",
+        "money": true
+      },
+      {
+        "slug": "monaco",
+        "name": "Monaco",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/monaco/",
+        "top": "General primitive budget, 2027",
+        "amount": "€2.34bn",
+        "money": true
+      },
+      {
+        "slug": "nauru",
+        "name": "Nauru",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/nauru/",
+        "top": "Intergenerational Trust Fund for the People of the Republic of Nauru",
+        "amount": "A$412M",
+        "money": true
+      },
+      {
+        "slug": "palau",
+        "name": "Palau",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/palau/",
+        "top": "Regional Programmatic Approach on Climate Action (FP318)",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "saint-vincent-and-the-grenadines",
+        "name": "Saint Vincent and the Grenadines",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/",
+        "top": "Hurricane Beryl response plan, Grenada and Saint Vincent and the Grenadines",
+        "amount": "$4M",
+        "money": true
+      },
+      {
+        "slug": "samoa",
+        "name": "Samoa",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/samoa/",
+        "top": "Regional Programmatic Approach on Climate Action (FP318)",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "slovakia",
+        "name": "Slovakia",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/slovakia/",
+        "top": "Loans for the social economy and social housing, SIH and Slovenská sporiteľňa",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "slovenia",
+        "name": "Slovenia",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/slovenia/",
+        "top": "Public rental housing construction, 2027 and 2028",
+        "amount": "€200M",
+        "money": true
+      },
+      {
+        "slug": "tonga",
+        "name": "Tonga",
+        "n": 9,
+        "url": "https://perfectnations.com/blueprints/tonga/",
+        "top": "Tonga First Growth and Jobs Development Policy Financing",
+        "amount": "$15M",
+        "money": true
+      },
+      {
+        "slug": "guinea-bissau",
+        "name": "Guinea-Bissau",
+        "n": 8,
+        "url": "https://perfectnations.com/blueprints/guinea-bissau/",
+        "top": "Treasury bills and bonds on the UMOA-Titres regional market",
+        "amount": "FCFA 12.5bn",
+        "money": true
+      },
+      {
+        "slug": "new-zealand",
+        "name": "New Zealand",
+        "n": 8,
+        "url": "https://perfectnations.com/blueprints/new-zealand/",
+        "top": "New Zealand Sovereign Green Bond Programme",
+        "amount": "NZ$9.93bn",
+        "money": true
+      },
+      {
+        "slug": "venezuela",
+        "name": "Venezuela",
+        "n": 7,
+        "url": "https://perfectnations.com/blueprints/venezuela/",
+        "top": "External bonds of the Republic and PDVSA: comprehensive debt restructuring",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "israel",
+        "name": "Israel",
+        "n": 6,
+        "url": "https://perfectnations.com/blueprints/israel/",
+        "top": "Western Galilee Desalination Plant",
+        "amount": "€150M",
+        "money": true
+      },
+      {
+        "slug": "luxembourg",
+        "name": "Luxembourg",
+        "n": 6,
+        "url": "https://perfectnations.com/blueprints/luxembourg/",
+        "top": "Ten-year DLT-native sovereign bond (3.70%)",
+        "amount": "€1.7bn",
+        "money": true
+      },
+      {
+        "slug": "malta",
+        "name": "Malta",
+        "n": 6,
+        "url": "https://perfectnations.com/blueprints/malta/",
+        "top": "Recovery and resilience plan",
+        "amount": "€328.2M",
+        "money": true
+      },
+      {
+        "slug": "switzerland",
+        "name": "Switzerland",
+        "n": 6,
+        "url": "https://perfectnations.com/blueprints/switzerland/",
+        "top": "Federal guarantees for non-profit housing bonds, 2027 to 2033",
+        "amount": "CHF 1.92bn",
+        "money": true
+      },
+      {
+        "slug": "bahrain",
+        "name": "Bahrain",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/bahrain/",
+        "top": "Long-term Ijara Murabaha Sukuk, Issue No. 2",
+        "amount": "BHD 200M",
+        "money": true
+      },
+      {
+        "slug": "brunei",
+        "name": "Brunei",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/brunei/",
+        "top": "Brunei Darussalam Government Sukuk Al-Ijarah",
+        "amount": "BND352M",
+        "money": true
+      },
+      {
+        "slug": "cuba",
+        "name": "Cuba",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/cuba/",
+        "top": "EU humanitarian aid for the Cuban population",
+        "amount": "€10M",
+        "money": true
+      },
+      {
+        "slug": "kuwait",
+        "name": "Kuwait",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/kuwait/",
+        "top": "Treasury bonds and public debt tawarruq, 7 years",
+        "amount": "KD 150M",
+        "money": true
+      },
+      {
+        "slug": "liechtenstein",
+        "name": "Liechtenstein",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/liechtenstein/",
+        "top": "School centre Unterland II, Ruggell",
+        "amount": "CHF 56.1M",
+        "money": true
+      },
+      {
+        "slug": "turkmenistan",
+        "name": "Turkmenistan",
+        "n": 5,
+        "url": "https://perfectnations.com/blueprints/turkmenistan/",
+        "top": "Procurement of health products for the control of infectious diseases, 2026–2027",
+        "amount": "$32M",
+        "money": true
+      },
+      {
+        "slug": "andorra",
+        "name": "Andorra",
+        "n": 4,
+        "url": "https://perfectnations.com/blueprints/andorra/",
+        "top": "Sustainable notes, three-year (2026)",
+        "amount": "€500M",
+        "money": true
+      },
+      {
+        "slug": "libya",
+        "name": "Libya",
+        "n": 4,
+        "url": "https://perfectnations.com/blueprints/libya/",
+        "top": "Unified state budget 2026",
+        "amount": "$30bn",
+        "money": true
+      },
+      {
+        "slug": "saint-kitts-and-nevis",
+        "name": "Saint Kitts and Nevis",
+        "n": 4,
+        "url": "https://perfectnations.com/blueprints/saint-kitts-and-nevis/",
+        "top": "Geothermal Energy Development Project, Nevis",
+        "amount": "$17M",
+        "money": true
+      },
+      {
+        "slug": "eritrea",
+        "name": "Eritrea",
+        "n": 3,
+        "url": "https://perfectnations.com/blueprints/eritrea/",
+        "top": "Promoting Sustainable Land Management to Achieve Land Degradation Neutrality",
+        "amount": "$8.4M",
+        "money": true
+      },
+      {
+        "slug": "north-korea",
+        "name": "North Korea",
+        "n": 3,
+        "url": "https://perfectnations.com/blueprints/north-korea/",
+        "top": "Vaccines for routine immunisation, 2025",
+        "amount": "",
+        "money": false
+      },
+      {
+        "slug": "norway",
+        "name": "Norway",
+        "n": 3,
+        "url": "https://perfectnations.com/blueprints/norway/",
+        "top": "Government Pension Fund Global",
+        "amount": "NOK 22,014bn",
+        "money": false
+      },
+      {
+        "slug": "qatar",
+        "name": "Qatar",
+        "n": 3,
+        "url": "https://perfectnations.com/blueprints/qatar/",
+        "top": "Dual-tranche dollar bonds",
+        "amount": "$3bn",
+        "money": true
+      },
+      {
+        "slug": "iran",
+        "name": "Iran",
+        "n": 2,
+        "url": "https://perfectnations.com/blueprints/iran/",
+        "top": "EU humanitarian aid for Iran, 2026",
+        "amount": "€12.5M",
+        "money": true
+      },
+      {
+        "slug": "holy-see",
+        "name": "Holy See",
+        "n": 1,
+        "url": "https://perfectnations.com/blueprints/holy-see/",
+        "top": "Agrivoltaic plant, Santa Maria di Galeria",
+        "amount": "",
+        "money": false
+      }
+    ],
+    "note": "Counts, never sums: the amounts are in many currencies. Every line is dated and sourced on its blueprint.",
+    "as_of": "2026-12-29T16:52Z"
+  },
+  "funders": {
+    "eyebrow": "Who finances the Living Line",
+    "title": "Fifteen sources of capital a nation can call on",
+    "lead": "From development banks to pension funds, from private equity to the diaspora: Perfect Nations prepares deals for each of them, checked against a nation’s blueprint.",
+    "families": [
+      {
+        "id": "public",
+        "name": "Public development capital",
+        "line": "Banks, funds and agencies owned by governments"
+      },
+      {
+        "id": "private",
+        "name": "Private and institutional capital",
+        "line": "Markets, investors and companies"
+      },
+      {
+        "id": "catalytic",
+        "name": "Catalytic and community capital",
+        "line": "Capital that takes the first risk or comes from home"
+      }
+    ],
+    "items": [
+      {
+        "id": "mdb",
+        "family": "public",
+        "name": "Multilateral development banks",
+        "kind": "Ten banks that report their climate finance together",
+        "names": "AfDB · ADB · AIIB · CEB · EBRD · EIB · IDB Group · IsDB · NDB · World Bank Group",
+        "figure": "~$163 billion",
+        "label": "in climate finance in 2025, almost $103 billion of it in low- and middle-income economies",
+        "short": "climate finance, 2025",
+        "source": "EIB, 2025 Joint Summary Report on MDBs’ Climate Finance, July 2026",
+        "url": "https://www.eib.org/en/publications/20260117-2025-joint-summary-report-on-mdbs-climate-finance"
+      },
+      {
+        "id": "fic",
+        "name": "Public development banks",
+        "kind": "Finance in Common, the coalition of every public development bank",
+        "figure": "~$23 trillion",
+        "label": "in total assets, 544 public development banks, 2024",
+        "short": "public development bank assets",
+        "source": "Finance in Common, Two Pagers 2026",
+        "url": "https://financeincommon.org/sites/default/files/2026-03/TWO%20PAGERS-%20Digital%20Version_2026.pdf",
+        "family": "public"
+      },
+      {
+        "id": "idfc",
+        "name": "National and regional development banks",
+        "kind": "International Development Finance Club: 27 banks",
+        "figure": "Over $4 trillion",
+        "label": "in combined assets",
+        "short": "combined assets",
+        "source": "IDFC Green Finance Mapping 2026, Climate Policy Initiative",
+        "url": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/10/IDFC-GFM-2026-Full-Report-1.pdf",
+        "family": "public"
+      },
+      {
+        "id": "edfi",
+        "family": "public",
+        "name": "Development finance institutions",
+        "kind": "European Development Finance Institutions: 15 bilateral DFIs",
+        "figure": "€59.9 billion",
+        "label": "aggregate portfolio across 7,556 investments, 2024",
+        "short": "portfolio, 2024",
+        "source": "EDFI",
+        "url": "https://edfi.eu/"
+      },
+      {
+        "id": "eca",
+        "family": "public",
+        "name": "Export credit agencies and investment insurers",
+        "kind": "The Berne Union: official export credit agencies, multilateral insurers and private underwriters",
+        "figure": "$231 billion",
+        "label": "of new medium- and long-term cover in 2025, within $3.7 trillion of trade supported",
+        "short": "medium- and long-term cover, 2025",
+        "source": "Berne Union, Industry trends 2025, June 2026",
+        "url": "https://berneunion.org/Stub/Display/396"
+      },
+      {
+        "id": "gcf",
+        "name": "Climate funds",
+        "kind": "Green Climate Fund, the world’s climate fund for developing countries",
+        "figure": "$20.4 billion",
+        "label": "committed to 359 projects in 135 countries",
+        "short": "committed to 359 projects",
+        "source": "GCF, status of resources, 30 June 2026",
+        "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-10/9-status-gcf-resources-pipeline-and-portfolio-performance-gcf-b46-inf10.pdf",
+        "family": "public"
+      },
+      {
+        "id": "ib",
+        "family": "private",
+        "name": "Investment banks and bond markets",
+        "kind": "The banks that arrange green, social and sustainability bonds, and the investors who buy them",
+        "figure": "$7.3 trillion",
+        "label": "of cumulative aligned green, social, sustainability and sustainability-linked debt recorded by the end of June 2026",
+        "short": "aligned GSS+ debt to June 2026",
+        "source": "Climate Bonds Initiative, Sustainable Debt Global State of the Market H1 2026, September 2026",
+        "url": "https://www.climatebonds.net/data-insights/publications/sustainable-global-state-market-h1-2026"
+      },
+      {
+        "id": "pe",
+        "family": "private",
+        "name": "Private equity and private credit",
+        "kind": "Global Private Capital Association: over 300 firms managing more than $2 trillion",
+        "figure": "$43.9 billion",
+        "label": "a record, invested in infrastructure across Asia, Latin America, Africa, Central and Eastern Europe and the Middle East in 2025",
+        "short": "into infrastructure, 2025",
+        "source": "GPCA, 2026 Industry Data and Analysis, February 2026",
+        "url": "https://www.globalprivatecapital.org/research/2026-industry-data-analysis/"
+      },
+      {
+        "id": "swf",
+        "family": "private",
+        "name": "Sovereign wealth funds",
+        "kind": "109 sovereign wealth funds",
+        "figure": "$15.1 trillion",
+        "label": "in assets under management, 2026",
+        "short": "under management",
+        "source": "IE University and ICEX-Invest in Spain, Sovereign Wealth Funds Report 2026",
+        "url": "https://www.ie.edu/university/news-events/news/sovereign-wealth-funds-surpass-15-trillion-assets-according-new-report-ie-university-icex-invest-spain/"
+      },
+      {
+        "id": "pension",
+        "family": "private",
+        "name": "Pension funds",
+        "kind": "The 22 largest pension markets",
+        "figure": "$68.3 trillion",
+        "label": "in pension assets at the end of 2025",
+        "short": "pension assets, 2025",
+        "source": "Thinking Ahead Institute, Global Pension Assets Study 2026",
+        "url": "https://www.thinkingaheadinstitute.org/research-papers/global-pension-assets-study-2026/"
+      },
+      {
+        "id": "corp",
+        "family": "private",
+        "name": "Corporate partners",
+        "kind": "Companies that invest across borders",
+        "figure": "$901 billion",
+        "label": "of foreign direct investment into developing economies in 2025",
+        "short": "FDI into developing economies, 2025",
+        "source": "UNCTAD, World Investment Report 2026, July 2026",
+        "url": "https://unctad.org/news/global-investment-rises-6-16-trillion-development-gains-remain-uneven"
+      },
+      {
+        "id": "giin",
+        "name": "Impact investors",
+        "kind": "Global Impact Investing Network: more than 3,000 organisations manage impact assets",
+        "figure": "$1.76 trillion",
+        "label": "in impact assets worldwide, an estimate, 2026",
+        "short": "impact assets, 2026",
+        "source": "GIIN, State and Size of the Impact Investing Market 2026, October 2026",
+        "url": "https://thegiin.org/publication/research/state-of-the-market-2026/",
+        "family": "catalytic"
+      },
+      {
+        "id": "conv",
+        "family": "catalytic",
+        "name": "Blended finance",
+        "kind": "Convergence, the global network for blended finance",
+        "figure": "$249 billion",
+        "label": "across 1,350 blended finance deals on its database",
+        "short": "across 1,350 deals",
+        "source": "Convergence, State of Blended Finance 2025, May 2025",
+        "url": "https://www.convergence.finance/news/urVUbSe6NepM9Gzo9KDdt/view"
+      },
+      {
+        "id": "phil",
+        "family": "catalytic",
+        "name": "Philanthropic foundations",
+        "kind": "Private foundations giving for development",
+        "figure": "$68.2 billion",
+        "label": "for development across 2020 to 2023",
+        "short": "for development, 2020 to 2023",
+        "source": "OECD, Private Philanthropy for Development, Third Edition, March 2026",
+        "url": "https://www.oecd.org/en/publications/private-philanthropy-for-development-third-edition_98e676c0-en/full-report/conclusions-and-way-forward_1742abe9.html"
+      },
+      {
+        "id": "diaspora",
+        "family": "catalytic",
+        "name": "The diaspora",
+        "kind": "Migrants who send money home, and can invest at home through diaspora bonds",
+        "figure": "$728.6 billion",
+        "label": "sent home to low- and middle-income countries in 2025",
+        "short": "sent home, 2025",
+        "source": "IFAD, September 2026",
+        "url": "https://www.ifad.org/en/w/news/remittances-nearly-doubled-in-a-decade-to-reach-us-729-billion-in-2025-new-ifad-report-finds"
+      }
+    ],
+    "note": "Named for reference only. No institution or network listed here is a partner of Perfect Nations or has endorsed its work. Figures measure different things (assets, portfolios, yearly flows) and are never added together.",
+    "button": {
+      "label": "For funders: request the deal pipeline",
+      "url": "https://perfectnations.com/for-funders/"
+    }
+  },
+  "close": {
+    "eyebrow": "The ReDesign Studio",
+    "title": "Which of these could your nation use?",
+    "lead": "Each blueprint answers instrument by instrument, in sequence, with the terms attached.",
+    "buttons": [
+      {
+        "label": "Start a conversation",
+        "url": "https://perfectnations.com/contact/?about=studio"
+      },
+      {
+        "label": "Next: Solutions",
+        "url": "https://perfectnations.com/state-of-nations/#sn-solutions",
+        "line": true
+      }
+    ]
+  }
+}

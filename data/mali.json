@@ -1,0 +1,769 @@
+{
+ "nation": "Mali",
+ "page_version": "1.0",
+ "updated": "2026-12-14",
+ "steward": {
+  "name": "Oumou Traoré",
+  "role": "Nation Steward of Mali"
+ },
+ "population": 25198821,
+ "hero": {
+  "lead": "A nation of 25.2 million whose revised mining code and resolved gold dispute set growth near 5.5% for 2026, with public debt of 41.9% of GDP.",
+  "stats": [
+   {
+    "value": "$800M",
+    "label": "Infrastructure a mining-backed fund could unlock"
+   },
+   {
+    "value": "41.9%",
+    "label": "Central government debt, share of GDP, 2025"
+   },
+   {
+    "value": "5.5%",
+    "label": "Growth expected, 2026"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From solar mini-grids to stored sunlight.",
+  "record": [
+   {
+    "value": "41.9%",
+    "money": false,
+    "text": "Total public debt of the central government, share of GDP, 2025 (estimate), down from 44.0% in 2024 and projected at 40.8% in 2026 (second review of the Staff-Monitored Program, July 2026)",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/fr/publications/cr/issues/2026/07/06/mali-second-review-under-the-staff-monitored-program-press-release-and-staff-report-577497"
+   },
+   {
+    "value": "$800M",
+    "money": true,
+    "text": "Infrastructure a mining-backed fund could unlock, from the 2023 mining code",
+    "source": "Mining Weekly, 2026",
+    "url": "https://www.miningweekly.com/article/mali-says-mining-backed-fund-could-unlock-up-to-800m-for-infrastructure-projects-2026-08-03"
+   },
+   {
+    "value": "$129M",
+    "money": true,
+    "text": "IMF Rapid Credit Facility, SDR 93.3 million (50% of quota), disbursed at once on approval on 16 April 2025, for urgent balance of payments needs after the floods",
+    "source": "IMF, 2025",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1mliea2025001-print-pdf.pdf"
+   },
+   {
+    "value": "5.5%",
+    "money": false,
+    "text": "Real growth expected to rebound to about 5.5% in 2026, after 4.9% projected for 2025; fiscal deficit projected by IMF staff at 2.4% of GDP in 2026 (July 2026)",
+    "source": "IMF, 2026",
+    "url": "https://www.imf.org/fr/publications/cr/issues/2026/07/06/mali-second-review-under-the-staff-monitored-program-press-release-and-staff-report-577497"
+   },
+   {
+    "value": "XOF 25bn",
+    "money": true,
+    "text": "BOAD financing for the 2025–2026 cotton campaign, approved March 2026: about 433,700 tonnes of seed cotton collected and ginned",
+    "source": "BOAD, 2026",
+    "url": "https://admin.boad.org/wp-content/uploads/2026/03/COMPRESS-CA-150-1.pdf"
+   }
+  ],
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Pipeline",
+    "tone": "pipeline",
+    "name": "Mining-backed infrastructure fund",
+    "detail": "Government of Mali · Announced August 2026",
+    "amount": "$800M",
+    "money": true,
+    "note": "Announced in August 2026, as reported by Mining Weekly",
+    "text": "A fund backed by mining revenue that, the Government says, could unlock up to $800 million for infrastructure projects. It would draw on the windfall from the 2023 mining code to build the roads, power and water behind the BASE standards.",
+    "by": [
+     "Government of Mali"
+    ],
+    "url": "https://www.miningweekly.com/article/mali-says-mining-backed-fund-could-unlock-up-to-800m-for-infrastructure-projects-2026-08-03"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Treasury bills and bonds on the regional market (UMOA-Titres)",
+    "detail": "State of Mali · Auction of 10 June 2026, value date 11 June 2026 · 364-day bills, 3-year and 5-year bonds",
+    "amount": "XOF 55bn",
+    "money": true,
+    "note": "XOF 50 billion offered; bids of XOF 88.76 billion; XOF 55 billion retained",
+    "text": "A public auction of Treasury securities by the State of Mali on the regional market of the West African Monetary Union, run by UMOA-Titres. Bids reached XOF 88.76 billion for XOF 50 billion offered, and XOF 55 billion was retained. It is borrowing in CFA francs, on the regional market.",
+    "by": [
+     "Government of Mali (Public Treasury)",
+     "UMOA-Titres"
+    ],
+    "url": "https://www.umoatitres.org/wp-content/uploads/2026/04/Compte-Rendu-ML-ES-10.06.2026.pdf"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Treasury bills and bonds on the regional market (UMOA-Titres)",
+    "detail": "Auction of 8 July 2026 · To finance the 2026 budget",
+    "amount": "XOF 60.3bn",
+    "money": true,
+    "note": "",
+    "text": "XOF 60.333 billion raised from investors across the West African monetary union.",
+    "by": [
+     "Public Treasury of Mali",
+     "UMOA-Titres"
+    ],
+    "url": "https://fr.allafrica.com/stories/202607090266.html"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Treasury bills and bonds on the regional market (UMOA-Titres)",
+    "detail": "Auction of 24 June 2026 · 50 billion offered · 3-year bonds at 6.00%, 5-year at 6.20%",
+    "amount": "XOF 55bn",
+    "money": true,
+    "note": "",
+    "text": "The second XOF 55 billion raised in June 2026 for the budget.",
+    "by": [
+     "Public Treasury of Mali",
+     "UMOA-Titres"
+    ],
+    "url": "https://fr.allafrica.com/stories/202606250699.html"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Emergency Access to Essential Services Project",
+    "detail": "World Bank (IDA) · Credit approved 26 March 2026 · health and education",
+    "amount": "$150M",
+    "money": true,
+    "note": "2.3 million people with access to essential health services; 1.1 million students supported",
+    "text": "An IDA credit that pays the operational costs of health facilities, essential vaccines and medicines, and free care for women of reproductive age and children under five. In schools it provides teaching materials, grants to the most vulnerable students and the organisation of national examinations. It serves the health and education standards.",
+    "by": [
+     "World Bank (IDA)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/26/world-bank-strengthens-continued-access-to-essential-health-and-education-services-in-mali"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Staff-Monitored Program",
+    "detail": "IMF · Approved March 2025 · 11 months · second and final review approved by IMF Management 18 March 2026",
+    "amount": "",
+    "money": false,
+    "note": "Inflation below 3 percent, as in 2025",
+    "text": "An 11-month programme with IMF staff, requested with the Rapid Credit Facility of April 2025 to re-establish a track record. IMF Management approved its second and final review on 18 March 2026; the 2026 budget envisages a fiscal deficit within the West African Economic and Monetary Union ceiling of 3 percent of GDP.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/en/news/articles/2026/03/23/pr-26085-mali-imf-approves-2nd-rev-of-the-staff-monitored-program"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Road Infrastructure Connectivity and Resilience Improvement Program (Mali-NSS)",
+    "detail": "World Bank (IDA) · Credit approved, release of 28 May 2025 · about CFAF 133 billion · 137.7 km Diéma–Sandaré section",
+    "amount": "$219.8M",
+    "money": true,
+    "note": "One million people within 150 km of the road to benefit indirectly",
+    "text": "An IDA credit to rehabilitate and upgrade the 137.7 km Diéma–Sandaré section of the Bamako–Dakar Northern Corridor to climate-resilient standards. It serves the livelihood standard.",
+    "by": [
+     "World Bank (IDA)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/05/28/world-bank-supports-the-connectivity-and-resilience-of-road-infrastructure-in-mali"
+   },
+   {
+    "cat": "multi",
+    "status": "Disbursed",
+    "tone": "active",
+    "name": "Rapid Credit Facility",
+    "detail": "IMF · Approved 16 April 2025 · SDR 93.3 million, 50% of quota · disbursed at once",
+    "amount": "$129M",
+    "money": true,
+    "note": "Accompanied by an 11-month Staff-Monitored Program",
+    "text": "Emergency IMF financing to help the authorities meet urgent balance of payments needs resulting from the floods of 2024. The full amount, SDR 93.3 million, was disbursed on approval.",
+    "by": [
+     "IMF"
+    ],
+    "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1mliea2025001-print-pdf.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Bamako Urban Resilience Project (PRUBA), additional financing",
+    "detail": "World Bank (IDA) · Additional financing announced 1 April 2025 · $100 million for Mali and Chad, $50 million each",
+    "amount": "$50M",
+    "money": true,
+    "note": "Replenishes the project after US$73 million was released through its emergency component",
+    "text": "Additional IDA financing to replenish the Bamako Urban Resilience Project, whose contingent emergency response component released US$73 million immediately after the floods of 2024. More than 370,000 people were affected, and nearly 300 schools and 35 health centres were flooded and damaged. It serves the shelter standard, where 92.5% of city dwellers live in slums.",
+    "by": [
+     "World Bank (IDA)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/01/world-bank-increases-support-to-mali-and-chad-to-reduce-the-impacts-of-2024-floods"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Mali Water Security Support Project (PASEMa)",
+    "detail": "World Bank (IDA) · Credit approved, release of 22 January 2025 · Bamako and secondary towns",
+    "amount": "$100M",
+    "money": true,
+    "note": "About 500,000 people to benefit; 227,000 to gain at least basic water services",
+    "text": "An IDA credit to help Mali increase access to drinking water and improve the conservation of water sources in Bamako and secondary towns. It serves the water standard.",
+    "by": [
+     "World Bank (IDA)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/01/23/world-bank-quenches-the-thirst-of-bamako-and-malis-secondary-cities"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Community Resilience and Revitalizing Access to Essential Services Project (Malidenko)",
+    "detail": "World Bank (IDA) · Credit approved, release of 14 November 2024 · six regions, 57 communes, 850 villages",
+    "amount": "$150M",
+    "money": true,
+    "note": "1.84 million people to have access to improved basic services",
+    "text": "An IDA credit that uses a community-driven approach to deliver basic services in fragile areas and to strengthen the link between the State and citizens. It includes measures for poor women, youth, internally displaced persons and persons with disabilities, and reaches several of the BASE standards at once.",
+    "by": [
+     "World Bank (IDA)"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/11/14/world-bank-supports-access-to-basic-services-in-at-risk-areas-in-mali"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Advancing Resilience and Inclusive Health Systems for Everyone in Mali (Keneya Yiriwali)",
+    "detail": "World Bank (IDA) · Credit approved, release of 28 June 2024 · $100 million IDA credit and $25 million Global Financing Facility grant",
+    "amount": "$125M",
+    "money": true,
+    "note": "15.4 million women, adolescent girls and children to benefit",
+    "text": "A health operation that uses results-based financing to improve the quality of essential health services, particularly reproductive, maternal, newborn, child, adolescent and nutrition services. It serves the health standard, where the WHO service coverage index stands at 41.",
+    "by": [
+     "World Bank (IDA)",
+     "Global Financing Facility"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/06/28/the-world-bank-strengthens-the-resilience-of-inclusive-health-systems-for-everyone-in-mali"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Bamako North 225 kV Loop Project",
+    "detail": "African Development Bank Group · Approved 12 November 2025 · loan agreements signed 25 February 2026 · ratification bill adopted by the National Transitional Council (release of 2 July 2026) · total cost $190 million",
+    "amount": "$68.26M",
+    "money": true,
+    "note": "ADF loan $35.27M, Transition Support Facility loan $18.99M, Climate Investment Funds $5M loan and $6.8M grant, Green Climate Fund $2.2M grant",
+    "text": "A 225 kV line between the Kodialani and Dialakorobougou substations, two new substations at Safo and Kénié and extensions to three others, raising transmission capacity for Bamako to 600 megawatts. It is to connect 10,000 new households and small businesses to the grid, with BOAD and the Islamic Development Bank as co-financiers. It serves energy, the standard furthest from reach.",
+    "by": [
+     "African Development Bank Group",
+     "Climate Investment Funds",
+     "Green Climate Fund"
+    ],
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/mali-ratifies-african-development-bank-loans-strengthen-bamakos-electricity-supply-95156"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Tiètiguila solar power plant, 50 MWp with battery storage",
+    "detail": "BOAD · Approved at the 151st meeting of the Board of Directors, Lomé, 26 June 2026 · 25 MW/50 MWh of battery energy storage",
+    "amount": "XOF 44.4bn",
+    "money": true,
+    "note": "XOF 44.368 billion to the Republic of Mali",
+    "text": "BOAD financing for a 50 MWp solar photovoltaic power plant with 25 MW/50 MWh of battery storage at Tiètiguila. It will increase the share of renewable energy in the national energy mix and secure electricity coverage, which serves energy, the standard furthest from reach.",
+    "by": [
+     "BOAD"
+    ],
+    "url": "https://admin.boad.org/wp-content/uploads/2026/06/COMPRESS-CA-151-ENGL-1.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "School Infrastructure Strengthening Project, Phase I",
+    "detail": "BOAD · Approved at the 151st meeting of the Board of Directors, Lomé, 26 June 2026",
+    "amount": "XOF 48bn",
+    "money": true,
+    "note": "To the Republic of Mali",
+    "text": "BOAD financing for the construction, rehabilitation and equipping of educational facilities, to expand access to quality education. It serves the education standard, where 9.6% of children read a simple text by the end of primary school on the last measure.",
+    "by": [
+     "BOAD"
+    ],
+    "url": "https://admin.boad.org/wp-content/uploads/2026/06/COMPRESS-CA-151-ENGL-1.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Electricity transmission grid modernisation and expansion",
+    "detail": "IsDB · Approved at the 353rd meeting of the Board of Executive Directors, release of 10 December 2023 · high-voltage transmission",
+    "amount": "€55M",
+    "money": true,
+    "note": "US$58.0 million at approval",
+    "text": "Islamic Development Bank financing to enhance the electricity transmission grid of Mali by modernising and expanding its high-voltage transmission infrastructure. It serves energy, the standard furthest from reach.",
+    "by": [
+     "Islamic Development Bank"
+    ],
+    "url": "https://www.isdb.org/news/isdb-injects-us-212-billion-to-finance-projects-in-education-health-energy-transport-and-youth-development-across-member-countries"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "CMDT cotton campaign 2025–2026",
+    "detail": "BOAD · Approved at the 150th Board session, Dakar, 25 and 26 March 2026 · About 433,700 tonnes of seed cotton",
+    "amount": "XOF 25bn",
+    "money": true,
+    "note": "",
+    "text": "Finances the collection and ginning of the cotton crop, the cash income of hundreds of thousands of farm families.",
+    "by": [
+     "West African Development Bank (BOAD)",
+     "CMDT"
+    ],
+    "url": "https://admin.boad.org/wp-content/uploads/2026/03/COMPRESS-CA-150-1.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Refinancing facility for BSIC SA Mali",
+    "detail": "BOAD · Approved at the 151st meeting of the Board of Directors, Lomé, 26 June 2026 · Banque Sahélo-Saharienne pour l’Investissement et le Commerce Mali",
+    "amount": "XOF 10bn",
+    "money": true,
+    "note": "For medium-term loans to small businesses, green investments and women-led firms",
+    "text": "BOAD refinancing for a commercial bank, to support medium-term loans to micro, small and medium-sized enterprises, promote green investments and expand access to finance for women-owned and women-led businesses. It serves the livelihood standard, where 45.5% live below the national poverty line.",
+    "by": [
+     "BOAD"
+    ],
+    "url": "https://admin.boad.org/wp-content/uploads/2026/06/COMPRESS-CA-151-ENGL-1.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "SDN Flour Mill Project",
+    "detail": "IFC · Approved on an absence-of-objection basis, 20 May 2026 · senior secured loans · IDA21 Private Sector Window Blended Finance Facility",
+    "amount": "€13M",
+    "money": true,
+    "note": "An A loan of up to €6.5 million for IFC’s own account and concessional loans of up to €4.875 million and €1.625 million",
+    "text": "Senior secured loans of up to €13 million to Societe Diarra Negoce for a flour mill, part of them concessional finance from the IDA21 Private Sector Window. It serves the food standard, where 20.6% of Malians are moderately or severely food insecure.",
+    "by": [
+     "IFC",
+     "IDA21 Private Sector Window"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099052126100026866/pdf/BOSIB-2773240c-8036-446b-886c-8dda11263eb1.pdf"
+   },
+   {
+    "cat": "impact",
+    "status": "Under implementation",
+    "tone": "active",
+    "name": "Mali solar rural electrification project",
+    "detail": "GCF FP102 · Approved 28 February 2019 · BOAD · loan and grant · 4% disbursed · completion estimated 10 February 2027",
+    "amount": "$29.1M",
+    "money": true,
+    "note": "Total project value $38.4 million, with $9.3 million of co-financing",
+    "text": "GCF financing, through BOAD, for 4.83 megawatts of isolated solar photovoltaic mini-grids in 50 rural communities. It serves energy, the standard furthest from reach, where 49.5% have electricity.",
+    "by": [
+     "Green Climate Fund",
+     "BOAD"
+    ],
+    "url": "https://www.greenclimate.fund/projects/fp102"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2019",
+    "figure": "$37.2M",
+    "money": true,
+    "title": "Solar mini-grids for rural communities",
+    "text": "Approved 28 February 2019: a GCF loan and grant, through BOAD, for 4.83 megawatts of isolated solar PV mini-grids in 50 communities; a $37.2 million project.",
+    "source": "Green Climate Fund",
+    "url": "https://www.greenclimate.fund/project/fp102"
+   },
+   {
+    "year": "2020",
+    "figure": "$200M",
+    "money": true,
+    "title": "Emergency IMF financing for COVID-19",
+    "text": "Announced 30 April 2020: a Rapid Credit Facility disbursement of about US$200.4 million, for urgent balance-of-payments and fiscal needs from COVID-19.",
+    "source": "IMF",
+    "url": "https://www.imf.org/en/News/Articles/2020/04/30/pr20196-mali-imf-executive-board-approves-disbursement-to-mali-to-address-the-covid-19-pandemic"
+   },
+   {
+    "year": "2023",
+    "figure": "€55M",
+    "money": true,
+    "title": "A modern high-voltage grid",
+    "text": "Approved 10 December 2023: EUR 55 million (US$ 58.0 million) from the IsDB to modernise and expand Mali’s high-voltage transmission infrastructure.",
+    "source": "Islamic Development Bank",
+    "url": "https://www.isdb.org/news/isdb-injects-us-212-billion-to-finance-projects-in-education-health-energy-transport-and-youth-development-across-member-countries"
+   },
+   {
+    "year": "2024",
+    "figure": "$125M",
+    "money": true,
+    "title": "Health care for women and children",
+    "text": "Announced 28 June 2024: a $100 million IDA credit and a $25 million GFF grant for essential health services, mainly for women, adolescent girls and children.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2024/06/28/the-world-bank-strengthens-the-resilience-of-inclusive-health-systems-for-everyone-in-mali"
+   },
+   {
+    "year": "2025",
+    "figure": "$68.26M",
+    "money": true,
+    "title": "A 225 kV loop for Bamako",
+    "text": "Approved 12 November 2025: loans and grants from the ADF, the Transition Support Facility, CIF and GCF to safeguard Bamako’s power supply and reduce power outages.",
+    "source": "African Development Bank Group",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-over-68-million-financing-safeguard-bamakos-power-supply-and-reduce-power-outages-88802"
+   },
+   {
+    "year": "2026",
+    "figure": "XOF 44.368bn",
+    "money": true,
+    "title": "Solar power with battery storage",
+    "text": "Announced 26 June 2026 after BOAD’s 151st Board meeting: financing approved for a 50 MWp solar plant with 25 MW/50 MWh of battery storage at Tiètiguila.",
+    "source": "BOAD",
+    "url": "https://admin.boad.org/wp-content/uploads/2026/06/COMPRESS-CA-151-ENGL-1.pdf"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Gold",
+    "figure": "35%",
+    "money": false,
+    "label": "State stake allowed under the 2023 mining code",
+    "text": "Gold carries exports; the code raises the nation’s share, now to be turned into roads, power and schools.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-gold-mali-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-gold-mali-300x225.jpg",
+    "alt": "A terraced open-pit gold mine cut into red laterite earth in the savannah of south-western Mali, with haul roads and scattered trees in evening light"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "34.2%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "The inner Niger delta and the savannah: farmland that can feed the Sahel.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-mali-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-mali-300x225.jpg",
+    "alt": "Rice fields and flooded plains beside the Niger River in the inner Niger delta of central Mali, with small boats and villages in the distance at sunrise"
+   },
+   {
+    "name": "The Ground",
+    "figure": "18.4%",
+    "money": false,
+    "label": "Of GDP from natural resource rents, 2021",
+    "text": "What lies under the land already earns; the task is to turn the rent into lasting assets.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-mali-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-ground-mali-300x225.jpg",
+    "alt": "Red sandstone and laterite escarpments above a wide valley of dry grass and scattered trees in south-western Mali, in late-afternoon light"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "62.3%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-mali-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-mali-300x225.jpg",
+    "alt": "A hydroelectric dam releasing water through its spillway on a river in the savannah of southern Mali, with solar panels and power lines on pylons"
+   },
+   {
+    "name": "The People",
+    "figure": "25.2m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "45.8% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-mali-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-mali-300x225.jpg",
+    "alt": "A riverside street in Bamako, Mali, with market stalls under colourful umbrellas, ochre buildings and a large mango tree, the Niger River and a bridge beyond"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people’s programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-16",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "AI tuberculosis screening at Sénou camp",
+    "who": "ARCAD Santé PLUS, a Global Fund partner",
+    "status": "In use",
+    "text": "A portable digital X-ray with AI-assisted detection software screens displaced people for tuberculosis at the Sénou camp; each X-ray is analysed in under five seconds.",
+    "source": "The Global Fund, 18 March 2026",
+    "url": "https://stories.theglobalfund.org/innovation-acces-et-impact-accelerer-la-lutte-contre-la-tuberculose"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Mali.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "myAgro",
+    "text": "A social enterprise whose mobile layaway platform lets farmers save by phone over six to eight months for farm inputs, with prices locked in at the outset. In 2025 it served more than 250,000 farmers across Senegal, Mali and Côte d’Ivoire, 65 percent of them women.",
+    "source": "African Development Bank, 2026",
+    "url": "https://allafrica.com/stories/202604230742.html"
+   },
+   {
+    "standard": "Shelter",
+    "name": "La Voûte Nubienne (AVN)",
+    "text": "An association that trains apprentices, masons and entrepreneurs to build with Nubian Vault earth-brick roofs. Since 2007 its programme in Mali has completed more than 3,000 projects for the benefit of more than 25,000 people.",
+    "source": "La Voûte Nubienne, 2023",
+    "url": "https://lavoutenubienne.org/mali-235"
+   },
+   {
+    "standard": "Energy",
+    "name": "Africa GreenTec",
+    "text": "A green mini-grid developer whose Malian subsidiary, Africa GreenTec Électrification Rurale, produces, distributes and sells renewable energy in 20 communities. In January 2024 CEI Africa Foundation awarded it up to USD 1,953,000 in results-based financing to build seven new mini-grids in rural Mali and extend 18 others.",
+    "source": "SUN-CONNECT, 2024",
+    "url": "https://sun-connect.org/cei-africa-foundation-awards-africa-greentec-an-rbf-grant-to-densify-18-gmgs-and-build-7-new-gmgs-in-rural-mali/"
+   },
+   {
+    "standard": "Education",
+    "name": "Kabakoo Academies",
+    "text": "Founded in Mali in 2018, it runs blended, project-based cohorts for young people that combine mobile learning, community hubs and peer collaboration. It has over 34,000 registered learners.",
+    "source": "Social Enterprise World Forum, 2026",
+    "url": "https://sewfonline.com/kabakoo/"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "OKO",
+    "text": "A company providing crop-specific parametric climate insurance to farmers, with premiums and claims handled through mobile money; in Mali it is part of the Orange Money menu. To date it has insured 33,341 farmers and compensated 8,596, paying USD 482K in claims.",
+    "source": "OKO, 2026",
+    "url": "https://www.oko.finance/"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "98%",
+  "gap_text": "Of Malians still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 79.4,
+   "display": "79.4%",
+   "note": "Not food insecure; 20.6% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ML"
+  },
+  {
+   "name": "Water",
+   "value": 86.4,
+   "display": "86.4%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=ML"
+  },
+  {
+   "name": "Shelter",
+   "value": 7.5,
+   "display": "7.5%",
+   "note": "City dwellers outside slums; 92.5% live in slums",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ML"
+  },
+  {
+   "name": "Energy",
+   "value": 2.0,
+   "display": "2%",
+   "note": "2% cook with clean fuels and technology; 49.5% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ML"
+  },
+  {
+   "name": "Education",
+   "value": 9.6,
+   "display": "9.6",
+   "note": "9.6% of children read a simple text by the end of primary school; 2012, dated",
+   "source": "World Bank, 2012",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=ML"
+  },
+  {
+   "name": "Health",
+   "value": 41.0,
+   "display": "41",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~MLI"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 54.5,
+   "display": "54.5%",
+   "note": "Above the national poverty line; 45.5% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ML"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-11-21",
+   "label": "21 Nov 2026",
+   "title": "Mali : 50 milliards de FCFA pour renforcer les lycées et la formation professionnelle",
+   "highlight": "50 milliards de FCFA",
+   "url": "https://beninwebtv.bj/mali-cnt-50-milliards-lycees-formation-2026/",
+   "source": "Bénin Web TV",
+   "title_en": "Mali: 50 billion FCFA to strengthen upper secondary schools and vocational training",
+   "lang": "fr",
+   "highlight_en": "50 billion FCFA"
+  },
+  {
+   "date": "2026-11-20",
+   "label": "20 Nov 2026",
+   "title": "Mali : le CNT valide un prêt de 28,2 milliards de FCFA pour 144 communes du Sahel",
+   "highlight": "28,2 milliards de FCFA",
+   "url": "https://beninwebtv.bj/mali-cnt-28-milliards-pcrss-144-communes-sahel-2026/",
+   "source": "Bénin Web TV",
+   "title_en": "Mali: the CNT approves a 28.2 billion FCFA loan for 144 communes of the Sahel",
+   "lang": "fr",
+   "highlight_en": "28.2 billion FCFA"
+  },
+  {
+   "date": "2026-11-20",
+   "label": "20 Nov 2026",
+   "title": "Mali : le CNT approuve 44,4 milliards de FCFA de la BOAD pour une centrale solaire",
+   "highlight": "44,4 milliards de FCFA",
+   "url": "https://beninwebtv.bj/mali-cnt-pret-boad-centrale-solaire-tietiiguila-2026/",
+   "source": "Bénin Web TV",
+   "title_en": "Mali: the CNT approves 44.4 billion FCFA from BOAD for a solar power plant",
+   "lang": "fr",
+   "highlight_en": "44.4 billion FCFA"
+  },
+  {
+   "date": "2026-09-28",
+   "label": "28 Sep 2026",
+   "title": "Mali : la BOAD accorde 8 milliards de FCFA pour l’importation de 20 millions de litres de carburant",
+   "title_en": "Mali: BOAD grants FCFA 8 billion to import 20 million liters of fuel",
+   "lang": "fr",
+   "highlight_en": "FCFA 8 billion",
+   "highlight": "8 milliards de FCFA",
+   "url": "https://www.financialafrik.com/2026/09/28/mali-la-boad-accorde-8-milliards-de-fcfa-pour-limportation-de-20-millions-de-litres-de-carburant/",
+   "source": "Financial Afrik"
+  },
+  {
+   "date": "2026-08-03",
+   "title": "Mali says mining-backed fund could unlock up to $800m for infrastructure projects",
+   "highlight": "$800m",
+   "url": "https://www.miningweekly.com/article/mali-says-mining-backed-fund-could-unlock-up-to-800m-for-infrastructure-projects-2026-08-03",
+   "source": "Mining Weekly",
+   "label": "3 Aug 2026"
+  },
+  {
+   "date": "2026-07-02",
+   "label": "2 Jul 2026",
+   "title": "Mali ratifies African Development Bank loans to strengthen Bamako’s electricity supply",
+   "highlight": "",
+   "url": "https://www.afdb.org/en/news-and-events/press-releases/mali-ratifies-african-development-bank-loans-strengthen-bamakos-electricity-supply-95156",
+   "source": "African Development Bank"
+  },
+  {
+   "date": "2026-03-26",
+   "label": "26 Mar 2026",
+   "title": "La Banque mondiale renforce l’accès continu aux services essentiels de santé et d’éducation au Mali",
+   "title_en": "The World Bank strengthens continued access to essential health and education services in Mali",
+   "lang": "fr",
+   "highlight": "",
+   "url": "https://www.banquemondiale.org/fr/news/press-release/2026/03/26/world-bank-strengthens-continued-access-to-essential-health-and-education-services-in-mali",
+   "source": "Banque mondiale"
+  },
+  {
+   "date": "2026-01-06",
+   "label": "6 Jan 2026",
+   "title": "Mali Secures Islamic Development Bank Financing to Strengthen Bamako’s Power Grid",
+   "highlight": "",
+   "url": "https://www.financialafrik.com/en/2026/01/06/mali-secures-islamic-development-bank-financing-to-strengthen-bamakos-power-grid/",
+   "source": "Financial Afrik"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-15T04:19Z",
+ "reviewed": "2026-11-17T04:08Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ml.svg",
+   "alt": "The flag of Mali: three equal vertical bands of green, gold and red, green at the hoist",
+   "flag": true
+  },
+  {
+   "kicker": "On the State seal",
+   "title": "The millet and the rice",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mali-millet-rice.svg",
+   "alt": "An ear of millet and an ear of rice, tied where their stalks cross, from the State seal, engraved in gold on deep teal",
+   "source": "Law No. 07-017 on the State Seal, Article 1, Secretariat-General of the Government of Mali, 2007",
+   "url": "https://sgg-mali.ml/JO/2007/mali-jo-2007-15.pdf"
+  },
+  {
+   "kicker": "On the State seal",
+   "title": "The lion",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mali-lion.svg",
+   "alt": "A standing lion with a full mane and a tufted tail, from the State seal, engraved in gold on deep teal",
+   "source": "Law No. 07-017 on the State Seal, Article 1, Secretariat-General of the Government of Mali, 2007",
+   "url": "https://sgg-mali.ml/JO/2007/mali-jo-2007-15.pdf"
+  },
+  {
+   "kicker": "Un Peuple – Un But – Une Foi",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/mali-motto.svg",
+   "alt": "The ox head of the State seal above a ribbon scroll in three folds, one for each part of the motto, engraved in gold on deep teal",
+   "source": "Constitution of Mali, Article 30, Secretariat-General of the Government of Mali, 2023",
+   "url": "https://sgg-mali.ml/JO/2023/mali-jo-2023-13-sp-2.pdf"
+  },
+  {
+   "kicker": "1960",
+   "title": "22 September",
+   "mark": "22"
+  }
+ ],
+ "brief": {
+  "about": "The Mali Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Mali Blueprint · In brief",
+  "heading": "Development banks finance the grid. Energy still out of reach.",
+  "text": "Mali finances its development with regional and global partners: in November 2025 the African Development Bank Group approved $68.26 million to safeguard Bamako’s power supply, in March 2026 the World Bank approved a $150 million IDA credit to keep health and education services running, and in June 2026 BOAD announced XOF 44.368 billion for a solar plant with battery storage at Tiètiguila. Of the BASE standards, shelter is far from reach: 92.5% of city dwellers live in slums (UN-Habitat, 2022). Energy is furthest: 2% cook with clean fuels and technology, and 49.5% have electricity (World Bank, 2024). The Blueprint: finance built on Mali’s gold and its renewable power can bring clean power and clean cooking to every home.",
+  "link": {
+   "text": "The Data Room for Mali",
+   "url": "https://perfectnations.com/blueprints/mali/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "African Development Bank Group, 2025 ($68.26 million approved on 12 November 2025 for the Bamako 225 kV North Loop Project, to safeguard Bamako’s power supply and increase transmission capacity to 600 megawatts)",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-over-68-million-financing-safeguard-bamakos-power-supply-and-reduce-power-outages-88802"
+   },
+   {
+    "text": "World Bank, 2026 (the $150 million IDA credit for the Emergency Access to Essential Services Project, approved 26 March 2026)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/03/26/world-bank-strengthens-continued-access-to-essential-health-and-education-services-in-mali"
+   },
+   {
+    "text": "BOAD, 2026 (XOF 44.368 billion to the Republic of Mali for a 50 MWp solar plant with 25 MW/50 MWh of battery storage at Tiètiguila, 151st Board meeting)",
+    "url": "https://admin.boad.org/wp-content/uploads/2026/06/COMPRESS-CA-151-ENGL-1.pdf"
+   },
+   {
+    "text": "World Bank, 2024 (2% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ML"
+   }
+  ],
+  "checked": "2026-12-16"
+ }
+}

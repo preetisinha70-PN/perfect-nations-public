@@ -1,0 +1,629 @@
+{
+ "nation": "Haiti",
+ "page_version": "1.0",
+ "updated": "2026-11-20",
+ "steward": {
+  "name": "Nadège Pierre-Louis",
+  "role": "Nation Steward of Haiti"
+ },
+ "population": 11906095,
+ "hero": {
+  "lead": "A nation of 11.9 million where citizens abroad send home a sixth of the economy and the World Bank set out a $320 million strategy in March 2025.",
+  "stats": [
+   {
+    "value": "16.9%",
+    "label": "Remittances, share of GDP, 2024"
+   },
+   {
+    "value": "−1.7%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "$320M",
+    "label": "World Bank strategy, March 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "From hurricane insurance to safer roads.",
+  "record": [
+   {
+    "value": "$320M",
+    "money": true,
+    "text": "New World Bank strategy for Haiti, March 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/03/04/world-bank-announces-new-strategy-for-haiti"
+   },
+   {
+    "value": "$80M",
+    "money": true,
+    "text": "Upgrades to transport infrastructure, November 2025",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/13/world-bank-supports-upgrades-in-haiti-s-transport-infrastructure"
+   },
+   {
+    "value": "$40M",
+    "money": true,
+    "text": "Additional financing, Renewable Energy for All, October 2024",
+    "source": "World Bank, 2024",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181584"
+   },
+   {
+    "value": "$69M",
+    "money": true,
+    "text": "IDB grant for Les Cayes Airport and National Route 2 in the south, June 2026",
+    "source": "IDB, 2026",
+    "url": "https://www.iadb.org/en/project/HA-J0014"
+   },
+   {
+    "value": "16.9%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2024",
+    "source": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=HT"
+   }
+  ],
+  "register": [
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Humanitarian Response Plan 2026",
+    "detail": "United Nations and humanitarian partners · Launched 18 December 2025 · 4.2 million people to assist",
+    "amount": "$880M",
+    "money": true,
+    "note": "6.4 million people need humanitarian assistance in 2026; hyper-prioritised requirements of $680.4 million",
+    "text": "The plan of the United Nations and humanitarian partners for 2026, with a budget of US$880 million to assist 4.2 million people. The UN reports that 5.7 million people face severe food insecurity every day and that violence by armed groups has forced 1.4 million people, 12% of the population, to flee their homes. It is the humanitarian complement to the development finance on this page, for needs that cannot wait.",
+    "by": [
+     "United Nations",
+     "Humanitarian partners"
+    ],
+    "url": "https://haiti.un.org/en/node/307360"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Emergency Resilient Agriculture for Food Security Project",
+    "detail": "World Bank · P177072 · Approved 8 June 2026",
+    "amount": "$50M",
+    "money": true,
+    "note": "Access to nutritious food and climate- and nutrition-smart farming",
+    "text": "A US$50 million World Bank operation for Haiti, approved on 8 June 2026 under the Emergency Resilient Agriculture for Food Security Project. Its stated objective is to support access to nutritious food and to increase climate- and nutrition-smart agricultural production. It serves the food standard, in a nation where 83.2% of people are moderately or severely food insecure.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/haiti"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Promoting a more Equitable, Sustainable and Safer Education",
+    "detail": "World Bank · P174707 · Approved 2 June 2026",
+    "amount": "$60M",
+    "money": true,
+    "note": "Among the latest World Bank approvals for Haiti",
+    "text": "A US$60 million World Bank operation approved on 2 June 2026 under the project Promoting a more Equitable, Sustainable and Safer Education. It serves the education standard, where the latest measure shows 27.4% of young people completing lower secondary school.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/haiti"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Resilient Corridors Project, transport infrastructure upgrades",
+    "detail": "World Bank · P510851 · Approved 12 November 2025 · press release, 13 November 2025",
+    "amount": "$80M",
+    "money": true,
+    "note": "Roads and transport links",
+    "text": "A US$80 million World Bank project, the Resilient Corridors Project, approved on 12 November 2025 to upgrade Haiti’s transport infrastructure. It serves livelihood, by keeping people connected to work, markets and services.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/11/13/world-bank-supports-upgrades-in-haiti-s-transport-infrastructure"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Adaptive Social Protection for Increased Resilience Project",
+    "detail": "World Bank · P174111 · Approved 24 June 2025",
+    "amount": "$25M",
+    "money": true,
+    "note": "Among the latest World Bank approvals for Haiti",
+    "text": "A US$25 million World Bank operation approved on 24 June 2025 under the Adaptive Social Protection for Increased Resilience Project. Social protection supports the incomes of the poorest households when shocks strike; it serves livelihood.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://financesone.worldbank.org/countries/haiti"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Resilient Landscape Project, second installment",
+    "detail": "World Bank (IDA) · Grant approved 19 April 2025 · press release, 28 April 2025 · Nippes and the Région des Palmes",
+    "amount": "$50M",
+    "money": true,
+    "note": "Women are 70% of agricultural workers; the project gives them special support",
+    "text": "A US$50 million grant from the World Bank’s International Development Association for the second installment of the Resilient Landscape Project: sustainable agriculture, environmental conservation and water management in selected landscapes, and value-chain investments from inputs to marketing. Small farmers and communities in the Nippes and the Région des Palmes benefit directly. It serves food and livelihood.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/28/world-bank-provides-us-50-million-for-advancing-sustainable-agriculture-through-a-multisector-landscape-approach-in-hait"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Renewable Energy for All, additional financing",
+    "detail": "World Bank · Approved 18 October 2024",
+    "amount": "$40M",
+    "money": true,
+    "note": "Additional financing to the Renewable Energy for All project",
+    "text": "Renewable power for homes and businesses.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P181584"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Integrated Flood Management in the Trois-Rivières region (FP208)",
+    "detail": "Green Climate Fund · UNDP · Approved at the 36th meeting of the Board · funding proposal dated 3 August 2023 · grant",
+    "amount": "$22.4M",
+    "money": true,
+    "note": "Aims to benefit 773,832 vulnerable people",
+    "text": "A US$22.4 million Green Climate Fund grant, through UNDP with Haiti’s Ministry of Environment, for climate resilience in the Trois-Rivières region through integrated flood management. The project aims to benefit 773,832 vulnerable people. It serves shelter, by reducing the flood risk to homes and farms.",
+    "by": [
+     "Green Climate Fund",
+     "UNDP"
+    ],
+    "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-10/gcf-fp208-apr-2025-v2.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Climate resilience of the drinking water sector",
+    "detail": "GEF Least Developed Countries Fund · Approval reported 18 October 2022 · five-year project · with Helvetas and UNDP",
+    "amount": "$4.5M",
+    "money": true,
+    "note": "About 130,000 people in the south-east",
+    "text": "US$4.5 million from the Least Developed Countries Fund of the Global Environment Facility to strengthen the climate resilience of Haiti’s drinking water sector over five years, for about 130,000 people in the south-east: water policy and governance, community water groups, the rehabilitation of 700 hectares through agroforestry and the reforestation of 3,840 hectares. It serves the water standard.",
+    "by": [
+     "Global Environment Facility",
+     "UNDP",
+     "Helvetas"
+    ],
+    "url": "https://www.thegef.org/newsroom/news/haiti-secures-4-5-million-ldcf-towards-improved-water-management"
+   },
+   {
+    "cat": "regional",
+    "status": "In implementation",
+    "tone": "active",
+    "name": "Safe and Resilient Airport and Road Corridors in the Southern Region",
+    "detail": "IDB · HA-J0014 · Approved 24 June 2026 · grant from the IDB Grant Facility",
+    "amount": "$69M",
+    "money": true,
+    "note": "Les Cayes Airport and 11 km of National Route 2",
+    "text": "Up to US$69 million in non-reimbursable IDB financing to make the transport network of southern Haiti more resilient: a wider runway, lighting, a control tower and a rescue and firefighting building at Les Cayes Airport, and the structural rehabilitation of 11 km of National Route 2 between Étang de Miragoâne and Carrefour Moussignac. About 61,000 air passengers and 6,500 road users a year benefit. It serves livelihood, by keeping the south connected to markets and services.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/HA-J0014"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Essential health services in the three northern departments",
+    "detail": "IDB · Grant approved by the Board of Executive Directors · reported 9 October 2025 · over 84 months",
+    "amount": "$100M",
+    "money": true,
+    "note": "750,000 people expected to benefit directly",
+    "text": "A US$100 million IDB grant to help Haiti rebuild essential health services in its three northern departments, mostly through health infrastructure, with health surveys and digitalisation, care for noncommunicable and infectious diseases and care protocols for underserved groups. The project is expected to benefit 750,000 people directly. It serves the health standard.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/news/haiti-boosts-access-essential-health-services-idb-support"
+   },
+   {
+    "cat": "regional",
+    "status": "In implementation",
+    "tone": "active",
+    "name": "Community-based Program to Foster Human Security in Haiti",
+    "detail": "IDB · HA-J0008 · Approved 26 June 2024 · grant 5894/GR-HA from the IDB Grant Facility",
+    "amount": "$110M",
+    "money": true,
+    "note": "Household income, integrated health care and safe spaces for children and youth",
+    "text": "A US$110 million IDB grant to foster human security: it supports household income, improves access to integrated health care, creates safe spaces for children and youth, and strengthens the government’s capacity to identify and assist vulnerable people. It serves food, health and livelihood.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/HA-J0008"
+   },
+   {
+    "cat": "regional",
+    "status": "In implementation",
+    "tone": "active",
+    "name": "Rural Productivity and Connectivity Program with a Territorial Approach",
+    "detail": "IDB · HA-G1050 · Approved 1 December 2021 · investment grant",
+    "amount": "$18.3M",
+    "money": true,
+    "note": "Farmers, fishers, seafood merchants and rural workers",
+    "text": "A US$18.3 million IDB investment grant to improve the food security of rural households: climate-resilient farming technologies and rural infrastructure to raise the food available, and higher household incomes to improve access to food. It reaches farmers, fishers, seafood merchants and rural workers in the target departments. It serves food and livelihood.",
+    "by": [
+     "IDB"
+    ],
+    "url": "https://www.iadb.org/en/project/HA-G1050"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2016",
+    "figure": "$23.4M",
+    "money": true,
+    "title": "Insurance paid after Hurricane Matthew",
+    "text": "Paid on 17 October 2016 under the tropical cyclone and excess rainfall policies: then the largest payment ever made by CCRIF for a single event.",
+    "source": "CCRIF SPC, 2016",
+    "url": "https://www.ccrif.org/node/11869"
+   },
+   {
+    "year": "2017",
+    "figure": "$19.62M",
+    "money": true,
+    "title": "Renewable Energy for All",
+    "text": "A grant from the Scaling-up Renewable Energy Program, approved by the World Bank’s Board of Executive Directors, to improve access to electricity in Haiti.",
+    "source": "World Bank, 2017",
+    "url": "https://www.worldbank.org/en/news/press-release/2017/10/26/world-bank-approves-us35-million-for-clean-energy-and-improved-electricity-access-in-haiti"
+   },
+   {
+    "year": "2020",
+    "figure": "$111.6M",
+    "money": true,
+    "title": "Emergency support in the pandemic",
+    "text": "An IMF Rapid Credit Facility disbursement of SDR 81.9 million, 50 percent of quota, for balance of payment needs stemming from the COVID-19 pandemic.",
+    "source": "IMF, 2020",
+    "url": "https://www.imf.org/en/news/articles/2020/04/17/pr20171-haiti-imf-executive-board-approves-us-111-6m-disbursement-address-covid19-pandemic"
+   },
+   {
+    "year": "2021",
+    "figure": "$40M",
+    "money": true,
+    "title": "Insurance payout after the earthquake",
+    "text": "Approximately US$40 million, announced on 18 August 2021: the full coverage limit of Haiti’s earthquake policy, and CCRIF’s largest single payout to that date.",
+    "source": "CCRIF SPC, 2021",
+    "url": "https://www.ccrif.org/news/ccrif-make-us40-million-payout-haiti-following-devastating-august-14-earthquake"
+   },
+   {
+    "year": "2025",
+    "figure": "$50M",
+    "money": true,
+    "title": "Farming, environment and water together",
+    "text": "An IDA grant for the second installment of the Resilient Landscape Project, for small farmers in the Nippes and the Région des Palmes, with special support for women.",
+    "source": "World Bank, 2025",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/04/28/world-bank-provides-us-50-million-for-advancing-sustainable-agriculture-through-a-multisector-landscape-approach-in-hait"
+   },
+   {
+    "year": "2026",
+    "figure": "$69M",
+    "money": true,
+    "title": "Safer links for the south",
+    "text": "An IDB Grant Facility operation approved on 24 June 2026 for capacity and safety at Les Cayes airport and better service on critical sections of National Route 2.",
+    "source": "IDB, 2026",
+    "url": "https://www.iadb.org/en/project/HA-J0014"
+   }
+  ],
+  "lead": "Six landmarks in how grants, insurance payouts and emergency credit finance Haiti’s development, from 2016 to 2026, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Diaspora",
+    "figure": "16.9%",
+    "money": false,
+    "label": "Of GDP sent home by citizens abroad, 2024",
+    "text": "Citizens abroad send home a steady share of the economy: a flow that can back long-term finance.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-haiti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-diaspora-haiti-300x225.jpg",
+    "alt": "The harbour of Cap-Haïtien at dusk, a boat moored at a stone quay below coloured houses and green mountains, Haiti"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "65.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2023",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-haiti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-farmland-haiti-300x225.jpg",
+    "alt": "Terraced fields of maize, beans and bananas above a valley of rice paddies and distant blue mountains at sunrise, Haiti"
+   },
+   {
+    "name": "The People",
+    "figure": "11.9m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "30.8% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-people-haiti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-people-haiti-300x225.jpg",
+    "alt": "A market street of colourful balconied houses with fruit and vegetable stalls and a painted bus, green hills beyond, Haiti"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "1,131 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-haiti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-fresh-water-haiti-300x225.jpg",
+    "alt": "A clear river tumbling over limestone cascades into turquoise pools between tropical trees, misty green hills behind, Haiti"
+   },
+   {
+    "name": "The Clean Grid",
+    "figure": "20.5%",
+    "money": false,
+    "label": "Of electricity from renewable sources, 2021",
+    "text": "Power from water, wind and sun already flows; every new connection can be clean.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-haiti-768x576.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/the-clean-grid-haiti-300x225.jpg",
+    "alt": "A concrete hydroelectric dam holding a green reservoir between forested hills, with power lines crossing the valley, Haiti"
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Haiti.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Meds & Food for Kids (MFK)",
+    "text": "Makes ready-to-use therapeutic food for children with severe acute malnutrition at its factory in Quartier Morin, Cap-Haïtien, about 6,000 boxes of 150 sachets a week, in a partnership with UNICEF that has helped treat almost 270,000 children, and has trained more than 3,000 farmers and bought more than 500,000 kg of local peanuts.",
+    "source": "UNICEF, 2025",
+    "url": "https://www.unicef.org/haiti/en/stories/haitis-greatest-defense-against-malnutrition-crafted-within-its-own-borders"
+   },
+   {
+    "standard": "Water",
+    "name": "dloHaiti",
+    "text": "A social business that treats groundwater locally and sells safe drinking water in 20-litre jugs through small stores and merchants in underserved communities in Haiti.",
+    "source": "dloHaiti",
+    "url": "https://dlohaiti.com/"
+   },
+   {
+    "standard": "Shelter",
+    "name": "SOIL (EkoLakay)",
+    "text": "Runs EkoLakay, a household container-based toilet service in Cap-Haïtien that collects waste every week, treats it safely and serves more than 21,000 people a day; in January 2026 it agreed with DINEPA, the national directorate for drinking water and sanitation, the first government-funded results-based contract for such a service, covering about 1,400 households.",
+    "source": "SOIL, 2026",
+    "url": "https://oursoil.org/blog/2026-03/haiti-sets-global-first-government-contract-container-based-sanitation-services"
+   },
+   {
+    "standard": "Energy",
+    "name": "EarthSpark International (Enèji Pwòp)",
+    "text": "Builds and runs pre-pay solar microgrids in rural Haiti through its local affiliate Enèji Pwòp: the Les Anglais grid serves more than 500 homes and businesses, the Tiburon grid, expanded again in 2026, has more than 400 connections, and six more grids are under construction.",
+    "source": "EarthSpark International, 2026",
+    "url": "https://earthsparkinternational.org/microgrid-electricity-in-haiti.html"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Fonkoze",
+    "text": "A Haitian-led microfinance group, mainly for women in rural Haiti, whose lender Sèvis Finansye Fonkoze is the largest microfinance institution in Haiti and runs on a financially self-sustaining basis; it reports 38,546 clients served, 43,619 microloans distributed and 11,004 women in its CLM and Boujannen Lavi programmes.",
+    "source": "Fonkoze, 2025",
+    "url": "https://fonkoze.org/wp-content/uploads/2025/08/One-Pager-Fonkoze-About-25.08.13-1.pdf"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Energy",
+  "gap": "94%",
+  "gap_text": "Of Haitians still cook without clean fuels.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 16.8,
+   "display": "16.8%",
+   "note": "Not food insecure; 83.2% are moderately or severely food insecure",
+   "source": "FAO, 2023",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=HT"
+  },
+  {
+   "name": "Water",
+   "value": 73.3,
+   "display": "73.3%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=HT"
+  },
+  {
+   "name": "Shelter",
+   "value": 48.9,
+   "display": "48.9%",
+   "note": "City dwellers outside slums; 51.1% live in slums; safely managed sanitation is not measured",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=HT"
+  },
+  {
+   "name": "Energy",
+   "value": 6.0,
+   "display": "6%",
+   "note": "6% cook with clean fuels and technology; 53.9% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=HT"
+  },
+  {
+   "name": "Education",
+   "value": 27.4,
+   "display": "27.4",
+   "note": "27.4% of young people complete lower secondary school; 1997, dated",
+   "source": "World Bank, 1997",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=HT"
+  },
+  {
+   "name": "Health",
+   "value": 44.0,
+   "display": "44",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~HTI"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 40.8,
+   "display": "40.8%",
+   "note": "Above US$4.20 a day; 59.2% live below it, dated",
+   "source": "World Bank, 2012",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=HT"
+  }
+ ],
+ "newswire": [
+  {
+   "date": "2026-10-12",
+   "label": "12 Oct 2026",
+   "title": "Haïti : 75 millions de dollars alloués pour aider un demi-million de personnes",
+   "title_en": "Haiti: US$75 million allocated to help half a million people",
+   "lang": "fr",
+   "highlight_en": "US$75 million",
+   "highlight": "75 millions de dollars",
+   "url": "https://news.un.org/fr/story/2026/10/1159650",
+   "source": "ONU Info"
+  },
+  {
+   "date": "2026-07-17",
+   "label": "17 Jul 2026",
+   "title": "L’Union européenne alloue 500 000 euros pour renforcer la prévention de la diphtérie en Haïti",
+   "title_en": "The European Union allocates €500,000 to strengthen diphtheria prevention in Haiti",
+   "lang": "fr",
+   "highlight_en": "€500,000",
+   "highlight": "500 000 euros",
+   "url": "https://www.eeas.europa.eu/delegations/haiti/lunion-europeenne-alloue-500-000-euros-pour-renforcer-la-prevention-de-la-diphterie-en-haiti_fr",
+   "source": "EEAS (EU Delegation to Haiti)"
+  },
+  {
+   "date": "2026-06-24",
+   "label": "24 Jun 2026",
+   "title": "IDB Approves $69 Million for Les Cayes Airport and National Road No. 2",
+   "highlight": "$69 Million",
+   "url": "https://lenouvelliste.com/en/article/268920/idb-approves-69-million-for-les-cayes-airport-and-national-road-no-2",
+   "source": "Le Nouvelliste"
+  },
+  {
+   "date": "2026-04-17",
+   "label": "17 Apr 2026",
+   "title": "UN releases $140.5 million emergency fund to support 1 million people in Haiti",
+   "highlight": "$140.5 million",
+   "url": "https://www.caribbeannationalweekly.com/news/un-releases-140-5-million-emergency-fund-to-support-1-million-people-in-haiti/",
+   "source": "Caribbean National Weekly"
+  },
+  {
+   "date": "2025-11-27",
+   "label": "27 Nov 2025",
+   "title": "IDB Approves $243 Million in Funding for Haiti",
+   "highlight": "$243 Million",
+   "url": "https://lenouvelliste.com/en/article/262074/idb-approves-243-million-in-funding-for-haiti",
+   "source": "Le Nouvelliste"
+  },
+  {
+   "date": "2025-11-13",
+   "title": "World Bank Supports Upgrades in Haiti’s Transport Infrastructure",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/11/13/world-bank-supports-upgrades-in-haiti-s-transport-infrastructure",
+   "source": "World Bank",
+   "label": "13 Nov 2025"
+  },
+  {
+   "date": "2025-04-28",
+   "title": "World Bank provides US$50 million for advancing sustainable agriculture through a multisector landscape approach in Haiti",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/04/28/world-bank-provides-us-50-million-for-advancing-sustainable-agriculture-through-a-multisector-landscape-approach-in-hait",
+   "source": "World Bank",
+   "label": "28 Apr 2025"
+  },
+  {
+   "date": "2025-03-04",
+   "title": "World Bank Announces New Strategy for Haiti",
+   "highlight": "",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/03/04/world-bank-announces-new-strategy-for-haiti",
+   "source": "World Bank",
+   "label": "4 Mar 2025"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-20T04:29Z",
+ "reviewed": "2026-11-18T19:21Z",
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ht.svg",
+   "alt": "The flag of Haiti: blue over red in two equal horizontal bands, with a white panel in the centre bearing the arms of the Republic, a royal palm topped by the cap of liberty above a trophy of flags and cannons on a green lawn",
+   "flag": true
+  },
+  {
+   "kicker": "On the coat of arms",
+   "title": "The royal palm",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/haiti-palmiste.svg",
+   "alt": "The palmiste, a royal palm topped by the cap of liberty, as it stands on the arms of the Republic, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Haiti, Le Moniteur, 1987",
+   "url": "https://budget.gouv.ht/storage/app/uploads/public/5f4/5d6/08d/5f45d608db0a3669745147.pdf"
+  },
+  {
+   "kicker": "Liberté – Égalité – Fraternité",
+   "title": "The motto",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/symbols/haiti-trophy.svg",
+   "alt": "The trophy of arms from the arms of the Republic, flags and cannons gathered round a drum, engraved in gold on deep teal",
+   "source": "Constitution of the Republic of Haiti, Le Moniteur, 1987",
+   "url": "https://budget.gouv.ht/storage/app/uploads/public/5f4/5d6/08d/5f45d608db0a3669745147.pdf"
+  },
+  {
+   "kicker": "1804",
+   "title": "1 January",
+   "mark": "1"
+  }
+ ],
+ "brief": {
+  "about": "The Haiti Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Haiti Blueprint · In brief",
+  "heading": "Grants and disaster insurance. Energy still out of reach.",
+  "text": "Haiti draws on disaster insurance and grants: CCRIF paid US$23.4 million after Hurricane Matthew in 2016 and announced approximately US$40 million after the 2021 earthquake, and in 2026 the IDB approved a US$69 million grant for Les Cayes airport and National Route 2. 73.3% have basic drinking water (2024), 48.9% of city dwellers live outside slums (2022), the WHO service coverage index stands at 44 (2023) and 83.2% are moderately or severely food insecure (2023); education and livelihood rest on dated surveys (1997 and 2012). Energy is furthest from reach: 6% cook with clean fuels and 53.9% have electricity (2024). The Blueprint: finance built on Haiti’s diaspora, farmland and rivers can bring clean cooking and electricity to every home.",
+  "link": {
+   "text": "The Data Room for Haiti",
+   "url": "https://perfectnations.com/blueprints/haiti/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "CCRIF SPC, 2016 (the US$23.4 million payouts after Hurricane Matthew, paid on 17 October 2016)",
+    "url": "https://www.ccrif.org/node/11869"
+   },
+   {
+    "text": "CCRIF SPC, 2021 (the payout of approximately US$40 million after the earthquake of 14 August 2021)",
+    "url": "https://www.ccrif.org/news/ccrif-make-us40-million-payout-haiti-following-devastating-august-14-earthquake"
+   },
+   {
+    "text": "IDB, 2026 (the US$69 million grant for Les Cayes airport and National Route 2, approved on 24 June 2026)",
+    "url": "https://www.iadb.org/en/project/HA-J0014"
+   },
+   {
+    "text": "World Bank, 2024 (clean cooking: 6%)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=HT"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

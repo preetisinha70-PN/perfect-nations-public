@@ -1,0 +1,1744 @@
+<!-- ===========================================================================
+PERFECT NATIONS - HOMEPAGE - SECTION 01 - CIVILIZATION RE-DEFINED - v10.6 - 2026-12-17
+v10.6 (homepage v16.34, 17 Dec 2026), Preeti Sinha, President and CEO: "Yes" (to making the homepage lighter). The
+  country outlines of the planet (about 105 KB) leave the page for assets/home/pnhg-world.json, read with the
+  planet's libraries after the page has loaded and kept by the phone between visits.
+v10.5 (homepage v16.33, 17 Dec 2026), Preeti Sinha, President and CEO: "Absolutely important for me that the site
+  loads very fast". The page first, the planet after: the still picture of the planet shows at once, and the
+  planet's libraries (three.js and globe.gl, about 1 MB) are no longer preloaded with the page. They load once the
+  page has loaded and the phone is idle, and never on a connection that asks to save data or is slow (2G, 3G),
+  where the still picture stays. The list of open blueprints is read after the page has loaded too.
+v10.4 (homepage v16.32, 17 Dec 2026), Preeti Sinha, President and CEO: "Perfect nations.com is slow to load and jumps
+  to this section of homepage". The v10.2 guard that keeps the homepage at its top leaves this part and becomes
+  pages/home-top.html, the first script of the page, holding the top until the page has loaded.
+v10.3 (homepage v16.28, 16 Dec 2026), Preeti Sinha, Founder and Chief Designer: "Yes", to an Open the Community button
+  on the homepage. A third button under the planet, Open the Community, opens the Perfect Nations app
+  (app.perfectnations.com) in a new tab, after Subscribe free and Explore the blueprints.
+v10.2 (homepage v16.24, 14 Dec 2026), Preeti Sinha, Founder and Chief Designer: "pn jumps to this when I open homepage"
+  (a phone opening the homepage partway down, at The BASE standards. A market in each). The homepage now always opens
+  at its top: the browser is told not to restore an old scroll position, and in the first eight seconds, until the
+  visitor touches, clicks, scrolls with a wheel or presses a key, any jump the visitor did not make is undone. A link
+  to a section (#...) still opens at that section.
+v10.1 (homepage v16.23, 12 Dec 2026), Preeti Sinha, Founder and Chief Designer: "The civilization redefined and designing
+  the Prosperity fonts on homepage hero are too big. Use your best recommendations to Right the gonts so site looks
+  beautiful." The two headlines keep their order and their roles, at the sizes of a display headline and its line:
+  - "Civilization Re-Defined" (.pnhg-civ) is still the largest type on the homepage, on one line on laptops and phones
+    (about 98 px at 1440 x 900, was about 138 px; about 42 px at 390 x 844, was about 72 px on two lines);
+  - "Designing the Prosperity of Nations" (.pnhg-dpn) is its line: lighter (weight 400), about 43 px on one line
+    between gold hairlines at 1440 x 900 (was about 127 px on two lines), about 27 px on one line on phones (was about
+    59 px on three lines);
+  - the planet moves up into the first screen; the rest of the hero is unchanged.
+v10.0 (homepage v16.22, 12 Dec 2026), Preeti Sinha, Founder and Chief Designer: "On the hero - make Civilization
+  Re-Defined big and prominent. Below it say Designing the Prosperity of Nations also in big. Then move The development
+  finance platform for all nations to under the globe and remove sentence Perfect Nations provides. Civilization
+  Re-Defined should be the biggest font in the whole website and Designing ... should be next biggest font."
+  - "Civilization Re-Defined" is the headline (h1, .pnhg-civ): larger than every headline on every page of the site
+    (the largest elsewhere is the For Funders headline, clamp(3.2rem,8.4vw,8.2rem); on phones it is at most 64 px);
+  - "Designing the Prosperity of Nations" (.pnhg-dpn) directly under it, the next largest: larger than every other
+    headline on the site and smaller than Civilization Re-Defined at every width;
+  - "The development finance platform for every nation" (h2, .pnhg-plat) moves under the planet, above the search;
+  - the line "Perfect Nations provides development finance and innovation data to enable capital solutions." is gone;
+  - one centred column on laptops too (the words above, the planet below), as on phones; the planet fills its band.
+v9.5 (4 Dec 2026), Preeti Sinha, Founder: "Remove the circles from the globe in the hero homepage as one cannot click
+  on the circles." The deal circles (the seals of v9.0) and their key under the planet are gone; the planet still
+  turns, every nation still opens its blueprint, and the Capital Wire still turns the planet to a nation and shows its figure.
+v9.4 (3 Dec 2026), State of Nations v12.0: the deal card says "Analysis No. N" and Read the Analysis for a deal read by a
+  Perfect Nations Analysis.
+v9.3 (homepage v16.11, 2 Dec 2026), Preeti Sinha, Founder: "The search button is not doing anything when I hit return.
+  It's just giving the blueprint choice." The search under the line ends with "Every deal and mention of" the words
+  typed, which opens /search/?q= (every deal, Pipeline line, Deal Note and Newswire item), and Return opens it. The
+  nations, funders and standards found stay above it, one tap or arrow away.
+v9.2 (homepage v16.7, 2 Dec 2026), Preeti Sinha, Founder, asked that a tap on a deal circle open the deal itself,
+  not only its amount. A tap now turns the planet to the nation (a little south of it, so the nation sits above the
+  card), pins the figure and opens the deal card over the foot of the planet: the nation, date and signal, the figure
+  in gold, the Perfect Nations headline of its Deal Note, the Deal Note number, the kind of deal and the source, with
+  "Read the Deal Note" and "Source" (both open in a new tab). The Deal Note is found through window.pnDealNote, which
+  State of Nations (Section 02, v1.4) shares; without that section the card keeps the deal's own line and "Read the
+  source". A nation with more than one live deal shows "Next deal". On touch screens each circle answers a finger
+  (a 44 px target around the same 14 px seal): on a turning planet a smaller target let a tap land on the nation
+  beneath and open its blueprint. The planet stays still while the card is open and
+  turns on again when it closes (the X, or Escape). The key reads "Latest deals: tap a circle to open the deal". The
+  new code has no double ampersand, so the WordPress formatter cannot break it.
+v9.1 (homepage v16.4, 2 Dec 2026), Preeti Sinha, Founder: "I would like to add the key, but when I press on the
+  circle, it still jumps to the blueprint." A key under the planet explains the circles ("Latest deals: tap a circle for
+  the amount"), shown only while the planet carries deals. The fix: globe.gl reports every press on the planet as a
+  click on the nation beneath it, from its own listener on the planet's frame (pointerup, capture phase), so stopping
+  the circle's click did not stop the blueprint opening. The nation's click now ignores a press that began on a circle
+  (fromSeal), and the circle alone turns the planet and pins the amount.
+v9.0 (homepage v16.0, 2 Dec 2026), Preeti Sinha, Founder: "make a bold statement that this is a development
+  finance platform like PitchBook makes the statement that it is a private capital platform"; keep the globe "big on
+  both laptop and mobile". The statement leads, the planet shows the product:
+  - "Civilization Re-Defined" is the small line on top, between gold hairlines;
+  - the headline (h1) is "The development finance platform for every nation";
+  - the line under the planet: "Perfect Nations provides development finance and innovation data to enable capital
+    solutions." (replaces "Perfect Nations is a new-age sovereign advisory firm providing ...");
+  - a search box under the line reads the platform's own index (window.pnPlatformFind, the platform section), so a
+    visitor can open any nation, funder or standard from the first screen; it stays hidden if that section is absent;
+  - the planet is lit with the deals on the Capital Wire: a small Earthrise seal with a gold heart on each nation
+    with a live deal (from window.pnCwDeals and the pncw:deals event of Section 01b, the live file only, never
+    the stale seed). Tap a seal and the planet turns to the nation and pins its figure. No ripples, no pulses.
+  - "Designing the Prosperity of Nations" leaves the first screen for the close (Perfect Nations, the Convenor).
+  The planet keeps its size: full width on phones, the whole right half on laptops.
+v8.4 (homepage v15.4, 30 Nov 2026), the Founder: the line under the globe defines the firm: "Perfect Nations
+  is a new-age sovereign advisory firm providing development finance and innovation data to enable capital solutions."
+  It replaces "Perfect Nations unites innovative financing for development (FfD) with the assets every nation owns".
+v8.3 (homepage v14.0, 28 Nov 2026), the Founder: the site now serves banks, funders and governments, and
+  the Solutions move to the Data Room. The two buttons are Subscribe free (the State of Nations newsletter, /subscribe/)
+  and Explore the blueprints; Latest Solutions (#pn-solutions) is gone with the Solutions section.
+v8.2 (24 Nov 2026), the Founder: the borders "are a bit too thick" and "look a little amateurish". The
+  borders are now fine engraved lines: a deep bronze (#6B4E16, was near-black #4A360C), a ribbon half a pixel wide on
+  laptops (was 1.0 px) and 1.0 px on phones (was 1.3 px), drawn slightly translucent so they sit in the gold; and the
+  raised edges along the coasts are bronze (#8A6A26, was #5A4413), so coastlines read as a gold edge, not a dark rim.
+v8.1 (21 Nov 2026): window.PNHG_CFG.paths sends Palestine to /blueprints/state-of-palestine/, the address of its page.
+v8.0 (16 Nov 2026): the mission line reads "unites innovative financing for development (FfD) with the assets every
+  nation owns" (the Founder).
+Served live from GitHub (pages/home-hero.html) by the Perfect Nations Live Pages plugin;
+the root id stays pn-hero, so the widget already on the homepage is the one replaced.
+v7.9 (homepage v12.5, 11 Nov 2026), the Steward-General: "borderlines for the Africa continent are still not
+  clear". The cause: the page raises every nation opened since it was built (pnhgPromote, from the live list of
+  open blueprints, now all 195) to the height of an open blueprint, but each border stayed at the height it was
+  drawn at, under the raised gold. The borders of Algeria, Mali, Niger, Chad, Libya, Mauritania and the other
+  nations opened this week were hidden. The borders are now drawn again whenever nations are raised.
+v7.8 (homepage v12.3, 11 Nov 2026), the Steward-General: "the borders of the countries on the Africa continent are
+  not clear". A WebGL line is one pixel of the drawing buffer, which on a phone is about a third of a pixel on
+  screen, too faint on the bright gold of Africa. On sharp screens every border is now also a thin dark ribbon
+  laid on the planet, 1.3 px wide on phones and 1.0 px on retina laptops, that keeps its width on screen as the
+  planet is zoomed. The one-pixel line is always drawn too, so ordinary laptop screens look as before. The
+  camera's near plane moves from 0.1 to 10, so the depth buffer is about a hundred times finer and no border
+  is lost under the gold on a phone's coarser depth buffer.
+v7.7 (homepage v12.2, 10 Nov 2026), the Steward-General: "the homepage globe is not showing the border lines for
+  the nations". The long straight borders (Algeria, Libya, Egypt, Sudan, Mali, Niger, Chad, Mauritania) were
+  drawn as single straight chords between far-apart points; a chord cuts under the curve of the planet, so the
+  gold of the nations hid it. With 20 more African blueprints now open in the same bright gold, those nations
+  read as one block. Every border is now cut into pieces of at most half a degree that follow the curve,
+  sits a little higher above the gold (0.0020 of the radius, was 0.0012), and the gold is set a touch behind it
+  in depth (polygon offset), so phones with less depth precision also draw every line.
+v7.6 (homepage v11.3, 9 Nov 2026), the Steward-General: on a laptop the line under the globe ("Every nation is
+  on the Blueprints map. Open the map") ran over the globe's bottom; it is removed (Find your nation goes to the
+  map). The figures row (195 nations, 44 blueprints open, 7 standards, 824m in extreme poverty) is removed too:
+  the story below shows the 824m and the seven standards, and the Blueprints band shows 44 of 195 nations.
+v7.5 (homepage v11.0, 9 Nov 2026): fewer words (the Steward-General). The mission line is one line; the story that follows (Imagine a Perfect Nation) shows how.
+v7.4 (homepage v10.0, 8 Nov 2026): the second button reads Latest Solutions and opens Solutions for Nations
+  (#pn-solutions), the outcomes that now follow Blueprints; What we do sits lower on the page.
+v7.3 (homepage v9.0, 8 Nov 2026): the three steps Assets, Capital, Solutions.
+v7.2 (homepage v8.2, the designer's layout, 8 Nov 2026): the scale ribbon at the foot of the first
+  screen: 195 nations, blueprints open (live from pages/manifest.json), 7 basic living standards and
+  the people still in extreme poverty (live from figures/perfect-capita.json). On laptops it runs
+  under both the words and the planet, between two gold hairlines.
+v7.1: the Steward-General's choices of 8 Nov 2026 (homepage v8.1):
+  - the two headlines return: "Civilization Re-Defined" (the headline) and, directly under it,
+    "Designing the Prosperity of Nations"; the line ends "design how to finance it";
+  - nothing revolves while the planet is drawn: the seven stars and the "Drawing the world" label are
+    gone; the still planet shows until the moving planet takes its place;
+  - the sea is lapis lazuli (#1F45A3 lit, #0A1D5C in shadow; was #0B2A72 and #041238), the stone
+    gold has been set in for thousands of years; a new loading still matches
+    (assets/home/pn-home-globe-gold-poster-v6.webp, served by jsDelivr from this repository);
+  - section 01a, The Story of Perfect Nations (the race), leaves this part: the Cup section
+    (home-cup.html) now holds the Vision and the Mission under the logo.
+v7.0: the story first (homepage v8.0, the site made simple, approved in principle by the Steward-General
+  on 8 Nov 2026). The first screen now says the human mission in plain words:
+  - eyebrow "Ending extreme poverty, nation by nation";
+  - headline "Every nation is richer than its balance sheet." (was "Civilization Re-Defined");
+  - one line: innovative finance counts what a nation owns, prices what its
+    people need and designs how to pay for it (the three steps, set out in the next section);
+  - buttons "Find your nation" and "How it works" (to the three steps, #pn-steps).
+  "Designing the Prosperity of Nations" leaves the first screen; it stays as the footer line.
+  Laptops (1024 px and wider): the words on the left, the golden planet on the right, so the whole
+  message and a larger planet (about 600 px at 1440 x 900, was 540) share the first screen.
+  Phones and tablets keep the centred order: cup, eyebrow, headline, planet, line, buttons.
+  The waiting card no longer points to "the maps below" (they left the homepage); it opens /blueprints/.
+v6.4: room to breathe on laptops. The band no longer tucks under the title; it starts just below it,
+  so the top of the planet sits clear of "Civilization Re-Defined" (about 50 px at 1440 x 900). The
+  planet stays larger than before v6.2 (about 540 px across at 1440 x 900, against 472 px).
+v6.3: the planet survives a graphics reset. A laptop browser can take the planet's drawing surface
+  away (a graphics reset, after a long scroll, a sleep or a switch between graphics chips); the page
+  then showed a blank white panel with a sad face. Now the still planet shows in its place at once,
+  and the moving planet returns as soon as the browser gives the surface back. The planet also asks
+  for the low-power graphics chip, which avoids the switch that causes most resets on laptops.
+v6.2: calmer and larger, at the Steward-General's request. The race band is much slimmer (about
+  half its height on laptops; 2:1 on phones). The ignition ripples are removed (they
+  read as explosions), the sea is a darker ultramarine (#0B2A72 falling to #041238) with no gold
+  flecks, and on laptops the planet is larger: the band is taller and tucks under the title. A new
+  loading still (pn-home-globe-gold-poster-v5.webp, Media 17748) matches. Hovering a published nation
+  fetches its blueprint ahead, so a click opens it sooner.
+v6.1: the counter of open blueprints is removed from the planet (decision of the Steward-General).
+  The gold ripples of the ignition stay.
+v6.0: the planet opens the blueprints and lights up. Choosing a published nation opens its blueprint
+  at once in a new tab (it used to open the Nations Menu card, then the page in the same tab). The
+  ignition: when the planet appears, the 44 open blueprints light up one by one with gold ripples
+  while a large gold counter climbs to 44 of 195; afterwards one open nation ripples every few
+  seconds. On phones the counter is a gold pill under the planet.
+v5.7: the objective line names the mission.
+v5.6: the planet's colours carry meaning. The 44 open blueprints are bright gold (#FFD45C) with a
+  soft glow and stand a little higher; every other nation is a quieter antique gold (#CDAC60); a touched
+  nation turns pale gold (#FFE9A6). Borders are deep bronze. The sea is a deeper ultramarine
+  (#1440A0 falling to #081D52), which stands apart from the Earthrise ground. The gold flecks are
+  fewer and smaller, so the open nations lead. Ring, halo and background are unchanged.
+v5.5: the objective in one line, directly under "Designing the Prosperity of Nations": Perfect
+  Nations helps every nation guarantee seven basic standards of living to every citizen, paid for
+  by the wealth it already owns. The planet band is 40 px shorter on laptops, so the line shows on
+  the first screen. The second button is "How it works" (the five moves). The Story
+  of Perfect Nations loses its lead paragraph, which the new line now says. Its closing line is
+  smaller, and on phones the runner band is shorter (3:2) with wider margins (24 px).
+v5.4: "Find on the planet". The Capital Wire (Section 01b v2.0) can turn the planet to a nation,
+  raise it in bright gold and pin it with gold rings and the deal figure for nine seconds
+  (window.pnhgFocus). Nothing else changes.
+v5.3: brighter for phones: richer gold with its shine, a brighter sapphire sea, a stronger gold
+  halo, brighter flecks and ring, sharper drawing and a larger planet on phones.
+v5.2, the golden planet, refined:
+  - Every nation in gold on a deep sapphire sea with glinting gold flecks, a gold halo, a gold ring
+    on its edge and a slowly turning bezel. No stars above the planet.
+  - Faster: the planet appears at once (no grow-in) and starts the moment the two libraries arrive.
+    Until then the still planet shows inside the seven stars of the logo, revolving, with
+    "Drawing the world".
+  - Proportions: a smaller cup, a calmer headline, a larger planet band.
+  - Section 01a is "The Story of Perfect Nations": compact, no description of the logo, a joyous
+    runner drawn in three gold strokes, gold tape and bursting gold stars.
+v5.1 (natural Earth) was not published; v5.0: "Civilization Re-Defined" above, "Designing the
+Prosperity of Nations" below.
+Declares PNHG_CFG (v10.6: the outlines, PNHG_WORLD, are read from assets/home/pnhg-world.json after the load).
+Country outlines: Natural Earth 1:50m (world-atlas 2.0), simplified to a tenth of a degree.
+EDITORIAL: the still picture shown while the planet loads (v7.1: lapis, from this repository) is
+https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp
+If the address differs, change it in the two places it appears (search for pn-home-globe-gold).
+=========================================================================== -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp" fetchpriority="high">
+<style>
+#pn-hero{
+  --g:var(--pn-brand-gold,#E3C258);
+  --gs:#F0D68F;
+  --iv:#F5F1E8;
+  --tm:rgba(245,241,232,.84);
+  --td:rgba(245,241,232,.62);
+  --er:#0B3D45; --er2:#093239; --er3:#082A30;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
+  --pnhg-headh:0px;
+  --pd:clamp(300px, min(86vw, calc((100svh - 270px) * .86)), 760px);
+
+  position:relative; isolation:isolate;
+  width:100vw; margin-left:calc(50% - 50vw);
+  overflow-x:hidden; overflow-x:clip;
+  box-sizing:border-box;
+  padding:calc(var(--pnhg-headh) + clamp(14px,2.6vh,30px)) clamp(16px,4vw,56px) clamp(28px,4.4vh,50px);
+  color:var(--iv); font-family:var(--bd); line-height:1.6; text-align:center;
+  background:
+    radial-gradient(70% 38% at 50% 0%, rgba(20,92,100,.55) 0%, transparent 72%),
+    linear-gradient(180deg,var(--er) 0%,var(--er) 22%,var(--er2) 64%,var(--er3) 100%);
+}
+#pn-hero::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+#pn-hero::after{
+  content:""; position:absolute; z-index:-1; pointer-events:none;
+  inset:clamp(8px,1.2vw,16px); border:1px solid rgba(227,194,88,.16);
+  box-shadow:inset 0 0 0 5px rgba(11,61,69,0), inset 0 0 0 6px rgba(227,194,88,.07);
+}
+#pn-hero *,#pn-hero *::before,#pn-hero *::after{ box-sizing:border-box; }
+
+.elementor-widget-html:has(#pn-hero),
+.elementor-widget:has(#pn-hero),
+.elementor-widget-wrap:has(#pn-hero),
+.elementor-container:has(#pn-hero),
+.elementor-column:has(#pn-hero),
+.elementor-section:has(#pn-hero),
+.e-con-inner:has(#pn-hero),
+.e-con:has(#pn-hero),
+#content:has(#pn-hero),
+.site-content:has(#pn-hero),
+.ast-container:has(#pn-hero){
+  padding-top:0 !important; padding-bottom:0 !important;
+  margin-top:0 !important; margin-bottom:0 !important;
+  --widgets-spacing:0px !important; row-gap:0 !important;
+}
+
+/* ---------- the crown ---------- */
+#pn-hero .pnhg-crown{ position:relative; z-index:3; display:flex; justify-content:center; }
+#pn-hero svg.pnhg-cup{ display:block; width:clamp(66px,5.2vw,94px); height:auto; aspect-ratio:2/1; color:var(--g); overflow:visible; }
+#pn-hero svg.pnhg-cup path,#pn-hero svg.pnhg-cup rect{ fill:currentColor; }
+
+/* ---------- Civilization Re-Defined ---------- */
+#pn-hero h1.pnhg-h1{
+  position:relative; z-index:3;
+  margin:clamp(2px,.6vh,8px) auto 0; max-width:none;
+  font-family:var(--hd); font-weight:600; text-transform:none;
+  font-size:clamp(2.5rem,6.2vw,6rem); line-height:.92; letter-spacing:-.025em; text-wrap:balance;
+  color:#F5ECD2 !important; text-shadow:none !important;
+  background:linear-gradient(180deg,#FFFDF4 0%,#F6E9C4 52%,#E5CB86 100%);
+  -webkit-background-clip:text; background-clip:text;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  #pn-hero h1.pnhg-h1{ -webkit-text-fill-color:transparent; }
+}
+
+/* ---------- the planet ---------- */
+#pn-hero .pnhg-globe{
+  position:relative; z-index:1;
+  margin:clamp(2px,.6vh,8px) calc(50% - 50vw) 0;
+  width:100vw; max-width:none;
+  height:clamp(500px, calc(100svh - 270px), 880px);
+}
+@media (min-width:761px){
+  #pn-hero .pnhg-globe{ margin-top:clamp(6px, 1.2vh, 14px); }
+}
+#pn-hero .pnhg-rose{
+  position:absolute; left:50%; top:50%; z-index:0; pointer-events:none;
+  width:calc(var(--pd) * 1.72); height:calc(var(--pd) * 1.72); max-width:none;
+  transform:translate(-50%,-50%);
+}
+#pn-hero .pnhg-rose svg{ display:block; width:100%; height:100%; overflow:visible; }
+@media (prefers-reduced-motion:no-preference){
+  #pn-hero .pnhg-rose svg{ animation:pnhgRose 260s linear infinite; }
+}
+@keyframes pnhgRose{ to{ transform:rotate(360deg); } }
+#pn-hero .pnhg-well{
+  position:absolute; left:50%; top:50%; z-index:0; pointer-events:none;
+  width:calc(var(--pd) * 1.5); height:calc(var(--pd) * 1.5); border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle, rgba(4,20,28,.55) 0%, rgba(4,20,28,.32) 40%, rgba(4,20,28,0) 68%);
+}
+#pn-hero .pnhg-stage{ position:absolute; inset:0; z-index:2; cursor:grab; }
+#pn-hero .pnhg-stage,
+#pn-hero .pnhg-stage canvas{ touch-action:pan-y !important; }
+#pn-hero .pnhg-stage canvas{ display:block; outline:none; }
+#pn-hero .pnhg-stage.is-lost{ visibility:hidden; }
+#pn-hero .pnhg-fallback.is-still p,#pn-hero .pnhg-fallback.is-still a{ display:none; }
+
+/* ---------- Designing the Prosperity of Nations ---------- */
+#pn-hero .pnhg-sub{
+  position:relative; z-index:3;
+  display:flex; align-items:center; justify-content:center; gap:clamp(14px,2vw,26px);
+  margin:clamp(4px,1vh,12px) auto 0; max-width:none;
+  font-family:var(--hd); font-weight:600; text-transform:uppercase;
+  font-size:clamp(1.05rem,2vw,1.75rem); line-height:1.15; letter-spacing:.16em; color:var(--iv);
+}
+#pn-hero .pnhg-sub::before,#pn-hero .pnhg-sub::after{
+  content:""; flex:0 0 clamp(36px,6vw,96px); height:1px;
+  background:linear-gradient(90deg,rgba(227,194,88,0),rgba(227,194,88,.85));
+}
+#pn-hero .pnhg-sub::after{ background:linear-gradient(90deg,rgba(227,194,88,.85),rgba(227,194,88,0)); }
+
+/* v5.5: the objective, in one line */
+#pn-hero .pnhg-obj{
+  position:relative; z-index:3; margin:clamp(8px,1.4vh,14px) auto 0; max-width:62ch;
+  font-family:var(--bd); font-weight:400; font-size:clamp(1.02rem,1.35vw,1.22rem); line-height:1.45;
+  color:rgba(245,241,232,.88); text-wrap:balance;
+}
+#pn-hero .pnhg-obj b{ font-weight:600; color:var(--g); }
+#pn-hero .pnhg-ctas{
+  position:relative; z-index:3;
+  display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap;
+  margin-top:clamp(16px,2.2vh,24px);
+}
+#pn-hero .pnhg-btn{
+  display:inline-flex; align-items:center; gap:14px;
+  padding:13px 26px 11px; border-radius:999px; text-decoration:none;
+  font-family:var(--hd); font-size:.74rem; font-weight:700;
+  letter-spacing:.19em; text-transform:uppercase;
+  border:1px solid var(--g);
+  transition:transform .22s ease, background .22s ease, color .22s ease, box-shadow .22s ease;
+}
+#pn-hero .pnhg-btn::after{
+  content:"\2192"; font-family:Arial,sans-serif; font-size:1rem; letter-spacing:0;
+  transition:transform .3s cubic-bezier(.22,1,.36,1);
+}
+#pn-hero .pnhg-btn:hover{ transform:translateY(-2px); }
+#pn-hero .pnhg-btn:hover::after{ transform:translateX(6px); }
+#pn-hero .pnhg-btn:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
+#pn-hero .pnhg-btn--gold{ background:var(--g); color:#1A140C; box-shadow:0 14px 36px rgba(227,194,88,.30); }
+#pn-hero .pnhg-btn--gold:hover{ background:var(--gs); }
+#pn-hero .pnhg-btn--line{ background:transparent; color:var(--g); border-color:rgba(227,194,88,.55); }
+#pn-hero .pnhg-btn--line:hover{ border-color:var(--g); background:rgba(227,194,88,.10); }
+
+/* ---------- globe controls ---------- */
+#pn-hero .pnhg-ctl{ position:absolute; z-index:5; right:clamp(12px,3vw,40px); bottom:clamp(24px,6vh,70px); display:flex; flex-direction:column; gap:8px; }
+#pn-hero .pnhg-ctl[hidden]{ display:none; }
+#pn-hero .pnhg-ctl button{
+  display:flex; align-items:center; justify-content:center; padding:0;
+  width:42px; height:42px; border-radius:50%; cursor:pointer;
+  border:1px solid rgba(227,194,88,.45); background:rgba(8,42,48,.82); color:var(--g);
+  font-family:var(--hd); font-size:1.1rem; font-weight:700; line-height:1;
+  transition:background .2s ease,border-color .2s ease,color .2s ease;
+}
+#pn-hero .pnhg-ctl button:hover{ background:var(--g); border-color:var(--g); color:#1A140C; }
+#pn-hero .pnhg-ctl button:focus-visible{ outline:2px solid var(--gs); outline-offset:2px; }
+#pn-hero .pnhg-ctl button.is-off{ border-color:var(--iv); color:var(--iv); }
+
+/* ---------- name card: shown when a nation is chosen on the planet ---------- */
+#pn-hero .pnhg-plate{
+  position:absolute; z-index:7; left:50%; top:50%;
+  transform:translate(-50%,-50%) scale(.96);
+  min-width:min(80%,340px); padding:22px 28px 24px; border-radius:18px;
+  pointer-events:none;
+  background:var(--er); border:1px solid rgba(227,194,88,.6);
+  box-shadow:0 22px 60px rgba(2,14,22,.55);
+  opacity:0; transition:opacity .2s ease, transform .2s ease;
+}
+#pn-hero .pnhg-plate.is-on{ opacity:1; transform:translate(-50%,-50%) scale(1); pointer-events:auto; }
+#pn-hero .pnhg-plate b{
+  display:block; font-family:var(--hd); font-weight:600;
+  font-size:clamp(1.6rem,3.2vw,2.3rem); line-height:1.02; letter-spacing:-.01em; color:var(--iv);
+}
+#pn-hero .pnhg-plate i{
+  display:block; margin-top:6px; font-style:normal; font-family:var(--bd);
+  font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--td);
+}
+#pn-hero .pnhg-plate__go{
+  display:inline-block; margin-top:14px; font-family:var(--hd); font-size:.66rem; font-weight:700;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--g) !important; text-decoration:none !important;
+  border-bottom:1px solid rgba(227,194,88,.55); padding-bottom:3px;
+}
+
+/* ---------- tooltip ---------- */
+#pn-hero .scene-tooltip{ font-family:var(--bd) !important; color:var(--iv) !important; text-align:center; }
+#pn-hero .pnhg-tip{
+  display:inline-block; padding:8px 14px; border-radius:12px;
+  background:var(--er); border:1px solid rgba(227,194,88,.55);
+  box-shadow:0 10px 26px rgba(2,14,22,.45);
+  font-family:var(--bd); font-size:.86rem; line-height:1.35; color:var(--iv); white-space:nowrap;
+}
+#pn-hero .pnhg-tip b{ display:block; font-family:var(--hd); font-size:1.1rem; font-weight:600; }
+#pn-hero .pnhg-tip i{ font-style:normal; font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; color:var(--g); }
+
+/* ---------- waiting: the stars of the logo revolve while the world is drawn ---------- */
+#pn-hero .pnhg-fallback{
+  position:absolute; z-index:6; inset:0; display:flex; flex-direction:column;
+  align-items:center; justify-content:flex-end; gap:10px; padding:0 24px 18px;
+  overflow:hidden; pointer-events:none; transition:opacity .5s ease;
+}
+#pn-hero .pnhg-fallback[hidden]{ display:none; }
+#pn-hero .pnhg-fallback.is-fading{ opacity:0; }
+#pn-hero img.pnhg-poster{
+  position:absolute; left:50%; top:50%; z-index:0; display:block;
+  width:calc(var(--pd) * 1.16) !important; height:auto !important; max-width:none !important;
+  transform:translate(-50%,-50%); pointer-events:none;
+}
+#pn-hero .pnhg-orbit{
+  position:absolute; left:50%; top:50%; z-index:1; display:none;
+  width:calc(var(--pd) * 1.13); height:calc(var(--pd) * 1.13); transform:translate(-50%,-50%);
+}
+#pn-hero .pnhg-orbit svg{ display:block; width:100%; height:100%; overflow:visible; }
+#pn-hero .pnhg-wait{
+  position:absolute; left:50%; top:50%; z-index:2; display:none; transform:translate(-50%,-50%);
+  padding:9px 18px 8px; border-radius:999px; white-space:nowrap;
+  background:rgba(8,42,48,.72); border:1px solid rgba(227,194,88,.45);
+  font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.26em; text-transform:uppercase; color:var(--g);
+}
+/* v7.1: no revolving stars and no label while the planet is drawn; the still planet only */
+#pn-hero .pnhg-fallback.is-waiting .pnhg-orbit,
+#pn-hero .pnhg-fallback.is-waiting .pnhg-wait{ display:none; }
+@media (prefers-reduced-motion:no-preference){
+  #pn-hero .pnhg-fallback.is-waiting .pnhg-orbit svg{ animation:pnhgOrbit 6s linear infinite; }
+  #pn-hero .pnhg-orbit use{ animation:pnhgGlint 1.8s ease-in-out infinite; }
+  #pn-hero .pnhg-orbit use:nth-of-type(2n){ animation-delay:-.6s; }
+  #pn-hero .pnhg-orbit use:nth-of-type(3n){ animation-delay:-1.2s; }
+}
+@keyframes pnhgOrbit{ to{ transform:rotate(360deg); } }
+@keyframes pnhgGlint{ 0%,100%{ opacity:.55; } 50%{ opacity:1; } }
+#pn-hero .pnhg-fallback p,#pn-hero .pnhg-fallback a{ position:relative; z-index:3; pointer-events:auto; }
+#pn-hero .pnhg-fallback p{ margin:0; max-width:34ch; color:var(--tm); font-size:.98rem; }
+#pn-hero .pnhg-fallback a{
+  font-family:var(--hd); font-size:.76rem; font-weight:700; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--g); text-decoration:none;
+  border-bottom:1px solid rgba(227,194,88,.5); padding-bottom:3px;
+}
+#pn-hero .pnhg-fallback.is-waiting p,
+#pn-hero .pnhg-fallback.is-waiting a{ display:none; }
+
+/* ---------- phone ---------- */
+@media (max-width:760px){
+  #pn-hero{ padding-bottom:30px; }
+  #pn-hero::after{ display:none; }
+  #pn-hero .pnhg-globe{ height:clamp(360px, 108vw, 70svh); margin:4px calc(50% - 50vw) 0; }
+  #pn-hero h1.pnhg-h1{ font-size:clamp(2.3rem,11.2vw,3rem); line-height:.94; }
+  #pn-hero svg.pnhg-cup{ width:64px; }
+  #pn-hero .pnhg-sub{ font-size:clamp(1.05rem,5vw,1.3rem); letter-spacing:.12em; }
+  #pn-hero .pnhg-sub__t > span{ display:block; }
+  #pn-hero .pnhg-sub::before,#pn-hero .pnhg-sub::after{ display:none; }
+  #pn-hero .pnhg-obj{ max-width:32ch; margin-top:10px; font-size:1rem; line-height:1.42; }
+  #pn-hero .pnhg-ctas{ flex-direction:column; align-items:stretch; gap:10px; max-width:320px; margin-left:auto; margin-right:auto; }
+  #pn-hero .pnhg-btn{ padding:12px 22px 10px; justify-content:center; }
+  #pn-hero .pnhg-ctl{ display:none; }
+}
+@media (prefers-reduced-motion:reduce){
+  #pn-hero *{ transition:none !important; animation:none !important; }
+}
+
+/* =========================== v7.1 - THE TWO HEADLINES, BESIDE THE PLANET =========================== */
+#pn-hero h1.pnhg-h1{ margin-top:clamp(8px,1.2vh,14px); }
+#pn-hero .pnhg-sub{ margin-top:clamp(10px,1.4vh,16px); }
+@media (max-width:760px){
+  #pn-hero .pnhg-sub{ margin-top:10px; }
+}
+/* laptops: the words on the left, the planet on the right; the words sit level with the planet's middle */
+@media (min-width:1024px){
+  #pn-hero{
+    display:grid;
+    grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+    grid-template-rows:1fr auto auto auto auto auto 1.15fr;
+    column-gap:clamp(8px,1.6vw,32px);
+    padding-left:clamp(48px,6vw,120px); padding-right:clamp(8px,1.4vw,28px);
+    text-align:left;
+  }
+  #pn-hero .pnhg-crown{ grid-column:1; grid-row:2; justify-content:flex-start; }
+  #pn-hero h1.pnhg-h1{
+    grid-column:1; grid-row:3; margin:clamp(12px,1.8vh,20px) 0 0; max-width:none;
+    font-size:clamp(3.4rem,6vw,7rem); line-height:.9;
+  }
+  #pn-hero .pnhg-h1a,#pn-hero .pnhg-h1b{ display:block; }
+  #pn-hero .pnhg-sub{
+    grid-column:1; grid-row:4; justify-content:flex-start; margin:clamp(16px,2.2vh,24px) 0 0;
+    font-size:clamp(1.02rem,1.4vw,1.42rem); letter-spacing:.2em;
+  }
+  #pn-hero .pnhg-sub::before{ flex-basis:clamp(28px,3vw,48px); }
+  #pn-hero .pnhg-sub::after{ display:none; }
+  #pn-hero .pnhg-obj{
+    grid-column:1; grid-row:5; margin:clamp(14px,2vh,22px) 0 0; max-width:46ch;
+    font-size:clamp(1.06rem,1.3vw,1.24rem); line-height:1.5; text-wrap:pretty;
+  }
+  #pn-hero .pnhg-ctas{ grid-column:1; grid-row:6; justify-content:flex-start; margin-top:clamp(20px,2.8vh,30px); }
+  #pn-hero .pnhg-globe{
+    grid-column:2; grid-row:1 / -1; align-self:center;
+    width:auto; max-width:none; margin:0;
+    height:clamp(540px, calc(100svh - 150px), 880px);
+  }
+  #pn-hero .pnhg-ctl{ right:clamp(6px,1vw,16px); }
+}
+
+@media (min-width:1024px){
+  #pn-hero{ grid-template-rows:1fr auto auto auto auto auto 1fr; }
+  #pn-hero .pnhg-globe{ grid-row:1 / 8; }
+}
+/* =========================== v9.0 - THE DEVELOPMENT FINANCE PLATFORM =========================== */
+/* the small line on top: Civilization Re-Defined, between gold hairlines */
+#pn-hero .pnhg-sub{ font-size:clamp(.86rem,1.2vw,1.12rem); letter-spacing:.26em; color:var(--tm); }
+#pn-hero .pnhg-sub__t > span{ display:inline; }
+/* the statement */
+#pn-hero h1.pnhg-h1{
+  max-width:15ch; margin-left:auto; margin-right:auto;
+  font-size:clamp(2.5rem,4.6vw,5.4rem); line-height:.95; letter-spacing:-.02em; text-wrap:balance;
+}
+#pn-hero h1.pnhg-h1{ background:none; color:#FBF5E4 !important; -webkit-text-fill-color:#FBF5E4; }
+#pn-hero h1.pnhg-h1 b{ font-weight:inherit; color:var(--g); -webkit-text-fill-color:var(--g); background:none; }
+/* the line and the search, under the planet */
+#pn-hero .pnhg-say{ position:relative; z-index:4; margin:clamp(6px,1vh,12px) auto 0; max-width:620px; }
+#pn-hero .pnhg-say .pnhg-obj{ margin-top:0; }
+#pn-hero .pnhg-find{ position:relative; margin:clamp(14px,2vh,20px) auto 0; max-width:520px; text-align:left; }
+#pn-hero .pnhg-find[hidden]{ display:none; }
+#pn-hero .pnhg-find svg{ position:absolute; left:20px; top:17px; width:19px; height:19px; pointer-events:none; }
+#pn-hero .pnhg-q{
+  display:block; width:100%; min-height:54px; margin:0; padding:0 20px 0 52px; border-radius:999px;
+  border:1px solid rgba(227,194,88,.6); background:rgba(4,20,28,.55); color:var(--iv);
+  font-family:var(--bd); font-size:1.05rem; box-shadow:0 18px 40px -22px rgba(0,0,0,.7);
+  -webkit-appearance:none; appearance:none;
+}
+#pn-hero .pnhg-q::placeholder{ color:var(--td); opacity:1; }
+#pn-hero .pnhg-q:focus{ outline:2px solid var(--g); outline-offset:2px; background:rgba(4,20,28,.82); }
+#pn-hero .pnhg-res{ position:absolute; z-index:30; left:0; right:0; top:60px; list-style:none; margin:0; padding:6px; background:#FBF7EE; border-radius:16px; box-shadow:0 28px 60px -20px rgba(0,0,0,.6); }
+#pn-hero .pnhg-res[hidden]{ display:none; }
+#pn-hero .pnhg-res li{ margin:0; padding:0; }
+#pn-hero .pnhg-res a{ display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:46px; padding:8px 14px; border-radius:10px; color:#13262A; text-decoration:none; }
+#pn-hero .pnhg-res a b{ font-family:var(--hd); font-weight:600; font-size:1.06rem; color:#0B3D45; }
+#pn-hero .pnhg-res a span{ font-size:.8rem; color:rgba(19,38,42,.6); white-space:nowrap; }
+#pn-hero .pnhg-res a.is-on,#pn-hero .pnhg-res a:hover{ background:#F4ECD8; }
+#pn-hero .pnhg-res a.pnhg-all{ margin-top:4px; border-top:1px solid rgba(19,38,42,.12); border-radius:0 0 10px 10px; }
+#pn-hero .pnhg-res a.pnhg-all span{ color:#7E5A0C; font-weight:600; }
+#pn-hero .pnhg-res li.pnhg-none{ padding:12px 14px; color:rgba(19,38,42,.6); font-size:.92rem; }
+/* the deals on the Capital Wire, on the planet: a still Earthrise seal with a gold heart */
+#pn-hero .pnhg-deal{ position:relative; width:0; height:0; pointer-events:none; }
+#pn-hero .pnhg-deal i{ position:absolute; left:-12px; top:-12px; width:24px; height:24px; border-radius:50%; pointer-events:auto; cursor:pointer; }
+#pn-hero .pnhg-deal i::before{
+  content:""; position:absolute; left:5px; top:5px; width:14px; height:14px; border-radius:50%; box-sizing:border-box;
+  background:radial-gradient(circle, #FFE9A3 0 2.6px, #0B3D45 3.2px); border:2px solid #FFF6D8;
+  box-shadow:0 0 0 1px rgba(11,61,69,.55), 0 4px 10px rgba(2,14,22,.45);
+}
+#pn-hero .pnhg-deal i:hover::before{ border-color:#E3C258; }
+/* v9.2: on touch screens the circle answers a finger: a 44 px target around the same 14 px seal */
+@media (pointer:coarse){
+  #pn-hero .pnhg-deal i{ left:-22px; top:-22px; width:44px; height:44px; }
+  #pn-hero .pnhg-deal i::before{ left:15px; top:15px; }
+}
+@media (max-width:760px){
+  #pn-hero .pnhg-sub{ font-size:.82rem; letter-spacing:.24em; }
+  #pn-hero .pnhg-sub::before,#pn-hero .pnhg-sub::after{ display:block; flex:0 0 28px; }
+  #pn-hero h1.pnhg-h1{ max-width:13ch; font-size:clamp(2.35rem,10.6vw,3rem); line-height:.96; }
+  #pn-hero .pnhg-say{ margin-top:2px; padding:0 2px; }
+  #pn-hero .pnhg-find{ margin-top:14px; max-width:none; }
+  #pn-hero .pnhg-find svg{ top:16px; }
+  #pn-hero .pnhg-q{ min-height:52px; font-size:1rem; }
+}
+@media (min-width:1024px){
+  #pn-hero .pnhg-crown{ grid-row:2; }
+  #pn-hero .pnhg-sub{ grid-column:1; grid-row:3; margin:clamp(14px,2vh,22px) 0 0; font-size:clamp(.86rem,1vw,1.02rem); }
+  #pn-hero h1.pnhg-h1{ grid-column:1; grid-row:4; margin:clamp(12px,1.8vh,20px) 0 0; max-width:14ch; font-size:clamp(3rem,4.7vw,5.6rem); line-height:.93; }
+  #pn-hero .pnhg-say{ grid-column:1; grid-row:5; margin:clamp(16px,2.4vh,26px) 0 0; max-width:none; }
+  #pn-hero .pnhg-say .pnhg-obj{ margin:0; max-width:44ch; }
+  #pn-hero .pnhg-find{ margin:clamp(16px,2.2vh,22px) 0 0; }
+}
+/* v9.1: the key to the deal circles, under the planet */
+#pn-hero .pnhg-key{
+  position:absolute; z-index:5; left:50%; bottom:clamp(4px,1.2vh,14px); transform:translateX(-50%);
+  display:flex; align-items:center; gap:8px; margin:0; padding:5px 13px 4px; white-space:nowrap; pointer-events:none;
+  border-radius:999px; border:1px solid rgba(227,194,88,.38); background:rgba(8,42,48,.78);
+  font-family:var(--bd); font-size:.8rem; line-height:1.3; letter-spacing:.02em; color:var(--tm);
+}
+#pn-hero .pnhg-key[hidden]{ display:none; }
+#pn-hero .pnhg-key i{
+  flex:0 0 auto; width:13px; height:13px; border-radius:50%; box-sizing:border-box;
+  background:radial-gradient(circle, #FFE9A3 0 2.4px, #0B3D45 3px); border:2px solid #FFF6D8;
+}
+@media (max-width:760px){ #pn-hero .pnhg-key{ font-size:.76rem; bottom:2px; } }
+/* v9.2: the deal card, opened by a tap on a circle, over the foot of the planet */
+#pn-hero .pnhg-dc{
+  position:absolute; z-index:8; left:50%; bottom:clamp(8px,1.6vh,18px); transform:translateX(-50%);
+  width:min(452px, calc(100% - 24px)); box-sizing:border-box; margin:0; padding:14px 16px 14px 18px; text-align:left;
+  border-radius:14px; border:1px solid rgba(227,194,88,.55); background:#082A30;
+  box-shadow:0 24px 54px -18px rgba(2,14,22,.75); color:var(--iv); font-family:var(--bd);
+}
+#pn-hero .pnhg-dc[hidden]{ display:none; }
+#pn-hero .pnhg-globe.is-deal .pnhg-key{ display:none; }
+#pn-hero .pnhg-dc__k{
+  display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin:0 48px 6px 0;
+  font-family:var(--hd); font-size:.7rem; font-weight:700; line-height:1.3; letter-spacing:.18em; text-transform:uppercase; color:var(--td);
+}
+#pn-hero .pnhg-dc__k b{ color:var(--iv); font-weight:700; }
+#pn-hero .pnhg-dc__k em{ font-style:normal; color:var(--iv); padding:2px 6px 1px; border:1px solid rgba(245,241,232,.34); border-radius:2px; letter-spacing:.14em; }
+#pn-hero .pnhg-dc__f{ margin:0; font-family:var(--hd); font-size:1.55rem; font-weight:700; line-height:1.05; letter-spacing:.01em; color:var(--g); }
+#pn-hero .pnhg-dc__h{ margin:5px 0 0; font-family:var(--bd); font-size:1.02rem; font-weight:500; line-height:1.32; color:var(--iv); text-shadow:none !important; }
+#pn-hero .pnhg-dc__by{ margin:5px 0 0; font-size:.84rem; line-height:1.35; color:var(--td); }
+#pn-hero .pnhg-dc__acts{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+#pn-hero .pnhg-dc__acts a,#pn-hero .pnhg-dc__more{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:0 16px; box-sizing:border-box;
+  font-family:var(--hd); font-size:.72rem; font-weight:700; line-height:1; letter-spacing:.18em; text-transform:uppercase;
+  text-decoration:none !important; border-radius:2px; border:1px solid var(--g); cursor:pointer;
+}
+#pn-hero .pnhg-dc__go{ background:var(--g); color:#1A140C !important; }
+#pn-hero .pnhg-dc__go:hover{ background:var(--gs); }
+#pn-hero .pnhg-dc__src,#pn-hero .pnhg-dc__more{ background:transparent; color:var(--g) !important; }
+#pn-hero .pnhg-dc__src:hover,#pn-hero .pnhg-dc__more:hover{ background:rgba(227,194,88,.12); }
+#pn-hero .pnhg-dc__x{
+  position:absolute; top:8px; right:8px; width:44px; height:44px; padding:0; border-radius:50%;
+  border:1px solid rgba(227,194,88,.7); background:transparent; color:var(--g); cursor:pointer;
+}
+#pn-hero .pnhg-dc__x svg{ display:block; width:18px; height:18px; margin:auto; }
+#pn-hero .pnhg-dc__x:hover{ background:rgba(227,194,88,.12); }
+#pn-hero .pnhg-dc a:focus-visible,#pn-hero .pnhg-dc button:focus-visible{ outline:2px solid var(--gs); outline-offset:2px; }
+@media (max-width:760px){
+  #pn-hero .pnhg-dc{ bottom:8px; width:calc(100% - 20px); padding:12px 12px 12px 14px; }
+  #pn-hero .pnhg-dc__f{ font-size:1.38rem; }
+  #pn-hero .pnhg-dc__h{ font-size:.96rem; }
+  #pn-hero .pnhg-dc__acts a,#pn-hero .pnhg-dc__more{ flex:1 1 0; padding:0 10px; letter-spacing:.14em; }
+}
+/* v5.4: the pin the Capital Wire sets on the planet */
+#pn-hero .pnhg-pin{ position:relative; width:0; height:0; pointer-events:none; }
+#pn-hero .pnhg-pin i{ position:absolute; left:-32px; top:-32px; width:64px; height:64px; border-radius:50%; border:2px solid #F0D68F; opacity:0; animation:pnhgPin 2.2s ease-out infinite; }
+#pn-hero .pnhg-pin i + i{ animation-delay:1.1s; }
+#pn-hero .pnhg-pin b{ position:absolute; left:0; bottom:26px; transform:translateX(-50%); display:flex; align-items:baseline; gap:9px;
+  padding:8px 12px 7px; white-space:nowrap; background:rgba(8,42,48,.94); border:1px solid rgba(227,194,88,.75); border-radius:2px;
+  font-family:var(--hd); line-height:1; }
+#pn-hero .pnhg-pin em{ font-style:normal; font-size:.72rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:#F5F1E8; }
+#pn-hero .pnhg-pin span{ font-size:1.05rem; font-weight:700; letter-spacing:.02em; color:#E3C258; }
+@keyframes pnhgPin{ 0%{ transform:scale(.3); opacity:1; } 100%{ transform:scale(2.2); opacity:0; } }
+@media (prefers-reduced-motion:reduce){ #pn-hero .pnhg-pin i{ animation:none; opacity:1; transform:scale(.7); } #pn-hero .pnhg-pin i + i{ display:none; } }
+/* =========================== v10.1 - CIVILIZATION RE-DEFINED =========================== */
+/* the headline: the largest type on the homepage, one line on phones and laptops (v10.1: smaller) */
+#pn-hero h1.pnhg-civ{
+  position:relative; z-index:3; margin:clamp(4px,.8vh,10px) auto 0; max-width:none;
+  font-family:var(--hd); font-weight:700; text-transform:none !important; text-shadow:none !important;
+  font-size:clamp(2.2rem,10.8vw,3.4rem); line-height:.92; letter-spacing:-.02em;
+  color:#F7EBC6 !important;
+  background:linear-gradient(180deg,#FFFDF4 0%,#F6E9C4 55%,#E5CB86 100%);
+  -webkit-background-clip:text; background-clip:text;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  #pn-hero h1.pnhg-civ{ -webkit-text-fill-color:transparent; }
+}
+#pn-hero h1.pnhg-civ span{ display:inline; }
+/* its line: lighter, about four tenths of the headline on laptops, two thirds on phones, one line on both */
+#pn-hero .pnhg-dpn{
+  position:relative; z-index:3; margin:clamp(6px,1vh,12px) auto 0; max-width:none;
+  font-family:var(--hd); font-weight:400; text-transform:none;
+  font-size:clamp(1.35rem,6.8vw,2rem); line-height:1.08; letter-spacing:.01em; text-wrap:balance;
+  color:rgba(245,241,232,.9);
+}
+/* under the planet: the development finance platform */
+#pn-hero h2.pnhg-plat{
+  margin:0 auto; max-width:none;
+  font-family:var(--hd); font-weight:600; text-transform:none !important; text-shadow:none !important;
+  font-size:clamp(1.45rem,6.6vw,1.9rem); line-height:1.02; letter-spacing:-.01em; text-wrap:balance;
+  color:#FBF5E4 !important;
+}
+#pn-hero h2.pnhg-plat b{ font-weight:inherit; color:var(--g); }
+#pn-hero .pnhg-say{ margin-top:clamp(2px,.6vh,8px); }
+@media (min-width:761px){
+  #pn-hero h1.pnhg-civ{ font-size:clamp(3.2rem,6.8vw,6.8rem); line-height:.92; text-wrap:balance; }
+  #pn-hero .pnhg-dpn{
+    display:flex; align-items:center; justify-content:center; gap:clamp(14px,1.6vw,24px);
+    font-size:clamp(1.6rem,3vw,3rem); line-height:1.1;
+  }
+  #pn-hero .pnhg-dpn::before,#pn-hero .pnhg-dpn::after{
+    content:""; flex:0 0 clamp(32px,4.4vw,72px); height:1px;
+    background:linear-gradient(90deg,rgba(227,194,88,0),rgba(227,194,88,.85));
+  }
+  #pn-hero .pnhg-dpn::after{ background:linear-gradient(90deg,rgba(227,194,88,.85),rgba(227,194,88,0)); }
+  #pn-hero h2.pnhg-plat{ font-size:clamp(1.6rem,2.6vw,2.5rem); }
+}
+/* laptops: one centred column, the planet across the page */
+@media (min-width:1024px){
+  #pn-hero{ display:block; text-align:center; padding-left:clamp(16px,4vw,56px); padding-right:clamp(16px,4vw,56px); }
+  #pn-hero .pnhg-crown{ justify-content:center; }
+  #pn-hero .pnhg-globe{
+    width:100vw; max-width:none; margin:clamp(4px,1vh,12px) calc(50% - 50vw) 0;
+    height:clamp(460px, calc(100svh - 240px), 760px);
+  }
+  #pn-hero .pnhg-say{ margin:clamp(2px,.6vh,8px) auto 0; max-width:none; }
+  #pn-hero .pnhg-find{ margin:clamp(14px,2vh,20px) auto 0; max-width:540px; }
+  #pn-hero .pnhg-ctas{ justify-content:center; }
+}
+@media (max-width:760px){
+  #pn-hero .pnhg-globe{ margin-top:6px; }
+  #pn-hero .pnhg-find{ margin-top:12px; }
+}
+</style>
+
+<section id="pn-hero" aria-labelledby="pnhg-h">
+
+  <div class="pnhg-crown">
+    <svg class="pnhg-cup" data-pn-cup="1" viewBox="0 0 120 60" aria-hidden="true" focusable="false"><g fill="currentColor"><path fill-rule="evenodd" d="M51.7 55C51.6 55 51.6 54.8 51.6 53.3L51.6 51.9L51.8 51.7C51.9 51.6 52.2 51.4 52.4 51.2C52.6 51 52.8 50.9 52.8 50.9C52.8 50.8 54.4 50 54.5 50C54.6 50 54.8 49.9 54.9 49.8C55.1 49.7 55.4 49.6 55.7 49.6C55.9 49.5 56.2 49.4 56.3 49.4L56.5 49.3L56.5 49.1C56.5 48.5 56.6 48.3 57.3 48.3C57.6 48.3 57.8 48.3 57.8 48.3C57.8 48.3 57.8 46.6 57.8 44.6L57.8 41L58 40.8C58.8 39.8 58.9 38.5 58.5 37.3C58.4 37.1 58.3 36.9 58.3 36.8C58.3 36.7 58.1 36.5 57.6 36.2C56.4 35.4 55.1 33.7 54 31.6C53.7 31.1 53.8 31.1 53.7 31.1C53.6 31.1 53.6 31.2 53.5 31.3C53 32.3 51.7 32.4 50.8 31.6C50.2 31.1 50.8 30.4 51.4 30.7C52.2 31.1 52.4 31.1 52.6 30.6C52.8 29.7 51.8 28.5 47.6 24.2C43.2 19.8 41.6 17.8 40.8 15.7C40.7 15.5 40.7 15.3 40.6 15.2C39.7 12.9 40.1 10.6 41.8 8.9C42.9 7.7 44.1 7.3 45.4 7.6C46.3 7.7 47.6 8.4 49 9.6C51.1 11.2 52 11.5 52.6 11C52.8 10.8 52.8 10.8 52.6 10.5C52.3 10.2 52.3 10.1 52.4 9.9C52.8 9.1 53.9 9.8 53.9 10.9C53.9 11.1 53.9 11.2 53.9 11.2C54 11.2 55 10.7 55.4 10.5C55.8 10.2 56 9.7 55.9 9.1C55.9 8.5 55.7 8.4 54.2 7.6C52.8 6.9 52.7 6.8 52.6 6.6C52.5 6.2 52.4 5.3 52.6 5.1L52.7 5L53.4 5L54.1 5L54.1 5.8C54.2 6.8 54.1 6.7 55.6 7.7C55.7 7.7 55.8 7.8 55.8 7.8C55.9 7.8 55.9 7.9 56 7.9C56.7 8.4 57 9.1 56.7 9.8C56.6 10.3 56.5 10.3 55.3 11.1C53.7 12 53.3 12.2 53 12.5C51.8 13.2 51.4 14.3 51.7 16C52.8 23.1 53.9 27.6 55.2 30.9C55.4 31.3 55.5 31.7 55.6 31.8C56 33.1 57.3 35 58.1 35.7C58.4 35.9 58.6 35.9 58.4 35.6C57.8 34.8 57 31.9 56.4 29.1C56.2 27.8 55.9 25.9 55.8 25.2C55.8 25 55.7 24.7 55.7 24.6C55.6 23.9 55.1 19.7 55 18.8C55 18.7 55 18.3 54.9 17.9C54.7 16.2 54.7 14.5 54.9 13.9C55.1 13.1 55.2 12.9 56.7 11.4C57.8 10.2 57.9 10.1 57.9 9.4C57.9 8.6 57.8 8.4 57 7.5C56.4 6.9 56.3 6.7 56.3 6.2C56.2 5.9 56.2 5.2 56.3 5.1L56.4 5L61.8 5L67.3 5L67.4 5.1C67.5 5.2 67.5 5.2 67.5 5.8C67.5 6.7 67.5 6.7 66 7.5C64.2 8.4 64.1 8.6 64.1 9.4C64.1 10 64.3 10.3 65.5 10.9C66.2 11.2 66.1 11.2 66.1 10.8C66.1 9.8 67.2 9.1 67.6 9.9C67.7 10.1 67.7 10.2 67.3 10.7C67.1 11 67.9 11.3 68.5 11.1C69.2 10.9 69.6 10.6 71.2 9.4C74.1 7.1 76 6.9 78 8.6C80.4 10.8 80.5 14 78.2 17.6C76.9 19.5 75.9 20.7 72.3 24.3C67.9 28.7 67.2 29.7 67.5 30.7C67.6 31.1 67.8 31.1 68.5 30.8C68.9 30.5 69 30.5 69.3 30.8C69.6 31 69.5 31.4 69.2 31.7C68.1 32.4 66.9 32.3 66.5 31.3C66.4 31 66.3 31 66.2 31.2C66.1 31.5 65.3 33 64.9 33.5C64.1 34.8 63.3 35.6 62.4 36.2C61.7 36.7 61.7 36.7 61.5 37.4C61.2 38.4 61.2 39.4 61.6 40.1C61.7 40.4 62 40.9 62.1 41C62.2 41.1 62.2 41.4 62.2 44.5C62.2 46.4 62.2 48 62.2 48.1L62.2 48.3L62.6 48.3C63.4 48.3 63.6 48.5 63.6 49.1C63.6 49.3 63.6 49.3 64.3 49.6C64.7 49.7 65.1 49.8 65.6 50.1C66 50.3 66.5 50.5 66.8 50.6C67 50.8 67.2 50.9 67.2 50.9C67.2 50.9 67.3 51 67.5 51.1C67.7 51.3 68 51.5 68.1 51.6L68.5 51.9L68.4 53.4C68.4 54.2 68.4 54.9 68.4 54.9C68.4 55 67.3 55 61.8 55C57.7 55 56.8 55 56.7 55C56.6 54.9 56.6 52.4 56.7 52C56.8 51.3 57.8 50 58.7 49.3C58.9 49.2 58.6 49.2 58.2 49.3C57.2 49.5 55 51.2 54.8 51.9C54.7 52.2 54.6 52.9 54.6 53.9C54.6 54.5 54.6 54.9 54.6 54.9C54.6 55 51.9 55 51.7 55ZM52.2 27.1C52.2 27.1 52.1 26.8 52 26.6C51.5 25.1 50.6 21.8 50 19C49.2 15.4 49.2 14.9 49.6 14C49.9 13.4 50.3 13 51 12.6C51.5 12.3 51.5 12.3 51.1 12.2C50.5 12 49.5 11.4 48.5 10.6C45.4 8.2 44.2 8.1 42.6 9.7C40.5 11.9 40.9 14.6 43.8 18.4C44.8 19.7 45.8 20.8 48.3 23.3C50.8 25.8 51.3 26.3 51.7 26.9C52.1 27.3 52.2 27.3 52.2 27.1ZM68.2 26.9C68.5 26.6 69.1 26 70.9 24.1C72.7 22.3 73.5 21.4 74.2 20.7C79 15.5 79.9 12.2 77.3 9.6C76.5 8.8 75.8 8.5 74.7 8.7C74.1 8.8 73.1 9.4 71.8 10.4C70.3 11.5 69.5 12.1 68.8 12.2C68.7 12.3 68.6 12.3 68.6 12.3C68.6 12.4 68.7 12.4 68.8 12.5C70.5 13.4 70.9 14.5 70.5 16.4C69.8 20.3 68.9 23.9 68.1 26.4C67.7 27.4 67.7 27.5 68.2 26.9Z"/><rect x="6.13" y="16.60" width="30.0" height="1.8"/><rect x="83.87" y="16.60" width="30.0" height="1.8"/><rect x="6.13" y="41.60" width="30.0" height="1.8"/><rect x="83.87" y="41.60" width="30.0" height="1.8"/></g></svg>
+  </div>
+
+  <h1 class="pnhg-civ" id="pnhg-h"><span>Civilization</span> <span>Re-Defined</span></h1>
+
+  <p class="pnhg-dpn">Designing the Prosperity of Nations</p>
+
+  <div class="pnhg-globe" id="pnhgGlobe">
+    <div class="pnhg-dc" id="pnhgDeal" role="region" aria-label="The chosen deal" aria-live="polite" hidden>
+      <div class="pnhg-dc__in"></div>
+      <button class="pnhg-dc__x" type="button" aria-label="Close the deal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="pnhg-well" aria-hidden="true"></div>
+    <div class="pnhg-rose" aria-hidden="true"><svg viewBox="-500 -500 1000 1000" focusable="false"><g fill="none" stroke="#E9DDB8" stroke-opacity=".11" stroke-width="1" vector-effect="non-scaling-stroke"><ellipse rx="490" ry="200" transform="rotate(0)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(5)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(10)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(15)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(20)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(25)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(30)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(35)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(40)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(45)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(50)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(55)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(60)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(65)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(70)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(75)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(80)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(85)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(90)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(95)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(100)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(105)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(110)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(115)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(120)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(125)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(130)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(135)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(140)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(145)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(150)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(155)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(160)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(165)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(170)" vector-effect="non-scaling-stroke"/><ellipse rx="490" ry="200" transform="rotate(175)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(0)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(7.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(15)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(22.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(30)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(37.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(45)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(52.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(60)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(67.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(75)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(82.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(90)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(97.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(105)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(112.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(120)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(127.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(135)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(142.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(150)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(157.5)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(165)" vector-effect="non-scaling-stroke"/><ellipse rx="330" ry="120" transform="rotate(172.5)" vector-effect="non-scaling-stroke"/><circle r="497" stroke="#E3C258" stroke-opacity=".28" vector-effect="non-scaling-stroke"/><circle r="430" stroke="#E3C258" stroke-opacity=".16" vector-effect="non-scaling-stroke"/></g></svg></div>
+    <div class="pnhg-stage" id="pnhgStage" role="img" aria-label="A golden globe of every nation on Earth, set in deep blue oceans. Choose a nation to open its blueprint."></div>
+
+    <div class="pnhg-ctl" id="pnhgCtl" aria-label="Globe controls">
+      <button type="button" data-act="in" aria-label="Zoom in">+</button>
+      <button type="button" data-act="out" aria-label="Zoom out">&minus;</button>
+      <button type="button" data-act="reset" aria-label="Reset the globe">&#8962;</button>
+      <button type="button" data-act="spin" aria-label="Pause or resume rotation">&#10227;</button>
+    </div>
+
+    <div class="pnhg-plate" id="pnhgPlate" aria-live="polite"></div>
+
+    <div class="pnhg-fallback is-waiting" id="pnhgFallback">
+      <img class="pnhg-poster" id="pnhgPoster" src="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp" alt="" width="820" height="820" decoding="async" fetchpriority="high">
+    </div>
+  </div>
+
+  <div class="pnhg-say">
+    <h2 class="pnhg-plat">The <b>development finance platform</b> for every nation</h2>
+    <div class="pnhg-find" id="pnhgFind" role="search" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#E3C258" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></svg><input class="pnhg-q" id="pnhg-q" type="search" autocomplete="off" placeholder="Search a nation, a funder or a standard" aria-label="Search nations, funders and standards" aria-controls="pnhg-res"><ul class="pnhg-res" id="pnhg-res" hidden></ul></div>
+  </div>
+
+  <div class="pnhg-ctas">
+    <a class="pnhg-btn pnhg-btn--gold" href="https://perfectnations.com/subscribe/">Subscribe free</a>
+    <a class="pnhg-btn pnhg-btn--line" href="https://perfectnations.com/blueprints/">Explore the blueprints</a>
+    <a class="pnhg-btn pnhg-btn--line" href="https://app.perfectnations.com/" target="_blank" rel="noopener">Join the Design Studio</a>
+  </div>
+
+</section>
+
+<script>
+/* Country outlines: Natural Earth 1:50m (world-atlas 2.0), simplified to a tenth of a degree and
+   stored as delta-encoded hundredths of a degree. v10.6: they live in assets/home/pnhg-world.json (about
+   105 KB), read with the planet's libraries after the page has loaded, no longer inside the page. Each entry is [slug, [ring, ring, ...]]; an empty slug is land not
+   listed as a nation - drawn for context. DECLARED HERE, READ BY THE CONTINENT MAPS. */
+window.PNHG_CFG={"base":"https://perfectnations.com/blueprints/","paths":{"cote-divoire":"cote-d-ivoire","palestine":"state-of-palestine"},"regions":[{"key":"africa","name":"Africa","win":[-26.0,59.5,-35.5,38.0],"wrap":false,"slugs":["algeria","angola","benin","botswana","burkina-faso","burundi","cabo-verde","cameroon","central-african-republic","chad","comoros","republic-of-congo","cote-divoire","dr-congo","djibouti","egypt","equatorial-guinea","eritrea","eswatini","ethiopia","gabon","gambia","ghana","guinea","guinea-bissau","kenya","lesotho","liberia","libya","madagascar","malawi","mali","mauritania","mauritius","morocco","mozambique","namibia","niger","nigeria","rwanda","sao-tome-and-principe","senegal","seychelles","sierra-leone","somalia","south-africa","south-sudan","sudan","tanzania","togo","tunisia","uganda","zambia","zimbabwe"]},{"key":"asia","name":"Asia","win":[40.0,151.0,-11.5,56.0],"wrap":false,"slugs":["afghanistan","armenia","azerbaijan","bangladesh","bhutan","brunei","cambodia","china","georgia","india","indonesia","japan","kazakhstan","kyrgyzstan","laos","malaysia","maldives","mongolia","myanmar","nepal","north-korea","pakistan","philippines","singapore","south-korea","sri-lanka","tajikistan","thailand","timor-leste","turkmenistan","uzbekistan","vietnam"]},{"key":"middle-east","name":"The Middle East","win":[24.5,64.5,11.0,43.5],"wrap":false,"slugs":["bahrain","iran","iraq","israel","jordan","kuwait","lebanon","oman","palestine","qatar","saudi-arabia","syria","turkiye","united-arab-emirates","yemen"]},{"key":"europe","name":"Europe","win":[-25.0,45.0,34.0,72.5],"wrap":false,"slugs":["albania","andorra","austria","belarus","belgium","bosnia-and-herzegovina","bulgaria","croatia","cyprus","czechia","denmark","estonia","finland","france","germany","greece","holy-see","hungary","iceland","ireland","italy","latvia","liechtenstein","lithuania","luxembourg","malta","moldova","monaco","montenegro","netherlands","north-macedonia","norway","poland","portugal","romania","russia","san-marino","serbia","slovakia","slovenia","spain","sweden","switzerland","ukraine","united-kingdom"]},{"key":"americas","name":"The Americas","win":[-170.0,-33.0,-56.0,74.0],"wrap":false,"slugs":["antigua-and-barbuda","argentina","bahamas","barbados","belize","bolivia","brazil","canada","chile","colombia","costa-rica","cuba","dominica","dominican-republic","ecuador","el-salvador","grenada","guatemala","guyana","haiti","honduras","jamaica","mexico","nicaragua","panama","paraguay","peru","saint-kitts-and-nevis","saint-lucia","saint-vincent-and-the-grenadines","suriname","trinidad-and-tobago","united-states","uruguay","venezuela"]},{"key":"oceania","name":"Australia and Oceania","win":[110.0,215.0,-50.0,12.0],"wrap":true,"slugs":["australia","fiji","kiribati","marshall-islands","micronesia","nauru","new-zealand","palau","papua-new-guinea","samoa","solomon-islands","tonga","tuvalu","vanuatu"]}],"nations":{"algeria":["Algeria","soon",28.03,1.66,"africa"],"angola":["Angola","live",-11.2,17.87,"africa"],"benin":["Benin","soon",9.31,2.32,"africa"],"botswana":["Botswana","live",-22.33,24.68,"africa"],"burkina-faso":["Burkina Faso","soon",12.24,-1.56,"africa"],"burundi":["Burundi","live",-3.37,29.92,"africa"],"cabo-verde":["Cabo Verde","soon",16.0,-24.0,"africa"],"cameroon":["Cameroon","soon",7.37,12.35,"africa"],"central-african-republic":["Central African Republic","soon",6.61,20.94,"africa"],"chad":["Chad","soon",15.45,18.73,"africa"],"comoros":["Comoros","soon",-11.65,43.33,"africa"],"republic-of-congo":["Republic of the Congo","live",-0.23,15.83,"africa"],"cote-divoire":["C&ocirc;te d&rsquo;Ivoire","live",7.54,-5.55,"africa"],"dr-congo":["DR Congo","live",-4.04,21.76,"africa"],"djibouti":["Djibouti","soon",11.83,42.59,"africa"],"egypt":["Egypt","live",26.82,30.8,"africa"],"equatorial-guinea":["Equatorial Guinea","soon",1.65,10.27,"africa"],"eritrea":["Eritrea","soon",15.18,39.78,"africa"],"eswatini":["Eswatini","live",-26.52,31.47,"africa"],"ethiopia":["Ethiopia","live",9.15,40.49,"africa"],"gabon":["Gabon","soon",-0.8,11.61,"africa"],"gambia":["Gambia","soon",13.44,-15.31,"africa"],"ghana":["Ghana","live",7.95,-1.02,"africa"],"guinea":["Guinea","soon",9.95,-9.7,"africa"],"guinea-bissau":["Guinea-Bissau","soon",11.8,-15.18,"africa"],"kenya":["Kenya","live",-0.02,37.91,"africa"],"lesotho":["Lesotho","live",-29.61,28.23,"africa"],"liberia":["Liberia","soon",6.43,-9.43,"africa"],"libya":["Libya","soon",26.34,17.23,"africa"],"madagascar":["Madagascar","live",-18.77,46.87,"africa"],"malawi":["Malawi","live",-13.25,34.3,"africa"],"mali":["Mali","soon",17.57,-4.0,"africa"],"mauritania":["Mauritania","soon",21.01,-10.94,"africa"],"mauritius":["Mauritius","soon",-20.35,57.55,"africa"],"morocco":["Morocco","live",31.79,-7.09,"africa"],"mozambique":["Mozambique","live",-18.67,35.53,"africa"],"namibia":["Namibia","live",-22.96,18.49,"africa"],"niger":["Niger","soon",17.61,8.08,"africa"],"nigeria":["Nigeria","live",9.08,8.68,"africa"],"rwanda":["Rwanda","live",-1.94,29.87,"africa"],"sao-tome-and-principe":["S&atilde;o Tom&eacute; and Pr&iacute;ncipe","soon",0.19,6.61,"africa"],"senegal":["Senegal","live",14.5,-14.45,"africa"],"seychelles":["Seychelles","soon",-4.68,55.49,"africa"],"sierra-leone":["Sierra Leone","soon",8.46,-11.78,"africa"],"somalia":["Somalia","live",5.15,46.2,"africa"],"south-africa":["South Africa","live",-30.56,22.94,"africa"],"south-sudan":["South Sudan","live",6.88,31.31,"africa"],"sudan":["Sudan","soon",12.86,30.22,"africa"],"tanzania":["Tanzania","live",-6.37,34.89,"africa"],"togo":["Togo","soon",8.62,0.82,"africa"],"tunisia":["Tunisia","soon",33.89,9.54,"africa"],"uganda":["Uganda","live",1.37,32.29,"africa"],"zambia":["Zambia","live",-13.13,27.85,"africa"],"zimbabwe":["Zimbabwe","live",-19.02,29.15,"africa"],"afghanistan":["Afghanistan","live",33.94,67.71,"asia"],"armenia":["Armenia","soon",40.07,45.04,"asia"],"azerbaijan":["Azerbaijan","soon",40.14,47.58,"asia"],"bangladesh":["Bangladesh","live",23.68,90.36,"asia"],"bhutan":["Bhutan","soon",27.51,90.43,"asia"],"brunei":["Brunei","soon",4.54,114.73,"asia"],"cambodia":["Cambodia","soon",12.57,104.99,"asia"],"china":["China","soon",35.86,104.2,"asia"],"georgia":["Georgia","soon",42.32,43.36,"asia"],"india":["India","live",20.59,78.96,"asia"],"indonesia":["Indonesia","live",-0.79,113.92,"asia"],"japan":["Japan","soon",36.2,138.25,"asia"],"kazakhstan":["Kazakhstan","soon",48.02,66.92,"asia"],"kyrgyzstan":["Kyrgyzstan","soon",41.2,74.77,"asia"],"laos":["Laos","soon",19.86,102.5,"asia"],"malaysia":["Malaysia","soon",4.21,101.98,"asia"],"maldives":["Maldives","soon",3.2,73.22,"asia"],"mongolia":["Mongolia","soon",46.86,103.85,"asia"],"myanmar":["Myanmar","soon",21.91,95.96,"asia"],"nepal":["Nepal","soon",28.39,84.12,"asia"],"north-korea":["North Korea","soon",40.34,127.51,"asia"],"pakistan":["Pakistan","live",30.38,69.35,"asia"],"philippines":["Philippines","live",12.88,121.77,"asia"],"singapore":["Singapore","soon",1.35,103.82,"asia"],"south-korea":["South Korea","soon",35.91,127.77,"asia"],"sri-lanka":["Sri Lanka","live",7.87,80.77,"asia"],"tajikistan":["Tajikistan","soon",38.86,71.28,"asia"],"thailand":["Thailand","soon",15.87,100.99,"asia"],"timor-leste":["Timor-Leste","soon",-8.87,125.73,"asia"],"turkmenistan":["Turkmenistan","soon",38.97,59.56,"asia"],"uzbekistan":["Uzbekistan","soon",41.38,64.59,"asia"],"vietnam":["Vietnam","live",14.06,108.28,"asia"],"bahrain":["Bahrain","soon",26.0,50.55,"middle-east"],"iran":["Iran","soon",32.43,53.69,"middle-east"],"iraq":["Iraq","soon",33.22,43.68,"middle-east"],"israel":["Israel","soon",31.05,34.85,"middle-east"],"jordan":["Jordan","live",30.59,36.24,"middle-east"],"kuwait":["Kuwait","soon",29.31,47.48,"middle-east"],"lebanon":["Lebanon","soon",33.85,35.86,"middle-east"],"oman":["Oman","soon",21.51,55.92,"middle-east"],"palestine":["Palestine","soon",31.95,35.23,"middle-east"],"qatar":["Qatar","soon",25.35,51.18,"middle-east"],"saudi-arabia":["Saudi Arabia","soon",23.89,45.08,"middle-east"],"syria":["Syria","soon",34.8,38.99,"middle-east"],"turkiye":["T&uuml;rkiye","soon",38.96,35.24,"middle-east"],"united-arab-emirates":["United Arab Emirates","soon",23.42,53.85,"middle-east"],"yemen":["Yemen","soon",15.55,48.52,"middle-east"],"albania":["Albania","soon",41.15,20.17,"europe"],"andorra":["Andorra","soon",42.55,1.6,"europe"],"austria":["Austria","soon",47.52,14.55,"europe"],"belarus":["Belarus","soon",53.71,27.95,"europe"],"belgium":["Belgium","soon",50.5,4.47,"europe"],"bosnia-and-herzegovina":["Bosnia and Herzegovina","soon",43.92,17.68,"europe"],"bulgaria":["Bulgaria","soon",42.73,25.49,"europe"],"croatia":["Croatia","soon",45.1,15.2,"europe"],"cyprus":["Cyprus","soon",35.13,33.43,"europe"],"czechia":["Czechia","soon",49.82,15.47,"europe"],"denmark":["Denmark","soon",56.26,9.5,"europe"],"estonia":["Estonia","soon",58.6,25.01,"europe"],"finland":["Finland","soon",61.92,25.75,"europe"],"france":["France","soon",46.23,2.21,"europe"],"germany":["Germany","soon",51.17,10.45,"europe"],"greece":["Greece","soon",39.07,21.82,"europe"],"holy-see":["Holy See","soon",41.9,12.45,"europe"],"hungary":["Hungary","soon",47.16,19.5,"europe"],"iceland":["Iceland","soon",64.96,-19.02,"europe"],"ireland":["Ireland","soon",53.41,-8.24,"europe"],"italy":["Italy","soon",41.87,12.57,"europe"],"latvia":["Latvia","soon",56.88,24.6,"europe"],"liechtenstein":["Liechtenstein","soon",47.17,9.56,"europe"],"lithuania":["Lithuania","soon",55.17,23.88,"europe"],"luxembourg":["Luxembourg","soon",49.82,6.13,"europe"],"malta":["Malta","soon",35.94,14.38,"europe"],"moldova":["Moldova","soon",47.41,28.37,"europe"],"monaco":["Monaco","soon",43.75,7.41,"europe"],"montenegro":["Montenegro","soon",42.71,19.37,"europe"],"netherlands":["Netherlands","soon",52.13,5.29,"europe"],"north-macedonia":["North Macedonia","soon",41.61,21.75,"europe"],"norway":["Norway","soon",60.47,8.47,"europe"],"poland":["Poland","soon",51.92,19.15,"europe"],"portugal":["Portugal","soon",39.4,-8.22,"europe"],"romania":["Romania","soon",45.94,24.97,"europe"],"russia":["Russia","soon",61.52,105.32,"europe"],"san-marino":["San Marino","soon",43.94,12.46,"europe"],"serbia":["Serbia","soon",44.02,21.01,"europe"],"slovakia":["Slovakia","soon",48.67,19.7,"europe"],"slovenia":["Slovenia","soon",46.15,14.99,"europe"],"spain":["Spain","soon",40.46,-3.75,"europe"],"sweden":["Sweden","soon",60.13,18.64,"europe"],"switzerland":["Switzerland","soon",46.82,8.23,"europe"],"ukraine":["Ukraine","live",48.38,31.17,"europe"],"united-kingdom":["United Kingdom","soon",55.38,-3.44,"europe"],"antigua-and-barbuda":["Antigua and Barbuda","soon",17.06,-61.8,"americas"],"argentina":["Argentina","soon",-38.42,-63.62,"americas"],"bahamas":["Bahamas","soon",25.03,-77.4,"americas"],"barbados":["Barbados","live",13.19,-59.54,"americas"],"belize":["Belize","soon",17.19,-88.5,"americas"],"bolivia":["Bolivia","soon",-16.29,-63.59,"americas"],"brazil":["Brazil","live",-14.24,-51.93,"americas"],"canada":["Canada","soon",56.13,-106.35,"americas"],"chile":["Chile","soon",-35.68,-71.54,"americas"],"colombia":["Colombia","live",4.57,-74.3,"americas"],"costa-rica":["Costa Rica","soon",9.75,-83.75,"americas"],"cuba":["Cuba","soon",21.52,-77.78,"americas"],"dominica":["Dominica","soon",15.41,-61.37,"americas"],"dominican-republic":["Dominican Republic","soon",18.74,-70.16,"americas"],"ecuador":["Ecuador","live",-1.83,-78.18,"americas"],"el-salvador":["El Salvador","soon",13.79,-88.9,"americas"],"grenada":["Grenada","soon",12.12,-61.68,"americas"],"guatemala":["Guatemala","soon",15.78,-90.23,"americas"],"guyana":["Guyana","soon",4.86,-58.93,"americas"],"haiti":["Haiti","soon",18.97,-72.29,"americas"],"honduras":["Honduras","soon",15.2,-86.24,"americas"],"jamaica":["Jamaica","live",18.11,-77.3,"americas"],"mexico":["Mexico","live",23.63,-102.55,"americas"],"nicaragua":["Nicaragua","soon",12.87,-85.21,"americas"],"panama":["Panama","soon",8.54,-80.78,"americas"],"paraguay":["Paraguay","soon",-23.44,-58.44,"americas"],"peru":["Peru","soon",-9.19,-75.02,"americas"],"saint-kitts-and-nevis":["Saint Kitts and Nevis","soon",17.36,-62.78,"americas"],"saint-lucia":["Saint Lucia","soon",13.91,-60.98,"americas"],"saint-vincent-and-the-grenadines":["Saint Vincent and the Grenadines","soon",13.25,-61.2,"americas"],"suriname":["Suriname","soon",3.92,-56.03,"americas"],"trinidad-and-tobago":["Trinidad and Tobago","soon",10.69,-61.22,"americas"],"united-states":["United States","soon",37.09,-95.71,"americas"],"uruguay":["Uruguay","soon",-32.52,-55.77,"americas"],"venezuela":["Venezuela","soon",6.42,-66.59,"americas"],"australia":["Australia","soon",-25.27,133.78,"oceania"],"fiji":["Fiji","live",-17.71,178.07,"oceania"],"kiribati":["Kiribati","soon",1.87,-157.36,"oceania"],"marshall-islands":["Marshall Islands","soon",7.13,171.18,"oceania"],"micronesia":["Micronesia","soon",6.89,158.25,"oceania"],"nauru":["Nauru","soon",-0.52,166.93,"oceania"],"new-zealand":["New Zealand","soon",-40.9,174.89,"oceania"],"palau":["Palau","soon",7.51,134.58,"oceania"],"papua-new-guinea":["Papua New Guinea","soon",-6.31,143.96,"oceania"],"samoa":["Samoa","soon",-13.76,-172.1,"oceania"],"solomon-islands":["Solomon Islands","soon",-9.65,160.16,"oceania"],"tonga":["Tonga","soon",-21.18,-175.2,"oceania"],"tuvalu":["Tuvalu","soon",-7.11,177.65,"oceania"],"vanuatu":["Vanuatu","soon",-15.38,166.96,"oceania"]}};
+</script><script>
+(function(){
+  var root = document.getElementById('pn-hero');
+  if (!root) { return; }
+  /* only a header that floats over the page pushes the section down, by how far it overlaps it */
+  function measure(){
+    var bar = document.querySelector('.pn-hd') ||
+              document.querySelector('.elementor-location-header') ||
+              document.querySelector('header.site-header');
+    var h = 0;
+    if (bar){
+      var cs = window.getComputedStyle(bar);
+      var r = bar.getBoundingClientRect();
+      if ((cs.position === 'fixed' || cs.position === 'absolute') && r.height > 20 && r.height < 260) {
+        var hb = cs.position === 'fixed' ? r.bottom : r.bottom + window.pageYOffset;
+        var top = root.getBoundingClientRect().top + window.pageYOffset;
+        h = Math.max(0, Math.round(hb - top));
+      }
+    }
+    root.style.setProperty('--pnhg-headh', h + 'px');
+  }
+  measure();
+  window.addEventListener('load', measure);
+  window.addEventListener('pn:layout', function(){ window.requestAnimationFrame(measure); });
+  var mt = null;
+  window.addEventListener('resize', function(){ if (mt) { clearTimeout(mt); } mt = setTimeout(measure, 200); });
+
+  /* the race: three gold strokes draw the runner, then the gold tape snaps and the stars burst */
+  var race = document.getElementById('pn-race');
+  if (race){
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var lines = race.querySelectorAll('.pnr-line');
+    if (!still && lines.length && lines[0].getTotalLength && 'IntersectionObserver' in window){
+      var plan = [ [0, 0.75], [0.55, 0.7], [0.75, 0.65] ];
+      Array.prototype.forEach.call(lines, function(ln){
+        var L = Math.ceil(ln.getTotalLength()) + 2;
+        ln.style.strokeDasharray = L + 'px';
+        ln.style.strokeDashoffset = L + 'px';
+      });
+      race.classList.add('is-armed');
+      var io = new IntersectionObserver(function(en){
+        if (!en[0].isIntersecting) { return; }
+        io.disconnect();
+        window.requestAnimationFrame(function(){
+          race.classList.add('is-in');
+          race.classList.remove('is-armed');
+          Array.prototype.forEach.call(lines, function(ln, i){
+            var p = plan[i] || [0.6, 0.6];
+            ln.style.transition = 'stroke-dashoffset ' + p[1] + 's cubic-bezier(.65,0,.35,1) ' + p[0] + 's';
+            ln.style.strokeDashoffset = '0px';
+          });
+        });
+      }, { threshold: 0.35 });
+      io.observe(race.querySelector('.pnr-band') || race);
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var hero = document.getElementById('pn-hero');
+  if (!hero || window.pnhgGlobeBooted) { return; }
+  window.pnhgGlobeBooted = true;
+
+  var stage    = document.getElementById('pnhgStage');
+  var band     = document.getElementById('pnhgGlobe');
+  var ctl      = document.getElementById('pnhgCtl');
+  var fallback = document.getElementById('pnhgFallback');
+  var plate    = document.getElementById('pnhgPlate');
+  var CFG      = window.PNHG_CFG;
+  var WORLD    = window.PNHG_WORLD;
+  var reduce   = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* the planet, its gold ring and its bezel fit the band, with room for the halo */
+  var REACH_Y = 1.13, REACH_X = 1.10, FILL = 0.97;
+  function planetDiameter(W, H){ var rx = W < 761 ? 1.075 : REACH_X; return Math.min(W / rx, H / REACH_Y) * FILL; }
+  function sizeVars(){
+    var W = band.clientWidth || 900, H = band.clientHeight || 620;
+    band.style.setProperty('--pd', Math.round(planetDiameter(W, H)) + 'px');
+    hero.style.setProperty('--pd', Math.round(planetDiameter(W, H)) + 'px');
+  }
+  sizeVars();
+  window.addEventListener('resize', sizeVars);
+
+  function fail(why){
+    if (why) { console.warn('[pnhg-globe] ' + why); }
+    if (stage) { stage.hidden = true; }
+    if (ctl) { ctl.hidden = true; }
+    if (fallback) { fallback.hidden = false; fallback.classList.remove('is-waiting', 'is-fading'); }
+  }
+  function clearPlaceholder(){
+    if (!fallback || fallback.hidden || fallback.classList.contains('is-fading')) { return; }
+    fallback.classList.add('is-fading');
+    window.setTimeout(function(){
+      fallback.classList.remove('is-waiting', 'is-fading');
+      fallback.hidden = true;
+    }, reduce ? 0 : 520);
+  }
+  if (fallback){ fallback.hidden = false; }
+
+  var poster = document.getElementById('pnhgPoster');
+  if (poster){
+    poster.addEventListener('error', function(){ if (poster.parentNode) { poster.parentNode.removeChild(poster); } });
+  }
+  if (!CFG) { fail('no world data'); return; }
+
+  function inEditor(){
+    try {
+      if (document.body && document.body.classList.contains('elementor-editor-active')) { return true; }
+      if (window.elementorFrontend && window.elementorFrontend.config &&
+          window.elementorFrontend.config.environment &&
+          window.elementorFrontend.config.environment.edit) { return true; }
+      if (window.self !== window.top && document.documentElement &&
+          document.documentElement.hasAttribute('data-elementor-device-mode')) { return true; }
+    } catch (e) {}
+    return false;
+  }
+  if (document.body && document.body.classList.contains('elementor-editor-active')) { fail('Elementor editor preview - globe skipped.'); return; }
+
+  try {
+    var probe = document.createElement('canvas');
+    if (!(probe.getContext('webgl') || probe.getContext('experimental-webgl'))) { fail('no WebGL'); return; }
+  } catch (e) { fail('WebGL probe threw'); return; }
+
+  /* PINNED - three r159 and globe.gl 2.31.0 belong together */
+  var THREE_SRC = 'https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js';
+  var GLOBE_SRC = 'https://cdn.jsdelivr.net/npm/globe.gl@2.31.0/dist/globe.gl.min.js';
+
+  function load(src){
+    return new Promise(function(res, rej){
+      var found = document.querySelector('script[data-pnhg="' + src + '"]');
+      if (found) {
+        if (found.getAttribute('data-ok') === '1') { res(); return; }
+        found.addEventListener('load', function(){ res(); });
+        found.addEventListener('error', function(){ rej(new Error(src)); });
+        return;
+      }
+      var s = document.createElement('script');
+      s.src = src; s.async = false;
+      s.setAttribute('data-pnhg', src);
+      s.onload = function(){ s.setAttribute('data-ok', '1'); res(); };
+      s.onerror = function(){ rej(new Error(src)); };
+      (document.body || document.documentElement).appendChild(s);
+    });
+  }
+  /* v10.6: the country outlines, read after the page has loaded (raw.githubusercontent.com, then jsDelivr) */
+  var WORLD_SRC = [
+    'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/assets/home/pnhg-world.json',
+    'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pnhg-world.json'
+  ];
+  function world(){
+    if (window.PNHG_WORLD) { return Promise.resolve(); }
+    function get(i){
+      if (i >= WORLD_SRC.length || !window.fetch) { return Promise.reject(new Error('world data')); }
+      return fetch(WORLD_SRC[i]).then(function(r){
+        if (!r.ok) { throw new Error('world ' + r.status); }
+        return r.json();
+      }).then(function(w){
+        if (!w || !w.length) { throw new Error('world format'); }
+        window.PNHG_WORLD = w;
+      })['catch'](function(){ return get(i + 1); });
+    }
+    return get(0);
+  }
+  function timeout(ms){
+    return new Promise(function(_, rej){ setTimeout(function(){ rej(new Error('libraries timed out')); }, ms); });
+  }
+
+  /* ---- THE GOLDEN EARTH ---- */
+  var OCEAN = '#1F45A3', OCEAN_DEEP = '#0A1D5C', OCEAN_SPEC = '#6F8FD0';   /* v7.1: lapis lazuli */
+  var GOLD = {
+    live: { c:'#FFD45C', e:'#A57A14', ei:0.72, s:'#FFF6D2', sh:34 },
+    soon: { c:'#D2B266', e:'#5E4916', ei:0.50, s:'#EAD8A4', sh:20 },
+    none: { c:'#CDAC60', e:'#584414', ei:0.48, s:'#E6D29C', sh:18 },
+    hov:  { c:'#FFE9A6', e:'#9A7420', ei:0.70, s:'#FFFFFF', sh:38 }
+  };
+  var SIDE = '#8A6A26';
+  var ALT = { none:0.0080, soon:0.0100, live:0.0150 }, ALT_HOV = 0.0260, ALT_UP = 0.0030;
+  var ENCLAVE = { 'lesotho':1, 'san-marino':1, 'holy-see':1 };
+  var BORDER = '#6B4E16';
+  var LABEL = { live:'Blueprint published in full', soon:'Blueprint in preparation' };
+  var MARK = { live:{ color:'#FFE07A', alt:0.018, rad:0.44 }, soon:{ color:'#D2B266', alt:0.013, rad:0.34 } };
+  var MIN_ALT = 0.55, MAX_ALT = 4.2, STEP = 1.22;
+  var ATMO = 0.2, ATMO_COLOR = '#F4D06A';
+  var MIN_ISLAND = 0.5, DOT_BELOW = 0.25;
+  var TAN25 = Math.tan(25 * Math.PI / 180);
+  var R = 100;
+
+  function sizeStage(){
+    var W = Math.max(280, band.clientWidth || 900);
+    var H = Math.max(280, band.clientHeight || 620);
+    stage.style.width = W + 'px';
+    stage.style.height = H + 'px';
+    return { w: W, h: H };
+  }
+  /* the camera height at which the planet shows exactly the chosen diameter */
+  function fitAltitude(box){
+    var q = (planetDiameter(box.w, box.h) / box.h) * TAN25;
+    var alt = Math.sqrt(1 + 1 / (q * q)) - 1;
+    return Math.max(MIN_ALT, Math.min(MAX_ALT, alt));
+  }
+
+  /* v6.0: a published nation opens its blueprint at once, in a new tab, inside the visitor's own
+     click or tap (a delayed open is blocked by phones). If a browser still blocks it, the name card
+     keeps a gold link to tap. */
+  /* v6.2: a published blueprint is fetched ahead while the pointer rests on its nation */
+  var warmed = {};
+  function warm(slug){
+    if (!slug || warmed[slug] || !document.head) { return; }
+    warmed[slug] = true;
+    try {
+      var l = document.createElement('link');
+      l.rel = 'prefetch'; l.as = 'document'; l.href = CFG.base + (CFG.paths[slug] || slug) + '/';
+      document.head.appendChild(l);
+    } catch (e) {}
+  }
+  function openBlueprint(href){
+    var win = null;
+    try { win = window.open(href, '_blank'); } catch (e) {}
+    if (win) { try { win.opener = null; } catch (e) {} return true; }
+    return false;
+  }
+
+  function start(){
+    if (typeof Globe === 'undefined' || typeof THREE === 'undefined') { fail('Globe is undefined'); return; }
+
+    var NAT = CFG.nations, slug, rec;
+    var REGION = {};
+    for (var rg = 0; rg < CFG.regions.length; rg++){ REGION[CFG.regions[rg].key] = CFG.regions[rg].name; }
+
+    /* every ring, decoded once: drawn on the globe, and used to keep the gold flecks at sea */
+    var ALLRINGS = [];
+    function decode(enc){
+      var ring = [], x = 0, y = 0, k, minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9, a = 0;
+      for (k = 0; k < enc.length; k += 2){
+        x += enc[k]; y += enc[k + 1];
+        var px = x / 100, py = y / 100;
+        ring.push([px, py]);
+        if (px < minx) { minx = px; } if (px > maxx) { maxx = px; }
+        if (py < miny) { miny = py; } if (py > maxy) { maxy = py; }
+      }
+      /* closed, as GeoJSON asks: the globe library drops the last point of a ring, and an open
+         ring of a small atoll would otherwise turn inside out and cover the planet */
+      if (ring.length) { ring.push([ring[0][0], ring[0][1]]); }
+      for (k = 0; k < ring.length - 1; k++){
+        var p1 = ring[k], p2 = ring[k + 1]; a += p1[0] * p2[1] - p2[0] * p1[1];
+      }
+      return { ring: ring, area: Math.abs(a) / 2, b: [minx, miny, maxx, maxy] };
+    }
+    function coords(rings){
+      var all = [], i, big = 0;
+      for (i = 0; i < rings.length; i++){
+        var d = decode(rings[i]);
+        ALLRINGS.push(d);
+        all.push(d);
+        if (d.area > all[big].area) { big = all.length - 1; }
+      }
+      var polys = [];
+      for (i = 0; i < all.length; i++){
+        if (i === big || all[i].area >= MIN_ISLAND) { polys.push([all[i].ring]); }
+      }
+      return { polys: polys, biggest: all.length ? all[big].area : 0 };
+    }
+
+    var lands = [], drawn = {}, c, dots = [];
+    for (c = 0; c < WORLD.length; c++){
+      slug = WORLD[c][0];
+      rec = slug ? NAT[slug] : null;
+      var cd = coords(WORLD[c][1]);
+      if (slug) { drawn[slug] = true; }
+      var L = {
+        slug: slug, name: rec ? rec[0] : '', state: rec ? rec[1] : 'none',
+        href: rec ? CFG.base + (CFG.paths[slug] || slug) + '/' : '',
+        up: ENCLAVE[slug] ? ALT_UP : 0,
+        geometry: { type: 'MultiPolygon', coordinates: cd.polys }
+      };
+      lands.push(L);
+      if (rec && cd.biggest < DOT_BELOW) { dots.push(slug); }
+    }
+
+    /* nations too small to see, or not drawn at all, get a gold point */
+    var islands = [];
+    for (slug in NAT){
+      if (!Object.prototype.hasOwnProperty.call(NAT, slug)) { continue; }
+      if (drawn[slug] && dots.indexOf(slug) < 0) { continue; }
+      rec = NAT[slug];
+      islands.push({ slug: slug, name: rec[0], state: rec[1], lat: rec[2], lng: rec[3],
+                     href: CFG.base + (CFG.paths[slug] || slug) + '/' });
+    }
+
+    var plateT = null;
+    function showPlate(nrec, href, label, hold){
+      if (!plate) { return; }
+      plate.innerHTML = '<b>' + nrec[0] + '</b><i>' + (REGION[nrec[4]] || '') + '</i>' +
+                        '<a class="pnhg-plate__go" href="' + href + '" target="_blank" rel="noopener">' + label + '</a>';
+      plate.classList.add('is-on');
+      if (plateT) { window.clearTimeout(plateT); }
+      plateT = window.setTimeout(function(){ plate.classList.remove('is-on'); }, hold ? 7000 : 2600);
+    }
+    /* v9.1: a press on a deal circle belongs to the circle, not to the nation beneath it */
+    function fromSeal(ev){
+      var t = ev ? ev.target : null;
+      if (!t || !t.closest) { return false; }
+      return !!t.closest('.pnhg-deal');
+    }
+    function enter(d){
+      if (!d || !d.slug) { return; }
+      var nrec = NAT[d.slug];
+      if (!nrec) { return; }
+      if (nrec[1] !== 'live'){
+        /* a blueprint in preparation: the Nations Menu card says so, or the name card does */
+        if (window.pnNationViewer && typeof window.pnNationViewer.open === 'function'){
+          window.pnNationViewer.open(d.slug); return;
+        }
+        showPlate(nrec, 'https://perfectnations.com/contact/?nation=' + encodeURIComponent(d.slug), 'Blueprint in preparation', false);
+        return;
+      }
+      var href = CFG.base + (CFG.paths[d.slug] || d.slug) + '/';
+      var opened = openBlueprint(href);
+      showPlate(nrec, href, opened ? 'Opened in a new tab' : 'Open the blueprint', !opened);
+    }
+
+    function phong(g){
+      return new THREE.MeshPhongMaterial({ color: new THREE.Color(g.c), emissive: new THREE.Color(g.e),
+        emissiveIntensity: g.ei, specular: new THREE.Color(g.s), shininess: g.sh, side: THREE.DoubleSide,
+        /* v7.7: the gold sits a touch behind in depth, so the borders above it always win on phone screens */
+        polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 2 });
+    }
+    var MAT = { live: phong(GOLD.live), soon: phong(GOLD.soon), none: phong(GOLD.none), hov: phong(GOLD.hov) };
+
+    var box = sizeStage();
+    var home = { lat: 6, lng: 24, altitude: fitAltitude(box) };
+    var hovered = null;
+
+    var globe = Globe({ animateIn: false, rendererConfig: { antialias: true, alpha: true, powerPreference: 'low-power' } })(stage)
+      .width(box.w).height(box.h)
+      .backgroundColor('rgba(0,0,0,0)')
+      .showAtmosphere(true)
+      .atmosphereColor(ATMO_COLOR)
+      .atmosphereAltitude(ATMO)
+      .polygonsData(lands)
+      .polygonGeoJsonGeometry('geometry')
+      .polygonCapCurvatureResolution(10)
+      .polygonAltitude(function(d){ return (d === hovered ? ALT_HOV : (ALT[d.state] || ALT.none)) + d.up; })
+      .polygonCapMaterial(function(d){ return d === hovered ? MAT.hov : (MAT[d.state] || MAT.none); })
+      .polygonSideColor(function(){ return SIDE; })
+      .polygonStrokeColor(function(){ return false; })
+      .polygonsTransitionDuration(260)
+      .polygonLabel(function(d){
+        if (d.state === 'none') { return ''; }
+        return '<span class="pnhg-tip"><b>' + d.name + '</b><i>' + LABEL[d.state] + '</i></span>';
+      })
+      .onPolygonHover(function(d){
+        hovered = (d && d.state !== 'none') ? d : null;
+        globe.polygonAltitude(globe.polygonAltitude()).polygonCapMaterial(globe.polygonCapMaterial());
+        stage.style.cursor = hovered ? 'pointer' : 'grab';
+        if (hovered && NAT[hovered.slug] && NAT[hovered.slug][1] === 'live') { warm(hovered.slug); }
+      })
+      .onPolygonClick(function(d, ev){ if (!fromSeal(ev)) { enter(d); } })
+      .pointsData(islands)
+      .pointLat('lat').pointLng('lng')
+      .pointColor(function(d){ return (MARK[d.state] || MARK.soon).color; })
+      .pointAltitude(function(d){ return (MARK[d.state] || MARK.soon).alt; })
+      .pointRadius(function(d){ return (MARK[d.state] || MARK.soon).rad; })
+      .pointsMerge(false)
+      .pointLabel(function(d){
+        return '<span class="pnhg-tip"><b>' + d.name + '</b><i>' + (LABEL[d.state] || LABEL.soon) + '</i></span>';
+      })
+      .onPointClick(function(d, ev){ if (!fromSeal(ev)) { enter(d); } });
+
+    try {
+      globe.onGlobeReady(function(){
+        window.requestAnimationFrame(function(){ window.requestAnimationFrame(clearPlaceholder); });
+      });
+    } catch (e) {}
+    window.setTimeout(clearPlaceholder, 4000);
+
+    /* lapis lazuli seas (v7.1) */
+    try {
+      var mat = globe.globeMaterial();
+      mat.color = new THREE.Color(OCEAN);
+      mat.emissive = new THREE.Color(OCEAN_DEEP);
+      mat.emissiveIntensity = 0.50;
+      mat.specular = new THREE.Color(OCEAN_SPEC);
+      mat.shininess = 18;
+      mat.needsUpdate = true;
+    } catch (e) {}
+
+    /* warm sunlight from the upper left, so the gold catches it as the planet turns */
+    try {
+      var lights = (typeof globe.lights === 'function') ? globe.lights() : null;
+      if (lights && lights.length){
+        var keyI = 1, out = [];
+        lights.forEach(function(l){ if (l.isDirectionalLight) { keyI = l.intensity; } });
+        lights.forEach(function(l){
+          if (l.isAmbientLight){ l.color = new THREE.Color('#FFF4E0'); l.intensity = l.intensity * 1.2; }
+          else if (l.isDirectionalLight){ l.color = new THREE.Color('#FFF0CC'); l.intensity = l.intensity * 1.45; l.position.set(-1.1, 0.9, 1.5); }
+          out.push(l);
+        });
+        var rimL = new THREE.DirectionalLight(new THREE.Color('#F7D37A'), keyI * 0.7);
+        rimL.position.set(1.5, -0.2, -1.1);
+        out.push(rimL);
+        globe.lights(out);
+      }
+    } catch (e) {}
+
+    /* every border, as one object per height, drawn in the colour of the deep sea.
+       v7.8: on sharp screens (phones, and laptops with a retina screen) each border is also a thin ribbon laid on
+       the planet (1.3 px wide on phones, 1.0 px on laptops): a one-pixel line is drawn there at a third or half of
+       a pixel and was lost on the bright gold of Africa. The ribbon keeps the same width on screen as the planet
+       is zoomed (the width follows the camera). The one-pixel line is always drawn too, under the ribbon. */
+    var BORDER_PX = planetDiameter(box.w, box.h) < 520 ? 1.0 : 0.5;
+    var borderMat = null;
+    function borderHalf(altitude){
+      var L = 1 + Math.max(0.05, altitude);
+      var dpx = box.h * Math.tan(Math.asin(1 / L)) / TAN25;
+      return 0.5 * BORDER_PX * (2 * R / Math.max(60, dpx));
+    }
+    function borderGroups(){
+      var groups = {}, k;
+      lands.forEach(function(Ld){
+        var alt = (ALT[Ld.state] || ALT.none) + Ld.up + 0.0020;
+        k = alt.toFixed(4);
+        (groups[k] = groups[k] || { alt: alt, polys: [] }).polys.push(Ld.geometry.coordinates);
+      });
+      return groups;
+    }
+    /* v7.7: a long straight border (the Sahara, the Egypt and Sudan lines) is cut into pieces of at most half a
+       degree, so it follows the curve of the planet and is not hidden under the curved gold either side of it */
+    function eachPiece(G, fn){
+      G.polys.forEach(function(polys){
+        var i2, j2, k2, a, b, q;
+        for (i2 = 0; i2 < polys.length; i2++){
+          var rgn = polys[i2][0];
+          for (j2 = 0; j2 < rgn.length; j2++){
+            k2 = (j2 + 1) % rgn.length;
+            var x1 = rgn[j2][0], y1 = rgn[j2][1], x2 = rgn[k2][0], y2 = rgn[k2][1];
+            if (Math.abs(x2 - x1) > 180) { continue; }
+            var n = Math.max(1, Math.ceil(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1)) / 0.5));
+            a = globe.getCoords(y1, x1, G.alt);
+            for (q = 1; q <= n; q++){
+              b = globe.getCoords(y1 + (y2 - y1) * q / n, x1 + (x2 - x1) * q / n, G.alt);
+              fn(a, b);
+              a = b;
+            }
+          }
+        }
+      });
+    }
+    function ribbons(){
+      borderMat = new THREE.ShaderMaterial({
+        uniforms: { hw: { value: borderHalf(home.altitude) }, col: { value: new THREE.Color(BORDER) } },
+        vertexShader: 'attribute vec3 side; uniform float hw;\n' +
+          'void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position + side * hw, 1.0); }',
+        fragmentShader: 'uniform vec3 col;\nvoid main(){ gl_FragColor = vec4(col, 0.85);\n#include <' + 'colorspace_fragment>\n}',
+        transparent: true, depthWrite: false, side: THREE.DoubleSide
+      });
+      var groups = borderGroups(), made = [];
+      Object.keys(groups).forEach(function(key){
+        var pos = [], sid = [], idx = [], vi = 0, E = 0.7;
+        eachPiece(groups[key], function(a, b){
+          var dx = b.x - a.x, dy = b.y - a.y, dz = b.z - a.z, len = Math.sqrt(dx * dx + dy * dy + dz * dz);
+          if (!(len > 1e-6)) { return; }
+          dx /= len; dy /= len; dz /= len;
+          var nx = a.x + b.x, ny = a.y + b.y, nz = a.z + b.z, nl = Math.sqrt(nx * nx + ny * ny + nz * nz);
+          nx /= nl; ny /= nl; nz /= nl;
+          var sx = dy * nz - dz * ny, sy = dz * nx - dx * nz, sz = dx * ny - dy * nx;
+          pos.push(a.x, a.y, a.z, a.x, a.y, a.z, b.x, b.y, b.z, b.x, b.y, b.z);
+          sid.push(sx - dx * E, sy - dy * E, sz - dz * E, -sx - dx * E, -sy - dy * E, -sz - dz * E,
+                   sx + dx * E, sy + dy * E, sz + dz * E, -sx + dx * E, -sy + dy * E, -sz + dz * E);
+          idx.push(vi, vi + 1, vi + 2, vi + 1, vi + 3, vi + 2);
+          vi += 4;
+        });
+        var g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+        g.setAttribute('side', new THREE.Float32BufferAttribute(sid, 3));
+        g.setIndex(idx);
+        var m = new THREE.Mesh(g, borderMat);
+        m.raycast = function(){};
+        m.renderOrder = 2;
+        globe.scene().add(m);
+        made.push(m);
+      });
+      globe.onZoom(function(pov){ if (borderMat) { borderMat.uniforms.hw.value = borderHalf(pov.altitude); } });
+      return made;
+    }
+    /* the one-pixel lines, drawn on every screen */
+    function hairlines(){
+      var groups = borderGroups(), made = [];
+      Object.keys(groups).forEach(function(key){
+        var v = [];
+        eachPiece(groups[key], function(a, b){ v.push(a.x, a.y, a.z, b.x, b.y, b.z); });
+        var g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
+        var ln = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: new THREE.Color(BORDER), transparent: true, opacity: 0.7, depthWrite: false }));
+        ln.raycast = function(){};
+        globe.scene().add(ln);
+        made.push(ln);
+      });
+      return made;
+    }
+    function borders(){
+      var made = hairlines();
+      if ((window.devicePixelRatio || 1) >= 1.5) {
+        try { made = made.concat(ribbons()); } catch (e) { borderMat = null; }
+      }
+      return made;
+    }
+    /* v7.9: the borders are kept so they can be drawn again when nations are raised (pnhgPromote) */
+    var borderObjs = [];
+    function redrawBorders(){
+      borderObjs.forEach(function(o){
+        globe.scene().remove(o);
+        try { o.geometry.dispose(); if (o.material !== borderMat) { o.material.dispose(); } } catch (e) {}
+      });
+      if (borderMat) { try { borderMat.dispose(); } catch (e) {} borderMat = null; }
+      borderObjs = [];
+      try { borderObjs = borders(); } catch (e) { borderObjs = []; }
+    }
+    redrawBorders();
+    /* v7.8: the camera's near plane moves from 0.1 to 10 (the camera never comes closer than 35 units to the
+       atmosphere, 55 to the land), which makes the depth buffer about a hundred times finer; phones, with a
+       coarser depth buffer, had lost the borders under the gold of the nations */
+    function nearPlane(){ try { var cm = globe.camera(); if (cm.near < 10) { cm.near = 10; cm.updateProjectionMatrix(); } } catch (e) {} }
+    nearPlane();
+
+    /* v6.2: the sea is clear; the gold flecks are gone */
+    var fleckMat = null;
+
+    /* ---- the gold ring on the edge and the turning bezel ---- */
+    var crown = null, bezel = null;
+    try {
+      var cam = globe.camera();
+      crown = new THREE.Group();
+      var goldC = new THREE.Color('#E3C258'), paleC = new THREE.Color('#FBE391');
+      function ringMesh(r0, r1, col, op){
+        return new THREE.Mesh(new THREE.RingGeometry(r0, r1, 256),
+          new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, side: THREE.DoubleSide, depthWrite: false }));
+      }
+      crown.add(ringMesh(1.0, 1.009, paleC, 1.0));
+      crown.add(ringMesh(1.064, 1.0665, goldC, 0.55));
+      bezel = new THREE.Group();
+      var tv = [], t, ang, r0, r1;
+      for (t = 0; t < 180; t++){
+        ang = t / 180 * Math.PI * 2;
+        r0 = 1.036; r1 = (t % 15 === 0) ? 1.060 : (t % 5 === 0 ? 1.052 : 1.046);
+        tv.push(Math.cos(ang) * r0, Math.sin(ang) * r0, 0, Math.cos(ang) * r1, Math.sin(ang) * r1, 0);
+      }
+      var tg = new THREE.BufferGeometry();
+      tg.setAttribute('position', new THREE.Float32BufferAttribute(tv, 3));
+      bezel.add(new THREE.LineSegments(tg, new THREE.LineBasicMaterial({ color: goldC, transparent: true, opacity: 0.5, depthWrite: false })));
+      crown.add(bezel);
+      crown.traverse(function(o){ o.raycast = function(){}; });
+      globe.scene().add(crown);
+      var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+      window.pnhgRimTrace = function trace(){
+        if (!window.pnhgRimOn) { window.pnhgRimLoop = false; return; }
+        window.pnhgRimLoop = true;
+        var now = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
+        var d = cam.position.length();
+        if (d > R) { var k = R * d / Math.sqrt(d * d - R * R) * 1.002; crown.scale.set(k, k, 1); }
+        crown.quaternion.copy(cam.quaternion);
+        if (!reduce) {
+          bezel.rotation.z = -now * 0.00004;
+          if (fleckMat) { fleckMat.uniforms.uTime.value = now * 0.001; }
+        }
+        window.requestAnimationFrame(trace);
+      };
+      window.pnhgRimOn = true; window.pnhgRimTrace();
+    } catch (e) {}
+
+    try {
+      var capPR = (box.w * box.h > 1600000) ? 1.25 : (box.w < 761 ? 2 : 1.5);
+      var pr = Math.min(window.devicePixelRatio || 1, capPR);
+      globe.renderer().setPixelRatio(pr);
+      if (fleckMat) { fleckMat.uniforms.uPR.value = pr; }
+    } catch (e) {}
+
+    /* v6.3: a graphics reset shows the still planet, never a blank panel; the moving planet returns
+       when the browser restores the surface */
+    try {
+      var cvs = globe.renderer().domElement;
+      cvs.addEventListener('webglcontextlost', function(ev){
+        ev.preventDefault();
+        stage.classList.add('is-lost');
+        if (fallback){
+          fallback.classList.remove('is-waiting', 'is-fading');
+          fallback.classList.add('is-still');
+          fallback.hidden = false;
+        }
+      }, false);
+      cvs.addEventListener('webglcontextrestored', function(){
+        stage.classList.remove('is-lost');
+        try { relight(); } catch (e) {}
+        if (fallback && !fallback.hidden){
+          fallback.classList.add('is-fading');
+          window.setTimeout(function(){ fallback.classList.remove('is-fading', 'is-still'); fallback.hidden = true; }, reduce ? 0 : 520);
+        }
+      }, false);
+    } catch (e) {}
+
+    var controls = globe.controls();
+    controls.enableZoom = false;
+    controls.autoRotate = !reduce;
+    controls.autoRotateSpeed = 0.38;
+    globe.pointOfView(home);
+
+    function freeTheScroll(){
+      try {
+        globe.renderer().domElement.style.touchAction = 'pan-y';
+        stage.style.touchAction = 'pan-y';
+      } catch (e) {}
+    }
+    freeTheScroll();
+    requestAnimationFrame(freeTheScroll);
+    setTimeout(freeTheScroll, 1200);
+
+    function zoom(dir){
+      var pov = globe.pointOfView();
+      var next = dir > 0 ? pov.altitude / STEP : pov.altitude * STEP;
+      next = Math.max(MIN_ALT, Math.min(MAX_ALT, next));
+      globe.pointOfView({ lat: pov.lat, lng: pov.lng, altitude: next }, 380);
+    }
+    var spinBtn = ctl ? ctl.querySelector('[data-act="spin"]') : null;
+    if (reduce && spinBtn) { spinBtn.classList.add('is-off'); }
+    if (ctl) {
+      ctl.addEventListener('click', function(ev){
+        var b = ev.target.closest('button'); if (!b) { return; }
+        var act = b.getAttribute('data-act');
+        if (act === 'in')  { zoom(1); }
+        if (act === 'out') { zoom(-1); }
+        if (act === 'reset') {
+          globe.pointOfView(home, 620);
+          controls.autoRotate = !reduce;
+          if (spinBtn) { spinBtn.classList.toggle('is-off', reduce); }
+        }
+        if (act === 'spin') {
+          controls.autoRotate = !controls.autoRotate;
+          b.classList.toggle('is-off', !controls.autoRotate);
+        }
+      });
+    }
+
+    var running = true;
+    function play(on){
+      if (on === running) { return; }
+      running = on;
+      window.pnhgRimOn = on;
+      if (on && window.pnhgRimTrace && !window.pnhgRimLoop) { window.pnhgRimTrace(); }
+      if (on) { globe.resumeAnimation(); } else { globe.pauseAnimation(); }
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function(en){ play(en[0].isIntersecting && !document.hidden); },
+        { threshold: 0.02 }).observe(band);
+    }
+    document.addEventListener('visibilitychange', function(){ play(!document.hidden); });
+
+    var rt = null;
+    function resize(){
+      var nb = sizeStage();
+      globe.width(nb.w).height(nb.h);
+      var pov = globe.pointOfView();
+      box = nb;
+      nearPlane();
+      home.altitude = fitAltitude(nb);
+      globe.pointOfView({ lat: pov.lat, lng: pov.lng, altitude: home.altitude }, 300);
+      freeTheScroll();
+    }
+    function queueResize(){ if (rt) { clearTimeout(rt); } rt = setTimeout(resize, 200); }
+    window.addEventListener('resize', queueResize);
+    if ('ResizeObserver' in window) { new ResizeObserver(queueResize).observe(band); }
+
+    /* a nation published on GitHub after the globe started turns bright gold in place */
+    window.pnhgPromote = function(slugs){
+      var changed = false;
+      (slugs || []).forEach(function(s){
+        if (!NAT[s] || NAT[s][1] === 'live') { return; }
+        NAT[s][1] = 'live'; changed = true;
+        lands.forEach(function(Ld){ if (Ld.slug === s) { Ld.state = 'live'; } });
+        islands.forEach(function(I){ if (I.slug === s) { I.state = 'live'; } });
+      });
+      if (changed){
+        globe.polygonsData(lands.slice()); globe.pointsData(islands.slice());
+        /* v7.9: a raised nation's border is drawn again at its new height; before, it stayed at the old height,
+           under the raised gold, so the borders of every nation opened since the page was built were hidden */
+        redrawBorders();
+      }
+    };
+
+    /* v5.4: the Capital Wire (Section 01b) asks the planet to find a nation: it turns to it,
+       raises it in bright gold and pins it with two gold rings and its deal figure, then
+       turns on again after nine seconds */
+    var focusT = null, focusHit = null, held = false;
+    function relight(){ globe.polygonAltitude(globe.polygonAltitude()).polygonCapMaterial(globe.polygonCapMaterial()); }
+    /* the Capital Wire pin (marks on the far side of the planet are hidden by the library) */
+    var pins = [], deals = [];
+    function syncMarks(){ globe.htmlElementsData(deals.concat(pins)); }
+    function makePin(d){
+      if (d.kind === 'deal') {
+        /* v9.0: a deal on the Capital Wire, a still seal; v9.2: a tap opens the deal card */
+        var seal = document.createElement('div'), dot = document.createElement('i');
+        seal.className = 'pnhg-deal';
+        seal.setAttribute('aria-hidden', 'true');
+        dot.title = d.name + (d.figure ? ', ' + d.figure : '');
+        dot.addEventListener('click', function(ev){
+          ev.stopPropagation();
+          openDeal(d.slug);
+        });
+        seal.appendChild(dot);
+        return seal;
+      }
+      var pin = document.createElement('div'), tag = document.createElement('b'), nm = document.createElement('em');
+      pin.className = 'pnhg-pin';
+      pin.appendChild(document.createElement('i'));
+      pin.appendChild(document.createElement('i'));
+      nm.innerHTML = d.name;
+      tag.appendChild(nm);
+      if (d.figure) { var f = document.createElement('span'); f.textContent = d.figure; tag.appendChild(f); }
+      pin.appendChild(tag);
+      return pin;
+    }
+    globe.htmlTransitionDuration(0).htmlLat('lat').htmlLng('lng')
+      .htmlAltitude(0.02)
+      .htmlElement(makePin);
+
+    /* v9.2: the planet lets go of the nation (after nine seconds, or when the deal card closes) */
+    function letGo(){
+      focusT = null;
+      pins = []; syncMarks();
+      if (hovered === focusHit) { hovered = null; relight(); }
+      focusHit = null;
+      controls.autoRotate = !reduce;
+      if (spinBtn) { spinBtn.classList.toggle('is-off', reduce); }
+    }
+    function unhold(){ held = false; if (!focusT) { letGo(); } }
+    window.pnhgFocus = function(s, figure, hold){
+      var r = NAT[s];
+      if (!r) { return false; }
+      if (!hold) { hideDeal(); }
+      var hit = null;
+      lands.forEach(function(Ld){ if (Ld.slug === s) { hit = Ld; } });
+      controls.autoRotate = false;
+      if (spinBtn) { spinBtn.classList.add('is-off'); }
+      hovered = hit;
+      focusHit = hit;
+      held = !!hold;
+      relight();
+      pins = [{ kind: 'pin', slug: s, lat: r[2], lng: r[3], name: r[0], figure: figure ? String(figure).slice(0, 24) : '' }];
+      syncMarks();
+      /* v9.2: with the deal card open, look a little south of the nation, so it sits above the card */
+      var lat = hold ? Math.max(-70, r[2] - 16) : r[2];
+      globe.pointOfView({ lat: lat, lng: r[3], altitude: home.altitude }, reduce ? 0 : 1600);
+      if (focusT) { clearTimeout(focusT); }
+      focusT = setTimeout(function(){
+        focusT = null;
+        if (!held) { letGo(); }
+      }, 9000);
+      return true;
+    };
+
+    /* v9.0: light the planet with the deals on the Capital Wire (the live file only; one seal per nation) */
+    function lightDeals(list){
+      var seen = {}, out = [], by = {};
+      (Array.isArray(list) ? list : []).forEach(function(x){
+        var s = x ? String(x.slug || '') : '', r = s ? NAT[s] : null;
+        if (!r) { return; }
+        if (!by[s]) { by[s] = []; }
+        if (by[s].length < 6) { by[s].push(x); }
+        if (seen[s] || out.length >= 12) { return; }
+        seen[s] = true;
+        out.push({ kind: 'deal', slug: s, lat: r[2], lng: r[3], name: r[0], figure: x.figure ? String(x.figure).slice(0, 24) : '' });
+      });
+      /* v9.5 (Founder, 4 Dec 2026): no circles on the planet; the deals stay known for the deal card */
+      deals = [];
+      dealsBy = by;
+      syncMarks();
+      var key = document.getElementById('pnhgKey');
+      if (key) { key.hidden = !out.length; }
+      if (cardSlug) {
+        if (seen[cardSlug]) { cardAt = 0; fillDeal(); } else { closeDeal(); }
+      }
+    }
+
+    /* v9.2: the deal card. Built with textContent only; links must be https. */
+    var dealCard = document.getElementById('pnhgDeal');
+    var dealIn = dealCard ? dealCard.querySelector('.pnhg-dc__in') : null;
+    var globeBox = document.getElementById('pnhgGlobe');
+    var dealsBy = {}, cardSlug = '', cardAt = 0;
+    var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    function dday(v){ var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v || '')); return m ? (+m[3]) + ' ' + MON[+m[2] - 1] + ' ' + m[1] : ''; }
+    function httpsOnly(u){ return /^https:\/\/[^\s"<>]+$/.test(String(u || '')) ? String(u) : ''; }
+    function mk(tag, cls, text){ var e = document.createElement(tag); if (cls) { e.className = cls; } if (text) { e.textContent = text; } return e; }
+    function link(cls, text, href, label){
+      var a = mk('a', cls, text);
+      a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      if (label) { a.setAttribute('aria-label', label); }
+      return a;
+    }
+    function fillDeal(){
+      var list = dealsBy[cardSlug] || [], x = list[cardAt];
+      if (!dealIn) { return; }
+      if (!x) { return; }
+      var slug = cardSlug, at = cardAt, n = null;
+      if (typeof window.pnDealNote === 'function') {
+        try {
+          n = window.pnDealNote(x.url, function(found){
+            if (!found) { return; }
+            if (cardSlug === slug) { if (cardAt === at) { fillDeal(); } }
+          });
+        } catch (e) { n = null; }
+      }
+      var noteUrl = n ? httpsOnly(n[2]) : '', src = httpsOnly(x.url);
+      dealIn.textContent = '';
+      var k = mk('p', 'pnhg-dc__k');
+      k.appendChild(mk('b', '', x.nation || ''));
+      var dd = dday(x.date);
+      if (dd) { var t = mk('time', '', dd); t.setAttribute('datetime', x.date); k.appendChild(t); }
+      if (x.signal) { k.appendChild(mk('em', '', x.signal)); }
+      dealIn.appendChild(k);
+      if (x.figure) { dealIn.appendChild(mk('p', 'pnhg-dc__f', x.figure)); }
+      dealIn.appendChild(mk('h3', 'pnhg-dc__h', noteUrl ? n[1] : (x.line || x.title || '')));
+      var by = [];
+      var nLabel = n && +n[3] > 0 ? 'Analysis No. ' + (+n[3]) : (n ? 'Deal Note No. ' + (n[0] < 10 ? '0' : '') + n[0] : '');
+      if (noteUrl) { by.push(nLabel); }
+      if (x.type) { by.push(x.type); }
+      if (x.source) { by.push('Reported by ' + x.source); }
+      if (by.length) { dealIn.appendChild(mk('p', 'pnhg-dc__by', by.join(' \u00b7 '))); }
+      var acts = mk('div', 'pnhg-dc__acts');
+      if (noteUrl) { acts.appendChild(link('pnhg-dc__go', +n[3] > 0 ? 'Read the Analysis' : 'Read the Deal Note', noteUrl, 'Read ' + nLabel + ' (opens in a new tab)')); }
+      if (src) {
+        var a = link(noteUrl ? 'pnhg-dc__src' : 'pnhg-dc__go', noteUrl ? 'Source ' : 'Read the source ', src,
+                     'Read the source' + (x.source ? ' at ' + x.source : '') + ' (opens in a new tab)');
+        var ar = mk('span', '', '\u2197'); ar.setAttribute('aria-hidden', 'true'); a.appendChild(ar);
+        acts.appendChild(a);
+      }
+      if (list.length > 1) {
+        var more = mk('button', 'pnhg-dc__more', 'Next deal (' + ((at + 1) % list.length + 1) + ' of ' + list.length + ')');
+        more.type = 'button';
+        more.addEventListener('click', function(){
+          cardAt = (cardAt + 1) % list.length;
+          fillDeal();
+          var y = list[cardAt];
+          if (typeof window.pnhgFocus === 'function') { window.pnhgFocus(cardSlug, y ? y.figure : '', true); }
+        });
+        acts.appendChild(more);
+      }
+      if (acts.childNodes.length) { dealIn.appendChild(acts); }
+    }
+    function openDeal(s){
+      var list = dealsBy[s];
+      if (!dealCard) { return; }
+      if (!list) { return; }
+      cardSlug = s; cardAt = 0;
+      fillDeal();
+      dealCard.hidden = false;
+      if (globeBox) { globeBox.classList.add('is-deal'); }
+      if (typeof window.pnhgFocus === 'function') { window.pnhgFocus(s, list[0].figure, true); }
+    }
+    function hideDeal(){
+      cardSlug = '';
+      if (dealCard) { dealCard.hidden = true; }
+      if (globeBox) { globeBox.classList.remove('is-deal'); }
+    }
+    function closeDeal(){
+      if (!dealCard) { return; }
+      if (dealCard.hidden) { return; }
+      hideDeal();
+      unhold();
+    }
+    if (dealCard) {
+      dealCard.querySelector('.pnhg-dc__x').addEventListener('click', closeDeal);
+      document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') { closeDeal(); } });
+    }
+    if (window.pnCwDeals) { lightDeals(window.pnCwDeals); }
+    document.addEventListener('pncw:deals', function(ev){ lightDeals(ev.detail); });
+
+  }
+
+  /* one shared reading of the live pages list (also used by the Nations Menu) */
+  function liveSlugs(){
+    if (window.pnLiveSlugs) { return window.pnLiveSlugs; }
+    var urls = [
+      'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/pages/manifest.json',
+      'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/pages/manifest.json'
+    ];
+    function get(i){
+      if (i >= urls.length || !window.fetch) { return Promise.resolve([]); }
+      return fetch(urls[i]).then(function(r){
+        if (!r.ok) { throw new Error('manifest ' + r.status); }
+        return r.json();
+      }).then(function(m){
+        var out = [], k, hit;
+        for (k in (m && m.pages) || {}) {
+          hit = /^pn-bp-([a-z0-9-]+)$/.exec(k);
+          if (hit) { out.push(hit[1]); }
+        }
+        return out;
+      }).catch(function(){ return get(i + 1); });
+    }
+    window.pnLiveSlugs = get(0);
+    return window.pnLiveSlugs;
+  }
+  function lightUp(slugs){
+    (slugs || []).forEach(function(s){
+      if (CFG.nations[s] && CFG.nations[s][1] !== 'live') { CFG.nations[s][1] = 'live'; }
+    });
+  }
+
+  /* v10.5: the page first, the planet after. The still picture shows at once; the planet's libraries (about 1 MB)
+     load only once the page has loaded and the phone is idle, and never on a connection that asks to save data
+     or is slow (2G, 3G): there the still picture stays. */
+  function later(fn){
+    function go(){ if (window.requestIdleCallback) { window.requestIdleCallback(fn, { timeout: 2000 }); } else { window.setTimeout(fn, 600); } }
+    if (document.readyState === 'complete') { go(); } else { window.addEventListener('load', go); }
+  }
+  function lite(){
+    var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (!c) { return false; }
+    if (c.saveData) { return true; }
+    return /^(slow-2g|2g|3g)$/.test(c.effectiveType || '');
+  }
+  later(function(){
+    liveSlugs().then(function(slugs){
+      if (window.pnhgPromote) { window.pnhgPromote(slugs); } else { lightUp(slugs); }
+    });
+  });
+  function boot(){
+    if (inEditor()) { fail('Elementor editor preview - globe skipped.'); return; }
+    if (lite()) { fail(); return; }
+    var libs = Promise.race([ Promise.all([ load(THREE_SRC), load(GLOBE_SRC), world() ]), timeout(15000) ]);
+    libs.then(function(){
+      WORLD = window.PNHG_WORLD;
+      if (!WORLD) { fail('no world data'); return; }
+      try { start(); } catch (err) { console.error(err); fail('globe failed to initialise'); }
+    }).catch(function(err){ fail('could not load the globe libraries - ' + err.message); });
+  }
+  later(boot);
+})();
+</script>
+<script><!--
+/* v9.0: the search on the first screen reads the platform's own index (window.pnPlatformFind, set by the platform
+   section further down the page). It stays hidden when that section is not on the page. */
+(function(){
+  var box = document.getElementById('pnhgFind'), q = document.getElementById('pnhg-q'), res = document.getElementById('pnhg-res');
+  if (!box || !q || !res) { return; }
+  var at = -1;
+  function esc(t){ return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function find(t){ return typeof window.pnPlatformFind === 'function' ? window.pnPlatformFind(t) : []; }
+  /* v9.3: the last line opens every deal and mention of the words typed (/search/?q=); Return opens it */
+  function word(){ return q.value.replace(/^\s+|\s+$/g, ''); }
+  function allUrl(){ return 'https://perfectnations.com/search/?q=' + encodeURIComponent(word()); }
+  function draw(){
+    if (!q.value.replace(/\s/g, '')) { res.hidden = true; res.innerHTML = ''; at = -1; return; }
+    var hits = find(q.value);
+    at = hits.length;
+    res.innerHTML = hits.map(function(h){
+      return '<li><a href="' + esc(h[1]) + '"><b>' + esc(h[0]) + '</b><span>' + esc(h[2]) + '</span></a></li>';
+    }).join('') + '<li><a class="pnhg-all is-on" href="' + esc(allUrl()) + '"><b>Every deal and mention of \u201c' + esc(word()) + '\u201d</b><span>All results \u2192</span></a></li>';
+    res.hidden = false;
+  }
+  function move(d){
+    var a = res.querySelectorAll('a'); if (!a.length) { return; }
+    at = (at + d + a.length) % a.length;
+    for (var i = 0; i < a.length; i++) { a[i].classList.toggle('is-on', i === at); }
+  }
+  function ready(){
+    if (typeof window.pnPlatformFind !== 'function') { return; }
+    box.hidden = false;
+    q.addEventListener('input', draw);
+    q.addEventListener('focus', function(){ if (q.value) { draw(); } });
+    q.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+      else if (e.key === 'Escape') { res.hidden = true; }
+      else if (e.key === 'Enter') {
+        if (!word()) { return; }
+        e.preventDefault();
+        var a = res.querySelectorAll('a');
+        window.location.href = (a.length ? a[Math.max(0, Math.min(at, a.length - 1))].href : allUrl());
+      }
+    });
+    document.addEventListener('click', function(e){ if (!box.contains(e.target)) { res.hidden = true; } });
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', ready); } else { ready(); }
+})();
+//--></script>
+<!-- v10.4: the guard that keeps the homepage at its top moved to pages/home-top.html, the first script of the page. -->
