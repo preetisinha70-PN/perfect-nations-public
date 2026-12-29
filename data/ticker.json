@@ -3,10 +3,22 @@
  "updated": "2026-12-29",
  "edition": "7 am",
  "count": {
-  "deals": 408,
+  "deals": 410,
   "nations": 130
  },
  "items": [
+  {
+   "date": "2026-12-29",
+   "nation": "India",
+   "slug": "india",
+   "figure": "US$300m",
+   "line": "Water, roads and utilities for Amaravati",
+   "signal": "",
+   "type": "Development bank loan",
+   "title": "AIIB Lends USD300 Million to Support Sustainable Urban Infrastructure in Amaravati, India",
+   "source": "AIIB",
+   "url": "https://www.aiib.org/en/news-events/news/2026/aiib-lends-usd300-million-support-sustainable-urban-infrastructure-amaravati-india.html"
+  },
   {
    "date": "2026-12-28",
    "nation": "Nigeria",
@@ -81,6 +93,18 @@
   },
   {
    "date": "2026-12-23",
+   "nation": "Peru",
+   "slug": "peru",
+   "figure": "US$100m",
+   "line": "Credit for very small firms",
+   "signal": "",
+   "type": "Development bank loan",
+   "title": "IDB Invest and Mibanco Expand Financing for Micro and Small Businesses in Peru",
+   "source": "IDB Invest",
+   "url": "https://idbinvest.org/en/news-media/idb-invest-and-mibanco-expand-financing-micro-and-small-businesses-peru"
+  },
+  {
+   "date": "2026-12-23",
    "nation": "Zambia",
    "slug": "zambia",
    "figure": "USD 8.4m",
@@ -126,30 +150,6 @@
    "title": "IMF Executive Board completed second and third reviews of the EFF program: Ukraine to receive around USD 1.6 billion",
    "source": "Ministry of Finance of Ukraine",
    "url": "https://mof.gov.ua/en/news/rada_vikonavchikh_direktoriv_mvf_zatverdila_drugii_ta_tretii_peregliadi_programi_eff_ukraina_otrimaie_blizko_16_mlrd_dolariv_ssha-6100"
-  },
-  {
-   "date": "2026-12-22",
-   "nation": "Senegal",
-   "slug": "senegal",
-   "figure": "US$400m",
-   "line": "Budget support and wider safety nets",
-   "signal": "",
-   "type": "Budget support",
-   "title": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
-   "source": "World Bank",
-   "url": "https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-group-supports-foundations-for-growth-jobs-social-protection-in-senegal"
-  },
-  {
-   "date": "2026-12-22",
-   "nation": "India",
-   "slug": "india",
-   "figure": "$321.5m",
-   "line": "Guarantee refinances a solar portfolio",
-   "signal": "Innovative",
-   "type": "Guarantee",
-   "title": "World Bank Group, Global Banks Facilitate Financing to IIFCL to Mobilize International Private Capital to Support India’s Low-Carbon Ambitions",
-   "source": "MIGA",
-   "url": "https://www.miga.org/press-release/world-bank-group-global-banks-facilitate-financing-iifcl-mobilize-international"
   }
  ]
 }
