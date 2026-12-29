@@ -22,7 +22,7 @@
     },
     "pn-pcap": {
       "file": "pages/perfect-capita.html",
-      "version": "11.5",
+      "version": "11.6",
       "title": "Perfect Capita, one page with BASE, the seven standards (kept by the Perfect Capita Steward; figures from figures/perfect-capita.json)",
       "url": "https://perfectnations.com/perfect-capita/"
     },
@@ -658,8 +658,8 @@
     },
     "pn-home": {
       "file": "pages/home.html",
-      "version": "16.45",
-      "title": "Homepage, the whole page in one file (paste once into one Custom HTML widget; built by tools/build_home.py): Civilization Re-Defined over the golden planet, the Capital Wire, The Founder’s Op-Ed (the Founder’s signed op-ed), State of Nations (the newswire for development finance), the platform, the Blueprints of Nations, the Concept of the week, Membership and Perfect Nations, the Convenor",
+      "version": "16.46",
+      "title": "Homepage, the whole page in one file (paste once into one Custom HTML widget; built by tools/build_home.py): Civilization Re-Defined over the golden planet, the Capital Wire, State of Nations (the newspaper band: the latest deal, the Wire, the Op-Ed, the weekly newsletter), Find a funder, the BASE standards, the Blueprints of Nations, Membership and Perfect Nations, the Convenor",
       "url": "https://perfectnations.com/"
     },
     "pn-ds": {
@@ -1672,7 +1672,7 @@
     },
     "pn-intel": {
       "file": "pages/intelligence.html",
-      "version": "1.1",
+      "version": "1.2",
       "title": "Perfect Nations Intelligence: the platform, its four disciplines and the Perfect Capita Civilization Engine, live for Barbados",
       "url": "https://perfectnations.com/intelligence/"
     },
@@ -2560,13 +2560,13 @@
     },
     "pn-hotspots": {
       "file": "pages/hotspots.html",
-      "version": "1.4",
+      "version": "2.0",
       "title": "Hotspots (new page, /hotspots/): the crises most severe for human beings, ranked by the INFORM Severity Index (JRC and ACAPS, every crisis at 8.0 or more), on a glowing Earthrise map; for each, the BASE standard furthest from reach, the finance at work, the FAO and WFP hunger outlook, the 2027 UN OCHA appeal where published and the Perfect Nations Solution, with an invitation to the Co-Designers to propose a solution or write an op-ed (/hotspots/#hs-<nation>). Built by tools/build_hotspots.py from data/hotspots.json and data/solutions-by-nation.json.",
       "url": "https://perfectnations.com/hotspots/"
     },
     "pn-solutions": {
       "file": "pages/solutions.html",
-      "version": "1.4",
+      "version": "2.0",
       "title": "Solutions (new page, /solutions/): the way to the Living Line, standard by standard. The BASE wheel (every nation blueprint under the standard furthest from its reach, hotspots in ember), then for each BASE standard the finance with the deal that proves it, what super intelligence (SI) makes possible, the Solutions Perfect Nations designed and what is already at work, with an invitation to the Co-Designers (/solutions/#so-<standard>). Built by tools/build_solutions.py.",
       "url": "https://perfectnations.com/solutions/"
     },
