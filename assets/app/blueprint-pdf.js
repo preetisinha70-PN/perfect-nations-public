@@ -1,11 +1,13 @@
 /* Save a blueprint as a PDF (22 December 2026, Preeti Sinha: "I would like the file to be saved as a PDF on the device or in a
    folder of their choosing, like Google Drive").
-   Live Pages loads this file when a reader taps Save as PDF, then calls PNBlueprintPDF.open({slug, name}).
+   Live Pages loads this file when a reader taps Print or save as PDF, then calls PNBlueprintPDF.open({slug, name}).
    The PDF is made in the reader's own browser from the blueprint on the screen, so it holds only what that page shows
    to every visitor. Nothing is sent anywhere. The finished file is saved in one of three ways:
      - on a phone, the share sheet (Google Drive, Files, email);
      - on a laptop with Chrome or Edge, a Save As window to pick the folder;
-     - everywhere, a plain download. */
+     - everywhere, a plain download.
+   Print (29 December 2026, Preeti Sinha: "make the print and save as PDF for the blueprints pages"): the same PDF opens
+   in the browser's print window on a laptop; on a phone the share sheet offers the phone's own Print. */
 (function () {
   'use strict';
   var d = document, w = window, me = d.currentScript && d.currentScript.src, BASE = w.PN_PDF_BASE || (me ? me.replace(/[^\/]*$/, '') : '');
@@ -210,29 +212,46 @@
   }
   function download(blob, file) { var u = URL.createObjectURL(blob), l = d.createElement('a'); l.href = u; l.download = file; d.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000); }
 
+  /* prints the finished PDF, unseen in a frame; answers false when the browser cannot show a PDF in a page */
+  function print(blob) {
+    return new Promise(function (ok) {
+      if (navigator.pdfViewerEnabled === false) { ok(false); return; }
+      var old = d.getElementById('pn-pdf-print'); if (old) { old.remove(); }
+      var f = d.createElement('iframe'), u = URL.createObjectURL(blob); f.id = 'pn-pdf-print'; f.title = 'The PDF, for printing'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
+      f.style.cssText = 'position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';
+      f.onload = function () { setTimeout(function () { try { f.contentWindow.focus(); f.contentWindow.print(); ok(true); } catch (e) { ok(false); } }, 300); };
+      f.src = u; d.body.appendChild(f); setTimeout(function () { URL.revokeObjectURL(u); }, 600000);
+    });
+  }
+
   function open(c) {
     if (busy) { return Promise.resolve(); } busy = true;
     var p = panel(c.name), file = 'Perfect Nations Blueprint - ' + c.name + '.pdf'; p.say('Making your PDF\u2026');
     return make(c.slug, c.name, p.say).then(function (blob) {
       busy = false; var f = null; try { f = new File([blob], file, { type: 'application/pdf' }); } catch (e) {}
       var share = !!(f && navigator.canShare && navigator.canShare({ files: [f] })), touch = !!(w.matchMedia && w.matchMedia('(pointer: coarse)').matches), pickr = typeof w.showSaveFilePicker === 'function' && !touch, size = blob.size > 1048576 ? (blob.size / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(blob.size / 1024)) + ' KB';
-      p.say('Your PDF is ready (' + size + '). Where would you like to save it?');
+      p.say('Your PDF is ready (' + size + '). Print it, or choose where to save it.');
       var off = function (e) { if (e && e.name === 'AbortError') { return; } p.say('That did not work here. Please use Download to this device.'); };
+      if (!touch) {
+        p.add('Print', true, function () { print(blob).then(function (y) { p.say(y ? 'The print window is opening.' : 'This browser cannot print from here. Please download the PDF, then print it.'); }); });
+      } else if (share) {
+        p.add('Print', false, function () { navigator.share({ files: [f] }).then(function () { p.say('Done.'); }).catch(off); });
+      }
       if (pickr) {
-        p.add('Choose a folder', true, function () {
+        p.add('Choose a folder', false, function () {
           w.showSaveFilePicker({ suggestedName: file, types: [{ description: 'PDF', accept: { 'application/pdf': ['.pdf'] } }] }).then(function (h) { return h.createWritable().then(function (s) { return s.write(blob).then(function () { return s.close(); }); }); }).then(function () { p.say('Saved in the folder you chose.'); }).catch(off);
         });
         p.note('Google Drive appears among your folders if Google Drive for desktop is installed.');
       } else if (share && touch) {
         p.add('Save to Google Drive or Files', true, function () { navigator.share({ files: [f] }).then(function () { p.say('Done. The PDF went to the app you chose.'); }).catch(off); });
-        p.note('Your phone lists the apps you have. Choose Drive, Files or another app, then the folder.');
+        p.note('Your phone lists what it can do. To print, choose Print; if it is not listed, save the PDF, open it and print from there. To save, choose Drive, Files or another app.');
       }
-      p.add('Download to this device', !pickr && !(share && touch), function () { download(blob, file); p.say('The PDF is on its way to your Downloads.'); });
+      p.add('Download to this device', touch && !share, function () { download(blob, file); p.say('The PDF is on its way to your Downloads.'); });
       return blob;
     }).catch(function (e) {
       busy = false; if (w.console) { console.warn('Blueprint PDF', e); }
       p.say('The PDF could not be made. Please check your connection and try again.'); p.clear(); p.add('Try again', true, function () { open(c); });
     });
   }
-  w.PNBlueprintPDF = { open: open, make: make };
+  w.PNBlueprintPDF = { open: open, make: make, print: print };
 })();

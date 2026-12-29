@@ -1,8 +1,9 @@
 <!-- ===========================================================================
-PERFECT NATIONS - OP-ED No. 2 (/the-green-trillions-need-an-address/) - PERFECT NATIONS OP-EDS - v3.3 - 2026-12-14
+PERFECT NATIONS - OP-ED No. 2 (/the-green-trillions-need-an-address/) - PERFECT NATIONS OP-EDS - v3.4 - 2026-12-14
 BUILT by tools/build_op_eds.py from data/op-eds.json. Do not edit by hand: change the data, then run the build.
 v3.3 (29 Dec 2026): each Op-Ed prints, or saves as a PDF, on a sheet of its own (Preeti Sinha, President and CEO:
   "for the oped first and later each deal we need to made them printable or save as pdf").
+v3.4 (29 Dec 2026): printing is for Deal-Makers and the administrator (Preeti Sinha).
 v3.2 (23 Dec 2026): one open Design Studio: everyone who joins is a Co-Designer, free.
 v3.0 (14 Dec 2026): every Op-Ed on its own post, https://perfectnations.com/<slug>/, and all of them on
   https://perfectnations.com/op-eds/; State of Nations shows the cards only (Preeti Sinha, Founder and Chief
@@ -172,6 +173,7 @@ article:has(#pn-oped) .ast-single-post-order, article:has(#pn-oped) .post-thumb-
 
 #pn-oped .fn-print{ margin-top:14px; min-height:44px; background:transparent; border-radius:0; line-height:1.1; white-space:nowrap; }
 #pn-oped .fn-foot .fn-print{ margin-top:0; }
+#pn-oped .fn-print[hidden]{ display:none !important; }
 #pn-oped .fn-print svg{ flex:none; width:18px; height:18px; }
 #pn-oped .fn-sheet{ display:none; }
 @media (max-width:600px){
@@ -182,38 +184,38 @@ article:has(#pn-oped) .ast-single-post-order, article:has(#pn-oped) .post-thumb-
 @page{ margin:15mm 16mm 16mm; }
 @media print{
   /* the Op-Ed alone: everything that neither holds it nor sits inside it is left off the sheet */
-  body:has(#pn-oped) :not(:has(#pn-oped)):not(#pn-oped):not(#pn-oped *){ display:none !important; }
-  html:has(#pn-oped), body:has(#pn-oped){ background:#FFFFFF !important; margin:0 !important; padding:0 !important; height:auto !important; min-height:0 !important; overflow:visible !important; }
-  body:has(#pn-oped) :has(#pn-oped){ display:block !important; position:static !important; width:auto !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 !important; overflow:visible !important; transform:none !important; opacity:1 !important; background:transparent !important; }
-  #pn-oped{ width:auto; margin:0; padding:0; overflow:visible; background:#FFFFFF; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  #pn-oped .fn-in{ max-width:none; padding:0; }
-  #pn-oped .fn-page{ border:0; box-shadow:none; background:#FFFFFF; }
-  #pn-oped .fn-mast, #pn-oped .fn-more-h, #pn-oped .fn-rail, #pn-oped .fn-foot, #pn-oped .fn-print{ display:none !important; }
-  #pn-oped .fn-sheet--top{ display:flex; align-items:center; gap:4mm; padding-bottom:3mm; border-bottom:1.4pt solid var(--ink); }
-  #pn-oped .fn-sheet--top img{ display:block; flex:none; width:17mm; height:17mm; }
-  #pn-oped .fn-sheet__n{ font-family:var(--sf); font-size:17pt; font-weight:700; line-height:1.1; color:var(--ink); }
-  #pn-oped .fn-sheet__n sup{ font-size:8pt; vertical-align:super; line-height:0; }
-  #pn-oped .fn-sheet__t{ margin-top:1mm; font-family:var(--hd); font-size:9pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--tc); }
-  #pn-oped .fn-sheet--end{ display:block; margin-top:5mm; padding-top:2.5mm; border-top:1.4pt solid var(--ink); font-size:9pt; line-height:1.45; color:var(--ink2); break-inside:avoid; }
-  #pn-oped .fn-sheet--end a{ color:var(--ink); font-weight:700; }
-  #pn-oped .fn-arts{ margin:0; }
-  #pn-oped .fn-cols{ display:block; padding:5mm 0 0; }
-  #pn-oped .fn-head{ padding:0 0 4mm; border:0; border-bottom:.6pt solid rgba(20,17,12,.5); }
-  #pn-oped .fn-eye{ font-size:9pt; }
-  #pn-oped .fn-title{ margin-top:2mm; font-size:25pt !important; }
-  #pn-oped .fn-stand{ margin-top:2.5mm; font-size:13pt; }
-  #pn-oped .fn-by{ margin-top:3mm; padding-top:2.5mm; font-size:10pt; }
-  #pn-oped .fn-by small{ font-size:9pt; }
-  #pn-oped .fn-pull{ display:none; }
-  #pn-oped .fn-body{ padding:4mm 0 0; }
-  #pn-oped .fn-lead{ column-count:2; column-gap:8mm; font-size:11pt; line-height:1.45; color:var(--ink); }
-  #pn-oped .fn-lead p{ orphans:3; widows:3; }
-  #pn-oped .fn-lead p + p{ margin-top:2.4mm; }
-  #pn-oped .fn-first::first-letter{ font-size:38pt; margin:1mm 2mm 0 0; }
-  #pn-oped .fn-close{ font-size:14pt; }
-  #pn-oped .fn-src{ margin-top:4mm !important; font-size:9pt !important; }
-  #pn-oped .fn-src a{ overflow-wrap:anywhere; text-decoration:none; color:var(--ink2); }
-  #pn-oped .fn-src a::after{ content:" (" attr(href) ")"; color:var(--ink3); }
+  body:has(#pn-oped.fn-may) :not(:has(#pn-oped.fn-may)):not(#pn-oped):not(#pn-oped *){ display:none !important; }
+  html:has(#pn-oped.fn-may), body:has(#pn-oped.fn-may){ background:#FFFFFF !important; margin:0 !important; padding:0 !important; height:auto !important; min-height:0 !important; overflow:visible !important; }
+  body:has(#pn-oped.fn-may) :has(#pn-oped.fn-may){ display:block !important; position:static !important; width:auto !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 !important; overflow:visible !important; transform:none !important; opacity:1 !important; background:transparent !important; }
+  #pn-oped.fn-may{ width:auto; margin:0; padding:0; overflow:visible; background:#FFFFFF; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  #pn-oped.fn-may .fn-in{ max-width:none; padding:0; }
+  #pn-oped.fn-may .fn-page{ border:0; box-shadow:none; background:#FFFFFF; }
+  #pn-oped.fn-may .fn-mast, #pn-oped.fn-may .fn-more-h, #pn-oped.fn-may .fn-rail, #pn-oped.fn-may .fn-foot, #pn-oped.fn-may .fn-print{ display:none !important; }
+  #pn-oped.fn-may .fn-sheet--top{ display:flex; align-items:center; gap:4mm; padding-bottom:3mm; border-bottom:1.4pt solid var(--ink); }
+  #pn-oped.fn-may .fn-sheet--top img{ display:block; flex:none; width:17mm; height:17mm; }
+  #pn-oped.fn-may .fn-sheet__n{ font-family:var(--sf); font-size:17pt; font-weight:700; line-height:1.1; color:var(--ink); }
+  #pn-oped.fn-may .fn-sheet__n sup{ font-size:8pt; vertical-align:super; line-height:0; }
+  #pn-oped.fn-may .fn-sheet__t{ margin-top:1mm; font-family:var(--hd); font-size:9pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--tc); }
+  #pn-oped.fn-may .fn-sheet--end{ display:block; margin-top:5mm; padding-top:2.5mm; border-top:1.4pt solid var(--ink); font-size:9pt; line-height:1.45; color:var(--ink2); break-inside:avoid; }
+  #pn-oped.fn-may .fn-sheet--end a{ color:var(--ink); font-weight:700; }
+  #pn-oped.fn-may .fn-arts{ margin:0; }
+  #pn-oped.fn-may .fn-cols{ display:block; padding:5mm 0 0; }
+  #pn-oped.fn-may .fn-head{ padding:0 0 4mm; border:0; border-bottom:.6pt solid rgba(20,17,12,.5); }
+  #pn-oped.fn-may .fn-eye{ font-size:9pt; }
+  #pn-oped.fn-may .fn-title{ margin-top:2mm; font-size:25pt !important; }
+  #pn-oped.fn-may .fn-stand{ margin-top:2.5mm; font-size:13pt; }
+  #pn-oped.fn-may .fn-by{ margin-top:3mm; padding-top:2.5mm; font-size:10pt; }
+  #pn-oped.fn-may .fn-by small{ font-size:9pt; }
+  #pn-oped.fn-may .fn-pull{ display:none; }
+  #pn-oped.fn-may .fn-body{ padding:4mm 0 0; }
+  #pn-oped.fn-may .fn-lead{ column-count:2; column-gap:8mm; font-size:11pt; line-height:1.45; color:var(--ink); }
+  #pn-oped.fn-may .fn-lead p{ orphans:3; widows:3; }
+  #pn-oped.fn-may .fn-lead p + p{ margin-top:2.4mm; }
+  #pn-oped.fn-may .fn-first::first-letter{ font-size:38pt; margin:1mm 2mm 0 0; }
+  #pn-oped.fn-may .fn-close{ font-size:14pt; }
+  #pn-oped.fn-may .fn-src{ margin-top:4mm !important; font-size:9pt !important; }
+  #pn-oped.fn-may .fn-src a{ overflow-wrap:anywhere; text-decoration:none; color:var(--ink2); }
+  #pn-oped.fn-may .fn-src a::after{ content:" (" attr(href) ")"; color:var(--ink3); }
 }
 </style>
 <div id="pn-oped">
@@ -222,7 +224,7 @@ article:has(#pn-oped) .ast-single-post-order, article:has(#pn-oped) .post-thumb-
 <div class="fn-sheet fn-sheet--top"><img src="data:image/png;base64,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" alt="The Perfect Nations logo" width="240" height="240"><div><p class="fn-sheet__n">Perfect Nations<sup>&#174;</sup></p><p class="fn-sheet__t">Perfect Nations Op-Eds &#183; The opinion page</p></div></div>
 <div class="fn-arts">
 <article class="fn-art" aria-labelledby="op-ed-t">
-<div class="fn-cols"><div class="fn-head"><p class="fn-eye">Perfect Nations Op-Ed <span>&#183; No. 2 &#183; <time datetime="2026-12-14">14 December 2026</time></span></p><h1 class="fn-title" id="op-ed-t">The Green Trillions Need an Address</h1><p class="fn-stand">The GSS+ bond market has passed US$6.8 trillion. The next test is whether it reaches the citizens furthest from the BASE standards.</p><p class="fn-by"><i aria-hidden="true"></i>Preeti Sinha <small>President and CEO, Perfect Nations</small></p><button type="button" class="fn-btn fn-print"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><p class="fn-pull">The money is not missing. The design is.</p></div>
+<div class="fn-cols"><div class="fn-head"><p class="fn-eye">Perfect Nations Op-Ed <span>&#183; No. 2 &#183; <time datetime="2026-12-14">14 December 2026</time></span></p><h1 class="fn-title" id="op-ed-t">The Green Trillions Need an Address</h1><p class="fn-stand">The GSS+ bond market has passed US$6.8 trillion. The next test is whether it reaches the citizens furthest from the BASE standards.</p><p class="fn-by"><i aria-hidden="true"></i>Preeti Sinha <small>President and CEO, Perfect Nations</small></p><button type="button" class="fn-btn fn-print" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><p class="fn-pull">The money is not missing. The design is.</p></div>
 <div class="fn-body"><div class="fn-lead">
 <p class="fn-first">This year the Climate Bonds Initiative counted US$6.8 trillion of green, social, sustainability and other labelled bonds, the market known as GSS+, aligned with its definitions by the end of 2025. For the third year running, more than US$1 trillion of them was issued in a single year.</p>
 <p>The mix tells its own story. Green bonds raised US$653.5 billion in 2025, sustainability bonds US$217.3 billion and social bonds, the label written for schools, clinics and housing, US$141.2 billion. More than 400 issuers came to the market for the first time, and issuers in 109 countries now use these labels.</p>
@@ -247,7 +249,7 @@ Institutions are named for reference only.</p>
 <li class="fn-card"><a href="https://perfectnations.com/from-appeal-to-architecture/"><p class="fn-c-eye">No. 1 <span>&#183; 11 December 2026</span></p><h3 class="fn-c-t">From Appeal to Architecture</h3><p class="fn-c-s">The world is asking for US$37 billion to keep 148 million people alive in 2027. The next step is to design their way out.</p><p class="fn-c-by">Preeti Sinha <small>President and CEO, Perfect Nations</small></p><p class="fn-c-f">This week the United Nations published its Global Humanitarian Overview for 2027. It counts 234 million people who will need humanitarian assistance next year, and asks for US$37 billion to reach 148 million of them.</p><span class="fn-c-go">Read the Op-Ed</span></a></li>
 <li class="fn-card fn-card--you"><a href="https://perfectnations.com/contact/?about=op-ed"><p class="fn-c-eye">Co-Designers</p><h3 class="fn-c-t">The next Op-Ed could be yours</h3><p class="fn-c-s">Co-Designers write op-eds on how each crisis can be resolved, every figure with its source.</p><span class="fn-c-go">Write an op-ed</span></a></li>
 </ul>
-<div class="fn-foot"><p class="fn-act"><button type="button" class="fn-btn fn-print"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><a class="fn-btn" href="https://perfectnations.com/op-eds/">All Op-Eds</a><a class="fn-btn gold" href="https://perfectnations.com/contact/?about=op-ed">Write an op-ed</a><a class="fn-btn" href="https://perfectnations.com/hotspots/">See the Hotspots</a></p></div>
+<div class="fn-foot"><p class="fn-act"><button type="button" class="fn-btn fn-print" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><a class="fn-btn" href="https://perfectnations.com/op-eds/">All Op-Eds</a><a class="fn-btn gold" href="https://perfectnations.com/contact/?about=op-ed">Write an op-ed</a><a class="fn-btn" href="https://perfectnations.com/hotspots/">See the Hotspots</a></p></div>
 </div></div>
 </div>
 <script>
@@ -255,9 +257,15 @@ Institutions are named for reference only.</p>
   var root = document.getElementById("pn-oped"), was = null, name = "Perfect Nations Op-Ed No. 2 - The Green Trillions Need an Address";
   if (!root) return;
   var btns = root.querySelectorAll(".fn-print");
-  if (typeof window.print !== "function"){ btns.forEach(function(b){ b.style.display = "none"; }); return; }
+  function set(){
+  var app = window.PNApp || {}, may = app.print === "yes", lock = app.print === "lock";
+  if (typeof window.print !== "function" || !(may || lock)) return;
+  btns.forEach(function(b){ b.hidden = false; b.addEventListener("click", function(){ if (may) window.print(); else app.printLock(); }); });
+  if (!may) return;
+  root.classList.add("fn-may");
   window.addEventListener("beforeprint", function(){ if (was === null){ was = document.title; document.title = name; } });
   window.addEventListener("afterprint", function(){ if (was !== null){ document.title = was; was = null; } });
-  btns.forEach(function(b){ b.addEventListener("click", function(){ window.print(); }); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", set); else set();
 })();
 </script>
