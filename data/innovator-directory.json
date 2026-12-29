@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "about": "The Innovator Directory of Perfect Nations: innovators already at work on the BASE standards, each listed in a recognised programme's own public portfolio and linked to its own site. One line each, in Perfect Nations' own words; no figure unless a primary source gives it. Read live by Innovator Profiles (/innovators/), 24 cards at a time. Kept by the Innovator Steward, in bulk runs, by pull request (Preeti Sinha, Founder and Chief Designer, 15 Dec 2026: \"I want thousands of innovators in the site\").",
   "kinds": [
     "Innovative enterprise",
@@ -116,6 +116,10 @@
     "we4f": {
       "name": "Water and Energy for Food Grand Challenge (WE4F)",
       "url": "https://we4f.org/"
+    },
+    "village-capital": {
+      "name": "Village Capital",
+      "url": "https://vilcap.com/"
     }
   },
   "innovators": [
@@ -12741,6 +12745,659 @@
       "programme": "echoing-green",
       "listing": "https://fellows.echoinggreen.org/fellow/shubham-choudhary/",
       "year": 2018
+    },
+    {
+      "slug": "riley-orton-foundation",
+      "name": "Riley Orton Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Western Kenya",
+      "line": "Keeps rural girls in school in western Kenya with scholarships, uniforms and mentoring, and runs coding and science camps and business training for young women.",
+      "url": "https://rileyortonfoundation.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/riley-orton-foundation/"
+    },
+    {
+      "slug": "basic-needs-basic-rights-kenya",
+      "name": "Basic Needs Basic Rights Kenya",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kenya",
+      "line": "Brings community mental health care, school resilience programmes and livelihood support to people with mental illness or disabilities and their carers across Kenya.",
+      "url": "https://basicneedskenya.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/basic-needs-basic-rights-kenya/"
+    },
+    {
+      "slug": "garden-of-hope-foundation",
+      "name": "Garden of Hope Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kibera, Homa Bay and Samburu, Kenya",
+      "line": "Mentors pupils and young people in Kibera, Homa Bay and Samburu, and trains youth and women to start and grow small businesses.",
+      "url": "https://gardenofhopefoundation.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/garden-of-hope-foundation/"
+    },
+    {
+      "slug": "st-francis-health-care-services",
+      "name": "St. Francis Health Care Services",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Njeru, Uganda",
+      "line": "Runs a round-the-clock health centre in Njeru, Uganda, with HIV treatment, maternity care and support for orphans, vulnerable children and the grandmothers raising them.",
+      "url": "https://www.stfrancishcs.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/st-francis-health-care-services/"
+    },
+    {
+      "slug": "tanzania-women-architects-for-humanity",
+      "name": "Tanzania Women Architects for Humanity",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood",
+        "Water"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Trains rural women in Tanzania to make earth bricks and build, and uses their skills to raise low-cost homes for older people and rainwater systems for schools.",
+      "url": "https://tawahtanzania.or.tz/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/tanzania-women-architects-for-humanity/"
+    },
+    {
+      "slug": "wezesha-impact",
+      "name": "Wezesha Impact",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Uganda",
+      "line": "Trains young people, refugees and returning migrant workers in Uganda in business skills and helps them start and grow their own enterprises.",
+      "url": "https://www.wezeshaimpact.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/wezesha-impact/"
+    },
+    {
+      "slug": "nyanam-international",
+      "name": "Nyanam International",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Health",
+        "Education"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kisumu and Siaya, Kenya",
+      "line": "Gathers widows in rural Kenya into peer leadership circles and backs them with livelihood training, business seed funds, counselling and school fees for their children.",
+      "url": "https://www.nyanam.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/nyanam-international/"
+    },
+    {
+      "slug": "gisimba-memorial-center",
+      "name": "Gisimba Memorial Center",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Rwanda"
+      ],
+      "where": "Kigali, Rwanda",
+      "line": "Supports vulnerable children and young people in Kigali with learning, care and family support so that they stay in school and grow up safe.",
+      "url": "https://www.gisimbamemorialcenter.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/gisimba-memorial-organization/"
+    },
+    {
+      "slug": "impanuro-girls-initiative",
+      "name": "Impanuro Girls Initiative",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Rwanda"
+      ],
+      "where": "Rwanda",
+      "line": "Runs sexual and reproductive health clubs, schooling support and income skills for adolescent girls and young mothers in rural and urban Rwanda.",
+      "url": "https://impanuro.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/portfolio-items/impanuro-girls-initiative/"
+    },
+    {
+      "slug": "dreaming-for-change",
+      "name": "Dreaming for Change",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health",
+        "Food"
+      ],
+      "nations": [
+        "Burundi"
+      ],
+      "where": "Rural Burundi",
+      "line": "Runs a community school, early childhood centres, care for malnourished children and savings groups that help families in rural Burundi grow food and income.",
+      "url": "https://dreamingforchange.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/dreaming-for-change/"
+    },
+    {
+      "slug": "youth-net-and-counselling",
+      "name": "Youth Net and Counselling (YONECO)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Malawi"
+      ],
+      "where": "Malawi",
+      "line": "Runs helplines for children, young people and survivors of violence, along with HIV testing, counselling and family sexual health mentoring in Malawi.",
+      "url": "https://yoneco.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/our-partners/"
+    },
+    {
+      "slug": "ctsoe",
+      "name": "CTSOE",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Burundi"
+      ],
+      "where": "Burundi",
+      "line": "Runs a children’s eye health centre and community vision centres in Burundi, screening pupils and restoring sight with surgery, glasses and low vision care.",
+      "url": "https://ctsoe.net/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/ctsoe/"
+    },
+    {
+      "slug": "moving-the-goalposts",
+      "name": "Moving the Goalposts",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kilifi, Kenya",
+      "line": "Uses girls’ football on the Kenyan coast as a way into health, schooling and livelihood programmes for girls and young women.",
+      "url": "https://mtgk.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/our-partners/african-visionary-fellowship/our-fellows/",
+      "year": 2019
+    },
+    {
+      "slug": "teach-for-uganda",
+      "name": "Teach For Uganda",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Uganda",
+      "line": "Places trained young leaders as teachers and mentors in underserved Ugandan schools to lift reading, numeracy and science learning for pupils.",
+      "url": "https://teachforuganda.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/our-partners/african-visionary-fellowship/our-fellows/",
+      "year": 2021
+    },
+    {
+      "slug": "akirachix",
+      "name": "AkiraChix",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Nairobi, Kenya",
+      "line": "Runs a fully sponsored residential coding programme that gives young women from low-income homes the technical skills to build careers in technology.",
+      "url": "https://akirachix.com/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/our-partners/african-visionary-fellowship/our-fellows/",
+      "year": 2018
+    },
+    {
+      "slug": "pastoral-womens-council",
+      "name": "Pastoral Women’s Council",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Northern Tanzania",
+      "line": "Brings girls’ scholarships, mobile health clinics, clean water and women’s savings groups to Maasai and other pastoralist communities in northern Tanzania.",
+      "url": "https://pastoralwomenscouncil.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/pastoral-womens-council/"
+    },
+    {
+      "slug": "empowered-girls",
+      "name": "Empowered Girls",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Runs mentoring clubs in Tanzanian schools that build girls’ confidence, menstrual health, study habits, and life and enterprise skills.",
+      "url": "https://www.empoweredgirlsafrica.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/empowered-girls/"
+    },
+    {
+      "slug": "sanitation-and-health-rights-in-india",
+      "name": "Sanitation and Health Rights in India (SHRI)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water",
+        "Health"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "Eastern India",
+      "line": "Renovates and runs clean, staffed shared toilets for low-income neighbourhoods, markets, schools and clinics in eastern India, hiring local people and publishing open data on each.",
+      "url": "https://www.sanrights.org/",
+      "programme": "echoing-green",
+      "listing": "https://fellows.echoinggreen.org/fellow/anoop-jain/",
+      "year": 2013
+    },
+    {
+      "slug": "ict-for-agri",
+      "name": "ICT for Agri (IFA)",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Nepal"
+      ],
+      "where": "Nepal",
+      "line": "Sends Nepali farmers weather forecasts, farm-gate market prices and crop advice by text message and through its Krishi Guru phone app.",
+      "url": "https://ict4agri.com/",
+      "programme": "echoing-green",
+      "listing": "https://fellows.echoinggreen.org/fellow/sibjan-chaulagain/",
+      "year": 2018
+    },
+    {
+      "slug": "education-as-a-vaccine",
+      "name": "Education as a Vaccine (EVA)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Education"
+      ],
+      "nations": [
+        "Nigeria"
+      ],
+      "where": "Nigeria",
+      "line": "Teaches Nigerian adolescents about sexual and reproductive health and HIV prevention, and runs out-of-school learning and mentoring for girls and young people.",
+      "url": "https://www.evanigeria.org/",
+      "programme": "echoing-green",
+      "listing": "https://fellows.echoinggreen.org/fellow/fadekemi-akinfaderin-agarau/",
+      "year": 2000
+    },
+    {
+      "slug": "pearls-africa-youth-foundation",
+      "name": "Pearls Africa Youth Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Nigeria"
+      ],
+      "where": "Lagos and other Nigerian states",
+      "line": "Teaches coding and digital skills to girls and young women in Lagos slums and camps for displaced families, with mentors who guide them into technology careers.",
+      "url": "https://www.pearlsafrica.org/",
+      "programme": "ashoka",
+      "listing": "https://www.ashoka.org/en-us/collection/2022-ashoka-africa-fellows",
+      "year": 2022
+    },
+    {
+      "slug": "brastorne",
+      "name": "Brastorne",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Livelihood",
+        "Food"
+      ],
+      "nations": [
+        "Botswana",
+        "Guinea",
+        "DR Congo",
+        "Zambia",
+        "Cameroon"
+      ],
+      "where": "Botswana and across Africa",
+      "line": "Turns basic feature phones into gateways to online markets, farm advice, job alerts and messaging for rural villagers and smallholder farmers who have no smartphone or data.",
+      "url": "https://brastorne.com/",
+      "programme": "mit-solve",
+      "listing": "https://solve.mit.edu/articles/meet-the-solver-teams-introducing-the-digital-inclusion-solver-class",
+      "year": 2021
+    },
+    {
+      "slug": "novfeed",
+      "name": "NovFeed",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Turns food and organic waste into protein-rich fish feed and organic fertiliser through microbial fermentation, and sells them to fish and crop farmers across Tanzania.",
+      "url": "https://novfeed.com/",
+      "programme": "mit-solve",
+      "listing": "https://solve.mit.edu/articles/meet-the-solver-teams-introducing-the-resilient-ecosystems-solver-class",
+      "year": 2021
+    },
+    {
+      "slug": "study-hall-educational-foundation",
+      "name": "Study Hall Educational Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "Uttar Pradesh and Rajasthan, India",
+      "line": "Runs schools and outreach programmes that give disadvantaged girls, disabled children and rural youth in northern India a good education grounded in gender equality.",
+      "url": "https://www.studyhallfoundation.org/",
+      "programme": "schwab-foundation",
+      "listing": "https://www.weforum.org/media/breaking-the-silence-on-sexual-violence-rehabilitating-prisoners-into-society-and-rethinking-the-smartphone-industry-meet-the-schwab-foundation-s-social-entrepreneurs-of-the-year-2018",
+      "year": 2018
+    },
+    {
+      "slug": "worldreader",
+      "name": "Worldreader",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kenya and worldwide",
+      "line": "Brings free digital children’s books and simple reading tips to families on their phones through its BookSmart app, so that young children learn to love reading.",
+      "url": "https://www.worldreader.org/",
+      "programme": "schwab-foundation",
+      "listing": "https://www.weforum.org/media/correcting-market-failures-with-the-tools-of-capitalism-meet-the-11-social-entrepreneurs-of-2016",
+      "year": 2016
+    },
+    {
+      "slug": "strongward",
+      "name": "Strongward",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States, from Louisiana to Florida",
+      "line": "Rebuilds and repairs the homes of families hit by hurricanes and floods across the United States, and helps local communities recover faster and prepare for the next disaster.",
+      "url": "https://wearestrongward.org/",
+      "programme": "schwab-foundation",
+      "listing": "https://www.weforum.org/media/breaking-the-silence-on-sexual-violence-rehabilitating-prisoners-into-society-and-rethinking-the-smartphone-industry-meet-the-schwab-foundation-s-social-entrepreneurs-of-the-year-2018",
+      "year": 2018
+    },
+    {
+      "slug": "siel-bleu",
+      "name": "Siel Bleu",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "France",
+        "Spain",
+        "Belgium",
+        "Ireland",
+        "Portugal",
+        "Germany"
+      ],
+      "where": "France and five other European countries",
+      "line": "Runs adapted exercise classes, home coaching and hospital-to-home recovery for older people and those living with chronic illness, so that they stay active and independent.",
+      "url": "https://en.federation.sielbleu.org/",
+      "programme": "schwab-foundation",
+      "listing": "https://www.weforum.org/media/schwab-foundation-for-social-entrepreneurship-announces-social-entrepreneurs-of-2014",
+      "year": 2014
+    },
+    {
+      "slug": "resonate",
+      "name": "Resonate",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Rwanda",
+        "Tanzania",
+        "Uganda",
+        "Kenya",
+        "DR Congo"
+      ],
+      "where": "Rwanda and East Africa",
+      "line": "Runs storytelling and leadership workshops that help women and girls in East Africa build confidence, start businesses, earn more and take the lead in their own lives.",
+      "url": "https://resonateworkshops.org/",
+      "programme": "miller-center",
+      "listing": "https://millercenterglobal.org/2017-4-17-introducing-the-2017-gsbi-accelerator-cohort/",
+      "year": 2017
+    },
+    {
+      "slug": "hippocampus-learning-centres",
+      "name": "Hippocampus Learning Centres",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "South India",
+      "line": "Runs affordable schools across South India that give children from families of modest means a sound education, from the early years through to the final years of school.",
+      "url": "https://www.hippocampus.in/",
+      "programme": "miller-center",
+      "listing": "https://millercenterglobal.org/2017-4-17-introducing-the-2017-gsbi-accelerator-cohort/",
+      "year": 2017
+    },
+    {
+      "slug": "gradely",
+      "name": "Gradely",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Nigeria"
+      ],
+      "where": "Nigeria",
+      "line": "Builds personalised online lessons, quizzes and learning paths that help children master mathematics and English at home, with holiday courses in coding, writing and enterprise.",
+      "url": "https://www.gradely.ng/",
+      "programme": "village-capital",
+      "listing": "https://newsandviews.vilcap.com/press-releases/future-of-work-africa-2021-cohort-companies",
+      "year": 2021
+    },
+    {
+      "slug": "clean-start-africa",
+      "name": "Clean Start Africa",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Health"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Kenya",
+      "line": "Helps women in and leaving Kenyan prisons, and their children, heal from trauma, learn trades and build small businesses so they can rebuild a steady livelihood at home.",
+      "url": "https://www.cleanstartafrica.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/clean-start-solutions/"
+    },
+    {
+      "slug": "the-girls-foundation-of-tanzania",
+      "name": "The Girls Foundation of Tanzania",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Sponsors bright girls from very poor families through secondary school in Tanzania, with mentoring, a gap year programme, a community library and a girls’ leadership centre.",
+      "url": "https://www.girlsfoundationoftanzania.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/the-girls-foundation-of-tanzania/"
+    },
+    {
+      "slug": "amani-girls-organization",
+      "name": "Amani Girls Organization",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Mwanza, Dodoma and Singida, Tanzania",
+      "line": "Helps vulnerable girls in Mwanza, Dodoma and Singida return to and stay in school, and runs adolescent health work and farm livelihood support for their families.",
+      "url": "https://amanigirls.or.tz/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/amani-girls-organization/"
+    },
+    {
+      "slug": "spring-communities",
+      "name": "Spring Communities",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Burundi"
+      ],
+      "where": "Burundi",
+      "line": "Runs schooling support, play, skills training and small-business help for children, young people and refugee families in Burundi, so that they learn, stay safe and earn a living.",
+      "url": "https://springcommunities.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/spring-communities/"
+    },
+    {
+      "slug": "dorcas-consolation-family",
+      "name": "Dorcas Consolation Family",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Health",
+        "Education"
+      ],
+      "nations": [
+        "Rwanda"
+      ],
+      "where": "Rwamagana District, Rwanda",
+      "line": "Runs a rural clinic, early childhood centres, savings groups and business training for women and girls in eastern Rwanda, helping their families reach a decent standard of living.",
+      "url": "https://dorcasconsolation.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/dorcas-consolation-family/"
+    },
+    {
+      "slug": "hope-of-family",
+      "name": "Hope of Family",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Rwanda"
+      ],
+      "where": "Muhanga District, Rwanda",
+      "line": "Keeps children from low-income families in school in southern Rwanda, while running adult literacy classes, youth skills training and livelihood support for their parents.",
+      "url": "https://hopeoffamily.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/hope-of-family/"
+    },
+    {
+      "slug": "projekt-inspire",
+      "name": "Projekt Inspire",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanga and other regions of Tanzania",
+      "line": "Runs hands-on science and technology parks, school clubs, holiday camps and youth bootcamps where Tanzanian children and young people build, code and experiment.",
+      "url": "https://projektinspire.co.tz/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/projekt-inspire/"
     }
   ]
 }
