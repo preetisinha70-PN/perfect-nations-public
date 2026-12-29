@@ -379,7 +379,7 @@ SOFI page once its address is confirmed.
   pick(0,false);
   /* v5.0: the live figures. The Perfect Capita Steward keeps the world figures and the Nation Steward
      of Barbados keeps Barbados; anything missing or malformed keeps the figure written here. */
-  var RAW='https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/', MIRROR='https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/';
+  var RAW='https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/', MIRROR='https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/';
   function getJSON(path){
     return fetch(RAW+path,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
       .catch(function(){ return fetch(MIRROR+path).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); });

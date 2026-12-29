@@ -199,11 +199,11 @@ Prosperity of Nations" below.
 Declares PNHG_CFG (v10.6: the outlines, PNHG_WORLD, are read from assets/home/pnhg-world.json after the load).
 Country outlines: Natural Earth 1:50m (world-atlas 2.0), simplified to a tenth of a degree.
 EDITORIAL: the still picture shown while the planet loads (v7.1: lapis, from this repository) is
-https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp
+https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/home/pn-home-globe-gold-poster-v6.webp
 If the address differs, change it in the two places it appears (search for pn-home-globe-gold).
 =========================================================================== -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp" fetchpriority="high">
+<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/home/pn-home-globe-gold-poster-v6.webp" fetchpriority="high">
 <style>
 #pn-hero{
   --g:var(--pn-brand-gold,#E3C258);
@@ -732,7 +732,7 @@ If the address differs, change it in the two places it appears (search for pn-ho
     <div class="pnhg-plate" id="pnhgPlate" aria-live="polite"></div>
 
     <div class="pnhg-fallback is-waiting" id="pnhgFallback">
-      <img class="pnhg-poster" id="pnhgPoster" src="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pn-home-globe-gold-poster-v6.webp" alt="" width="820" height="820" decoding="async" fetchpriority="high">
+      <img class="pnhg-poster" id="pnhgPoster" src="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/home/pn-home-globe-gold-poster-v6.webp" alt="" width="820" height="820" decoding="async" fetchpriority="high">
     </div>
   </div>
 
@@ -902,8 +902,8 @@ window.PNHG_CFG={"base":"https://perfectnations.com/blueprints/","paths":{"cote-
   }
   /* v10.6: the country outlines, read after the page has loaded (raw.githubusercontent.com, then jsDelivr) */
   var WORLD_SRC = [
-    'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/assets/home/pnhg-world.json',
-    'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/home/pnhg-world.json'
+    'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/assets/home/pnhg-world.json',
+    'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/home/pnhg-world.json'
   ];
   function world(){
     if (window.PNHG_WORLD) { return Promise.resolve(); }
@@ -1637,8 +1637,8 @@ window.PNHG_CFG={"base":"https://perfectnations.com/blueprints/","paths":{"cote-
   function liveSlugs(){
     if (window.pnLiveSlugs) { return window.pnLiveSlugs; }
     var urls = [
-      'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/pages/manifest.json',
-      'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/pages/manifest.json'
+      'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/pages/manifest.json',
+      'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/pages/manifest.json'
     ];
     function get(i){
       if (i >= urls.length || !window.fetch) { return Promise.resolve([]); }

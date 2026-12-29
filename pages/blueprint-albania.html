@@ -8,8 +8,8 @@
      mandates and the Co-designers are gone; the nation's record of landmarks, the stars, the enterprises,
      Government Access in the Data Room and the Nation Portrait stay. -->
 <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
-<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/globe/earth-1536.jpg" media="(min-width:768px)" crossorigin>
-<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/globe/earth-1024.jpg" media="(max-width:767px)" crossorigin>
+<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/globe/earth-1536.jpg" media="(min-width:768px)" crossorigin>
+<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/globe/earth-1024.jpg" media="(max-width:767px)" crossorigin>
 <style>
 #pn-bp-albania{
   --er:#0B3D45; --er2:#093239; --lg:#0F4C5C; --dp:#082A30;
@@ -1500,7 +1500,7 @@
      - If this script runs before the globe is on the page (a cache or optimiser that moves scripts), it waits for it.
      - The Earth picture is asked for from each address in turn, then in the other size (v12.1: the repository first).
      - data-globe on the globe says how it ended: gl, still, or map (the drawn map alone). */
-  var CFG = {"root":"pn-bp-albania","lat":41.1414,"lng":20.0324,"outline":[{"type":"Polygon","coordinates":[[[21.02004,40.842727],[20.99999,40.580004],[20.674997,40.435],[20.615,40.110007],[20.150016,39.624998],[19.98,39.694993],[19.960002,39.915006],[19.406082,40.250773],[19.319059,40.72723],[19.40355,41.409566],[19.540027,41.719986],[19.371769,41.877548],[19.371768,41.877551],[19.304486,42.195745],[19.738051,42.688247],[19.801613,42.500093],[20.0707,42.58863],[20.283755,42.32026],[20.52295,42.21787],[20.590247,41.855409],[20.590247,41.855404],[20.463175,41.515089],[20.605182,41.086226],[21.02004,40.842727]]]}],"tex":{"lg":["https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/globe/earth-1536.jpg","https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/assets/globe/earth-1536.jpg","https://perfectnations.com/wp-content/uploads/2026/10/pn-globe-earth-day-1536x768.jpg"],"sm":["https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/assets/globe/earth-1024.jpg","https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/assets/globe/earth-1024.jpg","https://perfectnations.com/wp-content/uploads/2026/10/pn-globe-earth-day-1024x512.jpg"]}};
+  var CFG = {"root":"pn-bp-albania","lat":41.1414,"lng":20.0324,"outline":[{"type":"Polygon","coordinates":[[[21.02004,40.842727],[20.99999,40.580004],[20.674997,40.435],[20.615,40.110007],[20.150016,39.624998],[19.98,39.694993],[19.960002,39.915006],[19.406082,40.250773],[19.319059,40.72723],[19.40355,41.409566],[19.540027,41.719986],[19.371769,41.877548],[19.371768,41.877551],[19.304486,42.195745],[19.738051,42.688247],[19.801613,42.500093],[20.0707,42.58863],[20.283755,42.32026],[20.52295,42.21787],[20.590247,41.855409],[20.590247,41.855404],[20.463175,41.515089],[20.605182,41.086226],[21.02004,40.842727]]]}],"tex":{"lg":["https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/globe/earth-1536.jpg","https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/assets/globe/earth-1536.jpg","https://perfectnations.com/wp-content/uploads/2026/10/pn-globe-earth-day-1536x768.jpg"],"sm":["https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/globe/earth-1024.jpg","https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/assets/globe/earth-1024.jpg","https://perfectnations.com/wp-content/uploads/2026/10/pn-globe-earth-day-1024x512.jpg"]}};
   var root = document.getElementById(CFG.root);
   if (!root && document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', pnGlobe); return; }
   var wrap = root && root.querySelector('.bpx-globe');
@@ -1785,8 +1785,8 @@
   var root = document.getElementById(CFG.root);
   if (!root || root.getAttribute('data-live') === '1') return;
   root.setAttribute('data-live', '1');
-  var BASES = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/',
-               'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/'];
+  var BASES = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/',
+               'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/'];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var ORDER = ['Food', 'Water', 'Shelter', 'Energy', 'Education', 'Health', 'Livelihoods'];
   var COLOURS = CFG.colours || [];
@@ -2492,7 +2492,7 @@
 
 (function () {
   if (window.pnSnap) { return; }
-  var BASES = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/site-data/site/', 'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@site-data/site/'], got = {};
+  var BASES = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/site-data/site/', 'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@site-data/site/'], got = {};
   function fetchOne(name) {
     if (got[name]) { return got[name]; }
     got[name] = new Promise(function (done) {

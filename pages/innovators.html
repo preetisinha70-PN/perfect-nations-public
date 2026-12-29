@@ -475,7 +475,7 @@ body.admin-bar #pn-innovators .st-tabs{ top:32px; } /* phones: the admin bar is 
     fromHash(false);
   }
   (function load(i) {
-    var src = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/data/innovator-directory.json', 'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/data/innovator-directory.json'];
+    var src = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/data/innovator-directory.json', 'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/data/innovator-directory.json'];
     if (i >= src.length || !window.fetch) { return; }
     fetch(src[i], { cache: 'no-cache' }).then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); }).then(directory).catch(function () { load(i + 1); });
   })(0);

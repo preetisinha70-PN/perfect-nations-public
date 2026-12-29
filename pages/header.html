@@ -929,8 +929,8 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
       if(live || !window.fetch) return;
       live = {};
       var urls = [
-        'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/pages/manifest.json',
-        'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/pages/manifest.json'
+        'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/pages/manifest.json',
+        'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/pages/manifest.json'
       ];
       (function get(i){
         if(i >= urls.length) return;
@@ -955,8 +955,8 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
       if(navigator.connection && navigator.connection.saveData){ ixState = 3; return; }
       ixState = 1;
       var urls = [
-        'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/data/search-index.json',
-        'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/data/search-index.json'
+        'https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/data/search-index.json',
+        'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/data/search-index.json'
       ];
       (function get(i){
         if(i >= urls.length){ ixState = 3; return; }

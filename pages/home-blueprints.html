@@ -631,8 +631,8 @@ Ground: laterite (red earth). Photographs at full colour, no veil; text sits on 
   /* v7.8: six new nations every Monday at 9 am New York time */
   var root = document.getElementById('pn-featured');
   if (!root || root.getAttribute('data-week')) { return; }
-  var SRC = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations/main/data/home-blueprints.json',
-             'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations@main/data/home-blueprints.json'];
+  var SRC = ['https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/data/home-blueprints.json',
+             'https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/data/home-blueprints.json'];
   var FLAG = 'https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/';
   var track = root.querySelector('.pnfb-track'), cards = [].slice.call(root.querySelectorAll('.pnfb-card')), own = {}, week = 0;
   try {
