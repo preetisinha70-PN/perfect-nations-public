@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - FUNDER PROFILES - v2.2 - 2026-12-30
+PERFECT NATIONS - FUNDER PROFILES - v2.3 - 2026-12-30
 Served live from GitHub (pages/funders.html) by the Perfect Nations Live Pages plugin on /funders/, in place of the
 Custom HTML block whose root id is pn-funders. BUILT by tools/build_league.py from src/funders.html and the one deal
 database (tools/site_data.py, tools/deals_index.py); do not edit the built file.
@@ -158,6 +158,8 @@ v1.0 to v1.8.2 (29 Nov to 29 Dec 2026): a profile for every development funder o
   #pn-funders .fp-go .fn-btn, #pn-funders .fn-close__r .fn-btn{ width:100%; }
 }
 @media (prefers-reduced-motion:reduce){ #pn-funders *{ animation:none !important; transition:none !important; } }
+/* repairs of 30 Dec 2026: the theme (pages/additional.css) sets every button and every class containing "btn" in wide capitals */
+#pn-funders .fn-btn, #pn-funders .fn-door{ text-transform:none !important; letter-spacing:.01em !important; }
 </style>
 
 <div id="pn-funders">

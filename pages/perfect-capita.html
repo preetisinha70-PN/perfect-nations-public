@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - PERFECT CAPITA PAGE - v12.1 - 2026-12-30
+PERFECT NATIONS - PERFECT CAPITA PAGE - v12.2 - 2026-12-30
 v12.1 (Preeti Sinha, President and CEO, 30 Dec 2026: reduce the font sizes overall, compact the sections, and make each BASE
   standard much more compact): one smaller type scale and tighter bands, in the v12.1 block at the end of the style; each
   standard is one slim row (small picture, name and figure on one line, its line, its source), two across on laptops; the
@@ -410,6 +410,8 @@ only in news reports; when RSSB publishes it, the Rwanda card can move to that n
   #pn-pcap .pq-ms > div{ grid-template-columns:minmax(0,1fr); gap:0; }
 }
 @media (prefers-reduced-motion:reduce){ #pn-pcap *{ animation:none !important; transition:none !important; } }
+/* repairs of 30 Dec 2026: the theme (pages/additional.css) sets every button and every class containing "btn" in wide capitals */
+#pn-pcap .pq-btn{ text-transform:none !important; letter-spacing:.01em !important; }
 </style>
 <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>

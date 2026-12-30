@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - LEAGUE TABLES - v1.10 - 2026-12-30
+PERFECT NATIONS - LEAGUE TABLES - v1.11 - 2026-12-30
 Served live from GitHub (pages/league-tables.html) by the Perfect Nations Live Pages plugin on /league-tables/, in
 place of the Custom HTML block whose root id is pn-league. BUILT by tools/build_league.py from src/league.html,
 the design of src/standard.html and the deal index (tools/deals_index.py); do not edit the built file.
@@ -411,6 +411,23 @@ body.admin-bar #pn-league .st-tabs{ top:32px; } /* phones: the admin bar is 46px
   #pn-league .lt-types{ grid-template-columns:repeat(2,1fr); gap:6px; }
   #pn-league .lt-type:last-child:nth-child(odd){ grid-column:1 / -1; }
   #pn-league .st-close .st-btn{ min-height:44px; }
+}
+/* repairs of 30 Dec 2026: the theme (pages/additional.css) sets every button and every class containing "btn" in wide capitals */
+#pn-league .st-btn, #pn-league .st-more, #pn-league .st-f, #pn-league .st-tab{ text-transform:none !important; letter-spacing:.01em !important; }
+#pn-league .st-btn, #pn-league .st-btn.is-ink, #pn-league .st-more, #pn-league .st-close .st-btn{ font-size:.86rem; }
+#pn-league .st-f, #pn-league .st-tab{ font-size:.84rem; }
+@media (max-width:720px){
+  /* where each funder works: the funder on its own line, its eight counts below it */
+  #pn-league .st-heat-wrap table.st-t, #pn-league .st-heat-wrap .st-t thead, #pn-league .st-heat-wrap .st-t tbody{ display:block; width:100%; }
+  #pn-league .st-heat-wrap .st-t tr{ display:grid; grid-template-columns:.78fr .85fr .95fr .95fr 1.28fr .92fr 1.3fr 1.2fr; padding:6px 5px 7px; border-bottom:1px solid var(--rule2); }
+  #pn-league .st-heat-wrap .st-t th, #pn-league .st-heat-wrap .st-t td{ display:block; min-width:0; border:0; }
+  #pn-league .st-heat-wrap .st-t thead th:first-child{ display:none; }
+  #pn-league .st-heat-wrap .st-t thead th.h{ padding:3px 0; font-size:.63rem; letter-spacing:-.01em; white-space:nowrap; text-align:center; }
+  #pn-league .st-heat-wrap .st-t td.nm{ grid-column:1 / -1; padding:0 3px 2px; }
+  #pn-league .st-heat-wrap .st-t td.nm, #pn-league .st-heat td.nm .st-nm{ font-size:.88rem; line-height:1.2; }
+  #pn-league .st-heat-wrap .st-t td.h{ padding:0 1.5px; }
+  #pn-league .st-heat td.h b{ width:100%; min-width:0; height:23px; font-size:.78rem; }
+  #pn-league .st-t:not(.st-heat) thead th{ font-size:.64rem; }
 }
 </style>
 

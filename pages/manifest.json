@@ -22,7 +22,7 @@
     },
     "pn-pcap": {
       "file": "pages/perfect-capita.html",
-      "version": "12.1",
+      "version": "12.2",
       "title": "Perfect Capita, one page with BASE, the seven standards (kept by the Perfect Capita Steward; figures from figures/perfect-capita.json)",
       "url": "https://perfectnations.com/perfect-capita/"
     },
@@ -718,7 +718,7 @@
     },
     "pn-sov": {
       "file": "pages/sovereign-assets.html",
-      "version": "8.1",
+      "version": "8.2",
       "title": "Sovereign Assets, the whole page in one file (built by tools/build_sovereign_assets.py; kept by the Sovereign Assets Steward)",
       "url": "https://perfectnations.com/sovereign-assets/"
     },
@@ -736,7 +736,7 @@
     },
     "pn-contact": {
       "file": "pages/contact.html",
-      "version": "9.0",
+      "version": "9.1",
       "title": "Contact page, the whole page in one file (root pn-contact, page 12711; five routes for the platform: Membership, For nations, Fund a nation, The data, Press and more; generated block by tools/build_contact.py; kept by the Contact Steward)",
       "url": "https://perfectnations.com/contact/"
     },
@@ -1882,7 +1882,7 @@
     },
     "pn-league": {
       "file": "pages/league-tables.html",
-      "version": "1.10",
+      "version": "1.11",
       "title": "League Tables (page 18729): the most active funders, a heat map across the seven BASE standards and the Enablers, the leaders in each region, the most financed nations and the deals by type of funder. Built by tools/build_league.py from the deal index.",
       "url": "https://perfectnations.com/league-tables/"
     },
@@ -1894,13 +1894,13 @@
     },
     "pn-funders": {
       "file": "pages/funders.html",
-      "version": "2.2",
+      "version": "2.3",
       "title": "Funder Profiles (page 18730): a directory and a profile for every funder active in two nations or more (/funders/#<funder>). Built by tools/build_league.py from the deal index.",
       "url": "https://perfectnations.com/funders/"
     },
     "pn-innovators": {
       "file": "pages/innovators.html",
-      "version": "3.1",
+      "version": "3.2",
       "title": "Innovator Profiles (page 18737), presented by Perfect Nations Intelligence: AI, robotics, clean energy, mobile money and the enterprises, social enterprises and public programmes already closing the gaps, each deployed or piloted with a dated primary source (/innovators/#<slug>). Built by tools/build_innovators.py from data/innovators.json and the deal index; from v2.0 it also reads the Innovator Directory (data/innovator-directory.json) live, 24 at a time, uncapped.",
       "url": "https://perfectnations.com/innovators/"
     },
@@ -2898,7 +2898,7 @@
     },
     "pn-events": {
       "file": "pages/events.html",
-      "version": "3.0",
+      "version": "3.1",
       "title": "Events: the Perfect Nations Roundtables, Nation Weeks and Co-Designer Circles, online from New York (Earthrise opening with a dotted map of the world, the Roundtable drawn as a deal structure around Structuring the Perfect Nations deal with the Perfect Nations audience, compact, with one gold on Earthrise and ivory: format panels in Earthrise with gold line drawings, the close with the Earth rising; a countdown to the next event); published events read live from the Perfect Nations database, places taken in the app",
       "url": "https://perfectnations.com/events/"
     },
