@@ -1,10 +1,12 @@
 <!-- ===========================================================================
-PERFECT NATIONS - STATE OF NATIONS - v13.19 - built 2026-12-30 - ONE FILE, LIVE DATA
+PERFECT NATIONS - STATE OF NATIONS - v13.20 - built 2026-12-30 - ONE FILE, LIVE DATA
 perfectnations.com/state-of-nations/. Root id pn-son (manifest key pn-son): the Perfect Nations Live
 Pages plugin serves this file in place of the code pasted in the page's one Custom HTML widget.
 BUILT, never edited by hand: edit src/state-of-nations.html, then run
 python3 tools/build_state_of_nations.py. Kept by the State of Nations Steward (the page) and the
 Correspondent (the data: data/state-of-nations.json, data/solutions-by-nation.json).
+v13.20 (30 Dec 2026, Preeti Sinha, President and CEO: "Ok", to trimming the empty space): on phones the cards of
+  Perfect Nations Analysis are even and shorter; the whole headline is in the Analysis itself.
 v13.19 (30 Dec 2026, Preeti Sinha, President and CEO: "Can you make private capital band full screen like pn analysis"):
   on phones Private Capital runs edge to edge, as Perfect Nations Analysis does.
 v13.18 (29 Dec 2026, Preeti Sinha, President and CEO: "can you make the strip slim?"): Private Capital in one line of
@@ -937,6 +939,13 @@ html.pn-son-lock,html.pn-son-lock body{ overflow:hidden; }
   #pn-son .sn-paper .sn-pna .sn-dl::-webkit-scrollbar{ display:none; }
   #pn-son .sn-paper .sn-pna .sn-d{ display:flex; flex-direction:column; padding:12px 14px; border:1px solid rgba(244,236,216,.22); scroll-snap-align:start; }
   #pn-son .sn-paper .sn-pna .sn-more{ display:none; }
+  /* v13.20: even, shorter cards: one line of label, three of headline, two of caption; the figure sits on the bottom line */
+  #pn-son .sn-paper .sn-pna .sn-d__k{ flex-wrap:nowrap; white-space:nowrap; letter-spacing:.12em; }
+  #pn-son .sn-paper .sn-pna .sn-d__k b,#pn-son .sn-paper .sn-pna .sn-d__k time{ flex:none; }
+  #pn-son .sn-paper .sn-pna .sn-d__k span{ flex:0 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; }
+  #pn-son .sn-paper .sn-pna .sn-d h3{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+  #pn-son .sn-paper .sn-pna .sn-d__f{ margin-top:auto; padding-top:6px; }
+  #pn-son .sn-paper .sn-pna .sn-d__f span{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
   /* v13.19: Private Capital runs edge to edge on phones, as Perfect Nations Analysis does */
   #pn-son .sn-pc{ margin-left:calc(-1 * var(--px)); margin-right:calc(-1 * var(--px)); padding:12px 0 14px; }
   #pn-son .sn-pc h2{ padding:0 var(--px); }
