@@ -1,6 +1,6 @@
 {
   "about": "The Sovereign Assets page (perfectnations.com/sovereign-assets/) reads this file on every visit. ledger and nations are counted by tools/build_sovereign_assets.py from the nation files in data/; never edit them by hand. featured holds the five assets shown on the page, kept by the Sovereign Assets Steward: every figure with its source, and pictures only from the Perfect Nations Media Library.",
-  "updated": "2026-11-21",
+  "updated": "2026-12-29",
   "ledger": {
     "assets": 973,
     "nations": 195,
@@ -334,8 +334,8 @@
       "lon": 24.7,
       "top": {
         "name": "The Diamonds",
-        "figure": "80%",
-        "label": "Of exports, IMF, 2025",
+        "figure": "Two thirds",
+        "label": "Of exports in 2024, IMF, 2025",
         "money": false
       }
     },
@@ -362,7 +362,7 @@
       "lon": 114.7,
       "top": {
         "name": "The Oil and Gas",
-        "figure": "24.3%",
+        "figure": "24.2%",
         "label": "Of GDP from oil and gas rents, 2021",
         "money": false
       }
@@ -390,8 +390,8 @@
       "lon": -2,
       "top": {
         "name": "The Gold",
-        "figure": "43.2%",
-        "label": "Rise in gold exports, 2025",
+        "figure": "101.8%",
+        "label": "Rise in the value of gold exports, 2025",
         "money": false
       }
     },
@@ -601,7 +601,7 @@
       "top": {
         "name": "The Farmland",
         "figure": "61.7%",
-        "label": "Of the land in agriculture, 2023",
+        "label": "Of the land in agriculture, 2024",
         "money": false
       }
     },
@@ -754,7 +754,7 @@
       "lon": 10,
       "top": {
         "name": "The Oil and Gas",
-        "figure": "21.5%",
+        "figure": "21.6%",
         "label": "Of GDP from oil and gas rents, 2021",
         "money": false
       }
@@ -768,8 +768,8 @@
       "lon": 39,
       "top": {
         "name": "The Farmland",
-        "figure": "62.7%",
-        "label": "Of the land in agriculture, 2023",
+        "figure": "62.8%",
+        "label": "Of the land in agriculture, 2024",
         "money": false
       }
     },
@@ -894,8 +894,8 @@
       "lon": 9,
       "top": {
         "name": "The Farmland",
-        "figure": "47.5%",
-        "label": "Of the land in agriculture, 2023",
+        "figure": "47.4%",
+        "label": "Of the land in agriculture, 2024",
         "money": false
       }
     },
@@ -1370,7 +1370,7 @@
       "lon": 9.5,
       "top": {
         "name": "The People",
-        "figure": "41,024",
+        "figure": "41,057",
         "label": "Citizens, 2025",
         "money": false
       }
@@ -1482,7 +1482,7 @@
       "lon": 14.6,
       "top": {
         "name": "The People",
-        "figure": "579,704",
+        "figure": "581,252",
         "label": "Citizens, 2025",
         "money": false
       }
@@ -1497,7 +1497,7 @@
       "top": {
         "name": "The Diaspora",
         "figure": "23.5%",
-        "label": "Of GDP sent home by citizens abroad, 2024",
+        "label": "Of GDP sent home by citizens abroad, 2025",
         "money": false
       }
     },
@@ -1790,8 +1790,8 @@
       "lon": 22,
       "top": {
         "name": "The Farmland",
-        "figure": "49.6%",
-        "label": "Of the land in agriculture, 2023",
+        "figure": "49.2%",
+        "label": "Of the land in agriculture, 2024",
         "money": false
       }
     },
@@ -2000,8 +2000,8 @@
       "lon": 25,
       "top": {
         "name": "The Farmland",
-        "figure": "55.3%",
-        "label": "Of the land in agriculture, 2023",
+        "figure": "55.2%",
+        "label": "Of the land in agriculture, 2024",
         "money": false
       }
     },
@@ -2546,7 +2546,7 @@
       "lon": 60,
       "top": {
         "name": "The Oil and Gas",
-        "figure": "13.4%",
+        "figure": "13.5%",
         "label": "Of GDP from oil and gas rents, 2019",
         "money": false
       }
@@ -2849,5 +2849,5 @@
       "image_small": "https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png"
     }
   ],
-  "stamp": "2ab452d932a4"
+  "stamp": "011693737b6b"
 }
