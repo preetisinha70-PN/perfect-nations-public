@@ -1,5 +1,6 @@
 <!-- ===========================================================================
-PERFECT NATIONS - HOMEPAGE - SECTION 04 - BLUEPRINTS OF NATIONS - v7.8 LIGHT - 2026-12-28
+PERFECT NATIONS - HOMEPAGE - SECTION 04 - BLUEPRINTS OF NATIONS - v7.9 LIGHT - 2026-12-29
+v7.9 (homepage v16.48, Preeti Sinha, President and CEO, 29 Dec 2026): a smaller headline and tighter spacing.
 v7.8 (homepage v16.45, Preeti Sinha, President and CEO, 28 Dec 2026: "Can we rotate these blueprints on a rotation cycle",
   then "changing the blueprints once a week on Mondays at 9 am"): six new nations every Monday at 9 am New York time, through
   all 195 in about 33 weeks, then round again. The browser works out the week from the date, so nothing has to run or be
@@ -424,6 +425,22 @@ Ground: laterite (red earth). Photographs at full colour, no veil; text sits on 
 #pn-featured .pnfb-track.is-wait .pnfb-card__img{ background-image:none; }
 #pn-featured img.pnfb-flag__svg{ object-fit:cover; }
 #pn-featured .pnfb-modal__flag img{ display:block; width:100%; height:100%; object-fit:cover; }
+/* v7.9: tighter, with smaller type (homepage v16.48) */
+#pn-featured h2.pnfb-h2{ font-size:clamp(1.9rem,3.2vw,2.9rem); }
+@media (max-width:720px){
+  #pn-featured{ padding:15px 0 16px !important; }
+  #pn-featured .pnfb-eb{ margin-bottom:4px; }
+  #pn-featured h2.pnfb-h2{ font-size:1.6rem !important; line-height:1; }
+  #pn-featured .pnfb-count{ margin-top:4px; }
+  #pn-featured .pnfb-stage{ margin-top:9px; }
+  #pn-featured .pnfb-card__b{ padding:7px 9px 8px; }
+  #pn-featured .pnfb-name{ font-size:1rem; }
+  #pn-featured .pnfb-foot{ margin-top:10px; }
+  #pn-featured .pnfb-usrow{ margin-top:10px; }
+  #pn-featured .pnfb-us{ gap:7px 12px; padding:9px 12px 13px; }
+  #pn-featured .pnfb-us__k{ font-size:1.12rem; }
+  #pn-featured .pnfb-us__t{ margin-top:1px; font-size:.82rem; }
+}
 </style>
 
 <section id="pn-featured" aria-labelledby="pnfb-h">
