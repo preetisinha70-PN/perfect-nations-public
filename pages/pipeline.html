@@ -1,8 +1,8 @@
 <!-- ===========================================================================
-PERFECT NATIONS - THE PN PIPELINE - v1.28 - 2026-12-29
+PERFECT NATIONS - THE PN PIPELINE - v2.0 - 2026-12-29
 Served live from GitHub (pages/pipeline.html) by the Perfect Nations Live Pages plugin on /pipeline/, in place of the
 Custom HTML block whose root id is pn-pipeline. BUILT by tools/build_pn_pipeline.py from src/pipeline.html,
-data/pipeline-rules.json, the design of src/standard.html and the deal index (tools/deals_index.py); do not edit the
+data/pipeline-rules.json and the deal index (tools/deals_index.py); do not edit the
 built file.
 v1.0 (30 Nov 2026), Preeti Sinha, Founder: "build the PN Pipeline of most interest to investment banks to earn
   fees and those announced by sovereigns from all the 195 open blueprints". For public-sector and ESG bankers: the deals
@@ -32,359 +32,200 @@ v1.6 (3 Dec 2026), Preeti Sinha, Founder: "I want as many development financing 
   structures, with guarantees and risk-sharing, results-based
   finance, disaster risk finance, climate and nature funds, carbon finance, credit lines and SME finance, development
   bank loans, grants, development programmes and IMF facilities, and deals from US$5 million.
+v2.0 (29 Dec 2026, Preeti Sinha, President and CEO: "I need to make each of the pages ... more eye-catching and attractive in
+  design"): the deals as lights, one for each, running from six regions into one gold figure; the structures as gold bars; the
+  deals of the week led by a picture; and the bonds falling due as four years of gold marks, one for each bond.
 =========================================================================== -->
 <style>
-
 #pn-pipeline{
-  --e:#0B3D45; --e2:#093239; --d:#082A30; --lg:#0F4C5C;
-  --iv:#F4ECD8; --iv2:#FBF7EE; --ink:#13262A; --ink2:rgba(19,38,42,.74); --ink3:rgba(19,38,42,.56);
-  --rule:rgba(11,61,69,.14); --rule2:rgba(11,61,69,.08);
-  --fg:#F5F1E8; --mut:rgba(245,241,232,.80); --dim:rgba(245,241,232,.58); --hair:rgba(245,241,232,.14);
-  --g:#E3C258; --gd:#7E5A0C; --tc:#8A3A22; --grgb:227,194,88;
+  --e:#0B3D45; --d:#082A30; --lg:#0F4C5C; --iv:#F6F0E2; --iv2:#FFFDF7; --ink:#13262A; --ink2:#43524F;
+  --rule:rgba(19,38,42,.2); --fg:#F5F1E8; --mut:#CFE1DD; --hair:rgba(245,241,232,.24); --g:#E3C258; --gd:#7E5A0C; --tc:#8A3A22;
   --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
   --bd:var(--pn-font-body,"Barlow Semi Condensed",Arial,sans-serif);
-  position:relative; width:100vw; margin-left:calc(50% - 50vw);
-  overflow-x:clip; color:var(--ink); font-family:var(--bd); line-height:1.45; box-sizing:border-box;
-  background:var(--iv);
+  --sf:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Times New Roman",serif;
+  position:relative; width:100vw; margin-left:calc(50% - 50vw); overflow-x:clip; box-sizing:border-box;
+  color:var(--ink); font-family:var(--bd); font-size:16px; line-height:1.45; background:var(--iv);
 }
 #pn-pipeline *, #pn-pipeline *::before, #pn-pipeline *::after{ box-sizing:border-box; }
-#pn-pipeline a{ color:inherit; }
-#pn-pipeline h1, #pn-pipeline h2, #pn-pipeline h3{ text-shadow:none !important; margin:0; }
+#pn-pipeline h1, #pn-pipeline h2, #pn-pipeline h3, #pn-pipeline h4{ margin:0; font-family:var(--hd); font-weight:600; text-shadow:none !important; text-transform:none; }
 #pn-pipeline p{ margin:0; }
-#pn-pipeline .st-in{ max-width:1240px; margin:0 auto; padding:0 clamp(16px,3.4vw,40px); }
+#pn-pipeline a{ color:inherit; text-decoration:none; }
+#pn-pipeline [hidden]{ display:none !important; }
+#pn-pipeline a:focus-visible, #pn-pipeline button:focus-visible, #pn-pipeline input:focus-visible{ outline:3px solid var(--g); outline-offset:2px; }
+#pn-pipeline .sp-in{ max-width:1240px; margin:0 auto; padding:0 clamp(16px,3.4vw,40px); }
+#pn-pipeline .sp-btn{ display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 24px; border-radius:999px; border:1px solid var(--g); background:var(--g); color:#1A140C; font-family:var(--hd); font-size:1.06rem; font-weight:600; cursor:pointer; }
+#pn-pipeline .sp-btn:hover{ background:#F0D68F; }
+#pn-pipeline .sp-btn.is-line{ background:transparent; color:var(--g); }
+#pn-pipeline .sp-btn.is-line:hover{ background:rgba(227,194,88,.14); }
 
-/* ---------- the profile (Earthrise) ---------- */
-#pn-pipeline .st-top{
-  position:relative; isolation:isolate; color:var(--fg); overflow:hidden;
-  background:
-    radial-gradient(55% 80% at 85% 20%, rgba(var(--grgb),.13) 0%, transparent 60%),
-    linear-gradient(180deg, var(--e) 0%, var(--e2) 100%);
-  padding:clamp(18px,3vh,28px) 0 0;
-}
-#pn-pipeline .st-wave{ position:absolute; z-index:-1; right:0; top:0; width:min(62vw,820px); height:100%; opacity:.9; pointer-events:none; }
-#pn-pipeline .st-crumbs{ display:flex; align-items:center; gap:6px; overflow-x:auto; scrollbar-width:none; padding-bottom:2px; }
-#pn-pipeline .st-crumbs::-webkit-scrollbar{ display:none; }
-#pn-pipeline .st-crumbs b, #pn-pipeline .st-crumbs a.st-base{ font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.26em; text-transform:uppercase; color:var(--g); margin-right:8px; white-space:nowrap; text-decoration:none; }
-#pn-pipeline .st-crumbs a.st-base{ display:inline-flex; align-items:center; min-height:34px; border-bottom:1px solid rgba(var(--grgb),.5); }
-#pn-pipeline .st-crumbs a.st-base:hover{ color:var(--fg); border-bottom-color:var(--fg); }
-#pn-pipeline .st-chip{
-  flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; min-height:34px; padding:0 12px; border-radius:999px;
-  border:1px solid var(--hair); font-family:var(--hd); font-size:.82rem; font-weight:600; letter-spacing:.04em;
-  color:var(--dim); text-decoration:none; white-space:nowrap;
-}
-#pn-pipeline .st-chip i{ font-style:normal; font-size:.66rem; letter-spacing:.12em; opacity:.7; }
-#pn-pipeline a.st-chip:hover{ color:var(--fg); border-color:rgba(var(--grgb),.5); }
-#pn-pipeline .st-chip[aria-current="page"]{ color:#1A140C; background:var(--g); border-color:var(--g); }
-#pn-pipeline .st-prof{ display:grid; grid-template-columns:auto 1fr; gap:clamp(14px,2vw,24px); align-items:center; margin-top:clamp(18px,3vh,30px); }
-#pn-pipeline .st-ico{
-  width:clamp(64px,7vw,92px); aspect-ratio:1; border-radius:18px; display:grid; place-items:center;
-  background:linear-gradient(145deg, rgba(var(--grgb),.22), rgba(var(--grgb),.04)); border:1px solid rgba(var(--grgb),.45);
-  box-shadow:0 18px 40px -18px rgba(0,0,0,.6);
-}
-#pn-pipeline .st-ico svg{ width:58%; height:58%; }
-#pn-pipeline .st-eb{ font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:var(--g); }
-#pn-pipeline h1.st-h1{ font-family:var(--hd); font-weight:600; font-size:clamp(2.6rem,6vw,5.2rem); line-height:.92; letter-spacing:-.02em; color:var(--fg) !important; margin-top:4px; }
-#pn-pipeline .st-line{ font-family:var(--hd); font-size:clamp(1.05rem,1.6vw,1.3rem); font-weight:600; color:var(--fg); margin-top:6px; }
-#pn-pipeline .st-lead{ max-width:64ch; color:var(--mut); font-size:clamp(.95rem,1.1vw,1.04rem); margin-top:12px; }
-#pn-pipeline .st-kpis{
-  display:grid; grid-template-columns:repeat(4,1fr); margin-top:clamp(18px,3vh,28px);
-  border-top:1px solid var(--hair); border-bottom:1px solid var(--hair);
-}
-#pn-pipeline .st-kpi{ padding:14px clamp(10px,1.6vw,20px) 14px 0; }
-#pn-pipeline .st-kpi + .st-kpi{ border-left:1px solid var(--hair); padding-left:clamp(10px,1.6vw,20px); }
-#pn-pipeline .st-kpi b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(1.9rem,3.4vw,2.9rem); line-height:1; color:var(--fg); font-variant-numeric:tabular-nums; }
-#pn-pipeline .st-kpi b.is-money{ color:var(--g); }
-#pn-pipeline .st-kpi span{ display:block; font-size:.86rem; color:var(--mut); margin-top:5px; line-height:1.3; }
-#pn-pipeline .st-kpi a{ display:inline-block; font-size:.72rem; color:var(--dim); margin-top:4px; text-decoration:underline; text-decoration-color:var(--hair); text-underline-offset:3px; }
-#pn-pipeline .st-asof{ font-size:.74rem; color:var(--dim); padding:10px 0 12px; }
 
-/* ---------- the tab bar (sticky) ---------- */
-#pn-pipeline .st-tabs{ position:sticky; top:0; z-index:20; background:rgba(9,50,57,.97); border-bottom:1px solid rgba(var(--grgb),.35); }
-body.admin-bar #pn-pipeline .st-tabs{ top:32px; } /* phones: the admin bar is 46px tall up to 782px, and scrolls away under 600px */ @media (max-width:782px){ body.admin-bar #pn-pipeline .st-tabs{ top:46px; } } @media (max-width:600px){ body.admin-bar #pn-pipeline .st-tabs{ top:0; } }
-#pn-pipeline .st-tabs .st-in{ display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; }
-#pn-pipeline .st-tabs .st-in::-webkit-scrollbar{ display:none; }
-#pn-pipeline .st-tab{
-  flex:0 0 auto; display:inline-flex; align-items:center; gap:8px; min-height:48px; padding:0 14px;
-  font-family:var(--hd); font-size:.86rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
-  color:var(--mut); text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px;
-}
-#pn-pipeline .st-tab em{ font-style:normal; font-size:.72rem; letter-spacing:.04em; padding:2px 7px; border-radius:999px; background:rgba(245,241,232,.1); color:var(--fg); }
-#pn-pipeline .st-tab:hover, #pn-pipeline .st-tab.is-on{ color:var(--fg); border-bottom-color:var(--g); }
 
-/* ---------- the data bands (ivory) ---------- */
-#pn-pipeline .st-band{ padding:clamp(26px,4.4vh,44px) 0; scroll-margin-top:52px; }
-#pn-pipeline .st-band + .st-band{ border-top:1px solid var(--rule); }
-#pn-pipeline .st-band.alt{ background:var(--iv2); }
-#pn-pipeline .st-hrow{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:10px 24px; margin-bottom:14px; }
-#pn-pipeline .st-k{ font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:var(--tc); }
-#pn-pipeline h2.st-h2{ font-family:var(--hd); font-weight:600; font-size:clamp(1.7rem,3vw,2.5rem); line-height:1; color:var(--e) !important; margin-top:4px; }
-#pn-pipeline .st-sub{ color:var(--ink2); font-size:.95rem; max-width:70ch; margin-top:6px; }
-#pn-pipeline .st-tools{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
-#pn-pipeline .st-f{
-  min-height:38px; padding:0 13px; border-radius:999px; border:1px solid var(--rule); background:#fff;
-  font-family:var(--hd); font-size:.82rem; font-weight:600; letter-spacing:.04em; color:var(--ink2); cursor:pointer;
-}
-#pn-pipeline .st-f em{ font-style:normal; color:var(--ink3); margin-left:4px; }
-#pn-pipeline .st-f:hover{ border-color:var(--e); color:var(--e); }
-#pn-pipeline .st-f[aria-pressed="true"]{ background:var(--e); border-color:var(--e); color:var(--fg); }
-#pn-pipeline .st-f[aria-pressed="true"] em{ color:var(--g); }
-#pn-pipeline .st-q{
-  min-height:40px; width:min(100%,320px); padding:0 14px; border-radius:999px; border:1px solid var(--rule);
-  background:#fff; font-family:var(--bd); font-size:.95rem; color:var(--ink);
-}
-#pn-pipeline .st-q:focus{ outline:2px solid var(--g); outline-offset:1px; }
-/* 11 Dec 2026 (the Founder: no white writing on ivory): the search box writes its hint in grey, whatever the theme */
-#pn-pipeline .st-q::placeholder{ color:#6B7774 !important; opacity:1; }
-#pn-pipeline .st-q{ color:#1B2A2C !important; }
+/* the strip of standards */
+#pn-pipeline .sp-strip{ background:var(--d); color:var(--mut); }
+#pn-pipeline .sp-strip nav{ display:flex; flex-wrap:wrap; gap:0 clamp(14px,2vw,28px); font-family:var(--hd); font-weight:600; font-size:1.08rem; }
+#pn-pipeline .sp-strip a, #pn-pipeline .sp-strip span{ display:inline-flex; align-items:center; min-height:46px; }
+#pn-pipeline .sp-strip a:hover{ color:var(--g); }
+#pn-pipeline .sp-strip [aria-current]{ color:#fff; box-shadow:inset 0 -3px 0 var(--g); }
 
-/* tables */
-#pn-pipeline .st-tw{ background:#fff; border:1px solid var(--rule); border-radius:14px; overflow:hidden; box-shadow:0 14px 34px -26px rgba(11,61,69,.45); }
-#pn-pipeline table.st-t{ width:100%; border-collapse:collapse; font-size:.92rem; }
-#pn-pipeline .st-t th{
-  text-align:left; font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
-  color:var(--ink3); background:var(--iv2); padding:10px 14px; border-bottom:1px solid var(--rule); white-space:nowrap;
-}
-#pn-pipeline .st-t td{ padding:11px 14px; border-bottom:1px solid var(--rule2); vertical-align:top; }
-#pn-pipeline .st-t tr:last-child td{ border-bottom:0; }
-#pn-pipeline .st-t tbody tr:hover td{ background:rgba(244,236,216,.45); }
-#pn-pipeline .st-t .n{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
-#pn-pipeline .st-t th.n{ text-align:right; }
-#pn-pipeline .st-nm{ font-family:var(--hd); font-weight:600; font-size:1.06rem; color:var(--e); line-height:1.15; }
-#pn-pipeline .st-dn{ font-family:var(--hd); font-weight:600; font-size:1rem; color:var(--e); line-height:1.15; }
-#pn-pipeline .st-dn a{ text-decoration:none; }
-#pn-pipeline .st-dn a:hover{ text-decoration:underline; text-decoration-color:var(--g); text-underline-offset:3px; }
-#pn-pipeline .st-sm{ display:block; color:var(--ink3); font-size:.8rem; margin-top:2px; }
-#pn-pipeline .st-how{ display:block; color:var(--ink2); font-size:.86rem; margin-top:4px; max-width:58ch; }
-#pn-pipeline .st-pill{ display:inline-block; font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
-#pn-pipeline .st-pill.k-finance{ background:rgba(11,61,69,.1); color:var(--e); }
-#pn-pipeline .st-pill.k-technology{ background:rgba(126,90,12,.12); color:var(--gd); }
-#pn-pipeline .st-pill.k-enterprise{ background:rgba(138,58,34,.1); color:var(--tc); }
-#pn-pipeline .st-fig{ font-family:var(--hd); font-weight:600; font-size:1.3rem; line-height:1; color:var(--gd); white-space:nowrap; }
-#pn-pipeline .st-fig.is-plain{ color:var(--e); }
-#pn-pipeline .st-src{ font-size:.8rem; color:var(--ink3); text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:3px; }
-#pn-pipeline .st-src:hover{ color:var(--e); }
-#pn-pipeline a.st-nat{ font-weight:600; color:var(--e); text-decoration:none; border-bottom:1px solid rgba(11,61,69,.25); }
-#pn-pipeline a.st-nat:hover{ border-bottom-color:var(--g); }
-#pn-pipeline .st-amt{ font-family:var(--hd); font-weight:600; font-size:1.08rem; color:var(--gd); }
-#pn-pipeline .st-amt.is-plain{ color:var(--ink2); }
-#pn-pipeline .st-stat{ display:inline-block; font-size:.76rem; color:var(--ink2); border:1px solid var(--rule); border-radius:999px; padding:1px 8px; white-space:nowrap; }
-#pn-pipeline .st-by{ color:var(--ink2); font-size:.84rem; }
-#pn-pipeline .st-rk{ font-family:var(--hd); font-weight:700; color:var(--ink3); width:44px; }
-#pn-pipeline .st-bar{ display:flex; align-items:center; gap:10px; min-width:160px; }
-#pn-pipeline .st-bar i{ display:block; height:8px; border-radius:6px; background:linear-gradient(90deg, var(--e), var(--lg)); }
-#pn-pipeline .st-bar.is-cov i{ background:linear-gradient(90deg, var(--tc), #B4664A); }
-#pn-pipeline .st-bar b{ font-family:var(--hd); font-weight:600; font-size:1.02rem; color:var(--ink); font-variant-numeric:tabular-nums; }
-#pn-pipeline .st-u{ display:none; }
-#pn-pipeline .st-bar i{ max-width:150px; }
-#pn-pipeline #st-it .st-bar{ width:220px; }
-#pn-pipeline #st-it .st-bar i{ flex:0 0 auto; }
-#pn-pipeline .st-cov{ display:flex; align-items:center; gap:10px; }
-#pn-pipeline .st-trk{ position:relative; display:block; width:150px; height:8px; border-radius:6px; background:rgba(138,58,34,.16); overflow:hidden; }
-#pn-pipeline .st-trk i{ position:absolute; left:0; top:0; bottom:0; border-radius:6px; background:linear-gradient(90deg, var(--e), var(--lg)); }
-#pn-pipeline .st-cov b{ font-family:var(--hd); font-weight:600; font-size:1.02rem; color:var(--ink); font-variant-numeric:tabular-nums; min-width:46px; }
-#pn-pipeline #st-dt td:first-child, #pn-pipeline #st-at td:first-child{ white-space:nowrap; }
-#pn-pipeline .st-sdg{ display:inline-block; margin-left:8px; padding:2px 8px; border-radius:999px; border:1px solid rgba(var(--grgb),.5); color:var(--fg); font-size:.62rem; letter-spacing:.14em; vertical-align:1px; white-space:nowrap; }
-#pn-pipeline .st-fuel{ display:inline-block; margin-left:6px; padding:1px 8px; border-radius:999px; background:rgba(138,58,34,.1); border:1px solid rgba(138,58,34,.35); color:#8A3A22; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; vertical-align:2px; white-space:nowrap; }
-#pn-pipeline .st-apart{ margin-top:clamp(20px,3vh,30px); padding-top:clamp(16px,2.4vh,22px); border-top:1px solid var(--rule); }
-#pn-pipeline .st-h3{ font-family:var(--hd); font-weight:600; font-size:clamp(1.3rem,2.2vw,1.7rem); line-height:1.1; color:var(--e); margin:4px 0 6px; display:flex; align-items:center; gap:10px; }
-#pn-pipeline .st-h3 em{ font-style:normal; font-size:.8rem; font-weight:700; padding:2px 9px; border-radius:999px; background:rgba(138,58,34,.1); color:#8A3A22; }
-#pn-pipeline .st-apart .st-sub{ margin-bottom:10px; }
-#pn-pipeline .st-flag{ display:inline-block; margin-left:8px; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--tc); border:1px solid rgba(138,58,34,.35); border-radius:999px; padding:1px 7px; vertical-align:2px; }
-#pn-pipeline .st-go{ font-family:var(--hd); font-weight:700; font-size:.76rem; letter-spacing:.16em; text-transform:uppercase; color:var(--e); text-decoration:none; white-space:nowrap; }
-#pn-pipeline .st-go:hover{ color:var(--gd); }
-#pn-pipeline tr.st-lock td{ background:linear-gradient(90deg, rgba(11,61,69,.06), rgba(var(--grgb),.12)); padding:14px; }
-#pn-pipeline .st-lockrow{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 18px; }
-#pn-pipeline .st-lockrow p{ color:var(--ink); font-size:.92rem; }
-#pn-pipeline .st-lockrow p b{ font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--gd); margin-right:8px; }
-/* v1.3: one line under the proven Solutions links to the Perfect Nations Concepts for the standard (30 Nov 2026) */
-#pn-pipeline .st-concept{ margin-top:12px; padding:11px 14px 10px; border-left:3px solid var(--tc,#8A3A22); background:rgba(138,58,34,.05); font-size:.92rem; line-height:1.45; color:var(--ink2); }
-#pn-pipeline .st-concept b{ color:var(--ink,#16252A); }
-#pn-pipeline .st-concept a{ margin-left:4px; font-family:var(--hd); font-size:.76rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--e); text-decoration:none; border-bottom:1px solid currentColor; white-space:nowrap; }
-#pn-pipeline .st-foot{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 18px; align-items:center; margin-top:10px; font-size:.8rem; color:var(--ink3); }
-#pn-pipeline .st-more{ min-height:40px; padding:0 16px; border-radius:999px; border:1px solid var(--e); background:transparent; color:var(--e); font-family:var(--hd); font-size:.78rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; cursor:pointer; }
-#pn-pipeline .st-more:hover{ background:var(--e); color:var(--fg); }
-#pn-pipeline .st-t tr[hidden]{ display:none !important; }
-#pn-pipeline .st-empty td{ color:var(--ink3); text-align:center; padding:22px; }
+/* the hero: every deal a light, from its region into the pipeline */
+#pn-pipeline .pl-hero{ position:relative; overflow:hidden; color:#fff; background:radial-gradient(46% 70% at 84% 56%, rgba(227,194,88,.26), transparent 66%), linear-gradient(170deg,var(--lg),var(--e) 46%,var(--d)); }
+#pn-pipeline .pl-hero .sp-in{ position:relative; }
+#pn-pipeline h1{ padding-top:clamp(22px,4vh,42px); font-size:clamp(4.2rem,12.4vw,11.6rem); line-height:.8; letter-spacing:-.04em; color:#fff !important; }
+#pn-pipeline .pl-line{ margin-top:clamp(30px,3.2vw,46px); max-width:34ch; font-family:var(--hd); font-weight:600; font-size:clamp(1.4rem,2.2vw,2rem); line-height:1.1; }
+#pn-pipeline .pl-flow{ position:relative; height:clamp(330px,46vh,470px); margin:clamp(6px,1.6vh,18px) 0 0; }
+#pn-pipeline canvas#pl-flow{ position:absolute; left:50%; top:0; width:100vw; height:100%; margin-left:-50vw; }
+#pn-pipeline .pl-regs{ position:absolute; inset:0 auto 0 0; display:flex; flex-direction:column; margin:0; padding:0; list-style:none; }
+#pn-pipeline .pl-regs li{ flex:1; display:flex; align-items:center; gap:12px; font-family:var(--hd); font-weight:600; font-size:1.3rem; line-height:1; }
+#pn-pipeline .pl-regs b{ min-width:2.4em; font-weight:600; font-size:clamp(1.9rem,2.8vw,2.6rem); letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--g); }
+#pn-pipeline .pl-mouth{ position:absolute; right:0; top:50%; transform:translateY(-50%); font-family:var(--hd); font-weight:600; font-size:clamp(7rem,19vw,18rem); line-height:.72; letter-spacing:-.05em; color:var(--g); }
+#pn-pipeline .pl-cap{ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 28px; padding-top:14px; padding-bottom:clamp(20px,3.4vh,34px) !important; }
+#pn-pipeline .pl-cap p{ font-size:.98rem; color:var(--mut); }
+#pn-pipeline .pl-cap p:last-child{ font-family:var(--hd); font-weight:600; font-size:clamp(1.3rem,2vw,1.8rem); line-height:1.1; color:#fff; }
+/* the structures */
+#pn-pipeline .pl-s{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.2fr); gap:4px clamp(18px,3vw,44px); align-items:center; padding:8px 0; }
+#pn-pipeline .pl-s h3{ font-size:clamp(1.4rem,2.1vw,1.9rem); line-height:1.05; color:var(--e) !important; }
+#pn-pipeline .pl-s p{ display:flex; align-items:center; gap:14px; }
+#pn-pipeline .pl-s i{ display:block; flex:none; height:40px; border-radius:0 8px 8px 0; background:linear-gradient(90deg,#E9CF7C,#D9B44A); }
+#pn-pipeline .pl-s b{ font-family:var(--hd); font-weight:600; font-size:2.4rem; line-height:1; letter-spacing:-.02em; color:var(--gd); }
+#pn-pipeline .pl-also{ margin-top:18px; font-family:var(--sf); font-size:clamp(1.02rem,1.25vw,1.18rem); line-height:1.55; color:var(--ink2); }
+#pn-pipeline .pl-also b{ font-weight:700; color:var(--gd); }
+/* the deals of the week */
+#pn-pipeline .pl-lead{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); margin-top:24px; background:var(--g); color:#13262A; border-radius:22px; overflow:hidden; }
+#pn-pipeline .pl-lead figure{ position:relative; min-height:clamp(340px,34vw,470px); margin:0; background:var(--lg); }
+#pn-pipeline .pl-lead img{ position:absolute; inset:0; display:block; width:100%; height:100%; max-width:none; object-fit:cover; }
+#pn-pipeline .pl-lead > div{ display:flex; flex-direction:column; justify-content:center; padding:clamp(20px,3vw,44px); }
+#pn-pipeline .pl-lead .pl-n{ font-family:var(--hd); font-weight:600; font-size:clamp(1.5rem,2.2vw,2rem); line-height:1; }
+#pn-pipeline .pl-lead .pl-a{ margin-top:12px; font-family:var(--hd); font-weight:600; font-size:clamp(4.4rem,9vw,8.4rem); line-height:.8; letter-spacing:-.045em; color:var(--e); }
+#pn-pipeline .pl-lead .pl-a.is-long{ font-size:clamp(2.8rem,5vw,4.6rem); line-height:.9; }
+#pn-pipeline .pl-lead h3{ margin-top:18px; font-size:clamp(1.6rem,2.5vw,2.3rem); line-height:1.02; color:#13262A !important; text-wrap:balance; }
+#pn-pipeline .pl-lead p:last-child{ margin-top:12px; font-size:1.02rem; line-height:1.45; }
+#pn-pipeline .sp-band a.st-src, #pn-pipeline .sp-d h3 a, #pn-pipeline .pl-lead h3 a{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+#pn-pipeline .pl-week{ margin-top:18px !important; border-top-width:0 !important; }
+#pn-pipeline .sp-d{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.9fr) minmax(0,1.2fr); gap:4px clamp(18px,2.6vw,42px); align-items:center; padding:16px 0; }
+#pn-pipeline .sp-d > b{ font-family:var(--hd); font-weight:600; font-size:clamp(2.4rem,4.2vw,3.8rem); line-height:.88; letter-spacing:-.03em; color:var(--g); }
+#pn-pipeline .sp-d > b.is-long{ font-size:clamp(1.9rem,3vw,2.7rem); }
+#pn-pipeline .sp-d h3{ font-size:clamp(1.3rem,1.8vw,1.6rem); line-height:1.1; color:#fff !important; }
+#pn-pipeline .sp-d p{ font-size:.98rem; line-height:1.4; color:var(--mut); }
+#pn-pipeline .sp-d p.sp-n{ margin-bottom:3px; font-family:var(--hd); font-weight:600; font-size:1.2rem; line-height:1.15; color:var(--g); }
+#pn-pipeline .sp-foot{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; margin-top:14px; font-size:.95rem; color:var(--mut); }
+/* the bonds falling due, a mark for each */
+#pn-pipeline .pl-due{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 clamp(16px,2.6vw,40px); margin:24px 0 0; padding:0; list-style:none; }
+#pn-pipeline .pl-due li{ display:flex; flex-direction:column; justify-content:flex-end; min-width:0; }
+#pn-pipeline .pl-due span.pl-m{ display:grid; grid-template-columns:repeat(5,1fr); gap:6px; direction:ltr; transform:scaleY(-1); }
+#pn-pipeline .pl-due span.pl-m i{ display:block; height:clamp(14px,1.7vw,22px); border-radius:4px; background:linear-gradient(90deg,#E9CF7C,#D9B44A); }
+#pn-pipeline .pl-due p{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-top:12px; padding-top:10px; border-top:3px solid var(--e); font-family:var(--hd); font-weight:600; font-size:clamp(1.4rem,2vw,1.8rem); line-height:1; color:var(--e); }
+#pn-pipeline .pl-due b{ font-weight:600; font-size:clamp(3rem,5.6vw,5rem); line-height:.8; letter-spacing:-.035em; color:var(--gd); }
+/* three numbers, and the way down the page */
+#pn-pipeline .sp-tabs{ position:sticky; top:0; z-index:20; background:var(--g); color:#13262A; }
+body.admin-bar #pn-pipeline .sp-tabs{ top:32px; }
+@media (max-width:782px){ body.admin-bar #pn-pipeline .sp-tabs{ top:46px; } }
+@media (max-width:600px){ body.admin-bar #pn-pipeline .sp-tabs{ top:0; } }
+#pn-pipeline .sp-tabs .sp-in{ display:flex; gap:clamp(18px,3vw,44px); }
+#pn-pipeline .sp-tab{ display:inline-flex; align-items:baseline; gap:8px; min-height:52px; padding-top:14px; font-family:var(--hd); font-weight:600; font-size:1.2rem; line-height:1; white-space:nowrap; }
+#pn-pipeline .sp-tab em{ font-style:normal; font-size:1rem; color:#4E3A08; }
+#pn-pipeline .sp-tab:hover, #pn-pipeline .sp-tab.is-on{ box-shadow:inset 0 -4px 0 #0B3D45; }
 
-/* buttons */
-#pn-pipeline .st-btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:46px; padding:0 22px; border-radius:999px;
-  font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; text-decoration:none; white-space:nowrap;
-  border:1px solid var(--g); color:var(--g);
-}
-#pn-pipeline .st-btn.is-gold{ background:var(--g); color:#1A140C; box-shadow:0 14px 30px -14px rgba(var(--grgb),.7); }
-#pn-pipeline .st-btn.is-gold:hover{ background:#F0D68F; }
-#pn-pipeline .st-btn.is-line:hover{ background:rgba(var(--grgb),.12); }
-#pn-pipeline .st-btn.is-ink{ border-color:var(--e); color:var(--e); min-height:40px; }
-#pn-pipeline .st-btn.is-ink.is-gold{ border-color:var(--g); color:#1A140C; }
+/* the bands */
+#pn-pipeline .sp-band{ padding:clamp(28px,5vh,54px) 0; scroll-margin-top:52px; }
+#pn-pipeline .sp-band.is-dark{ color:#fff; background:radial-gradient(60% 50% at 90% 0%, rgba(227,194,88,.13), transparent 62%), linear-gradient(180deg,var(--e),var(--d)); }
+#pn-pipeline h2.sp-h{ font-size:clamp(2.3rem,5.2vw,4.6rem); line-height:.9; letter-spacing:-.028em; color:var(--e) !important; text-wrap:balance; }
+#pn-pipeline .is-dark h2.sp-h{ color:#fff !important; }
+#pn-pipeline .sp-sub{ margin-top:clamp(10px,1.2vw,18px); max-width:58ch; font-family:var(--sf); font-size:clamp(1.02rem,1.25vw,1.18rem); line-height:1.5; color:var(--ink2); }
+#pn-pipeline .is-dark .sp-sub{ color:var(--mut); }
+#pn-pipeline ul.sp-l, #pn-pipeline ol.sp-l{ margin:0; padding:0; list-style:none; border-top:3px solid var(--e); }
+#pn-pipeline .is-dark ul.sp-l{ border-top-color:var(--g); }
+#pn-pipeline .sp-l > li{ border-bottom:1px solid var(--rule); }
+#pn-pipeline .is-dark .sp-l > li{ border-bottom-color:var(--hair); }
 
-/* ---------- the close (Depth) ---------- */
-#pn-pipeline .st-close{ background:var(--d); color:var(--fg); padding:clamp(28px,5vh,48px) 0; }
-#pn-pipeline .st-close .st-in{ display:grid; grid-template-columns:1.2fr 1fr; gap:18px 40px; align-items:center; }
-#pn-pipeline .st-close h2{ font-family:var(--hd); font-weight:600; font-size:clamp(1.8rem,3.2vw,2.8rem); line-height:1; color:var(--fg) !important; margin-top:6px; }
-#pn-pipeline .st-close p.st-cl{ color:var(--mut); margin-top:10px; max-width:56ch; }
-#pn-pipeline .st-cta{ display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end; }
+/* the close */
+#pn-pipeline .sp-close{ background:var(--d); color:var(--fg); padding:clamp(28px,5vh,50px) 0; }
+#pn-pipeline .sp-close h2{ max-width:18ch; font-size:clamp(2.2rem,5vw,4.2rem); line-height:.94; letter-spacing:-.015em; color:#fff !important; text-wrap:balance; }
+#pn-pipeline .sp-close__r{ display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+#pn-pipeline .sp-nav{ display:flex; flex-wrap:wrap; gap:0 22px; margin-top:26px; padding-top:10px; border-top:1px solid var(--hair); font-family:var(--hd); font-weight:600; font-size:1.04rem; color:var(--mut); }
+#pn-pipeline .sp-nav a, #pn-pipeline .sp-nav span{ display:inline-flex; align-items:center; min-height:44px; }
+#pn-pipeline .sp-nav a:hover{ color:var(--g); }
+#pn-pipeline .sp-nav .st-chip[aria-current]{ color:#fff; }
+#pn-pipeline .sp-as{ margin-top:8px; font-size:.86rem; color:var(--mut); }
 
-/* ---------- phones ---------- */
+
 @media (max-width:900px){
-  #pn-pipeline .st-kpis{ grid-template-columns:repeat(2,1fr); }
-  #pn-pipeline .st-kpi:nth-child(3){ border-left:0; padding-left:0; }
-  #pn-pipeline .st-kpi:nth-child(n+3){ border-top:1px solid var(--hair); }
-  #pn-pipeline .st-close .st-in{ grid-template-columns:1fr; }
-  #pn-pipeline .st-cta{ justify-content:flex-start; }
+  #pn-pipeline .sp-d{ grid-template-columns:minmax(0,.9fr) minmax(0,2fr); }
+  #pn-pipeline .sp-d > div:last-child{ grid-column:2; }
 }
 @media (max-width:720px){
-  #pn-pipeline .st-prof{ grid-template-columns:1fr; }
-  #pn-pipeline .st-ico{ width:56px; border-radius:14px; }
-  #pn-pipeline .st-wave{ width:100%; opacity:.45; }
-  #pn-pipeline .st-lead{ display:none; }
-  #pn-pipeline .st-q{ width:100%; }
-  #pn-pipeline .st-tools{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; width:100%; padding-bottom:2px; }
-  #pn-pipeline .st-tools::-webkit-scrollbar{ display:none; }
-  #pn-pipeline .st-f{ flex:0 0 auto; }
-  #pn-pipeline .st-tw{ border-radius:12px; }
-  #pn-pipeline table.st-t, #pn-pipeline .st-t tbody{ display:block; }
-  #pn-pipeline .st-t thead{ display:none; }
-  #pn-pipeline .st-t tr{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:5px 12px; padding:12px 14px; border-bottom:1px solid var(--rule2); align-items:baseline; }
-  #pn-pipeline .st-t td{ display:block; padding:0; border:0; min-width:0; }
-  #pn-pipeline .st-t tbody tr:hover td{ background:transparent; }
-  #pn-pipeline .st-u{ display:inline; font-family:var(--bd); font-weight:400; font-size:.82rem; color:var(--ink3); }
-  #pn-pipeline #st-sol td:nth-child(1), #pn-pipeline #st-sol td:nth-child(4), #pn-pipeline #st-sol td:nth-child(5){ grid-column:1 / -1; }
-  #pn-pipeline #st-sol td:nth-child(3){ text-align:right; }
-  #pn-pipeline #st-sol td:nth-child(3) .st-sm{ display:inline; margin-left:6px; }
-  #pn-pipeline #st-sol td:nth-child(4){ white-space:normal; text-align:left; display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; }
-  #pn-pipeline #st-sol td:nth-child(4) .st-sm{ margin:0; flex:1 1 160px; min-width:0; overflow-wrap:anywhere; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(1), #pn-pipeline #st-at tr.st-d td:nth-child(1){ grid-row:1; grid-column:1; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(1) .st-sm, #pn-pipeline #st-at tr.st-d td:nth-child(1) .st-sm{ display:inline; margin-left:6px; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(3), #pn-pipeline #st-at tr.st-d td:nth-child(3){ grid-row:1; grid-column:2; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(2), #pn-pipeline #st-at tr.st-d td:nth-child(2){ grid-row:2; grid-column:1 / -1; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(5), #pn-pipeline #st-at tr.st-d td:nth-child(5){ grid-row:3; grid-column:1; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(4), #pn-pipeline #st-at tr.st-d td:nth-child(4){ grid-row:3; grid-column:2; }
-  #pn-pipeline #st-dt td:first-child, #pn-pipeline #st-at td:first-child{ white-space:normal; }
-  #pn-pipeline #st-dt tr.st-d td:nth-child(2) .st-sm, #pn-pipeline #st-at tr.st-d td:nth-child(2) .st-sm{ display:none; }
-  #pn-pipeline .st-t.is-rank tr{ grid-template-columns:30px minmax(0,1fr) auto; }
-  #pn-pipeline .st-t.is-rank td:nth-child(1){ grid-row:1; grid-column:1; }
-  #pn-pipeline .st-t.is-rank td:nth-child(2){ grid-row:1; grid-column:2; }
-  #pn-pipeline .st-t.is-rank td:nth-child(4){ grid-row:1; grid-column:3; }
-  #pn-pipeline .st-t.is-rank td:nth-child(3){ grid-row:2; grid-column:2 / -1; }
-  #pn-pipeline #st-nt td:nth-child(3){ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
-  #pn-pipeline #st-nt td:nth-child(5){ display:none; }
-  #pn-pipeline #st-it .st-bar{ width:auto; }
-  #pn-pipeline .st-trk{ width:120px; }
-  #pn-pipeline .st-flag{ margin-left:6px; }
-  #pn-pipeline tr.st-lock, #pn-pipeline tr.st-empty{ display:block; padding:0; }
-  #pn-pipeline tr.st-lock td, #pn-pipeline tr.st-empty td{ display:block; padding:14px; }
-  #pn-pipeline .st-rk{ width:auto; }
-  #pn-pipeline .st-bar{ min-width:0; }
-  #pn-pipeline .st-btn{ width:100%; }
-  #pn-pipeline .st-lockrow .st-btn{ width:auto; }
+  #pn-pipeline .sp-strip nav{ gap:0 18px; padding:4px 0; }
+  #pn-pipeline .sp-strip a, #pn-pipeline .sp-strip span{ min-height:40px; }
+  #pn-pipeline h1{ font-size:clamp(4rem,24vw,6.6rem); }
+  #pn-pipeline .pl-line{ margin-top:26px; }
+  #pn-pipeline .pl-flow{ height:348px; margin-top:14px; }
+  #pn-pipeline .pl-regs li{ flex-direction:column; align-items:flex-start; justify-content:center; gap:1px; font-size:1rem; }
+  #pn-pipeline .pl-regs b{ min-width:0; font-size:1.7rem; line-height:.9; }
+  #pn-pipeline .pl-mouth{ font-size:clamp(6rem,32vw,8.4rem); }
+  #pn-pipeline .pl-cap{ flex-direction:column-reverse; gap:4px; padding-top:8px; }
+  #pn-pipeline .sp-tabs .sp-in{ justify-content:space-between; gap:8px; }
+  #pn-pipeline .sp-tab{ flex-direction:column; align-items:flex-start; gap:3px; min-height:54px; padding-top:9px; font-size:1.06rem; }
+  #pn-pipeline .sp-tab em{ font-size:.92rem; }
+  #pn-pipeline .pl-s{ grid-template-columns:minmax(0,1fr); gap:4px; padding:9px 0; }
+  #pn-pipeline .pl-s i{ height:28px; max-width:78%; }
+  #pn-pipeline .pl-s b{ font-size:2rem; }
+  #pn-pipeline .pl-lead{ grid-template-columns:minmax(0,1fr); border-radius:18px; }
+  #pn-pipeline .pl-lead figure{ min-height:0; height:min(66vw,290px); }
+  #pn-pipeline .sp-d{ grid-template-columns:minmax(0,1fr); gap:6px; padding:16px 0 14px; }
+  #pn-pipeline .sp-d > div:last-child{ grid-column:auto; }
+  #pn-pipeline .pl-due{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 20px; }
+  #pn-pipeline .sp-close__r .sp-btn{ width:100%; }
 }
-@media (prefers-reduced-motion:reduce){ #pn-pipeline *{ transition:none !important; animation:none !important; } }
-
-#pn-pipeline .st-kind{ display:inline-block; margin-left:6px; padding:1px 8px; border-radius:999px; background:var(--iv2); border:1px solid var(--rule); color:var(--e); font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; vertical-align:2px; white-space:nowrap; }
-#pn-pipeline .st-kind.is-sov{ background:var(--e); border-color:var(--e); color:#F5F1E8; }
-#pn-pipeline .st-kind.is-appr{ background:#fff; border-color:var(--g2, #7E5A0C); color:var(--g2, #7E5A0C); }
-#pn-pipeline .pl-t td:first-child{ white-space:nowrap; }
-#pn-pipeline .pl-t .st-dn + .st-sm{ max-width:62ch; }
-/* v1.23: the shop window: counts by region and by structure, and the samples of the week */
-#pn-pipeline .pl-counts{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:26px 44px; }
-#pn-pipeline .pl-counts h3{ margin:0 0 10px; font-family:var(--hd); font-size:.82rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--e); }
-#pn-pipeline .pl-bars{ list-style:none; margin:0; padding:0; }
-#pn-pipeline .pl-bars li{ position:relative; display:flex; justify-content:space-between; align-items:baseline; gap:14px; margin:0; padding:9px 0 11px; border-bottom:1px solid var(--rule); font-size:1rem; line-height:1.3; color:var(--e); }
-#pn-pipeline .pl-bars li b{ font-family:var(--hd); font-weight:600; font-size:1.2rem; font-variant-numeric:tabular-nums; }
-#pn-pipeline .pl-bars li i{ position:absolute; left:0; bottom:-1px; height:3px; border-radius:2px; background:var(--e); }
-#pn-pipeline .pl-ask{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 28px; margin-top:22px; }
-#pn-pipeline .pl-ask p{ margin:0; flex:1 1 320px; max-width:62ch; font-size:1.05rem; line-height:1.5; color:var(--e); }
-@media (max-width:720px){
-  #pn-pipeline .pl-counts{ grid-template-columns:1fr; gap:24px; }
-  #pn-pipeline .pl-ask .st-btn{ width:100%; text-align:center; }
-}
-@media (max-width:720px){
-  #pn-pipeline .pl-t tr.st-d td:nth-child(1){ grid-row:1; grid-column:1; white-space:normal; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(1) .st-sm{ display:inline; margin-left:6px; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(3){ grid-row:1; grid-column:2; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(2){ grid-row:2; grid-column:1 / -1; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(5){ grid-row:3; grid-column:1; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(4){ grid-row:3; grid-column:2; }
-  #pn-pipeline .pl-t tr.st-d td:nth-child(2) .st-sm{ display:block; }
-    }
+@media (prefers-reduced-motion:reduce){ #pn-pipeline *{ animation:none !important; transition:none !important; } }
 </style>
-
 <div id="pn-pipeline">
-
-  <header class="st-top">
-    <canvas class="st-wave" aria-hidden="true"></canvas>
-    <div class="st-in">
-      <nav class="st-crumbs" aria-label="Perfect Nations data"><b>Perfect Nations data</b><a class="st-chip" href="https://perfectnations.com/league-tables/">League Tables</a><span class="st-chip" aria-current="page">Pipeline</span><a class="st-chip" href="https://perfectnations.com/funders/">Funder Profiles</a><a class="st-chip" href="https://perfectnations.com/innovators/">Innovator Profiles</a><a class="st-chip" href="https://perfectnations.com/food/">BASE standards</a><a class="st-chip" href="https://perfectnations.com/enablers/">Enablers</a><a class="st-chip" href="https://perfectnations.com/state-of-nations/">State of Nations</a><a class="st-chip" href="https://perfectnations.com/blueprints/">Blueprints</a></nav>
-      <div class="st-prof">
-        <div class="st-ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#E3C258" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34h8l6-12 7 16 6-22 5 10h4"/><path d="M6 40h36"/></svg></div>
-        <div>
-          <p class="st-eb">Perfect Nations &#183; Deal pipeline</p>
-          <h1 class="st-h1">The Pipeline</h1>
-          <p class="st-line">The development finance and ESG deals coming to market, and the debt falling due.</p>
-          <p class="st-lead">Sixteen development financing structures, from GSS+ bonds and debt-for-nature swaps to guarantees, results-based and disaster risk finance, climate funds, carbon, equity, impact funds, project finance, development bank loans, grants and IMF facilities, across 195 nations. Perfect Nations keeps the full record and briefs governments, banks and funders on one nation at a time.</p>
-        </div>
+  <div class="sp-strip"><div class="sp-in"><nav aria-label="Perfect Nations data"><a class="st-chip" href="https://perfectnations.com/league-tables/">League Tables</a><span class="st-chip" aria-current="page">Pipeline</span><a class="st-chip" href="https://perfectnations.com/funders/">Funder Profiles</a><a class="st-chip" href="https://perfectnations.com/innovators/">Innovator Profiles</a><a class="st-chip" href="https://perfectnations.com/food/">BASE standards</a><a class="st-chip" href="https://perfectnations.com/enablers/">Enablers</a><a class="st-chip" href="https://perfectnations.com/state-of-nations/">State of Nations</a><a class="st-chip" href="https://perfectnations.com/blueprints/">Blueprints</a></nav></div></div>
+  <header class="pl-hero">
+    <div class="sp-in">
+      <h1>The Pipeline</h1>
+      <p class="pl-line">The development finance and ESG deals coming to market, before they close.</p>
+      <div class="pl-flow">
+        <canvas id="pl-flow" aria-hidden="true"></canvas>
+        <ul class="pl-regs" aria-label="Deals coming to market by region"><li data-n="271"><b>271</b>Africa</li><li data-n="176"><b>176</b>Asia</li><li data-n="110"><b>110</b>Americas</li><li data-n="56"><b>56</b>Europe</li><li data-n="43"><b>43</b>Oceania</li><li data-n="34"><b>34</b>Middle East</li></ul>
+        <p class="pl-mouth">690</p>
       </div>
-      <div class="st-kpis"><div class="st-kpi"><b>690</b><span>deals coming to market, in 151 nations</span></div><div class="st-kpi"><b>7</b><span>announced by the sovereign itself: bonds, frameworks, swaps and plans</span></div><div class="st-kpi"><b>106</b><span>GSS+, catastrophe and development bank bonds on record falling due from 2027 to 2030, in 36 nations</span></div><div class="st-kpi"><b>2,020</b><span>comparable deals, closed, with the terms each source publishes</span></div></div>
-      <p class="st-asof">Record as of 29 December 2026. Counts, never sums: the amounts are in many currencies. Not investment advice.</p>
+      <div class="pl-cap"><p>Each light is one deal.</p><p>deals coming to market, in 151 nations</p></div>
     </div>
   </header>
+  <nav class="sp-tabs" aria-label="On this page"><div class="sp-in"><a class="sp-tab" href="#pl-coming">Coming <em>690</em></a><a class="sp-tab" href="#pl-week">This week <em>5</em></a><a class="sp-tab" href="#pl-due">Falling due <em>106</em></a></div></nav>
 
-  <nav class="st-tabs" aria-label="On this page">
-    <div class="st-in"><a class="st-tab" href="#pl-coming">Coming to market<em>690</em></a><a class="st-tab" href="#pl-week">This week<em>5</em></a></div>
-  </nav>
-
-  <section class="st-band alt" id="pl-coming" aria-labelledby="pl-coming-h">
-    <div class="st-in">
-      <div class="st-hrow">
-        <div>
-          <p class="st-k">Coming to market</p>
-          <h2 class="st-h2" id="pl-coming-h">690 deals before they close.</h2>
-          <p class="st-sub">Announced, planned or approved in the last twelve months, in 151 nations. 7 were announced by the sovereign itself.</p>
-        </div>
-      </div>
-      <div class="pl-counts">
-        <div><h3>By region</h3><ul class="pl-bars"><li><span>Africa</span><b>271</b><i style="width:100%" aria-hidden="true"></i></li><li><span>Asia</span><b>176</b><i style="width:65%" aria-hidden="true"></i></li><li><span>The Americas</span><b>110</b><i style="width:41%" aria-hidden="true"></i></li><li><span>Europe</span><b>56</b><i style="width:21%" aria-hidden="true"></i></li><li><span>Oceania</span><b>43</b><i style="width:16%" aria-hidden="true"></i></li><li><span>The Middle East</span><b>34</b><i style="width:13%" aria-hidden="true"></i></li></ul></div>
-        <div><h3>By structure</h3><ul class="pl-bars"><li><span>Development programmes</span><b>229</b><i style="width:100%" aria-hidden="true"></i></li><li><span>Development bank loans</span><b>218</b><i style="width:95%" aria-hidden="true"></i></li><li><span>Grants</span><b>69</b><i style="width:30%" aria-hidden="true"></i></li><li><span>Climate and nature funds</span><b>42</b><i style="width:18%" aria-hidden="true"></i></li><li><span>Credit lines and SME finance</span><b>35</b><i style="width:15%" aria-hidden="true"></i></li><li><span>Guarantees and risk-sharing</span><b>23</b><i style="width:10%" aria-hidden="true"></i></li><li><span>Results-based finance</span><b>19</b><i style="width:8%" aria-hidden="true"></i></li><li><span>Other structures</span><b>55</b><i style="width:24%" aria-hidden="true"></i></li></ul></div>
-      </div>
+  <section class="sp-band" id="pl-coming" aria-labelledby="pl-coming-h">
+    <div class="sp-in">
+      <h2 class="sp-h" id="pl-coming-h">How the money is structured</h2>
+      <p class="sp-sub" style="margin-bottom:18px">Announced, planned or approved in the last twelve months. Seven were announced by the sovereign itself.</p>
+      <ul class="sp-l"><li class="pl-s"><h3>Development programmes</h3><p><i style="width:80%" aria-hidden="true"></i><b>229</b></p></li><li class="pl-s"><h3>Development bank loans</h3><p><i style="width:76%" aria-hidden="true"></i><b>218</b></p></li><li class="pl-s"><h3>Grants</h3><p><i style="width:24%" aria-hidden="true"></i><b>69</b></p></li><li class="pl-s"><h3>Climate and nature funds</h3><p><i style="width:15%" aria-hidden="true"></i><b>42</b></p></li><li class="pl-s"><h3>Credit lines and SME finance</h3><p><i style="width:12%" aria-hidden="true"></i><b>35</b></p></li><li class="pl-s"><h3>Guarantees and risk-sharing</h3><p><i style="width:8%" aria-hidden="true"></i><b>23</b></p></li><li class="pl-s"><h3>Results-based finance</h3><p><i style="width:7%" aria-hidden="true"></i><b>19</b></p></li><li class="pl-s"><h3>IMF facilities</h3><p><i style="width:4%" aria-hidden="true"></i><b>12</b></p></li></ul>
+      <p class="pl-also">Also coming: Project finance and PPPs <b>9</b>; GSS+ bonds <b>6</b>; Development bank bonds <b>6</b>; Sustainable loans <b>5</b>; Disaster risk finance <b>5</b>; Equity and impact funds <b>5</b>; Debt-for-nature swaps <b>3</b>; Outcome funds and impact bonds <b>2</b>; Sukuk and Islamic finance <b>1</b>; Carbon finance <b>1</b>.</p>
     </div>
   </section>
 
-  <section class="st-band" id="pl-week" aria-labelledby="pl-week-h">
-    <div class="st-in">
-      <div class="st-hrow">
-        <div>
-          <p class="st-k">A first look</p>
-          <h2 class="st-h2" id="pl-week-h">Five deals to know this week.</h2>
-          <p class="st-sub">A new selection every week from across the world, each with its source.</p>
-        </div>
-      </div>
-      <div class="st-tw">
-        <table class="st-t pl-t" id="pl-ct">
-          <thead><tr><th>Nation</th><th>Deal</th><th class="n">Amount</th><th>Status</th><th>Issuer or funders</th></tr></thead>
-          <tbody><tr class="st-d"><td><a class="st-nat" href="https://perfectnations.com/blueprints/namibia/">Namibia</a><span class="st-sm">May 2026</span></td><td><span class="st-dn"><a href="https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/" target="_blank" rel="noopener">Namibia for Life</a> <span class="st-kind">Climate and nature funds</span></span><span class="st-sm">Launched May 2026 &#183; Africa&#8217;s first Project Finance for Permanence &#183; Up to 100 communal conservancies &#183; May grow to more than $75 million</span></td><td class="n"><span class="st-amt">$63M</span></td><td><span class="st-stat">Launched</span></td><td><span class="st-by">Ministry of Environment, Forestry and Tourism &#183; Community Conservation Fund of Namibia &#183; WWF +1</span></td></tr><tr class="st-d"><td><a class="st-nat" href="https://perfectnations.com/blueprints/el-salvador/">El Salvador</a><span class="st-sm">Jul 2026</span></td><td><span class="st-dn"><a href="https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador" target="_blank" rel="noopener">Global credit line to the Fondo Social para la Vivienda, increase</a> <span class="st-kind">Credit lines and SME finance</span></span><span class="st-sm">CABEI &#183; 28 July 2026 &#183; increase of US$50M &#183; line of US$103.7M in all &#183; social-interest housing</span></td><td class="n"><span class="st-amt">$50M</span></td><td><span class="st-stat">Approved</span></td><td><span class="st-by">CABEI &#183; Fondo Social para la Vivienda</span></td></tr><tr class="st-d"><td><a class="st-nat" href="https://perfectnations.com/blueprints/india/">India</a><span class="st-sm">Dec 2026</span></td><td><span class="st-dn"><a href="https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs" target="_blank" rel="noopener">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG</a> <span class="st-kind">Project finance and PPPs</span></span><span class="st-sm">Launched 9 December 2026, at the UN Water Conference in Abu Dhabi, among IFC&#8217;s new investment agreements in water platforms &#183; equity for municipal...</span></td><td class="n"><span class="st-amt">US$100 million</span></td><td><span class="st-stat">Launched</span></td><td><span class="st-by">WaterEquity &#183; IFC &#183; Norfund +1</span></td></tr><tr class="st-d"><td><a class="st-nat" href="https://perfectnations.com/blueprints/albania/">Albania</a><span class="st-sm">Jul 2026</span></td><td><span class="st-dn"><a href="https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html" target="_blank" rel="noopener">SME portfolio guarantee, ProCredit Bank Albania</a> <span class="st-kind">Guarantees and risk-sharing</span></span><span class="st-sm">EBRD &#183; EU first-loss cover through EFSD+, Growth4All programme &#183; EU Delegation to Albania, 15 July 2026 &#183; covers 50% of the credit risk</span></td><td class="n"><span class="st-amt">&#8364;25M</span></td><td><span class="st-stat">Announced</span></td><td><span class="st-by">EBRD &#183; European Union</span></td></tr><tr class="st-d"><td><a class="st-nat" href="https://perfectnations.com/blueprints/barbados/">Barbados</a><span class="st-sm">Nov 2026</span></td><td><span class="st-dn"><a href="https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative" target="_blank" rel="noopener">Debt-for-Resilience Operation for Health</a> <span class="st-kind">Debt-for-nature swaps</span></span><span class="st-sm">Announced 18 November 2026 &#183; Guarantees from four development banks</span></td><td class="n"><span class="st-amt">$600M</span></td><td><span class="st-stat">Announced</span></td><td><span class="st-by">Inter-American Development Bank &#183; World Bank Group &#183; CAF +2</span></td></tr></tbody>
-        </table>
-      </div>
-      <div class="st-foot"><span>Amounts as each source states them, in their own currencies.</span><span>Not investment advice.</span></div>
-      <script type="application/json" id="pl-data">{"n":[["Namibia","https://perfectnations.com/blueprints/namibia/"],["El Salvador","https://perfectnations.com/blueprints/el-salvador/"],["India","https://perfectnations.com/blueprints/india/"],["Albania","https://perfectnations.com/blueprints/albania/"],["Barbados","https://perfectnations.com/blueprints/barbados/"]],"k":{"swaps":"Debt-for-nature swaps","outcomes":"Outcome funds and impact bonds","sukuk":"Sukuk and Islamic finance","labelled":"GSS+ bonds","sloans":"Sustainable loans","imf":"IMF facilities","disaster":"Disaster risk finance","results":"Results-based finance","carbon":"Carbon finance","funds":"Climate and nature funds","equity":"Equity and impact funds","guarantees":"Guarantees and risk-sharing","lm":"Buybacks, exchanges and restructurings","bonds":"Development bank bonds","smefin":"Credit lines and SME finance","ppp":"Project finance and PPPs","loans":"Development bank loans","grants":"Grants","projects":"Development programmes"},"c":[[0,"funds","May 2026","<a href=\"https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/\" target=\"_blank\" rel=\"noopener\">Namibia for Life<\/a>","Launched May 2026 &#183; Africa&#8217;s first Project Finance for Permanence &#183; Up to 100 communal conservancies &#183; May grow to more than $75 million","$63M",1,"Launched","Ministry of Environment, Forestry and Tourism &#183; Community Conservation Fund of Namibia &#183; WWF +1","namibia namibia for life launched may 2026 \u00b7 africas first project finance for permanence \u00b7 up to 100 communal conservancies \u00b7 may grow to more than $75 million ministry of environment, forestry and tourism community conservation fund of namibia wwf enduring earth","o"],[1,"smefin","Jul 2026","<a href=\"https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador\" target=\"_blank\" rel=\"noopener\">Global credit line to the Fondo Social para la Vivienda, increase<\/a>","CABEI &#183; 28 July 2026 &#183; increase of US$50M &#183; line of US$103.7M in all &#183; social-interest housing","$50M",1,"Approved","CABEI &#183; Fondo Social para la Vivienda","el salvador global credit line to the fondo social para la vivienda, increase cabei \u00b7 28 july 2026 \u00b7 increase of us$50m \u00b7 line of us$103.7m in all \u00b7 social-interest housing cabei fondo social para la vivienda","o"],[2,"ppp","Dec 2026","<a href=\"https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs\" target=\"_blank\" rel=\"noopener\">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG<\/a>","Launched 9 December 2026, at the UN Water Conference in Abu Dhabi, among IFC&#8217;s new investment agreements in water platforms &#183; equity for municipal...","US$100 million",1,"Launched","WaterEquity &#183; IFC &#183; Norfund +1","india municipal water equity platform: waterequity, ifc, norfund and va tech wabag launched 9 december 2026, at the un water conference in abu dhabi, among ifcs new investment agreements in water platforms \u00b7 equity for municipal water and wastewater public-private partnership projects \u00b7 waterequity invests through its water & climate resilience fund \u00b7 va tech wabag co-invests a minority stake and is the technical partner \u00b7 the partners own release, marked draft, gives usd 100+ million \u00b7 waterequitys share not stated waterequity ifc norfund va tech wabag","o"],[3,"guarantees","Jul 2026","<a href=\"https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html\" target=\"_blank\" rel=\"noopener\">SME portfolio guarantee, ProCredit Bank Albania<\/a>","EBRD &#183; EU first-loss cover through EFSD+, Growth4All programme &#183; EU Delegation to Albania, 15 July 2026 &#183; covers 50% of the credit risk","&#8364;25M",1,"Announced","EBRD &#183; European Union","albania sme portfolio guarantee, procredit bank albania ebrd \u00b7 eu first-loss cover through efsd+, growth4all programme \u00b7 eu delegation to albania, 15 july 2026 \u00b7 covers 50% of the credit risk ebrd european union","o"],[4,"swaps","Nov 2026","<a href=\"https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative\" target=\"_blank\" rel=\"noopener\">Debt-for-Resilience Operation for Health<\/a>","Announced 18 November 2026 &#183; Guarantees from four development banks","$600M",1,"Announced","Inter-American Development Bank &#183; World Bank Group &#183; CAF +2","barbados debt-for-resilience operation for health announced 18 november 2026 \u00b7 guarantees from four development banks inter-american development bank world bank group caf caribbean development bank government of barbados","o"]],"w":[],"x":[]}</script>
-      <div class="pl-ask">
-        <p>A nation briefing covers what is coming to market, the debt falling due and the closed deals to price it against.</p>
-        <a class="st-btn is-ink is-gold" href="https://perfectnations.com/contact/?about=briefing">Request a nation briefing</a>
-      </div>
+  <section class="sp-band is-dark" id="pl-week" aria-labelledby="pl-week-h">
+    <div class="sp-in">
+      <h2 class="sp-h" id="pl-week-h">Five deals to know this week</h2>
+      <div class="pl-lead"><figure><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-deal-health-barbados.jpg" alt="A nurse checks a man&#8217;s blood pressure at a clinic in Barbados. Perfect Nations image." width="1080" height="1080" style="object-position:50% 40%" loading="lazy" decoding="async"></figure><div><p class="pl-n"><a href="https://perfectnations.com/blueprints/barbados/">Barbados</a></p><p class="pl-a">$600M</p><h3><a href="https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative" target="_blank" rel="noopener">Debt-for-Resilience Operation for Health</a></h3><p>Inter-American Development Bank, World Bank Group, CAF and 2 more. Announced, Nov 2026. Picture: Perfect Nations image.</p></div></div>
+      <ul class="sp-l pl-week"><li class="sp-d"><b class="is-long">US$100 million</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/india/">India</a></p><h3><a href="https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs" target="_blank" rel="noopener">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG</a></h3></div><div><p>WaterEquity, IFC, Norfund and 1 more</p><p>Launched, Dec 2026. Project finance and PPPs</p></div></li><li class="sp-d"><b class="">$63M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/namibia/">Namibia</a></p><h3><a href="https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/" target="_blank" rel="noopener">Namibia for Life</a></h3></div><div><p>Ministry of Environment, Forestry and Tourism, Community Conservation Fund of Namibia, WWF and 1 more</p><p>Launched, May 2026. Climate and nature funds</p></div></li><li class="sp-d"><b class="">$50M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/el-salvador/">El Salvador</a></p><h3><a href="https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador" target="_blank" rel="noopener">Global credit line to the Fondo Social para la Vivienda, increase</a></h3></div><div><p>CABEI, Fondo Social para la Vivienda</p><p>Approved, Jul 2026. Credit lines and SME finance</p></div></li><li class="sp-d"><b class="">&#8364;25M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/albania/">Albania</a></p><h3><a href="https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html" target="_blank" rel="noopener">SME portfolio guarantee, ProCredit Bank Albania</a></h3></div><div><p>EBRD, European Union</p><p>Announced, Jul 2026. Guarantees and risk-sharing</p></div></li></ul>
+      <div class="sp-foot"><span>A new selection every week, each linked to its source.</span><span>Amounts as each source states them, in their own currencies.</span></div>
+      <script type="application/json" id="pl-data">{"n":[["Barbados","https://perfectnations.com/blueprints/barbados/"],["India","https://perfectnations.com/blueprints/india/"],["Namibia","https://perfectnations.com/blueprints/namibia/"],["El Salvador","https://perfectnations.com/blueprints/el-salvador/"],["Albania","https://perfectnations.com/blueprints/albania/"]],"k":{"swaps":"Debt-for-nature swaps","outcomes":"Outcome funds and impact bonds","sukuk":"Sukuk and Islamic finance","labelled":"GSS+ bonds","sloans":"Sustainable loans","imf":"IMF facilities","disaster":"Disaster risk finance","results":"Results-based finance","carbon":"Carbon finance","funds":"Climate and nature funds","equity":"Equity and impact funds","guarantees":"Guarantees and risk-sharing","lm":"Buybacks, exchanges and restructurings","bonds":"Development bank bonds","smefin":"Credit lines and SME finance","ppp":"Project finance and PPPs","loans":"Development bank loans","grants":"Grants","projects":"Development programmes"},"c":[[0,"swaps","Nov 2026","<a href=\"https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative\" target=\"_blank\" rel=\"noopener\">Debt-for-Resilience Operation for Health<\/a>","Announced 18 November 2026 &#183; Guarantees from four development banks","$600M",1,"Announced","Inter-American Development Bank &#183; World Bank Group &#183; CAF +2","barbados debt-for-resilience operation for health announced 18 november 2026 \u00b7 guarantees from four development banks inter-american development bank world bank group caf caribbean development bank government of barbados","o"],[1,"ppp","Dec 2026","<a href=\"https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs\" target=\"_blank\" rel=\"noopener\">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG<\/a>","Launched 9 December 2026, at the UN Water Conference in Abu Dhabi, among IFC&#8217;s new investment agreements in water platforms &#183; equity for municipal...","US$100 million",1,"Launched","WaterEquity &#183; IFC &#183; Norfund +1","india municipal water equity platform: waterequity, ifc, norfund and va tech wabag launched 9 december 2026, at the un water conference in abu dhabi, among ifcs new investment agreements in water platforms \u00b7 equity for municipal water and wastewater public-private partnership projects \u00b7 waterequity invests through its water & climate resilience fund \u00b7 va tech wabag co-invests a minority stake and is the technical partner \u00b7 the partners own release, marked draft, gives usd 100+ million \u00b7 waterequitys share not stated waterequity ifc norfund va tech wabag","o"],[2,"funds","May 2026","<a href=\"https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/\" target=\"_blank\" rel=\"noopener\">Namibia for Life<\/a>","Launched May 2026 &#183; Africa&#8217;s first Project Finance for Permanence &#183; Up to 100 communal conservancies &#183; May grow to more than $75 million","$63M",1,"Launched","Ministry of Environment, Forestry and Tourism &#183; Community Conservation Fund of Namibia &#183; WWF +1","namibia namibia for life launched may 2026 \u00b7 africas first project finance for permanence \u00b7 up to 100 communal conservancies \u00b7 may grow to more than $75 million ministry of environment, forestry and tourism community conservation fund of namibia wwf enduring earth","o"],[3,"smefin","Jul 2026","<a href=\"https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador\" target=\"_blank\" rel=\"noopener\">Global credit line to the Fondo Social para la Vivienda, increase<\/a>","CABEI &#183; 28 July 2026 &#183; increase of US$50M &#183; line of US$103.7M in all &#183; social-interest housing","$50M",1,"Approved","CABEI &#183; Fondo Social para la Vivienda","el salvador global credit line to the fondo social para la vivienda, increase cabei \u00b7 28 july 2026 \u00b7 increase of us$50m \u00b7 line of us$103.7m in all \u00b7 social-interest housing cabei fondo social para la vivienda","o"],[4,"guarantees","Jul 2026","<a href=\"https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html\" target=\"_blank\" rel=\"noopener\">SME portfolio guarantee, ProCredit Bank Albania<\/a>","EBRD &#183; EU first-loss cover through EFSD+, Growth4All programme &#183; EU Delegation to Albania, 15 July 2026 &#183; covers 50% of the credit risk","&#8364;25M",1,"Announced","EBRD &#183; European Union","albania sme portfolio guarantee, procredit bank albania ebrd \u00b7 eu first-loss cover through efsd+, growth4all programme \u00b7 eu delegation to albania, 15 july 2026 \u00b7 covers 50% of the credit risk ebrd european union","o"]],"w":[],"x":[]}</script>
     </div>
   </section>
 
-  <section class="st-close" aria-labelledby="st-close-h">
-    <div class="st-in">
-      <div>
-        <p class="st-eb">For governments, banks, funds and missions</p>
-        <h2 id="st-close-h">See the deal before it closes.</h2>
-        <p class="st-cl">Name the nation. Perfect Nations will prepare a briefing on the deals coming to market and what to price them against.</p>
-      </div>
-      <div class="st-cta">
-        <a class="st-btn is-gold" href="https://perfectnations.com/contact/?about=briefing">Request a nation briefing</a>
-        <a class="st-btn is-line" href="https://perfectnations.com/league-tables/">League Tables</a>
-      </div>
+  <section class="sp-band" id="pl-due" aria-labelledby="pl-due-h">
+    <div class="sp-in">
+      <h2 class="sp-h" id="pl-due-h">106 bonds fall due by 2030</h2>
+      <p class="sp-sub">Labelled, catastrophe and development bank bonds on record in 36 nations. Each mark is one bond, and one date to refinance against.</p>
+      <ul class="pl-due"><li><span class="pl-m" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>2027 <b>26</b></p></li><li><span class="pl-m" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>2028 <b>22</b></p></li><li><span class="pl-m" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>2029 <b>35</b></p></li><li><span class="pl-m" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>2030 <b>23</b></p></li></ul>
+    </div>
+  </section>
+
+  <section class="sp-close" aria-labelledby="st-close-h">
+    <div class="sp-in">
+      <h2 id="st-close-h">See the deal before it closes.</h2>
+      <p class="sp-sub" style="color:var(--mut)">Name the nation. Perfect Nations will prepare a briefing on what is coming to market, the debt falling due and the closed deals to price it against, from 2,020 on record.</p>
+      <p class="sp-close__r"><a class="sp-btn" href="https://perfectnations.com/contact/?about=briefing">Request a nation briefing</a><a class="sp-btn is-line" href="https://perfectnations.com/league-tables/">League Tables</a></p>
+      <p class="sp-as" style="margin-top:22px">Record as of 29 December 2026. Counts, never sums: the amounts are in many currencies. Not investment advice.</p>
     </div>
   </section>
 
@@ -392,63 +233,65 @@ body.admin-bar #pn-pipeline .st-tabs{ top:32px; } /* phones: the admin bar is 46
 (function () {
   var root = document.getElementById('pn-pipeline');
   if (!root) { return; }
-  function all(sel, el) { return Array.prototype.slice.call((el || root).querySelectorAll(sel)); }
-  /* the tab bar follows the reader */
-  var tabs = all('.st-tab');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (en) {
-        if (en.isIntersecting) {
-          var id = en.target.id;
-          tabs.forEach(function (t) { t.classList.toggle('is-on', t.getAttribute('href') === '#' + id); });
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    all('.st-band').forEach(function (s) { io.observe(s); });
+  function all(sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); }
+  /* the flow: one light for each deal, in the lane of its region, into the gold figure */
+  var cv = document.getElementById('pl-flow'), cx = cv && cv.getContext ? cv.getContext('2d') : null;
+  var STILL = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)').matches : false;
+  var W = 0, H = 0, x0 = 0, x1 = 0, raf = 0, seen = false, pts = [], lanes = [], glow = null;
+  function rnd(i) { var v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); }
+  function size() {
+    var r = cv.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2), left = 0, m = root.querySelector('.pl-mouth').getBoundingClientRect();
+    W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    lanes = all('.pl-regs li').map(function (li) {
+      var q = li.getBoundingClientRect(), n = +li.getAttribute('data-n');
+      left = Math.max(left, q.right - r.left);
+      return { y: q.top + q.height / 2 - r.top, n: n, w: Math.min(q.height * 0.42, 3 + Math.sqrt(n) * (W < 700 ? 1.1 : 1.9)) };
+    });
+    x0 = left + (W < 700 ? 8 : 18); x1 = m.left - r.left + m.width * (W < 700 ? 0.12 : 0.1);
+    if (!pts.length) { var k = 0; lanes.forEach(function (l, i) { for (var j = 0; j < l.n; j += 1) { k += 1; pts.push({ l: i, t: (j + rnd(k)) / l.n, o: rnd(k + 900) * 2 - 1, v: 0.75 + rnd(k + 1800) * 0.5, s: rnd(k + 2700) }); } }); }
+    glow = document.createElement('canvas'); glow.width = glow.height = 32;
+    var g = glow.getContext('2d'), a = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    a.addColorStop(0, 'rgba(255,246,214,1)'); a.addColorStop(0.18, 'rgba(240,214,143,.95)'); a.addColorStop(0.45, 'rgba(227,194,88,.28)'); a.addColorStop(1, 'rgba(227,194,88,0)');
+    g.fillStyle = a; g.fillRect(0, 0, 32, 32);
   }
-
-  /* the water line: slow contour waves behind the profile */
-  var cv = root.querySelector('.st-wave');
-  if (cv && cv.getContext) {
-    var cx = cv.getContext('2d'), w = 0, h = 0, t0 = 0, run = true, seen = true, raf = 0;
-    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function size() {
-      var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
-      w = Math.max(1, r.width); h = Math.max(1, r.height);
-      cv.width = Math.round(w * d); cv.height = Math.round(h * d); cx.setTransform(d, 0, 0, d, 0, 0);
-    }
-    function draw(t) {
-      cx.clearRect(0, 0, w, h);
-      var lines = 18;
-      for (var i = 0; i < lines; i++) {
-        var y0 = h * (0.12 + 0.82 * i / (lines - 1)), a = 6 + i * 0.9, f = 0.006 + i * 0.0003, ph = t * (0.00035 + i * 0.00002) + i * 0.6;
-        cx.beginPath();
-        for (var x = 0; x <= w; x += 8) {
-          var y = y0 + Math.sin(x * f + ph) * a + Math.sin(x * f * 2.3 - ph * 1.4) * a * 0.35;
-          if (x === 0) { cx.moveTo(x, y); } else { cx.lineTo(x, y); }
-        }
-        cx.strokeStyle = i % 4 === 0 ? 'rgba(227,194,88,' + (0.32 - i * 0.008) + ')' : 'rgba(245,241,232,' + (0.10 - i * 0.003) + ')';
-        cx.lineWidth = i % 4 === 0 ? 1.2 : 1;
-        cx.stroke();
-      }
-      /* the lines fade to clear at their left edge, so the Earthrise ground shows through unchanged (Preeti Sinha,
-         Founder, 6 Dec 2026: "Make it a uniform color"). They were painted over in flat Earthrise, which showed as a
-         lighter panel with a straight edge on the deeper ground. */
-      cx.globalCompositeOperation = 'destination-out';
-      var g = cx.createLinearGradient(0, 0, w * 0.45, 0);
-      g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-      cx.fillStyle = g; cx.fillRect(0, 0, w * 0.45, h);
-      cx.globalCompositeOperation = 'source-over';
-    }
-    function loop(t) { if (!run || !seen) { raf = 0; return; } draw(t); raf = requestAnimationFrame(loop); }
-    function go() { if (!raf && run && seen && !still) { raf = requestAnimationFrame(loop); } }
-    size(); draw(0);
-    window.addEventListener('resize', function () { size(); draw(performance.now()); });
-    document.addEventListener('visibilitychange', function () { run = !document.hidden; go(); });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { seen = es[0].isIntersecting; go(); }).observe(cv);
-    }
-    go();
+  function at(l, t, o) {
+    var e = t * t * (3 - 2 * t), mid = H / 2 + (l.y - H / 2) * 0.16;
+    return [x0 + (x1 - x0) * t, l.y + (mid - l.y) * e + o * l.w * (1 - 0.55 * e)];
+  }
+  function paint(ms) {
+    cx.clearRect(0, 0, W, H);
+    lanes.forEach(function (l) {
+      var i, p, g = cx.createLinearGradient(x0, 0, x1, 0);
+      g.addColorStop(0, 'rgba(94,170,172,.04)'); g.addColorStop(0.5, 'rgba(94,170,172,.2)'); g.addColorStop(1, 'rgba(227,194,88,.34)');
+      cx.beginPath();
+      for (i = 0; i <= 40; i += 1) { p = at(l, i / 40, -1.15); cx[i ? 'lineTo' : 'moveTo'](p[0], p[1]); }
+      for (i = 40; i >= 0; i -= 1) { p = at(l, i / 40, 1.15); cx.lineTo(p[0], p[1]); }
+      cx.closePath(); cx.fillStyle = g; cx.fill();
+    });
+    cx.globalCompositeOperation = 'lighter';
+    var small = W < 700;
+    pts.forEach(function (d) {
+      var t = (d.t + ms * 0.000032 * d.v) % 1, p = at(lanes[d.l], t, d.o), r = (small ? 3.4 : 5) + d.s * (small ? 3.2 : 6), k = Math.min(1, t * 9, (1 - t) * 12);
+      cx.globalAlpha = k * (0.5 + 0.5 * d.s); cx.drawImage(glow, p[0] - r, p[1] - r, r * 2, r * 2);
+    });
+    cx.globalAlpha = 1; cx.globalCompositeOperation = 'source-over';
+  }
+  function loop(t) { raf = 0; if (!seen || document.hidden) { return; } paint(t); if (!STILL) { raf = window.requestAnimationFrame(loop); } }
+  function go() { if (!raf) { raf = window.requestAnimationFrame(loop); } }
+  if (cx) {
+    size(); paint(0);
+    window.addEventListener('resize', function () { size(); paint(window.performance.now()); });
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(function () { size(); paint(window.performance.now()); }); }
+    if ('ResizeObserver' in window) { new ResizeObserver(function () { size(); paint(window.performance.now()); }).observe(root.querySelector('.pl-mouth')); }
+    document.addEventListener('visibilitychange', go);
+    if ('IntersectionObserver' in window) { new IntersectionObserver(function (es) { seen = es[0].isIntersecting; if (seen) { go(); } }).observe(cv); } else { seen = true; go(); }
+  }
+  /* the bar follows the reader */
+  if ('IntersectionObserver' in window) {
+    var tabs = all('.sp-tab'), io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { tabs.forEach(function (t) { t.classList.toggle('is-on', t.getAttribute('href') === '#' + en.target.id); }); } });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['pl-coming', 'pl-week', 'pl-due'].forEach(function (x) { io.observe(document.getElementById(x)); });
   }
 })();
 //--></script>

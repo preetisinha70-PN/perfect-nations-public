@@ -1,4 +1,6 @@
-/* Perfect Nations - Additional CSS - v1.17 - 18 December 2026
+/* Perfect Nations - Additional CSS - v1.19 - 29 December 2026
+   v1.19 (29 Dec 2026): section 32, on phones the theme's back-to-top button is a slim gold tab on the right edge, inside the
+   margin of the page, so it no longer covers words or buttons (Preeti Sinha, President and CEO, 29 Dec 2026: "Ok").
    v1.17 (18 Dec 2026): no angle bracket anywhere in this file. v1.15 wrote a Data Room address with a nation in angle
    brackets in two comments; the Live Pages plugin refuses a file holding that character (it could hide markup), so
    since 17 Dec the site kept serving its own copy, v1.14, and the fixes of v1.15 and v1.16 never reached a visitor,
@@ -1750,3 +1752,14 @@ html body:has(#pn-hd),
 html body:has(#pn-ft),
 html body.pn-virtual{display: block !important; height: auto !important; min-height: 0 !important; max-height: none !important;
   align-items: normal !important; justify-content: normal !important; text-align: left !important;}
+/* 32. BACK TO TOP ON PHONES (29 Dec 2026): Astra's button, a slim tab in the page margin. Its own arrow is hidden and a
+   chevron is drawn in ink. Display is left to the theme, which shows and hides the button. */
+@media (max-width: 921px){
+html body #ast-scroll-top{right: 0 !important; left: auto !important; bottom: 30px !important; box-sizing: border-box; width: 16px !important; height: 44px !important;
+  min-width: 0 !important; padding: 0 !important; border-radius: 8px 0 0 8px !important; background: #D4AF37 !important; box-shadow: 0 4px 12px -4px rgba(8,42,48,0.5);}
+html body #ast-scroll-top *{visibility: hidden !important;}
+html body #ast-scroll-top::before{content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: -8px;}
+html body #ast-scroll-top::after{content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -2px 0 0 -4px; box-sizing: content-box;
+  border-top: 2px solid #14110C; border-left: 2px solid #14110C; transform: rotate(45deg);}
+html.pn-in-app body #ast-scroll-top{bottom: calc(84px + env(safe-area-inset-bottom)) !important;}
+}
