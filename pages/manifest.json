@@ -4,7 +4,7 @@
   "pages": {
     "pn-hd": {
       "file": "pages/header.html",
-      "version": "24.14",
+      "version": "24.15",
       "title": "Header (every page)",
       "url": "https://perfectnations.com/"
     },
@@ -16,7 +16,7 @@
     },
     "pn-son": {
       "file": "pages/state-of-nations.html",
-      "version": "13.20",
+      "version": "13.21",
       "title": "State of Nations, the newswire for development finance (kept by the State of Nations Steward): the wire and the Deal Notes from data/state-of-nations.json, then the Concepts column: the Perfect Nations Concepts she has approved, free to read",
       "url": "https://perfectnations.com/state-of-nations/"
     },
@@ -1816,7 +1816,7 @@
     },
     "pn-membership": {
       "file": "pages/membership.html",
-      "version": "3.0",
+      "version": "3.0.1",
       "title": "Joining the Perfect Nations Design Studio: open to everyone, free; everyone who joins is a Co-Designer; 100 Founding Co-Designers by invitation; Principal Designers named by the Chief Designer.",
       "url": "https://perfectnations.com/membership/"
     },
@@ -1876,7 +1876,7 @@
     },
     "pn-enablers": {
       "file": "pages/enablers.html",
-      "version": "2.0",
+      "version": "2.1",
       "title": "Enablers (page 18741), beyond BASE: every development deal that serves no BASE standard directly (governance and budget support, trade and business finance, resilience and recovery, transport and digital), filtered by kind and searchable, and the most active investors. The full record is data/enablers-deals.json. Built by tools/build_enablers.py from the deal index.",
       "url": "https://perfectnations.com/enablers/"
     },

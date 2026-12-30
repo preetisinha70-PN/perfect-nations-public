@@ -1,5 +1,6 @@
 <!-- ===========================================================================
-PERFECT NATIONS - MEMBERSHIP - v3.0 - 2026-12-30
+PERFECT NATIONS - MEMBERSHIP - v3.0.1 - 2026-12-30
+v3.0.1: the rule that clears the spacing of the theme above and below the page is back (v3.0 had dropped it); buttons in sentence case.
 v3.0 (Preeti Sinha, President and CEO, 29 Dec 2026: "I need to make each of the pages ... more eye-catching and attractive in
   design"; "reduce the size of the font and make things a bit more compact, like the home page"): a hundred gold seats for the
   Founding Co-Designers; what a visitor and a Co-Designer open, side by side in one table; the Design Studio in three lists; the
@@ -198,6 +199,15 @@ Ground: Earthrise for the opening and the tiers, ivory paper for the Data Room, 
   #pn-membership .ms-end .ms-ctas{ width:100%; gap:10px; }
 }
 @media (prefers-reduced-motion:reduce){ #pn-membership *{ animation:none !important; transition:none !important; } }
+.elementor-widget-html:has(#pn-membership),.elementor-widget:has(#pn-membership),.elementor-widget-wrap:has(#pn-membership),
+.elementor-container:has(#pn-membership),.elementor-column:has(#pn-membership),.elementor-section:has(#pn-membership),
+.e-con-inner:has(#pn-membership),.e-con:has(#pn-membership),#content:has(#pn-membership),.site-content:has(#pn-membership),.ast-container:has(#pn-membership),
+#primary:has(#pn-membership),.site-main:has(#pn-membership),article:has(#pn-membership),.ast-article-single:has(#pn-membership),.entry-content:has(#pn-membership),.wp-block-html:has(#pn-membership){
+  margin-top:0 !important; margin-bottom:0 !important; padding-top:0 !important; padding-bottom:0 !important; --widgets-spacing:0px !important; row-gap:0 !important;
+}
+article:has(#pn-membership) .entry-header{ display:none !important; }
+#pn-membership h3, #pn-membership h3 a, #pn-membership .ms-g p a{ font-family:var(--hd) !important; letter-spacing:0; }
+#pn-membership .ms-btn{ letter-spacing:0; text-transform:none; white-space:nowrap; }
 </style>
 <div id="pn-membership">
   <section class="ms-hero" aria-labelledby="pnms-h">
