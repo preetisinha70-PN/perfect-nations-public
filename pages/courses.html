@@ -1,5 +1,9 @@
 <!-- ===========================================================================
-PERFECT NATIONS - COURSES (/courses/) - v1.1 - 2026-12-30
+PERFECT NATIONS - COURSES (/courses/) - v2.0 - 2026-12-30
+v2.0 (Preeti Sinha, President and CEO, 30 Dec 2026, of v1.1: "It was only the last design update for the website page
+  that was badly done"): redesigned. The boxes, the pills and fourteen of the fifteen gold buttons are gone: the courses
+  are one ruled list, a row opens its outline; ruled columns for the steps and for institutions; no small capitals. Every
+  size is set for the site's 18 px root, and titles keep their own case (the theme had put them in capitals).
 v1.1 (Preeti Sinha, President and CEO, 30 Dec 2026: "In courses can you reduce font and make sections more compact"):
   every type size smaller, tighter bands; each course is its title, its subtitle and one row (the outline, the price,
   the button), and its summary opens with the outline. No words, prices or data changed.
@@ -8,10 +12,9 @@ v1.0 (Preeti Sinha, President and CEO, 19 Dec 2026: "Courses should also be avai
   app (Courses tab, since 18 Dec 2026), now on perfectnations.com. The page shows every course, its outline, its price
   and its status; places are requested, reserved and paid for in the app (app.perfectnations.com/course/<id>), where
   discount codes and places for institutions already work.
-Bands: 01 the opening (Earthrise) with the flagship course and the flow of capital into the BASE standards; 02 the
-  courses, by track (ivory); 03 how a place works (paper); 04 for institutions (Earthrise); 05 the teacher, the AI
-  notice and the terms (ivory). Her teacher card sits at the foot, not the top ("In the courses take out my profile on
-  the top as the teacher", 19 Dec 2026). The terms are hers (19 Dec 2026): educational and professional development
+Bands: the opening (Earthrise) with the flagship course and the BASE standards; the courses, by track (ivory); how a place
+  works (paper); for institutions (Earthrise); the teacher and the AI notice (ivory), at the foot, not the top ("In the
+  courses take out my profile on the top as the teacher", 19 Dec 2026). The terms, under the prices, are hers (19 Dec 2026): educational and professional development
   courses, no job, certificate or qualification, for education only and not investment advice.
 Data: built from data/courses.json (the public outline: no transcript, quiz or material) by tools/build_courses.py, so
   the whole catalogue is in the page without scripts. On every visit the page then reads public.courses and
@@ -45,224 +48,144 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
 #pn-courses ul,#pn-courses ol{ margin:0; padding:0; list-style:none; }
 #pn-courses a{ text-decoration:none; }
 #pn-courses button{ font:inherit; }
-#pn-courses .pnco-in{ width:100%; max-width:1200px; margin:0 auto; padding:0 clamp(18px,4vw,48px); }
-#pn-courses .pnco-eb{ font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--tc); }
-#pn-courses .pnco-h2{ margin-top:4px; font-family:var(--hd); font-weight:600; font-size:clamp(1.4rem,2vw,1.75rem); line-height:1.05; letter-spacing:-.015em; color:var(--bg2) !important; text-transform:none; }
-#pn-courses .pnco-lead{ margin-top:5px; max-width:110ch; font-size:.95rem; line-height:1.4; color:var(--ink2); }
+/* v2.0. The site's root font size is 18 px and the theme sets headings and buttons in capitals: every size below is
+   chosen for that root, and every heading and button states its own case. Preview with the same (tools/preview_courses.py). */
+#pn-courses h1,#pn-courses h2,#pn-courses h3,#pn-courses button,#pn-courses summary,#pn-courses a{ text-transform:none !important; letter-spacing:0; }
+#pn-courses .pnco-in{ width:100%; max-width:1160px; margin:0 auto; padding:0 clamp(18px,4vw,48px); }
+#pn-courses .pnco-h2{ font-family:var(--hd); font-weight:600; font-size:clamp(1.45rem,2.3vw,1.9rem); line-height:1.05; letter-spacing:-.01em; color:var(--bg2) !important; }
+#pn-courses .pnco-lead{ margin-top:4px; max-width:96ch; font-size:.87rem; line-height:1.45; color:var(--ink2); }
 #pn-courses .pnco-btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:0 18px; border-radius:999px;
-  background:var(--g); color:#082A30 !important; font-family:var(--hd); font-size:.88rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
-  border:1.5px solid var(--g); cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;
+  display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:0 20px; border-radius:999px; white-space:nowrap;
+  background:var(--g); color:#082A30 !important; font-family:var(--hd); font-size:.92rem; font-weight:700; letter-spacing:.02em;
+  border:1.5px solid var(--g); cursor:pointer; transition:background .15s ease, border-color .15s ease;
 }
-#pn-courses .pnco-btn:hover{ transform:translateY(-1px); box-shadow:0 10px 24px -12px rgba(227,194,88,.9); }
-#pn-courses .pnco-btn--line{ background:transparent; color:var(--fg) !important; border-color:rgba(var(--grgb),.75); }
-#pn-courses .pnco-btn--ink{ background:transparent; color:var(--bg2) !important; border-color:var(--bg2); }
-#pn-courses .pnco-btn--sm{ min-height:36px; padding:0 13px; font-size:.8rem; }
+#pn-courses .pnco-btn:hover{ background:#F0D578; border-color:#F0D578; }
+#pn-courses .pnco-link{ display:inline-flex; align-items:center; min-height:42px; color:var(--g) !important; font-family:var(--hd); font-size:.92rem; font-weight:600; letter-spacing:.02em; white-space:nowrap; }
+#pn-courses .pnco-link::after{ content:"\2192"; margin-left:7px; font-family:Arial,sans-serif; font-size:.85em; transition:transform .15s ease; }
+#pn-courses .pnco-link:hover::after{ transform:translateX(3px); }
 #pn-courses a:focus-visible,#pn-courses button:focus-visible,#pn-courses summary:focus-visible{ outline:2px solid var(--g); outline-offset:3px; }
-#pn-courses .pnco-gold{ color:var(--g); }
 
-/* 01 the opening */
+/* the opening: the programme on the left, the open course on the right, the BASE standards along the foot */
 #pn-courses .pnco-top{
-  position:relative; overflow:hidden; color:var(--fg); padding:clamp(20px,3.4vh,34px) 0 0;
-  background:
-    linear-gradient(rgba(245,241,232,.03) 1px, transparent 1px) 0 0/100% 48px,
-    linear-gradient(90deg, rgba(245,241,232,.03) 1px, transparent 1px) 0 0/48px 100%,
-    radial-gradient(55% 70% at 85% 18%, rgba(15,76,92,.95) 0%, transparent 70%),
-    radial-gradient(50% 60% at 6% 96%, rgba(15,76,92,.8) 0%, transparent 70%),
-    linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
-  border-bottom:3px solid var(--g);
+  position:relative; overflow:hidden; color:var(--fg); padding:clamp(24px,4.4vh,46px) 0 0;
+  background:radial-gradient(60% 90% at 88% 10%, #135A6B 0%, transparent 70%), linear-gradient(170deg, var(--bg) 0%, var(--bg2) 100%);
 }
-#pn-courses .pnco-grid{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:18px clamp(24px,4vw,56px); align-items:center; }
-#pn-courses .pnco-top .pnco-eb{ color:var(--fg); display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
-#pn-courses .pnco-pill{ display:inline-flex; align-items:center; gap:7px; padding:4px 11px 3px; border-radius:999px; border:1px solid var(--hair); color:var(--mut); letter-spacing:.2em; }
-#pn-courses h1.pnco-h{ margin-top:8px; font-family:var(--hd); font-weight:600; font-size:clamp(2rem,4vw,3.4rem); line-height:.95; letter-spacing:-.02em; color:var(--fg) !important; text-transform:none; text-wrap:balance; }
-#pn-courses h1.pnco-h em{ font-style:normal; display:block; color:var(--fg); opacity:.72; }
-#pn-courses .pnco-line{ margin-top:9px; max-width:56ch; font-size:1rem; line-height:1.4; color:var(--mut); }
-#pn-courses .pnco-acts{ display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
-#pn-courses .pnco-stats{ display:flex; flex-wrap:wrap; gap:0; margin-top:16px; border-top:1px solid var(--hair); }
-#pn-courses .pnco-stats li{ flex:1 1 0; min-width:92px; padding:8px 12px 0 0; }
-#pn-courses .pnco-stats b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(1.2rem,1.7vw,1.45rem); line-height:1; color:var(--fg); }
-#pn-courses .pnco-stats b.pnco-gold{ color:var(--g); }
-#pn-courses .pnco-stats span{ display:block; margin-top:2px; font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); }
-
-/* the flagship, a card */
-#pn-courses .pnco-flag{
-  position:relative; padding:16px 18px; border-radius:16px; color:var(--fg);
-  background:linear-gradient(160deg, rgba(245,241,232,.11) 0%, rgba(245,241,232,.04) 40%, rgba(8,42,48,.6) 100%);
-  border:1px solid rgba(var(--grgb),.55); box-shadow:0 40px 90px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.08);
-}
-#pn-courses .pnco-flag__k{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--mut); }
-#pn-courses .pnco-dot{ width:7px; height:7px; border-radius:50%; background:#7FD1A8; box-shadow:0 0 0 0 rgba(127,209,168,.7); animation:pncoPulse 2.4s ease-out infinite; }
-@keyframes pncoPulse{ 0%{ box-shadow:0 0 0 0 rgba(127,209,168,.6); } 70%{ box-shadow:0 0 0 9px rgba(127,209,168,0); } 100%{ box-shadow:0 0 0 0 rgba(127,209,168,0); } }
-#pn-courses .pnco-flag__t{ margin-top:5px; font-family:var(--hd); font-weight:600; font-size:clamp(1.25rem,1.7vw,1.5rem); line-height:1.05; color:var(--fg); }
-#pn-courses .pnco-flag__m{ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 14px; margin-top:5px; padding-bottom:7px; border-bottom:1px solid var(--hair); font-size:.88rem; color:var(--mut); }
-#pn-courses .pnco-flag__p{ font-family:var(--hd); font-weight:700; font-size:1.2rem; line-height:1; color:var(--g); }
-#pn-courses .pnco-flag ol{ margin-top:5px; counter-reset:pncof; }
-#pn-courses .pnco-flag li{ display:flex; align-items:baseline; gap:10px; padding:3px 0; font-size:.88rem; line-height:1.25; color:var(--fg); border-bottom:1px dashed rgba(245,241,232,.1); }
-#pn-courses .pnco-flag li:last-child{ border-bottom:0; }
-#pn-courses .pnco-flag li::before{ counter-increment:pncof; content:counter(pncof, decimal-leading-zero); flex:none; width:22px; font-family:var(--hd); font-weight:700; font-size:.76rem; color:var(--dim); }
+#pn-courses .pnco-grid{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.02fr); gap:26px clamp(32px,6vw,84px); align-items:center; }
+#pn-courses h1.pnco-h{ font-family:var(--hd); font-weight:600; font-size:clamp(2.5rem,6vw,4.7rem); line-height:.9; letter-spacing:-.025em; color:var(--fg) !important; }
+#pn-courses h1.pnco-h em{ display:block; font-style:normal; color:inherit; }
+#pn-courses .pnco-line{ margin-top:14px; max-width:44ch; font-size:1rem; line-height:1.42; color:var(--mut); }
+#pn-courses .pnco-by{ margin-top:8px; font-size:.87rem; color:var(--dim); }
+#pn-courses .pnco-acts{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 22px; margin-top:16px; }
+#pn-courses .pnco-flag{ padding-left:clamp(18px,2.4vw,32px); border-left:3px solid var(--g); color:var(--fg); }
+#pn-courses .pnco-flag__k{ display:flex; align-items:center; gap:9px; font-size:.83rem; color:#A9E2C5; }
+#pn-courses .pnco-dot{ flex:none; width:7px; height:7px; border-radius:50%; background:#7FD1A8; }
+#pn-courses .pnco-flag__t{ margin-top:3px; font-family:var(--hd); font-weight:600; font-size:clamp(1.35rem,2.3vw,1.8rem); line-height:1.04; color:var(--fg); }
+#pn-courses .pnco-flag__m{ display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-top:4px; font-size:.87rem; color:var(--mut); }
+#pn-courses .pnco-flag__p{ flex:none; font-family:var(--hd); font-weight:600; font-size:1.35rem; line-height:1; color:var(--g); }
+#pn-courses .pnco-flag ol{ margin-top:9px; border-top:1px solid var(--hair); counter-reset:pncof; }
+#pn-courses .pnco-flag li{ display:flex; align-items:baseline; gap:10px; padding:4px 0; font-size:.85rem; line-height:1.28; color:var(--fg); border-bottom:1px solid rgba(245,241,232,.09); }
+#pn-courses .pnco-flag li::before{ counter-increment:pncof; content:counter(pncof); flex:none; width:14px; font-family:var(--hd); font-weight:600; color:var(--dim); }
 #pn-courses .pnco-flag li span{ flex:1; min-width:0; }
-#pn-courses .pnco-flag li small{ flex:none; font-family:var(--hd); font-size:.76rem; font-weight:600; letter-spacing:.06em; color:var(--dim); }
-#pn-courses .pnco-free{ font-style:normal; display:inline-block; margin-left:6px; padding:1px 7px 0; border-radius:999px; border:1px solid rgba(127,209,168,.7); font-family:var(--hd); font-size:.66rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#A9E2C5; vertical-align:2px; }
-#pn-courses .pnco-flag__acts{ display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:10px; }
-#pn-courses .pnco-flag__acts .pnco-btn{ flex:1 1 auto; }
-#pn-courses .pnco-flag__n{ margin-top:7px; font-size:.8rem; line-height:1.35; color:var(--dim); }
-#pn-courses .pnco-flag__more{ font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--g); }
-#pn-courses .pnco-flag__more::after{ content:" \2192"; font-family:Arial,sans-serif; letter-spacing:0; }
+#pn-courses .pnco-flag li small{ flex:none; font-size:.78rem; color:var(--dim); }
+#pn-courses .pnco-free{ flex:none; font-style:normal; font-size:.78rem; font-weight:600; color:#A9E2C5; }
+#pn-courses .pnco-flag__acts{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; margin-top:12px; }
+#pn-courses .pnco-flow{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 20px; margin-top:clamp(20px,3.6vh,34px); padding:11px 0 13px; border-top:1px solid var(--hair); }
+#pn-courses .pnco-flow p{ font-size:.8rem; line-height:1.4; color:var(--mut); }
+#pn-courses .pnco-base{ display:flex; gap:clamp(10px,1.15vw,16px); }
+#pn-courses .pnco-base li{ display:flex; align-items:center; gap:5px; font-family:var(--hd); font-size:.83rem; font-weight:600; color:var(--fg); }
+#pn-courses .pnco-base svg{ flex:none; width:13px; height:13px; color:var(--g); }
 
-/* the flow: capital into the BASE standards */
-#pn-courses .pnco-flow{ display:grid; grid-template-columns:auto minmax(40px,1fr) auto; align-items:center; gap:6px 14px; margin-top:18px; padding:9px 0 10px; border-top:1px solid var(--hair); }
-#pn-courses .pnco-cap{ padding:4px 11px 3px; border-radius:999px; border:1px solid rgba(245,241,232,.4); font-family:var(--hd); font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--fg); white-space:nowrap; }
-#pn-courses .pnco-run{ position:relative; height:2px; overflow:hidden; background:rgba(245,241,232,.12); }
-#pn-courses .pnco-run::before{ content:""; position:absolute; inset:0 -60px 0 0; background:repeating-linear-gradient(90deg, rgba(245,241,232,.75) 0 14px, transparent 14px 30px); animation:pncoRun 1.6s linear infinite; }
-#pn-courses .pnco-run::after{ content:""; position:absolute; right:0; top:-4px; width:0; height:0; border-left:8px solid rgba(245,241,232,.8); border-top:5px solid transparent; border-bottom:5px solid transparent; }
-@keyframes pncoRun{ from{ transform:translateX(-30px); } to{ transform:translateX(0); } }
-#pn-courses .pnco-base{ display:grid; grid-template-columns:repeat(7,minmax(0,auto)); align-items:end; gap:4px clamp(8px,1.4vw,18px); }
-#pn-courses .pnco-base li{ display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:1px; }
-#pn-courses .pnco-base svg{ width:16px; height:16px; color:var(--g); }
-#pn-courses .pnco-base li:nth-child(1) svg{ width:20px; height:20px; }
-#pn-courses .pnco-base span{ font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--mut); }
-#pn-courses .pnco-flow__c{ grid-column:1 / -1; margin-top:0; font-size:.82rem; color:var(--dim); }
-
-/* 02 the courses */
-#pn-courses .pnco-band{ padding:clamp(22px,3.4vh,34px) 0; }
-#pn-courses .pnco-band--paper{ background:var(--pp); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-#pn-courses .pnco-head{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:10px 24px; }
-#pn-courses .pnco-tabs{ display:flex; flex-wrap:wrap; gap:6px; }
-#pn-courses .pnco-tab{
-  display:inline-flex; align-items:center; gap:6px; min-height:36px; padding:0 12px; border-radius:999px; cursor:pointer;
-  background:var(--pp); border:1px solid var(--line); color:var(--bg2); font-family:var(--hd); font-size:.84rem; font-weight:700; letter-spacing:.04em;
-}
-#pn-courses .pnco-tab i{ font-style:normal; min-width:22px; padding:1px 6px 0; border-radius:999px; background:var(--iv); color:var(--ink2); font-size:.74rem; text-align:center; }
-#pn-courses .pnco-tab[aria-pressed="true"]{ background:var(--bg2); border-color:var(--bg2); color:var(--fg); }
-#pn-courses .pnco-tab[aria-pressed="true"] i{ background:rgba(245,241,232,.14); color:var(--fg); }
-#pn-courses .pnco-list{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:14px; }
-/* compact since v1.1: the title and its subtitle, then one row with the outline, the price and the button; the summary
-   opens with the outline, which then takes the full width of the card */
-#pn-courses .pnco-c{ display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto auto auto 1fr; gap:0 10px; padding:12px 14px; border-radius:12px; background:var(--pp); border:1px solid var(--line); color:var(--ink); scroll-margin-top:110px; transition:border-color .15s ease; }
-#pn-courses .pnco-c:hover{ border-color:rgba(11,61,69,.35); }
-#pn-courses .pnco-c > *{ grid-column:1 / -1; }
-#pn-courses .pnco-c > details.pnco-out{ grid-column:1; grid-row:4; align-self:end; }
-#pn-courses .pnco-c > .pnco-c__f{ grid-column:2; grid-row:4; align-self:end; }
-#pn-courses .pnco-c > details.pnco-out[open]{ grid-column:1 / -1; }
-#pn-courses .pnco-c > details.pnco-out[open] ~ .pnco-c__f{ grid-column:1 / -1; grid-row:5; }
-#pn-courses .pnco-c[hidden]{ display:none; }
-#pn-courses .pnco-c__k{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--tc); }
-#pn-courses .pnco-c__n{ font-size:.8rem; letter-spacing:.06em; color:var(--bg2); }
-#pn-courses .pnco-tag{ padding:1px 7px 0; border-radius:999px; border:1px solid var(--line); color:var(--ink2); letter-spacing:.08em; }
-#pn-courses .pnco-tag--open{ border-color:#1E8E3E; color:#1E6B34; }
-#pn-courses .pnco-c__t{ margin-top:4px; font-family:var(--hd); font-weight:600; font-size:1.18rem; line-height:1.08; color:var(--bg2); }
-#pn-courses .pnco-c__s{ margin-top:1px; font-family:var(--hd); font-size:.9rem; font-weight:600; line-height:1.2; letter-spacing:.01em; color:var(--tc); }
-#pn-courses .pnco-c__d{ margin-top:6px; font-size:.88rem; line-height:1.4; color:var(--ink2); }
-#pn-courses .pnco-c__m{ display:block; font-family:var(--bd); font-size:.8rem; font-weight:400; line-height:1.25; letter-spacing:0; text-transform:none; color:var(--ink2); }
-#pn-courses details.pnco-out{ margin-top:8px; }
-#pn-courses details.pnco-out summary{ cursor:pointer; list-style:none; padding:2px 0; font-family:var(--hd); font-size:.78rem; font-weight:700; line-height:1.25; letter-spacing:.1em; text-transform:uppercase; color:var(--bg2); }
-#pn-courses details.pnco-out summary::-webkit-details-marker{ display:none; }
-#pn-courses details.pnco-out summary b::after{ content:" +"; font-family:Arial,sans-serif; }
-#pn-courses details.pnco-out[open] summary b::after{ content:" \2212"; }
+/* the courses: one ruled list, a prospectus; a row opens its outline */
+#pn-courses .pnco-band{ padding:clamp(24px,4vh,42px) 0; }
+#pn-courses .pnco-band--paper{ background:var(--pp); }
+#pn-courses .pnco-tabs{ display:flex; gap:4px 24px; margin-top:12px; border-bottom:2px solid var(--bg2); }
+#pn-courses .pnco-tab{ flex:none; min-height:40px; margin:0; padding:0; border:0; border-bottom:4px solid transparent; border-radius:0; background:none; box-shadow:none; cursor:pointer; color:var(--ink2); font-family:var(--hd); font-size:.95rem; font-weight:600; line-height:1.2; }
+#pn-courses .pnco-tab i{ margin-left:3px; font-style:normal; font-weight:500; font-size:.83rem; opacity:.75; }
+#pn-courses .pnco-tab:hover,#pn-courses .pnco-tab:focus{ background:none; color:var(--bg2); }
+#pn-courses .pnco-tab[aria-pressed="true"]{ color:var(--bg2); border-bottom-color:var(--bg2); }
+#pn-courses .pnco-tab[hidden],#pn-courses .pnco-c[hidden]{ display:none; }
+#pn-courses .pnco-c{ position:relative; border-bottom:1px solid rgba(11,61,69,.2); scroll-margin-top:110px; }
+#pn-courses .pnco-out summary{ display:grid; grid-template-columns:30px minmax(0,1fr) 262px 84px; align-items:center; gap:0 14px; min-height:58px; padding:8px 158px 8px 0; cursor:pointer; list-style:none; }
+#pn-courses .pnco-out summary::-webkit-details-marker{ display:none; }
+#pn-courses .pnco-out summary:hover .pnco-c__t{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+#pn-courses .pnco-c__n{ font-family:var(--hd); font-weight:600; font-size:.95rem; color:var(--tc); }
+#pn-courses .pnco-c__w{ display:block; min-width:0; }
+#pn-courses h3.pnco-c__t{ display:block; font-family:var(--hd); font-weight:600; font-size:1.16rem; line-height:1.1; color:var(--bg2) !important; }
+#pn-courses .pnco-c__s{ display:block; margin-top:1px; font-size:.85rem; line-height:1.3; color:var(--ink2); }
+#pn-courses .pnco-c__m{ font-size:.83rem; line-height:1.35; color:var(--ink2); }
+#pn-courses .pnco-c__m b{ font-weight:600; color:var(--bg2); white-space:nowrap; }
+#pn-courses .pnco-c__m b::after{ content:" +"; font-family:Arial,sans-serif; }
+#pn-courses .pnco-out[open] .pnco-c__m b::after{ content:" \2212"; }
+#pn-courses .pnco-c__p{ font-family:var(--hd); font-weight:600; font-size:1.16rem; line-height:1.1; color:var(--gd); text-align:right; white-space:nowrap; }
+#pn-courses .pnco-go{ position:absolute; right:0; top:10px; display:flex; align-items:center; justify-content:center; width:138px; min-height:38px; border:1.5px solid rgba(11,61,69,.4); border-radius:999px; color:var(--bg2) !important; font-family:var(--hd); font-size:.86rem; font-weight:600; letter-spacing:.02em; white-space:nowrap; transition:border-color .15s ease, background .15s ease; }
+#pn-courses .pnco-go:hover{ border-color:var(--bg2); background:var(--pp); }
+#pn-courses .pnco-c--open .pnco-go{ background:var(--g); border-color:var(--g); color:#082A30 !important; font-weight:700; }
+#pn-courses .pnco-tag{ color:#1E6B34; font-weight:600; white-space:nowrap; }
+#pn-courses .pnco-in2{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:4px clamp(24px,4vw,56px); padding:2px 0 18px 44px; }
+#pn-courses .pnco-c__d{ grid-column:1 / -1; max-width:86ch; font-size:.9rem; line-height:1.45; color:var(--ink); }
 #pn-courses .pnco-ls{ margin-top:6px; counter-reset:pncol; }
-#pn-courses .pnco-ls li{ position:relative; padding:4px 0 4px 24px; border-bottom:1px dashed var(--line); }
-#pn-courses .pnco-ls li::before{ counter-increment:pncol; content:counter(pncol, decimal-leading-zero); position:absolute; left:0; top:5px; font-family:var(--hd); font-weight:700; font-size:.74rem; color:var(--tc); }
-#pn-courses .pnco-ls b{ display:block; font-weight:600; font-size:.88rem; line-height:1.25; color:var(--ink); }
-#pn-courses .pnco-ls small{ display:block; margin-top:1px; font-size:.8rem; line-height:1.3; color:var(--ink2); }
-#pn-courses .pnco-sub{ margin-top:8px; font-family:var(--hd); font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--tc); }
-#pn-courses .pnco-oc{ margin-top:4px; }
-#pn-courses .pnco-oc li{ position:relative; padding:2px 0 2px 16px; font-size:.86rem; line-height:1.3; color:var(--ink); }
-#pn-courses .pnco-oc li::before{ content:""; position:absolute; left:2px; top:.62em; width:7px; height:7px; border-radius:2px; background:var(--bg2); transform:rotate(45deg); }
-#pn-courses .pnco-aud{ display:flex; flex-wrap:wrap; gap:4px; margin-top:4px; }
-#pn-courses .pnco-aud li{ padding:2px 8px 1px; border-radius:999px; background:var(--iv); font-size:.78rem; color:var(--ink2); }
-#pn-courses .pnco-c__f{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px; }
-#pn-courses .pnco-c__p{ font-family:var(--hd); font-weight:700; font-size:1.12rem; line-height:1; color:var(--gd); }
-#pn-courses .pnco-c__p small{ display:block; margin-top:1px; font-family:var(--bd); font-size:.72rem; font-weight:400; color:var(--ink2); }
-#pn-courses .pnco-c--open{ background:linear-gradient(170deg, var(--bg2) 0%, var(--bg) 100%); border-color:rgba(var(--grgb),.55); color:var(--fg); }
-#pn-courses .pnco-c--open .pnco-c__k{ color:var(--g); }
-#pn-courses .pnco-c--open .pnco-c__n{ color:var(--fg); }
-#pn-courses .pnco-c--open .pnco-tag--open{ border-color:#7FD1A8; color:#A9E2C5; }
-#pn-courses .pnco-c--open .pnco-c__t{ color:var(--fg); }
-#pn-courses .pnco-c--open .pnco-c__s{ color:var(--g); }
-#pn-courses .pnco-c--open .pnco-c__d,#pn-courses .pnco-c--open .pnco-c__m{ color:var(--mut); }
-#pn-courses .pnco-c--open details.pnco-out summary{ color:var(--fg); }
-#pn-courses .pnco-c--open .pnco-ls li{ border-bottom-color:var(--hair); }
-#pn-courses .pnco-c--open .pnco-ls li::before,#pn-courses .pnco-c--open .pnco-sub{ color:var(--g); }
-#pn-courses .pnco-c--open .pnco-ls b,#pn-courses .pnco-c--open .pnco-oc li{ color:var(--fg); }
-#pn-courses .pnco-c--open .pnco-ls small{ color:var(--dim); }
-#pn-courses .pnco-c--open .pnco-oc li::before{ background:var(--fg); }
-#pn-courses .pnco-c--open .pnco-aud li{ background:rgba(245,241,232,.1); color:var(--mut); }
-#pn-courses .pnco-c--open .pnco-c__p{ color:var(--g); }
-#pn-courses .pnco-c--open .pnco-c__p small{ color:var(--dim); }
-#pn-courses .pnco-terms{ margin-top:10px; font-size:.8rem; line-height:1.4; color:var(--ink2); }
+#pn-courses .pnco-ls li{ position:relative; padding:5px 0 5px 22px; border-top:1px solid var(--line); }
+#pn-courses .pnco-ls li::before{ counter-increment:pncol; content:counter(pncol); position:absolute; left:0; top:5px; font-family:var(--hd); font-weight:600; font-size:.87rem; color:var(--tc); }
+#pn-courses .pnco-ls b{ display:block; font-weight:600; font-size:.87rem; line-height:1.3; color:var(--ink); }
+#pn-courses .pnco-ls small{ display:block; font-size:.8rem; line-height:1.35; color:var(--ink2); }
+#pn-courses .pnco-sub{ margin-top:10px; font-family:var(--hd); font-size:.95rem; font-weight:600; color:var(--bg2); }
+#pn-courses .pnco-oc li{ position:relative; padding:2px 0 2px 14px; font-size:.83rem; line-height:1.35; color:var(--ink); }
+#pn-courses .pnco-oc li::before{ content:""; position:absolute; left:0; top:.68em; width:6px; height:1.5px; background:var(--tc); }
+#pn-courses .pnco-aud{ font-size:.83rem; line-height:1.4; color:var(--ink); }
+#pn-courses .pnco-terms{ margin-top:11px; font-size:.78rem; line-height:1.45; color:var(--ink2); }
 
-/* 03 how a place works */
-#pn-courses .pnco-steps{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-top:12px; counter-reset:pncos; }
-#pn-courses .pnco-steps li{ position:relative; padding:11px 13px 11px 42px; border-radius:12px; background:var(--iv); border:1px solid var(--line); }
-#pn-courses .pnco-steps li::before{ counter-increment:pncos; content:"0" counter(pncos); position:absolute; left:13px; top:11px; font-family:var(--hd); font-weight:700; font-size:1.05rem; line-height:1.15; color:var(--tc); }
-#pn-courses .pnco-steps b{ display:block; margin-top:0; font-family:var(--hd); font-weight:600; font-size:1.05rem; line-height:1.15; color:var(--bg2); }
-#pn-courses .pnco-steps p{ margin-top:2px; color:var(--ink2); font-size:.86rem; line-height:1.35; }
-#pn-courses .pnco-each{ display:flex; flex-wrap:wrap; gap:5px; margin-top:10px; }
-#pn-courses .pnco-each li{ display:inline-flex; align-items:center; gap:5px; padding:4px 10px 3px; border-radius:999px; background:var(--bg2); color:var(--fg); font-family:var(--hd); font-size:.8rem; font-weight:600; letter-spacing:.02em; }
-#pn-courses .pnco-each svg{ width:13px; height:13px; color:var(--fg); opacity:.85; }
+/* how a place works, and institutions: ruled columns, no boxes */
+#pn-courses .pnco-steps,#pn-courses .pnco-ways{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px clamp(18px,2.4vw,34px); margin-top:14px; counter-reset:pncos; }
+#pn-courses .pnco-ways{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+#pn-courses .pnco-steps li,#pn-courses .pnco-way{ padding-top:9px; border-top:2px solid var(--bg2); }
+#pn-courses .pnco-steps b,#pn-courses .pnco-way b{ display:block; font-family:var(--hd); font-weight:600; font-size:1.1rem; line-height:1.15; color:var(--bg2); }
+#pn-courses .pnco-steps b::before{ counter-increment:pncos; content:counter(pncos); margin-right:9px; color:var(--tc); }
+#pn-courses .pnco-steps p,#pn-courses .pnco-way p{ margin-top:3px; font-size:.85rem; line-height:1.42; color:var(--ink2); }
+#pn-courses .pnco-each{ margin-top:14px; font-size:.87rem; line-height:1.45; color:var(--ink); }
+#pn-courses .pnco-inst{ padding:clamp(24px,4vh,42px) 0; color:var(--fg); background:linear-gradient(170deg, var(--bg2) 0%, var(--bg) 100%); }
+#pn-courses .pnco-inst .pnco-h2,#pn-courses .pnco-way b{ color:var(--fg) !important; }
+#pn-courses .pnco-inst .pnco-lead,#pn-courses .pnco-way p{ color:var(--mut); }
+#pn-courses .pnco-way{ border-top-color:rgba(245,241,232,.45); }
 
-/* 04 institutions */
-#pn-courses .pnco-inst{ padding:clamp(22px,3.4vh,34px) 0; color:var(--fg); background:linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%); border-top:3px solid var(--g); }
-#pn-courses .pnco-inst .pnco-eb{ color:var(--mut); }
-#pn-courses .pnco-inst .pnco-h2{ color:var(--fg) !important; }
-#pn-courses .pnco-inst .pnco-lead{ color:var(--mut); }
-#pn-courses .pnco-ways{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:12px; }
-#pn-courses .pnco-way{ position:relative; padding:12px 14px 12px 48px; border-radius:12px; border:1px solid var(--hair); background:rgba(245,241,232,.05); }
-#pn-courses .pnco-way svg{ position:absolute; left:14px; top:12px; width:23px; height:23px; color:var(--fg); opacity:.9; }
-#pn-courses .pnco-way b{ display:block; margin-top:0; font-family:var(--hd); font-weight:600; font-size:1.12rem; line-height:1.15; color:var(--fg); }
-#pn-courses .pnco-way p{ margin-top:2px; color:var(--mut); font-size:.88rem; line-height:1.38; }
-#pn-courses .pnco-who{ display:flex; flex-wrap:wrap; gap:5px; margin-top:10px; }
-#pn-courses .pnco-who li{ padding:4px 10px 3px; border-radius:999px; border:1px solid var(--hair); background:rgba(245,241,232,.05); font-family:var(--hd); font-size:.8rem; font-weight:600; letter-spacing:.02em; color:var(--fg); }
-
-/* 05 the teacher */
-#pn-courses .pnco-me{ display:grid; grid-template-columns:auto minmax(0,1fr); gap:clamp(14px,2vw,26px); align-items:center; }
-#pn-courses .pnco-me__ph{ width:112px; aspect-ratio:1; border-radius:50%; overflow:hidden; background:var(--bg2); border:3px solid var(--pp); box-shadow:0 0 0 1px var(--line), 0 20px 40px -24px rgba(8,42,48,.6); }
+/* the teacher */
+#pn-courses .pnco-me{ display:flow-root; }
+#pn-courses .pnco-me__ph{ float:left; width:118px; aspect-ratio:1; margin-right:26px; border-radius:50%; overflow:hidden; background:var(--bg2); }
 #pn-courses .pnco-me__ph img{ display:block; width:100%; height:100%; object-fit:cover; filter:grayscale(1); }
-#pn-courses .pnco-me__n{ margin-top:2px; font-family:var(--hd); font-weight:600; font-size:clamp(1.35rem,1.9vw,1.65rem); line-height:1; color:var(--bg2); }
-#pn-courses .pnco-me__r{ margin-top:1px; font-family:var(--hd); font-size:.92rem; font-weight:600; color:var(--tc); }
-#pn-courses .pnco-me__b{ margin-top:5px; max-width:none; font-size:.93rem; line-height:1.45; color:var(--ink); text-align:justify; hyphens:auto; }
-#pn-courses .pnco-fine{ margin-top:12px; padding-top:9px; border-top:1px solid var(--line); display:grid; gap:3px; }
-#pn-courses .pnco-fine p{ font-size:.8rem; line-height:1.4; color:var(--ink2); }
+#pn-courses .pnco-me__r{ margin-top:2px; font-size:.87rem; color:var(--tc); }
+#pn-courses .pnco-me__b{ display:flow-root; margin-top:5px; font-size:.9rem; line-height:1.48; color:var(--ink); }
+#pn-courses .pnco-fine{ margin-top:12px; font-size:.78rem; line-height:1.45; color:var(--ink2); }
 
-@media (max-width:1020px){
-  #pn-courses .pnco-list{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media (max-width:1000px){
+  #pn-courses .pnco-out summary{ grid-template-columns:26px minmax(0,1fr) 84px; }
+  #pn-courses .pnco-c__m{ grid-column:2; grid-row:2; }
+  #pn-courses .pnco-c__p{ grid-column:3; grid-row:1; }
+  #pn-courses .pnco-in2{ padding-left:40px; }
   #pn-courses .pnco-steps{ grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
-@media (max-width:900px){
-  #pn-courses .pnco-grid{ grid-template-columns:1fr; }
-  #pn-courses .pnco-ways{ grid-template-columns:1fr; gap:8px; }
-  #pn-courses .pnco-flow{ grid-template-columns:auto minmax(30px,1fr); }
-  #pn-courses .pnco-base{ grid-column:1 / -1; grid-template-columns:repeat(7,minmax(0,1fr)); }
-}
-@media (max-width:640px){
-  #pn-courses .pnco-list{ grid-template-columns:1fr; gap:8px; }
-  #pn-courses .pnco-steps{ grid-template-columns:1fr; gap:7px; }
-  #pn-courses .pnco-c{ padding:10px 12px; }
-  #pn-courses .pnco-c__t{ font-size:1.12rem; }
-  #pn-courses .pnco-flag{ padding:13px 14px; }
-  #pn-courses .pnco-top .pnco-eb{ gap:6px 8px; font-size:.68rem; letter-spacing:.1em; }
-  #pn-courses .pnco-pill{ padding:3px 8px 2px; letter-spacing:.06em; }
-  #pn-courses .pnco-flag__acts{ gap:8px 12px; }
-  #pn-courses .pnco-flag__acts .pnco-btn{ padding:0 12px; font-size:.82rem; letter-spacing:.04em; }
-  #pn-courses .pnco-flag__more{ letter-spacing:.06em; }
-  #pn-courses .pnco-flag ol{ display:none; } /* the same lessons open under The outline */
-  #pn-courses .pnco-flag__n{ margin-top:6px; }
-  #pn-courses .pnco-tabs{ flex-wrap:nowrap; overflow-x:auto; max-width:100vw; margin:0 calc(-1 * clamp(18px,4vw,48px)); padding:0 clamp(18px,4vw,48px) 4px; scrollbar-width:none; }
-  #pn-courses .pnco-tabs::-webkit-scrollbar{ display:none; }
-  #pn-courses .pnco-tab{ flex:none; }
-  #pn-courses .pnco-acts .pnco-btn{ flex:1 1 auto; padding:0 12px; font-size:.82rem; letter-spacing:.05em; }
-  #pn-courses .pnco-stats li{ min-width:0; padding-right:8px; }
+@media (max-width:760px){
+  #pn-courses .pnco-grid{ grid-template-columns:1fr; gap:20px; }
+  #pn-courses .pnco-flag{ padding:14px 0 0; border-left:0; border-top:3px solid var(--g); }
+  #pn-courses .pnco-flag ol{ display:none; } /* the same lessons open in the list, under Outline */
   #pn-courses .pnco-flow{ margin-top:14px; }
-  #pn-courses .pnco-base{ gap:4px 3px; grid-template-columns:repeat(7,auto); justify-content:space-between; }
-  #pn-courses .pnco-base span{ font-size:.62rem; letter-spacing:0; }
-  #pn-courses .pnco-me{ display:flow-root; }
-  #pn-courses .pnco-me__ph{ float:left; width:68px; margin:0 12px 4px 0; border-width:2px; }
-  #pn-courses .pnco-me__b{ clear:left; padding-top:4px; text-align:left; }
+  #pn-courses .pnco-base{ flex-wrap:wrap; gap:3px 14px; }
+  #pn-courses .pnco-tabs{ gap:18px; overflow-x:auto; scrollbar-width:none; }
+  #pn-courses .pnco-tabs::-webkit-scrollbar{ display:none; }
+  /* a row: the course on the left, its price over its button on the right */
+  #pn-courses .pnco-out summary{ grid-template-columns:20px minmax(0,1fr); gap:0 6px; align-items:start; min-height:82px; padding:10px 108px 10px 0; }
+  #pn-courses .pnco-c__n{ line-height:1.3; }
+  #pn-courses h3.pnco-c__t{ font-size:1.08rem; }
+  #pn-courses .pnco-c__s,#pn-courses .pnco-c__m{ font-size:.8rem; }
+  #pn-courses .pnco-c__p{ position:absolute; right:0; top:11px; width:98px; text-align:center; font-size:1.05rem; }
+  #pn-courses .pnco-go{ top:35px; width:98px; min-height:36px; font-size:.83rem; }
+  #pn-courses .pnco-c:not(.pnco-c--open) .pnco-go span{ display:none; }
+  #pn-courses .pnco-in2{ grid-template-columns:1fr; padding:0 0 14px 26px; }
+  #pn-courses .pnco-steps,#pn-courses .pnco-ways{ grid-template-columns:1fr; gap:11px; margin-top:11px; }
+  #pn-courses .pnco-steps li,#pn-courses .pnco-way{ padding-top:7px; border-top-width:1px; }
+  #pn-courses .pnco-me__ph{ width:66px; margin-right:14px; }
+  #pn-courses .pnco-me__b{ clear:left; padding-top:7px; }
 }
 @media (prefers-reduced-motion:reduce){
-  #pn-courses .pnco-btn, #pn-courses .pnco-c{ transition:none; }
-  #pn-courses .pnco-run::before, #pn-courses .pnco-dot{ animation:none; }
+  #pn-courses .pnco-btn,#pn-courses .pnco-go,#pn-courses .pnco-link::after{ transition:none; }
 }
 </style>
 
@@ -272,26 +195,20 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     <div class="pnco-in">
       <div class="pnco-grid">
         <div>
-          <p class="pnco-eb">Perfect Nations&reg; Courses <span class="pnco-pill">Taught by Preeti Sinha</span></p>
           <h1 class="pnco-h" id="pnco-h">Making Capital <em>Do Good.</em></h1>
-          <p class="pnco-line">Courses in impact investing and innovative development finance, built on the real terms of real deals. For universities, foundations, banks and governments.</p>
+          <p class="pnco-line">Courses in impact investing and innovative development finance, built on the real terms of real deals.</p>
+          <p class="pnco-by">Taught by Preeti Sinha. <span id="pncoStats">15 courses, 93 lessons, from US$&nbsp;195</span>.</p>
           <div class="pnco-acts">
-            <a class="pnco-btn" href="#pnco-all">See the courses</a>
-            <a class="pnco-btn pnco-btn--line" href="#pnco-inst">Places for institutions</a>
+            <a class="pnco-link" href="#pnco-all">See the courses</a>
+            <a class="pnco-link" href="#pnco-inst">Places for institutions</a>
           </div>
-          <ul class="pnco-stats" id="pncoStats">
-            <li><b data-k="courses">15</b><span>Courses</span></li>
-            <li><b data-k="lessons">93</b><span>Lessons</span></li>
-            <li><b data-k="tracks">3</b><span>Tracks</span></li>
-            <li><b class="pnco-gold" data-k="from">US$&nbsp;195</b><span>From</span></li>
-          </ul>
         </div>
         <div class="pnco-flag" id="pncoFlag" aria-live="polite">
           <p class="pnco-flag__k"><i class="pnco-dot"></i>Open now &middot; The flagship course</p>
           <p class="pnco-flag__t">Innovative Development Finance Instruments</p>
           <p class="pnco-flag__m"><span>9 lessons &middot; 50 minutes &middot; Intermediate</span><b class="pnco-flag__p">US$&nbsp;295</b></p>
           <ol>
-            <li><span>What is innovative financing for development?<em class="pnco-free">Free</em></span><small>8 min</small></li>
+            <li><span>What is innovative financing for development?</span><em class="pnco-free">Free</em><small>8 min</small></li>
             <li><span>Social and development impact bonds</span><small>5 min</small></li>
             <li><span>Case studies: Educate Girls and Quality Education India</span><small>5 min</small></li>
             <li><span>Outcome bonds in the capital markets</span><small>6 min</small></li>
@@ -301,415 +218,398 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
             <li><span>Blended finance and impact investment funds</span><small>5 min</small></li>
             <li><span>Structure your own instrument</span><small>5 min</small></li>
           </ol>
-          <div class="pnco-flag__acts"><a class="pnco-btn" href="https://app.perfectnations.com/course/innovative-instruments" target="_blank" rel="noopener">Start the free first lesson</a><a class="pnco-flag__more" href="#course-innovative-instruments">The outline</a></div>
-          <p class="pnco-flag__n">The first lesson is free for members. Joining Perfect Nations is free.</p>
+          <div class="pnco-flag__acts"><a class="pnco-btn" href="https://app.perfectnations.com/course/innovative-instruments" target="_blank" rel="noopener">Start the free first lesson</a><a class="pnco-link" href="#course-innovative-instruments">The outline</a></div>
         </div>
       </div>
-
-      <div class="pnco-flow" aria-label="Every course reads capital through the seven BASE standards">
-        <span class="pnco-cap">Capital</span>
-        <span class="pnco-run" aria-hidden="true"></span>
+      <div class="pnco-flow">
+        <p>Every course reads capital through the BASE standards: the Basic Standards for Everyone.</p>
         <ul class="pnco-base">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Food</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Water</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Shelter</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Energy</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Education</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Health</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><span>Livelihood</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Food</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Water</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Shelter</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Energy</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Education</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Health</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>Livelihood</li>
         </ul>
-        <p class="pnco-flow__c">Every course reads capital through the BASE standards: the Basic Standards for Everyone.</p>
       </div>
     </div>
   </section>
 
   <section class="pnco-band" id="pnco-all" aria-labelledby="pnco-h2a">
     <div class="pnco-in">
-      <div class="pnco-head">
-        <div>
-          <p class="pnco-eb">02 &middot; The courses</p>
-          <h2 class="pnco-h2" id="pnco-h2a">Every outline, open to all.</h2>
-          <p class="pnco-lead" id="pncoOpen">One course is open now; the others are being written, one at a time. Reserve a place in any of them today.</p>
-        </div>
-        <div class="pnco-tabs" id="pncoTabs" role="group" aria-label="Show the courses of one track">
+      <h2 class="pnco-h2" id="pnco-h2a">Every outline, open to all.</h2>
+      <p class="pnco-lead" id="pncoOpen">One course is open now; the others are being written, one at a time. Reserve a place in any of them today.</p>
+      <div class="pnco-tabs" id="pncoTabs" role="group" aria-label="Show the courses of one track">
           <button type="button" class="pnco-tab" data-track="all" aria-pressed="true">All <i>15</i></button>
           <button type="button" class="pnco-tab" data-track="foundations" aria-pressed="false">Foundations <i>3</i></button>
           <button type="button" class="pnco-tab" data-track="instruments" aria-pressed="false">The instruments, in depth <i>8</i></button>
           <button type="button" class="pnco-tab" data-track="institutions" aria-pressed="false">For institutions <i>4</i></button>
-        </div>
       </div>
       <div class="pnco-list" id="pncoList">
         <article class="pnco-c" id="course-making-capital-do-good" data-track="foundations">
-          <p class="pnco-c__k"><span class="pnco-c__n">01</span><span>Introductory</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Making Capital Do Good: The Foundations</h3>
-          <p class="pnco-c__s">How capital reaches schools, clinics, power and water</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">Where the money for schools, clinics, power and water comes from, who lends it, on what terms, and why so much of it arrives late or never arrives at all.</p>
-            <ol class="pnco-ls">
-              <li><b>The map of development finance</b><small>Multilateral and regional development banks, bilateral agencies, development finance institutions and private capital, and what each one does.</small></li>
-              <li><b>How a nation borrows</b><small>Sovereign loans, grants and bonds; concessional and commercial terms; what keeps debt sustainable.</small></li>
-              <li><b>Lending to companies</b><small>How development finance institutions lend to and invest in companies, banks and funds.</small></li>
-              <li><b>From appraisal to results</b><small>The project cycle: identification, appraisal, approval, disbursement, supervision and evaluation.</small></li>
-              <li><b>Bringing private capital in</b><small>Co-financing, syndications, and why private capital follows public capital.</small></li>
-              <li><b>Reading the deal flow</b><small>Using the Perfect Nations deal database to follow what is financed, where, and for which BASE standard.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Map the institutions that finance development, from the World Bank and regional development banks to bilateral agencies and private lenders</li><li>Read the terms of a sovereign loan: price, tenor, grace period and conditions</li><li>Tell concessional finance from commercial finance, and know when each fits</li><li>Follow a project from appraisal to disbursement to results</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>University students and faculty</li><li>New staff at foundations and banks</li><li>Government officials</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">1</span><span class="pnco-c__w"><h3 class="pnco-c__t">Making Capital Do Good: The Foundations</h3><span class="pnco-c__s">How capital reaches schools, clinics, power and water</span></span><span class="pnco-c__m">Introductory &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">Where the money for schools, clinics, power and water comes from, who lends it, on what terms, and why so much of it arrives late or never arrives at all.</p>
+              <ol class="pnco-ls">
+                <li><b>The map of development finance</b><small>Multilateral and regional development banks, bilateral agencies, development finance institutions and private capital, and what each one does.</small></li>
+                <li><b>How a nation borrows</b><small>Sovereign loans, grants and bonds; concessional and commercial terms; what keeps debt sustainable.</small></li>
+                <li><b>Lending to companies</b><small>How development finance institutions lend to and invest in companies, banks and funds.</small></li>
+                <li><b>From appraisal to results</b><small>The project cycle: identification, appraisal, approval, disbursement, supervision and evaluation.</small></li>
+                <li><b>Bringing private capital in</b><small>Co-financing, syndications, and why private capital follows public capital.</small></li>
+                <li><b>Reading the deal flow</b><small>Using the Perfect Nations deal database to follow what is financed, where, and for which BASE standard.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Map the institutions that finance development, from the World Bank and regional development banks to bilateral agencies and private lenders</li><li>Read the terms of a sovereign loan: price, tenor, grace period and conditions</li><li>Tell concessional finance from commercial finance, and know when each fits</li><li>Follow a project from appraisal to disbursement to results</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">University students and faculty &#183; New staff at foundations and banks &#183; Government officials</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;195<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/making-capital-do-good" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/making-capital-do-good" target="_blank" rel="noopener" aria-label="Reserve a place: Making Capital Do Good: The Foundations">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-impact-investing" data-track="foundations">
-          <p class="pnco-c__k"><span class="pnco-c__n">02</span><span>Introductory</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Impact Investing</h3>
-          <p class="pnco-c__s">From grants to investments</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How investors seek a financial return and a measured social or environmental result at the same time, and what separates impact investing from philanthropy and from ordinary investing.</p>
-            <ol class="pnco-ls">
-              <li><b>The spectrum of capital</b><small>Grants, recoverable grants, concessional loans, impact-first and finance-first investments.</small></li>
-              <li><b>Intention, additionality and measurement</b><small>The three tests that separate impact investing from ordinary investing.</small></li>
-              <li><b>Measuring impact in practice</b><small>Indicators, baselines, counterfactuals and the frameworks investors use.</small></li>
-              <li><b>Asset classes for impact</b><small>Private debt, private equity, funds and bonds, and what each can do.</small></li>
-              <li><b>Avoiding impact washing</b><small>How to read an impact report critically, and the questions to ask.</small></li>
-              <li><b>Your impact thesis</b><small>From a problem you care about to an investment strategy you can defend.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Place any investment on the spectrum of capital, from grants to commercial investment</li><li>Judge intention, additionality and measurement in an impact claim</li><li>Use established frameworks such as IRIS+ to measure impact</li><li>Write a first impact thesis</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>University students and faculty</li><li>Foundation staff and trustees</li><li>Wealth and asset managers</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">2</span><span class="pnco-c__w"><h3 class="pnco-c__t">Impact Investing</h3><span class="pnco-c__s">From grants to investments</span></span><span class="pnco-c__m">Introductory &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How investors seek a financial return and a measured social or environmental result at the same time, and what separates impact investing from philanthropy and from ordinary investing.</p>
+              <ol class="pnco-ls">
+                <li><b>The spectrum of capital</b><small>Grants, recoverable grants, concessional loans, impact-first and finance-first investments.</small></li>
+                <li><b>Intention, additionality and measurement</b><small>The three tests that separate impact investing from ordinary investing.</small></li>
+                <li><b>Measuring impact in practice</b><small>Indicators, baselines, counterfactuals and the frameworks investors use.</small></li>
+                <li><b>Asset classes for impact</b><small>Private debt, private equity, funds and bonds, and what each can do.</small></li>
+                <li><b>Avoiding impact washing</b><small>How to read an impact report critically, and the questions to ask.</small></li>
+                <li><b>Your impact thesis</b><small>From a problem you care about to an investment strategy you can defend.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Place any investment on the spectrum of capital, from grants to commercial investment</li><li>Judge intention, additionality and measurement in an impact claim</li><li>Use established frameworks such as IRIS+ to measure impact</li><li>Write a first impact thesis</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">University students and faculty &#183; Foundation staff and trustees &#183; Wealth and asset managers</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;195<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/impact-investing" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/impact-investing" target="_blank" rel="noopener" aria-label="Reserve a place: Impact Investing">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c pnco-c--open" id="course-innovative-instruments" data-track="foundations">
-          <p class="pnco-c__k"><span class="pnco-c__n">03</span><span>Intermediate</span><span class="pnco-tag pnco-tag--open">Open now</span></p>
-          <h3 class="pnco-c__t">Innovative Development Finance Instruments</h3>
-          <p class="pnco-c__s">The flagship course of Making Capital Do Good</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">9 lessons &middot; 50 minutes &middot; first lesson free</span></summary>
-            <p class="pnco-c__d">Nine lessons on innovative financing for development: what it is, impact bonds, outcome bonds, social and sustainability-linked bonds, front-loading, guarantees, outcomes funds, blended finance and impact funds, each with its real terms.</p>
-            <ol class="pnco-ls">
-              <li><b>What is innovative financing for development?</b><small>Who pays, when, and for what: why innovative finance matters now, the three building blocks of every instrument, and the BASE standards as the lens.</small></li>
-              <li><b>Social and development impact bonds</b><small>How a social impact bond works, how a development impact bond differs, the five parties to every deal, and who carries the risk.</small></li>
-              <li><b>Case studies: Educate Girls and Quality Education India</b><small>Two Indian education impact bonds, with their real terms: investors carried the risk, and outcome funders paid only for learning an independent evaluator verified.</small></li>
-              <li><b>Outcome bonds in the capital markets</b><small>How a top-rated issuer protects investors&#8217; principal while their return depends on a verified result: the UNICEF bond, the Rhino Bond, the Amazon and Ghana.</small></li>
-              <li><b>Social bonds</b><small>Bonds whose proceeds are committed to social projects: ICMA&#8217;s four core components, and the Financing for Healthier Lives bond, where Sida&#8217;s first-loss guarantee brought in Swedish pension money.</small></li>
-              <li><b>Sustainability-linked bonds</b><small>Bonds for any purpose whose coupon depends on targets: ICMA&#8217;s five components, Enel 2019, Suzano 2021, and an imaginary toy maker&#8217;s bond for children.</small></li>
-              <li><b>Front-loading and guarantees: IFFIm, IFFEd and the Education Outcomes Fund</b><small>Three facilities that bring money forward, multiply it, and pay for results: IFFIm&#8217;s vaccine bonds, IFFEd&#8217;s education guarantees, and the Education Outcomes Fund in Sierra Leone.</small></li>
-              <li><b>Blended finance and impact investment funds</b><small>The capital stack: how grants, guarantees and first-loss capital draw in commercial money, and how impact investment funds earn returns from enterprises that do good.</small></li>
-              <li><b>Structure your own instrument</b><small>Five questions that turn a problem into an instrument, and a one-page term sheet to share with the Community.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Explain what innovative financing for development is, and the three building blocks of every instrument</li><li>Explain how impact bonds, outcome bonds, social and sustainability-linked bonds, guarantees and blended finance work, with real term sheets</li><li>Name the parties in each structure and what each one risks</li><li>Judge which instrument fits a given problem of timing, results or risk, using the BASE standards as the lens</li><li>Sketch a one-page term sheet for an instrument of your own</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>University students and faculty</li><li>Foundations moving into impact investing</li><li>Banks and issuers</li><li>Government officials</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">3</span><span class="pnco-c__w"><h3 class="pnco-c__t">Innovative Development Finance Instruments</h3><span class="pnco-c__s">The flagship course of Making Capital Do Good</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 9 lessons &middot; 50 minutes &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">Nine lessons on innovative financing for development: what it is, impact bonds, outcome bonds, social and sustainability-linked bonds, front-loading, guarantees, outcomes funds, blended finance and impact funds, each with its real terms.</p>
+              <ol class="pnco-ls">
+                <li><b>What is innovative financing for development?</b><small>Who pays, when, and for what: why innovative finance matters now, the three building blocks of every instrument, and the BASE standards as the lens.</small></li>
+                <li><b>Social and development impact bonds</b><small>How a social impact bond works, how a development impact bond differs, the five parties to every deal, and who carries the risk.</small></li>
+                <li><b>Case studies: Educate Girls and Quality Education India</b><small>Two Indian education impact bonds, with their real terms: investors carried the risk, and outcome funders paid only for learning an independent evaluator verified.</small></li>
+                <li><b>Outcome bonds in the capital markets</b><small>How a top-rated issuer protects investors&#8217; principal while their return depends on a verified result: the UNICEF bond, the Rhino Bond, the Amazon and Ghana.</small></li>
+                <li><b>Social bonds</b><small>Bonds whose proceeds are committed to social projects: ICMA&#8217;s four core components, and the Financing for Healthier Lives bond, where Sida&#8217;s first-loss guarantee brought in Swedish pension money.</small></li>
+                <li><b>Sustainability-linked bonds</b><small>Bonds for any purpose whose coupon depends on targets: ICMA&#8217;s five components, Enel 2019, Suzano 2021, and an imaginary toy maker&#8217;s bond for children.</small></li>
+                <li><b>Front-loading and guarantees: IFFIm, IFFEd and the Education Outcomes Fund</b><small>Three facilities that bring money forward, multiply it, and pay for results: IFFIm&#8217;s vaccine bonds, IFFEd&#8217;s education guarantees, and the Education Outcomes Fund in Sierra Leone.</small></li>
+                <li><b>Blended finance and impact investment funds</b><small>The capital stack: how grants, guarantees and first-loss capital draw in commercial money, and how impact investment funds earn returns from enterprises that do good.</small></li>
+                <li><b>Structure your own instrument</b><small>Five questions that turn a problem into an instrument, and a one-page term sheet to share with the Community.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Explain what innovative financing for development is, and the three building blocks of every instrument</li><li>Explain how impact bonds, outcome bonds, social and sustainability-linked bonds, guarantees and blended finance work, with real term sheets</li><li>Name the parties in each structure and what each one risks</li><li>Judge which instrument fits a given problem of timing, results or risk, using the BASE standards as the lens</li><li>Sketch a one-page term sheet for an instrument of your own</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">University students and faculty &#183; Foundations moving into impact investing &#183; Banks and issuers &#183; Government officials</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/innovative-instruments" target="_blank" rel="noopener">Take a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/innovative-instruments" target="_blank" rel="noopener" aria-label="Take a place: Innovative Development Finance Instruments">Take<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-outcome-bonds" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">04</span><span>Intermediate</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Outcome Bonds</h3>
-          <p class="pnco-c__s">Paying for results</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">Impact bonds, outcomes funds and the World Bank&#8217;s outcome bonds: how to price an outcome, verify it, and share the risk between investors and funders.</p>
-            <ol class="pnco-ls">
-              <li><b>Why pay for results</b><small>What changes when money follows verified outcomes rather than activities.</small></li>
-              <li><b>Who is who</b><small>Outcome funder, investor, service provider, evaluator and intermediary.</small></li>
-              <li><b>Choosing and pricing outcomes</b><small>Metrics, targets, payment bands and caps.</small></li>
-              <li><b>Measurement and verification</b><small>Comparison groups, independent evaluators and data.</small></li>
-              <li><b>Cases from India</b><small>Educate Girls and Quality Education India, term by term.</small></li>
-              <li><b>From impact bonds to outcome bonds</b><small>Outcomes funds, and the World Bank&#8217;s outcome bonds on the capital markets.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Name every party to an outcome-based deal and its risk</li><li>Choose and price outcomes that can be verified</li><li>Compare impact bonds, outcomes funds and outcome bonds</li><li>Learn from the results of real deals</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Foundations as outcome funders</li><li>Governments</li><li>Impact investors</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">4</span><span class="pnco-c__w"><h3 class="pnco-c__t">Outcome Bonds</h3><span class="pnco-c__s">Paying for results</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">Impact bonds, outcomes funds and the World Bank&#8217;s outcome bonds: how to price an outcome, verify it, and share the risk between investors and funders.</p>
+              <ol class="pnco-ls">
+                <li><b>Why pay for results</b><small>What changes when money follows verified outcomes rather than activities.</small></li>
+                <li><b>Who is who</b><small>Outcome funder, investor, service provider, evaluator and intermediary.</small></li>
+                <li><b>Choosing and pricing outcomes</b><small>Metrics, targets, payment bands and caps.</small></li>
+                <li><b>Measurement and verification</b><small>Comparison groups, independent evaluators and data.</small></li>
+                <li><b>Cases from India</b><small>Educate Girls and Quality Education India, term by term.</small></li>
+                <li><b>From impact bonds to outcome bonds</b><small>Outcomes funds, and the World Bank&#8217;s outcome bonds on the capital markets.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Name every party to an outcome-based deal and its risk</li><li>Choose and price outcomes that can be verified</li><li>Compare impact bonds, outcomes funds and outcome bonds</li><li>Learn from the results of real deals</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Foundations as outcome funders &#183; Governments &#183; Impact investors</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/outcome-bonds" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/outcome-bonds" target="_blank" rel="noopener" aria-label="Reserve a place: Outcome Bonds">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-labelled-bonds" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">05</span><span>Intermediate</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Green, Social, Sustainability and Sustainability-Linked Bonds</h3>
-          <p class="pnco-c__s">The labelled bond market</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How issuers label bonds for their use of proceeds or tie them to sustainability targets, how investors judge them, and how a nation or bank builds a framework.</p>
-            <ol class="pnco-ls">
-              <li><b>The labelled bond market</b><small>Green, social, sustainability and sustainability-linked bonds, and who buys them.</small></li>
-              <li><b>Use-of-proceeds bonds</b><small>Eligible projects, management of proceeds and the market&#8217;s voluntary principles.</small></li>
-              <li><b>Sustainability-linked bonds</b><small>Key performance indicators, targets and coupon step-ups.</small></li>
-              <li><b>Sovereign labelled bonds</b><small>How nations issue labelled bonds, and what they finance.</small></li>
-              <li><b>External review and impact reporting</b><small>Second-party opinions, verification and annual reports.</small></li>
-              <li><b>Building your framework</b><small>From eligible spending to a framework ready for investors.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Tell use-of-proceeds bonds from sustainability-linked bonds</li><li>Read a bond framework and its external review</li><li>Set credible indicators and targets</li><li>Plan the impact report investors expect</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Banks and issuers</li><li>Finance ministries and debt offices</li><li>Investors</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">5</span><span class="pnco-c__w"><h3 class="pnco-c__t">Green, Social, Sustainability and Sustainability-Linked Bonds</h3><span class="pnco-c__s">The labelled bond market</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How issuers label bonds for their use of proceeds or tie them to sustainability targets, how investors judge them, and how a nation or bank builds a framework.</p>
+              <ol class="pnco-ls">
+                <li><b>The labelled bond market</b><small>Green, social, sustainability and sustainability-linked bonds, and who buys them.</small></li>
+                <li><b>Use-of-proceeds bonds</b><small>Eligible projects, management of proceeds and the market&#8217;s voluntary principles.</small></li>
+                <li><b>Sustainability-linked bonds</b><small>Key performance indicators, targets and coupon step-ups.</small></li>
+                <li><b>Sovereign labelled bonds</b><small>How nations issue labelled bonds, and what they finance.</small></li>
+                <li><b>External review and impact reporting</b><small>Second-party opinions, verification and annual reports.</small></li>
+                <li><b>Building your framework</b><small>From eligible spending to a framework ready for investors.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Tell use-of-proceeds bonds from sustainability-linked bonds</li><li>Read a bond framework and its external review</li><li>Set credible indicators and targets</li><li>Plan the impact report investors expect</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Banks and issuers &#183; Finance ministries and debt offices &#183; Investors</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/labelled-bonds" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/labelled-bonds" target="_blank" rel="noopener" aria-label="Reserve a place: Green, Social, Sustainability and Sustainability-Linked Bonds">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-blended-finance" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">06</span><span>Advanced</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Blended Finance</h3>
-          <p class="pnco-c__s">Structuring catalytic capital</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How public and philanthropic capital takes the risks private investors will not, so that far more private capital can follow.</p>
-            <ol class="pnco-ls">
-              <li><b>What blending means</b><small>Catalytic capital, mobilisation and the right amount of concession.</small></li>
-              <li><b>First-loss and subordinated capital</b><small>Layering a fund or a loan so that each investor takes the risk it can bear.</small></li>
-              <li><b>Guarantees and insurance in a blend</b><small>Covering the specific risks that keep investors away.</small></li>
-              <li><b>Technical assistance facilities</b><small>Grants that prepare projects and make them investable.</small></li>
-              <li><b>Funds and platforms</b><small>Structures that repeat a blend across many deals.</small></li>
-              <li><b>Lessons from real blended deals</b><small>What worked, what did not, and why.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Design first-loss and subordinated layers</li><li>Use guarantees and technical assistance in a blend</li><li>Judge how much private capital a blend truly mobilises</li><li>Learn from blended deals in the deal database</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Foundations</li><li>Development finance institutions</li><li>Fund managers</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">6</span><span class="pnco-c__w"><h3 class="pnco-c__t">Blended Finance</h3><span class="pnco-c__s">Structuring catalytic capital</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How public and philanthropic capital takes the risks private investors will not, so that far more private capital can follow.</p>
+              <ol class="pnco-ls">
+                <li><b>What blending means</b><small>Catalytic capital, mobilisation and the right amount of concession.</small></li>
+                <li><b>First-loss and subordinated capital</b><small>Layering a fund or a loan so that each investor takes the risk it can bear.</small></li>
+                <li><b>Guarantees and insurance in a blend</b><small>Covering the specific risks that keep investors away.</small></li>
+                <li><b>Technical assistance facilities</b><small>Grants that prepare projects and make them investable.</small></li>
+                <li><b>Funds and platforms</b><small>Structures that repeat a blend across many deals.</small></li>
+                <li><b>Lessons from real blended deals</b><small>What worked, what did not, and why.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Design first-loss and subordinated layers</li><li>Use guarantees and technical assistance in a blend</li><li>Judge how much private capital a blend truly mobilises</li><li>Learn from blended deals in the deal database</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Foundations &#183; Development finance institutions &#183; Fund managers</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/blended-finance" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/blended-finance" target="_blank" rel="noopener" aria-label="Reserve a place: Blended Finance">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-guarantees" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">07</span><span>Advanced</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Guarantees and Risk Sharing</h3>
-          <p class="pnco-c__s">How a promise multiplies capital</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">Partial credit and partial risk guarantees, political risk insurance, portfolio guarantees and currency protection: the tools that let lenders lend where they otherwise would not.</p>
-            <ol class="pnco-ls">
-              <li><b>Why guarantees multiply capital</b><small>Capital, ratings and the lending a guarantee unlocks.</small></li>
-              <li><b>Partial credit and partial risk guarantees</b><small>Covering a lender&#8217;s default risk, or a specific government risk.</small></li>
-              <li><b>Political risk insurance</b><small>Protection against expropriation, war and currency inconvertibility.</small></li>
-              <li><b>Portfolio guarantees</b><small>Guaranteeing a share of a bank&#8217;s loans, as IFFEd does at ADB.</small></li>
-              <li><b>Currency risk</b><small>Why local-currency lending matters, and how it is hedged.</small></li>
-              <li><b>Pricing and capital</b><small>What a guarantee costs, and what it saves.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Explain why a guarantee multiplies lending</li><li>Choose between credit, risk and portfolio guarantees</li><li>Understand currency risk and local-currency lending</li><li>Price a guarantee and judge its capital effect</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Banks</li><li>Foundations</li><li>Development finance institutions</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">7</span><span class="pnco-c__w"><h3 class="pnco-c__t">Guarantees and Risk Sharing</h3><span class="pnco-c__s">How a promise multiplies capital</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">Partial credit and partial risk guarantees, political risk insurance, portfolio guarantees and currency protection: the tools that let lenders lend where they otherwise would not.</p>
+              <ol class="pnco-ls">
+                <li><b>Why guarantees multiply capital</b><small>Capital, ratings and the lending a guarantee unlocks.</small></li>
+                <li><b>Partial credit and partial risk guarantees</b><small>Covering a lender&#8217;s default risk, or a specific government risk.</small></li>
+                <li><b>Political risk insurance</b><small>Protection against expropriation, war and currency inconvertibility.</small></li>
+                <li><b>Portfolio guarantees</b><small>Guaranteeing a share of a bank&#8217;s loans, as IFFEd does at ADB.</small></li>
+                <li><b>Currency risk</b><small>Why local-currency lending matters, and how it is hedged.</small></li>
+                <li><b>Pricing and capital</b><small>What a guarantee costs, and what it saves.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Explain why a guarantee multiplies lending</li><li>Choose between credit, risk and portfolio guarantees</li><li>Understand currency risk and local-currency lending</li><li>Price a guarantee and judge its capital effect</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Banks &#183; Foundations &#183; Development finance institutions</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/guarantees" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/guarantees" target="_blank" rel="noopener" aria-label="Reserve a place: Guarantees and Risk Sharing">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-debt-swaps" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">08</span><span>Advanced</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Debt Swaps for Nature, Climate and Education</h3>
-          <p class="pnco-c__s">Turning debt service into investment</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How a nation can buy back or refinance debt on better terms and commit the savings to nature, climate or schooling.</p>
-            <ol class="pnco-ls">
-              <li><b>How a debt swap works</b><small>Buy-backs, refinancing and the savings a swap creates.</small></li>
-              <li><b>Swaps for nature and climate</b><small>Committing savings to conservation and adaptation.</small></li>
-              <li><b>Swaps for education and health</b><small>Converting debt service into schools and clinics.</small></li>
-              <li><b>Credit enhancement</b><small>The guarantees and insurance that make the new debt cheaper.</small></li>
-              <li><b>Monitoring the commitments</b><small>Trust funds, targets and independent oversight.</small></li>
-              <li><b>When a swap makes sense</b><small>The costs, the risks and the alternatives.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Explain how a debt swap works, step by step</li><li>Compare swaps for nature, climate, education and health</li><li>Understand the credit enhancement behind a swap</li><li>Judge when a swap makes sense for a nation</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Finance ministries</li><li>Banks</li><li>Conservation and education funders</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">8</span><span class="pnco-c__w"><h3 class="pnco-c__t">Debt Swaps for Nature, Climate and Education</h3><span class="pnco-c__s">Turning debt service into investment</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How a nation can buy back or refinance debt on better terms and commit the savings to nature, climate or schooling.</p>
+              <ol class="pnco-ls">
+                <li><b>How a debt swap works</b><small>Buy-backs, refinancing and the savings a swap creates.</small></li>
+                <li><b>Swaps for nature and climate</b><small>Committing savings to conservation and adaptation.</small></li>
+                <li><b>Swaps for education and health</b><small>Converting debt service into schools and clinics.</small></li>
+                <li><b>Credit enhancement</b><small>The guarantees and insurance that make the new debt cheaper.</small></li>
+                <li><b>Monitoring the commitments</b><small>Trust funds, targets and independent oversight.</small></li>
+                <li><b>When a swap makes sense</b><small>The costs, the risks and the alternatives.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Explain how a debt swap works, step by step</li><li>Compare swaps for nature, climate, education and health</li><li>Understand the credit enhancement behind a swap</li><li>Judge when a swap makes sense for a nation</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Finance ministries &#183; Banks &#183; Conservation and education funders</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/debt-swaps" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/debt-swaps" target="_blank" rel="noopener" aria-label="Reserve a place: Debt Swaps for Nature, Climate and Education">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-front-loading" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">09</span><span>Intermediate</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Front-Loading Finance</h3>
-          <p class="pnco-c__s">Vaccine bonds and education guarantees</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How long-term donor commitments become money today: IFFIm&#8217;s vaccine bonds, IFFEd&#8217;s guarantees and advance commitments that pay for products before they exist.</p>
-            <ol class="pnco-ls">
-              <li><b>The timing problem in aid</b><small>Why money promised over years is worth more when it arrives now.</small></li>
-              <li><b>IFFIm in depth</b><small>Twenty years of vaccine bonds, from structure to results.</small></li>
-              <li><b>IFFEd in depth</b><small>Guarantees and grants that multiply education lending.</small></li>
-              <li><b>Advance market commitments</b><small>Promising to buy so that producers will invest.</small></li>
-              <li><b>What makes a pledge bankable</b><small>Legal form, payment conditions and credit quality.</small></li>
-              <li><b>Beyond vaccines and schools</b><small>Applying front-loading to water, nutrition and housing.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Explain the timing problem in aid</li><li>Read the terms of IFFIm and IFFEd in depth</li><li>Understand advance market commitments</li><li>Judge whether a pledge is bankable</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Donor agencies</li><li>Foundations</li><li>Health and education ministries</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">9</span><span class="pnco-c__w"><h3 class="pnco-c__t">Front-Loading Finance</h3><span class="pnco-c__s">Vaccine bonds and education guarantees</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How long-term donor commitments become money today: IFFIm&#8217;s vaccine bonds, IFFEd&#8217;s guarantees and advance commitments that pay for products before they exist.</p>
+              <ol class="pnco-ls">
+                <li><b>The timing problem in aid</b><small>Why money promised over years is worth more when it arrives now.</small></li>
+                <li><b>IFFIm in depth</b><small>Twenty years of vaccine bonds, from structure to results.</small></li>
+                <li><b>IFFEd in depth</b><small>Guarantees and grants that multiply education lending.</small></li>
+                <li><b>Advance market commitments</b><small>Promising to buy so that producers will invest.</small></li>
+                <li><b>What makes a pledge bankable</b><small>Legal form, payment conditions and credit quality.</small></li>
+                <li><b>Beyond vaccines and schools</b><small>Applying front-loading to water, nutrition and housing.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Explain the timing problem in aid</li><li>Read the terms of IFFIm and IFFEd in depth</li><li>Understand advance market commitments</li><li>Judge whether a pledge is bankable</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Donor agencies &#183; Foundations &#183; Health and education ministries</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/front-loading" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/front-loading" target="_blank" rel="noopener" aria-label="Reserve a place: Front-Loading Finance">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-learning-finance" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">10</span><span>Intermediate</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Financing Learning and Early Childhood</h3>
-          <p class="pnco-c__s">Capital for children</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">The instruments that finance schools, learning and the earliest years of life, and how a foundation can put its money where children learn most.</p>
-            <ol class="pnco-ls">
-              <li><b>The learning crisis and its price</b><small>What it costs a nation when children are in school but not learning.</small></li>
-              <li><b>Paying for learning</b><small>Education impact bonds and outcomes funds.</small></li>
-              <li><b>Guarantees and grants for school systems</b><small>How IFFEd&#8217;s model reaches a million students in Karnataka.</small></li>
-              <li><b>The earliest years</b><small>Financing care, nutrition and learning through play.</small></li>
-              <li><b>Measuring learning credibly</b><small>Assessments, comparison groups and data a funder can trust.</small></li>
-              <li><b>A portfolio for children</b><small>Grants, guarantees and outcome funding in one strategy.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Price the learning gap a nation faces</li><li>Use outcome funding for learning</li><li>Combine guarantees and grants for school systems</li><li>Design a foundation&#8217;s portfolio for children</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Foundations focused on children and learning</li><li>Education ministries</li><li>Impact investors</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">10</span><span class="pnco-c__w"><h3 class="pnco-c__t">Financing Learning and Early Childhood</h3><span class="pnco-c__s">Capital for children</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">The instruments that finance schools, learning and the earliest years of life, and how a foundation can put its money where children learn most.</p>
+              <ol class="pnco-ls">
+                <li><b>The learning crisis and its price</b><small>What it costs a nation when children are in school but not learning.</small></li>
+                <li><b>Paying for learning</b><small>Education impact bonds and outcomes funds.</small></li>
+                <li><b>Guarantees and grants for school systems</b><small>How IFFEd&#8217;s model reaches a million students in Karnataka.</small></li>
+                <li><b>The earliest years</b><small>Financing care, nutrition and learning through play.</small></li>
+                <li><b>Measuring learning credibly</b><small>Assessments, comparison groups and data a funder can trust.</small></li>
+                <li><b>A portfolio for children</b><small>Grants, guarantees and outcome funding in one strategy.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Price the learning gap a nation faces</li><li>Use outcome funding for learning</li><li>Combine guarantees and grants for school systems</li><li>Design a foundation&#8217;s portfolio for children</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Foundations focused on children and learning &#183; Education ministries &#183; Impact investors</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/learning-finance" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/learning-finance" target="_blank" rel="noopener" aria-label="Reserve a place: Financing Learning and Early Childhood">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-climate-livelihoods" data-track="instruments">
-          <p class="pnco-c__k"><span class="pnco-c__n">11</span><span>Intermediate</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Climate Finance for Livelihoods and Resilience</h3>
-          <p class="pnco-c__s">Climate money that reaches people</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">How climate finance can create work and protect incomes: clean energy access, carbon markets under the Paris Agreement, outcome bonds and climate insurance.</p>
-            <ol class="pnco-ls">
-              <li><b>Climate finance for people</b><small>Why the best climate investments also create work.</small></li>
-              <li><b>Clean energy access</b><small>Pay-as-you-go solar, mini-grids and clean cooking.</small></li>
-              <li><b>Carbon markets and Article 6</b><small>How nations trade emission reductions, and what it finances.</small></li>
-              <li><b>Outcome bonds linked to carbon</b><small>The Amazon and Ghana bonds, in depth.</small></li>
-              <li><b>Adaptation and insurance</b><small>Protecting farmers and families from climate shocks.</small></li>
-              <li><b>A climate and livelihoods portfolio</b><small>From grants to investments, in one strategy.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Connect climate finance to livelihoods</li><li>Explain carbon markets and Article 6</li><li>Read outcome bonds linked to carbon</li><li>Build a climate and livelihoods portfolio</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Foundations focused on climate and livelihoods</li><li>Banks</li><li>Governments</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">11</span><span class="pnco-c__w"><h3 class="pnco-c__t">Climate Finance for Livelihoods and Resilience</h3><span class="pnco-c__s">Climate money that reaches people</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">How climate finance can create work and protect incomes: clean energy access, carbon markets under the Paris Agreement, outcome bonds and climate insurance.</p>
+              <ol class="pnco-ls">
+                <li><b>Climate finance for people</b><small>Why the best climate investments also create work.</small></li>
+                <li><b>Clean energy access</b><small>Pay-as-you-go solar, mini-grids and clean cooking.</small></li>
+                <li><b>Carbon markets and Article 6</b><small>How nations trade emission reductions, and what it finances.</small></li>
+                <li><b>Outcome bonds linked to carbon</b><small>The Amazon and Ghana bonds, in depth.</small></li>
+                <li><b>Adaptation and insurance</b><small>Protecting farmers and families from climate shocks.</small></li>
+                <li><b>A climate and livelihoods portfolio</b><small>From grants to investments, in one strategy.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Connect climate finance to livelihoods</li><li>Explain carbon markets and Article 6</li><li>Read outcome bonds linked to carbon</li><li>Build a climate and livelihoods portfolio</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Foundations focused on climate and livelihoods &#183; Banks &#183; Governments</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;295<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/climate-livelihoods" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/climate-livelihoods" target="_blank" rel="noopener" aria-label="Reserve a place: Climate Finance for Livelihoods and Resilience">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-foundation-playbook" data-track="institutions">
-          <p class="pnco-c__k"><span class="pnco-c__n">12</span><span>Executive</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">From Philanthropy to Impact Investing</h3>
-          <p class="pnco-c__s">A foundation&#8217;s playbook</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">For foundations moving part of their endowment and grants into impact investing: the tools, the governance and a three-year plan.</p>
-            <ol class="pnco-ls">
-              <li><b>Why foundations invest for impact</b><small>Putting more than the annual grant budget to work.</small></li>
-              <li><b>Programme-related and mission-related investments</b><small>Two routes, two sets of rules.</small></li>
-              <li><b>Recoverable grants, guarantees and first loss</b><small>Catalytic tools only a foundation can offer.</small></li>
-              <li><b>Becoming an outcome funder</b><small>Paying for verified results, and what it takes.</small></li>
-              <li><b>Governance and policy</b><small>The investment committee, the policy and the reporting.</small></li>
-              <li><b>A three-year plan</b><small>From a first deal to a portfolio.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Choose between programme-related and mission-related investments</li><li>Use recoverable grants, guarantees and first-loss capital</li><li>Act as an outcome funder</li><li>Set the policy and governance for impact investing</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Foundation boards, chief executives and investment teams</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">12</span><span class="pnco-c__w"><h3 class="pnco-c__t">From Philanthropy to Impact Investing</h3><span class="pnco-c__s">A foundation&#8217;s playbook</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">For foundations moving part of their endowment and grants into impact investing: the tools, the governance and a three-year plan.</p>
+              <ol class="pnco-ls">
+                <li><b>Why foundations invest for impact</b><small>Putting more than the annual grant budget to work.</small></li>
+                <li><b>Programme-related and mission-related investments</b><small>Two routes, two sets of rules.</small></li>
+                <li><b>Recoverable grants, guarantees and first loss</b><small>Catalytic tools only a foundation can offer.</small></li>
+                <li><b>Becoming an outcome funder</b><small>Paying for verified results, and what it takes.</small></li>
+                <li><b>Governance and policy</b><small>The investment committee, the policy and the reporting.</small></li>
+                <li><b>A three-year plan</b><small>From a first deal to a portfolio.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Choose between programme-related and mission-related investments</li><li>Use recoverable grants, guarantees and first-loss capital</li><li>Act as an outcome funder</li><li>Set the policy and governance for impact investing</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Foundation boards, chief executives and investment teams</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;395<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/foundation-playbook" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/foundation-playbook" target="_blank" rel="noopener" aria-label="Reserve a place: From Philanthropy to Impact Investing">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-launch-instrument" data-track="institutions">
-          <p class="pnco-c__k"><span class="pnco-c__n">13</span><span>Executive</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Launching an Innovative Instrument</h3>
-          <p class="pnco-c__s">From idea to market</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">For banks and issuers: how an idea becomes a term sheet, a rated and documented bond or loan, an order book and a track record.</p>
-            <ol class="pnco-ls">
-              <li><b>From idea to term sheet</b><small>The problem, the payer, the result and the structure.</small></li>
-              <li><b>Issuer and structure</b><small>Who issues, who hedges and who carries the risk.</small></li>
-              <li><b>Ratings, documents and listing</b><small>What investors and regulators need to see.</small></li>
-              <li><b>The impact framework</b><small>Metrics, verification and reporting from day one.</small></li>
-              <li><b>Building the order book</b><small>Finding the investors who buy outcome-linked paper.</small></li>
-              <li><b>After the issue</b><small>Reporting, lessons and the next deal.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Turn an idea into a term sheet</li><li>Choose the issuer, structure and hedges</li><li>Prepare ratings, documentation and listing</li><li>Build the order book and the impact report</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Banks</li><li>Development finance institutions</li><li>Issuers and their advisers</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">13</span><span class="pnco-c__w"><h3 class="pnco-c__t">Launching an Innovative Instrument</h3><span class="pnco-c__s">From idea to market</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">For banks and issuers: how an idea becomes a term sheet, a rated and documented bond or loan, an order book and a track record.</p>
+              <ol class="pnco-ls">
+                <li><b>From idea to term sheet</b><small>The problem, the payer, the result and the structure.</small></li>
+                <li><b>Issuer and structure</b><small>Who issues, who hedges and who carries the risk.</small></li>
+                <li><b>Ratings, documents and listing</b><small>What investors and regulators need to see.</small></li>
+                <li><b>The impact framework</b><small>Metrics, verification and reporting from day one.</small></li>
+                <li><b>Building the order book</b><small>Finding the investors who buy outcome-linked paper.</small></li>
+                <li><b>After the issue</b><small>Reporting, lessons and the next deal.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Turn an idea into a term sheet</li><li>Choose the issuer, structure and hedges</li><li>Prepare ratings, documentation and listing</li><li>Build the order book and the impact report</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Banks &#183; Development finance institutions &#183; Issuers and their advisers</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;395<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/launch-instrument" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/launch-instrument" target="_blank" rel="noopener" aria-label="Reserve a place: Launching an Innovative Instrument">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-resource-mobilization" data-track="institutions">
-          <p class="pnco-c__k"><span class="pnco-c__n">14</span><span>Executive</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Resource Mobilization for Development Institutions</h3>
-          <p class="pnco-c__s">Raising capital for the public good</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">From Preeti Sinha&#8217;s years as Chief Resource Mobilization Officer of the African Development Bank: how development institutions raise funds from governments, foundations and markets.</p>
-            <ol class="pnco-ls">
-              <li><b>What resource mobilization is</b><small>Every source of capital a development institution can draw on.</small></li>
-              <li><b>Replenishments</b><small>How concessional funds are refilled by donor governments.</small></li>
-              <li><b>Co-financing and trust funds</b><small>Pooling money with partners, and the rules that come with it.</small></li>
-              <li><b>Foundations and the private sector</b><small>New partners, new expectations.</small></li>
-              <li><b>Making the case</b><small>Evidence, stories and the numbers that persuade.</small></li>
-              <li><b>A resource mobilization plan</b><small>Targets, partners and a calendar.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Plan a replenishment of concessional funds</li><li>Use co-financing and trust funds</li><li>Build partnerships with foundations and companies</li><li>Make the case to donors and investors</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Development banks and agencies</li><li>Multilateral funds</li><li>Large non-profits</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">14</span><span class="pnco-c__w"><h3 class="pnco-c__t">Resource Mobilization for Development Institutions</h3><span class="pnco-c__s">Raising capital for the public good</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">From Preeti Sinha&#8217;s years as Chief Resource Mobilization Officer of the African Development Bank: how development institutions raise funds from governments, foundations and markets.</p>
+              <ol class="pnco-ls">
+                <li><b>What resource mobilization is</b><small>Every source of capital a development institution can draw on.</small></li>
+                <li><b>Replenishments</b><small>How concessional funds are refilled by donor governments.</small></li>
+                <li><b>Co-financing and trust funds</b><small>Pooling money with partners, and the rules that come with it.</small></li>
+                <li><b>Foundations and the private sector</b><small>New partners, new expectations.</small></li>
+                <li><b>Making the case</b><small>Evidence, stories and the numbers that persuade.</small></li>
+                <li><b>A resource mobilization plan</b><small>Targets, partners and a calendar.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Plan a replenishment of concessional funds</li><li>Use co-financing and trust funds</li><li>Build partnerships with foundations and companies</li><li>Make the case to donors and investors</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Development banks and agencies &#183; Multilateral funds &#183; Large non-profits</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;395<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/resource-mobilization" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/resource-mobilization" target="_blank" rel="noopener" aria-label="Reserve a place: Resource Mobilization for Development Institutions">Reserve<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c" id="course-capital-architecture" data-track="institutions">
-          <p class="pnco-c__k"><span class="pnco-c__n">15</span><span>Executive</span><span class="pnco-tag">Being prepared</span></p>
-          <h3 class="pnco-c__t">Designing a Nation&#8217;s Capital Architecture</h3>
-          <p class="pnco-c__s">The Perfect Nations method</p>
-          <details class="pnco-out"><summary><b>The outline</b><span class="pnco-c__m">6 lessons</span></summary>
-            <p class="pnco-c__d">The capstone: price the BASE standards for every citizen, read a nation&#8217;s asset ledger, find the weakest link, and match each gap to the instrument and institution that closes it.</p>
-            <ol class="pnco-ls">
-              <li><b>The BASE standards</b><small>The Basic Standards for Everyone, and how to measure them.</small></li>
-              <li><b>The asset ledger</b><small>What a nation owns: land, minerals, water, energy, institutions and people.</small></li>
-              <li><b>Perfect Capita</b><small>Pricing the standards per citizen, and the seven stars.</small></li>
-              <li><b>The weakest link</b><small>Why the furthest standard sets the pace for a nation.</small></li>
-              <li><b>Matching instruments to gaps</b><small>Which instrument and which institution closes each gap.</small></li>
-              <li><b>Capstone: a blueprint for one nation</b><small>Your own capital architecture, presented to the Community.</small></li>
-            </ol>
-            <p class="pnco-sub">You will be able to</p>
-            <ul class="pnco-oc"><li>Price the seven BASE standards per citizen</li><li>Read a nation&#8217;s asset ledger</li><li>Find the weakest link that sets Perfect Capita</li><li>Match each gap to an instrument and an institution</li></ul>
-            <p class="pnco-sub">For</p>
-            <ul class="pnco-aud"><li>Government officials</li><li>Development banks</li><li>Advisers to nations</li></ul>
+          <details class="pnco-out"><summary><span class="pnco-c__n">15</span><span class="pnco-c__w"><h3 class="pnco-c__t">Designing a Nation&#8217;s Capital Architecture</h3><span class="pnco-c__s">The Perfect Nations method</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+            <div class="pnco-in2">
+              <p class="pnco-c__d">The capstone: price the BASE standards for every citizen, read a nation&#8217;s asset ledger, find the weakest link, and match each gap to the instrument and institution that closes it.</p>
+              <ol class="pnco-ls">
+                <li><b>The BASE standards</b><small>The Basic Standards for Everyone, and how to measure them.</small></li>
+                <li><b>The asset ledger</b><small>What a nation owns: land, minerals, water, energy, institutions and people.</small></li>
+                <li><b>Perfect Capita</b><small>Pricing the standards per citizen, and the seven stars.</small></li>
+                <li><b>The weakest link</b><small>Why the furthest standard sets the pace for a nation.</small></li>
+                <li><b>Matching instruments to gaps</b><small>Which instrument and which institution closes each gap.</small></li>
+                <li><b>Capstone: a blueprint for one nation</b><small>Your own capital architecture, presented to the Community.</small></li>
+              </ol>
+              <div>
+                <p class="pnco-sub">You will be able to</p>
+                <ul class="pnco-oc"><li>Price the seven BASE standards per citizen</li><li>Read a nation&#8217;s asset ledger</li><li>Find the weakest link that sets Perfect Capita</li><li>Match each gap to an instrument and an institution</li></ul>
+                <p class="pnco-sub">Who it is for</p>
+                <p class="pnco-aud">Government officials &#183; Development banks &#183; Advisers to nations</p>
+              </div>
+            </div>
           </details>
-          <div class="pnco-c__f"><p class="pnco-c__p">US$&nbsp;395<small>a place</small></p><a class="pnco-btn pnco-btn--sm" href="https://app.perfectnations.com/course/capital-architecture" target="_blank" rel="noopener">Reserve a place</a></div>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/capital-architecture" target="_blank" rel="noopener" aria-label="Reserve a place: Designing a Nation&#8217;s Capital Architecture">Reserve<span>&nbsp;a place</span></a>
         </article>
       </div>
-      <p class="pnco-terms">Educational and professional development courses. They do not lead to a job, a certificate or a qualification. For education only, not investment advice.</p>
+      <p class="pnco-terms">Prices are for one place. Educational and professional development courses. They do not lead to a job, a certificate or a qualification. For education only, not investment advice.</p>
     </div>
   </section>
 
   <section class="pnco-band pnco-band--paper" aria-labelledby="pnco-h2b">
     <div class="pnco-in">
-      <p class="pnco-eb">03 &middot; How a place works</p>
       <h2 class="pnco-h2" id="pnco-h2b">Read here. Learn in the app.</h2>
       <ol class="pnco-steps">
         <li><b>Read the outline</b><p>Every course and every lesson is on this page, with its price.</p></li>
         <li><b>Start the first lesson free</b><p>Join Perfect Nations, free, and open the first lesson of any course that is open.</p></li>
-        <li><b>Request a place</b><p>On the course page in the Perfect Nations app. Perfect Nations sends you the payment details. Have a discount code? Type it when you request your place on the web.</p></li>
+        <li><b>Request a place</b><p>Ask on the course page in the app, and Perfect Nations sends you the payment details. Type a discount code when you request on the web.</p></li>
         <li><b>Learn at your own pace</b><p>Every lesson opens once your place is confirmed, on your phone or on the web.</p></li>
       </ol>
-      <ul class="pnco-each" aria-label="What each lesson holds">
-        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M6.5 6v4l3.5-2z" fill="currentColor"/></svg>A video lesson</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 2h7l3 3v9H3z"/><path d="M5.5 7h5M5.5 9.5h5M5.5 12h3"/></svg>The full transcript</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 14V8M6 14V4M10 14V7M14 14V2"/></svg>Figures with their sources</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 3.5c2-1 4-1 6 .5 2-1.5 4-1.5 6-.5V13c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5z"/><path d="M8 4v9.5"/></svg>Readings</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M5.2 8.2 7.2 10.2 11 6"/></svg>A short quiz</li>
-      </ul>
+      <p class="pnco-each">Every lesson holds a video, the full transcript, figures with their sources, readings and a short quiz.</p>
     </div>
   </section>
 
   <section class="pnco-inst" id="pnco-inst" aria-labelledby="pnco-h2c">
     <div class="pnco-in">
-      <p class="pnco-eb">04 &middot; For institutions</p>
       <h2 class="pnco-h2" id="pnco-h2c">A class, a board, a whole team.</h2>
-      <p class="pnco-lead">Universities, foundations moving into impact investing, and banks launching new instruments can take places for their people, or have any course taught live.</p>
+      <p class="pnco-lead">For universities, foundations, banks and issuers, development institutions and governments.</p>
       <div class="pnco-ways">
-        <div class="pnco-way">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="4"/><circle cx="22" cy="12" r="3.2"/><path d="M3.5 26c.8-4.4 3.7-7 7.5-7s6.7 2.6 7.5 7M17.5 20.5c1.2-1.4 2.7-2.1 4.5-2.1 3 0 5.2 2.1 6 5.6"/></svg>
-          <b>Places for your team</b>
-          <p>One order for any number of places. Your people are invited by email, and the lead receives a report of each person&#8217;s lessons and quiz results.</p>
-        </div>
-        <div class="pnco-way">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="26" height="17" rx="2.5"/><path d="M11 27h10M16 22v5"/><circle cx="16" cy="12" r="3"/><path d="M10.5 19c1-2.4 3-3.6 5.5-3.6s4.5 1.2 5.5 3.6"/></svg>
-          <b>Taught live</b>
-          <p>Any course, taught live by Preeti Sinha for your institution, online or on site. The price is quoted for each institution.</p>
-        </div>
-        <div class="pnco-way">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h14l6 6v18H6z"/><path d="M20 4v6h6"/><path d="M10.5 16h11M10.5 20h11M10.5 24h6"/></svg>
-          <b>A course of your own</b>
-          <p>A course built around your instruments, your nations or your portfolio, for your board, your investment team or your students.</p>
-        </div>
+        <div class="pnco-way"><b>Places for your team</b><p>One order for any number of places. Your people are invited by email, and the lead receives a report of each person&#8217;s lessons and quiz results.</p></div>
+        <div class="pnco-way"><b>Taught live</b><p>Any course, taught live by Preeti Sinha for your institution, online or on site. The price is quoted for each institution.</p></div>
+        <div class="pnco-way"><b>A course of your own</b><p>A course built around your instruments, your nations or your portfolio, for your board, your investment team or your students.</p></div>
       </div>
-      <ul class="pnco-who" aria-label="Who takes places">
-        <li>Universities</li><li>Foundations</li><li>Banks and issuers</li><li>Development institutions</li><li>Government officials</li>
-      </ul>
       <div class="pnco-acts">
         <a class="pnco-btn" href="mailto:contact@perfectnations.com?subject=Making%20Capital%20Do%20Good%3A%20places%20or%20a%20live%20course">Ask for places or a live course</a>
-        <a class="pnco-btn pnco-btn--line" href="https://app.perfectnations.com/courses-live" target="_blank" rel="noopener">Ask in the app</a>
+        <a class="pnco-link" href="https://app.perfectnations.com/courses-live" target="_blank" rel="noopener">Ask in the app</a>
       </div>
     </div>
   </section>
@@ -718,24 +618,18 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     <div class="pnco-in">
       <div class="pnco-me">
         <div class="pnco-me__ph"><img id="pncoPhoto" src="https://perfectnations.com/wp-content/uploads/2026/02/Preeti-BW.jpeg" alt="Preeti Sinha" width="170" height="170" loading="lazy" decoding="async"></div>
-        <div>
-          <p class="pnco-eb">05 &middot; The teacher</p>
-          <h2 class="pnco-me__n" id="pnco-h2d">Preeti Sinha</h2>
-          <p class="pnco-me__r">President and CEO, Perfect Nations</p>
-          <p class="pnco-me__b">Preeti Sinha is a development banker and the President and CEO of Perfect Nations. She has been Executive Secretary and Head of Agency of the UN Capital Development Fund (UNCDF) in New York, President and CEO of FFD Financing for Development in Geneva, and Chief Resource Mobilization Officer of the African Development Bank, after several years in investment banks and multilateral development banks: J.P. Morgan, Lehman Brothers, Rabobank and the World Bank.</p>
-        </div>
+        <h2 class="pnco-h2" id="pnco-h2d">Preeti Sinha</h2>
+        <p class="pnco-me__r">President and CEO, Perfect Nations</p>
+        <p class="pnco-me__b">Preeti Sinha is a development banker and the President and CEO of Perfect Nations. She has been Executive Secretary and Head of Agency of the UN Capital Development Fund (UNCDF) in New York, President and CEO of FFD Financing for Development in Geneva, and Chief Resource Mobilization Officer of the African Development Bank, after several years in investment banks and multilateral development banks: J.P. Morgan, Lehman Brothers, Rabobank and the World Bank.</p>
       </div>
-      <div class="pnco-fine">
-        <p>Preeti Sinha teaches each lesson through an AI-generated video likeness of herself, from scripts she has approved.</p>
-        <p>Educational and professional development courses. They do not lead to a job, a certificate or a qualification. For education only, not investment advice.</p>
-      </div>
+      <p class="pnco-fine">Preeti Sinha teaches each lesson through an AI-generated video likeness of herself, from scripts she has approved.</p>
     </div>
   </section>
 </div>
 
 <script><!--
 (function(){
-  /* Courses v1.1: the track buttons, the teacher's photo, and the live catalogue. The page arrives complete from the
+  /* Courses v2.0: the track buttons, the teacher's photo, and the live catalogue. The page arrives complete from the
      build (tools/build_courses.py); the live read only redraws it when the database answers, with the same markup. */
   var root = document.getElementById('pn-courses');
   if (!root || root.getAttribute('data-on') === '1') { return; }
@@ -747,7 +641,6 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
 
   function el(t, c, x){ var e = document.createElement(t); if (c) { e.className = c; } if (x != null) { e.textContent = x; } return e; }
   function usd(n){ return 'US$\u00a0' + Number(n).toLocaleString('en-US'); }
-  function pad(n){ return (n < 10 ? '0' : '') + n; }
   function plural(n, one, many){ return n + ' ' + (n === 1 ? one : many); }
   function list(a){ return Array.isArray(a) ? a.filter(function(x){ return typeof x === 'string' ? x.trim() : x; }) : []; }
   function minutes(ls){ var m = 0; ls.forEach(function(l){ m += +l.minutes || 0; }); return m; }
@@ -802,19 +695,21 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     var a = el('article', 'pnco-c' + (open ? ' pnco-c--open' : ''));
     a.id = 'course-' + c.id;
     a.setAttribute('data-track', c.track);
-    var k = el('p', 'pnco-c__k');
-    k.appendChild(el('span', 'pnco-c__n', pad(+c.position || 0)));
-    if (c.level) { k.appendChild(el('span', '', c.level)); }
-    k.appendChild(el('span', 'pnco-tag' + (open ? ' pnco-tag--open' : ''), open ? 'Open now' : 'Being prepared'));
-    a.appendChild(k);
-    a.appendChild(el('h3', 'pnco-c__t', c.title));
-    if (c.subtitle) { a.appendChild(el('p', 'pnco-c__s', c.subtitle)); }
-    var d = el('details', 'pnco-out');
-    var su = el('summary');
-    su.appendChild(el('b', '', 'The outline'));
-    su.appendChild(el('span', 'pnco-c__m', meta(c, ls)));
+    var d = el('details', 'pnco-out'), su = el('summary');
+    su.appendChild(el('span', 'pnco-c__n', String(+c.position || 0)));
+    var w = el('span', 'pnco-c__w');
+    w.appendChild(el('h3', 'pnco-c__t', c.title));
+    if (c.subtitle) { w.appendChild(el('span', 'pnco-c__s', c.subtitle)); }
+    su.appendChild(w);
+    var m = el('span', 'pnco-c__m');
+    if (open) { m.appendChild(el('span', 'pnco-tag', 'Open now')); }
+    m.appendChild(document.createTextNode((open ? ' \u00b7 ' : '') + (c.level ? c.level + ' \u00b7 ' : '') + meta(c, ls) + ' \u00b7 '));
+    m.appendChild(el('b', '', 'Outline'));
+    su.appendChild(m);
+    su.appendChild(el('span', 'pnco-c__p', usd(c.price_usd)));
     d.appendChild(su);
-    if (c.summary) { d.appendChild(el('p', 'pnco-c__d', c.summary)); }
+    var box = el('div', 'pnco-in2');
+    if (c.summary) { box.appendChild(el('p', 'pnco-c__d', c.summary)); }
     var ol = el('ol', 'pnco-ls');
     ls.forEach(function(l){
       var li = el('li');
@@ -822,30 +717,26 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
       if (l.summary) { li.appendChild(el('small', '', l.summary)); }
       ol.appendChild(li);
     });
-    d.appendChild(ol);
-    var oc = list(c.outcomes);
+    box.appendChild(ol);
+    var side = el('div'), oc = list(c.outcomes), au = list(c.audience);
     if (oc.length) {
-      d.appendChild(el('p', 'pnco-sub', 'You will be able to'));
+      side.appendChild(el('p', 'pnco-sub', 'You will be able to'));
       var ul = el('ul', 'pnco-oc');
       oc.forEach(function(x){ ul.appendChild(el('li', '', x)); });
-      d.appendChild(ul);
+      side.appendChild(ul);
     }
-    var au = list(c.audience);
     if (au.length) {
-      d.appendChild(el('p', 'pnco-sub', 'For'));
-      var ua = el('ul', 'pnco-aud');
-      au.forEach(function(x){ ua.appendChild(el('li', '', x)); });
-      d.appendChild(ua);
+      side.appendChild(el('p', 'pnco-sub', 'Who it is for'));
+      side.appendChild(el('p', 'pnco-aud', au.join(' \u00b7 ')));
     }
+    box.appendChild(side);
+    d.appendChild(box);
     a.appendChild(d);
-    var f = el('div', 'pnco-c__f');
-    var p = el('p', 'pnco-c__p', usd(c.price_usd));
-    p.appendChild(el('small', '', 'a place'));
-    f.appendChild(p);
-    var go = el('a', 'pnco-btn pnco-btn--sm', open ? 'Take a place' : 'Reserve a place');
+    var go = el('a', 'pnco-go', open ? 'Take' : 'Reserve');
+    go.appendChild(el('span', '', '\u00a0a place'));
     go.href = APP + 'course/' + c.id; go.target = '_blank'; go.rel = 'noopener';
-    f.appendChild(go);
-    a.appendChild(f);
+    go.setAttribute('aria-label', (open ? 'Take' : 'Reserve') + ' a place: ' + c.title);
+    a.appendChild(go);
     return a;
   }
   function flag(c, ls){
@@ -867,8 +758,8 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     var ol = el('ol');
     ls.forEach(function(l){
       var li = el('li'), t = el('span', '', l.title);
-      if (l.is_preview) { t.appendChild(el('em', 'pnco-free', 'Free')); }
       li.appendChild(t);
+      if (l.is_preview) { li.appendChild(el('em', 'pnco-free', 'Free')); }
       if (+l.minutes) { li.appendChild(el('small', '', l.minutes + ' min')); }
       ol.appendChild(li);
     });
@@ -877,11 +768,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     var b = el('a', 'pnco-btn', ls.length && ls[0].is_preview ? 'Start the free first lesson' : 'Take a place');
     b.href = APP + 'course/' + c.id; b.target = '_blank'; b.rel = 'noopener';
     acts.appendChild(b);
-    var more = el('a', 'pnco-flag__more', 'The outline');
+    var more = el('a', 'pnco-link', 'The outline');
     more.href = '#course-' + c.id;
     acts.appendChild(more);
     box.appendChild(acts);
-    box.appendChild(el('p', 'pnco-flag__n', 'The first lesson is free for members. Joining Perfect Nations is free.'));
   }
   function draw(cs, ls){
     var by = {};
@@ -900,8 +790,8 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     if (fl) { flag(fl, by[fl.id] || []); }
     var ol = document.getElementById('pncoOpen');
     if (ol) { ol.textContent = openLine(opened.length, cs.length); }
-    var n = {}, tracks = {};
-    cs.forEach(function(c){ n[c.track] = (n[c.track] || 0) + 1; tracks[c.track] = 1; });
+    var n = {};
+    cs.forEach(function(c){ n[c.track] = (n[c.track] || 0) + 1; });
     var tabs = root.querySelectorAll('.pnco-tab');
     for (var i = 0; i < tabs.length; i++) {
       var t = tabs[i].getAttribute('data-track'), cnt = tabs[i].querySelector('i');
@@ -910,9 +800,8 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
     }
     var total = 0, low = 0;
     cs.forEach(function(c){ total += (by[c.id] || []).length; low = low ? Math.min(low, +c.price_usd) : +c.price_usd; });
-    var st = { courses: cs.length, lessons: total, tracks: Object.keys(tracks).length, from: usd(low) };
-    var bs = root.querySelectorAll('#pncoStats b[data-k]');
-    for (var j = 0; j < bs.length; j++) { var v = st[bs[j].getAttribute('data-k')]; if (v) { bs[j].textContent = String(v); } }
+    var st = document.getElementById('pncoStats');
+    if (st) { st.textContent = plural(cs.length, 'course', 'courses') + ', ' + plural(total, 'lesson', 'lessons') + ', from ' + usd(low); }
     show(current);
     openHash();
   }
