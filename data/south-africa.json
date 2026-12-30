@@ -388,13 +388,13 @@
       },
       {
         "cat": "multi",
-        "status": "Announced",
+        "status": "Signed",
         "tone": "active",
         "name": "IFC and EIB Group financing for Biovac",
-        "detail": "Release of 16 April 2026 · IFC senior loan $20 million, with further mobilisation in progress · EIB Group quasi-equity €75 million under the HDX guarantee programme",
+        "detail": "Release of 16 April 2026 · IFC senior loan $20 million, with further mobilisation in progress · EIB Group quasi-equity €75 million under the HDX guarantee programme · EIB 20240866 signed 18 December 2025, € 75,000,000 · IFC 45935 approved 27 February 2026, signed 16 March 2026, pending disbursement",
         "amount": "€75M and $20M",
         "money": true,
-        "note": "Up to 30 to 40 million doses a year once operational",
+        "note": "Up to 30 to 40 million doses a year once operational. IFC’s project page shows a board-approved loan of 40.0 million (USD), marked indicative, and describes an “A” loan of up to US$20 million with parallel loans of up to US$90 million: https://disclosures.ifc.org/project-detail/SII/45935/biovac-sa-multi-vaccine-project. The EIB signature is on https://www.eib.org/en/projects/pipelines/all/20240866. Checked 28 December 2026",
         "text": "Finances what IFC and the EIB Group call Africa’s first end-to-end multi-vaccine manufacturing site, for Biovac, the Cape Town vaccine maker. It will first produce oral cholera vaccine, then polio, pneumonia and meningitis vaccines, for the health standard across the continent.",
         "by": [
           "IFC",
@@ -411,7 +411,7 @@
         "detail": "Release of 18 September 2025 · loan of about R1.8 billion",
         "amount": "$100M",
         "money": true,
-        "note": "For underserved micro, small and medium enterprises. Status unchanged at the IFC release of 18 September 2025, checked 22 December 2026.",
+        "note": "For underserved micro, small and medium enterprises. Status unchanged at the IFC release of 18 September 2025, checked 29 December 2026.",
         "text": "A loan that FNB will lend on to underserved small businesses in high-impact sectors that have long struggled to find finance.",
         "by": [
           "IFC",
@@ -451,6 +451,97 @@
           "ccap.ai"
         ],
         "url": "https://amethis.com/en/amethis-proparco-ccap-ai-and-management-announce-the-acquisition-of-vertice-medtech-a-leading-independent-distributor-of-specialised-medical-products-in-southern-africa/"
+      },
+      {
+        "cat": "govt",
+        "status": "Issued",
+        "tone": "active",
+        "name": "City of Cape Town green bond (CCT04) due 2027",
+        "detail": "issued July 2017 · 1 billion rand of senior unsecured amortising green notes of the City of Cape Town, listed on the JSE · fixed rate of 10.17% a year, interest paid semi-annually, capital redeemed in semi-annual instalments · due 17 July 2027, when it will be fully redeemed · ISIN ZAG000145376 · R150 000 000.00 outstanding at 30 June 2026 · certified under the Climate Bonds Standard · no arranger named",
+        "amount": "1 billion rand",
+        "money": true,
+        "note": "Green label, ISIN, the amount outstanding and the date of full redemption from the City’s update report to the Climate Bonds Initiative for 1 July 2025 to 30 June 2026 (letter of 11 August 2026). The fixed rate and the semi-annual redemptions are from Note 12 of the City’s annual financial statements for the year to 30 June 2025 (R250 million then outstanding): https://www.capetown.gov.za/media/qyhiduxq/annual_financial_statements_june_2025.pdf. The size and the July 2017 issue are from Moody’s update to its Green Bond Assessment (GB1), 3 June 2019, on the City’s site: https://resource.capetown.gov.za/documentcentre/Documents/Financial%20documents/Moody%27s%20Updated%20GBA%20Report%20-%203%20June%202019.pdf. A GSS+ bond of a city with no development bank named. Found during the wall build, not on record",
+        "text": "Green notes of the City of Cape Town, whose proceeds support projects with a green outcome, falling due on 17 July 2027 as they amortise. A refinancing need of the City, it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "City of Cape Town"
+        ],
+        "url": "https://web1.capetown.gov.za/web1/newsandnotices/site-media/documents/CCT-CBI-Annual-Update-Report.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Standard Bank green bond placed privately with IFC, due 2030",
+        "detail": "issued 2 March 2020 · US$200 million ten-year green bond of The Standard Bank of South Africa Limited · due 26 February 2030 · privately placed with IFC, which invested $200 million, and placed on the London Stock Exchange · 3 294 000 000 (ZAR equivalent) in Standard Bank Group’s allocation report · coupon and ISIN not given · no arranger named",
+        "amount": "$200 million",
+        "money": true,
+        "note": "Size, ten-year tenor and the London listing from IFC’s release of 2 March 2020 (Johannesburg), which calls it South Africa’s first offshore green bond issuance. Maturity date and the ZAR value from the Treasury-related impact and allocation report of Standard Bank Group’s Sustainability Disclosures Report 2025, which shows all bonds fully allocated at 31 December 2025: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf. That report gives an issue date of 2020/02/02, IFC’s release 2 March 2020; both are shown. A GSS+ bond of a bank, found during the wall build, not on record",
+        "text": "A ten-year green bond of The Standard Bank of South Africa, placed privately with IFC, which called it South Africa’s first offshore green bond. It falls due on 26 February 2030, a refinancing need of the bank; it is not earmarked to any one of the BASE standards.",
+        "by": [
+          "The Standard Bank of South Africa",
+          "IFC"
+        ],
+        "url": "https://www.ifc.org/en/pressroom/2020/ifc-invests-200-million-in-standard-bank-of-south-africas-green"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Standard Bank Group Tier 2 green notes SST202, due 2027",
+        "detail": "issued 30 August 2022 · Tier 2 green notes SST202 of Standard Bank Group · due 31 August 2027 · 1 639 000 000 (ZAR equivalent) · fully allocated · coupon and ISIN not given · no arranger named",
+        "amount": "1 639 000 000 (ZAR equivalent)",
+        "money": true,
+        "note": "Issue date, maturity date and value from the Treasury-related impact and allocation report of Standard Bank Group’s Sustainability Disclosures Report 2025, which shows all bonds fully allocated at 31 December 2025: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf. The 2024 report prints the same row: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2024/SBG_SustainabilityDisclosuresReport2024.pdf. The report calls this date the maturity date and gives no call date. A GSS+ bond of a bank with no development bank named, found during the wall build, not on record",
+        "text": "Green Tier 2 capital notes of Standard Bank Group, whose proceeds are allocated to green assets. They fall due on 31 August 2027, a refinancing need of the bank; they are not earmarked to any one of the BASE standards.",
+        "by": [
+          "Standard Bank Group"
+        ],
+        "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Standard Bank Group Tier 2 green notes SST203, due 2028",
+        "detail": "issued 2 March 2023 · Tier 2 green notes SST203 of Standard Bank Group · due 3 March 2028 · 2 000 000 000 (ZAR equivalent) · fully allocated · coupon and ISIN not given · no arranger named",
+        "amount": "2 000 000 000 (ZAR equivalent)",
+        "money": true,
+        "note": "Issue date, maturity date and value from the Treasury-related impact and allocation report of Standard Bank Group’s Sustainability Disclosures Report 2025, which shows all bonds fully allocated at 31 December 2025: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf. The 2024 report prints the same row: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2024/SBG_SustainabilityDisclosuresReport2024.pdf. The report calls this date the maturity date and gives no call date. A GSS+ bond of a bank with no development bank named, found during the wall build, not on record",
+        "text": "Green Tier 2 capital notes of Standard Bank Group, whose proceeds are allocated to green assets. They fall due on 3 March 2028, a refinancing need of the bank; they are not earmarked to any one of the BASE standards.",
+        "by": [
+          "Standard Bank Group"
+        ],
+        "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Standard Bank Group Tier 2 green notes SST204, due 2029",
+        "detail": "issued 23 May 2024 (the 2025 report prints 2025/05/23) · Tier 2 green notes SST204 of Standard Bank Group · due 30 June 2029 · 1 512 000 000 (ZAR equivalent) · fully allocated · coupon and ISIN not given · no arranger named",
+        "amount": "1 512 000 000 (ZAR equivalent)",
+        "money": true,
+        "note": "Issue date, maturity date and value from the Treasury-related impact and allocation report of Standard Bank Group’s Sustainability Disclosures Report 2025, which shows all bonds fully allocated at 31 December 2025: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf. The 2024 report prints the same row with an issue date of 2024/05/23, where the 2025 report prints 2025/05/23; both are shown: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2024/SBG_SustainabilityDisclosuresReport2024.pdf. The report calls this date the maturity date and gives no call date. A GSS+ bond of a bank with no development bank named, found during the wall build, not on record",
+        "text": "Green Tier 2 capital notes of Standard Bank Group, whose proceeds are allocated to green assets. They fall due on 30 June 2029, a refinancing need of the bank; they are not earmarked to any one of the BASE standards.",
+        "by": [
+          "Standard Bank Group"
+        ],
+        "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf"
+      },
+      {
+        "cat": "private",
+        "status": "Issued",
+        "tone": "active",
+        "name": "Standard Bank Group Tier 2 social notes SST205, due 2029",
+        "detail": "issued 10 December 2024 · Tier 2 social notes SST205 of Standard Bank Group · due 10 December 2029 · 3 600 000 000 (ZAR equivalent) · fully allocated · coupon and ISIN not given · no arranger named",
+        "amount": "3 600 000 000 (ZAR equivalent)",
+        "money": true,
+        "note": "Issue date, maturity date and value from the Treasury-related impact and allocation report of Standard Bank Group’s Sustainability Disclosures Report 2025, which shows all bonds fully allocated at 31 December 2025: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf. The 2024 report prints the same row: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2024/SBG_SustainabilityDisclosuresReport2024.pdf. The report calls this date the maturity date and gives no call date. A GSS+ bond of a bank with no development bank named, found during the wall build, not on record",
+        "text": "Social Tier 2 capital notes of Standard Bank Group, whose proceeds are allocated to finance for small, medium and micro enterprises and to personal and consumer finance. They fall due on 10 December 2029, a refinancing need of the bank; through finance for small businesses they serve the livelihood standard.",
+        "by": [
+          "Standard Bank Group"
+        ],
+        "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf"
       }
     ]
   },
