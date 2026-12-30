@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - THE PN PIPELINE - v2.0 - 2026-12-29
+PERFECT NATIONS - THE PN PIPELINE - v2.1 - 2026-12-29
 Served live from GitHub (pages/pipeline.html) by the Perfect Nations Live Pages plugin on /pipeline/, in place of the
 Custom HTML block whose root id is pn-pipeline. BUILT by tools/build_pn_pipeline.py from src/pipeline.html,
 data/pipeline-rules.json and the deal index (tools/deals_index.py); do not edit the
@@ -35,6 +35,9 @@ v1.6 (3 Dec 2026), Preeti Sinha, Founder: "I want as many development financing 
 v2.0 (29 Dec 2026, Preeti Sinha, President and CEO: "I need to make each of the pages ... more eye-catching and attractive in
   design"): the deals as lights, one for each, running from six regions into one gold figure; the structures as gold bars; the
   deals of the week led by a picture; and the bonds falling due as four years of gold marks, one for each bond.
+v2.1 (29 Dec 2026, Preeti Sinha, President and CEO: "reduce the size of the font and make things a bit more compact, like
+  the home page"): the homepage's section sizes and spacing; one headline and one figure size for every deal; on phones each
+  structure, its bar and its count share one row, the bar at the top is one line and the four years stand side by side.
 =========================================================================== -->
 <style>
 #pn-pipeline{
@@ -175,6 +178,85 @@ body.admin-bar #pn-pipeline .sp-tabs{ top:32px; }
   #pn-pipeline .pl-due{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 20px; }
   #pn-pipeline .sp-close__r .sp-btn{ width:100%; }
 }
+/* v2.1: compact, in the sizes of the homepage sections */
+#pn-pipeline h1{ padding-top:clamp(16px,2.6vh,28px); font-size:clamp(3.4rem,7.4vw,7rem); line-height:.86; }
+#pn-pipeline .pl-line{ margin-top:clamp(12px,1.4vw,20px); max-width:none; font-size:clamp(1.15rem,1.6vw,1.5rem); }
+#pn-pipeline .pl-flow{ height:clamp(270px,38vh,360px); margin-top:8px; }
+#pn-pipeline .pl-regs li{ font-size:1.1rem; }
+#pn-pipeline .pl-regs b{ font-size:clamp(1.5rem,2vw,1.9rem); }
+#pn-pipeline .pl-mouth{ font-size:clamp(6rem,13vw,12rem); }
+#pn-pipeline .pl-cap{ padding-top:8px; padding-bottom:16px !important; }
+#pn-pipeline .pl-cap p:last-child{ font-size:clamp(1.1rem,1.5vw,1.4rem); }
+#pn-pipeline .sp-tab{ min-height:44px; padding-top:12px; font-size:1.08rem; }
+#pn-pipeline .sp-tab em{ font-size:.95rem; }
+#pn-pipeline .sp-band{ padding:clamp(20px,3.4vh,34px) 0; scroll-margin-top:44px; }
+#pn-pipeline h2.sp-h{ font-size:clamp(1.9rem,3vw,2.7rem); line-height:1; letter-spacing:-.02em; }
+#pn-pipeline .sp-sub{ margin-top:6px; max-width:90ch; font-size:1.02rem; line-height:1.45; }
+#pn-pipeline .pl-s{ padding:4px 0; }
+#pn-pipeline .pl-s h3{ font-size:clamp(1.15rem,1.5vw,1.35rem); }
+#pn-pipeline .pl-s i{ height:24px; border-radius:0 6px 6px 0; }
+#pn-pipeline .pl-s b{ font-size:1.6rem; }
+#pn-pipeline .pl-also{ margin-top:12px; font-size:1rem; line-height:1.5; }
+#pn-pipeline .pl-lead{ grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); margin-top:14px; border-radius:16px; }
+#pn-pipeline .pl-lead figure{ min-height:clamp(220px,20vw,280px); }
+#pn-pipeline .pl-lead > div{ padding:clamp(14px,2vw,28px); }
+#pn-pipeline .pl-lead .pl-n{ font-size:1.15rem; }
+#pn-pipeline .pl-lead .pl-a, #pn-pipeline .pl-lead .pl-a.is-long, #pn-pipeline .sp-d > b, #pn-pipeline .sp-d > b.is-long{ font-size:clamp(1.9rem,2.8vw,2.5rem); line-height:1; letter-spacing:-.025em; }
+#pn-pipeline .pl-lead .pl-a{ margin-top:4px; }
+#pn-pipeline .pl-lead h3, #pn-pipeline .sp-d h3{ font-size:clamp(1.2rem,1.6vw,1.4rem); line-height:1.15; }
+#pn-pipeline .pl-lead h3{ margin-top:6px; }
+#pn-pipeline .pl-lead p:last-child{ margin-top:8px; font-size:.98rem; line-height:1.4; }
+#pn-pipeline .pl-week{ margin-top:6px !important; }
+#pn-pipeline .sp-d{ padding:10px 0; }
+#pn-pipeline .sp-d p.sp-n{ margin-bottom:1px; font-size:1.08rem; }
+#pn-pipeline .sp-foot{ margin-top:10px; }
+#pn-pipeline .pl-due{ margin-top:14px; }
+#pn-pipeline .pl-due span.pl-m{ gap:4px; }
+#pn-pipeline .pl-due span.pl-m i{ height:clamp(9px,1vw,14px); border-radius:3px; }
+#pn-pipeline .pl-due p{ margin-top:8px; padding-top:6px; font-size:clamp(1.15rem,1.5vw,1.4rem); }
+#pn-pipeline .pl-due b{ font-size:clamp(1.9rem,3vw,2.7rem); line-height:.9; }
+#pn-pipeline .sp-close{ padding:clamp(20px,3.4vh,34px) 0; }
+#pn-pipeline .sp-close h2{ max-width:34ch; font-size:clamp(1.7rem,2.8vw,2.5rem); line-height:1; }
+#pn-pipeline .sp-close__r{ margin-top:14px; }
+#pn-pipeline .sp-nav{ margin-top:16px; padding-top:6px; }
+@media (max-width:720px){
+  #pn-pipeline h1{ padding-top:14px; font-size:clamp(2.7rem,14vw,3.6rem); }
+  #pn-pipeline .pl-line{ margin-top:8px; font-size:1.12rem; line-height:1.2; }
+  #pn-pipeline .pl-flow{ height:258px; margin-top:8px; }
+  #pn-pipeline .pl-regs li{ font-size:.92rem; }
+  #pn-pipeline .pl-regs b{ font-size:1.3rem; }
+  #pn-pipeline .pl-mouth{ font-size:clamp(4.6rem,24vw,6rem); }
+  #pn-pipeline .pl-cap{ gap:2px; padding-top:6px; padding-bottom:12px !important; }
+  #pn-pipeline .sp-tab{ flex-direction:row; align-items:center; gap:6px; min-height:44px; padding-top:0; font-size:1.02rem; }
+  #pn-pipeline .sp-tab em{ font-size:.92rem; }
+  #pn-pipeline .sp-band{ padding:18px 0; }
+  #pn-pipeline h2.sp-h{ font-size:1.5rem; }
+  #pn-pipeline .sp-sub{ margin-top:4px; font-size:.95rem; line-height:1.4; }
+  #pn-pipeline ul.sp-l{ border-top-width:2px; }
+  #pn-pipeline .pl-s{ grid-template-columns:10.6rem minmax(0,1fr); gap:0 8px; padding:6px 0; }
+  #pn-pipeline .pl-s h3{ font-size:1.02rem; }
+  #pn-pipeline .pl-s p{ gap:7px; padding-right:2.2rem; }
+  #pn-pipeline .pl-s i{ height:14px; max-width:none; border-radius:0 4px 4px 0; }
+  #pn-pipeline .pl-s b{ font-size:1.2rem; }
+  #pn-pipeline .pl-also{ margin-top:10px; font-size:.92rem; line-height:1.45; }
+  #pn-pipeline .pl-lead{ grid-template-columns:minmax(0,1fr); margin-top:10px; border-radius:14px; }
+  #pn-pipeline .pl-lead figure{ min-height:0; height:min(58vw,250px); }
+  #pn-pipeline .pl-lead > div{ padding:12px 14px 14px; }
+  #pn-pipeline .pl-lead .pl-n, #pn-pipeline .sp-d p.sp-n{ font-size:1.02rem; }
+  #pn-pipeline .pl-lead .pl-a, #pn-pipeline .pl-lead .pl-a.is-long, #pn-pipeline .sp-d > b, #pn-pipeline .sp-d > b.is-long{ font-size:1.6rem; }
+  #pn-pipeline .pl-lead h3, #pn-pipeline .sp-d h3{ font-size:1.14rem; }
+  #pn-pipeline .pl-lead h3{ margin-top:4px; }
+  #pn-pipeline .pl-lead p:last-child, #pn-pipeline .sp-d p{ font-size:.92rem; line-height:1.35; }
+  #pn-pipeline .pl-lead p:last-child{ margin-top:5px; }
+  #pn-pipeline .sp-d{ gap:2px; padding:10px 0; }
+  #pn-pipeline .sp-foot{ gap:2px; font-size:.88rem; }
+  #pn-pipeline .pl-due{ grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 12px; margin-top:12px; }
+  #pn-pipeline .pl-due span.pl-m{ gap:3px; }
+  #pn-pipeline .pl-due p{ flex-direction:column; gap:3px; border-top-width:2px; font-size:1.02rem; }
+  #pn-pipeline .pl-due b{ font-size:1.6rem; }
+  #pn-pipeline .sp-close{ padding:18px 0; }
+  #pn-pipeline .sp-close h2{ font-size:1.5rem; }
+}
 @media (prefers-reduced-motion:reduce){ #pn-pipeline *{ animation:none !important; transition:none !important; } }
 </style>
 <div id="pn-pipeline">
@@ -196,7 +278,7 @@ body.admin-bar #pn-pipeline .sp-tabs{ top:32px; }
   <section class="sp-band" id="pl-coming" aria-labelledby="pl-coming-h">
     <div class="sp-in">
       <h2 class="sp-h" id="pl-coming-h">How the money is structured</h2>
-      <p class="sp-sub" style="margin-bottom:18px">Announced, planned or approved in the last twelve months. Seven were announced by the sovereign itself.</p>
+      <p class="sp-sub" style="margin-bottom:12px">Announced, planned or approved in the last twelve months. Seven were announced by the sovereign itself.</p>
       <ul class="sp-l"><li class="pl-s"><h3>Development programmes</h3><p><i style="width:80%" aria-hidden="true"></i><b>229</b></p></li><li class="pl-s"><h3>Development bank loans</h3><p><i style="width:76%" aria-hidden="true"></i><b>218</b></p></li><li class="pl-s"><h3>Grants</h3><p><i style="width:24%" aria-hidden="true"></i><b>69</b></p></li><li class="pl-s"><h3>Climate and nature funds</h3><p><i style="width:15%" aria-hidden="true"></i><b>42</b></p></li><li class="pl-s"><h3>Credit lines and SME finance</h3><p><i style="width:12%" aria-hidden="true"></i><b>35</b></p></li><li class="pl-s"><h3>Guarantees and risk-sharing</h3><p><i style="width:8%" aria-hidden="true"></i><b>23</b></p></li><li class="pl-s"><h3>Results-based finance</h3><p><i style="width:7%" aria-hidden="true"></i><b>19</b></p></li><li class="pl-s"><h3>IMF facilities</h3><p><i style="width:4%" aria-hidden="true"></i><b>12</b></p></li></ul>
       <p class="pl-also">Also coming: Project finance and PPPs <b>9</b>; GSS+ bonds <b>6</b>; Development bank bonds <b>6</b>; Sustainable loans <b>5</b>; Disaster risk finance <b>5</b>; Equity and impact funds <b>5</b>; Debt-for-nature swaps <b>3</b>; Outcome funds and impact bonds <b>2</b>; Sukuk and Islamic finance <b>1</b>; Carbon finance <b>1</b>.</p>
     </div>
@@ -205,7 +287,7 @@ body.admin-bar #pn-pipeline .sp-tabs{ top:32px; }
   <section class="sp-band is-dark" id="pl-week" aria-labelledby="pl-week-h">
     <div class="sp-in">
       <h2 class="sp-h" id="pl-week-h">Five deals to know this week</h2>
-      <div class="pl-lead"><figure><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-deal-health-barbados.jpg" alt="A nurse checks a man&#8217;s blood pressure at a clinic in Barbados. Perfect Nations image." width="1080" height="1080" style="object-position:50% 40%" loading="lazy" decoding="async"></figure><div><p class="pl-n"><a href="https://perfectnations.com/blueprints/barbados/">Barbados</a></p><p class="pl-a">$600M</p><h3><a href="https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative" target="_blank" rel="noopener">Debt-for-Resilience Operation for Health</a></h3><p>Inter-American Development Bank, World Bank Group, CAF and 2 more. Announced, Nov 2026. Picture: Perfect Nations image.</p></div></div>
+      <div class="pl-lead"><figure><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-deal-health-barbados.jpg" alt="A nurse checks a man&#8217;s blood pressure at a clinic in Barbados. Perfect Nations image." width="1080" height="1080" style="object-position:50% 12%" loading="lazy" decoding="async"></figure><div><p class="pl-n"><a href="https://perfectnations.com/blueprints/barbados/">Barbados</a></p><p class="pl-a">$600M</p><h3><a href="https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative" target="_blank" rel="noopener">Debt-for-Resilience Operation for Health</a></h3><p>Inter-American Development Bank, World Bank Group, CAF and 2 more. Announced, Nov 2026. Picture: Perfect Nations image.</p></div></div>
       <ul class="sp-l pl-week"><li class="sp-d"><b class="is-long">US$100 million</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/india/">India</a></p><h3><a href="https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs" target="_blank" rel="noopener">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG</a></h3></div><div><p>WaterEquity, IFC, Norfund and 1 more</p><p>Launched, Dec 2026. Project finance and PPPs</p></div></li><li class="sp-d"><b class="">$63M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/namibia/">Namibia</a></p><h3><a href="https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/" target="_blank" rel="noopener">Namibia for Life</a></h3></div><div><p>Ministry of Environment, Forestry and Tourism, Community Conservation Fund of Namibia, WWF and 1 more</p><p>Launched, May 2026. Climate and nature funds</p></div></li><li class="sp-d"><b class="">$50M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/el-salvador/">El Salvador</a></p><h3><a href="https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador" target="_blank" rel="noopener">Global credit line to the Fondo Social para la Vivienda, increase</a></h3></div><div><p>CABEI, Fondo Social para la Vivienda</p><p>Approved, Jul 2026. Credit lines and SME finance</p></div></li><li class="sp-d"><b class="">&#8364;25M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/albania/">Albania</a></p><h3><a href="https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html" target="_blank" rel="noopener">SME portfolio guarantee, ProCredit Bank Albania</a></h3></div><div><p>EBRD, European Union</p><p>Announced, Jul 2026. Guarantees and risk-sharing</p></div></li></ul>
       <div class="sp-foot"><span>A new selection every week, each linked to its source.</span><span>Amounts as each source states them, in their own currencies.</span></div>
       <script type="application/json" id="pl-data">{"n":[["Barbados","https://perfectnations.com/blueprints/barbados/"],["India","https://perfectnations.com/blueprints/india/"],["Namibia","https://perfectnations.com/blueprints/namibia/"],["El Salvador","https://perfectnations.com/blueprints/el-salvador/"],["Albania","https://perfectnations.com/blueprints/albania/"]],"k":{"swaps":"Debt-for-nature swaps","outcomes":"Outcome funds and impact bonds","sukuk":"Sukuk and Islamic finance","labelled":"GSS+ bonds","sloans":"Sustainable loans","imf":"IMF facilities","disaster":"Disaster risk finance","results":"Results-based finance","carbon":"Carbon finance","funds":"Climate and nature funds","equity":"Equity and impact funds","guarantees":"Guarantees and risk-sharing","lm":"Buybacks, exchanges and restructurings","bonds":"Development bank bonds","smefin":"Credit lines and SME finance","ppp":"Project finance and PPPs","loans":"Development bank loans","grants":"Grants","projects":"Development programmes"},"c":[[0,"swaps","Nov 2026","<a href=\"https://www.iadb.org/en/news/barbados-secures-us600-million-guarantees-landmark-collaborative-debt-resilience-initiative\" target=\"_blank\" rel=\"noopener\">Debt-for-Resilience Operation for Health<\/a>","Announced 18 November 2026 &#183; Guarantees from four development banks","$600M",1,"Announced","Inter-American Development Bank &#183; World Bank Group &#183; CAF +2","barbados debt-for-resilience operation for health announced 18 november 2026 \u00b7 guarantees from four development banks inter-american development bank world bank group caf caribbean development bank government of barbados","o"],[1,"ppp","Dec 2026","<a href=\"https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs\" target=\"_blank\" rel=\"noopener\">Municipal water equity platform: WaterEquity, IFC, Norfund and VA Tech WABAG<\/a>","Launched 9 December 2026, at the UN Water Conference in Abu Dhabi, among IFC&#8217;s new investment agreements in water platforms &#183; equity for municipal...","US$100 million",1,"Launched","WaterEquity &#183; IFC &#183; Norfund +1","india municipal water equity platform: waterequity, ifc, norfund and va tech wabag launched 9 december 2026, at the un water conference in abu dhabi, among ifcs new investment agreements in water platforms \u00b7 equity for municipal water and wastewater public-private partnership projects \u00b7 waterequity invests through its water & climate resilience fund \u00b7 va tech wabag co-invests a minority stake and is the technical partner \u00b7 the partners own release, marked draft, gives usd 100+ million \u00b7 waterequitys share not stated waterequity ifc norfund va tech wabag","o"],[2,"funds","May 2026","<a href=\"https://www.worldwildlife.org/news/press-releases/namibia-for-life-secures-historic-financing-win-for-community-led-conservation/\" target=\"_blank\" rel=\"noopener\">Namibia for Life<\/a>","Launched May 2026 &#183; Africa&#8217;s first Project Finance for Permanence &#183; Up to 100 communal conservancies &#183; May grow to more than $75 million","$63M",1,"Launched","Ministry of Environment, Forestry and Tourism &#183; Community Conservation Fund of Namibia &#183; WWF +1","namibia namibia for life launched may 2026 \u00b7 africas first project finance for permanence \u00b7 up to 100 communal conservancies \u00b7 may grow to more than $75 million ministry of environment, forestry and tourism community conservation fund of namibia wwf enduring earth","o"],[3,"smefin","Jul 2026","<a href=\"https://www.bcie.org/noticias/bcie-aprueba-usdollar50-millones-para-fortalecer-el-acceso-a-vivienda-de-miles-de-familias-en-el-salvador\" target=\"_blank\" rel=\"noopener\">Global credit line to the Fondo Social para la Vivienda, increase<\/a>","CABEI &#183; 28 July 2026 &#183; increase of US$50M &#183; line of US$103.7M in all &#183; social-interest housing","$50M",1,"Approved","CABEI &#183; Fondo Social para la Vivienda","el salvador global credit line to the fondo social para la vivienda, increase cabei \u00b7 28 july 2026 \u00b7 increase of us$50m \u00b7 line of us$103.7m in all \u00b7 social-interest housing cabei fondo social para la vivienda","o"],[4,"guarantees","Jul 2026","<a href=\"https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-procredit-bank-albania-with--25-million-guar.html\" target=\"_blank\" rel=\"noopener\">SME portfolio guarantee, ProCredit Bank Albania<\/a>","EBRD &#183; EU first-loss cover through EFSD+, Growth4All programme &#183; EU Delegation to Albania, 15 July 2026 &#183; covers 50% of the credit risk","&#8364;25M",1,"Announced","EBRD &#183; European Union","albania sme portfolio guarantee, procredit bank albania ebrd \u00b7 eu first-loss cover through efsd+, growth4all programme \u00b7 eu delegation to albania, 15 july 2026 \u00b7 covers 50% of the credit risk ebrd european union","o"]],"w":[],"x":[]}</script>
