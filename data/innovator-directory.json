@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "about": "The Innovator Directory of Perfect Nations: innovators already at work on the BASE standards, each listed in a recognised programme's own public portfolio and linked to its own site. One line each, in Perfect Nations' own words; no figure unless a primary source gives it. Read live by Innovator Profiles (/innovators/), 24 cards at a time. Kept by the Innovator Steward, in bulk runs, by pull request (Preeti Sinha, Founder and Chief Designer, 15 Dec 2026: \"I want thousands of innovators in the site\").",
   "kinds": [
     "Innovative enterprise",
@@ -120,6 +120,42 @@
     "village-capital": {
       "name": "Village Capital",
       "url": "https://vilcap.com/"
+    },
+    "fast-forward": {
+      "name": "Fast Forward",
+      "url": "https://www.ffwd.org/"
+    },
+    "elevate-prize": {
+      "name": "The Elevate Prize",
+      "url": "https://elevateprize.org/"
+    },
+    "world-habitat-awards": {
+      "name": "World Habitat Awards",
+      "url": "https://world-habitat.org/"
+    },
+    "wise-awards": {
+      "name": "WISE Awards and WISE Prize for Education (Qatar Foundation)",
+      "url": "https://www.wise-qatar.org/"
+    },
+    "imagine-h2o": {
+      "name": "Imagine H2O",
+      "url": "https://www.imagineh2o.org/"
+    },
+    "autodesk-foundation": {
+      "name": "Autodesk Foundation",
+      "url": "https://www.autodesk.org/"
+    },
+    "africas-business-heroes": {
+      "name": "Africa’s Business Heroes (Jack Ma Foundation)",
+      "url": "https://africabusinessheroes.org/"
+    },
+    "expo-live": {
+      "name": "Expo Live (Expo City Dubai)",
+      "url": "https://expocitydubai.com/expo-live"
+    },
+    "siemens-stiftung-empowering-people": {
+      "name": "empowering people. Network (Siemens Stiftung)",
+      "url": "https://siemens-stiftung.org/projects/empowering-people-network"
     }
   },
   "innovators": [
@@ -13398,6 +13434,1091 @@
       "url": "https://projektinspire.co.tz/",
       "programme": "segal-family-foundation",
       "listing": "https://www.segalfamilyfoundation.org/partners/projekt-inspire/"
+    },
+    {
+      "slug": "bright-saver",
+      "name": "Bright Saver",
+      "kind": "Social enterprise",
+      "standards": [
+        "Energy"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Supplies plug-in balcony solar kits that renters and people without a roof of their own can set up at home.",
+      "url": "https://www.brightsaver.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/press-release-2026-accelerator-cohort",
+      "year": 2026
+    },
+    {
+      "slug": "health-access-innovation",
+      "name": "Health Access Innovation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Helps patients challenge wrongful health insurance denials at no cost, from the first review of the case to the final appeal.",
+      "url": "https://healthaccessinnovation.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/press-release-2026-accelerator-cohort",
+      "year": 2026
+    },
+    {
+      "slug": "subjecttoclimate",
+      "name": "SubjectToClimate",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Gives school teachers free lessons, reviewed resources and student news for teaching climate in every subject.",
+      "url": "https://subjecttoclimate.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/press-release-2026-accelerator-cohort",
+      "year": 2026
+    },
+    {
+      "slug": "colorstack",
+      "name": "ColorStack",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "United States",
+        "Canada"
+      ],
+      "where": "United States and Canada",
+      "line": "Supports Black and Latinx computer science students with mentoring, campus chapters and career fairs as they move into technical work.",
+      "url": "https://www.colorstack.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/2024-accelerator",
+      "year": 2024
+    },
+    {
+      "slug": "uprooted-academy",
+      "name": "Uprooted Academy",
+      "kind": "Social enterprise",
+      "si": true,
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Los Angeles, United States",
+      "line": "Guides under-resourced high school students and their families through college planning on a platform built with super intelligence (SI).",
+      "url": "https://www.uprootedacademy.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/2024-accelerator",
+      "year": 2024
+    },
+    {
+      "slug": "beyond-12",
+      "name": "Beyond 12",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Coaches first-generation and low-income college students through near-peer mentors and a mobile app, so that more of them graduate.",
+      "url": "https://www.beyond12.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/fast-forward-2017-accelerator-cohort",
+      "year": 2017
+    },
+    {
+      "slug": "aiedu",
+      "name": "aiEDU",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Prepares students for life and work with super intelligence (SI) through classroom materials, teacher training and work with school systems.",
+      "url": "https://www.aiedu.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/fast-forward-virtual-2020-accelerator",
+      "year": 2020
+    },
+    {
+      "slug": "lemontree",
+      "name": "Lemontree",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "New York City and other cities, United States",
+      "line": "Helps people short of food find nearby pantries by text message, WhatsApp or web, with reviews from others who have used them.",
+      "url": "https://www.foodhelpline.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/2021-accelerator",
+      "year": 2021
+    },
+    {
+      "slug": "learn-fresh",
+      "name": "Learn Fresh",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Teaches mathematics and science to young people in low-income communities through games built around professional sports.",
+      "url": "https://www.learnfresh.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/meet-fast-forwards-2016-accelerator-cohort",
+      "year": 2016
+    },
+    {
+      "slug": "commonlit",
+      "name": "CommonLit",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Gives teachers and students free reading passages and full teaching units to build literacy across the school years.",
+      "url": "https://www.commonlit.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/meet-fast-forwards-2016-accelerator-cohort",
+      "year": 2016
+    },
+    {
+      "slug": "quill",
+      "name": "Quill",
+      "kind": "Social enterprise",
+      "si": true,
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Offers students free short writing and grammar exercises with instant feedback, for use in class or at home.",
+      "url": "https://www.quill.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/blog/fast-forward-growth-accelerator",
+      "year": 2022
+    },
+    {
+      "slug": "koko",
+      "name": "Koko",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [],
+      "where": "Online",
+      "line": "Connects young people in distress with free, anonymous peer support and self-help tools on the online platforms they already use.",
+      "url": "https://kokocares.org/",
+      "programme": "fast-forward",
+      "listing": "https://www.ffwd.org/accelerator"
+    },
+    {
+      "slug": "sola",
+      "name": "SOLA (School of Leadership, Afghanistan)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Afghanistan",
+        "Rwanda"
+      ],
+      "where": "Rwanda, and online for Afghan girls everywhere",
+      "line": "Educates Afghan girls at a boarding school in Rwanda and through a free online academy delivered over WhatsApp.",
+      "url": "https://www.sola-afghanistan.org/",
+      "programme": "elevate-prize",
+      "listing": "https://elevateprize.org/winners/",
+      "year": 2026
+    },
+    {
+      "slug": "chef-ann-foundation",
+      "name": "Chef Ann Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food",
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Helps schools replace ultraprocessed meals with fresh food cooked from scratch, through training, recipes and salad bar equipment.",
+      "url": "https://www.chefannfoundation.org/",
+      "programme": "elevate-prize",
+      "listing": "https://elevateprize.org/winners/",
+      "year": 2026
+    },
+    {
+      "slug": "kabakoo",
+      "name": "Kabakoo",
+      "kind": "Social enterprise",
+      "si": true,
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Mali",
+        "Togo"
+      ],
+      "where": "West Africa, from Bamako and Lomé",
+      "line": "Trains young West Africans in digital and practical skills through community learning and a super intelligence (SI) mentor.",
+      "url": "https://www.kabakoo.africa/",
+      "programme": "elevate-prize",
+      "listing": "https://elevateprize.org/winners/",
+      "year": 2025
+    },
+    {
+      "slug": "natifs",
+      "name": "NATIFS (North American Traditional Indigenous Food Systems)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Minneapolis, United States",
+      "line": "Restores Indigenous foodways through a teaching kitchen, a restaurant and an online market for Native food producers.",
+      "url": "https://natifs.org/",
+      "programme": "elevate-prize",
+      "listing": "https://elevateprize.org/winners/",
+      "year": 2025
+    },
+    {
+      "slug": "creativets",
+      "name": "CreatiVets",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Helps wounded veterans work through trauma in free programmes of songwriting, art, photography and screenwriting.",
+      "url": "https://creativets.org/",
+      "programme": "elevate-prize",
+      "listing": "https://elevateprize.org/winners/",
+      "year": 2025
+    },
+    {
+      "slug": "hastings-commons",
+      "name": "Hastings Commons",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood"
+      ],
+      "nations": [
+        "United Kingdom"
+      ],
+      "where": "Hastings, England",
+      "line": "Buys derelict buildings in Hastings, holds them in community ownership and turns them into rent-capped homes and workspaces for local people.",
+      "url": "https://hastingscommons.com/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/2025-world-habitat-award-winners-announced/",
+      "year": 2025
+    },
+    {
+      "slug": "stopa-slovensko",
+      "name": "STOPA Slovensko",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood"
+      ],
+      "nations": [
+        "Slovakia"
+      ],
+      "where": "Bratislava",
+      "line": "Helps people without a home in Bratislava through street outreach, supported housing and work therapy that leads towards independent living.",
+      "url": "https://www.stopaslovensko.sk/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/2025-world-habitat-award-winners-announced/",
+      "year": 2025
+    },
+    {
+      "slug": "mutual-housing-california",
+      "name": "Mutual Housing California",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Northern California",
+      "line": "Develops and manages affordable, sustainable homes in California, with programmes that help residents lead in their own communities.",
+      "url": "https://www.mutualhousing.com/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/the-2026-world-habitat-awards-winners-announced",
+      "year": 2026
+    },
+    {
+      "slug": "hameaux-legers",
+      "name": "Hameaux Légers",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "France"
+      ],
+      "where": "Brittany and other parts of France",
+      "line": "Helps residents and town councils in France create small ecological hamlets of affordable homes that can be moved or taken down.",
+      "url": "https://www.hameaux-legers.org/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/the-2026-world-habitat-awards-winners-announced",
+      "year": 2026
+    },
+    {
+      "slug": "homes-for-good-scotland",
+      "name": "Homes for Good",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United Kingdom"
+      ],
+      "where": "Glasgow and the west of Scotland",
+      "line": "Brings empty homes back into use and lets them to people in housing need in Scotland, with support that helps tenants keep their homes.",
+      "url": "https://www.homesforgood.org.uk/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/press-releases/2023-world-habitat-awards-winners-announced/",
+      "year": 2023
+    },
+    {
+      "slug": "sostre-civic",
+      "name": "Sostre Cívic",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "Spain"
+      ],
+      "where": "Catalonia",
+      "line": "Develops cooperative housing in Catalonia where members hold a lasting right to use an affordable home that stays out of the speculative market.",
+      "url": "https://sostrecivic.coop/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/press-releases/2023-world-habitat-awards-winners-announced/",
+      "year": 2023
+    },
+    {
+      "slug": "la-cigue",
+      "name": "La Ciguë",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "Switzerland"
+      ],
+      "where": "Geneva",
+      "line": "Runs low-cost shared homes for students and interns in Geneva, as a non-profit cooperative that its residents manage themselves.",
+      "url": "https://cigue.ch/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/the-pioneering-housing-initiatives-combating-climate-injustice-and-empowering-communities-2024-world-habitat-awards-announced/",
+      "year": 2024
+    },
+    {
+      "slug": "community-land-trust-brussels",
+      "name": "Community Land Trust Brussels",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "Belgium"
+      ],
+      "where": "Brussels",
+      "line": "Builds homes that low-income families in Brussels can buy while the land stays in common ownership, which keeps each home affordable.",
+      "url": "https://cltb.be/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/from-housing-rights-to-housing-affordability-the-2021-world-habitat-awards-winners-announced/",
+      "year": 2021
+    },
+    {
+      "slug": "modulo-sanitario",
+      "name": "Módulo Sanitario",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water",
+        "Shelter",
+        "Health"
+      ],
+      "nations": [
+        "Argentina"
+      ],
+      "where": "Buenos Aires, Córdoba and San Luis",
+      "line": "Installs ready-made bathrooms with volunteers for families in Argentina whose homes have none, so that they can live in better health.",
+      "url": "https://modulosanitario.org/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/awards/winners/modulo-sanitario/",
+      "year": 2021
+    },
+    {
+      "slug": "utcarol-lakasba",
+      "name": "From Streets to Homes Association (Utcáról Lakásba)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "Hungary"
+      ],
+      "where": "Budapest",
+      "line": "Renovates empty flats and rents them at reduced rates to homeless families, refugees and young people leaving state care in Hungary.",
+      "url": "https://utcarollakasba.hu/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/news/adapting-housing-first-for-homeless-and-low-income-people-in-budapest-world-habitat-awards-bronze-winner-2020/",
+      "year": 2020
+    },
+    {
+      "slug": "come-dream-come-build",
+      "name": "come dream. come build. (cdcb)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Rio Grande Valley, Texas",
+      "line": "Helps families in South Texas build, buy, repair or rent an affordable home, with housing counselling at each step.",
+      "url": "https://cdcb.org/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/awards/winners/micasita-incremental-financing-for-affordable-home-expansion/",
+      "year": 2021
+    },
+    {
+      "slug": "alsama-project",
+      "name": "Alsama Project",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Lebanon",
+        "Syria"
+      ],
+      "where": "Beirut refugee camps and Homs",
+      "line": "Teaches refugee and displaced teenagers who missed school, taking them from first reading to a secondary certificate in a shortened course.",
+      "url": "https://alsamaproject.com/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/innovation/wise-prize-for-education"
+    },
+    {
+      "slug": "deaf-reach",
+      "name": "Deaf Reach",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Pakistan"
+      ],
+      "where": "Pakistan",
+      "line": "Runs schools and training centres for deaf children and young people in Pakistan, with sign language resources and help into work.",
+      "url": "https://deafreach.com/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/innovation/wise-prize-for-education"
+    },
+    {
+      "slug": "toy8",
+      "name": "TOY8",
+      "kind": "SI innovation",
+      "standards": [
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "Malaysia"
+      ],
+      "where": "Sarawak and other parts of Malaysia",
+      "line": "Uses super intelligence (SI) to screen young children for developmental delays and guides preschool teachers in giving early support.",
+      "url": "https://www.toyeight.com/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/innovation/wise-prize-for-education"
+    },
+    {
+      "slug": "kiwix",
+      "name": "Kiwix",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [],
+      "where": "Worldwide; based in Lausanne, Switzerland",
+      "line": "Lets schools and people with little or no internet read encyclopedias, medical guides and lessons offline, through a free app and local hotspots.",
+      "url": "https://get.kiwix.org/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/project/kiwix/",
+      "year": 2021
+    },
+    {
+      "slug": "connected-north",
+      "name": "Connected North",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "Canada"
+      ],
+      "where": "Yukon, Northwest Territories and Nunavut",
+      "line": "Brings online learning, role models and wellbeing support to students in schools across remote northern communities of Canada.",
+      "url": "https://connectednorth.org/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/project/connected-north-2/",
+      "year": 2022
+    },
+    {
+      "slug": "tumo",
+      "name": "TUMO Center for Creative Technologies",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Armenia",
+        "France",
+        "Germany",
+        "United States"
+      ],
+      "where": "Yerevan, with centres in other countries",
+      "line": "Offers teenagers free learning in programming, design, film, music and robotics, at their own pace and with coaches.",
+      "url": "https://tumo.org/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/voices/articles/beyond-the-prize-what-it-really-takes-to-scale-an-education-innovation/details",
+      "year": 2025
+    },
+    {
+      "slug": "cimientos",
+      "name": "Cimientos",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Argentina",
+        "Uruguay"
+      ],
+      "where": "Argentina and Uruguay",
+      "line": "Supports young people from vulnerable homes with tutors and scholarships so that they finish secondary school and move on to study or work.",
+      "url": "https://www.cimientos.org/",
+      "programme": "wise-awards",
+      "listing": "https://www.wise-qatar.org/project/future-graduates-argentina/",
+      "year": 2012
+    },
+    {
+      "slug": "solar-water-solutions",
+      "name": "Solar Water Solutions",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Water"
+      ],
+      "nations": [
+        "Tuvalu",
+        "Papua New Guinea",
+        "Tonga",
+        "Kenya",
+        "Namibia",
+        "Madagascar"
+      ],
+      "where": "Espoo, Finland; Pacific islands and Africa",
+      "line": "Builds sun-powered systems that turn seawater and brackish water into drinking water for island villages and remote communities.",
+      "url": "https://solarwatersolutions.com/",
+      "programme": "imagine-h2o",
+      "listing": "https://www.imagineh2o.org/introducing-imagine-h2o-asias-fifth-cohort-of-water-tech-startups/",
+      "year": 2024
+    },
+    {
+      "slug": "waihome",
+      "name": "WaiHome",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Water",
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Oʻahu, Hawaiʻi, United States",
+      "line": "Makes an above-ground wastewater treatment unit that lets Hawaiʻi homeowners replace a cesspool without heavy digging.",
+      "url": "https://www.waihome.com/",
+      "programme": "imagine-h2o",
+      "listing": "https://www.imagineh2o.org/portfolio/list/",
+      "year": 2025
+    },
+    {
+      "slug": "solarbuddy",
+      "name": "SolarBuddy",
+      "kind": "Social enterprise",
+      "standards": [
+        "Energy",
+        "Education"
+      ],
+      "nations": [
+        "Australia",
+        "Cambodia",
+        "Papua New Guinea"
+      ],
+      "where": "Queensland, Australia; Pacific, Asia, Africa and Latin America",
+      "line": "Gives solar lights to children and families in homes without electricity, and runs hands-on science lessons with schools.",
+      "url": "https://www.solarbuddy.org/",
+      "programme": "autodesk-foundation",
+      "listing": "https://www.autodesk.org/portfolio/solar-buddy/case-study"
+    },
+    {
+      "slug": "gradient",
+      "name": "Gradient",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Shelter",
+        "Energy"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States",
+      "line": "Makes a window heat pump that plugs into an ordinary socket to heat and cool homes and apartments without a central system.",
+      "url": "https://gradientcomfort.com/",
+      "programme": "autodesk-foundation",
+      "listing": "https://www.autodesk.org/portfolio/gradient"
+    },
+    {
+      "slug": "isaic",
+      "name": "ISAIC (Industrial Sewing and Innovation Center)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Detroit, Michigan, United States",
+      "line": "Trains Detroit residents in industrial sewing and garment making, and opens its equipment to local makers and small clothing businesses.",
+      "url": "https://isaic.org/",
+      "programme": "autodesk-foundation",
+      "listing": "https://blogs.autodesk.com/autodesk-foundation/2021/11/09/meet-five-organizations-leveraging-engineering-for-change-fellows-for-impact/"
+    },
+    {
+      "slug": "amaati",
+      "name": "AMAATI",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Ghana"
+      ],
+      "where": "Tamale, northern Ghana",
+      "line": "Grows fonio on worn-out land with rural women, many of them landless, then mills it and sells it as food for Ghanaian households.",
+      "url": "https://amaatigroup.com/",
+      "programme": "africas-business-heroes",
+      "listing": "https://www.africabusinessheroes.org/fr/anniversary-report"
+    },
+    {
+      "slug": "aptech-africa",
+      "name": "Aptech Africa",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Water"
+      ],
+      "nations": [
+        "Uganda",
+        "South Sudan",
+        "Central African Republic",
+        "Liberia",
+        "Sierra Leone",
+        "DR Congo",
+        "Guinea",
+        "Cameroon",
+        "Burundi"
+      ],
+      "where": "Offices across Africa",
+      "line": "Installs solar power and solar water pumps for homes, small farms, schools, hospitals and communities.",
+      "url": "https://aptechafrica.com/",
+      "programme": "africas-business-heroes",
+      "listing": "https://www.africabusinessheroes.org/fr/anniversary-report"
+    },
+    {
+      "slug": "mdaas-global",
+      "name": "MDaaS Global",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Nigeria",
+        "Cameroon"
+      ],
+      "where": "Lagos, with centres across Nigeria and in Douala",
+      "line": "Runs BeaconHealth diagnostic centres that bring medical tests and scans to communities short of clinical care.",
+      "url": "https://www.mdaas.io/",
+      "programme": "africas-business-heroes",
+      "listing": "https://www.africabusinessheroes.org/fr/anniversary-report"
+    },
+    {
+      "slug": "shonaquip",
+      "name": "Shonaquip Social Enterprise",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "Cape Town and Southern Africa",
+      "line": "Makes wheelchairs and posture supports for children with disabilities, and trains the families and health workers who care for them.",
+      "url": "https://shonaquipse.org.za/",
+      "programme": "africas-business-heroes",
+      "listing": "https://www.africabusinessheroes.org/fr/anniversary-report"
+    },
+    {
+      "slug": "enko-education",
+      "name": "Enko Education",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Cameroon",
+        "Mali",
+        "Senegal"
+      ],
+      "where": "School network across Africa",
+      "line": "Runs a network of schools across Africa that prepares young people for university at home and abroad.",
+      "url": "https://www.enkoeducation.com/",
+      "programme": "africas-business-heroes",
+      "listing": "https://www.africabusinessheroes.org/fr/anniversary-report"
+    },
+    {
+      "slug": "sprints",
+      "name": "Sprints",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Egypt"
+      ],
+      "where": "Cairo, with learners online",
+      "line": "Assesses graduates’ technology skills, builds each a learning path and helps them into a first job.",
+      "url": "https://sprints.ai/",
+      "programme": "africas-business-heroes",
+      "listing": "https://africabusinessheroes.org/en/the-prize/abh-overview-2023",
+      "year": 2023
+    },
+    {
+      "slug": "blossom-academy",
+      "name": "Blossom Academy",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Ghana",
+        "Nigeria",
+        "Rwanda"
+      ],
+      "where": "Accra, Lagos and Kigali",
+      "line": "Trains young Africans in data and digital skills, then links graduates with employers.",
+      "url": "https://blossom.africa/",
+      "programme": "expo-live",
+      "listing": "https://www.expocitydubai.com/en/global-innovators/blossom-heights-foundation/"
+    },
+    {
+      "slug": "alteryouth",
+      "name": "alteryouth",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Bangladesh"
+      ],
+      "where": "Bangladesh",
+      "line": "Matches individual donors with children in government primary schools and supports each child’s schooling through a scholarship.",
+      "url": "https://alteryouth.com/",
+      "programme": "expo-live",
+      "listing": "https://www.expocitydubai.com/en/global-innovators/blossom-heights-foundation/"
+    },
+    {
+      "slug": "eindollarbrille",
+      "name": "EinDollarBrille (GoodVision)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Bolivia",
+        "Brazil",
+        "Burkina Faso",
+        "India",
+        "Kenya",
+        "Colombia",
+        "Liberia",
+        "Malawi",
+        "Nepal",
+        "Paraguay",
+        "Peru"
+      ],
+      "where": "Africa, Asia and South America; based in Erlangen, Germany",
+      "line": "Trains local people to make, fit and sell sturdy, low-cost glasses, and runs eye tests for children and adults who could not otherwise afford to see clearly.",
+      "url": "https://www.eindollarbrille.de/",
+      "programme": "siemens-stiftung-empowering-people",
+      "listing": "https://siemens-stiftung.org/projects/empowering-people-network"
+    },
+    {
+      "slug": "cova",
+      "name": "Cova",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water",
+        "Health"
+      ],
+      "nations": [
+        "El Salvador",
+        "Honduras",
+        "Nicaragua"
+      ],
+      "where": "Rural Central America",
+      "line": "Works with village water boards to keep drinking water safe through visiting technicians, and teaches water, sanitation and hygiene in schools.",
+      "url": "https://covaagua.org/",
+      "programme": "siemens-stiftung-empowering-people",
+      "listing": "https://siemens-stiftung.org/projects/empowering-people-network"
+    },
+    {
+      "slug": "hippo-roller",
+      "name": "Hippo Roller",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water"
+      ],
+      "nations": [
+        "South Africa",
+        "Zambia",
+        "Botswana",
+        "Marshall Islands"
+      ],
+      "where": "Made in South Africa and sent to communities in many nations",
+      "line": "Makes a rolling water drum that lets families without a tap bring home far more water in each trip, without carrying heavy buckets on the head.",
+      "url": "https://hipporoller.org/",
+      "programme": "siemens-stiftung-empowering-people",
+      "listing": "https://siemens-stiftung.org/projects/empowering-people-network"
+    },
+    {
+      "slug": "shipo",
+      "name": "SHIPO (Southern Highlands Participatory Organisation)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water",
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Njombe and other regions of Tanzania",
+      "line": "Helps Tanzanian communities gain clean water and better schools, and trains local entrepreneurs in affordable well and pump technologies.",
+      "url": "https://shipo.or.tz/",
+      "programme": "siemens-stiftung-empowering-people",
+      "listing": "https://siemens-stiftung.org/projects/empowering-people-network"
+    },
+    {
+      "slug": "bidhaa-sasa",
+      "name": "Bidhaa Sasa",
+      "kind": "Social enterprise",
+      "standards": [
+        "Energy",
+        "Water",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya",
+        "Uganda"
+      ],
+      "where": "Rural Kenya and Uganda",
+      "line": "Brings electric pressure cookers, water tanks and farm tools to rural families through networks of women, with home delivery and the cost spread over time.",
+      "url": "https://bidhaa.co.ke/",
+      "programme": "siemens-stiftung-empowering-people",
+      "listing": "https://siemens-stiftung.org/projects/empowering-people-network"
+    },
+    {
+      "slug": "glami",
+      "name": "GLAMI (Girls Livelihood and Mentorship Initiative)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Mentors secondary school girls through life skills and leadership courses so that they finish school and move on to university or work.",
+      "url": "https://glami.or.tz/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/glami/"
+    },
+    {
+      "slug": "fvs-amie-des-enfants",
+      "name": "FVS-Amie des Enfants",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "Burundi"
+      ],
+      "where": "Bujumbura, Burundi",
+      "line": "Supports orphans and vulnerable children in Burundi through community solidarity groups, a school, family livelihoods and a mutual health fund.",
+      "url": "https://www.fvs-amiedesenfants.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/fvs-amie-des-enfants/"
+    },
+    {
+      "slug": "climate-hub-tanzania",
+      "name": "Climate Hub Tanzania",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Energy"
+      ],
+      "nations": [
+        "Tanzania"
+      ],
+      "where": "Tanzania",
+      "line": "Trains young women and students in climate action through fellowships and school eco-hubs, and brings biogas and solar energy to communities.",
+      "url": "https://climatehubtz.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/climate-hub-tanzania/"
+    },
+    {
+      "slug": "groundbreaker-talents",
+      "name": "Groundbreaker Talents",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Kampala, Uganda",
+      "line": "Gives young women from low-income homes free residential training in software and helps them into their first technology jobs.",
+      "url": "https://groundbreaker.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/groundbreaker-talents/"
+    },
+    {
+      "slug": "era92",
+      "name": "era92 Group",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Uganda",
+      "line": "Trains young people in Uganda in branding, film, digital and virtual assistance skills at local hubs and links them to work.",
+      "url": "https://era92.com/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/our-partners/"
+    },
+    {
+      "slug": "rwamagana-leaders-school",
+      "name": "Rwamagana Leaders’ School",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Rwanda"
+      ],
+      "where": "Rwamagana, Rwanda",
+      "line": "Runs a secondary school with boarding for girls and boys in Rwamagana, Rwanda, with sponsorship for students whose families need it.",
+      "url": "https://rwandaschoolproject.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/rwamagana-leaders-school/"
+    },
+    {
+      "slug": "smart-girls-uganda",
+      "name": "Smart Girls Uganda",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Wakiso, Uganda",
+      "line": "Trains young women in trades such as mechanics, plumbing and welding, and makes solar school bags that carry a study light and washable pads.",
+      "url": "https://smartgirlsug.org/",
+      "programme": "segal-family-foundation",
+      "listing": "https://www.segalfamilyfoundation.org/partners/smart-girls-uganda/"
+    },
+    {
+      "slug": "giroscope",
+      "name": "Giroscope",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood"
+      ],
+      "nations": [
+        "United Kingdom"
+      ],
+      "where": "Hull, England",
+      "line": "A community charity in Hull that works on housing, skills and neighbourhood renewal, with workshops and volunteering that help local people towards a job.",
+      "url": "https://giroscope.org.uk/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/blog/heres-7-world-habitat-award-winners-and-finalists-working-in-harmony-with-wildlife/"
     }
   ]
 }
