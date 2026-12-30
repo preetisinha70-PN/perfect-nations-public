@@ -1,10 +1,13 @@
 <!-- ===========================================================================
-PERFECT NATIONS - STATE OF NATIONS - v13.22 - built 2026-12-30 - ONE FILE, LIVE DATA
+PERFECT NATIONS - STATE OF NATIONS - v13.23 - built 2026-12-30 - ONE FILE, LIVE DATA
 perfectnations.com/state-of-nations/. Root id pn-son (manifest key pn-son): the Perfect Nations Live
 Pages plugin serves this file in place of the code pasted in the page's one Custom HTML widget.
 BUILT, never edited by hand: edit src/state-of-nations.html, then run
 python3 tools/build_state_of_nations.py. Kept by the State of Nations Steward (the page) and the
 Correspondent (the data: data/state-of-nations.json, data/solutions-by-nation.json).
+v13.23 (30 Dec 2026, Preeti Sinha, President and CEO: "Yes", to the 15-minute refresh for State of Nations): the wire is
+  read first from the deal database's own file (public.site_files, name wire, renewed every 10 minutes just after the
+  database takes in main); then site/wire.json on GitHub, whose schedule can lag by hours; then the file in data/.
 v13.20 (30 Dec 2026, Preeti Sinha, President and CEO: "Ok", to trimming the empty space): on phones the cards of
   Perfect Nations Analysis are even and shorter; the whole headline is in the Analysis itself.
 v13.19 (30 Dec 2026, Preeti Sinha, President and CEO: "Can you make private capital band full screen like pn analysis"):
@@ -1287,6 +1290,7 @@ html.pn-son-lock,html.pn-son-lock body{ overflow:hidden; }
 //--></script>
 <div id="pn-son" data-cat="dispatches"
   data-feed="https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/data/state-of-nations.json https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/data/state-of-nations.json"
+  data-wire-db="https://jaehxbsqmodbbanaulbl.supabase.co/rest/v1/site_files?name=eq.wire" data-wire-key="sb_publishable_mWTJ89WE7UVVx3f-xswk_Q_FvdYnLNQ"
   data-wire="https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/site-data/site/wire.json https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@site-data/site/wire.json">
 
   <section class="sn-band sn-paper" id="sn-wire" aria-labelledby="sn-h1">
@@ -2389,6 +2393,22 @@ html.pn-son-lock,html.pn-son-lock body{ overflow:hidden; }
     return fetch(list[i], { cache: 'no-cache' }).then(function (r) { if (!r.ok) { throw new Error('feed ' + r.status); } return r.json(); })
       .then(noSI).catch(function () { return getJSON(list, i + 1); });
   }
+  /* v13.23: the wire as the deal database keeps it for the website, renewed every 10 minutes; six seconds to answer.
+     The key is the app's publishable key, public by design. */
+  function dbWire() {
+    var u = root.getAttribute('data-wire-db'), k = root.getAttribute('data-wire-key');
+    if (!safe(u) || !k || !window.fetch) { return Promise.reject(new Error('no database wire')); }
+    var ctl = window.AbortController ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctl) { ctl.abort(); } }, 6000);
+    return fetch(u, { cache: 'no-cache', headers: { apikey: k, Accept: 'application/vnd.pgrst.object+json' }, signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) { throw new Error('database ' + r.status); } return r.json(); })
+      .then(function (j) {
+        clearTimeout(t);
+        var b = j ? j.body : null;
+        if (!b || b.page !== 'wire' || !b.wire || b.wire.length < 100) { throw new Error('database wire not whole'); }
+        return noSI(b);
+      }, function (e) { clearTimeout(t); throw e; });
+  }
   /* v13.12: the right ear of the masthead carries the date of the latest edition (data/state-of-nations.json, updated),
      read on every visit, not the day the page was built */
   function edition(day) {
@@ -2454,7 +2474,7 @@ html.pn-son-lock,html.pn-son-lock body{ overflow:hidden; }
   }
   function warn(m, e) { if (window.console) { console.warn('[pn-son] ' + m, e && e.message); } }
   var postsP = getPosts().catch(function (e) { warn('archive posts not read:', e); return null; });
-  var wireP = getJSON(feedsOf('data-wire'), 0).catch(function (e) { warn('database wire not read; the file is used:', e); return null; });
+  var wireP = dbWire().catch(function (e) { warn('database not read; its snapshot is used:', e); return getJSON(feedsOf('data-wire'), 0); }).catch(function (e) { warn('database wire not read; the file is used:', e); return null; });
   getJSON(feedsOf('data-feed'), 0)
     .catch(function (e) { warn('file not read:', e); return null; })
     .then(function (d) {
