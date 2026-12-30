@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "about": "Pages served live on perfectnations.com by the Perfect Nations Live Pages plugin. Each key is the id of the page's root element; the plugin serves the file in place of any pasted Custom HTML widget that contains that id. A key written as root@post-slug applies on that one post only, and is used before the plain root (plugin 1.1 or later). 'redirects' lists same-site paths answered with a 301 (plugin 1.1 or later). A change merged into main appears on the site within about ten minutes.",
   "pages": {
     "pn-hd": {
@@ -346,7 +346,7 @@
     },
     "pn-bp-afghanistan": {
       "file": "pages/blueprint-afghanistan.html",
-      "version": "16.30",
+      "version": "16.31",
       "title": "Afghanistan blueprint",
       "url": "https://perfectnations.com/blueprints/afghanistan/"
     },
@@ -1132,7 +1132,7 @@
     },
     "pn-bp-australia": {
       "file": "pages/blueprint-australia.html",
-      "version": "16.30",
+      "version": "16.31",
       "title": "Australia blueprint",
       "url": "https://perfectnations.com/blueprints/australia/"
     },
@@ -2189,8 +2189,8 @@
     },
     "pn-dr-afghanistan": {
       "file": "pages/data-room-afghanistan.html",
-      "version": "1.11",
-      "title": "Perfect Afghanistan Design Studio (root pn-dr-afghanistan): the capital already committed (26 lines), the Living Line (7 standards, priced), the asset ledger (36 lines) and the PN Pipeline (27 lines). The first three lines of each room are free; the whole room is sealed (data/vault/dr-afghanistan.sealed.json, members set dr-afghanistan). Built by tools/build_data_room.py from data/afghanistan.json and the locked private input (data/vault/private/afghanistan.json.enc).",
+      "version": "1.12",
+      "title": "Perfect Afghanistan · Perfect Nations Design Studio (root pn-dr-afghanistan): the capital already committed (30 lines), the Living Line (7 standards, priced), the asset ledger (45 lines) and the PN Pipeline (17 lines). The first three lines of each room are free; the whole room is sealed (data/vault/dr-afghanistan.sealed.json, members set dr-afghanistan). Built by tools/build_data_room.py from data/afghanistan.json and the locked private input (data/vault/private/afghanistan.json.enc).",
       "url": "https://perfectnations.com/blueprints/afghanistan/data-room/",
       "virtual": true
     },
@@ -2210,8 +2210,8 @@
     },
     "pn-dr-australia": {
       "file": "pages/data-room-australia.html",
-      "version": "1.11",
-      "title": "Perfect Australia Design Studio (root pn-dr-australia): the capital already committed (9 lines), the Living Line (7 standards, priced), the asset ledger (44 lines) and the PN Pipeline (16 lines). The first three lines of each room are free; the whole room is sealed (data/vault/dr-australia.sealed.json, members set dr-australia). Built by tools/build_data_room.py from data/australia.json and the locked private input (data/vault/private/australia.json.enc).",
+      "version": "1.12",
+      "title": "Perfect Australia · Perfect Nations Design Studio (root pn-dr-australia): the capital already committed (8 lines), the Living Line (7 standards, priced), the asset ledger (52 lines) and the PN Pipeline (3 lines). The first three lines of each room are free; the whole room is sealed (data/vault/dr-australia.sealed.json, members set dr-australia). Built by tools/build_data_room.py from data/australia.json and the locked private input (data/vault/private/australia.json.enc).",
       "url": "https://perfectnations.com/blueprints/australia/data-room/",
       "virtual": true
     },
