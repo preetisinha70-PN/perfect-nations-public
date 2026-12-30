@@ -1,6 +1,6 @@
 {
  "page": "solutions-by-nation",
- "updated": "2026-12-19",
+ "updated": "2026-12-30",
  "about": "Built by tools/build_state_of_nations.py from data/<nation>.json (coverage, guarantees, capital.register) and data/capital-architecture.json. Read by perfectnations.com/state-of-nations/ on every visit. Adds no fact: change a figure in its nation file, then rebuild.",
  "standards": [
   {
@@ -3072,11 +3072,11 @@
     ]
    ],
    "at_work": {
-    "name": "MIGA guarantee for the second Barranquilla development plan loan",
-    "amount": "US$272.72 million",
+    "name": "Credifamilia social housing securitization",
+    "amount": "COP 79.84B",
     "money": true,
     "status": "Signed",
-    "url": "https://www.miga.org/project/soy-barranquilla-project-colombia-barranquilla-otro-nivel-plan-de-desarrollo-second-loan"
+    "url": "https://idbinvest.org/en/projects/titularizadora-colombiana-social-mortgage-backed-security"
    },
    "solutions": [
     5
@@ -6389,11 +6389,11 @@
     ]
    ],
    "at_work": {
-    "name": "Japan Emergency Grant, share for Iran",
-    "amount": "$10M",
+    "name": "UN Central Emergency Response Fund, rapid response for Iran",
+    "amount": "$12M",
     "money": true,
-    "status": "Approved",
-    "url": "https://www.mofa.go.jp/press/release/pressite_000001_02464.html"
+    "status": "Released",
+    "url": "https://cerf.un.org/what-we-do/allocation/2026/summary/CERF-IRN-26-RR-1538"
    },
    "solutions": [],
    "design": null
@@ -7759,11 +7759,11 @@
     ]
    ],
    "at_work": {
-    "name": "Regional Emergency Solar Power Intervention Project (RESPITE), additional financing",
-    "amount": "$57M",
+    "name": "Beyond the Grid Fund for Africa: results-based financing for off-grid energy, Liberia",
+    "amount": "5.5 MEUR",
     "money": true,
-    "status": "Signed",
-    "url": "https://emansion.gov.lr/node/9252"
+    "status": "Contracted",
+    "url": "https://openaid.se/contributions/SE-0-SE-6-12534"
    },
    "solutions": [],
    "design": null
@@ -8622,10 +8622,10 @@
     ],
     [
      "Education",
-     "100",
-     100.0,
-     "100% of young people complete lower secondary school",
-     "World Bank, 2024",
+     "86.8%",
+     86.8,
+     "86.8% of young people complete lower secondary school",
+     "World Bank, 2025",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MH"
     ],
     [
@@ -8647,8 +8647,8 @@
    ],
    "at_work": {
     "name": "Urban Resilience Project, additional financing",
-    "amount": "",
-    "money": false,
+    "amount": "$30M",
+    "money": true,
     "status": "Approved",
     "url": "https://www.worldbank.org/en/news/press-release/2026/04/08/new-world-bank-support-to-strengthen-disaster-resilience-and-protect-jobs-in-the-marshall-islands"
    },
@@ -8941,10 +8941,10 @@
     ],
     [
      "Education",
-     "75.1",
-     75.1,
-     "75.1% of young people complete lower secondary school",
-     "World Bank, 2024",
+     "68.2",
+     68.2,
+     "68.2% of young people complete lower secondary school",
+     "World Bank, 2025",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=FM"
     ],
     [
@@ -10086,11 +10086,11 @@
     ]
    ],
    "at_work": {
-    "name": "Solar hybrid mini-grids, five renewable energy service companies",
-    "amount": "$83.2M",
+    "name": "Climate Finance Blending Facility: UK funding through InfraCredit",
+    "amount": "£10 million",
     "money": true,
     "status": "Announced",
-    "url": "https://www.ifc.org/en/pressroom/2026/ifc-and-norfund-expand-energy-access-for-homes-and-businesses-in-underserved-commu"
+    "url": "https://www.gov.uk/government/news/uk-boosts-access-to-finance-for-women-owned-businesses-and-clean-energy-projects-in-nigeria"
    },
    "solutions": [
     50,
@@ -11401,10 +11401,10 @@
    "name": "Romania",
    "url": "https://perfectnations.com/blueprints/romania/",
    "standard": "Education",
-   "gap": "22%",
-   "gap_text": "Of young people in Romania do not complete lower secondary school.",
+   "gap": "23.2%",
+   "gap_text": "Of young people in Romania do not complete lower secondary school, on 2024 data.",
    "source": {
-    "label": "World Bank, 2023",
+    "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
    },
    "seven": [
@@ -11442,10 +11442,10 @@
     ],
     [
      "Education",
-     "78",
-     78.0,
-     "78% of young people complete lower secondary school",
-     "World Bank, 2023",
+     "76.8",
+     76.8,
+     "76.8% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
     ],
     [
@@ -11466,11 +11466,11 @@
     ]
    ],
    "at_work": {
-    "name": "Schools, housing and urban regeneration, Bucharest Sector 2",
-    "amount": "€38.8M",
+    "name": "Roma integration through education and capacity building",
+    "amount": "€3M",
     "money": true,
-    "status": "Signed",
-    "url": "https://coebank.org/en/news-and-publications/news/bucharests-sector-2-and-ceb-partner-to-invest-388-million-in-schools-housing-and-urban-regeneration/"
+    "status": "Approved",
+    "url": "https://coebank.org/en/about/member-countries/romania/"
    },
    "solutions": [],
    "design": null
@@ -12247,11 +12247,11 @@
     ]
    ],
    "at_work": {
-    "name": "Integrated Water Security and Sanitation Program (PISEA), phase 1",
-    "amount": "$200M",
+    "name": "Grande Cote seawater desalination plant (ACWA Power), project finance: equity bridge loan with IFC",
+    "amount": "up to EUR 200 million",
     "money": true,
-    "status": "Approved",
-    "url": "https://www.worldbank.org/en/news/press-release/2024/06/21/world-bank-scales-up-support-for-water-and-sanitation-in-senegal-to-reach-7-million-inhabitants"
+    "status": "Announced",
+    "url": "https://disclosures.ifc.org/project-detail/SII/52929/acwa-ebl-senegal"
    },
    "solutions": [
     28
@@ -14623,11 +14623,11 @@
     ]
    ],
    "at_work": {
-    "name": "Uganda Rural Electricity Access Project (UREAP), Phases I and II",
-    "amount": "€93.91M",
+    "name": "Beyond the Grid Fund for Africa: results-based financing for off-grid energy, Uganda",
+    "amount": "10.8 MEUR",
     "money": true,
-    "status": "Approved",
-    "url": "https://allafrica.com/stories/202604220738.html"
+    "status": "Contracted",
+    "url": "https://openaid.se/contributions/SE-0-SE-6-12534"
    },
    "solutions": [
     34

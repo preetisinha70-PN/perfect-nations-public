@@ -1,0 +1,277 @@
+<!-- ===========================================================================
+PERFECT NATIONS - OP-ED No. 3 (/debt-that-builds-schools/) - PERFECT NATIONS OP-EDS - v3.5 - 2026-12-30
+BUILT by tools/build_op_eds.py from data/op-eds.json. Do not edit by hand: change the data, then run the build.
+v3.3 (29 Dec 2026): each Op-Ed prints, or saves as a PDF, on a sheet of its own (Preeti Sinha, President and CEO:
+  "for the oped first and later each deal we need to made them printable or save as pdf").
+v3.4 (29 Dec 2026): printing is for Deal-Makers and the administrator (Preeti Sinha).
+v3.2 (23 Dec 2026): one open Design Studio: everyone who joins is a Co-Designer, free.
+v3.0 (14 Dec 2026): every Op-Ed on its own post, https://perfectnations.com/<slug>/, and all of them on
+  https://perfectnations.com/op-eds/; State of Nations shows the cards only (Preeti Sinha, Founder and Chief
+  Designer, on State of Nations: "The short cards are fine.").
+v2.2 (14 Dec 2026): no lead line under the nameplate (Preeti Sinha: "Remove views from founder and remove the
+  other line too", "Remove nations solutions, not blame").
+v2.1 (14 Dec 2026): the nameplate reads Perfect Nations Op-Eds (Preeti Sinha: "It should say Perfect Nations
+  Op-Eds instead of founders op-eds").
+v2.0 (14 Dec 2026): the latest six Op-Eds as cards, in one row on a laptop and two by two on a phone; while there
+  are fewer than six, the last card invites Co-Designers to write one.
+Op-Eds: No. 3 Debt That Builds Schools.
+=========================================================================== -->
+<style>
+#pn-oped{
+  --np:#F3EBD8; --ink:#14110C; --ink2:#2E2A22; --ink3:#6B6250; --tc:#8A3A22; --g:#E3C258;
+  --hd:var(--pn-font-heading,"Barlow Condensed","Arial Narrow",Arial,sans-serif);
+  --sf:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Times New Roman",serif;
+  position:relative; width:100vw; margin-left:calc(50% - 50vw); overflow-x:clip; box-sizing:border-box;
+  background:#F6F0E2; color:var(--ink); font-family:var(--sf); line-height:1.5; padding:clamp(20px,3.2vh,34px) 0;
+}
+#pn-oped *, #pn-oped *::before, #pn-oped *::after{ box-sizing:border-box; }
+#pn-oped h1, #pn-oped h2, #pn-oped h3{ text-shadow:none !important; margin:0; text-transform:none !important; }
+#pn-oped p{ margin:0; }
+#pn-oped a{ text-decoration:none; }
+#pn-oped .fn-in{ max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,48px); }
+#pn-oped .fn-page{ background:var(--np); border:1px solid var(--ink); box-shadow:0 0 0 5px var(--np), 0 0 0 6px var(--ink), 0 18px 40px -28px rgba(20,17,12,.6); }
+/* the ink nameplate */
+#pn-oped .fn-mast{ display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:6px 18px; padding:10px clamp(14px,2.2vw,26px); background:var(--ink); color:#F4ECD8; }
+#pn-oped .fn-mast__k{ font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:rgba(244,236,216,.78); }
+#pn-oped .fn-mast__h{ display:flex; align-items:center; gap:16px; font-family:var(--sf) !important; font-style:normal; font-weight:700; font-size:clamp(1.5rem,2.4vw,2.1rem); line-height:1; letter-spacing:0; color:#F4ECD8 !important; }
+#pn-oped .fn-mast__h::before, #pn-oped .fn-mast__h::after{ content:""; flex:none; width:8px; height:8px; border:1px solid #F4ECD8; transform:rotate(45deg); }
+#pn-oped .fn-mast__n{ justify-self:end; font-family:var(--hd); font-size:.64rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:rgba(244,236,216,.78); }
+#pn-oped .fn-lead-line{ margin:0 clamp(14px,2.2vw,26px); padding:8px 0 7px; border-bottom:1px solid var(--ink); text-align:center; font-style:italic; font-size:.98rem; color:var(--ink3); }
+/* the Op-Eds: one row of columns on a laptop, the newest first */
+#pn-oped .fn-rail{ list-style:none; margin:0; padding:16px clamp(14px,2.2vw,26px) 4px; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); }
+#pn-oped .fn-card{ min-width:0; border-left:1px solid rgba(20,17,12,.3); }
+#pn-oped .fn-card:first-child{ border-left:0; }
+#pn-oped .fn-card > a{ display:flex; flex-direction:column; height:100%; padding:4px 18px 10px; color:var(--ink); }
+#pn-oped .fn-card:first-child > a{ padding-left:0; }
+#pn-oped .fn-card:last-child > a{ padding-right:0; }
+#pn-oped .fn-c-eye{ font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--tc); }
+#pn-oped .fn-c-eye span{ color:var(--ink3); }
+#pn-oped .fn-c-eye span.fn-c-new{ color:#F6F0E2; }
+#pn-oped .fn-c-new{ display:inline-block; margin-right:8px; padding:2px 6px 1px; background:var(--tc); color:#F6F0E2; letter-spacing:.14em; }
+#pn-oped .fn-c-t{ margin-top:7px; font-family:var(--sf) !important; font-weight:700; font-size:clamp(1.25rem,1.7vw,1.6rem); line-height:1.08; letter-spacing:-.005em; color:var(--ink) !important; }
+#pn-oped .fn-c-s{ margin-top:8px; font-style:italic; font-size:.98rem; line-height:1.42; color:var(--ink2); }
+#pn-oped .fn-c-by{ margin-top:10px; padding-top:8px; border-top:1px solid rgba(20,17,12,.22); font-family:var(--hd); font-size:.76rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); }
+#pn-oped .fn-c-by small{ font-size:.68rem; letter-spacing:.08em; color:var(--ink3); }
+#pn-oped .fn-c-f{ margin-top:10px; font-size:.95rem; line-height:1.55; color:var(--ink2); display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:5; overflow:hidden; }
+#pn-oped .fn-c-f::first-letter{ float:left; font-weight:700; font-size:2.9rem; line-height:.8; margin:5px 6px 0 0; color:var(--tc); }
+#pn-oped .fn-c-go{ margin-top:auto; padding-top:12px; font-family:var(--hd); font-size:.8rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--ink); }
+#pn-oped .fn-c-go::after{ content:" \2192"; font-family:Arial,sans-serif; letter-spacing:0; }
+#pn-oped .fn-card > a:hover .fn-c-t, #pn-oped .fn-card > a:focus-visible .fn-c-t{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+#pn-oped .fn-card > a:focus-visible{ outline:2px solid var(--tc); outline-offset:2px; }
+#pn-oped .fn-card--you > a{ justify-content:flex-start; }
+#pn-oped .fn-card--you .fn-c-t{ color:var(--tc) !important; }
+#pn-oped .fn-card--you .fn-c-go{ align-self:flex-start; padding:9px 14px; background:var(--g); color:#14110C; margin-top:14px; }
+#pn-oped .fn-rail[data-n="5"] .fn-c-f, #pn-oped .fn-rail[data-n="6"] .fn-c-f{ display:none; }
+#pn-oped .fn-rail[data-n="5"] .fn-c-t, #pn-oped .fn-rail[data-n="6"] .fn-c-t{ font-size:clamp(1.05rem,1.35vw,1.25rem); }
+#pn-oped .fn-rail[data-n="5"] .fn-c-s, #pn-oped .fn-rail[data-n="6"] .fn-c-s{ font-size:.88rem; }
+/* every Op-Ed (the page of all Op-Eds): rows of three */
+#pn-oped .fn-rail--all{ grid-auto-flow:row; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px 0; }
+#pn-oped .fn-rail--all .fn-card:nth-child(3n+1){ border-left:0; }
+#pn-oped .fn-rail--all .fn-card:nth-child(3n+1) > a{ padding-left:0; }
+#pn-oped .fn-rail--all .fn-card:nth-child(3n) > a{ padding-right:0; }
+/* the close */
+#pn-oped .fn-foot{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 16px; margin:8px clamp(14px,2.2vw,26px) 0; padding:12px 0 14px; border-top:1px solid var(--ink); }
+#pn-oped .fn-foot__q{ font-style:italic; font-size:.95rem; color:var(--ink3); }
+#pn-oped .fn-act{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+#pn-oped .fn-btn{ display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:10px 18px; border:1px solid var(--ink); background:transparent; color:var(--ink) !important;
+  font-family:var(--hd); font-size:.84rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; text-decoration:none; cursor:pointer; }
+#pn-oped .fn-btn.gold{ background:var(--g); border-color:var(--g); color:#14110C !important; }
+#pn-oped .fn-btn.gold::after{ content:"\2192"; font-family:Arial,sans-serif; letter-spacing:0; }
+#pn-oped .fn-btn:hover{ background:#14110C; color:#F4ECD8 !important; }
+#pn-oped .fn-btn.gold:hover{ background:#F0D68F; color:#14110C !important; }
+#pn-oped .fn-btn:focus-visible{ outline:2px solid var(--tc); outline-offset:2px; }
+#pn-oped sup.pn-reg{ position:relative !important; top:0 !important; }
+@media (max-width:900px){
+  #pn-oped .fn-mast{ grid-template-columns:1fr; text-align:center; }
+  #pn-oped .fn-mast__h{ justify-content:center; }
+  #pn-oped .fn-mast__k, #pn-oped .fn-mast__n{ justify-self:center; }
+  #pn-oped .fn-mast__k:empty{ display:none; }
+  #pn-oped .fn-rail{ grid-auto-flow:row; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px 0; }
+  #pn-oped .fn-card:nth-child(3n+1){ border-left:0; }
+  #pn-oped .fn-card:nth-child(3n+1) > a{ padding-left:0; }
+  #pn-oped .fn-c-f{ display:none; }
+}
+/* phones: compact cards, two by two */
+@media (max-width:600px){
+  #pn-oped{ padding:14px 0; }
+  #pn-oped .fn-in{ padding:0 10px; }
+  #pn-oped .fn-mast{ gap:2px; padding:8px 12px; }
+  #pn-oped .fn-mast__h{ gap:10px; font-size:1.3rem; }
+  #pn-oped .fn-mast__k, #pn-oped .fn-mast__n{ font-size:.58rem; }
+  #pn-oped .fn-lead-line{ margin:0 12px; padding:6px 0; font-size:.86rem; line-height:1.35; }
+  #pn-oped .fn-rail{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:10px 12px 2px; }
+  #pn-oped .fn-card, #pn-oped .fn-card:first-child{ border:1px solid rgba(20,17,12,.28); background:#F8F2E4; }
+  #pn-oped .fn-card:first-child{ border-top:3px solid var(--tc); }
+  #pn-oped .fn-card:last-child:nth-child(odd){ grid-column:1 / -1; }
+  #pn-oped .fn-card > a, #pn-oped .fn-card:first-child > a, #pn-oped .fn-card:last-child > a, #pn-oped .fn-card:nth-child(3n+1) > a{ padding:9px 10px 10px; }
+  #pn-oped .fn-c-eye{ font-size:.56rem; letter-spacing:.12em; }
+  #pn-oped .fn-c-new{ margin-right:5px; padding:1px 4px 0; }
+  #pn-oped .fn-c-t, #pn-oped .fn-rail[data-n="5"] .fn-c-t, #pn-oped .fn-rail[data-n="6"] .fn-c-t{ margin-top:5px; font-size:1.02rem; line-height:1.12; }
+  #pn-oped .fn-c-s, #pn-oped .fn-rail[data-n="5"] .fn-c-s, #pn-oped .fn-rail[data-n="6"] .fn-c-s{ margin-top:5px; font-size:.8rem; line-height:1.35; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+  #pn-oped .fn-c-by{ display:none; }
+  #pn-oped .fn-c-go{ padding-top:8px; font-size:.66rem; letter-spacing:.12em; }
+  #pn-oped .fn-card--you .fn-c-go{ margin-top:8px; padding:7px 10px; }
+  #pn-oped .fn-foot{ margin:6px 12px 0; padding:10px 0 12px; }
+  #pn-oped .fn-foot__q{ display:none; }
+  #pn-oped .fn-act{ width:100%; gap:8px; }
+  #pn-oped .fn-btn{ flex:1 1 0; justify-content:center; min-height:42px; padding:9px 12px; font-size:.74rem; letter-spacing:.12em; }
+}
+
+#pn-oped .fn-arts{ margin:6px clamp(14px,2.2vw,26px) 0; }
+#pn-oped .fn-art{ display:block; }
+#pn-oped .fn-mast a{ color:inherit !important; text-decoration:none; }
+#pn-oped .fn-more-h{ margin:18px clamp(14px,2.2vw,26px) 0; padding:10px 0 0; border-top:3px double var(--ink); font-family:var(--hd); font-size:.76rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--tc); }
+#pn-oped .fn-title{ font-size:clamp(1.9rem,3vw,2.7rem) !important; }
+/* a post sits inside the theme's padded containers: zero them on the post that holds an Op-Ed, and hide the theme title */
+body:has(#pn-oped){ background:#F6F0E2 !important; }
+.site-content:has(#pn-oped), #content:has(#pn-oped), .ast-container:has(#pn-oped), #primary:has(#pn-oped), .site-main:has(#pn-oped),
+article:has(#pn-oped), .entry-content:has(#pn-oped), .wp-block-html:has(#pn-oped), .elementor-widget-html:has(#pn-oped),
+.elementor-widget-wrap:has(#pn-oped), .e-con:has(#pn-oped), .e-con-inner:has(#pn-oped){
+  margin-top:0 !important; padding-top:0 !important; margin-bottom:0 !important; padding-bottom:0 !important;
+  border:0 !important; box-shadow:none !important; background:transparent !important; max-width:none !important; }
+article:has(#pn-oped) .entry-header, article:has(#pn-oped) .entry-meta, article:has(#pn-oped) .post-thumb,
+article:has(#pn-oped) .ast-single-post-order, article:has(#pn-oped) .post-thumb-img-content{ display:none !important; }
+#pn-oped .fn-cols{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr); gap:0; padding:16px 0 4px; }
+#pn-oped .fn-head{ padding-right:24px; border-right:1px solid rgba(20,17,12,.35); }
+#pn-oped .fn-eye{ font-family:var(--hd); font-size:.68rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--tc); }
+#pn-oped .fn-eye span{ color:var(--ink3); }
+#pn-oped .fn-title{ margin-top:8px; font-family:var(--sf) !important; font-weight:700; font-size:clamp(1.6rem,2.4vw,2.15rem); line-height:1.06; letter-spacing:-.01em; color:var(--ink) !important; }
+#pn-oped .fn-stand{ margin-top:10px; font-style:italic; font-size:1.08rem; line-height:1.42; color:var(--ink2); }
+#pn-oped .fn-by{ display:flex; align-items:center; flex-wrap:wrap; gap:4px 10px; margin-top:14px; padding-top:10px; border-top:1px solid rgba(20,17,12,.25); font-family:var(--hd); font-size:.84rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); }
+#pn-oped .fn-by i{ display:inline-block; width:8px; height:8px; transform:rotate(45deg); background:var(--tc); }
+#pn-oped .fn-by small{ font-size:.74rem; letter-spacing:.1em; color:var(--ink3); }
+#pn-oped .fn-pull{ margin-top:18px; padding:14px 0 0; border-top:3px double var(--ink); font-family:var(--sf); font-weight:700; font-size:1.25rem; line-height:1.2; color:var(--ink); }
+#pn-oped .fn-pull::before{ content:"\201C"; display:block; height:.5em; font-size:3rem; line-height:.8; color:var(--tc); }
+#pn-oped .fn-body{ padding-left:24px; }
+#pn-oped .fn-lead{ column-count:2; column-gap:26px; column-rule:1px solid rgba(20,17,12,.2); font-size:1.02rem; line-height:1.6; color:var(--ink2); }
+#pn-oped .fn-lead p + p{ margin-top:10px; }
+#pn-oped .fn-lead b{ font-family:var(--hd); font-size:1.08rem; letter-spacing:.02em; color:var(--ink); }
+#pn-oped .fn-first::first-letter{ float:left; font-weight:700; font-size:3.7rem; line-height:.8; margin:6px 8px 0 0; color:var(--tc); }
+#pn-oped .fn-close{ margin-top:12px !important; font-family:var(--hd); font-size:1.35rem; font-weight:700; line-height:1.15; color:var(--ink) !important; break-inside:avoid; }
+#pn-oped .fn-src{ margin-top:12px !important; padding-top:8px; border-top:1px solid rgba(20,17,12,.2); font-size:.8rem !important; line-height:1.45; color:var(--ink3); column-span:all; }
+#pn-oped .fn-src a{ color:var(--ink3); text-decoration:underline; }
+#pn-oped .fn-src b{ font-family:var(--hd); font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tc); }
+@media (max-width:900px){
+  #pn-oped .fn-cols{ grid-template-columns:1fr; }
+  #pn-oped .fn-head{ padding:0 0 14px; border-right:0; border-bottom:1px solid rgba(20,17,12,.35); }
+  #pn-oped .fn-body{ padding:14px 0 0; }
+  #pn-oped .fn-lead{ column-count:1; }
+}
+@media (max-width:600px){
+  #pn-oped .fn-arts{ margin:6px 12px 0; }
+  #pn-oped .fn-cols{ padding:10px 0 2px; }
+  #pn-oped .fn-eye{ font-size:.62rem; letter-spacing:.14em; }
+  #pn-oped .fn-title{ margin-top:6px; font-size:1.5rem; }
+  #pn-oped .fn-stand{ margin-top:6px; font-size:.95rem; line-height:1.38; }
+  #pn-oped .fn-by{ margin-top:10px; padding-top:8px; font-size:.76rem; }
+  #pn-oped .fn-by small{ font-size:.66rem; }
+  #pn-oped .fn-pull{ margin-top:12px; padding-top:10px; font-size:1.02rem; }
+  #pn-oped .fn-pull::before{ font-size:2.2rem; }
+  #pn-oped .fn-lead{ font-size:.95rem; line-height:1.5; }
+  #pn-oped .fn-first::first-letter{ margin:4px 6px 0 0; font-size:2.9rem; }
+}
+
+#pn-oped .fn-print{ margin-top:14px; min-height:44px; background:transparent; border-radius:0; line-height:1.1; white-space:nowrap; }
+#pn-oped .fn-foot .fn-print{ margin-top:0; }
+#pn-oped .fn-print[hidden]{ display:none !important; }
+#pn-oped .fn-print svg{ flex:none; width:18px; height:18px; }
+#pn-oped .fn-sheet{ display:none; }
+@media (max-width:600px){
+  #pn-oped .fn-head .fn-print{ display:flex; width:100%; margin-top:12px; }
+  #pn-oped .fn-foot .fn-act{ display:grid; grid-template-columns:1fr 1fr; }
+  #pn-oped .fn-foot .fn-print{ grid-column:1 / -1; }
+}
+@page{ margin:15mm 16mm 16mm; }
+@media print{
+  /* the Op-Ed alone: everything that neither holds it nor sits inside it is left off the sheet */
+  body:has(#pn-oped.fn-may) :not(:has(#pn-oped.fn-may)):not(#pn-oped):not(#pn-oped *){ display:none !important; }
+  html:has(#pn-oped.fn-may), body:has(#pn-oped.fn-may){ background:#FFFFFF !important; margin:0 !important; padding:0 !important; height:auto !important; min-height:0 !important; overflow:visible !important; }
+  body:has(#pn-oped.fn-may) :has(#pn-oped.fn-may){ display:block !important; position:static !important; width:auto !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 !important; overflow:visible !important; transform:none !important; opacity:1 !important; background:transparent !important; }
+  #pn-oped.fn-may{ width:auto; margin:0; padding:0; overflow:visible; background:#FFFFFF; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  #pn-oped.fn-may .fn-in{ max-width:none; padding:0; }
+  #pn-oped.fn-may .fn-page{ border:0; box-shadow:none; background:#FFFFFF; }
+  #pn-oped.fn-may .fn-mast, #pn-oped.fn-may .fn-more-h, #pn-oped.fn-may .fn-rail, #pn-oped.fn-may .fn-foot, #pn-oped.fn-may .fn-print{ display:none !important; }
+  #pn-oped.fn-may .fn-sheet--top{ display:flex; align-items:center; gap:4mm; padding-bottom:3mm; border-bottom:1.4pt solid var(--ink); }
+  #pn-oped.fn-may .fn-sheet--top img{ display:block; flex:none; width:17mm; height:17mm; }
+  #pn-oped.fn-may .fn-sheet__n{ font-family:var(--sf); font-size:17pt; font-weight:700; line-height:1.1; color:var(--ink); }
+  #pn-oped.fn-may .fn-sheet__n sup{ font-size:8pt; vertical-align:super; line-height:0; }
+  #pn-oped.fn-may .fn-sheet__t{ margin-top:1mm; font-family:var(--hd); font-size:9pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--tc); }
+  #pn-oped.fn-may .fn-sheet--end{ display:block; margin-top:5mm; padding-top:2.5mm; border-top:1.4pt solid var(--ink); font-size:9pt; line-height:1.45; color:var(--ink2); break-inside:avoid; }
+  #pn-oped.fn-may .fn-sheet--end a{ color:var(--ink); font-weight:700; }
+  #pn-oped.fn-may .fn-arts{ margin:0; }
+  #pn-oped.fn-may .fn-cols{ display:block; padding:5mm 0 0; }
+  #pn-oped.fn-may .fn-head{ padding:0 0 4mm; border:0; border-bottom:.6pt solid rgba(20,17,12,.5); }
+  #pn-oped.fn-may .fn-eye{ font-size:9pt; }
+  #pn-oped.fn-may .fn-title{ margin-top:2mm; font-size:25pt !important; }
+  #pn-oped.fn-may .fn-stand{ margin-top:2.5mm; font-size:13pt; }
+  #pn-oped.fn-may .fn-by{ margin-top:3mm; padding-top:2.5mm; font-size:10pt; }
+  #pn-oped.fn-may .fn-by small{ font-size:9pt; }
+  #pn-oped.fn-may .fn-pull{ display:none; }
+  #pn-oped.fn-may .fn-body{ padding:4mm 0 0; }
+  #pn-oped.fn-may .fn-lead{ column-count:2; column-gap:8mm; font-size:11pt; line-height:1.45; color:var(--ink); }
+  #pn-oped.fn-may .fn-lead p{ orphans:3; widows:3; }
+  #pn-oped.fn-may .fn-lead p + p{ margin-top:2.4mm; }
+  #pn-oped.fn-may .fn-first::first-letter{ font-size:38pt; margin:1mm 2mm 0 0; }
+  #pn-oped.fn-may .fn-close{ font-size:14pt; }
+  #pn-oped.fn-may .fn-src{ margin-top:4mm !important; font-size:9pt !important; }
+  #pn-oped.fn-may .fn-src a{ overflow-wrap:anywhere; text-decoration:none; color:var(--ink2); }
+  #pn-oped.fn-may .fn-src a::after{ content:" (" attr(href) ")"; color:var(--ink3); }
+}
+</style>
+<div id="pn-oped">
+<div class="fn-in"><div class="fn-page">
+<header class="fn-mast"><p class="fn-mast__k">The opinion page</p><p class="fn-mast__h"><a href="https://perfectnations.com/op-eds/">Perfect Nations Op-Eds</a></p><p class="fn-mast__n">Every week &#183; free to read</p></header>
+<div class="fn-sheet fn-sheet--top"><img src="data:image/png;base64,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" alt="The Perfect Nations logo" width="240" height="240"><div><p class="fn-sheet__n">Perfect Nations<sup>&#174;</sup></p><p class="fn-sheet__t">Perfect Nations Op-Eds &#183; The opinion page</p></div></div>
+<div class="fn-arts">
+<article class="fn-art" aria-labelledby="op-ed-t">
+<div class="fn-cols"><div class="fn-head"><p class="fn-eye">Perfect Nations Op-Ed <span>&#183; No. 3 &#183; <time datetime="2026-12-30">30 December 2026</time></span></p><h1 class="fn-title" id="op-ed-t">Debt That Builds Schools</h1><p class="fn-stand">Countries that are home to 3.7 billion people spend more on interest than on either health or education. A well-designed debt swap can turn part of that bill into classrooms.</p><p class="fn-by"><i aria-hidden="true"></i>Preeti Sinha <small>President and CEO, Perfect Nations</small></p><button type="button" class="fn-btn fn-print" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><p class="fn-pull">Every refinancing should leave a school behind.</p></div>
+<div class="fn-body"><div class="fn-lead">
+<p class="fn-first">On 17 December the World Bank Group announced its support for a debt swap in Togo. Private lenders are expected to provide up to EUR 180 million to refinance costlier debt, and more than half of the savings are to go to electricity. The guarantees are still to be signed. Togo is the third country in Africa to turn to this instrument. The first two chose schools.</p>
+<p>The need is plain. Developing countries paid US$995 billion in net interest on their public debt in 2025, according to UN Trade and Development. In 51 of them, home to 3.7 billion people, interest costs more than either health or education. Meanwhile UNESCO counts 273 million children and young people out of school, a number that has risen for seven years in a row.</p>
+<p>Those figures are usually discussed in different rooms: the first by finance ministers, the second by education ministers. They belong on the same page. Education is one of the BASE standards, the basic standards of living for everyone, with food, water, shelter, energy, health and livelihood. No child stands above the Living Line, the basic standard of living every person should stand above, without a school to attend.</p>
+<p>A debt-for-development swap brings the two together. It does not cancel debt. It replaces expensive loans with a cheaper and longer one, made possible by a development bank guarantee, and commits part of the savings to a public purpose.</p>
+<p>C&#244;te d&#8217;Ivoire went first. Its swap, announced in December 2024, targeted close to EUR 400 million of its most expensive commercial debt. The World Bank expected savings of at least EUR 60 million in present value, with most of that money committed to about 30 additional schools for some 30,000 students. In Angola, guarantees from the World Bank and its insurance arm, MIGA, support a second swap. Most of the savings are intended for 30 more secondary schools, for over 32,000 students. The next test is delivery.</p>
+<p><b>Write the school into the loan.</b> Governments refinance debt every year, and the savings can easily disappear into the general budget. Each refinancing backed by a public guarantee should name the standard it will raise, the share of savings it will commit and the date by which citizens will see the result.</p>
+<p><b>Put guarantees to work earlier.</b> A swap suits a country that can carry its debt but faces costly payments in the next few years. It is no substitute for relief where debt cannot be repaid. Development banks should therefore offer guarantees while a country still has choices, before a payment wall becomes a crisis.</p>
+<p><b>Count classrooms, not announcements.</b> The savings should flow through a programme that is independently monitored, with public reporting on schools opened, teachers in place and children learning. Lenders receive their interest on a fixed date. Children deserve a date as well.</p>
+<p><b>Let super intelligence find the next swap.</b> With super intelligence (SI), a finance ministry could read its whole loan book, test which debts are worth replacing, and compare the savings with a map of where children live furthest from a classroom. SI could then follow each school from the loan agreement to the first day of class, in full public view.</p>
+<p>Perfect Nations publishes a blueprint for every nation, showing the capital already committed and the standards still out of reach. We invite debt managers, lenders, guarantors and educators to join us as Co-Designers and draw up the next generation of swaps, one for each of the BASE standards. There is one rule: solutions, not blame.</p>
+<p class="fn-close">The debt will be refinanced either way. Let it leave a school behind.</p>
+<p class="fn-src"><b>Sources</b><br>
+<a href="https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation" target="_blank" rel="noopener">World Bank Group, 17 December 2026 (Togo)</a> &#183;
+<a href="https://unctad.org/publication/world-of-debt" target="_blank" rel="noopener">UN Trade and Development (UNCTAD), A World of Debt 2026</a> &#183;
+<a href="https://www.unesco.org/en/articles/more-children-out-school-7th-year-row-273-million" target="_blank" rel="noopener">UNESCO, Global Education Monitoring Report 2026</a> &#183;
+<a href="https://www.worldbank.org/en/news/press-release/2024/12/05/c-te-d-ivoire-s-debt-for-development-swap-enabled-by-the-world-bank-group-will-free-up-funds-for-education" target="_blank" rel="noopener">World Bank, 5 December 2024 (C&#244;te d&#8217;Ivoire: debt and savings)</a> &#183;
+<a href="https://blogs.worldbank.org/en/africacan/want-a-debt-swap-to-work-what-cote-divoire-got-right" target="_blank" rel="noopener">World Bank Blogs, Want a debt swap to work? (C&#244;te d&#8217;Ivoire: schools and students)</a> &#183;
+<a href="https://www.worldbank.org/en/news/feature/2026/07/02/a-debt-for-development-swap-for-angola-expands-access-to-education" target="_blank" rel="noopener">World Bank, 2 July 2026 (Angola)</a>.
+Institutions are named for reference only.</p>
+</div></div></div>
+</article>
+</div>
+<p class="fn-sheet fn-sheet--end">Read it online: <a href="https://perfectnations.com/debt-that-builds-schools/">perfectnations.com/debt-that-builds-schools</a><br>&#169; 2026 Perfect Nations LLC. Perfect Nations&#174; is a registered trademark.</p>
+<p class="fn-more-h">More Perfect Nations Op-Eds</p>
+<ul class="fn-rail" data-n="3" aria-label="More Op-Eds">
+<li class="fn-card"><a href="https://perfectnations.com/the-green-trillions-need-an-address/"><p class="fn-c-eye">No. 2 <span>&#183; 14 December 2026</span></p><h3 class="fn-c-t">The Green Trillions Need an Address</h3><p class="fn-c-s">The GSS+ bond market has passed US$6.8 trillion. The next test is whether it reaches the citizens furthest from the BASE standards.</p><p class="fn-c-by">Preeti Sinha <small>President and CEO, Perfect Nations</small></p><p class="fn-c-f">This year the Climate Bonds Initiative counted US$6.8 trillion of green, social, sustainability and other labelled bonds, the market known as GSS+, aligned with its definitions by the end of 2025. For the third year running, more than US$1 trillion of them was issued in a single year.</p><span class="fn-c-go">Read the Op-Ed</span></a></li>
+<li class="fn-card"><a href="https://perfectnations.com/from-appeal-to-architecture/"><p class="fn-c-eye">No. 1 <span>&#183; 11 December 2026</span></p><h3 class="fn-c-t">From Appeal to Architecture</h3><p class="fn-c-s">The world is asking for US$37 billion to keep 148 million people alive in 2027. The next step is to design their way out.</p><p class="fn-c-by">Preeti Sinha <small>President and CEO, Perfect Nations</small></p><p class="fn-c-f">This week the United Nations published its Global Humanitarian Overview for 2027. It counts 234 million people who will need humanitarian assistance next year, and asks for US$37 billion to reach 148 million of them.</p><span class="fn-c-go">Read the Op-Ed</span></a></li>
+<li class="fn-card fn-card--you"><a href="https://perfectnations.com/contact/?about=op-ed"><p class="fn-c-eye">Co-Designers</p><h3 class="fn-c-t">The next Op-Ed could be yours</h3><p class="fn-c-s">Co-Designers write op-eds on how each crisis can be resolved, every figure with its source.</p><span class="fn-c-go">Write an op-ed</span></a></li>
+</ul>
+<div class="fn-foot"><p class="fn-act"><button type="button" class="fn-btn fn-print" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Print or save as PDF</button><a class="fn-btn" href="https://perfectnations.com/op-eds/">All Op-Eds</a><a class="fn-btn gold" href="https://perfectnations.com/contact/?about=op-ed">Write an op-ed</a><a class="fn-btn" href="https://perfectnations.com/hotspots/">See the Hotspots</a></p></div>
+</div></div>
+</div>
+<script>
+(function(){
+  var root = document.getElementById("pn-oped"), was = null, name = "Perfect Nations Op-Ed No. 3 - Debt That Builds Schools";
+  if (!root) return;
+  var btns = root.querySelectorAll(".fn-print");
+  function set(){
+  var app = window.PNApp || {}, may = app.print === "yes", lock = app.print === "lock";
+  if (typeof window.print !== "function" || !(may || lock)) return;
+  btns.forEach(function(b){ b.hidden = false; b.addEventListener("click", function(){ if (may) window.print(); else app.printLock(); }); });
+  if (!may) return;
+  root.classList.add("fn-may");
+  window.addEventListener("beforeprint", function(){ if (was === null){ was = document.title; document.title = name; } });
+  window.addEventListener("afterprint", function(){ if (was !== null){ document.title = was; was = null; } });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", set); else set();
+})();
+</script>
