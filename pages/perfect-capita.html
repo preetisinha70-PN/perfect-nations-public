@@ -1,5 +1,9 @@
 <!-- ===========================================================================
-PERFECT NATIONS - PERFECT CAPITA PAGE - v12.0 - 2026-12-29
+PERFECT NATIONS - PERFECT CAPITA PAGE - v12.1 - 2026-12-30
+v12.1 (Preeti Sinha, President and CEO, 30 Dec 2026: reduce the font sizes overall, compact the sections, and make each BASE
+  standard much more compact): one smaller type scale and tighter bands, in the v12.1 block at the end of the style; each
+  standard is one slim row (small picture, name and figure on one line, its line, its source), two across on laptops; the
+  Enablers are the eighth row. No figure, source or measure changed.
 v12.0 (Preeti Sinha, President and CEO, 29 Dec 2026: "I need to make each of the pages, like the funder's profile, the innovator's
   profile, perfect capital, and all others more eye-catching and attractive in design"; and to keep to gold rather than many
   colours): the hero is the headline, very large, on the threads, now in golds; the definitions are three large words on ivory;
@@ -201,10 +205,6 @@ only in news reports; when RSSB publishes it, the Rwanda card can move to that n
 #pn-pcap .pq-b--food .pq-b__f{ margin-top:14px; font-size:clamp(4.6rem,7.6vw,7rem); color:#0B3D45; }
 #pn-pcap .pq-b--food .pq-b__t{ font-size:1.08rem; color:#10262B; }
 #pn-pcap .pq-b--food .pq-b__s{ color:#10262B; text-decoration-color:rgba(16,38,43,.5) !important; }
-#pn-pcap .pq-bfoot{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 30px; margin-top:18px; }
-#pn-pcap .pq-bfoot a{ display:inline-flex; align-items:center; min-height:44px; font-family:var(--hd); font-weight:600; font-size:1.3rem; line-height:1.15; color:var(--gold); }
-#pn-pcap .pq-bfoot a:hover{ text-decoration:underline; text-underline-offset:4px; }
-#pn-pcap .pq-bfoot p{ font-size:.92rem; line-height:1.45; color:var(--tm); }
 
 /* 4. five nations, a list led by its figures */
 #pn-pcap .pq-split{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.75fr); gap:20px clamp(28px,5vw,80px); align-items:start; }
@@ -298,6 +298,117 @@ only in news reports; when RSSB publishes it, the Rwanda card can move to that n
   #pn-pcap .pq-rules{ grid-template-columns:minmax(0,1fr); }
   #pn-pcap .pq-ms > div{ grid-template-columns:minmax(0,1fr); }
 }
+/* v12.1: smaller type, tighter sections, slim BASE rows. This block sets the sizes in use. */
+#pn-pcap .pq-band{ padding:clamp(22px,3.6vh,36px) 0; }
+#pn-pcap .pq-in{ max-width:1120px; }
+#pn-pcap h1.pq-h1{ max-width:none; font-size:clamp(2.6rem,4.8vw,4.2rem); line-height:.94; letter-spacing:-.025em; }
+#pn-pcap h1.pq-h1 em{ display:block; }
+#pn-pcap h2.pq-h2{ font-size:clamp(1.7rem,2.7vw,2.3rem); line-height:1; letter-spacing:-.018em; }
+#pn-pcap .pq-lead{ max-width:62ch; margin-top:8px; font-size:1rem; line-height:1.45; }
+#pn-pcap .pq-step{ margin-bottom:10px; font-size:1rem; }
+#pn-pcap .pq-ch{ width:30px; height:30px; font-size:.86rem; }
+#pn-pcap .pq-btns{ margin-top:14px; }
+#pn-pcap .pq-btn{ min-height:44px; padding:0 20px; font-size:1rem; }
+#pn-pcap .pq-rm > summary{ min-height:44px; font-size:1.06rem; }
+#pn-pcap .pq-rm > summary::after{ font-size:1.35rem; }
+#pn-pcap .pq-er .pq-rm{ margin-top:14px; }
+#pn-pcap .pq-note{ font-size:.86rem; }
+#pn-pcap .pq-hero{ min-height:clamp(340px,50vh,440px); padding:26px 0; }
+#pn-pcap .pq-hero .pq-lead{ max-width:50ch; margin-top:12px; font-size:1.06rem; }
+#pn-pcap .pq-hero::after{ background:linear-gradient(90deg, #08323A 0%, rgba(8,50,58,.96) 44%, rgba(8,42,48,0) 66%); }
+#pn-pcap .pq-ll{ margin-top:12px !important; font-size:.88rem; }
+#pn-pcap .pq-three{ gap:0 clamp(20px,3vw,40px); }
+#pn-pcap .pq-three li{ padding-top:9px; border-top-width:2px; }
+#pn-pcap .pq-three h2{ font-size:1.5rem; line-height:1; }
+#pn-pcap .pq-three p{ margin-top:5px; font-size:.95rem; line-height:1.42; }
+#pn-pcap .pq-eq{ gap:2px 10px; margin-top:16px !important; padding-top:10px; font-size:clamp(1.12rem,1.7vw,1.4rem); line-height:1.15; letter-spacing:0; }
+#pn-pcap .pq-bhead{ grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); }
+#pn-pcap .pq-bhead svg.pq-stars{ max-width:400px; margin-left:auto; }
+#pn-pcap .pq-bgrid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:12px; }
+#pn-pcap .pq-b, #pn-pcap .pq-b--food{ grid-column:auto; display:grid; grid-template-columns:112px minmax(0,1fr); border-radius:12px; }
+#pn-pcap .pq-b .pq-b__p{ position:relative; }
+#pn-pcap .pq-b .pq-b__p img, #pn-pcap .pq-b--food .pq-b__p img{ position:absolute; inset:0; height:100%; }
+#pn-pcap .pq-b .pq-b__c, #pn-pcap .pq-b--food .pq-b__c{ display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:center; align-items:baseline; gap:0 10px; padding:8px 14px 9px; }
+#pn-pcap .pq-b h3, #pn-pcap .pq-b--food h3{ font-size:1.2rem; line-height:1.1; }
+#pn-pcap .pq-b .pq-b__f, #pn-pcap .pq-b--food .pq-b__f{ margin:0; font-size:1.75rem; line-height:1; letter-spacing:-.02em; }
+#pn-pcap .pq-b__f small{ font-size:.62em; }
+#pn-pcap .pq-b .pq-b__t, #pn-pcap .pq-b--food .pq-b__t{ grid-column:1 / -1; margin:2px 0 3px !important; font-size:.92rem; line-height:1.3; }
+#pn-pcap .pq-b .pq-b__s{ grid-column:1 / -1; justify-self:start; margin:0; font-size:.78rem; line-height:1.3; }
+#pn-pcap .pq-b--en{ grid-template-columns:minmax(0,1fr); background:transparent; border:1px solid rgba(227,194,88,.55); }
+#pn-pcap .pq-b--en h3{ color:var(--gold) !important; }
+#pn-pcap .pq-b--en:hover{ background:rgba(227,194,88,.1); }
+#pn-pcap .pq-bnote{ margin-top:10px !important; font-size:.84rem; color:var(--tm); }
+#pn-pcap .pq-split{ grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:14px clamp(24px,4vw,56px); }
+#pn-pcap .pc-rows, #pn-pcap .pq-four{ border-top-width:2px; }
+#pn-pcap .pc-rows li{ grid-template-columns:minmax(0,.8fr) minmax(0,.7fr) minmax(0,2fr); padding:7px 0; }
+#pn-pcap .pc-rows h3{ font-size:1.2rem; }
+#pn-pcap .pc-rows h3 small{ margin-top:1px; font-size:.84rem; }
+#pn-pcap .pc-rows b{ font-size:1.75rem; line-height:1; letter-spacing:-.02em; }
+#pn-pcap .pc-rows p{ font-size:.92rem; line-height:1.3; }
+#pn-pcap .pc-rows div a{ font-size:.78rem; line-height:1.3; }
+#pn-pcap .pq-bb{ grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:14px clamp(20px,3vw,40px); margin-top:12px; }
+#pn-pcap .pq-bb__p{ min-height:0; border-radius:14px; }
+#pn-pcap .pq-four li{ grid-template-columns:minmax(0,.55fr) minmax(0,1.5fr); padding:8px 0; }
+#pn-pcap .pq-four b{ font-size:clamp(1.8rem,2.8vw,2.3rem); line-height:1; letter-spacing:-.02em; }
+#pn-pcap .pq-four h3{ font-size:1.1rem; line-height:1.1; }
+#pn-pcap .pq-four p{ margin-top:1px; font-size:.92rem; line-height:1.32; }
+#pn-pcap .pq-rgrid{ grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:16px clamp(24px,4vw,56px); }
+#pn-pcap .pq-chart{ max-width:440px; margin-left:auto; }
+#pn-pcap .pq-chart h3{ margin-bottom:6px; font-size:1.12rem; }
+#pn-pcap .pq-chart figcaption{ margin-top:4px; font-size:.82rem; }
+#pn-pcap .pq-rmrow{ margin-top:14px; }
+#pn-pcap .pq-rules li{ padding:8px 0; font-size:.92rem; line-height:1.38; }
+#pn-pcap .pq-rules b{ font-size:1.06rem; }
+#pn-pcap .pq-ms > div{ grid-template-columns:minmax(0,7rem) minmax(0,1fr); padding:8px 0; }
+#pn-pcap .pq-ms dt{ font-size:1.15rem; line-height:1.2; }
+#pn-pcap .pq-ms dd{ font-size:.92rem; line-height:1.4; }
+#pn-pcap .pq-ms dd b{ font-size:1.06rem; }
+#pn-pcap .pq-ms dd small{ margin-top:2px; font-size:.82rem; line-height:1.4; }
+#pn-pcap .pc-close .pq-h2{ max-width:none; }
+#pn-pcap .pc-close .pq-lead{ max-width:80ch; }
+#pn-pcap .pq-pics{ margin-top:12px !important; font-size:.8rem; }
+@media (max-width:1000px){
+  #pn-pcap .pq-bhead, #pn-pcap .pq-split, #pn-pcap .pq-rgrid{ grid-template-columns:minmax(0,1fr); }
+  #pn-pcap .pq-bhead{ gap:8px; }
+  #pn-pcap .pq-bhead svg.pq-stars, #pn-pcap .pq-chart{ margin:0 auto; }
+}
+@media (max-width:640px){
+  #pn-pcap .pq-band{ padding:18px 0; }
+  #pn-pcap .pq-in{ padding:0 16px; }
+  #pn-pcap .pq-hero{ min-height:0; padding:18px 0 20px; }
+  #pn-pcap .pq-hero::after{ background:linear-gradient(180deg, rgba(8,42,48,.7) 0%, rgba(8,42,48,.8) 100%); }
+  #pn-pcap h1.pq-h1{ font-size:clamp(2rem,10vw,2.5rem); }
+  #pn-pcap h2.pq-h2{ font-size:1.5rem; }
+  #pn-pcap .pq-lead, #pn-pcap .pq-hero .pq-lead{ margin-top:7px; font-size:.96rem; line-height:1.42; }
+  #pn-pcap .pq-btns{ gap:8px; margin-top:12px; }
+  #pn-pcap .pq-btns .pq-btn{ padding:0 8px; font-size:.96rem; }
+  #pn-pcap .pq-three{ gap:10px; }
+  #pn-pcap .pq-three li{ padding-top:7px; }
+  #pn-pcap .pq-three h2{ font-size:1.22rem; }
+  #pn-pcap .pq-three p{ margin-top:2px; font-size:.92rem; line-height:1.38; }
+  #pn-pcap .pq-eq{ gap:0 6px; margin-top:12px !important; padding-top:8px; font-size:1.04rem; }
+  #pn-pcap .pq-bhead svg.pq-stars{ max-width:300px; }
+  #pn-pcap .pq-bgrid{ grid-template-columns:minmax(0,1fr); gap:6px; margin-top:8px; }
+  #pn-pcap .pq-b, #pn-pcap .pq-b--food{ grid-template-columns:76px minmax(0,1fr); border-radius:10px; }
+  #pn-pcap .pq-b--en{ grid-template-columns:minmax(0,1fr); }
+  #pn-pcap .pq-b .pq-b__c, #pn-pcap .pq-b--food .pq-b__c{ padding:6px 11px 7px; }
+  #pn-pcap .pq-b h3, #pn-pcap .pq-b--food h3{ font-size:1.1rem; }
+  #pn-pcap .pq-b .pq-b__f, #pn-pcap .pq-b--food .pq-b__f{ font-size:1.45rem; }
+  #pn-pcap .pq-b .pq-b__t, #pn-pcap .pq-b--food .pq-b__t{ margin:1px 0 2px !important; font-size:.86rem; line-height:1.26; }
+  #pn-pcap .pq-b .pq-b__s{ font-size:.74rem; }
+  #pn-pcap .pc-rows li{ grid-template-columns:minmax(0,1fr) auto; gap:1px 12px; padding:6px 0; }
+  #pn-pcap .pc-rows h3{ font-size:1.1rem; }
+  #pn-pcap .pc-rows h3 small{ display:inline; margin:0 0 0 7px; }
+  #pn-pcap .pc-rows b{ font-size:1.45rem; }
+  #pn-pcap .pc-rows p{ font-size:.88rem; }
+  #pn-pcap .pq-bb{ grid-template-columns:minmax(0,1fr); gap:10px; }
+  #pn-pcap .pq-bb__p{ height:150px; border-radius:10px; }
+  #pn-pcap .pq-four li{ grid-template-columns:6.4rem minmax(0,1fr); gap:0 12px; padding:7px 0; }
+  #pn-pcap .pq-four b{ font-size:1.6rem; }
+  #pn-pcap .pq-four h3{ font-size:1.04rem; }
+  #pn-pcap .pq-four p{ font-size:.87rem; }
+  #pn-pcap .pq-ms > div{ grid-template-columns:minmax(0,1fr); gap:0; }
+}
 @media (prefers-reduced-motion:reduce){ #pn-pcap *{ animation:none !important; transition:none !important; } }
 </style>
 <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
@@ -346,8 +457,9 @@ only in news reports; when RSSB publishes it, the Rwanda card can move to that n
         <li class="pq-b" data-i="4"><span class="pq-b__p" style="--p:52% 60%"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-everyday-classroom-768x432.jpg" alt="A teacher helping pupils read at their desks. Perfect Nations image." width="768" height="432" loading="lazy" decoding="async"></span><div class="pq-b__c"><h3><a href="https://perfectnations.com/education/" aria-label="Open Education, a BASE standard">Education</a></h3><b class="pq-b__f"><span data-pc="world.4.value">7</span><small data-pc="world.4.unit"> in 10</small></b><p class="pq-b__t" data-pc="world.4.text">ten-year-olds in low- and middle-income nations cannot read a simple text.</p><a class="pq-b__s" data-pc="world.4.source" data-pc-href="world.4.url" href="https://www.unicef.org/press-releases/70-cent-10-year-olds-learning-poverty-unable-read-and-understand-simple-text" target="_blank" rel="noopener noreferrer">World Bank, UNESCO and UNICEF, 2022</a></div></li>
         <li class="pq-b" data-i="5"><span class="pq-b__p" style="--p:50% 40%"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-everyday-clinic-768x432.jpg" alt="A nurse weighing a baby while the mother watches. Perfect Nations image." width="768" height="432" loading="lazy" decoding="async"></span><div class="pq-b__c"><h3><a href="https://perfectnations.com/health/" aria-label="Open Health, a BASE standard">Health</a></h3><b class="pq-b__f"><span data-pc="world.5.value">4.6</span><small data-pc="world.5.unit">bn</small></b><p class="pq-b__t" data-pc="world.5.text">people without full access to essential health services.</p><a class="pq-b__s" data-pc="world.5.source" data-pc-href="world.5.url" href="https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds" target="_blank" rel="noopener noreferrer">WHO and World Bank, 2025</a></div></li>
         <li class="pq-b" data-i="6"><span class="pq-b__p" style="--p:24% 60%"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-everyday-market-768x432.jpg" alt="A busy morning market full of fresh produce. Perfect Nations image." width="768" height="432" loading="lazy" decoding="async"></span><div class="pq-b__c"><h3><a href="https://perfectnations.com/livelihood/" aria-label="Open Livelihood, a BASE standard">Livelihood</a></h3><b class="pq-b__f"><span data-pc="world.6.value">824</span><small data-pc="world.6.unit">m</small></b><p class="pq-b__t" data-pc="world.6.text">people living on less than $3.00 a day, the extreme poverty line alone.</p><a class="pq-b__s" data-pc="world.6.source" data-pc-href="world.6.url" href="https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in" target="_blank" rel="noopener noreferrer">World Bank, September 2026 (2024 data)</a></div></li>
+        <li class="pq-b pq-b--en"><div class="pq-b__c"><h3><a href="https://perfectnations.com/enablers/">The Enablers</a></h3><p class="pq-b__t">The roads, reforms and finance that make BASE possible.</p></div></li>
       </ul>
-      <div class="pq-bfoot"><a href="https://perfectnations.com/enablers/">The Enablers: the roads, reforms and finance that make BASE possible</a><p>The figures overlap, so they are never added together.</p></div>
+      <p class="pq-bnote">The figures overlap, so they are never added together.</p>
     </div>
   </section>
 
@@ -380,7 +492,7 @@ only in news reports; when RSSB publishes it, the Rwanda card can move to that n
           <li><b data-pc="first.gap">~88,000</b><div><h3>The Gap</h3><p>Barbadians below the Living Line for <span data-pc="first.set_by">food</span>: the brief for Capital Architecture.</p></div></li>
         </ul>
       </div>
-      <div class="pq-btns"><a class="pq-btn" href="https://perfectnations.com/blueprints/barbados/#bp-pc">Open the Barbados blueprint</a><a class="pq-btn pq-btn--line" href="https://perfectnations.com/contact/">Price your nation</a></div>
+      <div class="pq-btns"><a class="pq-btn" href="https://perfectnations.com/blueprints/barbados/#bp-pc">Barbados blueprint</a><a class="pq-btn pq-btn--line" href="https://perfectnations.com/contact/">Price your nation</a></div>
       <details class="pq-rm"><summary>How the numbers are made</summary>
         <p class="pq-note" data-pc="first.lead" data-pc-part="2">Water, shelter and energy reach almost everyone; food holds Coverage at 69 of 100.</p>
         <p class="pq-note">Kept current by Perfect Nations Intelligence: satellite images, meter readings and short phone surveys can update Coverage and the Gap as conditions change, between national surveys that come years apart.</p>
