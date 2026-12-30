@@ -658,7 +658,7 @@
     },
     "pn-home": {
       "file": "pages/home.html",
-      "version": "16.48",
+      "version": "16.49",
       "title": "Homepage, the whole page in one file (paste once into one Custom HTML widget; built by tools/build_home.py): Civilization Re-Defined over the golden planet, the Capital Wire, State of Nations (the newspaper band: the latest deal, the Wire, the Op-Ed, the weekly newsletter), Find a funder, the BASE standards, the Blueprints of Nations, Membership and Perfect Nations, the Convenor",
       "url": "https://perfectnations.com/"
     },
@@ -2560,7 +2560,7 @@
     },
     "pn-hotspots": {
       "file": "pages/hotspots.html",
-      "version": "3.0",
+      "version": "3.1",
       "title": "Hotspots (new page, /hotspots/): the crises most severe for human beings, ranked by the INFORM Severity Index (JRC and ACAPS, every crisis at 8.0 or more), on a glowing Earthrise map; for each, a profile with the FAO and WFP hunger outlook and the 2027 UN OCHA appeal where published, and an invitation to the Co-Designers to propose a solution or write an op-ed (/hotspots/#hs-<nation>). Built by tools/build_hotspots.py from data/hotspots.json and data/solutions-by-nation.json.",
       "url": "https://perfectnations.com/hotspots/"
     },
