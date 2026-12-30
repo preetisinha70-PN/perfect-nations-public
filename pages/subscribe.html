@@ -1,5 +1,8 @@
 <!-- ===========================================================================
-PERFECT NATIONS - SUBSCRIBE TO STATE OF NATIONS - v2.2 - 2026-12-30
+PERFECT NATIONS - SUBSCRIBE TO STATE OF NATIONS - v2.3 - 2026-12-30
+v2.3 (Preeti Sinha, President and CEO, 30 Dec 2026: "do we also profile the visitor member and co-designer sign ups?",
+  then "Yes"): two slim cards at the foot, Visitor (open, no sign-up) and Co-Designer (free, with a profile), in place of
+  Banks, Funders and Governments and the "Want every line?" box. The wording follows /membership/ (v3.0).
 v2.2 (Preeti Sinha, President and CEO, 30 Dec 2026: "Make the subscribe free page much more compact and reduce font
   size"): smaller type and tighter spacing in every section; the second "Free" (above the card's title) is gone; on
   phones Banks, Funders and Governments are one short row each. The email field stays at 16 px or more, so iPhones do
@@ -157,24 +160,20 @@ Ground: Earthrise with a faint ruled grid and a gold glow; gold only for the act
 #pn-subscribe .pnsb-d .s{ margin-top:auto; padding-top:2px; font-size:.78rem; line-height:1.3; color:var(--dim); }
 #pn-subscribe .pnsb-d .s a{ color:var(--mut); border-bottom:1px solid rgba(245,241,232,.3); }
 
-/* for whom, and the step up */
-#pn-subscribe .pnsb-for{ padding:0 0 clamp(22px,3.4vh,34px); }
-#pn-subscribe .pnsb-fg{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:12px 16px; }
-#pn-subscribe .pnsb-who{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:0; padding:0; list-style:none; }
-#pn-subscribe .pnsb-who li{ margin:0; padding:9px 0 0; border-top:1px solid rgba(var(--grgb),.6); font-size:.88rem; line-height:1.35; color:var(--mut); }
-#pn-subscribe .pnsb-who b{ display:block; margin-bottom:2px; font-family:var(--hd); font-size:1.08rem; line-height:1.2; font-weight:600; color:var(--fg); }
-#pn-subscribe .pnsb-up{
-  display:flex; flex-direction:column; justify-content:center; gap:5px; padding:12px 14px; border-radius:12px;
-  background:rgba(227,194,88,.08); border:1px dashed rgba(var(--grgb),.55);
-}
-#pn-subscribe .pnsb-up p{ font-size:.88rem; line-height:1.35; color:var(--mut); }
-#pn-subscribe .pnsb-up b{ font-family:var(--hd); font-size:1.12rem; line-height:1.2; font-weight:600; color:var(--fg); }
-#pn-subscribe .pnsb-up a{
-  align-self:flex-start; display:inline-flex; align-items:center; gap:10px; min-height:40px; margin-top:3px; padding:7px 16px 6px; border-radius:999px;
-  border:1px solid rgba(227,194,88,.6); color:var(--g); font-family:var(--hd); font-size:.78rem; line-height:1.2; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
-}
-#pn-subscribe .pnsb-up a::after{ content:"\2192"; letter-spacing:0; }
-#pn-subscribe .pnsb-up a:hover{ background:rgba(227,194,88,.12); border-color:var(--g); }
+/* two ways in: Visitor and Co-Designer */
+#pn-subscribe .pnsb-for{ padding:clamp(18px,2.6vh,26px) 0 clamp(22px,3.4vh,34px); border-top:1px solid var(--hair); }
+#pn-subscribe .pnsb-two{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:12px; }
+#pn-subscribe .pnsb-w{ display:flex; flex-direction:column; padding:13px 16px 14px; border-radius:12px; border:1px solid var(--hair); background:rgba(245,241,232,.04); }
+#pn-subscribe .pnsb-w.is-co{ border-color:rgba(var(--grgb),.6); background:linear-gradient(160deg, rgba(227,194,88,.16) 0%, rgba(245,241,232,.05) 55%); }
+#pn-subscribe h3.pnsb-wt{ display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:0 12px; font-family:var(--hd); font-size:1.25rem; font-weight:600; line-height:1.2; color:var(--fg) !important; text-transform:none; }
+#pn-subscribe h3.pnsb-wt span{ font-family:var(--bd); font-size:.82rem; font-weight:400; color:var(--mut); }
+#pn-subscribe .pnsb-w ul{ list-style:none; margin:7px 0 11px; padding:0; }
+#pn-subscribe .pnsb-w li{ margin:0; padding:4px 0; border-top:1px solid var(--hair); font-size:.88rem; line-height:1.35; color:var(--mut); }
+#pn-subscribe .pnsb-w li b{ font-weight:600; color:var(--fg); }
+#pn-subscribe .pnsb-go{ margin-top:auto; display:flex; align-items:center; justify-content:center; min-height:44px; padding:8px 18px; border-radius:10px; border:1px solid rgba(var(--grgb),.6); color:var(--g); font-family:var(--hd); font-size:1rem; line-height:1.2; font-weight:700; letter-spacing:.03em; }
+#pn-subscribe .pnsb-go:hover{ background:rgba(227,194,88,.12); color:var(--gs); }
+#pn-subscribe .is-co .pnsb-go{ background:var(--g); color:#1A140C; }
+#pn-subscribe .is-co .pnsb-go:hover{ background:var(--gs); color:#1A140C; }
 #pn-subscribe a:focus-visible{ outline:2px solid var(--gs); outline-offset:3px; }
 
 @media (max-width:1000px){
@@ -182,10 +181,7 @@ Ground: Earthrise with a faint ruled grid and a gold glow; gold only for the act
   #pn-subscribe .pnsb-d:first-child{ grid-column:1 / -1; }
 }
 @media (max-width:900px){
-  #pn-subscribe .pnsb-grid,#pn-subscribe .pnsb-fg{ grid-template-columns:minmax(0,1fr); }
-  #pn-subscribe .pnsb-who{ grid-template-columns:minmax(0,1fr); gap:0; }
-  #pn-subscribe .pnsb-who li{ display:grid; grid-template-columns:6.4em minmax(0,1fr); align-items:baseline; padding:7px 0; border-top-color:var(--hair); }
-  #pn-subscribe .pnsb-who b{ margin:0; }
+  #pn-subscribe .pnsb-grid{ grid-template-columns:minmax(0,1fr); }
 }
 @media (max-width:600px){
   #pn-subscribe .pnsb-top{ padding-top:18px; }
@@ -196,6 +192,7 @@ Ground: Earthrise with a faint ruled grid and a gold glow; gold only for the act
   #pn-subscribe .pnsb-four{ gap:5px; margin-top:9px; }
   #pn-subscribe .pnsb-four li{ padding:3px 8px 2px; font-size:.76rem; letter-spacing:.01em; }
   #pn-subscribe .pnsb-card{ padding:14px; }
+  #pn-subscribe .pnsb-two{ grid-template-columns:minmax(0,1fr); }
   #pn-subscribe ol.pnsb-deals{ display:flex; gap:8px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; margin-right:-20px; padding-right:20px; }
   #pn-subscribe ol.pnsb-deals::-webkit-scrollbar{ display:none; }
   #pn-subscribe .pnsb-d{ flex:0 0 62%; scroll-snap-align:start; }
@@ -221,7 +218,7 @@ Ground: Earthrise with a faint ruled grid and a gold glow; gold only for the act
       </div>
       <div class="pnsb-card">
         <h2 class="pnsb-ch">Weekly, daily, or both.</h2>
-        <form class="pnsu" id="pnsbForm" novalidate>
+        <form class="pnsu" id="pnsbForm" style="scroll-margin-top:120px" novalidate>
           <fieldset>
             <legend>Choose one or both</legend>
             <label class="opt"><input type="checkbox" name="lists" value="weekly" checked><span><b>Weekly newsletter</b><span>State of Nations, every Monday at 9 am: the deals that financed nations this week.</span></span></label>
@@ -260,17 +257,30 @@ Ground: Earthrise with a faint ruled grid and a gold glow; gold only for the act
     </div>
   </section>
 
-  <section class="pnsb-for" aria-label="Who it is for">
-    <div class="pnsb-in pnsb-fg">
-      <ul class="pnsb-who">
-        <li><b>Banks</b>Where development capital is going, nation by nation.</li>
-        <li><b>Funders</b>The deals that work, and the gaps still open.</li>
-        <li><b>Governments</b>What peers are financing, and how.</li>
-      </ul>
-      <div class="pnsb-up">
-        <b>Want every line?</b>
-        <p>Everyone who joins the Design Studio is a Co-Designer, free, and opens every nation in full: the capital already committed and the gap still open.</p>
-        <a href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Join the Design Studio, free</a>
+  <section class="pnsb-for" aria-labelledby="pnsb-th">
+    <div class="pnsb-in">
+      <h2 class="pnsb-h2" id="pnsb-th">Read as a visitor, or design as a <span style="white-space:nowrap">Co-Designer</span></h2>
+      <div class="pnsb-two">
+        <div class="pnsb-w">
+          <h3 class="pnsb-wt">Visitor <span>Open, no sign-up</span></h3>
+          <ul>
+            <li><b>The Perfect Nations&#174; Wire,</b> live</li>
+            <li><b>Every national blueprint,</b> open to read</li>
+            <li><b>The deals on record:</b> the first lines</li>
+            <li><b>State of Nations</b> by email, every Monday, if you subscribe</li>
+          </ul>
+          <a class="pnsb-go" href="#pnsbForm">Subscribe free</a>
+        </div>
+        <div class="pnsb-w is-co">
+          <h3 class="pnsb-wt">Co-Designer <span>Free, with a profile</span></h3>
+          <ul>
+            <li><b>Everything a visitor reads,</b> and more</li>
+            <li><b>Every national blueprint,</b> in full</li>
+            <li><b>The deals on record:</b> all of them, each with its source</li>
+            <li><b>The community,</b> private messages and private groups</li>
+          </ul>
+          <a class="pnsb-go" href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Join free</a>
+        </div>
       </div>
     </div>
   </section>
