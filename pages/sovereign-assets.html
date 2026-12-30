@@ -1,13 +1,13 @@
 <!-- ===========================================================================
-PERFECT NATIONS - SOVEREIGN ASSETS PAGE - THE WHOLE PAGE IN ONE FILE - v8.0 - built 2026-12-29
+PERFECT NATIONS - SOVEREIGN ASSETS PAGE - THE WHOLE PAGE IN ONE FILE - v8.1 - built 2026-12-30
 Served live on perfectnations.com/sovereign-assets/ (page 15125) by the Perfect Nations Live Pages
 plugin, in place of the code pasted in its one Elementor Custom HTML widget (root id pn-sov).
 BUILT by tools/build_sovereign_assets.py from pages/sovereign-assets-src.html (the design) and
 data/sovereign-assets.json (the five assets and the ledger, which the page also reads live).
 Never edit this file by hand; kept by the Sovereign Assets Steward (skill steward-sovereign-assets).
-v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the source's banner.
+v8.1: smaller type, compact sections (Preeti Sinha, President and CEO, 30 Dec 2026); see the source's banner.
 =========================================================================== -->
-<div id="pn-sov" class="pnsa" data-v="8.0">
+<div id="pn-sov" class="pnsa" data-v="8.1">
 <style>
 #pn-sov{
   --er:#0B3D45; --lg:#0F4C5C; --dp:#082A30; --plate:#0A3840;
@@ -37,40 +37,40 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
 }
 
 /* ---------- shared (v8.0) ---------- */
-#pn-sov .sa-band{ position:relative; padding:clamp(30px,5.4vh,60px) 0; }
+#pn-sov .sa-band{ position:relative; padding:clamp(20px,3.4vh,34px) 0; }
 #pn-sov .sa-in{ position:relative; width:100%; max-width:1240px; margin:0 auto; padding:0 clamp(16px,3.4vw,40px); }
 #pn-sov p, #pn-sov ul, #pn-sov ol{ margin:0; padding:0; list-style:none; }
 #pn-sov h1, #pn-sov h2, #pn-sov h3{ margin:0; font-family:var(--hd); font-weight:600; letter-spacing:-.02em; text-wrap:balance; }
-#pn-sov h2.sa-h2{ max-width:17ch; font-size:clamp(2.3rem,5.2vw,4.7rem); line-height:.9; letter-spacing:-.028em; color:var(--er) !important; }
+#pn-sov h2.sa-h2{ max-width:none; font-size:clamp(1.45rem,2.3vw,2rem); line-height:1.02; letter-spacing:-.018em; color:var(--er) !important; }
 #pn-sov .sa-path h2.sa-h2{ color:#fff !important; }
-#pn-sov .sa-lead{ margin-top:clamp(12px,1.4vw,20px); max-width:52ch; font-family:var(--sf); font-size:clamp(1.04rem,1.3vw,1.2rem); line-height:1.5; color:#43524F; }
+#pn-sov .sa-lead{ margin-top:6px; max-width:76ch; font-family:var(--sf); font-size:clamp(.94rem,1.05vw,1rem); line-height:1.42; color:#43524F; }
 #pn-sov .sa-path .sa-lead{ color:#CFE1DD; }
-#pn-sov .sa-btn{ display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 24px; border-radius:999px; border:1px solid var(--g); background:var(--g); color:#1A140C; font-family:var(--hd); font-weight:600; font-size:1.08rem; line-height:1.1; text-align:center; text-decoration:none; }
+#pn-sov .sa-btn{ display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 20px; border-radius:999px; border:1px solid var(--g); background:var(--g); color:#1A140C; font-family:var(--hd); font-weight:600; font-size:1rem; line-height:1.1; text-align:center; text-decoration:none; }
 #pn-sov .sa-btn:hover{ background:var(--gs); }
 #pn-sov .sa-btn--line{ background:transparent; color:var(--g); }
 #pn-sov .sa-btn--line:hover{ background:rgba(227,194,88,.14); }
 #pn-sov .sa-ledger .sa-btn--line{ border-color:var(--er); color:var(--er); }
 #pn-sov .sa-ledger .sa-btn--line:hover{ background:var(--er); color:#fff; }
-#pn-sov .sa-ctas{ display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
-#pn-sov .sa-go{ display:inline-flex; align-items:center; min-height:44px; font-family:var(--hd); font-weight:600; font-size:1.15rem; line-height:1.1; color:var(--g); text-decoration:underline; text-underline-offset:5px; }
-#pn-sov .sa-rm > summary{ display:inline-flex; align-items:center; min-height:44px; cursor:pointer; list-style:none; font-family:var(--hd); font-weight:600; font-size:1.1rem; color:var(--g); text-decoration:underline; text-underline-offset:5px; }
+#pn-sov .sa-ctas{ display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+#pn-sov .sa-go{ display:inline-flex; align-items:center; min-height:44px; font-family:var(--hd); font-weight:600; font-size:1rem; line-height:1.1; color:var(--g); text-decoration:underline; text-underline-offset:4px; }
+#pn-sov .sa-rm > summary{ display:inline-flex; align-items:center; min-height:44px; cursor:pointer; list-style:none; font-family:var(--hd); font-weight:600; font-size:.98rem; color:var(--g); text-decoration:underline; text-underline-offset:4px; }
 #pn-sov .sa-rm > summary::-webkit-details-marker{ display:none; }
 
 /* ---------- 1 the hero: the golden planet, as large as the page allows ---------- */
-#pn-sov .sa-hero{ overflow:hidden; padding:calc(var(--headh) + clamp(26px,4.6vh,52px)) 0 clamp(26px,4.6vh,50px); color:#fff;
+#pn-sov .sa-hero{ overflow:hidden; padding:calc(var(--headh) + clamp(18px,3vh,30px)) 0 clamp(18px,3vh,30px); color:#fff;
   background:radial-gradient(46% 70% at 80% 50%, rgba(31,69,163,.5) 0%, transparent 72%), linear-gradient(180deg,#0B3D45 0%,#082A30 100%); }
-#pn-sov .sa-hero__grid{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:"copy planet" "facts planet"; column-gap:clamp(16px,2vw,32px); align-items:center; }
+#pn-sov .sa-hero__grid{ display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); grid-template-areas:"copy planet" "facts planet"; column-gap:clamp(16px,3vw,48px); align-items:center; }
 #pn-sov .sa-copy{ grid-area:copy; align-self:end; position:relative; z-index:2; }
 #pn-sov .sa-facts{ grid-area:facts; align-self:start; position:relative; z-index:2; }
-#pn-sov h1.sa-h1{ font-size:clamp(3.1rem,7.4vw,7rem); line-height:.85; letter-spacing:-.036em; color:#fff !important; }
+#pn-sov h1.sa-h1{ font-size:clamp(2.2rem,4.1vw,3.7rem); line-height:.94; letter-spacing:-.026em; color:#fff !important; }
 #pn-sov h1.sa-h1 span{ display:block; color:#9DBDB9; }
 #pn-sov h1.sa-h1 strong{ display:block; margin-top:.12em; font-weight:600; color:var(--g); }
-#pn-sov .sa-hero .sa-lead{ max-width:40ch; font-size:clamp(1.1rem,1.5vw,1.36rem); color:#E6EFEA; }
-#pn-sov .sa-figs{ display:flex; flex-wrap:wrap; gap:8px clamp(22px,3vw,46px); margin-top:clamp(20px,3vh,32px); }
-#pn-sov .sa-figs b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(3rem,5vw,4.8rem); line-height:.84; letter-spacing:-.035em; font-variant-numeric:tabular-nums; }
-#pn-sov .sa-figs span{ display:block; margin-top:7px; font-family:var(--hd); font-weight:600; font-size:1.12rem; line-height:1.1; color:#CFE1DD; }
-#pn-sov .sa-stamp{ margin-top:14px !important; font-size:.92rem; color:#CFE1DD; }
-#pn-sov .sa-planet{ grid-area:planet; position:relative; margin:0 -9vw 0 0; width:clamp(420px,55vw,820px); }
+#pn-sov .sa-hero .sa-lead{ max-width:52ch; margin-top:12px; font-size:clamp(1rem,1.15vw,1.1rem); color:#E6EFEA; }
+#pn-sov .sa-figs{ display:flex; flex-wrap:wrap; gap:6px clamp(22px,2.6vw,38px); margin-top:16px; }
+#pn-sov .sa-figs b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(1.8rem,2.5vw,2.3rem); line-height:.9; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+#pn-sov .sa-figs span{ display:block; margin-top:4px; font-family:var(--hd); font-weight:600; font-size:.95rem; line-height:1.1; color:#CFE1DD; }
+#pn-sov .sa-stamp{ margin-top:10px !important; font-size:.84rem; color:#CFE1DD; }
+#pn-sov .sa-planet{ grid-area:planet; position:relative; justify-self:center; margin:0; width:clamp(320px,35vw,500px); }
 #pn-sov .sa-planet__box{ position:relative; width:100%; aspect-ratio:1/1; }
 #pn-sov .sa-planet__disc{
   position:absolute; inset:5%; border-radius:50%;
@@ -84,9 +84,9 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
   background:var(--plate); border:1px solid rgba(var(--grgb),.6); box-shadow:0 18px 42px rgba(2,20,24,.55); color:var(--fg);
 }
 #pn-sov .sa-pin__k{ margin:0; padding-right:50px; font-family:var(--hd); font-size:.6rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--dim); }
-#pn-sov .sa-pin__h{ margin:3px 0 0; padding-right:50px; font-family:var(--hd); font-weight:600; font-size:1.5rem; line-height:1; letter-spacing:-.01em; color:var(--fg); }
+#pn-sov .sa-pin__h{ margin:3px 0 0; padding-right:50px; font-family:var(--hd); font-weight:600; font-size:1.25rem; line-height:1; letter-spacing:-.01em; color:var(--fg); }
 #pn-sov .sa-pin__a{ margin:8px 0 0; font-size:.84rem; line-height:1.35; color:var(--mut); }
-#pn-sov .sa-pin__a b{ display:block; margin-bottom:2px; font-family:var(--hd); font-weight:700; font-size:1.6rem; line-height:1; letter-spacing:-.02em; color:var(--fg); }
+#pn-sov .sa-pin__a b{ display:block; margin-bottom:2px; font-family:var(--hd); font-weight:700; font-size:1.3rem; line-height:1; letter-spacing:-.02em; color:var(--fg); }
 #pn-sov .sa-pin__a b.is-money{ color:var(--g); }
 #pn-sov .sa-pin .sa-go{ margin-top:6px; }
 #pn-sov .sa-pin__x{
@@ -97,25 +97,25 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
 #pn-sov .sa-pin__x:hover{ background:var(--g); color:var(--onacc); }
 #pn-sov .sa-pin .sa-pin__k, #pn-sov .sa-pin .sa-pin__h, #pn-sov .sa-pin .sa-pin__a{ text-align:left; }
 #pn-sov .sa-pin__k{ font-size:1rem !important; letter-spacing:0 !important; text-transform:none !important; color:#CFE1DD !important; }
-#pn-sov .sa-planet figcaption{ margin:0 9vw 0 0; text-align:center; font-size:.95rem; line-height:1.4; color:#CFE1DD; }
+#pn-sov .sa-planet figcaption{ margin:0; text-align:center; font-size:.84rem; line-height:1.35; color:#CFE1DD; }
 
 /* ---------- 2 the balance sheet: one side counted, one side missing ---------- */
 #pn-sov .sa-sheet, #pn-sov .sa-ledger, #pn-sov .sa-five{ background:#F6F0E2; color:#13262A; }
-#pn-sov .sa-book{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.1fr); gap:0 clamp(28px,5vw,80px); margin-top:clamp(20px,3.4vh,36px); }
-#pn-sov .sa-col{ padding-top:12px; border-top:3px solid #9AA9A4; }
+#pn-sov .sa-book{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:0 clamp(24px,4vw,60px); margin-top:14px; }
+#pn-sov .sa-col{ padding-top:8px; border-top:2px solid #9AA9A4; }
 #pn-sov .sa-col--own{ border-top-color:var(--er); }
-#pn-sov .sa-col__k{ display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-bottom:8px; font-family:var(--hd); }
-#pn-sov .sa-col__k b{ font-weight:600; font-size:clamp(1.5rem,2.2vw,2rem); line-height:1; color:#5B6B68; }
+#pn-sov .sa-col__k{ display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-bottom:2px; font-family:var(--hd); }
+#pn-sov .sa-col__k b{ font-weight:600; font-size:1.2rem; line-height:1.1; color:#5B6B68; }
 #pn-sov .sa-col--own .sa-col__k b{ color:var(--er); }
-#pn-sov .sa-col__k span{ font-weight:600; font-size:1.08rem; color:#5B6B68; }
+#pn-sov .sa-col__k span{ font-weight:600; font-size:.92rem; color:#5B6B68; }
 #pn-sov .sa-col--own .sa-col__k span{ color:var(--terra); }
-#pn-sov .sa-rows li{ padding:8px 0; border-bottom:1px solid rgba(19,38,42,.18); font-family:var(--hd); font-weight:600; font-size:clamp(1.25rem,1.7vw,1.55rem); line-height:1.1; color:#5B6B68; }
-#pn-sov .sa-rows em{ float:right; font-style:normal; font-family:var(--bd); font-weight:400; font-size:.95rem; line-height:1.6; }
+#pn-sov .sa-rows li{ padding:6px 0; border-bottom:1px solid rgba(19,38,42,.16); font-family:var(--hd); font-weight:600; font-size:1.05rem; line-height:1.15; color:#5B6B68; }
+#pn-sov .sa-rows em{ float:right; font-style:normal; font-family:var(--bd); font-weight:400; font-size:.85rem; line-height:1.4; }
 #pn-sov .sa-col--own .sa-rows{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 clamp(20px,3vw,48px); }
-#pn-sov .sa-col--own .sa-rows li{ padding:9px 0 11px; font-size:clamp(1.9rem,3.7vw,3.4rem); line-height:.96; letter-spacing:-.022em; color:var(--er); }
-#pn-sov .sa-ratio{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 22px; margin-top:clamp(22px,3.6vh,38px); padding:16px clamp(18px,2.4vw,30px); border-radius:18px; background:var(--g); color:#13262A; font-family:var(--hd); }
-#pn-sov .sa-ratio__k{ font-weight:600; font-size:1.15rem; }
-#pn-sov .sa-ratio__f{ display:flex; flex-wrap:wrap; gap:2px 12px; font-size:clamp(1.5rem,2.7vw,2.4rem); line-height:1.02; letter-spacing:-.015em; }
+#pn-sov .sa-col--own .sa-rows li{ color:var(--er); }
+#pn-sov .sa-ratio{ display:flex; flex-wrap:wrap; align-items:center; gap:0 16px; margin-top:16px; padding:2px 18px; border-radius:12px; background:var(--g); color:#13262A; font-family:var(--hd); }
+#pn-sov .sa-ratio__k{ font-weight:600; font-size:.95rem; }
+#pn-sov .sa-ratio__f{ display:flex; flex-wrap:wrap; gap:0 8px; font-size:1.15rem; line-height:1.15; letter-spacing:-.005em; }
 #pn-sov .sa-ratio__f b{ font-weight:600; }
 #pn-sov .sa-ratio__f i{ font-style:normal; color:var(--terra); }
 #pn-sov .sa-ratio .sa-go{ margin-left:auto; color:#13262A; }
@@ -123,52 +123,52 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
 /* ---------- 3 five assets: each a picture as wide as the page, beside its figure ---------- */
 #pn-sov .sa-five{ padding-top:clamp(6px,1vh,14px); padding-bottom:0; }
 #pn-sov .sa-path h2.sa-h2{ max-width:none; }
-#pn-sov .sa-stage{ margin-top:clamp(18px,3vh,32px); color:#fff; background:var(--dp); }
+#pn-sov .sa-stage{ margin-top:14px; color:#fff; background:var(--dp); }
 #pn-sov .sa-tabs{ display:none; }
 #pn-sov .sa-sc{ position:relative; display:flex; flex-direction:column; min-width:0; background:var(--er); }
 #pn-sov .sa-sc__ph{ position:relative; overflow:hidden; aspect-ratio:16/10; background:var(--lg); }
 #pn-sov .sa-sc__img{ position:absolute; inset:0; width:100%; height:100%; max-width:none !important; object-fit:cover; transform:scale(1.02); }
 #pn-sov .sa-sc__n{ display:none; }
-#pn-sov .sa-sc__plate{ display:flex; flex-direction:column; padding:18px clamp(16px,3.4vw,40px) 22px; }
-#pn-sov .sa-sc__cls{ font-family:var(--hd); font-weight:600; font-size:1.15rem; line-height:1.1; color:var(--g); }
-#pn-sov .sa-sc__fig{ margin-top:12px !important; font-family:var(--hd); font-weight:600; line-height:.78; letter-spacing:-.045em; white-space:nowrap; }
-#pn-sov .sa-sc__fig b{ font-weight:600; font-size:clamp(5rem,24vw,7.4rem); }
-#pn-sov .sa-sc__fig small{ margin-left:.12em; font-size:clamp(2rem,9vw,3rem); letter-spacing:-.02em; color:#CFE1DD; }
-#pn-sov .sa-sc__line{ margin-top:14px !important; max-width:26ch; font-family:var(--hd); font-weight:600; font-size:clamp(1.3rem,1.8vw,1.65rem); line-height:1.14; }
-#pn-sov .sa-sc__h{ margin-top:16px; font-size:clamp(1.7rem,2.6vw,2.4rem); line-height:1; }
+#pn-sov .sa-sc__plate{ display:flex; flex-direction:column; padding:14px clamp(16px,3.4vw,40px) 12px; }
+#pn-sov .sa-sc__cls{ font-family:var(--hd); font-weight:600; font-size:.95rem; line-height:1.1; color:var(--g); }
+#pn-sov .sa-sc__fig{ margin-top:8px !important; font-family:var(--hd); font-weight:600; line-height:.9; letter-spacing:-.025em; white-space:nowrap; }
+#pn-sov .sa-sc__fig b{ font-weight:600; font-size:1.7rem; }
+#pn-sov .sa-sc__fig small{ margin-left:.2em; font-size:1.05rem; letter-spacing:0; color:#CFE1DD; }
+#pn-sov .sa-sc__line{ margin-top:4px !important; max-width:34ch; font-family:var(--bd); font-weight:400; font-size:.96rem; line-height:1.3; color:#E6EFEA; }
+#pn-sov .sa-sc__h{ margin-top:4px; font-size:1.25rem; line-height:1.05; }
 #pn-sov .sa-sc__h a{ color:#fff; text-decoration:none; }
 #pn-sov .sa-sc__h a:hover{ text-decoration:underline; text-underline-offset:5px; }
-#pn-sov .sa-sc__who{ display:flex; align-items:center; gap:9px; margin-top:7px !important; font-size:1.02rem; color:#CFE1DD; }
+#pn-sov .sa-sc__who{ display:flex; align-items:center; gap:7px; margin-top:4px !important; font-size:.9rem; line-height:1.2; color:#CFE1DD; }
 #pn-sov .sa-flags{ display:flex; flex:none; }
-#pn-sov .sa-flags img{ width:24px; height:24px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 1.5px rgba(244,236,216,.85); }
+#pn-sov .sa-flags img{ width:18px; height:18px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 1px rgba(244,236,216,.85); }
 #pn-sov .sa-flags img + img{ margin-left:-6px; }
-#pn-sov .sa-sc__more{ margin-top:4px; }
-#pn-sov .sa-sc__p{ font-size:1rem; line-height:1.5; color:#E6EFEA; }
-#pn-sov .sa-sc__src{ font-size:.9rem; line-height:1.4; color:#CFE1DD; }
+#pn-sov .sa-sc__more{ margin-top:0; }
+#pn-sov .sa-sc__p{ max-width:44ch; font-size:.92rem; line-height:1.4; color:#E6EFEA; }
+#pn-sov .sa-sc__src{ display:block; margin-top:4px; font-size:.84rem; line-height:1.35; color:#CFE1DD; }
 #pn-sov .sa-sc__src a{ color:inherit; text-decoration:underline; text-underline-offset:3px; }
 @media (min-width:641px) and (max-width:899px){
   #pn-sov .sa-sc{ flex-direction:row-reverse; }
-  #pn-sov .sa-sc__ph{ flex:1 1 55%; aspect-ratio:auto; min-height:360px; }
+  #pn-sov .sa-sc__ph{ flex:1 1 50%; aspect-ratio:auto; min-height:190px; }
   #pn-sov .sa-sc__plate{ flex:1 1 45%; justify-content:flex-end; }
 }
 @media (min-width:900px){
-  #pn-sov.is-js .sa-scenes{ display:grid; position:relative; min-height:clamp(500px,74vh,720px); overflow:hidden; }
+  #pn-sov.is-js .sa-scenes{ display:grid; position:relative; min-height:clamp(290px,40vh,370px); overflow:hidden; }
   #pn-sov.is-js .sa-sc{ grid-area:1 / 1; flex-direction:row-reverse; opacity:0; visibility:hidden; transition:opacity .7s ease, visibility 0s linear .7s; }
   #pn-sov.is-js .sa-sc.is-on{ opacity:1; visibility:visible; transition:opacity .7s ease; z-index:1; }
-  #pn-sov .sa-sc{ flex-direction:row-reverse; min-height:440px; }
+  #pn-sov .sa-sc{ flex-direction:row-reverse; min-height:290px; }
   #pn-sov .sa-sc__ph{ flex:1 1 62%; aspect-ratio:auto; }
   #pn-sov.is-js .sa-sc__img{ transform:scale(1.09); transition:transform 9s cubic-bezier(.2,.6,.3,1); }
   #pn-sov.is-js .sa-sc.is-on .sa-sc__img{ transform:scale(1.02); }
-  #pn-sov .sa-sc__plate{ flex:0 0 40%; justify-content:flex-end; padding:32px clamp(20px,2.6vw,40px) 34px max(clamp(16px,3.4vw,40px), calc((100vw - 1240px) / 2 + 40px)); }
-  #pn-sov .sa-sc__fig b{ font-size:clamp(6rem,11vw,10.4rem); }
-  #pn-sov .sa-sc__fig small{ font-size:clamp(2.2rem,4vw,3.8rem); }
+  #pn-sov .sa-sc__plate{ flex:0 0 40%; justify-content:flex-end; padding:18px clamp(20px,2.6vw,40px) 14px max(clamp(16px,3.4vw,40px), calc((100vw - 1240px) / 2 + 40px)); }
+  #pn-sov .sa-sc__fig b{ font-size:clamp(2.8rem,4.2vw,3.8rem); }
+  #pn-sov .sa-sc__fig small{ font-size:1.5rem; }
   #pn-sov.is-js .sa-tabs{ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); max-width:1240px; margin:0 auto; padding:0 clamp(16px,3.4vw,40px); }
-  #pn-sov .sa-tab{ position:relative; display:block; min-width:0; min-height:84px; margin:0; padding:16px 12px 14px 0; border:0; border-radius:0; background:transparent; box-shadow:none; color:#CFE1DD; text-align:left; letter-spacing:0; text-transform:none; cursor:pointer; }
+  #pn-sov .sa-tab{ position:relative; display:block; min-width:0; min-height:54px; margin:0; padding:10px 12px 10px 0; border:0; border-radius:0; background:transparent; box-shadow:none; color:#CFE1DD; text-align:left; letter-spacing:0; text-transform:none; cursor:pointer; }
   #pn-sov .sa-tab:hover, #pn-sov .sa-tab[aria-selected="true"]{ background:transparent; color:#fff; }
   #pn-sov .sa-tab i{ display:none; }
-  #pn-sov .sa-tab b{ display:block; font-family:var(--hd); font-weight:600; font-size:clamp(1.2rem,1.7vw,1.5rem); line-height:1.02; letter-spacing:-.01em; }
+  #pn-sov .sa-tab b{ display:block; font-family:var(--hd); font-weight:600; font-size:1.05rem; line-height:1.05; }
   #pn-sov .sa-tab[aria-selected="true"] b{ color:var(--g); }
-  #pn-sov .sa-tab small{ display:block; margin-top:4px; font-family:var(--bd); font-weight:400; font-size:.95rem; line-height:1.25; white-space:normal; }
+  #pn-sov .sa-tab small{ display:block; margin-top:2px; font-family:var(--bd); font-weight:400; font-size:.84rem; line-height:1.2; white-space:normal; }
   #pn-sov .sa-tab::before{ content:""; position:absolute; left:0; right:16px; top:0; height:3px; background:rgba(245,241,232,.24); }
   #pn-sov .sa-tab u{ position:absolute; left:0; top:0; z-index:1; height:3px; width:0; background:var(--g); text-decoration:none; }
   #pn-sov .sa-tab[aria-selected="true"] u{ width:calc((100% - 16px) * max(.08, var(--p,0))); }
@@ -176,61 +176,73 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
 
 /* ---------- 4 what we do: the cup, the laurels and the stars ---------- */
 #pn-sov .sa-path{ color:#fff; background:radial-gradient(60% 60% at 50% 0%, rgba(227,194,88,.13), transparent 62%), linear-gradient(180deg,var(--er),var(--dp)); }
-#pn-sov .sa-wd{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 clamp(24px,4vw,64px); margin-top:clamp(20px,3.4vh,36px); }
-#pn-sov .sa-wd__t{ display:flex; flex-direction:column; height:100%; color:#fff; text-decoration:none; }
-#pn-sov svg.sa-wd__art{ display:block; align-self:flex-start; width:auto; height:clamp(130px,15vw,210px); overflow:visible; fill:url(#pnk-gold); }
+#pn-sov .sa-wd{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 clamp(20px,3vw,44px); margin-top:14px; }
+#pn-sov .sa-wd__t{ display:grid; grid-template-columns:60px minmax(0,1fr); gap:0 16px; align-items:center; align-content:start; height:100%; padding-top:12px; border-top:2px solid var(--g); color:#fff; text-decoration:none; }
+#pn-sov svg.sa-wd__art{ display:block; grid-row:1 / span 3; width:60px; height:60px; overflow:visible; fill:url(#pnk-gold); }
 #pn-sov .sa-wd__n, #pn-sov .sa-wd__part{ display:none; }
-#pn-sov .sa-wd__v{ display:block; margin-top:14px; padding-top:12px; border-top:3px solid var(--g); font-family:var(--hd); font-weight:600; font-size:clamp(2.3rem,4.2vw,3.8rem); line-height:.92; letter-spacing:-.025em; }
-#pn-sov .sa-wd__q{ margin-top:8px !important; font-size:1.05rem; line-height:1.45; color:#E6EFEA; }
-#pn-sov .sa-wd__go{ margin-top:auto; padding-top:6px; }
-#pn-sov .sa-wd__here{ display:inline-flex; align-items:center; min-height:44px; margin-top:auto; padding-top:6px; font-family:var(--hd); font-weight:600; font-size:1.15rem; color:#CFE1DD; }
+#pn-sov .sa-wd__v{ display:block; font-family:var(--hd); font-weight:600; font-size:1.35rem; line-height:1; letter-spacing:-.01em; }
+#pn-sov .sa-wd__q{ margin-top:3px !important; font-size:.95rem; line-height:1.35; color:#E6EFEA; }
+#pn-sov .sa-wd__go{ min-height:32px; }
+#pn-sov .sa-wd__here{ display:inline-flex; align-items:center; min-height:32px; font-family:var(--hd); font-weight:600; font-size:1rem; color:#CFE1DD; }
 
 /* ---------- 5 the asset ledger: every nation by its leading asset ---------- */
-#pn-sov .sa-find{ display:block; width:100%; max-width:560px; min-height:54px; margin-top:20px; padding:0 22px; border-radius:999px; border:1px solid rgba(11,61,69,.45); background:#fff; color:#13262A !important; font-family:var(--bd); font-size:1.06rem; }
+#pn-sov .sa-find{ display:block; width:100%; max-width:420px; min-height:44px; margin-top:12px; padding:0 18px; border-radius:999px; border:1px solid rgba(11,61,69,.45); background:#fff; color:#13262A !important; font-family:var(--bd); font-size:1rem; }
 #pn-sov .sa-find::placeholder{ color:#43524F !important; opacity:1; }
-#pn-sov .sa-nl{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 clamp(18px,2.6vw,38px); margin-top:20px; border-top:3px solid var(--er); }
-#pn-sov .sa-nl a{ display:flex; flex-direction:column; height:100%; padding:15px 0 14px; border-bottom:1px solid rgba(19,38,42,.2); color:#13262A; text-decoration:none; }
-#pn-sov .sa-nl b{ font-family:var(--hd); font-weight:600; font-size:clamp(2.1rem,3.3vw,3rem); line-height:.88; letter-spacing:-.03em; color:#7E5A0C; }
-#pn-sov .sa-nl span{ margin-top:8px; font-family:var(--hd); font-weight:600; font-size:1.36rem; line-height:1.04; color:var(--er); }
-#pn-sov .sa-nl small{ margin-top:3px; font-size:.95rem; line-height:1.38; color:#43524F; }
+#pn-sov .sa-nl{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 clamp(18px,2.4vw,34px); margin-top:12px; border-top:2px solid var(--er); }
+#pn-sov .sa-nl a{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1px 10px; align-content:start; align-items:baseline; height:100%; min-height:44px; padding:7px 0; border-bottom:1px solid rgba(19,38,42,.16); color:#13262A; text-decoration:none; }
+#pn-sov .sa-nl b{ grid-area:1 / 2; font-family:var(--hd); font-weight:600; font-size:1.1rem; line-height:1.1; white-space:nowrap; color:#7E5A0C; }
+#pn-sov .sa-nl span{ grid-area:1 / 1; font-family:var(--hd); font-weight:600; font-size:1.08rem; line-height:1.1; color:var(--er); }
+#pn-sov .sa-nl small{ grid-column:1 / -1; font-size:.84rem; line-height:1.3; color:#43524F; }
 #pn-sov .sa-nl a:hover span{ text-decoration:underline; text-underline-offset:4px; }
 #pn-sov .sa-none{ margin-top:14px !important; }
-#pn-sov .sa-all{ margin:14px 0 0; padding:0; border:0; background:none; box-shadow:none; letter-spacing:0; text-transform:none; color:var(--er); cursor:pointer; }
+#pn-sov .sa-all{ margin:2px 0 0; padding:0; border:0; background:none; box-shadow:none; letter-spacing:0; text-transform:none; color:var(--er); cursor:pointer; }
 #pn-sov .sa-all:hover{ background:none; color:#7E5A0C; }
 
 @media (max-width:899px){
-  #pn-sov .sa-hero__grid{ grid-template-columns:minmax(0,1fr); grid-template-areas:"copy" "planet" "facts"; }
-  #pn-sov .sa-planet{ width:min(100%,560px); margin:14px auto 0; }
-  #pn-sov .sa-planet figcaption{ margin:0; }
-  #pn-sov .sa-book{ grid-template-columns:minmax(0,1fr); gap:22px; }
-  #pn-sov .sa-nl{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #pn-sov .sa-nl{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #pn-sov .sa-wd{ grid-template-columns:minmax(0,1fr); gap:10px; }
   #pn-sov .sa-ratio .sa-go{ margin-left:0; }
 }
 @media (max-width:640px){
-  #pn-sov .sa-band{ padding:26px 0 24px; }
-  #pn-sov .sa-five{ padding-top:4px; padding-bottom:0; }
-  #pn-sov .sa-hero{ padding:calc(var(--headh) + 22px) 0 24px; }
-  #pn-sov h1.sa-h1{ font-size:clamp(3.1rem,16.4vw,4.6rem); }
-  #pn-sov .sa-planet{ width:calc(100% + 24px); margin:10px -12px 0; }
-  #pn-sov .sa-figs{ justify-content:space-between; gap:8px 14px; margin-top:12px; }
-  #pn-sov .sa-figs b{ font-size:3.1rem; }
-  #pn-sov .sa-figs span{ font-size:1rem; }
-  #pn-sov .sa-btn{ width:100%; }
+  #pn-sov .sa-band{ padding:18px 0; }
+  #pn-sov .sa-sheet{ padding-bottom:8px; }
+  #pn-sov .sa-five{ padding:10px 0 0; }
+  #pn-sov .sa-hero{ padding:calc(var(--headh) + 14px) 0 18px; }
+  #pn-sov .sa-hero__grid{ grid-template-columns:minmax(0,1fr); grid-template-areas:"copy" "planet" "facts"; }
+  #pn-sov h1.sa-h1{ font-size:clamp(1.9rem,9vw,2.4rem); }
+  #pn-sov .sa-hero .sa-lead{ margin-top:8px; font-size:.98rem; }
+  #pn-sov .sa-planet{ width:min(76vw,330px); margin:6px auto 0; }
+  #pn-sov .sa-planet figcaption{ margin:0 -10vw; }
+  #pn-sov .sa-figs{ justify-content:space-between; gap:6px 12px; margin-top:12px; }
+  #pn-sov .sa-ctas{ flex-wrap:nowrap; gap:8px; margin-top:12px; }
+  #pn-sov .sa-btn{ flex:1 1 0; min-width:0; padding:0 10px; }
+  #pn-sov .sa-book{ grid-template-columns:minmax(0,1fr); gap:12px; }
   #pn-sov .sa-col--owe .sa-rows{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
   #pn-sov .sa-col--owe .sa-rows em{ display:none; }
-  #pn-sov .sa-col--own .sa-rows{ gap:0 14px; }
-  #pn-sov .sa-col--own .sa-rows li{ font-size:1.72rem; }
-  #pn-sov .sa-sc__plate{ padding:16px 16px 18px; }
+  #pn-sov .sa-col--own .sa-rows{ gap:0 16px; }
+  #pn-sov .sa-rows li{ padding:5px 0; font-size:1rem; }
+  #pn-sov .sa-ratio{ margin-top:14px; padding:10px 14px 0; }
+  #pn-sov .sa-ratio__k{ width:100%; }
+  #pn-sov .sa-ratio__f{ font-size:1.05rem; }
+  /* each asset: a small picture beside its name, its figure and one line */
+  #pn-sov .sa-sc{ flex-direction:row; align-items:flex-start; gap:12px; padding:12px 16px 4px; }
+  #pn-sov .sa-sc + .sa-sc{ border-top:1px solid rgba(244,236,216,.2); }
+  #pn-sov .sa-sc__ph{ flex:none; width:104px; height:104px; aspect-ratio:auto; border-radius:10px; }
+  #pn-sov .sa-sc__plate{ display:block; flex:1 1 0; min-width:0; padding:0; line-height:1.22; }
+  #pn-sov .sa-sc__cls{ display:none; }
+  #pn-sov .sa-sc__h{ margin-top:0; font-size:1.15rem; }
+  #pn-sov .sa-sc__who{ margin-top:3px !important; font-size:.86rem; }
+  #pn-sov .sa-sc__who{ margin-bottom:5px !important; }
+  #pn-sov .sa-sc__fig, #pn-sov .sa-sc__line{ display:inline; }
+  #pn-sov .sa-sc__fig{ margin-right:3px !important; }
+  #pn-sov .sa-sc__fig b{ font-size:1.45rem; }
+  #pn-sov .sa-sc__line{ font-size:.9rem; }
+  #pn-sov .sa-lead, #pn-sov .sa-wd__q{ text-wrap:pretty; }
   #pn-sov .sa-sc__act{ display:none; }
-  #pn-sov .sa-wd{ grid-template-columns:minmax(0,1fr); gap:16px; }
-  #pn-sov .sa-wd__t{ display:grid; grid-template-columns:92px minmax(0,1fr); gap:0 16px; }
-  #pn-sov svg.sa-wd__art{ grid-row:1 / span 3; align-self:center; width:92px; height:92px; }
-  #pn-sov .sa-wd__v{ margin-top:0; font-size:2.1rem; }
-  #pn-sov .sa-wd__q{ margin-top:4px !important; font-size:1rem; }
-  #pn-sov .sa-nl{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
-  #pn-sov .sa-nl a{ padding:12px 0 11px; }
-  #pn-sov .sa-nl b{ font-size:2.1rem; }
-  #pn-sov .sa-nl small{ font-size:.9rem; }
+  #pn-sov .sa-wd__t{ grid-template-columns:44px minmax(0,1fr); gap:0 14px; padding-top:10px; }
+  #pn-sov svg.sa-wd__art{ width:44px; height:44px; }
+  #pn-sov .sa-nl{ grid-template-columns:minmax(0,1fr); }
+  #pn-sov .sa-nl a{ padding:5px 0; }
 }
 @media (prefers-reduced-motion:reduce){ #pn-sov *{ transition:none !important; animation:none !important; } }
 /* the close button, one design sitewide (the Steward-General, 9 Nov 2026): a gold X drawn as two strokes,
@@ -264,7 +276,7 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
             <a class="sa-go" id="saPinGo" href="https://perfectnations.com/blueprints/">See its five assets</a>
           </div>
         </div>
-        <figcaption>Each gold light is one recorded asset: tap a nation to open it.</figcaption>
+        <figcaption>Each light is one asset: tap a nation.</figcaption>
       </figure>
       <div class="sa-facts">
         <ul class="sa-figs" aria-label="The asset ledger so far">
@@ -272,7 +284,7 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
           <li><b data-sa="nations" data-count="1">195</b><span>Nations</span></li>
           <li><b data-sa="classes" data-count="1">8</b><span>Asset classes</span></li>
         </ul>
-        <p class="sa-stamp">Updated <span data-sa="updated">29 December 2026</span>, from every open blueprint.</p>
+        <p class="sa-stamp">Updated <span data-sa="updated">29 December 2026</span>.</p>
         <div class="sa-ctas">
           <a class="sa-btn" href="https://perfectnations.com/blueprints/">Explore the blueprints</a>
           <a class="sa-btn sa-btn--line" href="#sa-path">How it works</a>
@@ -284,7 +296,7 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
   <section class="sa-band sa-sheet" aria-labelledby="sa-sheet-h">
     <div class="sa-in">
       <h2 class="sa-h2" id="sa-sheet-h">A balance sheet with one side missing</h2>
-      <p class="sa-lead">Every nation publishes what it owes; almost none records what it owns, so Perfect Nations writes the second column.</p>
+      <p class="sa-lead">Nations publish what they owe; almost none records what it owns. Perfect Nations writes that column.</p>
       <div class="sa-book" role="group" aria-label="A sovereign balance sheet">
         <div class="sa-col sa-col--owe">
           <div class="sa-col__k"><b>What it owes</b><span>Published</span></div>
@@ -320,73 +332,68 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
   <section class="sa-band sa-five" aria-labelledby="sa-five-h">
     <div class="sa-in">
       <h2 class="sa-h2" id="sa-five-h">Assets no national account has counted</h2>
-      <p class="sa-lead">River, sea, ground, route and sun: five kinds of national wealth, each from an open blueprint.</p>
+      <p class="sa-lead">Five kinds of national wealth, each from an open blueprint.</p>
     </div>
       <div class="sa-stage" id="saStage">
         <div class="sa-scenes" id="saScenes">
           <article class="sa-sc" id="sa-sc-1" style="--c:#5DB5E8;" aria-labelledby="sa-sc-1-h">
-            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 100vw" width="1536" height="960" alt="White water and mist on the lower Congo River at Inga" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">01</span></div>
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-inga-rapids-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 104px" width="1536" height="960" alt="White water and mist on the lower Congo River at Inga" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">01</span></div>
             <div class="sa-sc__plate">
               <span class="sa-sc__cls">Water &amp; Rivers</span>
-              <p class="sa-sc__fig"><b>42</b><small>GW</small></p>
-              <p class="sa-sc__line">of hydropower potential at one site, on one river</p>
               <h3 class="sa-sc__h" id="sa-sc-1-h"><a href="https://perfectnations.com/blueprints/dr-congo/#bp-assets">Inga Falls</a></h3>
               <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cd.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>DR Congo</span></p>
-              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">The Congo carries the second-largest flow of any river on Earth. Inga 1 and Inga 2 use about 1.8 GW of it; the rest still runs to the sea.</p></details>
+              <p class="sa-sc__fig"><b>42</b><small>GW</small></p>
+              <p class="sa-sc__line">of hydropower potential at one site, on one river</p>
+              <details class="sa-rm sa-sc__more"><summary>Detail and source</summary><p class="sa-sc__p">The Congo carries the second-largest flow of any river on Earth. Inga 1 and Inga 2 use about 1.8 GW of it; the rest still runs to the sea.</p><small class="sa-sc__src">Source: <a href="https://www.worldbank.org/en/news/factsheet/2024/10/09/questions-and-answers-on-world-bank-support-for-the-democratic-republic-of-congos-afe-drc-grand-inga-development-program" target="_blank" rel="noopener noreferrer">World Bank, October 2024</a></small></details>
               <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/dr-congo/#bp-assets">See its five assets</a></p>
-              <small class="sa-sc__src">Source: <a href="https://www.worldbank.org/en/news/factsheet/2024/10/09/questions-and-answers-on-world-bank-support-for-the-democratic-republic-of-congos-afe-drc-grand-inga-development-program" target="_blank" rel="noopener noreferrer">World Bank, October 2024</a></small>
             </div>
           </article>
           <article class="sa-sc" id="sa-sc-2" style="--c:#2350D8;" aria-labelledby="sa-sc-2-h">
-            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 100vw" width="1536" height="960" alt="Turquoise shallows falling into deep blue water off Barbados" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">02</span></div>
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-barbados-reef-1-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 104px" width="1536" height="960" alt="Turquoise shallows falling into deep blue water off Barbados" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">02</span></div>
             <div class="sa-sc__plate">
               <span class="sa-sc__cls">Ocean &amp; Coast</span>
-              <p class="sa-sc__fig"><b>&#215;430</b></p>
-              <p class="sa-sc__line">the size of the island: the sea Barbados governs</p>
               <h3 class="sa-sc__h" id="sa-sc-2-h"><a href="https://perfectnations.com/blueprints/barbados/#bp-assets">The Barbados Sea</a></h3>
               <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bb.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Barbados</span></p>
-              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">An exclusive economic zone of more than 185,000 km&#178; around an island of about 430 km&#178;. Fisheries, tourism, blue carbon and blue bonds draw on the same water.</p></details>
+              <p class="sa-sc__fig"><b>&#215;430</b></p>
+              <p class="sa-sc__line">the size of the island: the sea Barbados governs</p>
+              <details class="sa-rm sa-sc__more"><summary>Detail and source</summary><p class="sa-sc__p">An exclusive economic zone of more than 185,000 km&#178; around an island of about 430 km&#178;. Fisheries, tourism, blue carbon and blue bonds draw on the same water.</p><small class="sa-sc__src">Source: <a href="https://beknowledge.crfm.int/portal/documents/document/34" target="_blank" rel="noopener noreferrer">CRFM, Barbados Marine Spatial Planning Profile</a></small></details>
               <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/barbados/#bp-assets">See its five assets</a></p>
-              <small class="sa-sc__src">Source: <a href="https://beknowledge.crfm.int/portal/documents/document/34" target="_blank" rel="noopener noreferrer">CRFM, Barbados Marine Spatial Planning Profile</a></small>
             </div>
           </article>
           <article class="sa-sc" id="sa-sc-3" style="--c:#E0352B;" aria-labelledby="sa-sc-3-h">
-            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 100vw" width="1536" height="960" alt="The terraced open pit of a diamond mine in the Kalahari at sunset" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">03</span></div>
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg" srcset="https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-768x480.jpg 768w, https://perfectnations.com/wp-content/uploads/2026/10/pn-asset-jwaneng-mine-1536x960.jpg 1536w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 104px" width="1536" height="960" alt="The terraced open pit of a diamond mine in the Kalahari at sunset" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">03</span></div>
             <div class="sa-sc__plate">
               <span class="sa-sc__cls">Beneath the Ground</span>
-              <p class="sa-sc__fig"><b>80%</b></p>
-              <p class="sa-sc__line">of Botswana&#8217;s exports were diamonds in 2023</p>
               <h3 class="sa-sc__h" id="sa-sc-3-h"><a href="https://perfectnations.com/blueprints/botswana/#bp-assets">The Diamonds</a></h3>
               <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/bw.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Botswana</span></p>
-              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">Mined by Debswana, owned in equal shares by the Government of Botswana and De Beers. The 2025 agreement raises the state&#8217;s share of Debswana&#8217;s sales to 30%, then 40%.</p></details>
+              <p class="sa-sc__fig"><b>80%</b></p>
+              <p class="sa-sc__line">of Botswana&#8217;s exports were diamonds in 2023</p>
+              <details class="sa-rm sa-sc__more"><summary>Detail and source</summary><p class="sa-sc__p">Mined by Debswana, owned in equal shares by the Government of Botswana and De Beers. The 2025 agreement raises the state&#8217;s share of Debswana&#8217;s sales to 30%, then 40%.</p><small class="sa-sc__src">Source: <a href="https://www.imf.org/en/publications/selected-issues-papers/issues/2025/12/30/addressing-growth-bottlenecks-in-botswana-572957" target="_blank" rel="noopener noreferrer">IMF, Selected Issues Paper, December 2025</a></small></details>
               <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/botswana/#bp-assets">See its five assets</a></p>
-              <small class="sa-sc__src">Source: <a href="https://www.imf.org/en/publications/selected-issues-papers/issues/2025/12/30/addressing-growth-bottlenecks-in-botswana-572957" target="_blank" rel="noopener noreferrer">IMF, Selected Issues Paper, December 2025</a></small>
             </div>
           </article>
           <article class="sa-sc" id="sa-sc-4" style="--c:#A9C8F5;" aria-labelledby="sa-sc-4-h">
-            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-1024x747.png 1024w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 100vw" width="1536" height="960" alt="The Lobito Atlantic Railway in Angola" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">04</span></div>
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Angola-1024x747.png 1024w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 104px" width="1536" height="960" alt="The Lobito Atlantic Railway in Angola" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">04</span></div>
             <div class="sa-sc__plate">
               <span class="sa-sc__cls">Position &amp; Institutions</span>
-              <p class="sa-sc__fig"><b>1,289</b><small>km</small></p>
-              <p class="sa-sc__line">of railway from the Atlantic to the Congo border</p>
               <h3 class="sa-sc__h" id="sa-sc-4-h"><a href="https://perfectnations.com/blueprints/angola/#bp-assets">The Lobito Corridor</a></h3>
               <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/ao.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/cd.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/zm.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>Angola, DR Congo and Zambia</span></p>
-              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">The Benguela line runs from the port of Lobito to Luau, the shortest route from the mineral belts of the Congo and Zambia to the sea. A route earns every time something moves along it.</p></details>
+              <p class="sa-sc__fig"><b>1,289</b><small>km</small></p>
+              <p class="sa-sc__line">of railway from the Atlantic to the Congo border</p>
+              <details class="sa-rm sa-sc__more"><summary>Detail and source</summary><p class="sa-sc__p">The Benguela line runs from the port of Lobito to Luau, the shortest route from the mineral belts of the Congo and Zambia to the sea. A route earns every time something moves along it.</p><small class="sa-sc__src">Source: <a href="https://www.miga.org/project/lobito-luau-railway-corridor-project-0" target="_blank" rel="noopener noreferrer">MIGA, Lobito-Luau Railway Corridor Project</a></small></details>
               <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/angola/#bp-assets">See its five assets</a></p>
-              <small class="sa-sc__src">Source: <a href="https://www.miga.org/project/lobito-luau-railway-corridor-project-0" target="_blank" rel="noopener noreferrer">MIGA, Lobito-Luau Railway Corridor Project</a></small>
             </div>
           </article>
           <article class="sa-sc" id="sa-sc-5" style="--c:#F2C230;" aria-labelledby="sa-sc-5-h">
-            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-1024x747.png 1024w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 100vw" width="1536" height="960" alt="A solar park in India" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">05</span></div>
+            <div class="sa-sc__ph"><img class="sa-sc__img" src="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png" srcset="https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-768x560.png 768w, https://perfectnations.com/wp-content/uploads/2026/10/The-Sun-India-1024x747.png 1024w" sizes="(min-width:900px) 62vw, (min-width:641px) 55vw, 104px" width="1536" height="960" alt="A solar park in India" loading="lazy" decoding="async"><span class="sa-sc__n" aria-hidden="true">05</span></div>
             <div class="sa-sc__plate">
               <span class="sa-sc__cls">Sun, Wind &amp; Power</span>
-              <p class="sa-sc__fig"><b>171</b><small>GW</small></p>
-              <p class="sa-sc__line">of solar power installed, 30 September 2026</p>
               <h3 class="sa-sc__h" id="sa-sc-5-h"><a href="https://perfectnations.com/blueprints/india/#bp-assets">The Sun</a></h3>
               <p class="sa-sc__who"><span class="sa-flags"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/in.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span>India</span></p>
-              <details class="sa-rm sa-sc__more"><summary>Read more</summary><p class="sa-sc__p">Now the largest part of 299 GW of renewable capacity.</p></details>
+              <p class="sa-sc__fig"><b>171</b><small>GW</small></p>
+              <p class="sa-sc__line">of solar power installed, 30 September 2026</p>
+              <details class="sa-rm sa-sc__more"><summary>Detail and source</summary><p class="sa-sc__p">Now the largest part of 299 GW of renewable capacity.</p><small class="sa-sc__src">Source: <a href="https://mnre.gov.in/en/physical-progress/" target="_blank" rel="noopener noreferrer">Ministry of New and Renewable Energy, physical progress, 30 September 2026</a></small></details>
               <p class="sa-sc__act"><a class="sa-go" href="https://perfectnations.com/blueprints/india/#bp-assets">See its five assets</a></p>
-              <small class="sa-sc__src">Source: <a href="https://mnre.gov.in/en/physical-progress/" target="_blank" rel="noopener noreferrer">Ministry of New and Renewable Energy, physical progress, 30 September 2026</a></small>
             </div>
           </article>
         </div>
@@ -396,215 +403,215 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
   <section class="sa-band sa-path" id="sa-path" aria-labelledby="sa-path-h">
     <div class="sa-in">
       <h2 class="sa-h2" id="sa-path-h">Assets. Capital. Solutions.</h2>
-      <p class="sa-lead">Three steps, from what a nation owns to the BASE standards for every citizen.</p>
+      <p class="sa-lead">From what a nation owns to the BASE standards for every citizen.</p>
       <ol class="sa-wd">
-        <li class="is-here"><div class="sa-wd__t" aria-current="page"><svg class="sa-wd__art" viewBox="82.5 153 346 346" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-cc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">01</span><span class="sa-wd__v">Assets</span></span><span class="sa-wd__part">The cup</span><p class="sa-wd__q">We value what a nation owns: its sovereign assets, from its people to its coast.</p><span class="sa-wd__here">You are here</span></div></li>
-        <li><a class="sa-wd__t" href="https://perfectnations.com/capital-architecture/"><svg class="sa-wd__art" viewBox="10 63.75 491 491" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-lc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">02</span><span class="sa-wd__v">Capital</span></span><span class="sa-wd__part">The laurels</span><p class="sa-wd__q">We design the instruments that raise capital against those assets, from every source.</p><span class="sa-go sa-wd__go">Capital Architecture</span></a></li>
-        <li><a class="sa-wd__t" href="https://perfectnations.com/perfect-capita/"><svg class="sa-wd__art" viewBox="96 -45 320 220" aria-hidden="true" focusable="false"><use href="#pnk-s0"/><use href="#pnk-s1"/><use href="#pnk-s2"/><use href="#pnk-s3"/><use href="#pnk-s4"/><use href="#pnk-s5"/><use href="#pnk-s6"/></svg><span class="sa-wd__top"><span class="sa-wd__n">03</span><span class="sa-wd__v">Solutions</span></span><span class="sa-wd__part">The stars</span><p class="sa-wd__q">Perfect Capita: the BASE standards for every citizen, Food the crown.</p><span class="sa-go sa-wd__go">Perfect Capita</span></a></li>
+        <li class="is-here"><div class="sa-wd__t" aria-current="page"><svg class="sa-wd__art" viewBox="82.5 153 346 346" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-cc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">01</span><span class="sa-wd__v">Assets</span></span><span class="sa-wd__part">The cup</span><p class="sa-wd__q">We value what a nation owns.</p><span class="sa-wd__here">You are here</span></div></li>
+        <li><a class="sa-wd__t" href="https://perfectnations.com/capital-architecture/"><svg class="sa-wd__art" viewBox="10 63.75 491 491" aria-hidden="true" focusable="false"><use href="#pnk-cl" clip-path="url(#pnk-lc)"/></svg><span class="sa-wd__top"><span class="sa-wd__n">02</span><span class="sa-wd__v">Capital</span></span><span class="sa-wd__part">The laurels</span><p class="sa-wd__q">We design the instruments that raise capital against it.</p><span class="sa-go sa-wd__go">Capital Architecture</span></a></li>
+        <li><a class="sa-wd__t" href="https://perfectnations.com/perfect-capita/"><svg class="sa-wd__art" viewBox="96 -45 320 220" aria-hidden="true" focusable="false"><use href="#pnk-s0"/><use href="#pnk-s1"/><use href="#pnk-s2"/><use href="#pnk-s3"/><use href="#pnk-s4"/><use href="#pnk-s5"/><use href="#pnk-s6"/></svg><span class="sa-wd__top"><span class="sa-wd__n">03</span><span class="sa-wd__v">Solutions</span></span><span class="sa-wd__part">The stars</span><p class="sa-wd__q">The BASE standards, for every citizen.</p><span class="sa-go sa-wd__go">Perfect Capita</span></a></li>
       </ol>
     </div>
   </section>
   <section class="sa-band sa-ledger" aria-labelledby="sa-ledger-h">
     <div class="sa-in">
       <h2 class="sa-h2" id="sa-ledger-h">Every nation&#8217;s assets live on its blueprint</h2>
-      <p class="sa-lead"><span data-sa="assets">973</span> assets across <span data-sa="nations">195</span> nations, each kept current on its blueprint, every figure sourced. Here, each nation by its leading asset.</p>
+      <p class="sa-lead"><span data-sa="assets">973</span> assets across <span data-sa="nations">195</span> nations, every figure sourced. Here, each by its leading asset.</p>
       <input class="sa-find" id="saFind" type="search" autocomplete="off" placeholder="Search a nation or an asset" aria-label="Search the nations and their leading assets">
       <ul class="sa-nl" id="saNations" aria-label="Nations with an open blueprint">
-        <li><a href="https://perfectnations.com/blueprints/afghanistan/#bp-assets"><b>58.4%</b><span>Afghanistan</span><small>The Land: of land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/albania/#bp-assets"><b>98.6%</b><span>Albania</span><small>The Clean Grid: of electricity from renewable sources, 2011</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/algeria/#bp-assets"><b>$51.0bn</b><span>Algeria</span><small>The Reserves: Gross official reserves, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/andorra/#bp-assets"><b>81.8%</b><span>Andorra</span><small>The Visitors: of export earnings from visitors, 2019</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/angola/#bp-assets"><b>28.3%</b><span>Angola</span><small>The Oil: Oil rents, share of GDP, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/antigua-and-barbuda/#bp-assets"><b>70%</b><span>Antigua and Barbuda</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/argentina/#bp-assets"><b>42.4%</b><span>Argentina</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/armenia/#bp-assets"><b>6.8%</b><span>Armenia</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/australia/#bp-assets"><b>10.5%</b><span>Australia</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/austria/#bp-assets"><b>47.3%</b><span>Austria</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/azerbaijan/#bp-assets"><b>29.6%</b><span>Azerbaijan</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bahamas/#bp-assets"><b>59.6%</b><span>Bahamas</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bahrain/#bp-assets"><b>16.6%</b><span>Bahrain</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bangladesh/#bp-assets"><b>175.7m</b><span>Bangladesh</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/barbados/#bp-assets"><b>185,000+ km&#178;</b><span>Barbados</span><small>The Sea: Exclusive economic zone</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/belarus/#bp-assets"><b>44.1%</b><span>Belarus</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/belgium/#bp-assets"><b>44.4%</b><span>Belgium</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/belize/#bp-assets"><b>58%</b><span>Belize</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/benin/#bp-assets"><b>43.1%</b><span>Benin</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bhutan/#bp-assets"><b>100%</b><span>Bhutan</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bolivia/#bp-assets"><b>5.9%</b><span>Bolivia</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bosnia-and-herzegovina/#bp-assets"><b>42.2%</b><span>Bosnia and Herzegovina</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/botswana/#bp-assets"><b>Two thirds</b><span>Botswana</span><small>The Diamonds: of exports in 2024, IMF, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/brazil/#bp-assets"><b>58.5%</b><span>Brazil</span><small>The Forest: of land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/brunei/#bp-assets"><b>24.2%</b><span>Brunei</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/bulgaria/#bp-assets"><b>46.1%</b><span>Bulgaria</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/burkina-faso/#bp-assets"><b>101.8%</b><span>Burkina Faso</span><small>The Gold: Rise in the value of gold exports, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/burundi/#bp-assets"><b>18,880 km&#179;</b><span>Burundi</span><small>The Lake: Volume of Lake Tanganyika</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cabo-verde/#bp-assets"><b>6.3%</b><span>Cabo Verde</span><small>The Visitors: Growth in 2025, led by record tourism</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cambodia/#bp-assets"><b>56.4%</b><span>Cambodia</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cameroon/#bp-assets"><b>40.7%</b><span>Cameroon</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/canada/#bp-assets"><b>42%</b><span>Canada</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/central-african-republic/#bp-assets"><b>72.5%</b><span>Central African Republic</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/chad/#bp-assets"><b>65.3%</b><span>Chad</span><small>The Oil: of exports from oil, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/chile/#bp-assets"><b>16.2%</b><span>Chile</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/china/#bp-assets"><b>1406.6m</b><span>China</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/colombia/#bp-assets"><b>53.4m</b><span>Colombia</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/comoros/#bp-assets"><b>20.8%</b><span>Comoros</span><small>The Diaspora: of GDP sent home by citizens abroad, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/costa-rica/#bp-assets"><b>99.4%</b><span>Costa Rica</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cote-d-ivoire/#bp-assets"><b>32.7m</b><span>C&#244;te d&#8217;Ivoire</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/croatia/#bp-assets"><b>23.4%</b><span>Croatia</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cuba/#bp-assets"><b>61.7%</b><span>Cuba</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/cyprus/#bp-assets"><b>1.4m</b><span>Cyprus</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/czechia/#bp-assets"><b>45.8%</b><span>Czechia</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/denmark/#bp-assets"><b>65.5%</b><span>Denmark</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/djibouti/#bp-assets"><b>$205M</b><span>Djibouti</span><small>The Corridor: World Bank financing for the corridor to Addis Ababa</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/dominica/#bp-assets"><b>76.4%</b><span>Dominica</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/dominican-republic/#bp-assets"><b>37.7%</b><span>Dominican Republic</span><small>The Visitors: of export earnings from visitors, 2018</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/dr-congo/#bp-assets"><b>230,000 t</b><span>DR Congo</span><small>The Cobalt: Mined in 2025, of 310,000 t worldwide</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/ecuador/#bp-assets"><b>18.3m</b><span>Ecuador</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/egypt/#bp-assets"><b>118.4m</b><span>Egypt</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/el-salvador/#bp-assets"><b>27.5%</b><span>El Salvador</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/equatorial-guinea/#bp-assets"><b>21.6%</b><span>Equatorial Guinea</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/eritrea/#bp-assets"><b>62.8%</b><span>Eritrea</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/estonia/#bp-assets"><b>57.2%</b><span>Estonia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/eswatini/#bp-assets"><b>95-95-95</b><span>Eswatini</span><small>The Health System: HIV targets met, a decade early</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/ethiopia/#bp-assets"><b>135.5m</b><span>Ethiopia</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/fiji/#bp-assets"><b>933,000</b><span>Fiji</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/finland/#bp-assets"><b>74.2%</b><span>Finland</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/france/#bp-assets"><b>52.5%</b><span>France</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/gabon/#bp-assets"><b>91.4%</b><span>Gabon</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/georgia/#bp-assets"><b>81.4%</b><span>Georgia</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/germany/#bp-assets"><b>47.4%</b><span>Germany</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/ghana/#bp-assets"><b>35.1m</b><span>Ghana</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/greece/#bp-assets"><b>10.4m</b><span>Greece</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/grenada/#bp-assets"><b>88.2%</b><span>Grenada</span><small>The Visitors: of export earnings from visitors, 2018</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/guatemala/#bp-assets"><b>20.8%</b><span>Guatemala</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/guinea/#bp-assets"><b>4bn t</b><span>Guinea</span><small>The Iron Mountain: High-grade iron ore at Simandou</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/guinea-bissau/#bp-assets"><b>74.8%</b><span>Guinea-Bissau</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/guyana/#bp-assets"><b>22.1%</b><span>Guyana</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/haiti/#bp-assets"><b>16.9%</b><span>Haiti</span><small>The Diaspora: of GDP sent home by citizens abroad, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/holy-see/#bp-assets"><b>&#8364;2.69bn</b><span>Holy See</span><small>The Patrimony: Net equity of APSA, end of 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/honduras/#bp-assets"><b>30.1%</b><span>Honduras</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/hungary/#bp-assets"><b>55.7%</b><span>Hungary</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/iceland/#bp-assets"><b>445,023 m&#179;</b><span>Iceland</span><small>The Fresh Water: Renewable fresh water a person, 2022</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/india/#bp-assets"><b>171 GW</b><span>India</span><small>The Sun: Solar installed, 30 Sept 2026</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/indonesia/#bp-assets"><b>285.7m</b><span>Indonesia</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/iran/#bp-assets"><b>27.1%</b><span>Iran</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/iraq/#bp-assets"><b>43.5%</b><span>Iraq</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/ireland/#bp-assets"><b>60.8%</b><span>Ireland</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/israel/#bp-assets"><b>10.1m</b><span>Israel</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/italy/#bp-assets"><b>58.9m</b><span>Italy</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/jamaica/#bp-assets"><b>2.8m</b><span>Jamaica</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/japan/#bp-assets"><b>68.3%</b><span>Japan</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/jordan/#bp-assets"><b>11.5m</b><span>Jordan</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/kazakhstan/#bp-assets"><b>16.8%</b><span>Kazakhstan</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/kenya/#bp-assets"><b>943.7 MW</b><span>Kenya</span><small>The Rift Heat: Geothermal capacity, FY 2024/25</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/kiribati/#bp-assets"><b>136,488</b><span>Kiribati</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/kuwait/#bp-assets"><b>29.3%</b><span>Kuwait</span><small>The Oil and Gas: of GDP from oil and gas rents, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/kyrgyzstan/#bp-assets"><b>85.6%</b><span>Kyrgyzstan</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/laos/#bp-assets"><b>63.3%</b><span>Laos</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/latvia/#bp-assets"><b>55.6%</b><span>Latvia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/lebanon/#bp-assets"><b>33.3%</b><span>Lebanon</span><small>The Diaspora: of GDP sent home by citizens abroad, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/lesotho/#bp-assets"><b>780M m&#179;</b><span>Lesotho</span><small>The Highland Water: Supplied to South Africa a year</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/liberia/#bp-assets"><b>66.1%</b><span>Liberia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/libya/#bp-assets"><b>1.49M bpd</b><span>Libya</span><small>The Oil: Output on 21 June 2026, highest since 2013</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/liechtenstein/#bp-assets"><b>41,057</b><span>Liechtenstein</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/lithuania/#bp-assets"><b>65.6%</b><span>Lithuania</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/luxembourg/#bp-assets"><b>686,970</b><span>Luxembourg</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/madagascar/#bp-assets"><b>42%</b><span>Madagascar</span><small>The Vanilla: of world production, 2018 to 2023, FAO</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/malawi/#bp-assets"><b>350+</b><span>Malawi</span><small>The Lake: Mbuna species, all but five endemic</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/malaysia/#bp-assets"><b>57.7%</b><span>Malaysia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/maldives/#bp-assets"><b>78.9%</b><span>Maldives</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mali/#bp-assets"><b>35%</b><span>Mali</span><small>The Gold: State stake allowed under the 2023 mining code</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/malta/#bp-assets"><b>581,252</b><span>Malta</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/marshall-islands/#bp-assets"><b>23.5%</b><span>Marshall Islands</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mauritania/#bp-assets"><b>$240M</b><span>Mauritania</span><small>The Coast: Committed to the coast with Benin, 2026</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mauritius/#bp-assets"><b>$10.3bn</b><span>Mauritius</span><small>The Reserves: Gross international reserves, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mexico/#bp-assets"><b>131.9m</b><span>Mexico</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/micronesia/#bp-assets"><b>92.1%</b><span>Micronesia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/moldova/#bp-assets"><b>74.1%</b><span>Moldova</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/monaco/#bp-assets"><b>38,341</b><span>Monaco</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mongolia/#bp-assets"><b>26.6%</b><span>Mongolia</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/montenegro/#bp-assets"><b>61.5%</b><span>Montenegro</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/morocco/#bp-assets"><b>38.4m</b><span>Morocco</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/mozambique/#bp-assets"><b>$20B</b><span>Mozambique</span><small>The Gas: Mozambique LNG, first gas expected 2029</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/myanmar/#bp-assets"><b>42%</b><span>Myanmar</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/namibia/#bp-assets"><b>$10B</b><span>Namibia</span><small>The Sun and Wind: Green hydrogen agreement, May 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/nauru/#bp-assets"><b>12,025</b><span>Nauru</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/nepal/#bp-assets"><b>32.3%</b><span>Nepal</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/netherlands/#bp-assets"><b>53.5%</b><span>Netherlands</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/new-zealand/#bp-assets"><b>81.5%</b><span>New Zealand</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/nicaragua/#bp-assets"><b>26.6%</b><span>Nicaragua</span><small>The Diaspora: of GDP sent home by citizens abroad, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/niger/#bp-assets"><b>$15</b><span>Niger</span><small>The Oil Line: Pipeline tariff a barrel to the Atlantic, 2026</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/nigeria/#bp-assets"><b>237.5m</b><span>Nigeria</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/north-korea/#bp-assets"><b>64.1%</b><span>North Korea</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/north-macedonia/#bp-assets"><b>49.2%</b><span>North Macedonia</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/norway/#bp-assets"><b>10%</b><span>Norway</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/oman/#bp-assets"><b>29.2%</b><span>Oman</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/pakistan/#bp-assets"><b>255.2m</b><span>Pakistan</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/palau/#bp-assets"><b>93.5%</b><span>Palau</span><small>The Visitors: of export earnings from visitors, 2017</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/state-of-palestine/#bp-assets"><b>5.4m</b><span>Palestine</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/panama/#bp-assets"><b>62.2%</b><span>Panama</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/papua-new-guinea/#bp-assets"><b>75.2%</b><span>Papua New Guinea</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/paraguay/#bp-assets"><b>100%</b><span>Paraguay</span><small>The Clean Grid: of electricity from renewable sources, 2012</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/peru/#bp-assets"><b>12.1%</b><span>Peru</span><small>The Minerals: of GDP from mineral rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/philippines/#bp-assets"><b>116.8m</b><span>Philippines</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/poland/#bp-assets"><b>47.6%</b><span>Poland</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/portugal/#bp-assets"><b>64.9%</b><span>Portugal</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/qatar/#bp-assets"><b>27.3%</b><span>Qatar</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/republic-of-congo/#bp-assets"><b>64.0%</b><span>Republic of the Congo</span><small>The Forest: of land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/romania/#bp-assets"><b>55.2%</b><span>Romania</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/russia/#bp-assets"><b>15.6%</b><span>Russia</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/rwanda/#bp-assets"><b>75.7%</b><span>Rwanda</span><small>The Hills: of land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/saint-kitts-and-nevis/#bp-assets"><b>61.8%</b><span>Saint Kitts and Nevis</span><small>The Visitors: of export earnings from visitors, 2018</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/saint-lucia/#bp-assets"><b>88.8%</b><span>Saint Lucia</span><small>The Visitors: of export earnings from visitors, 2018</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/#bp-assets"><b>73.4%</b><span>Saint Vincent and the Grenadines</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/samoa/#bp-assets"><b>22.4%</b><span>Samoa</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/san-marino/#bp-assets"><b>34,109</b><span>San Marino</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/sao-tome-and-principe/#bp-assets"><b>73.2%</b><span>S&#227;o Tom&#233; and Pr&#237;ncipe</span><small>The Visitors: of export earnings from visitors, 2018</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/saudi-arabia/#bp-assets"><b>25.4%</b><span>Saudi Arabia</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/senegal/#bp-assets"><b>18.9m</b><span>Senegal</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/serbia/#bp-assets"><b>40.4%</b><span>Serbia</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/seychelles/#bp-assets"><b>18.4%</b><span>Seychelles</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/sierra-leone/#bp-assets"><b>75.3%</b><span>Sierra Leone</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/singapore/#bp-assets"><b>6.1m</b><span>Singapore</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/slovakia/#bp-assets"><b>40.3%</b><span>Slovakia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/slovenia/#bp-assets"><b>61.8%</b><span>Slovenia</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/solomon-islands/#bp-assets"><b>89.8%</b><span>Solomon Islands</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/somalia/#bp-assets"><b>&lt;6%</b><span>Somalia</span><small>The Clean Ledger: External debt to GDP, end-2023, from 64%</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/south-africa/#bp-assets"><b>$150M</b><span>South Africa</span><small>The Wildlife: Wildlife Conservation Bond, March 2022</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/south-korea/#bp-assets"><b>51.7m</b><span>South Korea</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/south-sudan/#bp-assets"><b>Nearly 90%</b><span>South Sudan</span><small>The Oil: of fiscal revenue, IMF, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/spain/#bp-assets"><b>47%</b><span>Spain</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/sri-lanka/#bp-assets"><b>21.8m</b><span>Sri Lanka</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/sudan/#bp-assets"><b>60.3%</b><span>Sudan</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/suriname/#bp-assets"><b>91.5%</b><span>Suriname</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/sweden/#bp-assets"><b>68.6%</b><span>Sweden</span><small>The Forest: of the land under forest, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/switzerland/#bp-assets"><b>4,603 m&#179;</b><span>Switzerland</span><small>The Fresh Water: Renewable fresh water a person, 2022</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/syria/#bp-assets"><b>74.1%</b><span>Syria</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/tajikistan/#bp-assets"><b>93.4%</b><span>Tajikistan</span><small>The Clean Grid: of electricity from renewable sources, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/tanzania/#bp-assets"><b>2,115 MW</b><span>Tanzania</span><small>The Rufiji: Julius Nyerere Hydropower Station, 2026</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/thailand/#bp-assets"><b>43.8%</b><span>Thailand</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/gambia/#bp-assets"><b>76.1%</b><span>The Gambia</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/timor-leste/#bp-assets"><b>$18.43bn</b><span>Timor-Leste</span><small>The Petroleum Fund: Savings from oil and gas, 30 June 2026</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/togo/#bp-assets"><b>2.2m</b><span>Togo</span><small>The Port: Greater Lom&#233; residents served by the transport programme</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/tonga/#bp-assets"><b>39.3%</b><span>Tonga</span><small>The Diaspora: of GDP sent home by citizens abroad, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/trinidad-and-tobago/#bp-assets"><b>7.8%</b><span>Trinidad and Tobago</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/tunisia/#bp-assets"><b>62.1%</b><span>Tunisia</span><small>The Farmland: of the land in agriculture, 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/turkiye/#bp-assets"><b>85.9m</b><span>T&#252;rkiye</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/turkmenistan/#bp-assets"><b>13.5%</b><span>Turkmenistan</span><small>The Oil and Gas: of GDP from oil and gas rents, 2019</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/tuvalu/#bp-assets"><b>9,492</b><span>Tuvalu</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/uganda/#bp-assets"><b>600 MW</b><span>Uganda</span><small>The Nile: Karuma hydropower, commissioned September 2024</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/ukraine/#bp-assets"><b>39m</b><span>Ukraine</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/united-arab-emirates/#bp-assets"><b>17.7%</b><span>United Arab Emirates</span><small>The Oil and Gas: of GDP from oil and gas rents, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/united-kingdom/#bp-assets"><b>70.3%</b><span>United Kingdom</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/united-states/#bp-assets"><b>46.1%</b><span>United States</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/uruguay/#bp-assets"><b>81.4%</b><span>Uruguay</span><small>The Farmland: of the land in agriculture, 2023</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/uzbekistan/#bp-assets"><b>37.1m</b><span>Uzbekistan</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/vanuatu/#bp-assets"><b>50.4%</b><span>Vanuatu</span><small>The Visitors: of export earnings from visitors, 2020</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/venezuela/#bp-assets"><b>11.7%</b><span>Venezuela</span><small>The Oil and Gas: of GDP from oil and gas rents, 2014</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/vietnam/#bp-assets"><b>101.6m</b><span>Vietnam</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/yemen/#bp-assets"><b>41.8m</b><span>Yemen</span><small>The People: Citizens, 2025</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/zambia/#bp-assets"><b>35.3%</b><span>Zambia</span><small>The Copper: Natural resource rents, share of GDP, 2021</small></a></li>
-        <li><a href="https://perfectnations.com/blueprints/zimbabwe/#bp-assets"><b>$782M</b><span>Zimbabwe</span><small>The Lithium: Exports of lithium products, first half of 2026, up from $237M</small></a></li>
+        <li data-k="The Land"><a href="https://perfectnations.com/blueprints/afghanistan/#bp-assets"><b>58.4%</b><span>Afghanistan</span><small>Of land in agriculture, 2024</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/albania/#bp-assets"><b>98.6%</b><span>Albania</span><small>Of electricity from renewable sources, 2011</small></a></li>
+        <li data-k="The Reserves"><a href="https://perfectnations.com/blueprints/algeria/#bp-assets"><b>$51.0bn</b><span>Algeria</span><small>Gross official reserves, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/andorra/#bp-assets"><b>81.8%</b><span>Andorra</span><small>Of export earnings from visitors, 2019</small></a></li>
+        <li data-k="The Oil"><a href="https://perfectnations.com/blueprints/angola/#bp-assets"><b>28.3%</b><span>Angola</span><small>Oil rents, share of GDP, 2021</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/antigua-and-barbuda/#bp-assets"><b>70%</b><span>Antigua and Barbuda</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/argentina/#bp-assets"><b>42.4%</b><span>Argentina</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/armenia/#bp-assets"><b>6.8%</b><span>Armenia</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/australia/#bp-assets"><b>10.5%</b><span>Australia</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/austria/#bp-assets"><b>47.3%</b><span>Austria</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/azerbaijan/#bp-assets"><b>29.6%</b><span>Azerbaijan</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/bahamas/#bp-assets"><b>59.6%</b><span>Bahamas</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/bahrain/#bp-assets"><b>16.6%</b><span>Bahrain</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/bangladesh/#bp-assets"><b>175.7m</b><span>Bangladesh</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Sea"><a href="https://perfectnations.com/blueprints/barbados/#bp-assets"><b>185,000+ km&#178;</b><span>Barbados</span><small>Exclusive economic zone</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/belarus/#bp-assets"><b>44.1%</b><span>Belarus</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/belgium/#bp-assets"><b>44.4%</b><span>Belgium</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/belize/#bp-assets"><b>58%</b><span>Belize</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/benin/#bp-assets"><b>43.1%</b><span>Benin</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/bhutan/#bp-assets"><b>100%</b><span>Bhutan</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/bolivia/#bp-assets"><b>5.9%</b><span>Bolivia</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/bosnia-and-herzegovina/#bp-assets"><b>42.2%</b><span>Bosnia and Herzegovina</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Diamonds"><a href="https://perfectnations.com/blueprints/botswana/#bp-assets"><b>Two thirds</b><span>Botswana</span><small>Of exports in 2024, IMF, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/brazil/#bp-assets"><b>58.5%</b><span>Brazil</span><small>Of land under forest, 2024</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/brunei/#bp-assets"><b>24.2%</b><span>Brunei</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/bulgaria/#bp-assets"><b>46.1%</b><span>Bulgaria</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Gold"><a href="https://perfectnations.com/blueprints/burkina-faso/#bp-assets"><b>101.8%</b><span>Burkina Faso</span><small>Rise in the value of gold exports, 2025</small></a></li>
+        <li data-k="The Lake"><a href="https://perfectnations.com/blueprints/burundi/#bp-assets"><b>18,880 km&#179;</b><span>Burundi</span><small>Volume of Lake Tanganyika</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/cabo-verde/#bp-assets"><b>6.3%</b><span>Cabo Verde</span><small>Growth in 2025, led by record tourism</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/cambodia/#bp-assets"><b>56.4%</b><span>Cambodia</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/cameroon/#bp-assets"><b>40.7%</b><span>Cameroon</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/canada/#bp-assets"><b>42%</b><span>Canada</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/central-african-republic/#bp-assets"><b>72.5%</b><span>Central African Republic</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Oil"><a href="https://perfectnations.com/blueprints/chad/#bp-assets"><b>65.3%</b><span>Chad</span><small>Of exports from oil, 2024</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/chile/#bp-assets"><b>16.2%</b><span>Chile</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/china/#bp-assets"><b>1406.6m</b><span>China</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/colombia/#bp-assets"><b>53.4m</b><span>Colombia</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/comoros/#bp-assets"><b>20.8%</b><span>Comoros</span><small>Of GDP sent home by citizens abroad, 2023</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/costa-rica/#bp-assets"><b>99.4%</b><span>Costa Rica</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/cote-d-ivoire/#bp-assets"><b>32.7m</b><span>C&#244;te d&#8217;Ivoire</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/croatia/#bp-assets"><b>23.4%</b><span>Croatia</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/cuba/#bp-assets"><b>61.7%</b><span>Cuba</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/cyprus/#bp-assets"><b>1.4m</b><span>Cyprus</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/czechia/#bp-assets"><b>45.8%</b><span>Czechia</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/denmark/#bp-assets"><b>65.5%</b><span>Denmark</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Corridor"><a href="https://perfectnations.com/blueprints/djibouti/#bp-assets"><b>$205M</b><span>Djibouti</span><small>World Bank financing for the corridor to Addis Ababa</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/dominica/#bp-assets"><b>76.4%</b><span>Dominica</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/dominican-republic/#bp-assets"><b>37.7%</b><span>Dominican Republic</span><small>Of export earnings from visitors, 2018</small></a></li>
+        <li data-k="The Cobalt"><a href="https://perfectnations.com/blueprints/dr-congo/#bp-assets"><b>230,000 t</b><span>DR Congo</span><small>Mined in 2025, of 310,000 t worldwide</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/ecuador/#bp-assets"><b>18.3m</b><span>Ecuador</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/egypt/#bp-assets"><b>118.4m</b><span>Egypt</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/el-salvador/#bp-assets"><b>27.5%</b><span>El Salvador</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/equatorial-guinea/#bp-assets"><b>21.6%</b><span>Equatorial Guinea</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/eritrea/#bp-assets"><b>62.8%</b><span>Eritrea</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/estonia/#bp-assets"><b>57.2%</b><span>Estonia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Health System"><a href="https://perfectnations.com/blueprints/eswatini/#bp-assets"><b>95-95-95</b><span>Eswatini</span><small>HIV targets met, a decade early</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/ethiopia/#bp-assets"><b>135.5m</b><span>Ethiopia</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/fiji/#bp-assets"><b>933,000</b><span>Fiji</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/finland/#bp-assets"><b>74.2%</b><span>Finland</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/france/#bp-assets"><b>52.5%</b><span>France</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/gabon/#bp-assets"><b>91.4%</b><span>Gabon</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/georgia/#bp-assets"><b>81.4%</b><span>Georgia</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/germany/#bp-assets"><b>47.4%</b><span>Germany</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/ghana/#bp-assets"><b>35.1m</b><span>Ghana</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/greece/#bp-assets"><b>10.4m</b><span>Greece</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/grenada/#bp-assets"><b>88.2%</b><span>Grenada</span><small>Of export earnings from visitors, 2018</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/guatemala/#bp-assets"><b>20.8%</b><span>Guatemala</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Iron Mountain"><a href="https://perfectnations.com/blueprints/guinea/#bp-assets"><b>4bn t</b><span>Guinea</span><small>High-grade iron ore at Simandou</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/guinea-bissau/#bp-assets"><b>74.8%</b><span>Guinea-Bissau</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/guyana/#bp-assets"><b>22.1%</b><span>Guyana</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/haiti/#bp-assets"><b>16.9%</b><span>Haiti</span><small>Of GDP sent home by citizens abroad, 2024</small></a></li>
+        <li data-k="The Patrimony"><a href="https://perfectnations.com/blueprints/holy-see/#bp-assets"><b>&#8364;2.69bn</b><span>Holy See</span><small>Net equity of APSA, end of 2025</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/honduras/#bp-assets"><b>30.1%</b><span>Honduras</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/hungary/#bp-assets"><b>55.7%</b><span>Hungary</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Fresh Water"><a href="https://perfectnations.com/blueprints/iceland/#bp-assets"><b>445,023 m&#179;</b><span>Iceland</span><small>Renewable fresh water a person, 2022</small></a></li>
+        <li data-k="The Sun"><a href="https://perfectnations.com/blueprints/india/#bp-assets"><b>171 GW</b><span>India</span><small>Solar installed, 30 Sept 2026</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/indonesia/#bp-assets"><b>285.7m</b><span>Indonesia</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/iran/#bp-assets"><b>27.1%</b><span>Iran</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/iraq/#bp-assets"><b>43.5%</b><span>Iraq</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/ireland/#bp-assets"><b>60.8%</b><span>Ireland</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/israel/#bp-assets"><b>10.1m</b><span>Israel</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/italy/#bp-assets"><b>58.9m</b><span>Italy</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/jamaica/#bp-assets"><b>2.8m</b><span>Jamaica</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/japan/#bp-assets"><b>68.3%</b><span>Japan</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/jordan/#bp-assets"><b>11.5m</b><span>Jordan</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/kazakhstan/#bp-assets"><b>16.8%</b><span>Kazakhstan</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Rift Heat"><a href="https://perfectnations.com/blueprints/kenya/#bp-assets"><b>943.7 MW</b><span>Kenya</span><small>Geothermal capacity, FY 2024/25</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/kiribati/#bp-assets"><b>136,488</b><span>Kiribati</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/kuwait/#bp-assets"><b>29.3%</b><span>Kuwait</span><small>Of GDP from oil and gas rents, 2020</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/kyrgyzstan/#bp-assets"><b>85.6%</b><span>Kyrgyzstan</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/laos/#bp-assets"><b>63.3%</b><span>Laos</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/latvia/#bp-assets"><b>55.6%</b><span>Latvia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/lebanon/#bp-assets"><b>33.3%</b><span>Lebanon</span><small>Of GDP sent home by citizens abroad, 2023</small></a></li>
+        <li data-k="The Highland Water"><a href="https://perfectnations.com/blueprints/lesotho/#bp-assets"><b>780M m&#179;</b><span>Lesotho</span><small>Supplied to South Africa a year</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/liberia/#bp-assets"><b>66.1%</b><span>Liberia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Oil"><a href="https://perfectnations.com/blueprints/libya/#bp-assets"><b>1.49M bpd</b><span>Libya</span><small>Output on 21 June 2026, highest since 2013</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/liechtenstein/#bp-assets"><b>41,057</b><span>Liechtenstein</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/lithuania/#bp-assets"><b>65.6%</b><span>Lithuania</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/luxembourg/#bp-assets"><b>686,970</b><span>Luxembourg</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Vanilla"><a href="https://perfectnations.com/blueprints/madagascar/#bp-assets"><b>42%</b><span>Madagascar</span><small>Of world production, 2018 to 2023, FAO</small></a></li>
+        <li data-k="The Lake"><a href="https://perfectnations.com/blueprints/malawi/#bp-assets"><b>350+</b><span>Malawi</span><small>Mbuna species, all but five endemic</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/malaysia/#bp-assets"><b>57.7%</b><span>Malaysia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/maldives/#bp-assets"><b>78.9%</b><span>Maldives</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Gold"><a href="https://perfectnations.com/blueprints/mali/#bp-assets"><b>35%</b><span>Mali</span><small>State stake allowed under the 2023 mining code</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/malta/#bp-assets"><b>581,252</b><span>Malta</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/marshall-islands/#bp-assets"><b>23.5%</b><span>Marshall Islands</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Coast"><a href="https://perfectnations.com/blueprints/mauritania/#bp-assets"><b>$240M</b><span>Mauritania</span><small>Committed to the coast with Benin, 2026</small></a></li>
+        <li data-k="The Reserves"><a href="https://perfectnations.com/blueprints/mauritius/#bp-assets"><b>$10.3bn</b><span>Mauritius</span><small>Gross international reserves, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/mexico/#bp-assets"><b>131.9m</b><span>Mexico</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/micronesia/#bp-assets"><b>92.1%</b><span>Micronesia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/moldova/#bp-assets"><b>74.1%</b><span>Moldova</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/monaco/#bp-assets"><b>38,341</b><span>Monaco</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/mongolia/#bp-assets"><b>26.6%</b><span>Mongolia</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/montenegro/#bp-assets"><b>61.5%</b><span>Montenegro</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/morocco/#bp-assets"><b>38.4m</b><span>Morocco</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Gas"><a href="https://perfectnations.com/blueprints/mozambique/#bp-assets"><b>$20B</b><span>Mozambique</span><small>Mozambique LNG, first gas expected 2029</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/myanmar/#bp-assets"><b>42%</b><span>Myanmar</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Sun and Wind"><a href="https://perfectnations.com/blueprints/namibia/#bp-assets"><b>$10B</b><span>Namibia</span><small>Green hydrogen agreement, May 2023</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/nauru/#bp-assets"><b>12,025</b><span>Nauru</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/nepal/#bp-assets"><b>32.3%</b><span>Nepal</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/netherlands/#bp-assets"><b>53.5%</b><span>Netherlands</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/new-zealand/#bp-assets"><b>81.5%</b><span>New Zealand</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/nicaragua/#bp-assets"><b>26.6%</b><span>Nicaragua</span><small>Of GDP sent home by citizens abroad, 2024</small></a></li>
+        <li data-k="The Oil Line"><a href="https://perfectnations.com/blueprints/niger/#bp-assets"><b>$15</b><span>Niger</span><small>Pipeline tariff a barrel to the Atlantic, 2026</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/nigeria/#bp-assets"><b>237.5m</b><span>Nigeria</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/north-korea/#bp-assets"><b>64.1%</b><span>North Korea</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/north-macedonia/#bp-assets"><b>49.2%</b><span>North Macedonia</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/norway/#bp-assets"><b>10%</b><span>Norway</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/oman/#bp-assets"><b>29.2%</b><span>Oman</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/pakistan/#bp-assets"><b>255.2m</b><span>Pakistan</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/palau/#bp-assets"><b>93.5%</b><span>Palau</span><small>Of export earnings from visitors, 2017</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/state-of-palestine/#bp-assets"><b>5.4m</b><span>Palestine</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/panama/#bp-assets"><b>62.2%</b><span>Panama</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/papua-new-guinea/#bp-assets"><b>75.2%</b><span>Papua New Guinea</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/paraguay/#bp-assets"><b>100%</b><span>Paraguay</span><small>Of electricity from renewable sources, 2012</small></a></li>
+        <li data-k="The Minerals"><a href="https://perfectnations.com/blueprints/peru/#bp-assets"><b>12.1%</b><span>Peru</span><small>Of GDP from mineral rents, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/philippines/#bp-assets"><b>116.8m</b><span>Philippines</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/poland/#bp-assets"><b>47.6%</b><span>Poland</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/portugal/#bp-assets"><b>64.9%</b><span>Portugal</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/qatar/#bp-assets"><b>27.3%</b><span>Qatar</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/republic-of-congo/#bp-assets"><b>64.0%</b><span>Republic of the Congo</span><small>Of land under forest, 2024</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/romania/#bp-assets"><b>55.2%</b><span>Romania</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/russia/#bp-assets"><b>15.6%</b><span>Russia</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Hills"><a href="https://perfectnations.com/blueprints/rwanda/#bp-assets"><b>75.7%</b><span>Rwanda</span><small>Of land in agriculture, 2024</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/saint-kitts-and-nevis/#bp-assets"><b>61.8%</b><span>Saint Kitts and Nevis</span><small>Of export earnings from visitors, 2018</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/saint-lucia/#bp-assets"><b>88.8%</b><span>Saint Lucia</span><small>Of export earnings from visitors, 2018</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/saint-vincent-and-the-grenadines/#bp-assets"><b>73.4%</b><span>Saint Vincent and the Grenadines</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/samoa/#bp-assets"><b>22.4%</b><span>Samoa</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/san-marino/#bp-assets"><b>34,109</b><span>San Marino</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/sao-tome-and-principe/#bp-assets"><b>73.2%</b><span>S&#227;o Tom&#233; and Pr&#237;ncipe</span><small>Of export earnings from visitors, 2018</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/saudi-arabia/#bp-assets"><b>25.4%</b><span>Saudi Arabia</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/senegal/#bp-assets"><b>18.9m</b><span>Senegal</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/serbia/#bp-assets"><b>40.4%</b><span>Serbia</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/seychelles/#bp-assets"><b>18.4%</b><span>Seychelles</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/sierra-leone/#bp-assets"><b>75.3%</b><span>Sierra Leone</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/singapore/#bp-assets"><b>6.1m</b><span>Singapore</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/slovakia/#bp-assets"><b>40.3%</b><span>Slovakia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/slovenia/#bp-assets"><b>61.8%</b><span>Slovenia</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/solomon-islands/#bp-assets"><b>89.8%</b><span>Solomon Islands</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Clean Ledger"><a href="https://perfectnations.com/blueprints/somalia/#bp-assets"><b>&lt;6%</b><span>Somalia</span><small>External debt to GDP, end-2023, from 64%</small></a></li>
+        <li data-k="The Wildlife"><a href="https://perfectnations.com/blueprints/south-africa/#bp-assets"><b>$150M</b><span>South Africa</span><small>Wildlife Conservation Bond, March 2022</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/south-korea/#bp-assets"><b>51.7m</b><span>South Korea</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil"><a href="https://perfectnations.com/blueprints/south-sudan/#bp-assets"><b>Nearly 90%</b><span>South Sudan</span><small>Of fiscal revenue, IMF, 2024</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/spain/#bp-assets"><b>47%</b><span>Spain</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/sri-lanka/#bp-assets"><b>21.8m</b><span>Sri Lanka</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/sudan/#bp-assets"><b>60.3%</b><span>Sudan</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/suriname/#bp-assets"><b>91.5%</b><span>Suriname</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Forest"><a href="https://perfectnations.com/blueprints/sweden/#bp-assets"><b>68.6%</b><span>Sweden</span><small>Of the land under forest, 2024</small></a></li>
+        <li data-k="The Fresh Water"><a href="https://perfectnations.com/blueprints/switzerland/#bp-assets"><b>4,603 m&#179;</b><span>Switzerland</span><small>Renewable fresh water a person, 2022</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/syria/#bp-assets"><b>74.1%</b><span>Syria</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Clean Grid"><a href="https://perfectnations.com/blueprints/tajikistan/#bp-assets"><b>93.4%</b><span>Tajikistan</span><small>Of electricity from renewable sources, 2021</small></a></li>
+        <li data-k="The Rufiji"><a href="https://perfectnations.com/blueprints/tanzania/#bp-assets"><b>2,115 MW</b><span>Tanzania</span><small>Julius Nyerere Hydropower Station, 2026</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/thailand/#bp-assets"><b>43.8%</b><span>Thailand</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/gambia/#bp-assets"><b>76.1%</b><span>The Gambia</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The Petroleum Fund"><a href="https://perfectnations.com/blueprints/timor-leste/#bp-assets"><b>$18.43bn</b><span>Timor-Leste</span><small>Savings from oil and gas, 30 June 2026</small></a></li>
+        <li data-k="The Port"><a href="https://perfectnations.com/blueprints/togo/#bp-assets"><b>2.2m</b><span>Togo</span><small>Greater Lom&#233; residents served by the transport programme</small></a></li>
+        <li data-k="The Diaspora"><a href="https://perfectnations.com/blueprints/tonga/#bp-assets"><b>39.3%</b><span>Tonga</span><small>Of GDP sent home by citizens abroad, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/trinidad-and-tobago/#bp-assets"><b>7.8%</b><span>Trinidad and Tobago</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/tunisia/#bp-assets"><b>62.1%</b><span>Tunisia</span><small>Of the land in agriculture, 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/turkiye/#bp-assets"><b>85.9m</b><span>T&#252;rkiye</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/turkmenistan/#bp-assets"><b>13.5%</b><span>Turkmenistan</span><small>Of GDP from oil and gas rents, 2019</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/tuvalu/#bp-assets"><b>9,492</b><span>Tuvalu</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Nile"><a href="https://perfectnations.com/blueprints/uganda/#bp-assets"><b>600 MW</b><span>Uganda</span><small>Karuma hydropower, commissioned September 2024</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/ukraine/#bp-assets"><b>39m</b><span>Ukraine</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/united-arab-emirates/#bp-assets"><b>17.7%</b><span>United Arab Emirates</span><small>Of GDP from oil and gas rents, 2021</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/united-kingdom/#bp-assets"><b>70.3%</b><span>United Kingdom</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/united-states/#bp-assets"><b>46.1%</b><span>United States</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The Farmland"><a href="https://perfectnations.com/blueprints/uruguay/#bp-assets"><b>81.4%</b><span>Uruguay</span><small>Of the land in agriculture, 2023</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/uzbekistan/#bp-assets"><b>37.1m</b><span>Uzbekistan</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Visitors"><a href="https://perfectnations.com/blueprints/vanuatu/#bp-assets"><b>50.4%</b><span>Vanuatu</span><small>Of export earnings from visitors, 2020</small></a></li>
+        <li data-k="The Oil and Gas"><a href="https://perfectnations.com/blueprints/venezuela/#bp-assets"><b>11.7%</b><span>Venezuela</span><small>Of GDP from oil and gas rents, 2014</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/vietnam/#bp-assets"><b>101.6m</b><span>Vietnam</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The People"><a href="https://perfectnations.com/blueprints/yemen/#bp-assets"><b>41.8m</b><span>Yemen</span><small>Citizens, 2025</small></a></li>
+        <li data-k="The Copper"><a href="https://perfectnations.com/blueprints/zambia/#bp-assets"><b>35.3%</b><span>Zambia</span><small>Natural resource rents, share of GDP, 2021</small></a></li>
+        <li data-k="The Lithium"><a href="https://perfectnations.com/blueprints/zimbabwe/#bp-assets"><b>$782M</b><span>Zimbabwe</span><small>Exports of lithium products, first half of 2026, up from $237M</small></a></li>
       </ul>
       <p class="sa-none" id="saNone" hidden>No nation or leading asset matches that search.</p>
       <button class="sa-go sa-all" type="button" id="saAll" aria-controls="saNations" aria-expanded="false"><span>Show all <span data-sa="nations">195</span> nations</span></button>
@@ -930,12 +937,12 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
 
   /* ---------- the asset ledger: the first nations, then all of them; a search reads every one ---------- */
   var allBtn = document.getElementById('saAll'), nl = document.getElementById('saNations'), find = document.getElementById('saFind'), none = document.getElementById('saNone');
-  var open = false, FIRST = window.innerWidth < 641 ? 10 : (window.innerWidth < 900 ? 12 : 16);
+  var open = false, FIRST = window.innerWidth < 641 ? 8 : (window.innerWidth < 900 ? 12 : 16);
   function fold(t){ t = String(t || '').toLowerCase(); return t.normalize ? t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2019']/g, '') : t; }
   function filter(){
     if (!nl) { return; }
     var w = find ? fold(find.value).trim() : '', n = 0;
-    qa('li', nl).forEach(function(li){ var ok = !w || fold(li.textContent).indexOf(w) > -1; if (ok) { n++; } li.hidden = ok ? !open && !w && n > FIRST : true; });
+    qa('li', nl).forEach(function(li){ var ok = !w || fold(li.textContent + ' ' + (li.getAttribute('data-k') || '')).indexOf(w) > -1; if (ok) { n++; } li.hidden = ok ? !open && !w && n > FIRST : true; });
     if (none) { none.hidden = n > 0; }
     if (allBtn) { allBtn.hidden = open || !!w; }
   }
@@ -981,7 +988,7 @@ v8.0: more eye-catching (Preeti Sinha, President and CEO, 29 Dec 2026); see the 
       var li = mk('li'), a = mk('a'); a.href = nt.url + '#bp-assets';
       if (nt.top && nt.top.figure) { a.appendChild(mk('b', '', nt.top.figure)); }
       a.appendChild(mk('span', '', nt.name));
-      if (nt.top && nt.top.name) { a.appendChild(mk('small', '', nt.top.name + (nt.top.label ? ': ' + nt.top.label.replace(/^Of /, 'of ') : ''))); }
+      if (nt.top && nt.top.name) { a.appendChild(mk('small', '', nt.top.label || nt.top.name)); li.setAttribute('data-k', nt.top.name); }
       li.appendChild(a); nl.appendChild(li);
     });
     filter();
