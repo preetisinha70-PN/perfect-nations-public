@@ -1,6 +1,6 @@
 {
  "page": "standard-energy",
- "updated": "2026-11-30",
+ "updated": "2026-12-31",
  "about": "The Energy standard page (perfectnations.com/energy/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 4,
  "name": "Energy",
@@ -97,6 +97,18 @@
    "label": "people connected to electricity under Mission 300",
    "source": "World Bank and African Development Bank, 16 June 2026",
    "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/under-mission-300-a-new-way-of-doing-business-connects-over-50-million-people-to-electricity-across-africa"
+  },
+  {
+   "kind": "Technology",
+   "name": "Solar pumps for farms",
+   "how": "Solar panels in the field drive the pump that lifts water to the crops, so a farmer can irrigate without a grid connection and without buying diesel.",
+   "where": "India",
+   "slug": "india",
+   "year": "2026",
+   "figure": "12.05 lakh+",
+   "label": "standalone solar farm pumps installed under PM-KUSUM, as on 30 November 2026",
+   "source": "Ministry of New and Renewable Energy, India, 25 December 2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
   },
   {
    "kind": "Enterprise",
