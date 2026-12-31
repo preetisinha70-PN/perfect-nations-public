@@ -8,7 +8,7 @@
  },
  "population": 47020774,
  "hero": {
-  "lead": "A nation of 47 million between the Tigris and the Euphrates, rated Not Free by Freedom House (31 of 100), where oil and gas rents equal more than two fifths of the economy and 49.3% of city dwellers live in slums.",
+  "lead": "A nation of 47 million between the Tigris and the Euphrates, where oil and gas rents equal more than two fifths of the economy and 49.3% of city dwellers live in slums.",
   "stats": [
    {
     "value": "$900M",
@@ -466,17 +466,13 @@
  "brief": {
   "about": "The Iraq Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Iraq Blueprint · In brief",
-  "heading": "Rated Not Free, reliant on oil. Shelter is furthest from reach.",
-  "text": "Freedom House rates Iraq Not Free, 31 out of 100 (2026). Lenders and guarantors have financed it: in July 2016 the IMF approved a three-year Stand-By Arrangement of SDR 3.831 billion, about US$5.34 billion; in 2017 a five-year $1 billion sovereign bond carried a 100 percent U.S. government guarantee; and in June 2026 the World Bank Board approved US$900 million for roads and jobs. Safely managed drinking water reaches 59.8% of people (2024), and 72% live above US$8.30 a day (2023). Shelter is furthest from reach: 49.3% of city dwellers live in slums (2022). The Blueprint: through independent, monitored channels, finance built on the oil and gas, the rivers and the farmland could put a decent home within reach of every city family.",
+  "heading": "Energy, two great rivers and farmland could give every city family a decent home.",
+  "text": "Lenders and guarantors have financed Iraq: in July 2016 the IMF approved a three-year Stand-By Arrangement of SDR 3.831 billion, about US$5.34 billion; in 2017 a five-year $1 billion sovereign bond carried a 100 percent U.S. government guarantee; and in June 2026 the World Bank Board approved US$900 million for roads and jobs. Safely managed drinking water reaches 59.8% of people (2024), and 72% live above US$8.30 a day (2023). Shelter is furthest from reach: 49.3% of city dwellers live in slums (2022). The Blueprint: through independent, monitored channels, finance built on the oil and gas, the rivers and the farmland could put a decent home within reach of every city family.",
   "link": {
    "text": "The Data Room for Iraq",
    "url": "https://perfectnations.com/blueprints/iraq/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Iraq rated Not Free, with a global score of 31 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "International Monetary Fund, 2016 (the SDR 3.831 billion Stand-By Arrangement, about US$5.34 billion, approved in July 2016)",
     "url": "https://www.imf.org/en/News/Articles/2016/12/05/PR16540-Iraq-IMF-Executive-Board-Completes-First-Review-of-Stand-By-Arrangement"
@@ -495,5 +491,17 @@
    }
   ],
   "checked": "2026-12-11"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Iraq Not Free, 31 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Iraq rated Not Free, with a global score of 31 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

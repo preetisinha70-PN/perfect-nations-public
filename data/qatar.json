@@ -8,7 +8,7 @@
  },
  "population": 2972215,
  "hero": {
-  "lead": "A nation of 3 million, rated Not Free by Freedom House (25 of 100), whose gas output fell sharply as the war in the region disrupted shipping through the Strait of Hormuz, and which returned to the bond market with $3 billion in September 2026.",
+  "lead": "A nation of 3 million, whose gas output fell sharply as the war in the region disrupted shipping through the Strait of Hormuz, and which returned to the bond market with $3 billion in September 2026.",
   "stats": [
    {
     "value": "$3bn",
@@ -412,17 +412,13 @@
  "brief": {
   "about": "The Qatar Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Qatar Blueprint · In brief",
-  "heading": "Rated Not Free, financed in the bond markets. Education still out of reach.",
-  "text": "Freedom House rates Qatar Not Free, 25 out of 100 (2026). In May 2024 the State of Qatar issued $2.5 billion of green bonds, 100% allocated by 31 March 2025, $879 million of them to water and wastewater management. Safely managed drinking water reaches 95.3% of people (2024). Education is furthest from reach of the BASE standards: 21.1% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food is not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Qatar read by the end of primary school.",
+  "heading": "Energy, land and people could help every child read.",
+  "text": "In May 2024 the State of Qatar issued $2.5 billion of green bonds, 100% allocated by 31 March 2025, $879 million of them to water and wastewater management. Safely managed drinking water reaches 95.3% of people (2024). Education is furthest from reach of the BASE standards: 21.1% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food is not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Qatar read by the end of primary school.",
   "link": {
    "text": "The Data Room for Qatar",
    "url": "https://perfectnations.com/blueprints/qatar/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Qatar rated Not Free, with a global score of 25 out of 100)",
-    "url": "https://freedomhouse.org/country/qatar/freedom-world/2026"
-   },
    {
     "text": "Ministry of Finance of Qatar, Sovereign Green Bond Allocation Report, March 2025 ($2.5 billion of green bonds issued by the State of Qatar in May 2024, 100% allocated as at 31 March 2025, $879 million to sustainable water and wastewater management)",
     "url": "https://mof.gov.qa/Shared%20Documents/ESG/2025/SovereignGreenBondAllocationReportEN.pdf"
@@ -437,5 +433,17 @@
    }
   ],
   "checked": "2026-12-22"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Qatar Not Free, 25 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Qatar rated Not Free, with a global score of 25 out of 100)",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2026"
+   }
+  ]
  }
 }

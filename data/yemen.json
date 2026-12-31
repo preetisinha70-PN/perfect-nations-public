@@ -8,7 +8,7 @@
  },
  "population": 41773878,
  "hero": {
-  "lead": "A nation of 41.8 million at the southern tip of Arabia, rated Not Free by Freedom House (10 of 100), where seven in ten people are food insecure and the World Bank launched a new partnership with $285 million in June 2026.",
+  "lead": "A nation of 41.8 million at the southern tip of Arabia, where seven in ten people are food insecure and the World Bank launched a new partnership with $285 million in June 2026.",
   "stats": [
    {
     "value": "$285M",
@@ -589,21 +589,13 @@
  "brief": {
   "about": "The Yemen Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Yemen Blueprint · In brief",
-  "heading": "At war, rated Not Free. Education is furthest from reach.",
-  "text": "Freedom House rates Yemen Not Free, 10 out of 100 (2026). After more than a decade of crisis, amid prolonged conflict, UN OCHA counts 22.3 million people requiring humanitarian assistance and protection in 2026. On 30 June 2026, the World Bank announced a $100 million IDA grant, implemented by UNICEF with the Social Fund for Development, to reach 1.8 million people. 74.4% of Yemenis are moderately or severely food insecure (2024). Education is furthest from reach of the BASE standards: 94.7% of children at the end of primary school age are below minimum reading proficiency (2011). The Blueprint: through independent, monitored channels, finance built on the diaspora and the farmland could bring every child to read with proficiency.",
+  "heading": "The diaspora and farmland could bring every child to read.",
+  "text": "On 30 June 2026, the World Bank announced a $100 million IDA grant, implemented by UNICEF with the Social Fund for Development, to reach 1.8 million people in Yemen. 74.4% of Yemenis are moderately or severely food insecure (2024). Education is furthest from reach of the BASE standards: 94.7% of children at the end of primary school age are below minimum reading proficiency (2011). The Blueprint: through independent, monitored channels, finance built on the diaspora and the farmland could bring every child to read with proficiency.",
   "link": {
    "text": "The Data Room for Yemen",
    "url": "https://perfectnations.com/blueprints/yemen/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Yemen rated Not Free, with a global score of 10 out of 100)",
-    "url": "https://freedomhouse.org/country/yemen/freedom-world/2026"
-   },
-   {
-    "text": "UN OCHA, 18 March 2026 (after more than a decade of crisis, amid prolonged conflict, 22.3 million people require humanitarian assistance and protection services)",
-    "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-crisis-deepens-aid-agencies-appeal-us216-billion-assist-millions-2026-enar"
-   },
    {
     "text": "World Bank, 2026 (a US$100 million IDA grant, approved by the Board of Executive Directors, implemented by UNICEF in partnership with the Social Fund for Development, expected to reach 1.8 million people)",
     "url": "https://www.worldbank.org/en/news/press-release/2026/06/30/improving-human-capital-and-building-livelihoods-for-vulnerable-families-in-yemen"
@@ -618,5 +610,22 @@
    }
   ],
   "checked": "2026-12-27"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Yemen Not Free, 10 out of 100 (2026).",
+   "After more than a decade of crisis, amid prolonged conflict, UN OCHA counts 22.3 million people requiring humanitarian assistance and protection in 2026."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Yemen rated Not Free, with a global score of 10 out of 100)",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2026"
+   },
+   {
+    "text": "UN OCHA, 18 March 2026 (after more than a decade of crisis, amid prolonged conflict, 22.3 million people require humanitarian assistance and protection services)",
+    "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-crisis-deepens-aid-agencies-appeal-us216-billion-assist-millions-2026-enar"
+   }
+  ]
  }
 }

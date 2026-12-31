@@ -8,7 +8,7 @@
  },
  "population": 8591626,
  "hero": {
-  "lead": "A nation of 8.6 million, rated Partly Free by Freedom House, 37 out of 100. Five World Bank agreements worth $429 million were signed in 2026, including $200 million to modernise transport.",
+  "lead": "A nation of 8.6 million, where five World Bank agreements worth $429 million were signed in 2026, including $200 million to modernise transport.",
   "stats": [
    {
     "value": "$429M",
@@ -747,17 +747,13 @@
  "brief": {
   "about": "The Togo Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Togo Blueprint · In brief",
-  "heading": "Rated Partly Free. Only 13% use safely managed sanitation.",
-  "text": "Freedom House rates Togo Partly Free, 37 out of 100 (2026): the late Gnassingbé Eyadéma and his son, Faure Gnassingbé, have controlled Togolese politics since a 1963 coup, and opposition calls for reform have been harshly repressed. Development partners approved finance for people: on 23 June 2023 the World Bank approved $100 million to expand cash transfers to all identified extreme poor households, with a focus on women. Only 20.5% of Togolese use safely managed drinking water (2024). Shelter is furthest from reach of the BASE standards: only 13% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the port, the farmland and the fresh water could bring safely managed sanitation to every home.",
+  "heading": "A port, farmland and fresh water could bring safe sanitation to every home.",
+  "text": "Development partners approved finance for people in Togo: on 23 June 2023 the World Bank approved $100 million to expand cash transfers to all identified extreme poor households, with a focus on women. Only 20.5% of Togolese use safely managed drinking water (2024). Shelter is furthest from reach of the BASE standards: only 13% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the port, the farmland and the fresh water could bring safely managed sanitation to every home.",
   "link": {
    "text": "The Data Room for Togo",
    "url": "https://perfectnations.com/blueprints/togo/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Togo rated Partly Free, with a global score of 37 out of 100; the late Gnassingbé Eyadéma and his son, Faure Gnassingbé, have controlled Togolese politics since a 1963 coup, and opposition calls for reform have been harshly repressed)",
-    "url": "https://freedomhouse.org/country/togo/freedom-world/2026"
-   },
    {
     "text": "World Bank, 2023 ($100 million in IDA financing approved on 23 June 2023 for the Togo Social Assistance Transformation for Resilience Program, ASTRE, to expand coverage of cash transfers to all identified extreme poor households, with a focus on women)",
     "url": "https://www.worldbank.org/en/news/press-release/2023/06/23/togo-s-new-flagship-social-safety-net-program-receives-100-million-in-world-bank-support-to-cover-all-extreme-poor-house"
@@ -772,5 +768,17 @@
    }
   ],
   "checked": "2026-12-25"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Togo Partly Free, 37 out of 100 (2026): the late Gnassingbé Eyadéma and his son, Faure Gnassingbé, have controlled Togolese politics since a 1963 coup, and opposition calls for reform have been harshly repressed."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Togo rated Partly Free, with a global score of 37 out of 100; the late Gnassingbé Eyadéma and his son, Faure Gnassingbé, have controlled Togolese politics since a 1963 coup, and opposition calls for reform have been harshly repressed)",
+    "url": "https://freedomhouse.org/country/togo/freedom-world/2026"
+   }
+  ]
  }
 }

@@ -8,7 +8,7 @@
  },
  "population": 7007502,
  "hero": {
-  "lead": "A nation of 7.0 million, rated Not Free by Freedom House (14 of 100), where citizens abroad send home more than a quarter of the economy, seven tenths of the power is renewable and 79% of children cannot read proficiently at the end of primary school.",
+  "lead": "A nation of 7.0 million, where citizens abroad send home more than a quarter of the economy, seven tenths of the power is renewable and 79% of children cannot read proficiently at the end of primary school.",
   "stats": [
    {
     "value": "26.6%",
@@ -463,17 +463,13 @@
  "brief": {
   "about": "The Nicaragua Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Nicaragua Blueprint · In brief",
-  "heading": "Rated Not Free, financed by development banks. Education is furthest from reach.",
-  "text": "Freedom House rates Nicaragua Not Free, 14 out of 100 (2026). Development banks have financed it: by the end of 2025 CABEI, which it helped found in 1960, counted 549 approvals worth more than USD 7,744 million, with USD 6,032.58 million disbursed, and in November 2020 the IMF announced US$185.32 million in emergency support for the pandemic. 63% cook with clean fuels and technology (2024); food and water are not measured. Education is furthest from reach: 79% of children at late primary age are not proficient in reading, adjusted for out-of-school children (2019). The Blueprint: with published results and independent monitoring, finance built on the diaspora, the clean grid and the farmland could help every child read.",
+  "heading": "The diaspora, clean power and farmland could help every child read.",
+  "text": "Development banks have financed Nicaragua: by the end of 2025 CABEI, which it helped found in 1960, counted 549 approvals worth more than USD 7,744 million, with USD 6,032.58 million disbursed, and in November 2020 the IMF announced US$185.32 million in emergency support for the pandemic. 63% cook with clean fuels and technology (2024); food and water are not measured. Education is furthest from reach: 79% of children at late primary age are not proficient in reading, adjusted for out-of-school children (2019). The Blueprint: with published results and independent monitoring, finance built on the diaspora, the clean grid and the farmland could help every child read.",
   "link": {
    "text": "The Data Room for Nicaragua",
    "url": "https://perfectnations.com/blueprints/nicaragua/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Nicaragua rated Not Free, with a global score of 14 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "CABEI, 2025 (Nicaragua a founding member since 1960; 549 approvals worth more than USD 7,744 million and USD 6,032.58 million disbursed, at the end of 2025)",
     "url": "https://bcie.org/paises/ni"
@@ -492,5 +488,17 @@
    }
   ],
   "checked": "2026-12-19"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Nicaragua Not Free, 14 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Nicaragua rated Not Free, with a global score of 14 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

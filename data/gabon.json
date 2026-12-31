@@ -8,7 +8,7 @@
  },
  "population": 2593130,
  "hero": {
-  "lead": "A nation of 2.6 million with forest over nine tenths of its land, rated Not Free by Freedom House (25 of 100), which returned to the Eurobond market in 2026 while it audits a public debt of 70% or more of GDP.",
+  "lead": "A nation of 2.6 million with forest over nine tenths of its land, which returned to the Eurobond market in 2026 while it audits a public debt of 70% or more of GDP.",
   "stats": [
    {
     "value": "$920M",
@@ -646,17 +646,13 @@
  "brief": {
   "about": "The Gabon Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Gabon Blueprint · In brief",
-  "heading": "Rated Not Free, with high public debt. Shelter is furthest from reach.",
-  "text": "Freedom House rates Gabon Not Free, 25 out of 100 (2026). Its forest and ocean have drawn finance: in 2021 it was the first country in Africa to receive results-based payments, $17 million for reduced forest emissions, and in 2023 a $500 million debt conversion was expected to generate $163 million for marine conservation. In 2026 the World Bank approved $150 million for piped water, electricity and sanitation. 95.1% have electricity, 93% cook with clean fuels and 88.6% have basic drinking water (2024). Shelter is furthest from reach: 38.8% of city dwellers live in slums (2022). Food is not measured; education and livelihood data date from 1995 and 2017. The Blueprint: with payment by results and independent monitoring, finance built on the forest, ocean and minerals could bring a safe home to every city family.",
+  "heading": "Forest, ocean and minerals could bring a safe home to every city family.",
+  "text": "Gabon’s forest and ocean have drawn finance: in 2021 it was the first country in Africa to receive results-based payments, $17 million for reduced forest emissions, and in 2023 a $500 million debt conversion was expected to generate $163 million for marine conservation. In 2026 the World Bank approved $150 million for piped water, electricity and sanitation. 95.1% have electricity, 93% cook with clean fuels and 88.6% have basic drinking water (2024). Shelter is furthest from reach: 38.8% of city dwellers live in slums (2022). Food is not measured; education and livelihood data date from 1995 and 2017. The Blueprint: with payment by results and independent monitoring, finance built on the forest, ocean and minerals could bring a safe home to every city family.",
   "link": {
    "text": "The Data Room for Gabon",
    "url": "https://perfectnations.com/blueprints/gabon/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Gabon rated Not Free, with a global score of 25 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "UNDP, 2021 (the first results-based payment, $17 million, under the CAFI agreement)",
     "url": "https://www.undp.org/geneva/press-releases/gabon-receives-first-payment-reducing-co2-emissions-under-historic-cafi-agreement"
@@ -675,5 +671,17 @@
    }
   ],
   "checked": "2026-12-09"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Gabon Not Free, 25 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Gabon rated Not Free, with a global score of 25 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

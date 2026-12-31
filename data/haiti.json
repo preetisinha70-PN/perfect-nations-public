@@ -8,7 +8,7 @@
  },
  "population": 11906095,
  "hero": {
-  "lead": "A nation of 11.9 million, rated Not Free by Freedom House (22 of 100), where armed group violence has forced 1.4 million people from their homes and citizens abroad send home a sixth of the economy.",
+  "lead": "A nation of 11.9 million, where citizens abroad send home a sixth of the economy and the IDB approved a $69 million grant in 2026 for Les Cayes airport and National Route 2.",
   "stats": [
    {
     "value": "16.9%",
@@ -600,21 +600,13 @@
  "brief": {
   "about": "The Haiti Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Haiti Blueprint · In brief",
-  "heading": "In crisis, rated Not Free. Energy is furthest from reach.",
-  "text": "Freedom House rates Haiti Not Free, 22 out of 100 (2026). The United Nations and its partners report that armed group violence has forced 1.4 million people, about 12% of the population, from their homes. Finance on record is disaster insurance and grants: CCRIF paid US$23.4 million after Hurricane Matthew in 2016 and announced approximately US$40 million after the 2021 earthquake, and in 2026 the IDB approved a US$69 million grant for Les Cayes airport and National Route 2. The BASE standards are far off: 73.3% have basic drinking water (2024), 48.9% of city dwellers live outside slums (2022), the WHO service coverage index is 44 (2023) and 83.2% are moderately or severely food insecure (2023); education and livelihood rest on dated surveys (1997 and 2012). Energy is furthest from reach: 6% cook with clean fuels and 53.9% have electricity (2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the diaspora, farmland and rivers could bring clean cooking and electricity to every home.",
+  "heading": "The diaspora, farmland and rivers could bring clean cooking and power to every home.",
+  "text": "Finance on record for Haiti is disaster insurance and grants: CCRIF paid US$23.4 million after Hurricane Matthew in 2016 and announced approximately US$40 million after the 2021 earthquake, and in 2026 the IDB approved a US$69 million grant for Les Cayes airport and National Route 2. On the BASE standards: 73.3% have basic drinking water (2024), 48.9% of city dwellers live outside slums (2022), the WHO service coverage index is 44 (2023) and 83.2% are moderately or severely food insecure (2023); education and livelihood rest on dated surveys (1997 and 2012). Energy is furthest from reach: 6% cook with clean fuels and 53.9% have electricity (2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the diaspora, farmland and rivers could bring clean cooking and electricity to every home.",
   "link": {
    "text": "The Data Room for Haiti",
    "url": "https://perfectnations.com/blueprints/haiti/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Haiti rated Not Free, with a global score of 22 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
-   {
-    "text": "UN OCHA, 2026 Humanitarian Response Plan for Haiti (1.4 million people displaced by armed group violence, around 12 per cent of the population)",
-    "url": "https://reliefweb.int/report/haiti/2026-humanitarian-response-plan-launched-haiti-seeks-assist-42-million-people"
-   },
    {
     "text": "CCRIF SPC, 2016 (the US$23.4 million payouts after Hurricane Matthew, paid on 17 October 2016)",
     "url": "https://www.ccrif.org/node/11869"
@@ -633,5 +625,22 @@
    }
   ],
   "checked": "2026-12-10"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Haiti Not Free, 22 out of 100 (2026).",
+   "The United Nations and its partners report that armed group violence has forced 1.4 million people, about 12% of the population, from their homes."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Haiti rated Not Free, with a global score of 22 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   },
+   {
+    "text": "UN OCHA, 2026 Humanitarian Response Plan for Haiti (1.4 million people displaced by armed group violence, around 12 per cent of the population)",
+    "url": "https://reliefweb.int/report/haiti/2026-humanitarian-response-plan-launched-haiti-seeks-assist-42-million-people"
+   }
+  ]
  }
 }

@@ -8,7 +8,7 @@
   },
   "population": 135472051,
   "hero": {
-    "lead": "A nation of 135.5 million on Africa’s great highland plateau, rated Not Free by Freedom House (18 of 100), with conflict continuing in Amhara and Oromia, where the IMF approved a $3.4 billion programme in 2024 and 7% of people cook with clean fuels.",
+    "lead": "A nation of 135.5 million on Africa’s great highland plateau, where the IMF approved a $3.4 billion programme in 2024 and 7% of people cook with clean fuels.",
     "stats": [
       {
         "value": "135.5m",
@@ -849,21 +849,13 @@
   "brief": {
     "about": "The Ethiopia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Ethiopia Blueprint · In brief",
-    "heading": "In conflict, rated Not Free. Energy is furthest from reach.",
-    "text": "Freedom House rates Ethiopia Not Free, 18 out of 100 (2026), and the United Nations reports continuing conflict in the Amhara and Oromia regions. Its creditors have backed a reform programme: the IMF approved a four-year arrangement of about US$3.4 billion in July 2024, and in July 2025 a Memorandum of Understanding with the Official Creditor Committee offered relief of over USD 3.5 billion. The BASE standards are far off: 61.4% live above US$3.00 a day (2021), 39.9% are free of moderate or severe food insecurity, 13.5% have safely managed drinking water and 8.1% safely managed sanitation (2024), and the WHO service coverage index is 33 (2023). Energy is furthest from reach: 7% cook with clean fuels and technology (2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the renewable power, land and forests could put a clean stove in every kitchen.",
+    "heading": "Renewable power, land and forests could put a clean stove in every kitchen.",
+    "text": "Ethiopia’s creditors have backed a reform programme: the IMF approved a four-year arrangement of about US$3.4 billion in July 2024, and in July 2025 a Memorandum of Understanding with the Official Creditor Committee offered relief of over USD 3.5 billion. On the BASE standards: 61.4% live above US$3.00 a day (2021), 39.9% are free of moderate or severe food insecurity, 13.5% have safely managed drinking water and 8.1% safely managed sanitation (2024), and the WHO service coverage index is 33 (2023). Energy is furthest from reach: 7% cook with clean fuels and technology (2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the renewable power, land and forests could put a clean stove in every kitchen.",
     "link": {
       "text": "The Data Room for Ethiopia",
       "url": "https://perfectnations.com/blueprints/ethiopia/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Ethiopia rated Not Free, with a global score of 18 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
-      {
-        "text": "UN OCHA, Global Humanitarian Overview 2026 (continuing conflict in the Amhara and Oromia regions of Ethiopia)",
-        "url": "https://humanitarianaction.info/document/global-humanitarian-overview-2026/article/southern-and-eastern-africa-0"
-      },
       {
         "text": "IMF, 2024 (the four-year Extended Credit Facility of SDR 2.556 billion, about US$3.4 billion)",
         "url": "https://www.imf.org/en/news/articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr"
@@ -882,5 +874,21 @@
       }
     ],
     "checked": "2026-12-09"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Ethiopia Not Free, 18 out of 100 (2026), and the United Nations reports continuing conflict in the Amhara and Oromia regions."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Ethiopia rated Not Free, with a global score of 18 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      },
+      {
+        "text": "UN OCHA, Global Humanitarian Overview 2026 (continuing conflict in the Amhara and Oromia regions of Ethiopia)",
+        "url": "https://humanitarianaction.info/document/global-humanitarian-overview-2026/article/southern-and-eastern-africa-0"
+      }
+    ]
   }
 }

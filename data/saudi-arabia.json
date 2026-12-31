@@ -8,7 +8,7 @@
  },
  "population": 36973555,
  "hero": {
-  "lead": "A nation of 37 million, rated Not Free by Freedom House (9 of 100), and the world’s largest oil exporter, which raised $11.5 billion in international bonds in January 2026 under a $58 billion borrowing plan.",
+  "lead": "A nation of 37 million and the world’s largest oil exporter, which raised $11.5 billion in international bonds in January 2026 under a $58 billion borrowing plan.",
   "stats": [
    {
     "value": "$11.5bn",
@@ -746,17 +746,13 @@
  "brief": {
   "about": "The Saudi Arabia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Saudi Arabia Blueprint · In brief",
-  "heading": "Rated Not Free, financed by bonds and sukuk. Education still out of reach.",
-  "text": "Freedom House rates Saudi Arabia Not Free, 9 out of 100 (2026). In February 2025 the National Debt Management Center announced the Kingdom’s inaugural green tranche: €1.5 billion of seven-year bonds, within a €2.25 billion euro-denominated issuance. At least basic drinking water reaches 99% of people (2024). Education is furthest from reach of the BASE standards: 32.4% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food and livelihoods are not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Saudi Arabia read by the end of primary school.",
+  "heading": "Energy, land and people could help every child read.",
+  "text": "In February 2025 the National Debt Management Center announced the Kingdom’s inaugural green tranche: €1.5 billion of seven-year bonds, within a €2.25 billion euro-denominated issuance. At least basic drinking water reaches 99% of people (2024). Education is furthest from reach of the BASE standards: 32.4% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2021). Food and livelihoods are not measured. The Blueprint: through independent, monitored channels, finance built on the oil and gas, the land and the people could help every child in Saudi Arabia read by the end of primary school.",
   "link": {
    "text": "The Data Room for Saudi Arabia",
    "url": "https://perfectnations.com/blueprints/saudi-arabia/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Saudi Arabia rated Not Free, with a global score of 9 out of 100)",
-    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2026"
-   },
    {
     "text": "Saudi Press Agency, 2025 (announced 26 February 2025 by the National Debt Management Center: a €2.25 billion euro-denominated bond issuance, with the Kingdom’s inaugural green tranche of €1.5 billion in seven-year bonds maturing in 2032)",
     "url": "https://spa.gov.sa/en/N2269965"
@@ -771,5 +767,17 @@
    }
   ],
   "checked": "2026-12-23"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Saudi Arabia Not Free, 9 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Saudi Arabia rated Not Free, with a global score of 9 out of 100)",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2026"
+   }
+  ]
  }
 }

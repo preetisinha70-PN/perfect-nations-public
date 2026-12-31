@@ -8,7 +8,7 @@
   },
   "population": 1938431,
   "hero": {
-    "lead": "A gas nation of 1.9 million on Bioko and the Gulf of Guinea coast, rated Not Free by Freedom House (5 of 100), where oil output is declining, a $690 million gas project reached its investment decision in March 2026, and 27.2% of young people complete lower secondary school.",
+    "lead": "A gas nation of 1.9 million on Bioko and the Gulf of Guinea coast, where oil output is declining, a $690 million gas project reached its investment decision in March 2026, and 27.2% of young people complete lower secondary school.",
     "stats": [
       {
         "value": "$690M",
@@ -521,17 +521,13 @@
   "brief": {
     "about": "The Equatorial Guinea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Equatorial Guinea Blueprint · In brief",
-    "heading": "Rated Not Free, reliant on oil and gas. Education is furthest from reach.",
-    "text": "Freedom House rates Equatorial Guinea Not Free, 5 out of 100 (2026). Lenders have approved finance for reform, power and skills: an IMF Extended Fund Facility of about US$282.8 million in 2019, a BDEAC loan of FCFA 80,000 million in 2020 for the Sendje hydroelectric plant, and an African Development Bank loan of €58.618 million in 2025 for vocational training. The BASE standards are far off: 50% cook with clean fuels and 65.1% have electricity (2024), 35.3% of city dwellers live outside slums (2022) and the WHO service coverage index is 49 (2023); food is not measured. Education is furthest from reach: 27.2% of young people complete lower secondary school (2021). The Blueprint: through independent, monitored channels, finance built on the gas, forest and fresh water could bring secondary schooling to every young person.",
+    "heading": "Gas, forest and fresh water could bring secondary schooling to every young person.",
+    "text": "Lenders have approved finance for reform, power and skills in Equatorial Guinea: an IMF Extended Fund Facility of about US$282.8 million in 2019, a BDEAC loan of FCFA 80,000 million in 2020 for the Sendje hydroelectric plant, and an African Development Bank loan of €58.618 million in 2025 for vocational training. On the BASE standards: 50% cook with clean fuels and 65.1% have electricity (2024), 35.3% of city dwellers live outside slums (2022) and the WHO service coverage index is 49 (2023); food is not measured. Education is furthest from reach: 27.2% of young people complete lower secondary school (2021). The Blueprint: through independent, monitored channels, finance built on the gas, forest and fresh water could bring secondary schooling to every young person.",
     "link": {
       "text": "The Data Room for Equatorial Guinea",
       "url": "https://perfectnations.com/blueprints/equatorial-guinea/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Equatorial Guinea rated Not Free, with a global score of 5 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "IMF, 2019 (the Extended Fund Facility of about US$282.8 million)",
         "url": "https://www.imf.org/en/news/articles/2019/12/18/pr19472-equitorial-guinea-imf-executive-board-approves-us-million-three-year-eff-arrangement"
@@ -550,5 +546,17 @@
       }
     ],
     "checked": "2026-12-18"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Equatorial Guinea Not Free, 5 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Equatorial Guinea rated Not Free, with a global score of 5 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

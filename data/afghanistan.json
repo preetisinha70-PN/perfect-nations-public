@@ -8,7 +8,7 @@
   },
   "population": 43844111,
   "hero": {
-    "lead": "A nation of 43.8 million at the crossroads of Asia, rated Not Free by Freedom House (8 of 100), where 19.2 million people face high levels of acute food insecurity and girls are barred from school after grade six.",
+    "lead": "A nation of 43.8 million at the crossroads of Asia, where close to $2 billion from the World Bank has reached people since August 2021 through the ARTF and United Nations agencies.",
     "stats": [
       {
         "value": "58.4%",
@@ -890,17 +890,13 @@
   "brief": {
     "about": "The Afghanistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: \"build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.\"",
     "eyebrow": "The Afghanistan Blueprint · In brief",
-    "heading": "Rated Not Free, sustained by aid. Education is out of reach.",
-    "text": "Freedom House rates Afghanistan Not Free, 8 out of 100 (2026). Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. The basics remain far from reach: only 31% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
+    "heading": "Monitored finance could keep the basics reaching families. Schooling comes first.",
+    "text": "Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. On the BASE standards, 31% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
     "link": {
       "text": "The Data Room for Afghanistan",
       "url": "https://perfectnations.com/blueprints/afghanistan/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Afghanistan rated Not Free, with a global score of 8 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "World Bank, Afghanistan overview, 2026 (support since August 2021)",
         "url": "https://www.worldbank.org/en/country/afghanistan/overview"
@@ -919,5 +915,17 @@
       }
     ],
     "checked": "2026-12-03"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Afghanistan Not Free, 8 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Afghanistan rated Not Free, with a global score of 8 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

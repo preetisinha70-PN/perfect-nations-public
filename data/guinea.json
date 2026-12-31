@@ -8,7 +8,7 @@
  },
  "population": 15099727,
  "hero": {
-  "lead": "A nation of 15.1 million, rated Not Free by Freedom House (28 of 100), which holds the world’s largest bauxite reserves and began exporting iron ore from Simandou in November 2025, and where 2% of people cook with clean fuels.",
+  "lead": "A nation of 15.1 million, which holds the world’s largest bauxite reserves and began exporting iron ore from Simandou in November 2025, and where 2% of people cook with clean fuels.",
   "stats": [
    {
     "value": "$3bn+",
@@ -756,17 +756,13 @@
  "brief": {
   "about": "The Guinea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Guinea Blueprint · In brief",
-  "heading": "Rated Not Free, reliant on mining. Energy is furthest from reach.",
-  "text": "Freedom House rates Guinea Not Free, 28 out of 100 (2026). Development lenders have financed it: an AFD loan of €55 million for Conakry’s power network from 2016, World Bank Group financing of $95 million for health in 2024 and a $200 million credit for water in 2025, and IMF arrangements of about US$417 million approved on 23 November 2026. The BASE standards are far off: 74.2% have basic drinking water (2024), 56.3% live above the national poverty line (2018) and 17.3% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 2% cook with clean fuels and technology, and 53.8% have electricity (2024). The Blueprint: through independent, monitored channels, finance built on the iron, bauxite and rivers could bring clean cooking and power to every home.",
+  "heading": "Iron, bauxite and rivers could bring clean cooking and power to every home.",
+  "text": "Development lenders have financed Guinea: an AFD loan of €55 million for Conakry’s power network from 2016, World Bank Group financing of $95 million for health in 2024 and a $200 million credit for water in 2025, and IMF arrangements of about US$417 million approved on 23 November 2026. On the BASE standards: 74.2% have basic drinking water (2024), 56.3% live above the national poverty line (2018) and 17.3% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 2% cook with clean fuels and technology, and 53.8% have electricity (2024). The Blueprint: through independent, monitored channels, finance built on the iron, bauxite and rivers could bring clean cooking and power to every home.",
   "link": {
    "text": "The Data Room for Guinea",
    "url": "https://perfectnations.com/blueprints/guinea/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Guinea rated Not Free, with a global score of 28 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "IMF, distributed by APO Group, 25 November 2026 (38-month ECF and EFF arrangements of SDR 310.59 million, about US$417 million, approved on 23 November 2026)",
     "url": "https://africa.com/apo/international-monetary-fund-imf-executive-board-concludes-2026-article-iv-consultation-and-approves-us417-million-extended-credit-facility-and-extended-fund-facility-arrangements-with-guinea"
@@ -785,5 +781,17 @@
    }
   ],
   "checked": "2026-12-10"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Guinea Not Free, 28 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Guinea rated Not Free, with a global score of 28 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

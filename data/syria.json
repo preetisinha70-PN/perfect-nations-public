@@ -8,7 +8,7 @@
  },
  "population": 25620427,
  "hero": {
-  "lead": "A nation of 25.6 million after fourteen years of conflict, rated Not Free by Freedom House (10 of 100), where the World Bank estimates reconstruction at $216 billion and approved $345 million in new grants in 2026.",
+  "lead": "A nation of 25.6 million, where the World Bank estimates reconstruction at $216 billion and approved $345 million in new grants in 2026.",
   "stats": [
    {
     "value": "$216bn",
@@ -567,17 +567,13 @@
  "brief": {
   "about": "The Syria Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Syria Blueprint · In brief",
-  "heading": "Rated Not Free, with World Bank grants approved. Education furthest from reach.",
-  "text": "Freedom House rates Syria Not Free, 10 out of 100 (2026): after civil war broke out in 2011, the Assad regime collapsed in December 2024, and ethnic and sectarian violence has persisted. On 23 April 2026 the World Bank approved $225 million in IDA grants for water services and 150 primary health care centres, expected to benefit about 4.5 million Syrians. Water stands highest of the measured BASE standards: 94.1% of people use at least basic drinking water (2024). Education is furthest from reach: 42.7% of young people complete lower secondary school (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance for the farmland and the people could help every young Syrian complete lower secondary school.",
+  "heading": "Farmland and people could help every young Syrian finish lower secondary school.",
+  "text": "On 23 April 2026 the World Bank approved $225 million in IDA grants for water services and 150 primary health care centres, expected to benefit about 4.5 million Syrians. Water stands highest of the measured BASE standards: 94.1% of people use at least basic drinking water (2024). Education is furthest from reach: 42.7% of young people complete lower secondary school (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance for the farmland and the people could help every young Syrian complete lower secondary school.",
   "link": {
    "text": "The Data Room for Syria",
    "url": "https://perfectnations.com/blueprints/syria/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Syria rated Not Free, with a global score of 10 out of 100; following the outbreak of civil war in 2011, the Assad regime collapsed in December 2024, and ethnic and sectarian violence has persisted after transitional authorities took power)",
-    "url": "https://freedomhouse.org/country/syria/freedom-world/2026"
-   },
    {
     "text": "World Bank, 2026 (approved on 23 April 2026: $225 million in IDA grant financing to restore water and health services, with primary care at 150 health centres, expected to benefit about 4.5 million Syrians)",
     "url": "https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services"
@@ -592,5 +588,17 @@
    }
   ],
   "checked": "2026-12-25"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Syria Not Free, 10 out of 100 (2026): after civil war broke out in 2011, the Assad regime collapsed in December 2024, and ethnic and sectarian violence has persisted."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Syria rated Not Free, with a global score of 10 out of 100; following the outbreak of civil war in 2011, the Assad regime collapsed in December 2024, and ethnic and sectarian violence has persisted after transitional authorities took power)",
+    "url": "https://freedomhouse.org/country/syria/freedom-world/2026"
+   }
+  ]
  }
 }

@@ -8,7 +8,7 @@
  },
  "population": 54850648,
  "hero": {
-  "lead": "A nation of 54.9 million between South and Southeast Asia, rated Not Free by Freedom House (4 of 100), where on the 2019 data only one child in ten could read a simple text by the end of primary school.",
+  "lead": "A nation of 54.9 million between South and Southeast Asia, where on the 2019 data only one child in ten could read a simple text by the end of primary school.",
   "stats": [
    {
     "value": "2%",
@@ -627,17 +627,13 @@
  "brief": {
   "about": "The Myanmar Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Myanmar Blueprint · In brief",
-  "heading": "Rated Not Free, with grants now sent through UN agencies. Education still out of reach.",
-  "text": "Freedom House rates Myanmar Not Free, 4 out of 100 (2026). Finance once went through the state: a US$200 million World Bank credit to the Union Budget (2017), JICA loans of up to ¥117,040 million (2018) and US$356.5 million of IMF emergency assistance (2020). In 2025 the Asian Development Bank approved a US$100 million grant for delivery through UNDP, UNICEF and WFP. 70.9% live above US$4.20 a day (2017), 67.3% are not moderately or severely food insecure (2023) and 59.7% have safely managed drinking water (2024). Education is furthest from reach: 89% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance that pays by results could help more children learn to read.",
+  "heading": "Finance that pays by results could help more children learn to read.",
+  "text": "Finance for Myanmar once went through the state: a US$200 million World Bank credit to the Union Budget (2017), JICA loans of up to ¥117,040 million (2018) and US$356.5 million of IMF emergency assistance (2020). In 2025 the Asian Development Bank approved a US$100 million grant for delivery through UNDP, UNICEF and WFP. 70.9% live above US$4.20 a day (2017), 67.3% are not moderately or severely food insecure (2023) and 59.7% have safely managed drinking water (2024). Education is furthest from reach: 89% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance that pays by results could help more children learn to read.",
   "link": {
    "text": "The Data Room for Myanmar",
    "url": "https://perfectnations.com/blueprints/myanmar/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Myanmar rated Not Free, with a global score of 4 out of 100)",
-    "url": "https://freedomhouse.org/country/myanmar/freedom-world/2026"
-   },
    {
     "text": "World Bank, 2017 (the US$200 million IDA credit signed on 18 August 2017, the first time Myanmar received direct financial support to the Union Budget)",
     "url": "https://www.worldbank.org/en/news/press-release/2017/08/18/myanmar-and-world-bank-sign-agreement-for-budget-support-to-accelerate-economic-changes-needed-for-long-term-peace-and-prosperity"
@@ -656,5 +652,17 @@
    }
   ],
   "checked": "2026-12-30"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Myanmar Not Free, 4 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Myanmar rated Not Free, with a global score of 4 out of 100)",
+    "url": "https://freedomhouse.org/country/myanmar/freedom-world/2026"
+   }
+  ]
  }
 }

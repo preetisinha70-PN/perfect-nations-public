@@ -8,7 +8,7 @@
   },
   "population": 12188788,
   "hero": {
-    "lead": "The youngest nation on Earth, rated Not Free by Freedom House (0 of 100), with 12.2 million citizens, oil exports that pay nearly nine-tenths of fiscal revenue, and electricity for one citizen in twenty.",
+    "lead": "The youngest nation on Earth, with 12.2 million citizens, oil exports that pay nearly nine-tenths of fiscal revenue, and electricity for one citizen in twenty.",
     "stats": [
       {
         "value": "5.4%",
@@ -847,21 +847,13 @@
   "brief": {
     "about": "The South Sudan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The South Sudan Blueprint · In brief",
-    "heading": "Rated Not Free, under a UN arms embargo. Energy furthest from reach.",
-    "text": "Freedom House rates South Sudan Not Free, 0 out of 100 (2026). Warned in 2026 that South Sudan risks relapsing into full-scale civil war, the UN Security Council renewed its sanctions, including an arms embargo, on 29 May, until 31 May 2027. Partners finance development: on 30 October 2025 the Green Climate Fund approved a grant of USD 44,679,086, with the World Food Programme as accredited entity, for the resilience of an anticipated 1.7 million people in flood-prone northwestern South Sudan. Energy is furthest from reach: 0% cook with clean fuels (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could help bring clean cooking to every household.",
+    "heading": "Land, water and people could help bring clean cooking to every household.",
+    "text": "Partners finance development in South Sudan: on 30 October 2025 the Green Climate Fund approved a grant of USD 44,679,086, with the World Food Programme as accredited entity, for the resilience of an anticipated 1.7 million people in flood-prone northwestern South Sudan. Energy is furthest from reach: 0% cook with clean fuels (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could help bring clean cooking to every household.",
     "link": {
       "text": "The Data Room for South Sudan",
       "url": "https://perfectnations.com/blueprints/south-sudan/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (South Sudan rated Not Free, with a global score of 0 out of 100)",
-        "url": "https://freedomhouse.org/country/south-sudan/freedom-world/2026"
-      },
-      {
-        "text": "United Nations, 2026 (on 29 May 2026 the Security Council extended for one year the sanctions imposed on South Sudan, including asset freezes, travel bans and an arms embargo, until 31 May 2027; earlier that year the Council was warned that South Sudan risks relapsing into full-scale civil war)",
-        "url": "https://press.un.org/en/2026/sc16374.doc.htm"
-      },
       {
         "text": "Green Climate Fund, 2025 (approved on 30 October 2025: a grant of USD 44,679,086 with the World Food Programme as accredited entity, for flood-prone areas in northwestern South Sudan; 1.7 million people anticipated to have increased resilience)",
         "url": "https://www.greenclimate.fund/portfolio/projects/fp279"
@@ -872,5 +864,22 @@
       }
     ],
     "checked": "2026-12-24"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates South Sudan Not Free, 0 out of 100 (2026).",
+      "Warned in 2026 that South Sudan risks relapsing into full-scale civil war, the UN Security Council renewed its sanctions, including an arms embargo, on 29 May, until 31 May 2027."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (South Sudan rated Not Free, with a global score of 0 out of 100)",
+        "url": "https://freedomhouse.org/country/south-sudan/freedom-world/2026"
+      },
+      {
+        "text": "United Nations, 2026 (on 29 May 2026 the Security Council extended for one year the sanctions imposed on South Sudan, including asset freezes, travel bans and an arms embargo, until 31 May 2027; earlier that year the Council was warned that South Sudan risks relapsing into full-scale civil war)",
+        "url": "https://press.un.org/en/2026/sc16374.doc.htm"
+      }
+    ]
   }
 }

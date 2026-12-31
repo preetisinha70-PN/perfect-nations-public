@@ -8,7 +8,7 @@
   },
   "population": 17847982,
   "hero": {
-    "lead": "A nation of 17.8 million on the Mekong, rated Not Free by Freedom House (22 of 100), where only one child in ten could read a simple text by the end of primary school in 2019 and the World Bank approved $150 million for the Asian Highway 21 corridor in April 2026.",
+    "lead": "A nation of 17.8 million on the Mekong, where only one child in ten could read a simple text by the end of primary school in 2019 and the World Bank approved $150 million for the Asian Highway 21 corridor in April 2026.",
     "stats": [
       {
         "value": "$150M",
@@ -883,17 +883,13 @@
   "brief": {
     "about": "The Cambodia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Cambodia Blueprint · In brief",
-    "heading": "Rated Not Free, financed by partners. Education is furthest from reach.",
-    "text": "Freedom House rates Cambodia Not Free, 22 out of 100 (2026). Partners finance its development: $763 million from ADB for water-secure cities in 2025, and ¥30 billion from JICA in 2026 alongside ADB’s RISE Program. Since 2022 it has also issued a riel government bond. 99.2% have electricity and 57% cook with clean fuels; 60% are free of moderate or severe food insecurity, 51.6% have safely managed sanitation, 30% have safely managed drinking water and the WHO service coverage index is 62. Education is furthest from reach: 10% of children read a simple text by the end of primary school (2019). The Blueprint: through independent, monitored channels, finance built on the clean grid, forest, farmland and fresh water could help put a reading teacher in every primary classroom.",
+    "heading": "Clean power, forest and farmland could put a reading teacher in every classroom.",
+    "text": "Partners finance Cambodia’s development: $763 million from ADB for water-secure cities in 2025, and ¥30 billion from JICA in 2026 alongside ADB’s RISE Program. Since 2022 it has also issued a riel government bond. 99.2% have electricity and 57% cook with clean fuels; 60% are free of moderate or severe food insecurity, 51.6% have safely managed sanitation, 30% have safely managed drinking water and the WHO service coverage index is 62. Education is furthest from reach: 10% of children read a simple text by the end of primary school (2019). The Blueprint: through independent, monitored channels, finance built on the clean grid, forest, farmland and fresh water could help put a reading teacher in every primary classroom.",
     "link": {
       "text": "The Data Room for Cambodia",
       "url": "https://perfectnations.com/blueprints/cambodia/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Cambodia rated Not Free, with a global score of 22 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "World Bank, 2022 (the first riel government bond, September 2022)",
         "url": "https://documents1.worldbank.org/curated/en/099420011292239456/pdf/BOSIB1f4caeee00be1b8cc1f31250fc4517.pdf"
@@ -912,5 +908,17 @@
       }
     ],
     "checked": "2026-12-07"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Cambodia Not Free, 22 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Cambodia rated Not Free, with a global score of 22 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

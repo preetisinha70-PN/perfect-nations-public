@@ -8,7 +8,7 @@
  },
  "population": 28516896,
  "hero": {
-  "lead": "A nation of 28.5 million, rated Not Free by Freedom House (13 of 100), with oil and gas rents of 11.7% of GDP, forest across half its land and eight tenths of its power renewable, where the IMF projects growth of 5.0% this year.",
+  "lead": "A nation of 28.5 million, with oil and gas rents of 11.7% of GDP, forest across half its land and eight tenths of its power renewable, where the IMF projects growth of 5.0% this year.",
   "stats": [
    {
     "value": "5%",
@@ -539,12 +539,31 @@
  "brief": {
   "about": "The Venezuela Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Venezuela Blueprint · In brief",
-  "heading": "Rated Not Free. Shelter is furthest from reach.",
-  "text": "Freedom House rates Venezuela Not Free, 13 out of 100 (2026). US Treasury sanctions block Government of Venezuela property in, or coming within, the United States or held or controlled by US persons, unless exempt or authorised. In December 2025, UN OCHA counted 7.9 million people needing humanitarian assistance. After the earthquakes, the UN announced $15 million from CERF on 26 June 2026 for life-saving assistance, including health care, shelter, food and water. Shelter is furthest from reach of the BASE standards: only 26% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the fresh water, the clean grid and the forest could bring safely managed sanitation to every home.",
+  "heading": "Fresh water, clean power and forest could bring safe sanitation to every home.",
+  "text": "After the earthquakes in Venezuela, the United Nations announced $15 million from CERF on 26 June 2026 for life-saving assistance, including health care, shelter, food and water. Shelter is furthest from reach of the BASE standards: only 26% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the fresh water, the clean grid and the forest could bring safely managed sanitation to every home.",
   "link": {
    "text": "The Data Room for Venezuela",
    "url": "https://perfectnations.com/blueprints/venezuela/#bp-dataroom"
   },
+  "sources": [
+   {
+    "text": "United Nations, UN Unifeed, 26 June 2026 (the Emergency Relief Coordinator, Tom Fletcher, allocated 15 million dollars from the Central Emergency Response Fund the day before, to support life-saving assistance including health care, shelter, food and water)",
+    "url": "https://media.un.org/unifeed/en/asset/d359/d3597662"
+   },
+   {
+    "text": "WHO/UNICEF, via the World Bank, 2024 (26% of people in Venezuela use safely managed sanitation services)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=VE"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Venezuela Not Free, 13 out of 100 (2026).",
+   "US Treasury sanctions block Government of Venezuela property in, or coming within, the United States or held or controlled by US persons, unless exempt or authorised.",
+   "In December 2025, UN OCHA counted 7.9 million people needing humanitarian assistance."
+  ],
   "sources": [
    {
     "text": "Freedom House, Freedom in the World 2026 (Venezuela rated Not Free, with a global score of 13 out of 100)",
@@ -557,16 +576,7 @@
    {
     "text": "UN OCHA, Global Humanitarian Overview 2026 (7.9 million people within Venezuela need humanitarian assistance, at launch in December 2025)",
     "url": "https://humanitarianaction.info/article/venezuela-4"
-   },
-   {
-    "text": "United Nations, UN Unifeed, 26 June 2026 (the Emergency Relief Coordinator, Tom Fletcher, allocated 15 million dollars from the Central Emergency Response Fund the day before, to support life-saving assistance including health care, shelter, food and water)",
-    "url": "https://media.un.org/unifeed/en/asset/d359/d3597662"
-   },
-   {
-    "text": "WHO/UNICEF, via the World Bank, 2024 (26% of people in Venezuela use safely managed sanitation services)",
-    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=VE"
    }
-  ],
-  "checked": "2026-12-26"
+  ]
  }
 }

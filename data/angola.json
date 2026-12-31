@@ -8,7 +8,7 @@
   },
   "population": 39040039,
   "hero": {
-    "lead": "A nation of 39 million, rated Not Free by Freedom House (28 of 100), where public debt fell from 69% to 50.5% of GDP in four years and three in four citizens cannot always count on enough good food.",
+    "lead": "A nation of 39 million, where public debt fell from 69% to 50.5% of GDP in four years and three in four citizens cannot always count on enough good food.",
     "stats": [
       {
         "value": "$4.0B",
@@ -953,17 +953,13 @@
   "brief": {
     "about": "The Angola Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Angola Blueprint · In brief",
-    "heading": "Rated Not Free, financed by lenders. Food is furthest from reach.",
-    "text": "Freedom House rates Angola Not Free, 28 out of 100 (2026). Lenders have approved large sums: a $3.7 billion IMF programme from 2018, World Bank loans for water in eight provinces and for smallholder farms, up to $553 million from the United States for the Lobito railway, and, in March 2026, guarantees on a $400 million commercial loan whose savings are meant to help build schools. Most standards remain far from met: 68% have basic drinking water, 56% cook with clean fuels and 42% complete lower secondary school. Food is furthest from reach: 75% of Angolans are moderately or severely food insecure. The Blueprint: through independent, monitored channels that reach farmers directly, finance built on the farmland, rivers and railway could help every family eat well.",
+    "heading": "Farmland, rivers and a railway could help every family eat well.",
+    "text": "Lenders have approved large sums for Angola: a $3.7 billion IMF programme from 2018, World Bank loans for water in eight provinces and for smallholder farms, up to $553 million from the United States for the Lobito railway, and, in March 2026, guarantees on a $400 million commercial loan whose savings are meant to help build schools. On the BASE standards: 68% have basic drinking water, 56% cook with clean fuels and 42% complete lower secondary school. Food is furthest from reach: 75% of Angolans are moderately or severely food insecure. The Blueprint: through independent, monitored channels that reach farmers directly, finance built on the farmland, rivers and railway could help every family eat well.",
     "link": {
       "text": "The Data Room for Angola",
       "url": "https://perfectnations.com/blueprints/angola/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Angola rated Not Free, with a global score of 28 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "IMF, 2018 (the Extended Fund Facility)",
         "url": "https://www.imf.org/en/News/Articles/2018/12/07/pr18463imf-executive-board-approves-extended-arrangement-under-the-extended-fund-facility-for-angola"
@@ -982,5 +978,17 @@
       }
     ],
     "checked": "2026-12-03"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Angola Not Free, 28 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Angola rated Not Free, with a global score of 28 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

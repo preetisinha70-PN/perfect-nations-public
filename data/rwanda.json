@@ -8,7 +8,7 @@
   },
   "population": 14569341,
   "hero": {
-    "lead": "A nation of 14.6 million on hills three-quarters farmed, rated Not Free by Freedom House (21 of 100), that earned $685 million from visitors in 2025 and registered $2.62 billion of new investment.",
+    "lead": "A nation of 14.6 million on hills three-quarters farmed, which earned $685 million from visitors in 2025 and registered $2.62 billion of new investment.",
     "stats": [
       {
         "value": "$685M",
@@ -970,17 +970,13 @@
   "brief": {
     "about": "The Rwanda Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Rwanda Blueprint · In brief",
-    "heading": "Rated Not Free, financed by lenders. Fewer than one in twenty cook with clean fuels.",
-    "text": "Freedom House rates Rwanda Not Free, 21 out of 100 (2026). Lenders have financed households: the World Bank approved $150 million in 2018 for home loans through the Development Bank of Rwanda and participating lenders; before the project, mortgages typically cost 18–22%; by its completion, lenders offered 11–13%. 38.6% of Rwandans live below US$3.00 a day (2023) and 72% have electricity (2024). Energy is furthest from reach of the BASE standards: only 4.7% of people cook with clean fuels and technologies such as electricity, gas or biogas (2025). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
+    "heading": "Land, water and people could bring clean cooking to every home.",
+    "text": "Lenders have financed households in Rwanda: the World Bank approved $150 million in 2018 for home loans through the Development Bank of Rwanda and participating lenders; before the project, mortgages typically cost 18–22%; by its completion, lenders offered 11–13%. 38.6% of Rwandans live below US$3.00 a day (2023) and 72% have electricity (2024). Energy is furthest from reach of the BASE standards: only 4.7% of people cook with clean fuels and technologies such as electricity, gas or biogas (2025). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
     "link": {
       "text": "The Data Room for Rwanda",
       "url": "https://perfectnations.com/blueprints/rwanda/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Rwanda rated Not Free, with a global score of 21 out of 100)",
-        "url": "https://freedomhouse.org/country/rwanda/freedom-world/2026"
-      },
       {
         "text": "World Bank, Implementation Completion Report, Housing Finance Project, 30 April 2026 (US$150 million equivalent approved on 29 November 2018; mortgage rates of 18–22% before the project and 11–13% at completion)",
         "url": "https://documents1.worldbank.org/curated/en/099051826091033435/pdf/BOSIB-45cd20e3-6213-47ee-9945-6f334929b5d1.pdf"
@@ -995,5 +991,17 @@
       }
     ],
     "checked": "2026-12-23"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Rwanda Not Free, 21 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Rwanda rated Not Free, with a global score of 21 out of 100)",
+        "url": "https://freedomhouse.org/country/rwanda/freedom-world/2026"
+      }
+    ]
   }
 }

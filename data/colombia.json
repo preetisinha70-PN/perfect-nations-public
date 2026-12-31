@@ -8,7 +8,7 @@
   },
   "population": 53425635,
   "hero": {
-    "lead": "A nation of 53.4 million on two oceans, more than half of it forest, where 6.9 million people need humanitarian assistance in 2026 amid armed conflict and disasters.",
+    "lead": "A nation of 53.4 million on two oceans, more than half of it forest, which issued sovereign green bonds in pesos in 2021 and has an IMF credit line.",
     "stats": [
       {
         "value": "53.4m",
@@ -913,17 +913,13 @@
   "brief": {
     "about": "The Colombia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Colombia Blueprint · In brief",
-    "heading": "Conflict persists. Shelter is furthest from reach.",
-    "text": "The United Nations and its partners count 6.9 million people in need of humanitarian assistance in Colombia in 2026, and conflict and violence affected 1.5 million people in 2025. Finance for shocks is on record: earthquake cover from the bond market in 2018, an IMF credit line enlarged in 2020, sovereign green bonds in pesos in 2021, and $200 million of World Bank Group budget support after the August 2026 earthquake. Health care scores 82 on the WHO index (2023) and 74.3% have safely managed drinking water (2024), but 28% are moderately or severely food insecure (2024) and, on 2019 data, 48.6% of children read a simple text by the end of primary school. Shelter is furthest from reach: only 18.7% have safely managed sanitation (2024). The Blueprint: with independent monitoring, and through channels that reach the communities in conflict, finance built on the forest, water and land could bring a safe toilet to every home.",
+    "heading": "Forest, water and land could bring a safe toilet to every home.",
+    "text": "Colombia has finance for shocks on record: earthquake cover from the bond market in 2018, an IMF credit line enlarged in 2020, sovereign green bonds in pesos in 2021, and $200 million of World Bank Group budget support after the August 2026 earthquake. Health care scores 82 on the WHO index (2023) and 74.3% have safely managed drinking water (2024), but 28% are moderately or severely food insecure (2024) and, on 2019 data, 48.6% of children read a simple text by the end of primary school. Shelter is furthest from reach: only 18.7% have safely managed sanitation (2024). The Blueprint: with independent monitoring, and through channels that reach the communities in conflict, finance built on the forest, water and land could bring a safe toilet to every home.",
     "link": {
       "text": "The Data Room for Colombia",
       "url": "https://perfectnations.com/blueprints/colombia/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "UN OCHA, Humanitarian Action, 2026 (people in need in Colombia; people affected by conflict and violence in 2025)",
-        "url": "https://humanitarianaction.info/plan/1500/article/colombia-4"
-      },
       {
         "text": "World Bank, 2018 (the earthquake catastrophe bond)",
         "url": "https://www.worldbank.org/en/news/press-release/2018/02/07/world-bank-affirms-position-as-largest-sovereign-risk-insurance-provider-with-multi-country-earthquake-bond"
@@ -942,5 +938,17 @@
       }
     ],
     "checked": "2026-12-07"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "The United Nations and its partners count 6.9 million people in need of humanitarian assistance in Colombia in 2026, and conflict and violence affected 1.5 million people in 2025."
+    ],
+    "sources": [
+      {
+        "text": "UN OCHA, Humanitarian Action, 2026 (people in need in Colombia; people affected by conflict and violence in 2025)",
+        "url": "https://humanitarianaction.info/plan/1500/article/colombia-4"
+      }
+    ]
   }
 }

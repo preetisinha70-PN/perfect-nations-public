@@ -8,7 +8,7 @@
  },
  "population": 7873046,
  "hero": {
-  "lead": "A landlocked nation of 7.9 million on the Mekong, rated Not Free by Freedom House (13 of 100), whose rivers power two thirds of its grid, with public debt of 88.8% of GDP and only one household in ten cooking with clean fuel.",
+  "lead": "A landlocked nation of 7.9 million on the Mekong, whose rivers power two thirds of its grid, with public debt of 88.8% of GDP and only one household in ten cooking with clean fuel.",
   "stats": [
    {
     "value": "88.8%",
@@ -708,17 +708,13 @@
  "brief": {
   "about": "The Laos Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Laos Blueprint · In brief",
-  "heading": "Rated Not Free, with high public debt. Education is furthest from reach.",
-  "text": "Freedom House rates Laos Not Free, 13 out of 100 (2026). The finance on record is varied and some of it is costly: a World Bank Forest Carbon Partnership Facility agreement, announced in January 2021, for up to US$42 million for verified emission reductions; the Government’s first yuan bonds, US$37.4 million, in December 2024; and US$300 million of notes at 11.25%, listed in Singapore in November 2025. 77.5% live above US$4.20 a day (2024) and 64.4% are not food insecure (2023). Education is furthest from reach: 98% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: with payment by results and independent monitoring, finance built on the clean grid, forest, fresh water and minerals could help every child read.",
+  "heading": "Clean power, forest and fresh water could help every child read.",
+  "text": "The finance on record for Laos is varied: a World Bank Forest Carbon Partnership Facility agreement, announced in January 2021, for up to US$42 million for verified emission reductions; the Government’s first yuan bonds, US$37.4 million, in December 2024; and US$300 million of notes at 11.25%, listed in Singapore in November 2025. 77.5% live above US$4.20 a day (2024) and 64.4% are not food insecure (2023). Education is furthest from reach: 98% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: with payment by results and independent monitoring, finance built on the clean grid, forest, fresh water and minerals could help every child read.",
   "link": {
    "text": "The Data Room for Laos",
    "url": "https://perfectnations.com/blueprints/laos/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Laos rated Not Free, with a global score of 13 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "World Bank, 2021 (agreement with the Forest Carbon Partnership Facility for up to $42 million for verified emission reductions, announced 27 January 2021)",
     "url": "https://www.worldbank.org/en/news/press-release/2021/01/27/lao-pdr-signs-agreement-to-protect-forests-and-reduce-carbon-emissions"
@@ -737,5 +733,17 @@
    }
   ],
   "checked": "2026-12-13"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Laos Not Free, 13 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Laos rated Not Free, with a global score of 13 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

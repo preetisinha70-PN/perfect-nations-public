@@ -8,7 +8,7 @@
   },
   "population": 19654739,
   "hero": {
-    "lead": "A nation of 19.7 million, rated Not Free by Freedom House (8 of 100), where more than half of citizens are undernourished and external debt fell from $5.3 billion to $0.6 billion in five years.",
+    "lead": "A nation of 19.7 million, where more than half of citizens are undernourished and external debt fell from $5.3 billion to $0.6 billion in five years.",
     "stats": [
       {
         "value": "$5.3B to $0.6B",
@@ -848,17 +848,13 @@
   "brief": {
     "about": "The Somalia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Somalia Blueprint · In brief",
-    "heading": "Rated Not Free, financed by partners. Energy furthest from reach.",
-    "text": "Freedom House rates Somalia Not Free, 8 out of 100 (2026). Partners finance its development: on 13 December 2023 the IMF and IDA Boards approved Somalia’s Completion Point under the enhanced HIPC Initiative, and external public debt was reduced from US$5.3 billion at end-2018 to US$0.6 billion at end-2023; in October 2025 the World Bank announced $112 million, approved by its Board, for cash transfers, youth employment support and conditional cash for an estimated 123,000 households. Energy is furthest from reach: 5% cook with clean fuels (2024). Education and livelihoods are not measured. The Blueprint: through independent, monitored channels, finance built on the sun and the people could help bring clean cooking and power to every household.",
+    "heading": "Sun and people could help bring clean cooking and power to every household.",
+    "text": "Partners finance Somalia’s development: on 13 December 2023 the IMF and IDA Boards approved the Completion Point under the enhanced HIPC Initiative, and external public debt was reduced from US$5.3 billion at end-2018 to US$0.6 billion at end-2023; in October 2025 the World Bank announced $112 million, approved by its Board, for cash transfers, youth employment support and conditional cash for an estimated 123,000 households. Energy is furthest from reach: 5% cook with clean fuels (2024). Education and livelihoods are not measured. The Blueprint: through independent, monitored channels, finance built on the sun and the people could help bring clean cooking and power to every household.",
     "link": {
       "text": "The Data Room for Somalia",
       "url": "https://perfectnations.com/blueprints/somalia/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Somalia rated Not Free, with a global score of 8 out of 100)",
-        "url": "https://freedomhouse.org/country/somalia/freedom-world/2026"
-      },
       {
         "text": "IMF, 2023 (on 13 December 2023 the Executive Boards of the IMF and IDA approved Somalia’s Completion Point under the enhanced HIPC Initiative; external public debt was reduced from US$5.3 billion at end-2018 to US$0.6 billion at end-2023)",
         "url": "https://www.imf.org/en/countries/som/key-questions-on-somalia"
@@ -873,5 +869,17 @@
       }
     ],
     "checked": "2026-12-24"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Somalia Not Free, 8 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Somalia rated Not Free, with a global score of 8 out of 100)",
+        "url": "https://freedomhouse.org/country/somalia/freedom-world/2026"
+      }
+    ]
   }
 }

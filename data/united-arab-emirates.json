@@ -8,7 +8,7 @@
  },
  "population": 11513149,
  "hero": {
-  "lead": "A federation of seven emirates and 11.5 million residents, rated Not Free by Freedom House (18 of 100), where Abu Dhabi raised $5.5 billion in bonds in the first half of 2026 and which will host the World Bank and IMF meetings in 2029.",
+  "lead": "A federation of seven emirates and 11.5 million residents, where Abu Dhabi raised $5.5 billion in bonds in the first half of 2026 and which will host the World Bank and IMF meetings in 2029.",
   "stats": [
    {
     "value": "$5.5bn",
@@ -628,17 +628,13 @@
  "brief": {
   "about": "The United Arab Emirates Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The United Arab Emirates Blueprint · In brief",
-  "heading": "Rated Not Free, with bonds and sukuk issued. Education still out of reach.",
-  "text": "Freedom House rates the United Arab Emirates Not Free, 18 out of 100 (2026). The federal government has issued dirham Treasury Bonds since 2022 and Islamic Treasury Sukuk since 2023, and in July 2026 Masdar announced financial close on $5.1 billion of financing from 13 banks for round-the-clock solar power in Abu Dhabi. Safely managed drinking water reaches 98.6% of people (2024). Education is furthest from reach of the BASE standards: 74.1% of children read a simple text by the end of primary school (2021). The Blueprint: through independent, monitored channels, finance built on the trade hub, the oil and gas and the people could help every child in the United Arab Emirates read by the end of primary school.",
+  "heading": "Trade, energy and people could help every child read.",
+  "text": "The federal government of the United Arab Emirates has issued dirham Treasury Bonds since 2022 and Islamic Treasury Sukuk since 2023, and in July 2026 Masdar announced financial close on $5.1 billion of financing from 13 banks for round-the-clock solar power in Abu Dhabi. Safely managed drinking water reaches 98.6% of people (2024). Education is furthest from reach of the BASE standards: 74.1% of children read a simple text by the end of primary school (2021). The Blueprint: through independent, monitored channels, finance built on the trade hub, the oil and gas and the people could help every child in the United Arab Emirates read by the end of primary school.",
   "link": {
    "text": "The Data Room for the United Arab Emirates",
    "url": "https://perfectnations.com/blueprints/united-arab-emirates/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (the United Arab Emirates rated Not Free, with a global score of 18 out of 100)",
-    "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2026"
-   },
    {
     "text": "Masdar, 2026 (financial close announced on 13 July 2026: a US$5.1 billion financing package from 13 banks for a 5.2GW solar and 19GWh battery storage project in Abu Dhabi, developed with the Emirates Water and Electricity Company)",
     "url": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project"
@@ -653,5 +649,17 @@
    }
   ],
   "checked": "2026-12-26"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates the United Arab Emirates Not Free, 18 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (the United Arab Emirates rated Not Free, with a global score of 18 out of 100)",
+    "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2026"
+   }
+  ]
  }
 }

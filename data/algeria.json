@@ -8,7 +8,7 @@
   },
   "population": 47435312,
   "hero": {
-    "lead": "Africa’s largest nation by land, home to 47.4 million, rated Not Free by Freedom House (31 of 100), where every household has electricity and public debt reached 52.1% of GDP in 2025, financed almost entirely at home.",
+    "lead": "Africa’s largest nation by land, home to 47.4 million, where every household has electricity and public debt reached 52.1% of GDP in 2025, financed almost entirely at home.",
     "stats": [
       {
         "value": "$51.0bn",
@@ -620,17 +620,13 @@
   "brief": {
     "about": "The Algeria Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Algeria Blueprint · In brief",
-    "heading": "Rated Not Free, financed at home. Education is furthest from reach.",
-    "text": "Freedom House rates Algeria Not Free, 31 out of 100 (2026). Its development is financed largely at home: gross external debt was 0.8% of GDP in 2025, and in January 2026 the Treasury opened its first sovereign sukuk to national savings. The African Development Bank is financing the 495-kilometre railway from Laghouat to El Meniaa. Every Algerian has electricity and clean cooking, and 82.4% are free of moderate or severe food insecurity. Education is furthest from reach: when last measured, in 2007, only 32.1% of children could read a simple text by the end of primary school. The Blueprint: with published accounts and independent monitoring, finance built on the gas revenues and national savings could help every child learn to read.",
+    "heading": "Gas revenues and national savings could help every child read.",
+    "text": "Algeria’s development is financed largely at home: gross external debt was 0.8% of GDP in 2025, and in January 2026 the Treasury opened its first sovereign sukuk to national savings. The African Development Bank is financing the 495-kilometre railway from Laghouat to El Meniaa. Every Algerian has electricity and clean cooking, and 82.4% are free of moderate or severe food insecurity. Education is furthest from reach: when last measured, in 2007, only 32.1% of children could read a simple text by the end of primary school. The Blueprint: with published accounts and independent monitoring, finance built on the gas revenues and national savings could help every child learn to read.",
     "link": {
       "text": "The Data Room for Algeria",
       "url": "https://perfectnations.com/blueprints/algeria/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Algeria rated Not Free, with a global score of 31 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "IMF, 2026 (gross external debt)",
         "url": "https://www.imf.org/en/news/articles/2026/09/21/pr26290-algeria-imf-concludes-2026-aiv-consultation"
@@ -649,5 +645,17 @@
       }
     ],
     "checked": "2026-12-03"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Algeria Not Free, 31 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Algeria rated Not Free, with a global score of 31 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

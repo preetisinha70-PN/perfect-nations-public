@@ -8,7 +8,7 @@
   },
   "population": 16950795,
   "hero": {
-    "lead": "A nation of 17.0 million, rated Not Free by Freedom House (25 of 100), where 38% lived in extreme poverty in 2019 and lithium exports more than tripled in a year, to $782 million in the first half of 2026.",
+    "lead": "A nation of 17.0 million, where 38% lived in extreme poverty in 2019 and lithium exports more than tripled in a year, to $782 million in the first half of 2026.",
     "stats": [
       {
         "value": "$782M",
@@ -25,7 +25,7 @@
     ]
   },
   "capital": {
-    "heading": "Rated Not Free, with grants through partners.",
+    "heading": "Grants, through partners.",
     "landmarks": [
       {
         "year": "2019",
@@ -733,21 +733,13 @@
   "brief": {
     "about": "The Zimbabwe Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Zimbabwe Blueprint · In brief",
-    "heading": "Rated Not Free. Shelter is furthest from reach.",
-    "text": "Freedom House rates Zimbabwe Not Free, 25 out of 100 (2026). In March 2024 the US ended its Zimbabwe sanctions programme, and the Treasury designated 11 individuals, including the President, and three entities under Global Magnitsky sanctions. On 23 April 2026 the AfDB announced a $25 million grant for 92,500 vulnerable smallholder farmers in Masvingo and Matabeleland South. 70.1% of people are moderately or severely food insecure (2024). Shelter is furthest from reach of the BASE standards: only 23.6% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the lithium, the Zambezi and the farmland could bring safely managed sanitation to every home.",
+    "heading": "Lithium, the Zambezi and farmland could bring safe sanitation to every home.",
+    "text": "In Zimbabwe, the AfDB announced on 23 April 2026 a $25 million grant for 92,500 vulnerable smallholder farmers in Masvingo and Matabeleland South. 70.1% of people are moderately or severely food insecure (2024). Shelter is furthest from reach of the BASE standards: only 23.6% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the lithium, the Zambezi and the farmland could bring safely managed sanitation to every home.",
     "link": {
       "text": "The Data Room for Zimbabwe",
       "url": "https://perfectnations.com/blueprints/zimbabwe/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Zimbabwe rated Not Free, with a global score of 25 out of 100)",
-        "url": "https://freedomhouse.org/country/zimbabwe/freedom-world/2026"
-      },
-      {
-        "text": "US Treasury, press release, 4 March 2024 (the economic sanctions administered by OFAC pursuant to the Zimbabwe sanctions program are no longer in effect; 11 individuals, including Zimbabwe’s President Emmerson Mnangagwa, and three entities designated under Global Magnitsky)",
-        "url": "https://home.treasury.gov/news/press-releases/jy2154"
-      },
       {
         "text": "African Development Bank, 23 April 2026 (a $25 million grant approved by the Board of Directors, to directly benefit 92,500 vulnerable rural smallholder farmers in Masvingo Province and Matabeleland South)",
         "url": "https://www.afdb.org/en/news-and-events/press-releases/zimbabwe-african-development-bank-grants-25-million-protect-drought-prone-communities-and-strengthen-food-security-92674"
@@ -762,5 +754,22 @@
       }
     ],
     "checked": "2026-12-27"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Zimbabwe Not Free, 25 out of 100 (2026).",
+      "In March 2024 the US ended its Zimbabwe sanctions programme, and the Treasury designated 11 individuals, including the President, and three entities under Global Magnitsky sanctions."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Zimbabwe rated Not Free, with a global score of 25 out of 100)",
+        "url": "https://freedomhouse.org/country/zimbabwe/freedom-world/2026"
+      },
+      {
+        "text": "US Treasury, press release, 4 March 2024 (the economic sanctions administered by OFAC pursuant to the Zimbabwe sanctions program are no longer in effect; 11 individuals, including Zimbabwe’s President Emmerson Mnangagwa, and three entities designated under Global Magnitsky)",
+        "url": "https://home.treasury.gov/news/press-releases/jy2154"
+      }
+    ]
   }
 }

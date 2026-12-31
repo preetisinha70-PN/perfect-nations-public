@@ -8,7 +8,7 @@
   },
   "population": 14390003,
   "hero": {
-    "lead": "A nation of 14.4 million on the shore of the second-largest freshwater lake on Earth by volume, rated Not Free by Freedom House (13 of 100), where one citizen in five has electricity.",
+    "lead": "A nation of 14.4 million on the shore of the second-largest freshwater lake on Earth by volume, where one citizen in five has electricity.",
     "stats": [
       {
         "value": "20.1%",
@@ -759,17 +759,13 @@
   "brief": {
     "about": "The Burundi Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Burundi Blueprint · In brief",
-    "heading": "Rated Not Free, supported by grants. Energy is furthest from reach.",
-    "text": "Freedom House rates Burundi Not Free, 13 out of 100 (2026). World Bank grants support its people: $227.6 million announced in 2024 for nutrition, healthcare and basic education, and $80 million in 2025 for water and sanitation. Public debt fell from 53% of GDP in 2024 to 42% in 2025. Across the BASE standards, 90.6% live outside urban slums, 65.9% have basic water, 29.2% are free of moderate or severe food insecurity, the WHO service coverage index is 48, 25.8% live above US$3.00 a day (2020) and 4.2% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 0% cook with clean fuels and technology. The Blueprint: through independent, monitored channels, finance built on the rivers, hills and lake could bring clean cooking to every home.",
+    "heading": "Rivers, hills and a great lake could bring clean cooking to every home.",
+    "text": "World Bank grants support Burundi’s people: $227.6 million announced in 2024 for nutrition, healthcare and basic education, and $80 million in 2025 for water and sanitation. Public debt fell from 53% of GDP in 2024 to 42% in 2025. Across the BASE standards, 90.6% live outside urban slums, 65.9% have basic water, 29.2% are free of moderate or severe food insecurity, the WHO service coverage index is 48, 25.8% live above US$3.00 a day (2020) and 4.2% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 0% cook with clean fuels and technology. The Blueprint: through independent, monitored channels, finance built on the rivers, hills and lake could bring clean cooking to every home.",
     "link": {
       "text": "The Data Room for Burundi",
       "url": "https://perfectnations.com/blueprints/burundi/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Burundi rated Not Free, with a global score of 13 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      },
       {
         "text": "World Bank, 2024 (the record human capital project)",
         "url": "https://www.worldbank.org/en/news/press-release/2024/07/30/a-three-in-one-project-to-foster-human-capital-development-in-burundi-afe"
@@ -788,5 +784,17 @@
       }
     ],
     "checked": "2026-12-07"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Burundi Not Free, 13 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Burundi rated Not Free, with a global score of 13 out of 100)",
+        "url": "https://freedomhouse.org/country/scores"
+      }
+    ]
   }
 }

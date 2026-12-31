@@ -8,7 +8,7 @@
  },
  "population": 5849421,
  "hero": {
-  "lead": "A nation of 5.8 million on the eastern Mediterranean, rated Partly Free by Freedom House (41 of 100) and in default on its bonds, where citizens abroad send home a third of the economy.",
+  "lead": "A nation of 5.8 million on the eastern Mediterranean, in default on its bonds, where citizens abroad send home a third of the economy.",
   "stats": [
    {
     "value": "33.3%",
@@ -620,17 +620,13 @@
  "brief": {
   "about": "The Lebanon Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Lebanon Blueprint · In brief",
-  "heading": "In default, and repairing after conflict. Three in four lack safely managed sanitation.",
-  "text": "Freedom House rates Lebanon Partly Free, 41 out of 100 (2026). The World Bank approved finance for families and repairs: US$246 million for cash assistance to 147,000 extreme poor households (January 2021), US$250 million to repair essential services in conflict-affected areas (June 2025) and US$350 million for cash transfers and digital transformation (January 2026). 57.6% of people are free of moderate or severe food insecurity (2023) and 52.9% of young people complete lower secondary school (2023). Shelter is furthest from reach: only 25.7% of people use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance that pays by results could bring safely managed sanitation to more homes.",
+  "heading": "Finance that pays by results could bring safe sanitation to more homes.",
+  "text": "The World Bank approved finance for families and repairs in Lebanon: US$246 million for cash assistance to 147,000 extreme poor households (January 2021), US$250 million to repair essential services in conflict-affected areas (June 2025) and US$350 million for cash transfers and digital transformation (January 2026). 57.6% of people are free of moderate or severe food insecurity (2023) and 52.9% of young people complete lower secondary school (2023). Shelter is furthest from reach: only 25.7% of people use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance that pays by results could bring safely managed sanitation to more homes.",
   "link": {
    "text": "The Data Room for Lebanon",
    "url": "https://perfectnations.com/blueprints/lebanon/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Lebanon rated Partly Free, with a global score of 41 out of 100)",
-    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2026"
-   },
    {
     "text": "World Bank, 2021 (US$246 million Emergency Crisis and COVID-19 Response Social Safety Net Project, approved by the Board of Executive Directors on 12 January 2021, for 147,000 extreme poor households)",
     "url": "https://www.worldbank.org/en/news/press-release/2021/01/12/us246-million-to-support-poor-and-vulnerable-lebanese-households-and-build-up-the-social-safety-net-delivery-system"
@@ -649,5 +645,17 @@
    }
   ],
   "checked": "2026-12-29"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Lebanon Partly Free, 41 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Lebanon rated Partly Free, with a global score of 41 out of 100)",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2026"
+   }
+  ]
  }
 }

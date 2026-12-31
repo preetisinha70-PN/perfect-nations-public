@@ -8,7 +8,7 @@
  },
  "population": 7618847,
  "hero": {
-  "lead": "A desert nation of 7.6 million on the Caspian, rated Not Free by Freedom House (1 of 100), with vast gas reserves, public debt of 3.1% of GDP, and an economy the IMF reviewed in September 2026.",
+  "lead": "A desert nation of 7.6 million on the Caspian, with vast gas reserves, public debt of 3.1% of GDP, and an economy the IMF reviewed in September 2026.",
   "stats": [
    {
     "value": "3.1%",
@@ -468,17 +468,13 @@
  "brief": {
   "about": "The Turkmenistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Turkmenistan Blueprint · In brief",
-  "heading": "Rated Not Free, with financing committed. Livelihood is furthest from reach.",
-  "text": "Freedom House rates Turkmenistan Not Free, 1 out of 100 (2026). For power and health, the Asian Development Bank approved a $500 million loan in 2018 for the power transmission network, and the Islamic Development Bank signed a US$156.3 million financing agreement in 2024 for three hospitals specialised in cancer treatment. 100% have electricity and cook with clean fuels and technology (2024), and 94.9% have safely managed drinking water (2024). Livelihood is furthest from reach of the BASE standards: 84.6% lived below US$8.30 a day in 1998, the latest World Bank figure. The Blueprint: through independent, monitored channels, finance built on the gas, the farmland and the people could count every household and lift every family above that line.",
+  "heading": "Gas, farmland and people could lift every family’s livelihood.",
+  "text": "For power and health in Turkmenistan, the Asian Development Bank approved a $500 million loan in 2018 for the power transmission network, and the Islamic Development Bank signed a US$156.3 million financing agreement in 2024 for three hospitals specialised in cancer treatment. 100% have electricity and cook with clean fuels and technology (2024), and 94.9% have safely managed drinking water (2024). Livelihood is furthest from reach of the BASE standards: 84.6% lived below US$8.30 a day in 1998, the latest World Bank figure. The Blueprint: through independent, monitored channels, finance built on the gas, the farmland and the people could count every household and lift every family above that line.",
   "link": {
    "text": "The Data Room for Turkmenistan",
    "url": "https://perfectnations.com/blueprints/turkmenistan/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Turkmenistan rated Not Free, with a global score of 1 out of 100)",
-    "url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2026"
-   },
    {
     "text": "Asian Development Bank, 2018 (the Board approved a $500 million loan for the power transmission network)",
     "url": "https://www.adb.org/news/500-million-adb-loan-strengthen-turkmenistans-electricity-supply-boost-regional-power-trade"
@@ -493,5 +489,17 @@
    }
   ],
   "checked": "2026-12-26"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Turkmenistan Not Free, 1 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Turkmenistan rated Not Free, with a global score of 1 out of 100)",
+    "url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2026"
+   }
+  ]
  }
 }

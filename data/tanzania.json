@@ -8,7 +8,7 @@
   },
   "population": 70545865,
   "hero": {
-    "lead": "A nation of 70.5 million, rated Not Free by Freedom House (28 of 100), where almost half of citizens are still without electricity and the 2,115 megawatt Julius Nyerere hydropower station was inaugurated in August 2026.",
+    "lead": "A nation of 70.5 million, where almost half of citizens are still without electricity and the 2,115 megawatt Julius Nyerere hydropower station was inaugurated in August 2026.",
     "stats": [
       {
         "value": "2,115 MW",
@@ -863,17 +863,13 @@
   "brief": {
     "about": "The Tanzania Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Tanzania Blueprint · In brief",
-    "heading": "Rated Not Free, financed by development partners. Only 11% cook with clean fuels.",
-    "text": "Freedom House rates Tanzania Not Free, 28 out of 100 (2026): major opposition figures were banned from competing in a 2025 poll, and hundreds of people were killed in a violent crackdown on dissent. Development partners approved finance for people: the World Bank approved $335 million in 2022 to facilitate an additional 1,000,000 last-mile grid connections, including 8,500 education and 2,500 healthcare facilities. Only 31.3% of Tanzanians use safely managed drinking water (2024). Energy is furthest from reach of the BASE standards: only 11% of people cook with clean fuels and technologies (2024). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
+    "heading": "Land, water and people could bring clean cooking to every home.",
+    "text": "Development partners approved finance for people in Tanzania: the World Bank approved $335 million in 2022 to facilitate an additional 1,000,000 last-mile grid connections, including 8,500 education and 2,500 healthcare facilities. Only 31.3% of Tanzanians use safely managed drinking water (2024). Energy is furthest from reach of the BASE standards: only 11% of people cook with clean fuels and technologies (2024). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
     "link": {
       "text": "The Data Room for Tanzania",
       "url": "https://perfectnations.com/blueprints/tanzania/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Tanzania rated Not Free, with a global score of 28 out of 100; a 2025 poll in which major opposition figures were banned from competing and hundreds of people were killed in a violent crackdown on dissent)",
-        "url": "https://freedomhouse.org/country/tanzania/freedom-world/2026"
-      },
       {
         "text": "World Bank, 2022 (additional IDA financing of $335 million approved on 26 September 2022 for the Tanzania Rural Electrification Expansion Program: an additional 1,000,000 last-mile grid connections, including 8,500 education facilities and 2,500 healthcare facilities)",
         "url": "https://www.worldbank.org/en/news/press-release/2022/09/26/new-ida-financing-to-add-one-million-connections-to-the-electricity-grid-in-tanzania"
@@ -888,5 +884,17 @@
       }
     ],
     "checked": "2026-12-25"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Tanzania Not Free, 28 out of 100 (2026): major opposition figures were banned from competing in a 2025 poll, and hundreds of people were killed in a violent crackdown on dissent."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Tanzania rated Not Free, with a global score of 28 out of 100; a 2025 poll in which major opposition figures were banned from competing and hundreds of people were killed in a violent crackdown on dissent)",
+        "url": "https://freedomhouse.org/country/tanzania/freedom-world/2026"
+      }
+    ]
   }
 }

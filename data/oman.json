@@ -8,7 +8,7 @@
  },
  "population": 5494691,
  "hero": {
-  "lead": "A nation of 5.5 million on the Arabian Sea, rated Not Free by Freedom House (24 of 100), which halved its public debt from 2020 to 2025 and regained investment grade, and where 59.4% of children read a simple text by the end of primary school.",
+  "lead": "A nation of 5.5 million on the Arabian Sea, which halved its public debt from 2020 to 2025 and regained investment grade, and where 59.4% of children read a simple text by the end of primary school.",
   "stats": [
    {
     "value": "4.1%",
@@ -484,17 +484,13 @@
  "brief": {
   "about": "The Oman Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Oman Blueprint · In brief",
-  "heading": "Rated Not Free, with investment-grade credit. Education is furthest from reach.",
-  "text": "Freedom House rates Oman Not Free, 24 out of 100 (2026). Its public debt fell markedly from 2020 to 2025, and Fitch’s upgrade from BB+ to BBB− on 9 December 2025 gave it investment grade with all major credit-rating agencies. 100% have electricity and 91.1% have safely managed drinking water (2024). Education is furthest from reach: 59.4% of children read a simple text by the end of primary school (2021). Food and livelihood are not measured. The Blueprint: with published results and independent monitoring, finance built on the credit, the oil and gas and the people could help every child read by the end of primary school.",
+  "heading": "Credit, energy and people could help every child read.",
+  "text": "Oman’s public debt fell markedly from 2020 to 2025, and Fitch’s upgrade from BB+ to BBB− on 9 December 2025 gave it investment grade with all major credit-rating agencies. 100% have electricity and 91.1% have safely managed drinking water (2024). Education is furthest from reach: 59.4% of children read a simple text by the end of primary school (2021). Food and livelihood are not measured. The Blueprint: with published results and independent monitoring, finance built on the credit, the oil and gas and the people could help every child read by the end of primary school.",
   "link": {
    "text": "The Data Room for Oman",
    "url": "https://perfectnations.com/blueprints/oman/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Oman rated Not Free, with a global score of 24 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "Ministry of Foreign Affairs of Oman, 2025 (Fitch’s upgrade from BB+ to BBB−, 9 December 2025: investment grade with all major credit-rating agencies; public debt fell markedly from 2020 to 2025)",
     "url": "https://www.fm.gov.om/en/32215/"
@@ -513,5 +509,17 @@
    }
   ],
   "checked": "2026-12-19"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Oman Not Free, 24 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Oman rated Not Free, with a global score of 24 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

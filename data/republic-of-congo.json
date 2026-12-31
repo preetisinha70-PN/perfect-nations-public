@@ -8,7 +8,7 @@
   },
   "population": 6484437,
   "hero": {
-    "lead": "A nation of 6.48 million, rated Not Free by Freedom House (17 of 100), with forest across nearly two-thirds of its land and 36,785 cubic metres of renewable fresh water for every citizen.",
+    "lead": "A nation of 6.48 million, with forest across nearly two-thirds of its land and 36,785 cubic metres of renewable fresh water for every citizen.",
     "stats": [
       {
         "value": "64.0%",
@@ -811,17 +811,13 @@
   "brief": {
     "about": "The Republic of the Congo Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Republic of the Congo Blueprint · In brief",
-    "heading": "Rated Not Free, financed by lenders. Seven in ten children in learning poverty.",
-    "text": "Freedom House rates the Republic of the Congo Not Free, 17 out of 100 (2026). On 26 June 2024, the World Bank approved finance for schools and power: $95 million, with the Global Partnership for Education, for reading and math in primary schools, and $100 million expected to improve electricity access for some 1.75 million people. 45.9% have safely managed drinking water (2021). Education is furthest from reach: 70% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: through independent, monitored channels, finance built on the forest, water and people could help every child read by the end of primary school.",
+    "heading": "Forest, water and people could help every child read.",
+    "text": "On 26 June 2024, the World Bank approved finance for schools and power in the Republic of the Congo: $95 million, with the Global Partnership for Education, for reading and math in primary schools, and $100 million expected to improve electricity access for some 1.75 million people. 45.9% have safely managed drinking water (2021). Education is furthest from reach: 70% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: through independent, monitored channels, finance built on the forest, water and people could help every child read by the end of primary school.",
     "link": {
       "text": "The Data Room for the Republic of the Congo",
       "url": "https://perfectnations.com/blueprints/republic-of-congo/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (the Republic of the Congo rated Not Free, with a global score of 17 out of 100)",
-        "url": "https://freedomhouse.org/country/republic-congo/freedom-world/2026"
-      },
       {
         "text": "World Bank, 2024 (two operations approved on 26 June 2024: $95 million for education, co-financed with the Global Partnership for Education, and $100 million for electricity, expected to benefit some 1.75 million people)",
         "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/republic-of-congo-to-strengthen-access-to-education-and-electricity"
@@ -836,5 +832,17 @@
       }
     ],
     "checked": "2026-12-22"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates the Republic of the Congo Not Free, 17 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (the Republic of the Congo rated Not Free, with a global score of 17 out of 100)",
+        "url": "https://freedomhouse.org/country/republic-congo/freedom-world/2026"
+      }
+    ]
   }
 }

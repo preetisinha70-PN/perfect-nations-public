@@ -8,7 +8,7 @@
  },
  "population": 1184076,
  "hero": {
-  "lead": "The port nation at the mouth of the Red Sea, rated Not Free by Freedom House (24 of 100), a gateway for Ethiopia’s trade, where the World Bank and the African Development Bank committed more than $180 million in the first half of 2026.",
+  "lead": "The port nation at the mouth of the Red Sea, a gateway for Ethiopia’s trade, where the World Bank and the African Development Bank committed more than $180 million in the first half of 2026.",
   "stats": [
    {
     "value": "$205M",
@@ -629,17 +629,13 @@
  "brief": {
   "about": "The Djibouti Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Djibouti Blueprint · In brief",
-  "heading": "Rated Not Free, financed for its port and road. Shelter is furthest from reach.",
-  "text": "Freedom House rates Djibouti Not Free, 24 out of 100 (2026). Development banks have backed its corridor and its power: MIGA guarantees in 2020 for a wind farm at Ghoubet, the first independent power producer in the country; a World Bank credit of $70 million in 2021 for the corridor road to Addis Ababa; and in 2026 a first Program-for-Results, co-led by the World Bank and IFC. 79.7% have basic drinking water (2024), 50.8% are free of moderate or severe food insecurity (2023) and 46% cook with clean fuels (2024); the WHO service coverage index stands at 47 (2023). Shelter is furthest from reach: 39.7% have safely managed sanitation (2023). The Blueprint: with payment by results and independent monitoring, finance built on the port, the corridor and the desert sun could bring safely managed sanitation to every home.",
+  "heading": "A port, a corridor and the desert sun could bring safe sanitation to every home.",
+  "text": "Development banks have backed Djibouti’s corridor and its power: MIGA guarantees in 2020 for a wind farm at Ghoubet, the first independent power producer in the country; a World Bank credit of $70 million in 2021 for the corridor road to Addis Ababa; and in 2026 a first Program-for-Results, co-led by the World Bank and IFC. 79.7% have basic drinking water (2024), 50.8% are free of moderate or severe food insecurity (2023) and 46% cook with clean fuels (2024); the WHO service coverage index stands at 47 (2023). Shelter is furthest from reach: 39.7% have safely managed sanitation (2023). The Blueprint: with payment by results and independent monitoring, finance built on the port, the corridor and the desert sun could bring safely managed sanitation to every home.",
   "link": {
    "text": "The Data Room for Djibouti",
    "url": "https://perfectnations.com/blueprints/djibouti/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Djibouti rated Not Free, with a global score of 24 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "MIGA, 2020 (guarantees for Djibouti’s first independent power producer, the Ghoubet wind farm)",
     "url": "https://www.miga.org/press-release/amid-global-uncertainty-miga-backs-djibouti-wind-company-ltd-investment-countrys"
@@ -658,5 +654,17 @@
    }
   ],
   "checked": "2026-12-08"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Djibouti Not Free, 24 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Djibouti rated Not Free, with a global score of 24 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

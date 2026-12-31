@@ -8,7 +8,7 @@
   },
   "population": 38980376,
   "hero": {
-    "lead": "A nation of 39 million rebuilding under fire, backed by an $8.1 billion IMF programme and $3.39 billion of World Bank support for private-sector growth in 2026.",
+    "lead": "A nation of 39 million, backed by an $8.1 billion IMF programme and $3.39 billion of World Bank support for private-sector growth in 2026.",
     "stats": [
       {
         "value": "39m",
@@ -1008,8 +1008,8 @@
   "brief": {
     "about": "The Ukraine Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Ukraine Blueprint · In brief",
-    "heading": "Under invasion, public salaries financed. Food still out of reach.",
-    "text": "Since Russia’s full-scale invasion in February 2022, partners have helped the government sustain public services that reach nearly 16 million Ukrainians: the World Bank’s PEACE project finances the salaries of teachers, health and emergency response workers and transfers to internally displaced persons, low-income households and disabled children, and had disbursed more than $41 billion by September 2025. By the end of 2025, 14% of housing had been damaged or destroyed. Safely managed drinking water reaches 87.9% of people (2024). Food is furthest from reach of the BASE standards: 32% were moderately or severely food insecure in 2024. The Blueprint: through independent, monitored channels, finance built on the farmland, the forest and the people could bring food security to every household.",
+    "heading": "Farmland, forest and people could bring food security to every household.",
+    "text": "Since Russia’s full-scale invasion in February 2022, partners have helped the government sustain public services that reach nearly 16 million Ukrainians: the World Bank’s PEACE project finances the salaries of teachers, health and emergency response workers and transfers to internally displaced persons, low-income households and disabled children, and had disbursed more than $41 billion by September 2025. Safely managed drinking water reaches 87.9% of people (2024). Food is furthest from reach of the BASE standards: 32% were moderately or severely food insecure in 2024. The Blueprint: through independent, monitored channels, finance built on the farmland, the forest and the people could bring food security to every household.",
     "link": {
       "text": "The Data Room for Ukraine",
       "url": "https://perfectnations.com/blueprints/ukraine/#bp-dataroom"
@@ -1033,5 +1033,17 @@
       }
     ],
     "checked": "2026-12-26"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "By the end of 2025, 14% of housing had been damaged or destroyed."
+    ],
+    "sources": [
+      {
+        "text": "World Bank, 2026 (four years into Russia’s full-scale invasion; as of 31 December 2025, 14% of housing damaged or destroyed)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released"
+      }
+    ]
   }
 }

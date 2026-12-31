@@ -8,7 +8,7 @@
  },
  "population": 29879337,
  "hero": {
-  "lead": "A nation of 29.9 million with forest over four tenths of its land, rated Not Free by Freedom House (15 of 100), where 39.1% of people are free of moderate or severe food insecurity and the IMF programmes ended in 2025.",
+  "lead": "A nation of 29.9 million with forest over four tenths of its land, where 39.1% of people are free of moderate or severe food insecurity and the IMF programmes ended in 2025.",
   "stats": [
    {
     "value": "XAF 15.6tn",
@@ -749,17 +749,13 @@
  "brief": {
   "about": "The Cameroon Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Cameroon Blueprint · In brief",
-  "heading": "Rated Not Free, a Hotspot. Energy is furthest from reach.",
-  "text": "Freedom House rates Cameroon Not Free, 15 out of 100 (2026). Lenders and markets have financed it: $689.5 million of IMF arrangements approved in 2021 and a $750 million bond issued in London in January 2026. The BASE standards are far off: 71.4% have basic drinking water, 67.3% of city dwellers live outside slums, 58.7% live above $4.20 a day, 39.1% are free of moderate or severe food insecurity, the WHO service coverage index is 48 and 28.1% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: about 251 kWh of electricity a person a year (2024). The Blueprint: through independent, monitored channels, finance built on the rivers, forest and farmland could carry clean power to every home.",
+  "heading": "Rivers, forest and farmland could carry clean power to every home.",
+  "text": "Lenders and markets have financed Cameroon: $689.5 million of IMF arrangements approved in 2021 and a $750 million bond issued in London in January 2026. On the BASE standards: 71.4% have basic drinking water, 67.3% of city dwellers live outside slums, 58.7% live above $4.20 a day, 39.1% are free of moderate or severe food insecurity, the WHO service coverage index is 48 and 28.1% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: about 251 kWh of electricity a person a year (2024). The Blueprint: through independent, monitored channels, finance built on the rivers, forest and farmland could carry clean power to every home.",
   "link": {
    "text": "The Data Room for Cameroon",
    "url": "https://perfectnations.com/blueprints/cameroon/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Cameroon rated Not Free, with a global score of 15 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
    {
     "text": "IMF, 2021 (the Extended Credit Facility and Extended Fund Facility arrangements)",
     "url": "https://www.imf.org/en/news/articles/2021/07/29/pr21237-cameroon-imf-executive-board-approves-us-million-arrangements-under-ecf-eff"
@@ -774,5 +770,17 @@
    }
   ],
   "checked": "2026-12-07"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Cameroon Not Free, 15 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Cameroon rated Not Free, with a global score of 15 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
  }
 }

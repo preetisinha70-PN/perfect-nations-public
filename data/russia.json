@@ -8,7 +8,7 @@
  },
  "population": 143513328,
  "hero": {
-  "lead": "A nation of 143.5 million, rated Not Free by Freedom House (12 of 100) and under sanctions, with forest across half its land and oil and gas rents of 15.6% of GDP, whose National Wealth Fund held 12.985 trillion roubles on 1 October 2026.",
+  "lead": "A nation of 143.5 million, with forest across half its land and oil and gas rents of 15.6% of GDP, whose National Wealth Fund held 12.985 trillion roubles on 1 October 2026.",
   "stats": [
    {
     "value": "16.6%",
@@ -445,21 +445,13 @@
  "brief": {
   "about": "The Russia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Russia Blueprint · In brief",
-  "heading": "Rated Not Free and under sanctions. Safe sanitation still out of reach.",
-  "text": "Freedom House rates Russia Not Free, 12 out of 100 (2026). Since the start of Russia’s full-scale invasion of Ukraine on 24 February 2022, the European Union has imposed sanctions against Russia. Before then, on 28 May 2018, the New Development Bank approved $320 million to modernise and build water supply and sanitation in five cities of the Volga River Basin, for residents’ health security. Shelter is furthest from reach of the BASE standards: 58.2% of people have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could bring safely managed sanitation to every home.",
+  "heading": "Land, water and people could bring safe sanitation to every home.",
+  "text": "On 28 May 2018, the New Development Bank approved $320 million to modernise and build water supply and sanitation in five Russian cities of the Volga River Basin, for residents’ health security. Shelter is furthest from reach of the BASE standards: 58.2% of people have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance built on the land, water and people could bring safely managed sanitation to every home.",
   "link": {
    "text": "The Data Room for Russia",
    "url": "https://perfectnations.com/blueprints/russia/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Russia rated Not Free, with a global score of 12 out of 100)",
-    "url": "https://freedomhouse.org/country/russia/freedom-world/2026"
-   },
-   {
-    "text": "Council of the European Union, 2026 (EU sanctions against Russia since the start of its full-scale invasion of Ukraine on 24 February 2022)",
-    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/"
-   },
    {
     "text": "New Development Bank, 2018 ($320 million approved on 28 May 2018 to modernise and build water supply and sanitation in five cities of the Volga River Basin)",
     "url": "https://www.ndb.int/project/development-of-water-supply-and-sanitation-systems-project/"
@@ -470,5 +462,22 @@
    }
   ],
   "checked": "2026-12-23"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Russia Not Free, 12 out of 100 (2026).",
+   "Since the start of Russia’s full-scale invasion of Ukraine on 24 February 2022, the European Union has imposed sanctions against Russia."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Russia rated Not Free, with a global score of 12 out of 100)",
+    "url": "https://freedomhouse.org/country/russia/freedom-world/2026"
+   },
+   {
+    "text": "Council of the European Union, 2026 (EU sanctions against Russia since the start of its full-scale invasion of Ukraine on 24 February 2022)",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/"
+   }
+  ]
  }
 }

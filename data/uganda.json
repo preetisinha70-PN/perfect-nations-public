@@ -8,7 +8,7 @@
   },
   "population": 51384894,
   "hero": {
-    "lead": "A nation of 51.4 million, rated Not Free by Freedom House (33 of 100), where nearly half of citizens are not yet connected to electricity, though almost all of its power is renewable and the 600 megawatt Karuma dam was commissioned in 2024.",
+    "lead": "A nation of 51.4 million, where nearly half of citizens are not yet connected to electricity, though almost all of its power is renewable and the 600 megawatt Karuma dam was commissioned in 2024.",
     "stats": [
       {
         "value": "600 MW",
@@ -924,17 +924,13 @@
   "brief": {
     "about": "The Uganda Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Uganda Blueprint · In brief",
-    "heading": "Rated Not Free, with finance approved. Only 2% cook with clean fuels and technology.",
-    "text": "Freedom House rates Uganda Not Free, 33 out of 100 (2026). The World Bank approved $540 million, announced on 31 March 2026, for 10 cities, 26 municipalities and 13 refugee-hosting districts, and the African Development Bank Group $8.79 million, announced in May 2025, for 47 biogas plants and approximately 77,000 electric cooking devices in major urban centres. 18.1% have safely managed drinking water and 20.4% safely managed sanitation (2024), and 51.6% are moderately or severely food insecure (2024). Energy is furthest from reach of the BASE standards: 2% cook with clean fuels and technology (2024). The Blueprint: through independent, monitored channels, finance built on the Nile, the clean grid and the people could bring clean cooking to every home.",
+    "heading": "The Nile, clean power and people could bring clean cooking to every home.",
+    "text": "In Uganda, the World Bank approved $540 million, announced on 31 March 2026, for 10 cities, 26 municipalities and 13 refugee-hosting districts, and the African Development Bank Group $8.79 million, announced in May 2025, for 47 biogas plants and approximately 77,000 electric cooking devices in major urban centres. 18.1% have safely managed drinking water and 20.4% safely managed sanitation (2024), and 51.6% are moderately or severely food insecure (2024). Energy is furthest from reach of the BASE standards: 2% cook with clean fuels and technology (2024). The Blueprint: through independent, monitored channels, finance built on the Nile, the clean grid and the people could bring clean cooking to every home.",
     "link": {
       "text": "The Data Room for Uganda",
       "url": "https://perfectnations.com/blueprints/uganda/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Uganda rated Not Free, with a global score of 33 out of 100)",
-        "url": "https://freedomhouse.org/country/uganda/freedom-world/2026"
-      },
       {
         "text": "World Bank, 2026 (announced on 31 March 2026: $540 million of IDA financing for a six-year urban programme in 10 cities, 26 municipalities and 13 refugee-hosting districts, approved by the World Bank Board)",
         "url": "https://www.worldbank.org/en/news/press-release/2026/03/31/world-bank-supports-uganda-s-cities-and-municipalities-to-build-climate-smart-infrastructure-and-create-jobs"
@@ -949,5 +945,17 @@
       }
     ],
     "checked": "2026-12-26"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Uganda Not Free, 33 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Uganda rated Not Free, with a global score of 33 out of 100)",
+        "url": "https://freedomhouse.org/country/uganda/freedom-world/2026"
+      }
+    ]
   }
 }

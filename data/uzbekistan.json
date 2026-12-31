@@ -8,7 +8,7 @@
   },
   "population": 37053428,
   "hero": {
-    "lead": "A Central Asian nation of 37 million, rated Not Free by Freedom House (12 of 100), where the IMF projects growth of 7.8% in 2026 and the World Bank financed $1.1 billion of reforms in 2023 and 2024 and $150 million for rural infrastructure in June 2026.",
+    "lead": "A Central Asian nation of 37 million, where the IMF projects growth of 7.8% in 2026 and the World Bank financed $1.1 billion of reforms in 2023 and 2024 and $150 million for rural infrastructure in June 2026.",
     "stats": [
       {
         "value": "7.8%",
@@ -25,7 +25,7 @@
     ]
   },
   "capital": {
-    "heading": "Rated Not Free, with green bonds and loans.",
+    "heading": "Financed with green bonds and loans.",
     "landmarks": [
       {
         "year": "2020",
@@ -859,17 +859,13 @@
   "brief": {
     "about": "The Uzbekistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Uzbekistan Blueprint · In brief",
-    "heading": "Rated Not Free, with financing committed. Education is furthest from reach.",
-    "text": "Freedom House rates Uzbekistan Not Free, 12 out of 100 (2026). For water and schooling, the World Bank approved a $239 million IDA credit in 2020 to improve water supply and sanitation for over 500,000 people in three regions, and on 30 June 2026 it approved $100 million in IDA concessional financing to improve primary education for about 2 million children. 81.9% have safely managed drinking water (2024). Education is furthest from reach of the BASE standards: 32.4% of children at the end of primary school age are below minimum reading proficiency (2021). The Blueprint: through independent, monitored channels, finance built on the minerals, the farmland and the diaspora could bring every child to read with proficiency.",
+    "heading": "Minerals, farmland and the diaspora could bring every child to read.",
+    "text": "For water and schooling in Uzbekistan, the World Bank approved a $239 million IDA credit in 2020 to improve water supply and sanitation for over 500,000 people in three regions, and on 30 June 2026 it approved $100 million in IDA concessional financing to improve primary education for about 2 million children. 81.9% have safely managed drinking water (2024). Education is furthest from reach of the BASE standards: 32.4% of children at the end of primary school age are below minimum reading proficiency (2021). The Blueprint: through independent, monitored channels, finance built on the minerals, the farmland and the diaspora could bring every child to read with proficiency.",
     "link": {
       "text": "The Data Room for Uzbekistan",
       "url": "https://perfectnations.com/blueprints/uzbekistan/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Uzbekistan rated Not Free, with a global score of 12 out of 100)",
-        "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2026"
-      },
       {
         "text": "World Bank, 2020 (a $239 million IDA credit, approved on 12 March 2020, for better water supply and sanitation services for over 500,000 people in three regions of Uzbekistan)",
         "url": "https://www.worldbank.org/en/news/press-release/2020/03/12/uzbekistan-water-services-and-institutional-support-project"
@@ -888,5 +884,17 @@
       }
     ],
     "checked": "2026-12-26"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Uzbekistan Not Free, 12 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Uzbekistan rated Not Free, with a global score of 12 out of 100)",
+        "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2026"
+      }
+    ]
   }
 }

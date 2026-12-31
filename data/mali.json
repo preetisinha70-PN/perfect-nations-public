@@ -8,7 +8,7 @@
  },
  "population": 25198821,
  "hero": {
-  "lead": "A nation of 25.2 million, rated Not Free by Freedom House (21 of 100), where armed conflict persists and 415,000 people are displaced within the country, and where gold carries growth and 2% of people cook with clean fuels.",
+  "lead": "A nation of 25.2 million, where gold carries growth, finance approved in 2026 backs a solar plant with battery storage at Tiètiguila and 2% of people cook with clean fuels.",
   "stats": [
    {
     "value": "$800M",
@@ -740,21 +740,13 @@
  "brief": {
   "about": "The Mali Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Mali Blueprint · In brief",
-  "heading": "In conflict, rated Not Free. Energy is furthest from reach.",
-  "text": "Freedom House rates Mali Not Free, 21 out of 100 (2026), a decline on the year before. The United Nations reports persistent armed conflict and 415,000 people displaced within the country (April 2026). Development banks have approved finance for essential services: $68.26 million from the African Development Bank Group in November 2025 to safeguard Bamako’s power supply, a $150 million IDA credit in March 2026 to keep health and education services running, and XOF 44.368 billion from BOAD in June 2026 for a solar plant with battery storage at Tiètiguila. The BASE standards are far off: 92.5% of city dwellers live in slums (UN-Habitat, 2022). Energy is furthest from reach: 2% cook with clean fuels and technology, and 49.5% have electricity (World Bank, 2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the gold and the renewable power could bring clean power and clean cooking to every home.",
+  "heading": "Gold and renewable power could bring clean cooking to every home.",
+  "text": "Development banks have approved finance for essential services in Mali: $68.26 million from the African Development Bank Group in November 2025 to safeguard Bamako’s power supply, a $150 million IDA credit in March 2026 to keep health and education services running, and XOF 44.368 billion from BOAD in June 2026 for a solar plant with battery storage at Tiètiguila. On the BASE standards: 92.5% of city dwellers live in slums (UN-Habitat, 2022). Energy is furthest from reach: 2% cook with clean fuels and technology, and 49.5% have electricity (World Bank, 2024). The Blueprint: through UN agencies and independent, monitored channels, finance built on the gold and the renewable power could bring clean power and clean cooking to every home.",
   "link": {
    "text": "The Data Room for Mali",
    "url": "https://perfectnations.com/blueprints/mali/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Mali rated Not Free, with a global score of 21 out of 100)",
-    "url": "https://freedomhouse.org/country/scores"
-   },
-   {
-    "text": "UN OCHA, Burkina Faso, Mali and Western Niger: Humanitarian Overview, 29 April 2026 (persistent armed conflict; 415,000 people internally displaced in Mali)",
-    "url": "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026"
-   },
    {
     "text": "African Development Bank Group, 2025 ($68.26 million approved on 12 November 2025 for the Bamako 225 kV North Loop Project, to safeguard Bamako’s power supply and increase transmission capacity to 600 megawatts)",
     "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-over-68-million-financing-safeguard-bamakos-power-supply-and-reduce-power-outages-88802"
@@ -773,5 +765,22 @@
    }
   ],
   "checked": "2026-12-16"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Mali Not Free, 21 out of 100 (2026), a decline on the year before.",
+   "The United Nations reports persistent armed conflict and 415,000 people displaced within the country (April 2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Mali rated Not Free, with a global score of 21 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   },
+   {
+    "text": "UN OCHA, Burkina Faso, Mali and Western Niger: Humanitarian Overview, 29 April 2026 (persistent armed conflict; 415,000 people internally displaced in Mali)",
+    "url": "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026"
+   }
+  ]
  }
 }

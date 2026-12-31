@@ -8,7 +8,7 @@
   },
   "population": 101598527,
   "hero": {
-    "lead": "A nation of 101.6 million, rated Not Free by Freedom House (20 of 100), whose stock market joined the FTSE emerging-market indices in September 2026, and where nine in ten cook with clean fuel.",
+    "lead": "A nation of 101.6 million, whose stock market joined the FTSE emerging-market indices in September 2026, and where nine in ten cook with clean fuel.",
     "stats": [
       {
         "value": "101.6m",
@@ -25,7 +25,7 @@
     ]
   },
   "capital": {
-    "heading": "Rated Not Free, financed through partners.",
+    "heading": "Financed through partners.",
     "landmarks": [
       {
         "year": "2016",
@@ -941,17 +941,13 @@
   "brief": {
     "about": "The Vietnam Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Vietnam Blueprint · In brief",
-    "heading": "Rated Not Free. Shelter is furthest from reach.",
-    "text": "Freedom House rates Vietnam Not Free, 20 out of 100 (2026). Partners have approved finance for people: in 2016 the Green Climate Fund approved a $29.5 million grant, through UNDP, for storm- and flood-resilient homes and mangroves, and on 14 September 2026 the World Bank approved a $155.5 million loan to modernise nine fishing ports, for more than 525,000 fishers, aquaculture farmers and coastal residents. Drinking water is safely managed for 58.6% (2024). Shelter is furthest from reach of the BASE standards: only 45.4% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the farmland, the forest, the fresh water and the clean power could bring safely managed sanitation to every home.",
+    "heading": "Farmland, forest, water and clean power could bring safe sanitation to every home.",
+    "text": "Partners have approved finance for people in Vietnam: in 2016 the Green Climate Fund approved a $29.5 million grant, through UNDP, for storm- and flood-resilient homes and mangroves, and on 14 September 2026 the World Bank approved a $155.5 million loan to modernise nine fishing ports, for more than 525,000 fishers, aquaculture farmers and coastal residents. Drinking water is safely managed for 58.6% (2024). Shelter is furthest from reach of the BASE standards: only 45.4% use safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the farmland, the forest, the fresh water and the clean power could bring safely managed sanitation to every home.",
     "link": {
       "text": "The Data Room for Vietnam",
       "url": "https://perfectnations.com/blueprints/vietnam/#bp-dataroom"
     },
     "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Vietnam rated Not Free, with a global score of 20 out of 100)",
-        "url": "https://freedomhouse.org/country/vietnam/freedom-world/2026"
-      },
       {
         "text": "Green Climate Fund, 2016 (FP013: a USD 29,523,000 grant, approved by the GCF Board on 30 June 2016, with UNDP as the entity, for storm and flood resilient housing and the planting and rehabilitation of mangroves for coastal communities)",
         "url": "https://www.greenclimate.fund/project/fp013"
@@ -970,5 +966,17 @@
       }
     ],
     "checked": "2026-12-27"
+  },
+  "context": {
+    "heading": "Country context and sources",
+    "paras": [
+      "Freedom House rates Vietnam Not Free, 20 out of 100 (2026)."
+    ],
+    "sources": [
+      {
+        "text": "Freedom House, Freedom in the World 2026 (Vietnam rated Not Free, with a global score of 20 out of 100)",
+        "url": "https://freedomhouse.org/country/vietnam/freedom-world/2026"
+      }
+    ]
   }
 }

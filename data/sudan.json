@@ -8,7 +8,7 @@
  },
  "population": 51662147,
  "hero": {
-  "lead": "A nation of 51.7 million, rated Not Free by Freedom House (1 of 100) and in its fourth year of war, where nearly 19.5 million people face acute hunger and the $2.9 billion humanitarian plan for 2026 is less than half funded.",
+  "lead": "A nation of 51.7 million, where the World Bank announced $182 million in January 2025 for safety nets and health services, delivered with UN agencies.",
   "stats": [
    {
     "value": "$2.9bn",
@@ -669,21 +669,13 @@
  "brief": {
   "about": "The Sudan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Sudan Blueprint · In brief",
-  "heading": "Rated Not Free, financed through UN agencies. Shelter furthest from reach.",
-  "text": "Freedom House rates Sudan Not Free, 1 out of 100 (2026). In April 2023 hostilities broke out between the Sudanese Armed Forces and the Rapid Support Forces; on 11 December 2026 the UN Security Council extended its Sudan sanctions, with an arms embargo relating to Darfur, until 12 February 2027. Partners finance people through UN agencies: in January 2025 the World Bank announced $182 million, approved for safety nets for about 140,000 households and health services, with WFP, UNICEF and WHO. Shelter is furthest from reach: 73.7% of city dwellers live in slums (2022). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance for the land, water and people could help bring safe homes to every family.",
+  "heading": "Land, water and people could help bring a safe home to every family.",
+  "text": "In Sudan, partners finance people through UN agencies: in January 2025 the World Bank announced $182 million, approved for safety nets for about 140,000 households and health services, with WFP, UNICEF and WHO. Shelter is furthest from reach: 73.7% of city dwellers live in slums (2022). The Blueprint: through independent, monitored channels, and only where sanctions allow, finance for the land, water and people could help bring safe homes to every family.",
   "link": {
    "text": "The Data Room for Sudan",
    "url": "https://perfectnations.com/blueprints/sudan/#bp-dataroom"
   },
   "sources": [
-   {
-    "text": "Freedom House, Freedom in the World 2026 (Sudan rated Not Free, with a global score of 1 out of 100; in April 2023 hostilities broke out between the Sudanese Armed Forces and the Rapid Support Forces)",
-    "url": "https://freedomhouse.org/country/sudan/freedom-world/2026"
-   },
-   {
-    "text": "United Nations, 2026 (on 11 December 2026 the Security Council extended until 12 February 2027 the 1591 Sudan sanctions regime, including targeted sanctions and an arms embargo relating to actors operating in Darfur)",
-    "url": "https://press.un.org/en/2026/sc16536.doc.htm"
-   },
    {
     "text": "World Bank, 2025 (announced 12 January 2025: $182 million approved for health services and for safety nets for approximately 140,000 households, in partnership with WFP and UNICEF and with a $19.5 million grant to WHO)",
     "url": "https://www.worldbank.org/en/news/press-release/2025/01/12/world-bank-approves-182-million-to-enhance-health-and-safety-nets-in-afe-sudan"
@@ -694,5 +686,23 @@
    }
   ],
   "checked": "2026-12-24"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Sudan Not Free, 1 out of 100 (2026).",
+   "In April 2023 hostilities broke out between the Sudanese Armed Forces and the Rapid Support Forces; on 11 December 2026 the UN Security Council extended its Sudan sanctions, with an arms embargo relating to Darfur, until 12 February 2027.",
+   "Nearly 19.5 million people face acute hunger, and the $2.9 billion humanitarian plan for 2026 is less than half funded."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Sudan rated Not Free, with a global score of 1 out of 100; in April 2023 hostilities broke out between the Sudanese Armed Forces and the Rapid Support Forces)",
+    "url": "https://freedomhouse.org/country/sudan/freedom-world/2026"
+   },
+   {
+    "text": "United Nations, 2026 (on 11 December 2026 the Security Council extended until 12 February 2027 the 1591 Sudan sanctions regime, including targeted sanctions and an arms embargo relating to actors operating in Darfur)",
+    "url": "https://press.un.org/en/2026/sc16536.doc.htm"
+   }
+  ]
  }
 }

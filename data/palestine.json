@@ -8,7 +8,7 @@
  },
  "population": 5413596,
  "hero": {
-  "lead": "Five million people in the West Bank and Gaza, both rated Not Free by Freedom House (22 and 2 of 100), where the EU, the UN and the World Bank put Gaza’s recovery and reconstruction needs at $71.4 billion over the next decade in April 2026.",
+  "lead": "Five million people in the West Bank and Gaza, where the EU, the UN and the World Bank put Gaza’s recovery and reconstruction needs at $71.4 billion over the next decade in April 2026.",
   "stats": [
    {
     "value": "$71.4bn",
@@ -681,12 +681,29 @@
  "brief": {
   "about": "The Palestine Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Palestine Blueprint · In brief",
-  "heading": "Conflict in Gaza, rated Not Free. Energy still out of reach.",
-  "text": "Freedom House rates the West Bank (22/100) and Gaza Strip (2/100) Not Free (2026); following 24 months of conflict, around 1.9 million people in Gaza have been displaced (April 2026). The World Bank announced an overall package of $35 million in emergency grants for food, water and health in Gaza, implemented through UN agencies (2023). 80.6% have safely managed drinking water (2024). Energy is furthest from reach, at 61.7%: Gaza’s electricity grid had been down since October 2023 (March 2026). The Blueprint: through independent, monitored channels, and only where sanctions and access allow, finance built on the land, farmland and diaspora could bring solar power to homes, clinics and schools.",
+  "heading": "Land, farmland and the diaspora could bring solar power to homes, clinics and schools.",
+  "text": "The World Bank announced an overall package of $35 million in emergency grants for food, water and health in Gaza, implemented through UN agencies (2023). 80.6% have safely managed drinking water (2024). Energy is furthest from reach, at 61.7%: Gaza’s electricity grid had been down since October 2023 (March 2026). The Blueprint: through independent, monitored channels, and only where sanctions and access allow, finance built on the land, farmland and diaspora could bring solar power to homes, clinics and schools.",
   "link": {
    "text": "The Data Room for Palestine",
    "url": "https://perfectnations.com/blueprints/state-of-palestine/#bp-dataroom"
   },
+  "sources": [
+   {
+    "text": "European Union, United Nations and World Bank, Gaza Rapid Damage and Needs Assessment, 20 April 2026 (following 24 months of conflict; around 1.9 million people displaced, often multiple times)",
+    "url": "https://palestine.un.org/en/314090-final-gaza-rapid-damage-and-needs-assessment"
+   },
+   {
+    "text": "World Bank, 2023 (an overall package of $35 million allocated as grants on an emergency basis for food, water and health services in Gaza, implemented through UN agencies such as the World Health Organization)",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/12/12/world-bank-support-for-emergency-relief-to-gaza"
+   }
+  ],
+  "checked": "2026-12-20"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates the West Bank (22/100) and Gaza Strip (2/100) Not Free (2026); following 24 months of conflict, around 1.9 million people in Gaza have been displaced (April 2026)."
+  ],
   "sources": [
    {
     "text": "Freedom House, Freedom in the World 2026 (the West Bank, rated as a territory: Not Free, 22/100)",
@@ -699,12 +716,7 @@
    {
     "text": "European Union, United Nations and World Bank, Gaza Rapid Damage and Needs Assessment, 20 April 2026 (following 24 months of conflict; around 1.9 million people displaced, often multiple times)",
     "url": "https://palestine.un.org/en/314090-final-gaza-rapid-damage-and-needs-assessment"
-   },
-   {
-    "text": "World Bank, 2023 (an overall package of $35 million allocated as grants on an emergency basis for food, water and health services in Gaza, implemented through UN agencies such as the World Health Organization)",
-    "url": "https://www.worldbank.org/en/news/press-release/2023/12/12/world-bank-support-for-emergency-relief-to-gaza"
    }
-  ],
-  "checked": "2026-12-20"
+  ]
  }
 }
