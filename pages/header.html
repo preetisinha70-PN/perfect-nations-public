@@ -1,5 +1,8 @@
 <!-- ==========================================================================
-PERFECT NATIONS - CUSTOM HEADER - v24.15 EARTHRISE - 2026-12-30
+PERFECT NATIONS - CUSTOM HEADER - v24.16 EARTHRISE - 2026-12-31
+v24.16 (Preeti Sinha, President and CEO, 30 Dec 2026: "Yes", to a Sign in button in the header): Sign in returns to the
+  bar at every width, on phones beside the menu. It opens the app's sign-in (app.perfectnations.com/sign-in) in a new
+  tab: one account, in the app; the website keeps no member login of its own. The search offers Sign in.
 v24.15 (30 Dec 2026): Subscribe free reads State of Nations, every Monday: the newsletter is weekly.
 v24.14 (Preeti Sinha, President and CEO, 30 Dec 2026, on Sovereign Assets as the first item under The Structure in the
   header and footer: "Ok"): The Structure opens with 10 Sovereign Assets (perfectnations.com/sovereign-assets/);
@@ -339,7 +342,7 @@ sup.pn-reg.pn-reg--b{ font-size:1em !important; vertical-align:baseline !importa
 .pn-hd__toggle:checked ~ .pn-hd__in .pn-hd__burger span:nth-child(2){ opacity:0; }
 .pn-hd__toggle:checked ~ .pn-hd__in .pn-hd__burger span:nth-child(3){ top:9px; transform:rotate(-45deg); }
 
-/* v23.2: Sign in, at every width */
+/* v23.2, v24.16: Sign in (the app's sign-in), at every width */
 .pn-hd__signin{
   display:inline-flex; align-items:center; min-height:42px; padding:0 16px; border-radius:999px;
   border:1px solid rgba(245,241,232,.28); color:var(--pn-ink);
@@ -347,13 +350,12 @@ sup.pn-reg.pn-reg--b{ font-size:1em !important; vertical-align:baseline !importa
   transition:color .2s ease, border-color .2s ease;
 }
 .pn-hd__signin:hover,.pn-hd__signin:focus-visible{ color:var(--pn-gold); border-color:var(--pn-gold); }
-.pn-hd__signin-t{ font-weight:inherit; }
 
 /* v24.4: the Community button (the app at app.perfectnations.com), on laptops in the bar, on phones in the menu panel */
 .pn-hd__app{ display:none; }
 @media (min-width:900px){
   .pn-hd__app{
-    display:inline-flex; align-items:center; min-height:42px; padding:0 16px; margin-right:8px; border-radius:999px;
+    display:inline-flex; align-items:center; min-height:42px; padding:0 16px; border-radius:999px;
     border:1px solid var(--pn-gold); color:var(--pn-gold);
     font-family:var(--pn-head); font-size:13px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap; line-height:1;
     transition:background .2s ease, color .2s ease;
@@ -716,6 +718,7 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
 
     <div class="pn-hd__right">
       <a class="pn-hd__app" href="https://app.perfectnations.com/" target="_blank" rel="noopener">Join Perfect Nations</a>
+      <a class="pn-hd__signin" href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Sign in</a>
       <a class="pn-hd__cta" href="https://perfectnations.com/subscribe/">Subscribe free</a>
       <a class="pn-hd__cart" href="https://perfectnations.com/cart/" aria-label="Cart">
         <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 4h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h7.4a1.6 1.6 0 0 0 1.6-1.2L19.6 8H6.1"/><circle cx="9.6" cy="19" r="1.15"/><circle cx="16.4" cy="19" r="1.15"/></svg>
@@ -916,6 +919,7 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
       ['About', '/about/', 'about mission vision founder president ceo preeti sinha logo story'],
       ['For Funders', '/for-funders/', 'funders funder investors investor impact pipeline deal pipeline development banks foundations climate funds blended finance'],
       ['Contact', '/contact/', 'contact conversation partner invest enquiry email'],
+      ['Sign in', 'https://app.perfectnations.com/sign-in', 'sign in signin log in login account member my account password'],
       ['Join Perfect Nations', 'https://app.perfectnations.com/', 'community app members join sign in sign up connect people messages posts deals discussion co-designer membership account login'],
       ['Deal Database', 'https://app.perfectnations.com/', 'deal database every deal all deals search deals register registers impact bonds outcome bonds social impact bonds ifc dfc private capital investments'],
       ['Events', '/events/', 'events event roundtable roundtables convening convenings webinar meeting nation week co-designer circle speakers calendar online video'],
