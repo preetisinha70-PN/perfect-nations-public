@@ -1,10 +1,13 @@
 <!-- ===========================================================================
-PERFECT NATIONS - STATE OF NATIONS - v13.25 - built 2026-12-31 - ONE FILE, LIVE DATA
+PERFECT NATIONS - STATE OF NATIONS - v13.26 - built 2026-12-31 - ONE FILE, LIVE DATA
 perfectnations.com/state-of-nations/. Root id pn-son (manifest key pn-son): the Perfect Nations Live
 Pages plugin serves this file in place of the code pasted in the page's one Custom HTML widget.
 BUILT, never edited by hand: edit src/state-of-nations.html, then run
 python3 tools/build_state_of_nations.py. Kept by the State of Nations Steward (the page) and the
 Correspondent (the data: data/state-of-nations.json, data/solutions-by-nation.json).
+v13.26 (30 Dec 2026, Preeti Sinha, President and CEO: "the correspondent found new deals but it does not show on state
+  of nations and app"): a page left open reads the wire again when the reader comes back to it, so new deals appear
+  without a reload.
 v13.23 (30 Dec 2026, Preeti Sinha, President and CEO: "Yes", to the 15-minute refresh for State of Nations): the wire is
   read first from the deal database's own file (public.site_files, name wire, renewed every 10 minutes just after the
   database takes in main); then site/wire.json on GitHub, whose schedule can lag by hours; then the file in data/.
@@ -2541,7 +2544,28 @@ html.pn-son-lock,html.pn-son-lock body{ overflow:hidden; }
     .then(function (d) { try { useFeed(d); } catch (e) { warn('live record not used:', e); } })
     .catch(function (e) { warn('live record not read; the page shows its own copy:', e); })
     .then(function () { return postsP; })
-    .then(function (posts) { if (posts) { mergePosts(posts); } ticker(); deepLink(); });
+    .then(function (posts) { if (posts) { mergePosts(posts); } ticker(); deepLink(); readAt = Date.now(); });
   ticker();
+
+  /* v13.26: a page left open keeps up. Back on the page after two minutes, the wire is read again; only when it holds a
+     deal that the page does not show are the lists drawn again. Never while a Deal Note is open or a search is typed. */
+  var readAt = 0;
+  function freshen() {
+    if (document.hidden || !readAt || Date.now() - readAt < 120000 || !WIRE) { return; }
+    if ((rd && !rd.hidden) || (wq && wq.value) || root.querySelector('.is-open')) { return; }
+    var was = readAt; readAt = Date.now();
+    dbWire().catch(function () { return getJSON(feedsOf('data-wire'), 0); }).then(function (w) {
+      if (!w || w.page !== 'wire' || !w.wire || w.wire.length < 100) { throw new Error('wire not whole'); }
+      var have = {}; WIRE.forEach(function (x) { have[wKey(x)] = 1; });
+      if (!w.wire.some(function (x) { return x && isDate(x.date) && x.title && !have[wKey(x)]; })) { return null; }
+      return getJSON(feedsOf('data-feed'), 0).then(function (d) {
+        if ((rd && !rd.hidden) || (wq && wq.value)) { readAt = was; return null; }
+        d.wire = w.wire; useFeed(d);
+        return postsP.then(function (posts) { if (posts) { mergePosts(posts); } ticker(); });
+      });
+    }).catch(function (e) { readAt = was; warn('newer deals not read:', e); });
+  }
+  document.addEventListener('visibilitychange', freshen);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { freshen(); } });
 })();
 //--></script>
