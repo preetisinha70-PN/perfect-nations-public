@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - COURSES (/courses/) - v2.0 - 2026-12-30
+PERFECT NATIONS - COURSES (/courses/) - v2.0 - 2026-12-31
 v2.0 (Preeti Sinha, President and CEO, 30 Dec 2026, of v1.1: "It was only the last design update for the website page
   that was badly done"): redesigned. The boxes, the pills and fourteen of the fifteen gold buttons are gone: the courses
   are one ruled list, a row opens its outline; ruled columns for the steps and for institutions; no small capitals. Every
@@ -13,7 +13,7 @@ v1.0 (Preeti Sinha, President and CEO, 19 Dec 2026: "Courses should also be avai
   and its status; places are requested, reserved and paid for in the app (app.perfectnations.com/course/<id>), where
   discount codes and places for institutions already work.
 Bands: the opening (Earthrise) with the flagship course and the BASE standards; the courses, by track (ivory); how a place
-  works (paper); for institutions (Earthrise); the teacher and the AI notice (ivory), at the foot, not the top ("In the
+  works (paper); for institutions (Earthrise); the teacher and the note on the lessons (ivory), at the foot, not the top ("In the
   courses take out my profile on the top as the teacher", 19 Dec 2026). The terms, under the prices, are hers (19 Dec 2026): educational and professional development
   courses, no job, certificate or qualification, for education only and not investment advice.
 Data: built from data/courses.json (the public outline: no transcript, quiz or material) by tools/build_courses.py, so
@@ -239,7 +239,7 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
   <section class="pnco-band" id="pnco-all" aria-labelledby="pnco-h2a">
     <div class="pnco-in">
       <h2 class="pnco-h2" id="pnco-h2a">Every outline, open to all.</h2>
-      <p class="pnco-lead" id="pncoOpen">One course is open now; the others are being written, one at a time. Reserve a place in any of them today.</p>
+      <p class="pnco-lead" id="pncoOpen">Every course is open. Start the first lesson of any course free.</p>
       <div class="pnco-tabs" id="pncoTabs" role="group" aria-label="Show the courses of one track">
           <button type="button" class="pnco-tab" data-track="all" aria-pressed="true">All <i>15</i></button>
           <button type="button" class="pnco-tab" data-track="foundations" aria-pressed="false">Foundations <i>3</i></button>
@@ -247,8 +247,8 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
           <button type="button" class="pnco-tab" data-track="institutions" aria-pressed="false">For institutions <i>4</i></button>
       </div>
       <div class="pnco-list" id="pncoList">
-        <article class="pnco-c" id="course-making-capital-do-good" data-track="foundations">
-          <details class="pnco-out"><summary><span class="pnco-c__n">1</span><span class="pnco-c__w"><h3 class="pnco-c__t">Making Capital Do Good: The Foundations</h3><span class="pnco-c__s">How capital reaches schools, clinics, power and water</span></span><span class="pnco-c__m">Introductory &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-making-capital-do-good" data-track="foundations">
+          <details class="pnco-out"><summary><span class="pnco-c__n">1</span><span class="pnco-c__w"><h3 class="pnco-c__t">Making Capital Do Good: The Foundations</h3><span class="pnco-c__s">How capital reaches schools, clinics, power and water</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Introductory &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">Where the money for schools, clinics, power and water comes from, who lends it, on what terms, and why so much of it arrives late or never arrives at all.</p>
               <ol class="pnco-ls">
@@ -267,10 +267,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/making-capital-do-good" target="_blank" rel="noopener" aria-label="Reserve a place: Making Capital Do Good: The Foundations">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/making-capital-do-good" target="_blank" rel="noopener" aria-label="Take a place: Making Capital Do Good: The Foundations">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-impact-investing" data-track="foundations">
-          <details class="pnco-out"><summary><span class="pnco-c__n">2</span><span class="pnco-c__w"><h3 class="pnco-c__t">Impact Investing</h3><span class="pnco-c__s">From grants to investments</span></span><span class="pnco-c__m">Introductory &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-impact-investing" data-track="foundations">
+          <details class="pnco-out"><summary><span class="pnco-c__n">2</span><span class="pnco-c__w"><h3 class="pnco-c__t">Impact Investing</h3><span class="pnco-c__s">From grants to investments</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Introductory &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;195</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How investors seek a financial return and a measured social or environmental result at the same time, and what separates impact investing from philanthropy and from ordinary investing.</p>
               <ol class="pnco-ls">
@@ -289,7 +289,7 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/impact-investing" target="_blank" rel="noopener" aria-label="Reserve a place: Impact Investing">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/impact-investing" target="_blank" rel="noopener" aria-label="Take a place: Impact Investing">Take<span>&nbsp;a place</span></a>
         </article>
         <article class="pnco-c pnco-c--open" id="course-innovative-instruments" data-track="foundations">
           <details class="pnco-out"><summary><span class="pnco-c__n">3</span><span class="pnco-c__w"><h3 class="pnco-c__t">Innovative Development Finance Instruments</h3><span class="pnco-c__s">The flagship course of Making Capital Do Good</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 9 lessons &middot; 50 minutes &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
@@ -316,8 +316,8 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
           </details>
           <a class="pnco-go" href="https://app.perfectnations.com/course/innovative-instruments" target="_blank" rel="noopener" aria-label="Take a place: Innovative Development Finance Instruments">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-outcome-bonds" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">4</span><span class="pnco-c__w"><h3 class="pnco-c__t">Outcome Bonds</h3><span class="pnco-c__s">Paying for results</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-outcome-bonds" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">4</span><span class="pnco-c__w"><h3 class="pnco-c__t">Outcome Bonds</h3><span class="pnco-c__s">Paying for results</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">Impact bonds, outcomes funds and the World Bank&#8217;s outcome bonds: how to price an outcome, verify it, and share the risk between investors and funders.</p>
               <ol class="pnco-ls">
@@ -336,10 +336,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/outcome-bonds" target="_blank" rel="noopener" aria-label="Reserve a place: Outcome Bonds">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/outcome-bonds" target="_blank" rel="noopener" aria-label="Take a place: Outcome Bonds">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-labelled-bonds" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">5</span><span class="pnco-c__w"><h3 class="pnco-c__t">Green, Social, Sustainability and Sustainability-Linked Bonds</h3><span class="pnco-c__s">The labelled bond market</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-labelled-bonds" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">5</span><span class="pnco-c__w"><h3 class="pnco-c__t">Green, Social, Sustainability and Sustainability-Linked Bonds</h3><span class="pnco-c__s">The labelled bond market</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How issuers label bonds for their use of proceeds or tie them to sustainability targets, how investors judge them, and how a nation or bank builds a framework.</p>
               <ol class="pnco-ls">
@@ -358,10 +358,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/labelled-bonds" target="_blank" rel="noopener" aria-label="Reserve a place: Green, Social, Sustainability and Sustainability-Linked Bonds">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/labelled-bonds" target="_blank" rel="noopener" aria-label="Take a place: Green, Social, Sustainability and Sustainability-Linked Bonds">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-blended-finance" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">6</span><span class="pnco-c__w"><h3 class="pnco-c__t">Blended Finance</h3><span class="pnco-c__s">Structuring catalytic capital</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-blended-finance" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">6</span><span class="pnco-c__w"><h3 class="pnco-c__t">Blended Finance</h3><span class="pnco-c__s">Structuring catalytic capital</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Advanced &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How public and philanthropic capital takes the risks private investors will not, so that far more private capital can follow.</p>
               <ol class="pnco-ls">
@@ -380,10 +380,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/blended-finance" target="_blank" rel="noopener" aria-label="Reserve a place: Blended Finance">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/blended-finance" target="_blank" rel="noopener" aria-label="Take a place: Blended Finance">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-guarantees" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">7</span><span class="pnco-c__w"><h3 class="pnco-c__t">Guarantees and Risk Sharing</h3><span class="pnco-c__s">How a promise multiplies capital</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-guarantees" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">7</span><span class="pnco-c__w"><h3 class="pnco-c__t">Guarantees and Risk Sharing</h3><span class="pnco-c__s">How a promise multiplies capital</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Advanced &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">Partial credit and partial risk guarantees, political risk insurance, portfolio guarantees and currency protection: the tools that let lenders lend where they otherwise would not.</p>
               <ol class="pnco-ls">
@@ -402,10 +402,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/guarantees" target="_blank" rel="noopener" aria-label="Reserve a place: Guarantees and Risk Sharing">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/guarantees" target="_blank" rel="noopener" aria-label="Take a place: Guarantees and Risk Sharing">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-debt-swaps" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">8</span><span class="pnco-c__w"><h3 class="pnco-c__t">Debt Swaps for Nature, Climate and Education</h3><span class="pnco-c__s">Turning debt service into investment</span></span><span class="pnco-c__m">Advanced &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-debt-swaps" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">8</span><span class="pnco-c__w"><h3 class="pnco-c__t">Debt Swaps for Nature, Climate and Education</h3><span class="pnco-c__s">Turning debt service into investment</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Advanced &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How a nation can buy back or refinance debt on better terms and commit the savings to nature, climate or schooling.</p>
               <ol class="pnco-ls">
@@ -424,10 +424,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/debt-swaps" target="_blank" rel="noopener" aria-label="Reserve a place: Debt Swaps for Nature, Climate and Education">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/debt-swaps" target="_blank" rel="noopener" aria-label="Take a place: Debt Swaps for Nature, Climate and Education">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-front-loading" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">9</span><span class="pnco-c__w"><h3 class="pnco-c__t">Front-Loading Finance</h3><span class="pnco-c__s">Vaccine bonds and education guarantees</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-front-loading" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">9</span><span class="pnco-c__w"><h3 class="pnco-c__t">Front-Loading Finance</h3><span class="pnco-c__s">Vaccine bonds and education guarantees</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How long-term donor commitments become money today: IFFIm&#8217;s vaccine bonds, IFFEd&#8217;s guarantees and advance commitments that pay for products before they exist.</p>
               <ol class="pnco-ls">
@@ -446,10 +446,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/front-loading" target="_blank" rel="noopener" aria-label="Reserve a place: Front-Loading Finance">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/front-loading" target="_blank" rel="noopener" aria-label="Take a place: Front-Loading Finance">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-learning-finance" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">10</span><span class="pnco-c__w"><h3 class="pnco-c__t">Financing Learning and Early Childhood</h3><span class="pnco-c__s">Capital for children</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-learning-finance" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">10</span><span class="pnco-c__w"><h3 class="pnco-c__t">Financing Learning and Early Childhood</h3><span class="pnco-c__s">Capital for children</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">The instruments that finance schools, learning and the earliest years of life, and how a foundation can put its money where children learn most.</p>
               <ol class="pnco-ls">
@@ -468,10 +468,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/learning-finance" target="_blank" rel="noopener" aria-label="Reserve a place: Financing Learning and Early Childhood">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/learning-finance" target="_blank" rel="noopener" aria-label="Take a place: Financing Learning and Early Childhood">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-climate-livelihoods" data-track="instruments">
-          <details class="pnco-out"><summary><span class="pnco-c__n">11</span><span class="pnco-c__w"><h3 class="pnco-c__t">Climate Finance for Livelihoods and Resilience</h3><span class="pnco-c__s">Climate money that reaches people</span></span><span class="pnco-c__m">Intermediate &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-climate-livelihoods" data-track="instruments">
+          <details class="pnco-out"><summary><span class="pnco-c__n">11</span><span class="pnco-c__w"><h3 class="pnco-c__t">Climate Finance for Livelihoods and Resilience</h3><span class="pnco-c__s">Climate money that reaches people</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Intermediate &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;295</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">How climate finance can create work and protect incomes: clean energy access, carbon markets under the Paris Agreement, outcome bonds and climate insurance.</p>
               <ol class="pnco-ls">
@@ -490,10 +490,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/climate-livelihoods" target="_blank" rel="noopener" aria-label="Reserve a place: Climate Finance for Livelihoods and Resilience">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/climate-livelihoods" target="_blank" rel="noopener" aria-label="Take a place: Climate Finance for Livelihoods and Resilience">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-foundation-playbook" data-track="institutions">
-          <details class="pnco-out"><summary><span class="pnco-c__n">12</span><span class="pnco-c__w"><h3 class="pnco-c__t">From Philanthropy to Impact Investing</h3><span class="pnco-c__s">A foundation&#8217;s playbook</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-foundation-playbook" data-track="institutions">
+          <details class="pnco-out"><summary><span class="pnco-c__n">12</span><span class="pnco-c__w"><h3 class="pnco-c__t">From Philanthropy to Impact Investing</h3><span class="pnco-c__s">A foundation&#8217;s playbook</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Executive &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">For foundations moving part of their endowment and grants into impact investing: the tools, the governance and a three-year plan.</p>
               <ol class="pnco-ls">
@@ -512,10 +512,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/foundation-playbook" target="_blank" rel="noopener" aria-label="Reserve a place: From Philanthropy to Impact Investing">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/foundation-playbook" target="_blank" rel="noopener" aria-label="Take a place: From Philanthropy to Impact Investing">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-launch-instrument" data-track="institutions">
-          <details class="pnco-out"><summary><span class="pnco-c__n">13</span><span class="pnco-c__w"><h3 class="pnco-c__t">Launching an Innovative Instrument</h3><span class="pnco-c__s">From idea to market</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-launch-instrument" data-track="institutions">
+          <details class="pnco-out"><summary><span class="pnco-c__n">13</span><span class="pnco-c__w"><h3 class="pnco-c__t">Launching an Innovative Instrument</h3><span class="pnco-c__s">From idea to market</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Executive &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">For banks and issuers: how an idea becomes a term sheet, a rated and documented bond or loan, an order book and a track record.</p>
               <ol class="pnco-ls">
@@ -534,10 +534,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/launch-instrument" target="_blank" rel="noopener" aria-label="Reserve a place: Launching an Innovative Instrument">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/launch-instrument" target="_blank" rel="noopener" aria-label="Take a place: Launching an Innovative Instrument">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-resource-mobilization" data-track="institutions">
-          <details class="pnco-out"><summary><span class="pnco-c__n">14</span><span class="pnco-c__w"><h3 class="pnco-c__t">Resource Mobilization for Development Institutions</h3><span class="pnco-c__s">Raising capital for the public good</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-resource-mobilization" data-track="institutions">
+          <details class="pnco-out"><summary><span class="pnco-c__n">14</span><span class="pnco-c__w"><h3 class="pnco-c__t">Resource Mobilization for Development Institutions</h3><span class="pnco-c__s">Raising capital for the public good</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Executive &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">From Preeti Sinha&#8217;s years as Chief Resource Mobilization Officer of the African Development Bank: how development institutions raise funds from governments, foundations and markets.</p>
               <ol class="pnco-ls">
@@ -556,10 +556,10 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/resource-mobilization" target="_blank" rel="noopener" aria-label="Reserve a place: Resource Mobilization for Development Institutions">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/resource-mobilization" target="_blank" rel="noopener" aria-label="Take a place: Resource Mobilization for Development Institutions">Take<span>&nbsp;a place</span></a>
         </article>
-        <article class="pnco-c" id="course-capital-architecture" data-track="institutions">
-          <details class="pnco-out"><summary><span class="pnco-c__n">15</span><span class="pnco-c__w"><h3 class="pnco-c__t">Designing a Nation&#8217;s Capital Architecture</h3><span class="pnco-c__s">The Perfect Nations method</span></span><span class="pnco-c__m">Executive &middot; 6 lessons &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
+        <article class="pnco-c pnco-c--open" id="course-capital-architecture" data-track="institutions">
+          <details class="pnco-out"><summary><span class="pnco-c__n">15</span><span class="pnco-c__w"><h3 class="pnco-c__t">Designing a Nation&#8217;s Capital Architecture</h3><span class="pnco-c__s">The Perfect Nations method</span></span><span class="pnco-c__m"><span class="pnco-tag">Open now</span> &middot; Executive &middot; 6 lessons &middot; first lesson free &middot; <b>Outline</b></span><span class="pnco-c__p">US$&nbsp;395</span></summary>
             <div class="pnco-in2">
               <p class="pnco-c__d">The capstone: price the BASE standards for every citizen, read a nation&#8217;s asset ledger, find the weakest link, and match each gap to the instrument and institution that closes it.</p>
               <ol class="pnco-ls">
@@ -578,7 +578,7 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
               </div>
             </div>
           </details>
-          <a class="pnco-go" href="https://app.perfectnations.com/course/capital-architecture" target="_blank" rel="noopener" aria-label="Reserve a place: Designing a Nation&#8217;s Capital Architecture">Reserve<span>&nbsp;a place</span></a>
+          <a class="pnco-go" href="https://app.perfectnations.com/course/capital-architecture" target="_blank" rel="noopener" aria-label="Take a place: Designing a Nation&#8217;s Capital Architecture">Take<span>&nbsp;a place</span></a>
         </article>
       </div>
       <p class="pnco-terms">Prices are for one place. Educational and professional development courses. They do not lead to a job, a certificate or a qualification. For education only, not investment advice.</p>
@@ -622,7 +622,7 @@ Served live from GitHub (pages/courses.html) by the Perfect Nations Live Pages p
         <p class="pnco-me__r">President and CEO, Perfect Nations</p>
         <p class="pnco-me__b">Preeti Sinha is a development banker and the President and CEO of Perfect Nations. She has been Executive Secretary and Head of Agency of the UN Capital Development Fund (UNCDF) in New York, President and CEO of FFD Financing for Development in Geneva, and Chief Resource Mobilization Officer of the African Development Bank, after several years in investment banks and multilateral development banks: J.P. Morgan, Lehman Brothers, Rabobank and the World Bank.</p>
       </div>
-      <p class="pnco-fine">Preeti Sinha teaches each lesson through an AI-generated video likeness of herself, from scripts she has approved.</p>
+      <p class="pnco-fine">The lessons were approved by Preeti Sinha. Videos narrated by Preeti Sinha are being recorded.</p>
     </div>
   </section>
 </div>
