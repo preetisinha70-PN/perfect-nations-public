@@ -1,7 +1,7 @@
 {
  "nation": "Panama",
  "page_version": "1.0",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "steward": {
   "name": "Ana Lucía Pinzón",
   "role": "Nation Steward of Panama"
@@ -146,6 +146,68 @@
    },
    {
     "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Panamericana Oeste rehabilitation, Vías del Istmo concession",
+    "detail": "approved 15 December 2026 (IDB Invest project 16465-01) · disclosed 6 November 2026 · investment type: loan and guarantee · syndicated amount USD $ 200,000,000 · borrower Vías del Istmo, S.A., a special purpose vehicle incorporated in Panama by Promotora y Desarrolladora Mexicana de Infraestructura, S.A. de C.V., Calzada Construcciones, S.A. de C.V. and Ingeniería Estrella, S.A. · 20-year concession term",
+    "amount": "USD $ 351,000,000",
+    "money": true,
+    "note": "Not yet signed on the IDB Invest page. Financing amount as IDB Invest writes it; the page gives no loan tenor and does not name the syndicate banks",
+    "text": "IDB Invest financing, a loan and a guarantee, for the rehabilitation of the Panamericana Oeste under a 20-year concession held by Vías del Istmo. Roads carry the goods and workers on which the livelihood standard depends.",
+    "by": [
+     "IDB Invest"
+    ],
+    "url": "https://idbinvest.org/en/projects/panamericana-oeste-rehabilitation-project-panama"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sanitation programme for Panama City, Arraiján and La Chorrera",
+    "detail": "IDB · contract signed 26 November 2026 · approved 2 September 2026 · 6181/OC-PN · 18 years, 6.5 years’ grace, SOFR-based rate · first operation of a $210M Conditional Credit Line for Investment Projects",
+    "amount": "$95M",
+    "money": true,
+    "note": "About 310,000 people to gain access to sanitation; total programme cost $267.4M",
+    "text": "An IDB loan to rehabilitate the Amador sewerage system, build the Caimito wastewater treatment plant, continue the Matansillo River main interceptor and train the Panama Sanitation Program Coordinating Unit. It also supports Panama’s Sustainable Financing Framework, and it serves the water and shelter standards.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/es/proyecto/PN-L1194"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Program to Support a Fair, Clean and Sustainable Energy Transition II",
+    "detail": "IDB · approved 11 November 2026 · 6229/OC-PN · Ordinary Capital, Flexible Financing Facility",
+    "amount": "$300M",
+    "money": true,
+    "note": "In implementation on the IDB page; no country counterpart financing listed",
+    "text": "An IDB loan to support sustainable, low-emission and inclusive development in Panama. Its two aims are a more resilient and reliable energy sector and wider access to electricity. It serves the energy standard.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/es/proyecto/PN-L1190"
+   },
+   {
+    "cat": "regional",
+    "status": "Provided",
+    "tone": "active",
+    "name": "Global Bank A/B loan for small businesses and affordable housing, with IDB Invest",
+    "detail": "IDB Invest · announced 4 November 2026 · structured secured A/B loan to Global Bank Corporation · A loan of up to $75M from IDB Invest · B loan of up to $100M through BBVA · five years, one year’s grace",
+    "amount": "$175M",
+    "money": true,
+    "note": "Credit for micro, small and medium-sized enterprises, including those led by women, and mortgages under the Preferential Interest Rate Program",
+    "text": "IDB Invest financing of up to $175 million to Global Bank Corporation, a Panamanian bank, to expand credit to micro, small and medium-sized enterprises, including those owned and led by women, and to originate mortgages under Panama’s Preferential Interest Rate Program. It serves the livelihood and shelter standards.",
+    "by": [
+     "IDB Invest",
+     "BBVA",
+     "Global Bank Corporation"
+    ],
+    "url": "https://idbinvest.org/en/news-media/idb-invest-provides-175-million-global-bank-expand-financing-msmes-and-affordable-housing"
+   },
+   {
+    "cat": "regional",
     "status": "Signed",
     "tone": "active",
     "name": "A/B loan to Banco Nacional de Panamá for agriculture and SMEs in rural areas",
@@ -164,21 +226,6 @@
     "cat": "regional",
     "status": "Approved",
     "tone": "active",
-    "name": "Sanitation programme for Panama City, Arraiján and La Chorrera",
-    "detail": "IDB · investment loan approved by the Board, reported 4 September 2026 · 18 years, 6.5 years’ grace, SOFR-based rate · first operation of a $210M Conditional Credit Line for Investment Projects",
-    "amount": "$95M",
-    "money": true,
-    "note": "About 310,000 people to gain access to sanitation",
-    "text": "An IDB loan to rehabilitate the Amador sewerage system, build the Caimito wastewater treatment plant, continue the Matansillo River main interceptor and train the Panama Sanitation Program Coordinating Unit. It also supports Panama’s Sustainable Financing Framework, and it serves the water and shelter standards.",
-    "by": [
-     "Inter-American Development Bank"
-    ],
-    "url": "https://www.iadb.org/en/news/new-idb-program-strengthen-sanitation-and-protect-water-resources-panama"
-   },
-   {
-    "cat": "regional",
-    "status": "Approved",
-    "tone": "active",
     "name": "Support Program for Efficiency and Equity in Panama’s Health System",
     "detail": "IDB · approved 22 July 2026 · 6163/OC-PN · first operation of a credit line of up to $120M over 12 years · $10M national counterpart, $50M in all",
     "amount": "$40M",
@@ -189,6 +236,54 @@
      "Inter-American Development Bank"
     ],
     "url": "https://www.iadb.org/en/project/PN-L1195"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Howard I and Sabanitas II drinking water treatment plants, with IDB Invest",
+    "detail": "IDB Invest · approved 16 June 2026 · loan · sponsors Acciona Construcción S.A. and Acciona Agua S.A. · districts of Arraiján and Colón",
+    "amount": "$50M",
+    "money": true,
+    "note": "Disclosed 22 October 2025; not yet signed on the IDB Invest page",
+    "text": "An IDB Invest loan that supports the construction of two drinking water treatment plants, Howard I in the district of Arraiján and Sabanitas II in the district of Colón. It gives the builder the financial flexibility to finish on schedule. It serves the water standard.",
+    "by": [
+     "IDB Invest",
+     "Acciona"
+    ],
+    "url": "https://idbinvest.org/es/proyectos/facilidad-para-plantas-de-tratamiento-de-agua-potable-arraijan-y-sabanitas-panama"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Guarantee programme for drinking water in Panama City and Colón",
+    "detail": "IDB · approved 10 December 2025 · 6107/OC-PN · investment guarantee · first operation of a $900M Conditional Credit Line for Investment Projects",
+    "amount": "$250M",
+    "money": true,
+    "note": "80,500 people to have improved access to drinking water and 42,000 to gain new access",
+    "text": "An IDB guarantee of the payment obligations of the national water utility, IDAAN, under the contracts for the Arraiján and Sabanitas water treatment plants. It eases the financing of projects that bring drinking water to the metropolitan area of Panama City and to Colón. It serves the water standard.",
+    "by": [
+     "Inter-American Development Bank"
+    ],
+    "url": "https://www.iadb.org/en/project/PN-U0001"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Framework loan to Naturgy for Panama’s electricity distribution grids",
+    "detail": "European Investment Bank · signing announced 11 November 2025 · distribution companies EDEMET, S.A. and EDECHI, S.A. · guaranteed by CESCE, the Spanish export credit agency",
+    "amount": "$300M",
+    "money": true,
+    "note": "New connections include low-income households",
+    "text": "An EIB framework loan to Naturgy, through its two Panamanian distribution companies, to modernise and expand the electricity grid, connect new users and take in more renewable power. It serves the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "CESCE",
+     "Naturgy"
+    ],
+    "url": "https://www.eib.org/en/press/all/2025-447-el-bei-y-naturgy-firman-un-prestamo-de-300-millones-de-dolares-garantizado-por-cesce-para-modernizar-las-redes-electricas-de-panama"
    },
    {
     "cat": "regional",
@@ -204,6 +299,22 @@
      "Inter-American Development Bank"
     ],
     "url": "https://www.iadb.org/en/project/PN-L1193"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Banistmo first senior sustainable bond, with IDB Invest",
+    "detail": "signed 11 September 2025 · approved 5 September 2025 (IDB Invest project 14893-01) · first senior sustainable bond issued by Banistmo S.A. · term of up to five years · IDB Invest lead investor, subscribing up to US$75 million",
+    "amount": "USD $ 75,000,000",
+    "money": true,
+    "note": "Amount as IDB Invest writes it, for its own subscription; status on the page: In implementation. The page gives neither the size of the whole issue nor its coupon or arranger",
+    "text": "IDB Invest leads the first senior sustainable bond of Banistmo, so that the bank can lend more to small and medium-sized enterprises led by women and grow its green portfolio. It serves the livelihood standard.",
+    "by": [
+     "IDB Invest",
+     "Banistmo"
+    ],
+    "url": "https://idbinvest.org/en/projects/banistmo-sa-panama-sustainable-bond-boost-social-and-green-investments-panama"
    },
    {
     "cat": "regional",
@@ -238,52 +349,21 @@
     "url": "https://international-partnerships.ec.europa.eu/policies/programming/projects/bringing-clean-energy-panamas-most-remote-communities_en"
    },
    {
-    "cat": "regional",
-    "status": "Announced",
-    "tone": "pipeline",
-    "name": "Panamericana Oeste rehabilitation, Vías del Istmo concession",
-    "detail": "disclosed by IDB Invest 6 November 2026 (project 16465-01) · status Proposed · investment type: loan and guarantee · syndicated amount USD $ 200,000,000 · borrower Vías del Istmo, S.A., a special purpose vehicle incorporated in Panama by Promotora y Desarrolladora Mexicana de Infraestructura, S.A. de C.V., Calzada Construcciones, S.A. de C.V. and Ingeniería Estrella, S.A. · 20-year concession term",
-    "amount": "USD $ 351,000,000",
-    "money": true,
-    "note": "IDB Invest gives a projected board date of 15 December 2026. Financing amount as IDB Invest writes it; the page gives no loan tenor and does not name the syndicate banks",
-    "text": "IDB Invest financing, a loan and a guarantee, for the rehabilitation of the Panamericana Oeste under a 20-year concession held by Vías del Istmo. Roads carry the goods and workers on which the livelihood standard depends.",
-    "by": [
-     "IDB Invest"
-    ],
-    "url": "https://idbinvest.org/en/projects/panamericana-oeste-rehabilitation-project-panama"
-   },
-   {
-    "cat": "regional",
-    "status": "Provided",
-    "tone": "active",
-    "name": "Global Bank A/B loan for small businesses and affordable housing, with IDB Invest",
-    "detail": "IDB Invest · announced 4 November 2026 · structured secured A/B loan to Global Bank Corporation · A loan of up to $75M from IDB Invest · B loan of up to $100M through BBVA · five years, one year’s grace",
-    "amount": "$175M",
-    "money": true,
-    "note": "Credit for micro, small and medium-sized enterprises, including those led by women, and mortgages under the Preferential Interest Rate Program",
-    "text": "IDB Invest financing of up to $175 million to Global Bank Corporation, a Panamanian bank, to expand credit to micro, small and medium-sized enterprises, including those owned and led by women, and to originate mortgages under Panama’s Preferential Interest Rate Program. It serves the livelihood and shelter standards.",
-    "by": [
-     "IDB Invest",
-     "BBVA",
-     "Global Bank Corporation"
-    ],
-    "url": "https://idbinvest.org/en/news-media/idb-invest-provides-175-million-global-bank-expand-financing-msmes-and-affordable-housing"
-   },
-   {
-    "cat": "regional",
+    "cat": "bilat",
     "status": "Signed",
     "tone": "active",
-    "name": "Banistmo first senior sustainable bond, with IDB Invest",
-    "detail": "signed 11 September 2025 · approved 5 September 2025 (IDB Invest project 14893-01) · first senior sustainable bond issued by Banistmo S.A. · term of up to five years · IDB Invest lead investor, subscribing up to US$75 million",
-    "amount": "USD $ 75,000,000",
+    "name": "Project finance for four Ecoener solar plants in Veraguas",
+    "detail": "FMO, with FinDev Canada as parallel lender · signing announced 9 December 2026 · senior secured project finance · about 48 MWp · Veraguas Province",
+    "amount": "$25M",
     "money": true,
-    "note": "Amount as IDB Invest writes it, for its own subscription; status on the page: In implementation. The page gives neither the size of the whole issue nor its coupon or arranger",
-    "text": "IDB Invest leads the first senior sustainable bond of Banistmo, so that the bank can lend more to small and medium-sized enterprises led by women and grow its green portfolio. It serves the livelihood standard.",
+    "note": "About 92 GWh of renewable electricity a year expected once the plants operate",
+    "text": "A project finance facility arranged by FMO, the Dutch development bank, with FinDev Canada providing half of the debt, for the development and construction of four solar plants by the Spanish group Ecoener. It serves the energy standard.",
     "by": [
-     "IDB Invest",
-     "Banistmo"
+     "FMO",
+     "FinDev Canada",
+     "Ecoener"
     ],
-    "url": "https://idbinvest.org/en/projects/banistmo-sa-panama-sustainable-bond-boost-social-and-green-investments-panama"
+    "url": "https://www.fmo.nl/news-detail/8e9def8d-5bc7-4768-b997-f003f98f5eb2/fmo-supports-ecoener-with-usd-25-million-in-financing-for-solar-projects-in-panama"
    }
   ],
   "landmarks": [
@@ -439,6 +519,13 @@
     "text": "The ACCIONA foundation’s Luz en Casa rural electrification programme, in Panama since 2018, has reached more than 37,000 people in more than 6,500 homes, small businesses and community centres across 384 communities of the Ngäbe-Buglé comarca where the grid does not guarantee a supply.",
     "source": "iAgua, 2026",
     "url": "https://www.iagua.es/noticias/acciona/acciona-org-rehabilita-y-lleva-servicios-basicos-a-un-centro-comunitario-en-panama"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Cocabo",
+    "text": "The Cooperativa de Servicios Múltiples Cacao Bocatoreña, a cacao cooperative in Bocas del Toro that sold 75 metric tons of cacao to buyers in Switzerland, Germany and France, a trade that benefits more than 1,500 families of rural and Indigenous producers.",
+    "source": "La Estrella de Panamá, 2026",
+    "url": "https://www.laestrella.com.pa/economia/cooperativa-de-bocas-del-toro-busca-duplicar-exportaciones-de-cacao-europeo-CE27018921"
    }
   ]
  },
@@ -594,7 +681,7 @@
  ],
  "dispatches": [],
  "checked": "2026-11-19T20:31Z",
- "reviewed": "2026-12-08T09:29Z",
+ "reviewed": "2026-12-31T08:32Z",
  "symbols": [
   {
    "kicker": "The national flag",
