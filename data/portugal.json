@@ -1,7 +1,7 @@
 {
  "nation": "Portugal",
  "page_version": "1.0",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "steward": {
   "name": "Inês Ferreira",
   "role": "Nation Steward of Portugal"
@@ -30,7 +30,7 @@
    {
     "value": "€21.9bn",
     "money": true,
-    "text": "Recovery and resilience plan: €21.905 billion, the final revised allocation, completed by the tenth and last payment request of 29 September 2026",
+    "text": "Recovery and resilience plan: €21.905 billion, the final revised allocation; the tenth and last payment, €4.672 billion, was received on 22 December 2026",
     "source": "Government of Portugal, 2026",
     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/-portugal-submete-10-e-ultimo-pedido-de-pagamento-a-comissao-europeia-prr-cumprido-a-100"
    },
@@ -42,11 +42,11 @@
     "url": "https://www.eib.org/en/press/all/2026-362-eib-group-celebrates-50-years-in-portugal-with-new-financing-for-key-national-investment-priorities"
    },
    {
-    "value": "€322.4bn",
+    "value": "€313.0bn",
     "money": true,
-    "text": "Total direct debt of the State at 30 June 2026, from €315.2 billion at 31 December 2025",
-    "source": "IGCP, July 2026",
-    "url": "https://www.igcp.pt/sites/default/files/2026-07/BM_jul26.pdf"
+    "text": "Total direct debt of the State at 30 November 2026, from €315.2 billion at 31 December 2025",
+    "source": "IGCP, December 2026",
+    "url": "https://www.igcp.pt/sites/default/files/2026-12/BM_dez26.pdf"
    },
    {
     "value": "89.7%",
@@ -68,6 +68,85 @@
     "cat": "regional",
     "status": "Signed",
     "tone": "active",
+    "name": "Storm Kristin public infrastructure loan",
+    "detail": "European Investment Bank · EIB release 30 December 2026 · Municipalities and other public entities in mainland Portugal",
+    "amount": "€250M",
+    "money": true,
+    "note": "Part of an EIB package of about €1 billion after the extreme weather of early 2026",
+    "text": "A loan to the Portuguese Republic to repair, rebuild and modernise public infrastructure damaged by Storm Kristin and the extreme weather that followed. It covers roads, water supply and wastewater networks, energy, schools and healthcare centres, so it bears on the water, shelter, energy, education and health standards.",
+    "by": [
+     "European Investment Bank",
+     "Republic of Portugal"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-538-eib-sign-eur250-million-loan-with-the-portuguese-republic-to-support-the-reconstruction-and-climate-adaptation-of-infrastructures-affected-by-storm-kristin"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Iberdrola green electrification financing",
+    "detail": "European Investment Bank · EIB release 23 December 2026 · First €100 million tranche signed · Spain, Italy and Portugal",
+    "amount": "€310M",
+    "money": true,
+    "note": "Up to €310 million for three nations; the EIB states no separate amount for Portugal",
+    "text": "Green financing for Iberdrola projects that run through 2031: solar installations for businesses and shared solar communities, public charging points for electric vehicles, shore-side power in ports and electric heat for industry. It is aimed at the energy standard.",
+    "by": [
+     "European Investment Bank",
+     "Iberdrola"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal"
+   },
+   {
+    "cat": "regional",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "Recovery and resilience plan",
+    "detail": "European Union · Final revised allocation · Tenth and last payment received 22 December 2026",
+    "amount": "€21.905bn",
+    "money": true,
+    "note": "Tenth and last payment: €4,672 million; the final payments to beneficiaries follow from early 2027",
+    "text": "EU funding, in grants and loans, for agreed reforms and investments. On 22 December 2026 Portugal received the tenth and last payment, €4,672 million, and the Government reports that all 379 milestones and targets of the plan were met.",
+    "by": [
+     "European Union"
+    ],
+    "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/prr-portugal-recebe-47-mil-milhoes-de-euros-do-10-pedido-de-pagamento-e-completa-com-sucesso-o-programa"
+   },
+   {
+    "cat": "regional",
+    "status": "Announced",
+    "tone": "active",
+    "name": "Supply chain finance guarantee",
+    "detail": "European Investment Bank · EIB release 17 December 2026 · Guarantee to Caixa Geral de Depósitos",
+    "amount": "€150M",
+    "money": true,
+    "note": "Up to €150 million; expected to unlock €420 million of financing by Caixa Geral de Depósitos",
+    "text": "A guarantee that shares part of the credit risk on eligible buyers, so that small and medium-sized suppliers in Portugal can be paid earlier for goods and services delivered. The EIB calls it its first guarantee in Portugal dedicated to supply chains. It is aimed at the livelihood standard.",
+    "by": [
+     "European Investment Bank",
+     "Caixa Geral de Depósitos"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-519-eib-and-caixa-geral-de-depositos-unlock-eur420-million-to-support-portuguese-smes-in-supply-chains"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Storm Kristin loan for small and mid-sized firms",
+    "detail": "European Investment Bank · EIB release 16 December 2026 · First €250 million tranche signed · Through Banco Português de Fomento",
+    "amount": "€500M",
+    "money": true,
+    "note": "Up to €500 million, of which €250 million is signed",
+    "text": "A loan to Banco Português de Fomento, which channels it to small and medium-sized enterprises and mid-caps affected by the extreme weather of the first quarter of 2026, for reconstruction investment and working capital. It is aimed at the livelihood standard.",
+    "by": [
+     "European Investment Bank",
+     "Banco Português de Fomento"
+    ],
+    "url": "https://www.eib.org/en/press/all/2026-515-eib-and-bpf-to-strengthen-support-for-portuguese-smes-and-midcaps-affected-by-storm-kristin-with-up-to-eur-500-million-in-long-term-financing"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
     "name": "IFRRU 2030 rental housing line",
     "detail": "European Investment Bank · Signed 3 November 2026 · EIB release 4 November 2026 · Build-to-Rent and Renovate-to-Rent",
     "amount": "€300M",
@@ -79,37 +158,6 @@
      "Government of Portugal"
     ],
     "url": "https://www.eib.org/en/press/all/2026-365-eib-provides-eur300-million-through-ifrru-2030-to-bring-more-housing-onto-the-portuguese-market"
-   },
-   {
-    "cat": "regional",
-    "status": "Announced",
-    "tone": "active",
-    "name": "Extreme weather recovery package",
-    "detail": "European Investment Bank Group · Announced 27 October 2026 · Expected by the end of 2026",
-    "amount": "€750M",
-    "money": true,
-    "note": "€250 million to the Republic; €500 million to Banco Português de Fomento",
-    "text": "Financing for the Republic to rebuild municipal infrastructure damaged by extreme weather, and a loan to Banco Português de Fomento for reconstruction by small and mid-sized firms.",
-    "by": [
-     "European Investment Bank",
-     "Banco Português de Fomento"
-    ],
-    "url": "https://www.eib.org/en/press/all/2026-362-eib-group-celebrates-50-years-in-portugal-with-new-financing-for-key-national-investment-priorities"
-   },
-   {
-    "cat": "regional",
-    "status": "Approved",
-    "tone": "active",
-    "name": "Recovery and resilience plan",
-    "detail": "European Union · Final revised allocation · Tenth and last payment request submitted 29 September 2026 · Preliminary positive assessment by the Commission 20 November 2026",
-    "amount": "€21.905bn",
-    "money": true,
-    "note": "Tenth and last request: €4,672 million, net of advances; sent on 20 November 2026 to the Economic and Financial Committee, which has four weeks to give its opinion",
-    "text": "EU funding, in grants and loans, for agreed reforms and investments. On 20 November 2026 the European Commission gave a preliminary positive assessment of the tenth and last payment request, which, the Government reports, confirms all 379 milestones and targets of the plan as met and opens the way to a disbursement of €4,672 million.",
-    "by": [
-     "European Union"
-    ],
-    "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/bruxelas-da-avaliacao-positiva-ao-10-e-ultimo-pedido-de-pagamento-do-prr"
    },
    {
     "cat": "regional",
@@ -331,6 +379,13 @@
     "text": "A social take-away in Cascais, open to the public since 2012, that funds meals at a symbolic price for families in financial hardship from the profit on meals sold to the public, with kitchen, pastry and counter service in Alcabideche.",
     "source": "Cascais Municipality, 2026",
     "url": "https://jovem.cascais.pt/sites/default/files/inline-files/Normas_Verao2026_CulturaSocial_1.pdf"
+   },
+   {
+    "standard": "Food",
+    "name": "Fruta Feia",
+    "text": "A non-profit consumer cooperative that buys fruit and vegetables that farmers cannot sell because of their size or shape and sells them in boxes to its members; its site counts 407 producers, 12,832 consumers and 21 delivery points in the Lisbon and Porto areas, and 8,861 tonnes of waste avoided.",
+    "source": "Fruta Feia, 2026",
+    "url": "https://frutafeia.pt/"
    }
   ]
  },
@@ -478,7 +533,7 @@
  ],
  "dispatches": [],
  "checked": "2026-12-26T04:38Z",
- "reviewed": "2026-12-08T09:59Z",
+ "reviewed": "2026-12-31T08:37Z",
  "symbols": [
   {
    "kicker": "The national flag",
