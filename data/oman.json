@@ -1,7 +1,7 @@
 {
  "nation": "Oman",
  "page_version": "1.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "steward": {
   "name": "Aisha Al-Balushi",
   "role": "Nation Steward of Oman"
@@ -113,6 +113,134 @@
     "url": "https://www.mof.gov.om/downloadnew.aspx?id=Hp0IT+"
    },
    {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Neyabat Lima Flood Protection Scheme",
+    "detail": "OPEC Fund · public sector project loan · approved 30 October 2026 · Ministry of Agriculture, Fisheries and Water Resources · co-financed by the Government of Oman",
+    "amount": "$65M",
+    "money": true,
+    "note": "Total project cost of US$75 million; no signing date is shown on the project page",
+    "text": "An OPEC Fund loan for flood protection at Lima, in Musandam Governorate, which the lender reports will protect 2,500 residents. It serves the shelter and water standards.",
+    "by": [
+     "OPEC Fund",
+     "Government of Oman"
+    ],
+    "url": "https://opecfund.org/where-we-work/list/neyabat-lima-flood-protection-scheme"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Preparation of the Lima Dam Project",
+    "detail": "OPEC Fund · grant · approved 12 June 2026 · signed 9 September 2026 · water and sanitation",
+    "amount": "$0.2M",
+    "money": true,
+    "note": "The grant pays for technical, economic, and environmental and social specialists",
+    "text": "A project preparation grant of US$200,000 for a dam at Lima, administered by the OPEC Fund. It pays for the studies that come before construction, and serves the water and shelter standards.",
+    "by": [
+     "OPEC Fund",
+     "Government of Oman"
+    ],
+    "url": "https://opecfund.org/where-we-work/list/preparation-of-the-lima-dam-project"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "United Solar Polysilicon plant, Sohar",
+    "detail": "OPEC Fund · private sector debt · approved 17 September 2025 · signed 16 January 2026 · co-financier IFC",
+    "amount": "$50M",
+    "money": true,
+    "note": "The share of the OPEC Fund only; IFC describes a plant worth US$1.6 billion with a planned capacity of 100,000 tons a year",
+    "text": "OPEC Fund debt for a plant in Sohar that is to make polysilicon, the raw material of solar panels. It finances industry and the solar supply chain; it does not itself bring power to households.",
+    "by": [
+     "OPEC Fund",
+     "United Solar Polysilicon (FZC) SPC"
+    ],
+    "url": "https://opecfund.org/where-we-work/list/united-solar-polysilicon-fzc-spc"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Khasab–Daba–Lima Road Project",
+    "detail": "OPEC Fund · public sector project loan in two tranches · US$180M signed October 2024 · US$212M signed 17 June 2025 · Musandam Governorate",
+    "amount": "$392M",
+    "money": true,
+    "note": "The project page shows the second tranche as ongoing",
+    "text": "OPEC Fund lending for a two-lane road of about 70 km between Khasab, Daba and Lima, in Musandam. It is meant to give people there better access to markets and safer transport, serving the livelihood standard.",
+    "by": [
+     "OPEC Fund",
+     "Government of Oman"
+    ],
+    "url": "https://opecfund.org/operations/list/khasab-daba-lima-road-project-tranche-2"
+   },
+   {
+    "cat": "multi",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Sustainable financing for National Finance Company",
+    "detail": "IFC · signed 14 April 2025 in Muscat at the World Bank Group joint meeting with the Ministry of Finance · up to $120M",
+    "amount": "$120M",
+    "money": true,
+    "note": "IFC signed two further agreements the same day: with Future Fund Oman, and for the United Solar Polysilicon plant in Sohar",
+    "text": "IFC financing of up to US$120 million to National Finance Company, a leading finance company in Oman, to widen access to sustainable finance for its retail and small and medium-sized enterprise clients and to support clean transport, renewable energy and energy and water efficiency. It serves the livelihood and energy standards.",
+    "by": [
+     "IFC",
+     "National Finance Company"
+    ],
+    "url": "https://www.ifc.org/ar/pressroom/2025/ifc-signs-three-strategic-agreements-in-oman-to-boost-economic-diversification-and"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Jabal Shams road project",
+    "detail": "Arab Fund for Economic and Social Development · loan agreement reported 24 December 2026 · Al Dakhiliyah Governorate",
+    "amount": "RO 25M",
+    "money": true,
+    "note": "One of three financing agreements worth RO 82.5 million in all; interest, maturity and grace period are not stated",
+    "text": "Arab Fund financing for the Jabal Shams road in the mountains of Al Dakhiliyah, signed through the Ministry of Finance. It finances transport in the governorate, which supports the livelihood standard.",
+    "by": [
+     "Arab Fund for Economic and Social Development",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.omannews.gov.om/topics/ar/7/show/478733"
+   },
+   {
+    "cat": "regional",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Small and medium enterprise financing through the Development Bank",
+    "detail": "Arab Fund for Economic and Social Development · loan agreement reported 24 December 2026 · on-lent by the Development Bank",
+    "amount": "RO 19M",
+    "money": true,
+    "note": "One of three financing agreements worth RO 82.5 million in all; interest, maturity and grace period are not stated",
+    "text": "Arab Fund financing for small and medium enterprises in Oman, passed on through the Development Bank. It serves the livelihood standard, where credit reaches small firms and those they employ.",
+    "by": [
+     "Arab Fund for Economic and Social Development",
+     "Development Bank"
+    ],
+    "url": "https://www.omannews.gov.om/topics/ar/7/show/478733"
+   },
+   {
+    "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Mahout Fishery Harbor Project",
+    "detail": "Islamic Development Bank · approved by the Board, announced 13 December 2026 · Al-Wusta",
+    "amount": "$95.66M",
+    "money": true,
+    "note": "Part of US$1.8 billion approved for nine member countries; the instrument is not named",
+    "text": "Islamic Development Bank financing for modern fishing, storage and marketing facilities at Mahout. It aims to reduce fish losses and to create jobs and business opportunities for women and young people, serving the food and livelihood standards.",
+    "by": [
+     "Islamic Development Bank",
+     "Government of Oman"
+    ],
+    "url": "https://www.isdb.org/news/isdb-board-approves-us-18-billion-in-financing-for-development-projects-in-nine-member-countries"
+   },
+   {
     "cat": "regional",
     "status": "Signed",
     "tone": "active",
@@ -127,6 +255,22 @@
      "Government of Oman"
     ],
     "url": "https://www.isdb.org/project-procurement/node/3301"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Al Falah Hospital, South Al Sharqiyah",
+    "detail": "Kuwait Fund for Arab Economic Development · loan agreement reported 24 December 2026 · 170 beds, expandable to 300",
+    "amount": "RO 38.5M",
+    "money": true,
+    "note": "One of three financing agreements worth RO 82.5 million in all; interest, maturity and grace period are not stated",
+    "text": "Kuwait Fund financing towards a hospital of 170 beds in South Al Sharqiyah Governorate, with its medical equipment, furnishings and ambulances. It serves the health standard outside the capital.",
+    "by": [
+     "Kuwait Fund for Arab Economic Development",
+     "Ministry of Finance"
+    ],
+    "url": "https://www.omannews.gov.om/topics/ar/7/show/478733"
    },
    {
     "cat": "private",
@@ -145,22 +289,6 @@
      "OQ Alternative Energy"
     ],
     "url": "https://masdar.ae/en/news/newsroom/masdar-and-consortium-partners-achieve-financial-close-for-oman"
-   },
-   {
-    "cat": "multi",
-    "status": "Signed",
-    "tone": "active",
-    "name": "Sustainable financing for National Finance Company",
-    "detail": "IFC · signed 14 April 2025 in Muscat at the World Bank Group joint meeting with the Ministry of Finance · up to $120M",
-    "amount": "$120M",
-    "money": true,
-    "note": "IFC signed two further agreements the same day: with Future Fund Oman, and for the United Solar Polysilicon plant in Sohar",
-    "text": "IFC financing of up to US$120 million to National Finance Company, a leading finance company in Oman, to widen access to sustainable finance for its retail and small and medium-sized enterprise clients and to support clean transport, renewable energy and energy and water efficiency. It serves the livelihood and energy standards.",
-    "by": [
-     "IFC",
-     "National Finance Company"
-    ],
-    "url": "https://www.ifc.org/ar/pressroom/2025/ifc-signs-three-strategic-agreements-in-oman-to-boost-economic-diversification-and"
    }
   ],
   "landmarks": [
@@ -314,6 +442,13 @@
     "text": "Trains Omani craft makers, with a focus on women who work from home, and produces and markets their crafts to hotels, tourism and corporate buyers; it works with more than 1,000 families, artisans and producers across Oman.",
     "source": "Oman Observer, 2026",
     "url": "https://www.omanobserver.om/ampArticle/1196689"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Zaree Khasab",
+    "text": "Trains women in Musandam as artisans and certified trainers, offers visitors craft and heritage experiences, and sells souvenirs and handicrafts made by artisans of the governorate.",
+    "source": "Oman News Agency, 2026",
+    "url": "https://www.omannews.gov.om/topics/en/129/show/126527"
    }
   ]
  },
@@ -458,7 +593,7 @@
  ],
  "dispatches": [],
  "checked": "2026-11-19T11:39Z",
- "reviewed": "2026-12-08T08:57Z",
+ "reviewed": "2026-12-31T08:23Z",
  "symbols": [
   {
    "kicker": "The national flag",
