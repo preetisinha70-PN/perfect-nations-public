@@ -1,7 +1,7 @@
 {
  "nation": "Palau",
  "page_version": "1.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-31",
  "steward": {
   "name": "Ngirasol Remengesau",
   "role": "Nation Steward of Palau"
@@ -91,6 +91,24 @@
    },
    {
     "cat": "regional",
+    "status": "Approved",
+    "tone": "active",
+    "name": "Power Reliability Improvement and Storage Management Project",
+    "detail": "Asian Development Bank · announced 11 December 2026 · concessional loan · with a $6 million grant from the Clean Energy Fund, a $700,000 grant from the Ireland Trust Fund and $1.6 million from the Government of Palau",
+    "amount": "$10M",
+    "money": true,
+    "note": "The amount is the ADB loan alone; the grants and the Government’s share come in addition",
+    "text": "An ADB concessional loan for a 6-megawatt battery of up to 12 megawatt-hours at Malakal and six generators of 1.2 megawatts each at the Aimeliik Power Plant, on the grid that serves Koror and Babeldaob. It is to keep power supply steady as more renewable energy is added, which serves the energy standard.",
+    "by": [
+     "Asian Development Bank",
+     "Clean Energy Fund",
+     "Ireland Trust Fund",
+     "Palau Public Utilities Corporation"
+    ],
+    "url": "https://www.adb.org/news/adb-supports-palau-energy-security-through-grid-services-and-power-reliability-strengthening"
+   },
+   {
+    "cat": "regional",
     "status": "Signed",
     "tone": "active",
     "name": "Strengthening Fiscal Resilience for Sustainable Development Program, Subprogram 2",
@@ -171,13 +189,29 @@
    },
    {
     "cat": "bilat",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "Compact economic assistance, fiscal year 2027",
+    "detail": "United States, Department of the Interior · fiscal year 2027 funding, announced 12 November 2026 · more than $41 million for Palau",
+    "amount": "Over $41M",
+    "money": true,
+    "note": "A yearly part of the $889 million committed through 2043, not an addition to it",
+    "text": "The fiscal year 2027 allocation of US economic assistance to Palau under the Compact, to support health care, education and infrastructure projects, the Infrastructure Maintenance Fund and the Fiscal Consolidation Fund. Health care and education serve the health and education standards.",
+    "by": [
+     "United States",
+     "U.S. Department of the Interior"
+    ],
+    "url": "https://www.doi.gov/oiapress/interior-announces-more-450-million-support-freely-associated-states"
+   },
+   {
+    "cat": "bilat",
     "status": "Enacted",
     "tone": "active",
     "name": "Compact of Free Association, economic assistance",
-    "detail": "United States · Compact of Free Association Amendments Act of 2024 · in force March 2024 · through 2043 · fiscal year 2027: more than $41 million, announced 12 November 2026",
+    "detail": "United States · Compact of Free Association Amendments Act of 2024 · in force March 2024 · through 2043",
     "amount": "$889M",
     "money": true,
-    "text": "Twenty years of US grant assistance and trust fund contributions to Palau under the renewed Compact, through 2043; $6.5 billion in all for Micronesia, the Marshall Islands and Palau. For fiscal year 2027, the Department of the Interior announced more than $41 million for Palau for health care, education, infrastructure, the Infrastructure Maintenance Fund and the Fiscal Consolidation Fund.",
+    "text": "Twenty years of US grant assistance and trust fund contributions to Palau under the renewed Compact, through 2043; $6.5 billion in all for Micronesia, the Marshall Islands and Palau. The fiscal year 2027 allocation has its own line.",
     "by": [
      "United States",
      "U.S. Department of the Interior"
@@ -201,6 +235,22 @@
      "National Development Bank of Palau"
     ],
     "url": "https://www.businesswire.com/news/home/20260406306007/en"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Project for Establishing a Sustainable Health Screening System",
+    "detail": "Government of Japan · grant aid to Peace Winds Japan · signed 3 March 2026 · up to $375,125 · one-year project with the Ministry of Health and Human Services",
+    "amount": "$375,125",
+    "money": true,
+    "note": "Follows a three-year project that ended in May 2025",
+    "text": "A Japanese grant to the non-profit Peace Winds Japan to train community health workers, nursing students and state government staff in health screening, with nutritional guidance and table-top gardens for fresh vegetables. It serves the health and food standards.",
+    "by": [
+     "Japan",
+     "Peace Winds Japan"
+    ],
+    "url": "https://www.palau.emb-japan.go.jp/itpr_en/11_000001_02518.html"
    },
    {
     "cat": "bilat",
@@ -451,10 +501,10 @@
   },
   {
    "name": "Education",
-   "value": 91.7,
-   "display": "91.7",
-   "note": "91.7% of young people complete lower secondary school",
-   "source": "World Bank, 2024",
+   "value": 92.2,
+   "display": "92.2",
+   "note": "92.2% of young people complete lower secondary school",
+   "source": "World Bank, 2025",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
   },
   {
@@ -545,7 +595,7 @@
  ],
  "dispatches": [],
  "checked": "2026-11-18T20:31Z",
- "reviewed": "2026-12-08T09:14Z",
+ "reviewed": "2026-12-31T08:28Z",
  "symbols": [
   {
    "kicker": "The national flag",
