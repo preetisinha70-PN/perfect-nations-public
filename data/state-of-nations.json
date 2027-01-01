@@ -1,6 +1,6 @@
 {
  "page": "state-of-nations",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "wire": [
   {
    "date": "2026-12-31",
@@ -124,6 +124,24 @@
    "region": "Asia-Pacific",
    "capital": "public",
    "standard": "Energy",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-27",
+   "source": "Saudi Press Agency",
+   "type": "Development bank grant",
+   "title": "SFD Signs EGP1.1 Billion Financing Agreements to Support Micro, Small, and Medium Enterprises in Egypt",
+   "url": "https://www.spa.gov.sa/en/N2766085",
+   "by": [],
+   "agency": "",
+   "where": "Egypt",
+   "nations": [
+    "Egypt"
+   ],
+   "region": "Africa",
+   "capital": "public",
+   "standard": "Livelihood",
    "arrangers": [],
    "arrangers_source": ""
   },
@@ -278,6 +296,24 @@
   },
   {
    "date": "2026-12-21",
+   "source": "Symbiotics",
+   "type": "Private debt",
+   "title": "Unibank receives USD 10 million from Symbiotics",
+   "url": "https://symbioticsgroup.com/unibank-financing-azerbaijan/",
+   "by": [],
+   "agency": "",
+   "where": "Azerbaijan",
+   "nations": [
+    "Azerbaijan"
+   ],
+   "region": "Europe",
+   "capital": "private",
+   "standard": "Livelihood",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-21",
    "source": "British International Investment",
    "type": "Development bank loan",
    "title": "BII partners with Piramal Finance to launch a new programme to increase women’s access to affordable housing finance and home ownership in India",
@@ -404,6 +440,24 @@
   },
   {
    "date": "2026-12-18",
+   "source": "EBRD",
+   "type": "Development bank loan",
+   "title": "EBRD supports regional expansion of BALFIN Group",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-regional-expansion-of-balfin-group.html",
+   "by": [],
+   "agency": "",
+   "where": "Albania",
+   "nations": [
+    "Albania"
+   ],
+   "region": "Europe",
+   "capital": "public",
+   "standard": "Livelihood",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-18",
    "source": "Nordic Investment Bank",
    "type": "Development bank loan",
    "title": "NIB supports SMEs in Iceland with Arion Banki hf.",
@@ -483,6 +537,24 @@
    "region": "Africa",
    "capital": "public",
    "standard": "Food",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-17",
+   "source": "BSTDB",
+   "type": "Development bank loan",
+   "title": "BSTDB Provides EUR 50 Million to Halkbank for SME Financing and Green Investment in Türkiye",
+   "url": "https://www.bstdb.org/newsroom/bstdb-provides-eur-50-million-halkbank-sme-financing-and-green-investment-turkiye",
+   "by": [],
+   "agency": "",
+   "where": "Türkiye",
+   "nations": [
+    "Türkiye"
+   ],
+   "region": "Europe",
+   "capital": "public",
+   "standard": "Livelihood",
    "arrangers": [],
    "arrangers_source": ""
   },
@@ -4836,6 +4908,24 @@
    "region": "Asia-Pacific",
    "capital": "private",
    "standard": "Livelihood",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-10-12",
+   "source": "Triodos Investment Management",
+   "type": "Private debt",
+   "title": "Cleaner, cheaper and more reliable energy in Kenya",
+   "url": "https://www.triodos-im.com/articles/2026/investment-htf-miale-solar-kenya",
+   "by": [],
+   "agency": "",
+   "where": "Kenya",
+   "nations": [
+    "Kenya"
+   ],
+   "region": "Africa",
+   "capital": "private",
+   "standard": "Energy",
    "arrangers": [],
    "arrangers_source": ""
   },
@@ -10392,6 +10482,323 @@
   }
  ],
  "deals": [
+  {
+   "no": 330,
+   "kind": "note",
+   "slug": "egypt-sfd-msme-egp-1-1bn-2026",
+   "title": "Saudi Fund signs EGP 1.1 billion for small businesses in Egypt",
+   "kicker": "Grant-funded financing · Cairo",
+   "date": "2026-12-27",
+   "nation": "Egypt",
+   "standards": [
+    "Livelihood"
+   ],
+   "standfirst": "The Saudi Fund for Development has signed five financing agreements worth EGP 1.1 billion for micro, small and medium-sized enterprises in Egypt, funded by a Saudi grant.",
+   "figure": "EGP 1.1bn",
+   "caption": "Five financing agreements",
+   "terms": [
+    [
+     "Provider",
+     "Saudi Fund for Development (SFD)"
+    ],
+    [
+     "Instrument",
+     "Five financing agreements, funded by a Saudi grant to Egypt"
+    ],
+    [
+     "Amount",
+     "EGP 1.1 billion in total"
+    ],
+    [
+     "Use of proceeds",
+     "Micro, small and medium-sized enterprises in services, commerce and industry"
+    ],
+    [
+     "Signed by",
+     "The Deputy Chief Executive Officer of SFD and the Egyptian Deputy Minister of Foreign Affairs for International Cooperation"
+    ],
+    [
+     "Risk",
+     "Freedom House rates Egypt Not Free (18 of 100); the release does not state how the lending is monitored"
+    ],
+    [
+     "Dates",
+     "Announced 27 December 2026 in Cairo"
+    ]
+   ],
+   "unstated": [
+    "Names of the five institutions",
+    "Amount of each agreement",
+    "Cost to the businesses",
+    "Size of loans",
+    "Number of businesses to be reached"
+   ],
+   "view": "Grant money can carry small loans that a bank would find too costly to make. What a shop or workshop is charged decides its worth, and the release does not say.",
+   "wire": "https://www.spa.gov.sa/en/N2766085",
+   "sources": [
+    {
+     "label": "Saudi Press Agency, “SFD Signs EGP1.1 Billion Financing Agreements to Support Micro, Small, and Medium Enterprises in Egypt”, 27 December 2026",
+     "url": "https://www.spa.gov.sa/en/N2766085"
+    }
+   ]
+  },
+  {
+   "no": 329,
+   "kind": "note",
+   "slug": "azerbaijan-symbiotics-unibank-10m-2026",
+   "title": "Symbiotics lends Unibank US$10 million for small businesses in Azerbaijan",
+   "kicker": "Private debt · Baku",
+   "date": "2026-12-21",
+   "nation": "Azerbaijan",
+   "standards": [
+    "Livelihood"
+   ],
+   "standfirst": "Funds managed or advised by the impact investor Symbiotics are providing US$10 million to Unibank, a private bank in Baku, to lend to smaller businesses and to low- and middle-income households.",
+   "figure": "US$10m",
+   "caption": "Symbiotics financing to Unibank",
+   "terms": [
+    [
+     "Borrower",
+     "Unibank, a private bank in Baku, founded in 1992"
+    ],
+    [
+     "Lender",
+     "Several funds managed or advised by Symbiotics"
+    ],
+    [
+     "Instrument",
+     "Financing agreement"
+    ],
+    [
+     "Amount",
+     "US$10 million"
+    ],
+    [
+     "Use of proceeds",
+     "Loans to micro, small and medium-sized enterprises and to low- and middle-income households, remote areas included"
+    ],
+    [
+     "Women in the loan book",
+     "Nearly 60% of the loan portfolio, as stated in the release"
+    ],
+    [
+     "Risk",
+     "Freedom House rates Azerbaijan Not Free (6 of 100); the borrower is a private bank, and the release does not state how the lending is monitored"
+    ],
+    [
+     "Dates",
+     "Announced 21 December 2026"
+    ]
+   ],
+   "unstated": [
+    "Tenor",
+    "Interest rate",
+    "Names of the funds",
+    "Share for remote areas"
+   ],
+   "view": "Private impact funds are lending to a private bank, so the money need not pass through a ministry. With no stated share for remote areas, the reach beyond the cities cannot be checked.",
+   "wire": "https://symbioticsgroup.com/unibank-financing-azerbaijan/",
+   "sources": [
+    {
+     "label": "Symbiotics, “Unibank receives USD 10 million from Symbiotics”, 21 December 2026",
+     "url": "https://symbioticsgroup.com/unibank-financing-azerbaijan/"
+    }
+   ]
+  },
+  {
+   "no": 328,
+   "kind": "note",
+   "slug": "albania-ebrd-balfin-retail-25m-2026",
+   "title": "EBRD lends BALFIN up to €25 million for shops and staff training",
+   "kicker": "Development bank loan · Tirana",
+   "date": "2026-12-18",
+   "nation": "Albania",
+   "standards": [
+    "Livelihood"
+   ],
+   "standfirst": "The European Bank for Reconstruction and Development is lending the Albanian group BALFIN up to €25 million to open and refurbish stores across the Western Balkans and in Moldova.",
+   "figure": "€25m",
+   "caption": "EBRD loan to BALFIN Group, up to",
+   "terms": [
+    [
+     "Borrower",
+     "BALFIN Group"
+    ],
+    [
+     "Lender",
+     "European Bank for Reconstruction and Development (EBRD)"
+    ],
+    [
+     "Instrument",
+     "Loan"
+    ],
+    [
+     "Amount",
+     "Up to €25 million"
+    ],
+    [
+     "Use of proceeds",
+     "New stores, refurbishment of existing outlets, entry into Moldova, and working capital"
+    ],
+    [
+     "Green share",
+     "Almost half of the investment is intended for greener retail, energy-efficient household appliances included"
+    ],
+    [
+     "Skills",
+     "Structured training planned for new employees"
+    ],
+    [
+     "Dates",
+     "Announced 18 December 2026; signed during a visit to Albania by the President of the EBRD"
+    ]
+   ],
+   "unstated": [
+    "Tenor",
+    "Pricing",
+    "Number of stores",
+    "Number of jobs"
+   ],
+   "view": "The case for this loan rests on jobs and training in retail, yet the release gives no count of either. A stated number would let the public judge it.",
+   "wire": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-regional-expansion-of-balfin-group.html",
+   "sources": [
+    {
+     "label": "EBRD, “EBRD supports regional expansion of BALFIN Group”, 18 December 2026",
+     "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-regional-expansion-of-balfin-group.html"
+    }
+   ]
+  },
+  {
+   "no": 327,
+   "kind": "note",
+   "slug": "turkiye-bstdb-halkbank-sme-green-50m-2026",
+   "title": "BSTDB lends Halkbank €50 million for smaller firms and green investment in Türkiye",
+   "kicker": "Development bank loan · Istanbul",
+   "date": "2026-12-17",
+   "nation": "Türkiye",
+   "standards": [
+    "Energy",
+    "Livelihood"
+   ],
+   "standfirst": "The Black Sea Trade and Development Bank is lending Türkiye Halk Bankası €50 million, to lend on to small and medium-sized enterprises, entrepreneurs and green projects.",
+   "figure": "€50m",
+   "caption": "BSTDB loan to Halkbank",
+   "terms": [
+    [
+     "Borrower",
+     "Türkiye Halk Bankası A.Ş. (Halkbank)"
+    ],
+    [
+     "Lender",
+     "Black Sea Trade and Development Bank (BSTDB)"
+    ],
+    [
+     "Instrument",
+     "Loan for on-lending"
+    ],
+    [
+     "Amount",
+     "€50 million"
+    ],
+    [
+     "Smaller firms",
+     "Wider lending to small and medium-sized enterprises and entrepreneurs through the branch network"
+    ],
+    [
+     "Green component",
+     "Credit for climate change mitigation, resource efficiency and transition finance"
+    ],
+    [
+     "Risk",
+     "Freedom House rates Türkiye Not Free (32 of 100); the release does not state how the lending is monitored"
+    ],
+    [
+     "Dates",
+     "Announced 17 December 2026"
+    ]
+   ],
+   "unstated": [
+    "Tenor",
+    "Pricing",
+    "Split between the two purposes",
+    "Number of firms to be reached"
+   ],
+   "view": "One loan serves two purposes, and the release does not say how it divides between them. Without that split, the green part cannot be measured.",
+   "wire": "https://www.bstdb.org/newsroom/bstdb-provides-eur-50-million-halkbank-sme-financing-and-green-investment-turkiye",
+   "sources": [
+    {
+     "label": "Black Sea Trade and Development Bank, “BSTDB Provides EUR 50 Million to Halkbank for SME Financing and Green Investment in Türkiye”, 17 December 2026",
+     "url": "https://www.bstdb.org/newsroom/bstdb-provides-eur-50-million-halkbank-sme-financing-and-green-investment-turkiye"
+    }
+   ]
+  },
+  {
+   "no": 326,
+   "kind": "note",
+   "slug": "kenya-triodos-miale-solar-5m-2026",
+   "title": "Hivos-Triodos Fonds lends Miale Solar €5 million for solar power in Kenya",
+   "kicker": "Private debt · Kenya",
+   "date": "2026-10-12",
+   "nation": "Kenya",
+   "standards": [
+    "Energy"
+   ],
+   "standfirst": "Hivos-Triodos Fonds is lending Miale Solar, a Kenyan solar company, €5 million to expand rooftop and ground-mounted solar for schools, clinics, factories and farm businesses.",
+   "figure": "€5m",
+   "caption": "Hivos-Triodos Fonds loan to Miale Solar",
+   "terms": [
+    [
+     "Borrower",
+     "Miale Solar, a Kenyan solar energy provider founded in 2015"
+    ],
+    [
+     "Lender",
+     "Hivos-Triodos Fonds"
+    ],
+    [
+     "Co-lender and financial adviser",
+     "Trine AB"
+    ],
+    [
+     "Instrument",
+     "Loan"
+    ],
+    [
+     "Amount",
+     "€5 million"
+    ],
+    [
+     "Use of proceeds",
+     "Rooftop and ground-mounted solar installations"
+    ],
+    [
+     "Customers",
+     "Large energy users in education, healthcare, manufacturing and agriculture, through power purchase agreements and solar leases"
+    ],
+    [
+     "Build-out plan",
+     "9 MW of total capacity over 24 months"
+    ],
+    [
+     "Dates",
+     "Announced 12 October 2026"
+    ]
+   ],
+   "unstated": [
+    "Tenor",
+    "Interest rate",
+    "Amount lent by Trine",
+    "Customers served"
+   ],
+   "view": "Customers take the power under contract while the company owns and maintains the panels, so a school or clinic needs no capital of its own. The loan rests on those contracts being honoured.",
+   "wire": "https://www.triodos-im.com/articles/2026/investment-htf-miale-solar-kenya",
+   "sources": [
+    {
+     "label": "Triodos Investment Management, “Cleaner, cheaper and more reliable energy in Kenya”, 12 October 2026",
+     "url": "https://www.triodos-im.com/articles/2026/investment-htf-miale-solar-kenya"
+    }
+   ]
+  },
   {
    "no": 325,
    "kind": "note",
