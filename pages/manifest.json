@@ -1834,49 +1834,49 @@
     },
     "pn-std-water": {
       "file": "pages/standard-water.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Water, BASE 2 of 7 (page 18722), in the PitchBook look: the Solutions proven (finance, technology, enterprise), the water deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/water/"
     },
     "pn-std-food": {
       "file": "pages/standard-food.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Food, BASE 1 of 7 (page 18723), in the PitchBook look: the Solutions proven, the food deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/food/"
     },
     "pn-std-shelter": {
       "file": "pages/standard-shelter.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Shelter, BASE 3 of 7 (page 18724), in the PitchBook look: the Solutions proven, the shelter deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/shelter/"
     },
     "pn-std-energy": {
       "file": "pages/standard-energy.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Energy, BASE 4 of 7 (page 18725), in the PitchBook look: the Solutions proven, the energy deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/energy/"
     },
     "pn-std-education": {
       "file": "pages/standard-education.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Education, BASE 5 of 7 (page 18726), in the PitchBook look: the Solutions proven, the education deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/education/"
     },
     "pn-std-health": {
       "file": "pages/standard-health.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Health, BASE 6 of 7 (page 18727), in the PitchBook look: the Solutions proven, the health deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/health/"
     },
     "pn-std-livelihood": {
       "file": "pages/standard-livelihood.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Livelihood, BASE 7 of 7 (page 18728), in the PitchBook look: the Solutions proven, the livelihood deals on record, the most active investors and the nations furthest from reach. Built by tools/build_standards.py.",
       "url": "https://perfectnations.com/livelihood/"
     },
     "pn-enablers": {
       "file": "pages/enablers.html",
-      "version": "2.1",
+      "version": "2.2",
       "title": "Enablers (page 18741), beyond BASE: every development deal that serves no BASE standard directly (governance and budget support, trade and business finance, resilience and recovery, transport and digital), filtered by kind and searchable, and the most active investors. The full record is data/enablers-deals.json. Built by tools/build_enablers.py from the deal index.",
       "url": "https://perfectnations.com/enablers/"
     },
@@ -1888,7 +1888,7 @@
     },
     "pn-pipeline": {
       "file": "pages/pipeline.html",
-      "version": "2.4",
+      "version": "2.5",
       "title": "The PN Pipeline (page 18742), a shop window: the deals coming to market counted by region and by structure, a few sample deals that change every week, and Request a nation briefing. The whole record is kept by Perfect Nations, in the private Pipeline screen of the app. Built by tools/build_pn_pipeline.py.",
       "url": "https://perfectnations.com/pipeline/"
     },
@@ -4433,7 +4433,7 @@
   },
   "additional_css": {
     "file": "pages/additional.css",
-    "version": "1.19",
+    "version": "1.20",
     "title": "Sitewide Additional CSS, served in place of Appearance > Customize > Additional CSS (Live Pages 1.3)"
   },
   "members": {

@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - THE PN PIPELINE - v2.4 - 2027-01-01
+PERFECT NATIONS - THE PN PIPELINE - v2.5 - 2027-01-01
 Served live from GitHub (pages/pipeline.html) by the Perfect Nations Live Pages plugin on /pipeline/, in place of the
 Custom HTML block whose root id is pn-pipeline. BUILT by tools/build_pn_pipeline.py from src/pipeline.html,
 data/pipeline-rules.json and the deal index (tools/deals_index.py); do not edit the
@@ -257,6 +257,9 @@ body.admin-bar #pn-pipeline .sp-tabs{ top:32px; }
   #pn-pipeline .sp-close{ padding:18px 0; }
   #pn-pipeline .sp-close h2{ font-size:1.5rem; }
 }
+/* v2.5 (1 Jan 2027, Preeti Sinha: fix the wording in the buttons in size and centering): the sitewide sheet was setting these
+   labels in widely spaced capitals, so they wrapped to the left of the pill. Sentence case, one size, centred on every line. */
+#pn-pipeline .sp-btn{ letter-spacing:0; text-transform:none; text-align:center; text-wrap:balance; line-height:1.15; font-size:1rem; }
 @media (prefers-reduced-motion:reduce){ #pn-pipeline *{ animation:none !important; transition:none !important; } }
 </style>
 <div id="pn-pipeline">

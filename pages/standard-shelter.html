@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - THE BASE STANDARDS - Shelter - v2.1 - 2026-12-30
+PERFECT NATIONS - THE BASE STANDARDS - Shelter - v2.2 - 2027-01-01
 Served live from GitHub (pages/standard-shelter.html) by the Perfect Nations Live Pages plugin on /shelter/, in
 place of the Custom HTML block whose root id is pn-std-shelter. BUILT by tools/build_standards.py from
 src/standard-page.html and data/standards/shelter.json; do not edit the built file. (src/standard.html stays as the shared
@@ -325,6 +325,9 @@ body.admin-bar #pn-std-shelter .sp-tabs{ top:32px; }
   #pn-std-shelter .sp-nav{ gap:0 16px; }
   #pn-std-shelter .sp-nav a, #pn-std-shelter .sp-nav span{ min-height:38px; }
 }
+/* v2.2 (1 Jan 2027, Preeti Sinha: fix the wording in the buttons in size and centering): the sitewide sheet was setting these
+   labels in widely spaced capitals, so they wrapped to the left of the pill. Sentence case, one size, centred on every line. */
+#pn-std-shelter .sp-btn{ letter-spacing:0; text-transform:none; text-align:center; text-wrap:balance; line-height:1.15; font-size:1rem; }
 @media (prefers-reduced-motion:reduce){ #pn-std-shelter *{ animation:none !important; transition:none !important; } }
 </style>
 

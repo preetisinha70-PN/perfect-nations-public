@@ -1,4 +1,6 @@
-/* Perfect Nations - Additional CSS - v1.19 - 29 December 2026
+/* Perfect Nations - Additional CSS - v1.20 - 1 January 2027
+   v1.20 (1 Jan 2027): section 33, button labels: centred on every line, closer letters, no label under 12px on a phone
+   (Preeti Sinha, President and CEO, 1 Jan 2027: "fix the wording in the button in terms of size and centering").
    v1.19 (29 Dec 2026): section 32, on phones the theme's back-to-top button is a slim gold tab on the right edge, inside the
    margin of the page, so it no longer covers words or buttons (Preeti Sinha, President and CEO, 29 Dec 2026: "Ok").
    v1.17 (18 Dec 2026): no angle bracket anywhere in this file. v1.15 wrote a Data Room address with a nation in angle
@@ -83,7 +85,7 @@
   --pn-heading-secondary-line: 1.10; --pn-heading-secondary-spacing: -0.01em;
   --pn-body-size: clamp(15px, 1.15vw, 19px); --pn-body-weight: 400; --pn-body-line: 1.8;
   --pn-small-text-size: 12px; --pn-small-text-weight: 500; --pn-small-text-line: 1.5; --pn-small-text-spacing: 0.12em;
-  --pn-button-font-size: 14px; --pn-button-weight: 600; --pn-button-spacing: 0.14em;
+  --pn-button-font-size: 14px; --pn-button-weight: 600; --pn-button-spacing: 0.06em;
   --pn-button-height: 44px; --pn-button-radius: 999px;
 
   /* WooCommerce interface controls (compact) */
@@ -1762,4 +1764,16 @@ html body #ast-scroll-top::before{content: ""; position: absolute; top: 0; right
 html body #ast-scroll-top::after{content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -2px 0 0 -4px; box-sizing: content-box;
   border-top: 2px solid #14110C; border-left: 2px solid #14110C; transform: rotate(45deg);}
 html.pn-in-app body #ast-scroll-top{bottom: calc(84px + env(safe-area-inset-bottom)) !important;}
+}
+/* 33. BUTTON LABELS (1 Jan 2027): a label that needs two lines is centred on both and split evenly; the capitals sit
+   closer together, so most labels keep to one line on a phone with enlarged text; none is smaller than 12px there. */
+:is(a, button)[class*="btn"]{text-align: center; text-wrap: balance;}
+:is(a, button):is(.fn-act .fn-btn, .bpx-btn, .pnbpa-btn, .cs-btn, .st-btn, .ds-btn, .dp-btn, .pf-btn, .pnfb-btn, .pna-btn, .pncx-btn, .pnhg-btn, .pnim-btn, .pc4-btn, .pnpl-btn, .pnst-btn, .pnus-btn, .pncv-btn, .hs-btn, .so-btn, .pi-btn, .lt-btn, .md-btn, .sn-btn){letter-spacing: 0.08em !important; line-height: 1.2 !important;}
+#pn-art .aon-btn, #pn-art .aon-ctas .aon-btn, #pn-art .aon-btn.aon-btn--sm{letter-spacing: 0.08em !important;}
+@media (max-width: 767px){
+:is(a, button):is(.pnst-btn, .pnus-btn, .sn-btn, .pc4-btn){font-size: 12px !important; letter-spacing: 0.06em !important;}
+:is(a, button).bpx-btn{font-size: 12px !important;}
+#pn-contact .ct-actions .ct-btn{font-size: 1rem;}
+#pn-bpa .pnbpa-tabs .pnbpa-tab{letter-spacing: 0 !important; gap: 4px !important; white-space: nowrap;}
+.st-cta .st-btn{white-space: normal !important;}
 }
