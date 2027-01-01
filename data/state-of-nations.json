@@ -3,6 +3,92 @@
  "updated": "2027-01-01",
  "wire": [
   {
+   "date": "2026-12-16",
+   "source": "Clean Energy Finance Corporation",
+   "type": "Project finance",
+   "title": "Yanara Australia reaches financial close on Mortlake Energy Hub Stage 1",
+   "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+   "by": [],
+   "agency": "",
+   "where": "Australia",
+   "nations": [
+    "Australia"
+   ],
+   "region": "Asia-Pacific",
+   "capital": "private",
+   "standard": "Energy",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-10",
+   "source": "Acwa",
+   "type": "Project finance",
+   "title": "Acwa and GIC reach financial close on Az-Zour North 2&3, Kuwait’s largest private-sector power and water project",
+   "url": "https://acwapower.com/en/media-center/latest-news/acwa-and-gic-reach-financial-close-on-az-zour-north-23-kuwait-s-largest-private-sector-power-and-water-project/",
+   "by": [],
+   "agency": "",
+   "where": "Kuwait",
+   "nations": [
+    "Kuwait"
+   ],
+   "region": "Middle East",
+   "capital": "private",
+   "standard": "Water",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
+   "date": "2026-12-03",
+   "source": "National Wealth Fund",
+   "type": "Syndicated green loan",
+   "title": "National Grid secures £1.2bn from National Wealth Fund as part of £3.2bn package to strengthen UK energy security",
+   "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/",
+   "by": [],
+   "agency": "",
+   "where": "United Kingdom",
+   "nations": [
+    "United Kingdom"
+   ],
+   "region": "Europe",
+   "capital": "public",
+   "standard": "Energy",
+   "arrangers": [
+    "Lloyds",
+    "Bank of America"
+   ],
+   "arrangers_source": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/"
+  },
+  {
+   "date": "2026-09-27",
+   "source": "Qatar News Agency",
+   "type": "Sovereign bond",
+   "title": "Qatar Successfully Completes USD 3 Billion Dual-Tranche Bond Issuance",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance",
+   "by": [],
+   "agency": "",
+   "where": "Qatar",
+   "nations": [
+    "Qatar"
+   ],
+   "region": "Middle East",
+   "capital": "public",
+   "arrangers": [
+    "Goldman Sachs International",
+    "HSBC",
+    "J.P. Morgan",
+    "QNB Capital",
+    "Standard Chartered Bank",
+    "Credit Agricole CIB",
+    "Deutsche Bank",
+    "Mizuho",
+    "MUFG",
+    "Santander",
+    "SMBC"
+   ],
+   "arrangers_source": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance"
+  },
+  {
    "date": "2026-09-24",
    "source": "European Investment Bank",
    "type": "Development bank loan",
@@ -11499,6 +11585,253 @@
   }
  ],
  "deals": [
+  {
+   "no": 390,
+   "kind": "note",
+   "slug": "australia-mortlake-729m-2026",
+   "title": "Yanara borrows A$729 million for a solar and battery plant in Victoria",
+   "kicker": "Project finance · Mortlake",
+   "date": "2026-12-16",
+   "nation": "Australia",
+   "standards": [
+    "Energy"
+   ],
+   "standfirst": "Five lenders have provided A$729 million for the first stage of the Mortlake Energy Hub, a solar farm and battery in south-west Victoria. A$200 million comes from the Clean Energy Finance Corporation.",
+   "figure": "A$729m",
+   "caption": "Debt package from five lenders",
+   "terms": [
+    [
+     "Borrower",
+     "Yanara Australia"
+    ],
+    [
+     "Lenders",
+     "Clean Energy Finance Corporation (A$200 million), Deutsche Bank, Mizuho, Societe Generale and Westpac"
+    ],
+    [
+     "Instrument",
+     "Project finance debt"
+    ],
+    [
+     "Amount",
+     "A$729 million"
+    ],
+    [
+     "Total project cost",
+     "A$1.1 billion"
+    ],
+    [
+     "Revenue",
+     "A 15-year purchase agreement with a major corporate energy buyer, not named"
+    ],
+    [
+     "Output",
+     "333 MW of solar and a 316 MW battery that runs for 4.5 hours"
+    ],
+    [
+     "Dates",
+     "Announced 16 December 2026; construction from January 2027; operations expected in early 2029"
+    ]
+   ],
+   "unstated": [
+    "Tenor of the debt",
+    "Interest rate",
+    "Name of the buyer"
+   ],
+   "view": "A battery that runs into the evening lets solar power serve homes after dark. One public lender stands beside four banks, and a 15-year buyer gives them income to lend against.",
+   "wire": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/",
+   "sources": [
+    {
+     "label": "Clean Energy Finance Corporation, “Yanara Australia reaches financial close on Mortlake Energy Hub Stage 1”, 16 December 2026",
+     "url": "https://www.cefc.com.au/media/media-release/yanara-australia-reaches-financial-close-on-mortlake-energy-hub-stage-1/"
+    }
+   ]
+  },
+  {
+   "no": 389,
+   "kind": "note",
+   "slug": "kuwait-az-zour-3-66bn-2026",
+   "title": "Lenders provide US$3.66 billion for a power and water plant in Kuwait",
+   "kicker": "Project finance · Az-Zour",
+   "date": "2026-12-10",
+   "nation": "Kuwait",
+   "standards": [
+    "Water",
+    "Energy"
+   ],
+   "standfirst": "Acwa and GIC have raised US$3.66 billion for Az-Zour North 2 and 3, a gas power station and seawater desalination plant that will supply people in Kuwait.",
+   "figure": "US$3.66bn",
+   "caption": "Senior debt from 15 institutions",
+   "terms": [
+    [
+     "Borrower",
+     "Gulf Alliance for Power and Water Company: 40% Acwa and GIC, 60% Kuwait Authority for Partnership Projects"
+    ],
+    [
+     "Lenders",
+     "Fifteen institutions, among them National Bank of Kuwait, Kuwait Finance House, ICBC, MUFG, J.P. Morgan, Standard Chartered, Saudi EXIM and The Arab Energy Fund"
+    ],
+    [
+     "Instrument",
+     "Project finance debt and hedges"
+    ],
+    [
+     "Amount",
+     "US$3.66 billion"
+    ],
+    [
+     "Total project cost",
+     "More than US$4.2 billion"
+    ],
+    [
+     "Revenue",
+     "A 25-year purchase agreement with the Ministry of Electricity, Water and Renewable Energy"
+    ],
+    [
+     "Output",
+     "More than 2,700 MW of gas-fired power and 120 million imperial gallons of water a day"
+    ],
+    [
+     "Risk",
+     "Freedom House rates Kuwait Not Free (30 of 100); the release does not state how the project is monitored"
+    ],
+    [
+     "Dates",
+     "Announced 10 December 2026; operations expected in 2029"
+    ]
+   ],
+   "unstated": [
+    "Tenor of the debt",
+    "Interest rate",
+    "Price of the water and power"
+   ],
+   "view": "In a desert, drinking water depends on power, so one plant supplies both. It burns gas for the length of a 25-year contract, which ties the water supply to that fuel.",
+   "wire": "https://acwapower.com/en/media-center/latest-news/acwa-and-gic-reach-financial-close-on-az-zour-north-23-kuwait-s-largest-private-sector-power-and-water-project/",
+   "sources": [
+    {
+     "label": "Acwa, “Acwa and GIC reach financial close on Az-Zour North 2&3, Kuwait’s largest private-sector power and water project”, 10 December 2026",
+     "url": "https://acwapower.com/en/media-center/latest-news/acwa-and-gic-reach-financial-close-on-az-zour-north-23-kuwait-s-largest-private-sector-power-and-water-project/"
+    }
+   ]
+  },
+  {
+   "no": 388,
+   "kind": "note",
+   "slug": "uk-nwf-national-grid-3-2bn-2026",
+   "title": "National Grid borrows £3.2 billion to strengthen Britain’s power network",
+   "kicker": "Green loan · London",
+   "date": "2026-12-03",
+   "nation": "United Kingdom",
+   "standards": [
+    "Energy"
+   ],
+   "standfirst": "National Grid’s transmission company has secured £3.2 billion for new power lines and substations: £1.2 billion from the National Wealth Fund and £2 billion from commercial banks.",
+   "figure": "£3.2bn",
+   "caption": "Loan package, £1.2 billion of it public",
+   "terms": [
+    [
+     "Borrower",
+     "National Grid Electricity Transmission"
+    ],
+    [
+     "Lenders",
+     "National Wealth Fund, £1.2 billion; commercial banks, £2 billion"
+    ],
+    [
+     "Instrument",
+     "Loan package with green financing"
+    ],
+    [
+     "Amount",
+     "£3.2 billion"
+    ],
+    [
+     "Coordinators",
+     "National Wealth Fund, Bank of America and Lloyds; Lloyds was sole bookrunner"
+    ],
+    [
+     "Use of proceeds",
+     "Transmission projects, among them Yorkshire GREEN, with substations, pylons and overhead lines"
+    ],
+    [
+     "Dates",
+     "Announced 3 December 2026"
+    ]
+   ],
+   "unstated": [
+    "Tenor",
+    "Interest rate",
+    "Names of the other banks"
+   ],
+   "view": "Clean power is of no use to a home until a line carries it there. Public money covers three pounds in every eight, and banks carry the rest.",
+   "wire": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/",
+   "sources": [
+    {
+     "label": "National Wealth Fund, “National Grid secures £1.2bn from National Wealth Fund as part of £3.2bn package to strengthen UK energy security”, 3 December 2026",
+     "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-grid-secures-12bn-from-national-wealth-fund-as-part-of-32bn-package-to-strengthen-uk-energy-security/"
+    }
+   ]
+  },
+  {
+   "no": 387,
+   "kind": "note",
+   "slug": "qatar-bonds-3bn-2026",
+   "title": "Qatar sells US$3 billion of bonds due in five and ten years",
+   "kicker": "Sovereign bond · Doha",
+   "date": "2026-09-27",
+   "nation": "Qatar",
+   "standards": [],
+   "standfirst": "The State of Qatar has sold US$3 billion of bonds in two parts, US$1 billion for five years and US$2 billion for ten. The purpose of the money is not stated.",
+   "figure": "US$3bn",
+   "caption": "Two bonds in US dollars",
+   "terms": [
+    [
+     "Issuer",
+     "State of Qatar, through the Ministry of Finance"
+    ],
+    [
+     "Instrument",
+     "Conventional bonds in two tranches"
+    ],
+    [
+     "Amount",
+     "US$1 billion for five years; US$2 billion for ten years"
+    ],
+    [
+     "Pricing",
+     "55 basis points over US Treasuries for five years; 65 basis points for ten years"
+    ],
+    [
+     "Demand",
+     "Orders peaked at US$7.7 billion"
+    ],
+    [
+     "Global coordinators",
+     "Goldman Sachs International, HSBC, J.P. Morgan, QNB Capital and Standard Chartered Bank"
+    ],
+    [
+     "Risk",
+     "Freedom House rates Qatar Not Free (25 of 100); the release does not state how the money will be used"
+    ],
+    [
+     "Dates",
+     "Announced 27 September 2026"
+    ]
+   ],
+   "unstated": [
+    "Use of proceeds",
+    "Coupon",
+    "Settlement date"
+   ],
+   "view": "No purpose is named for the bonds. Whether any of it reaches schools, clinics or homes cannot be told from the release.",
+   "wire": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance",
+   "sources": [
+    {
+     "label": "Qatar News Agency, “Qatar Successfully Completes USD 3 Billion Dual-Tranche Bond Issuance”, 27 September 2026",
+     "url": "https://qna.org.qa/en/News-Area/News/2026-9/27/qatar-successfully-completes-usd-3-billion-dual-tranche-bond-issuance"
+    }
+   ]
+  },
   {
    "no": 386,
    "kind": "note",
