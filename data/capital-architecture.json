@@ -1414,20 +1414,20 @@
   },
   "record": {
     "eyebrow": "Capital already committed",
-    "count": 10854,
+    "count": 10915,
     "nations": 194,
     "by": [
       {
         "cat": "multi",
         "label": "Development banks",
         "sub": "World Bank, IMF, regional banks",
-        "n": 7534
+        "n": 7564
       },
       {
         "cat": "bilat",
         "label": "Bilateral",
         "sub": "Partner governments",
-        "n": 1981
+        "n": 1995
       },
       {
         "cat": "impact",
@@ -1439,20 +1439,20 @@
         "cat": "govt",
         "label": "Issued by the nation",
         "sub": "Its own bonds and programmes",
-        "n": 540
+        "n": 549
       },
       {
         "cat": "private",
         "label": "Private",
         "sub": "Investors, banks and funds",
-        "n": 172
+        "n": 180
       }
     ],
     "list": [
       {
         "slug": "india",
         "name": "India",
-        "n": 951,
+        "n": 957,
         "url": "https://perfectnations.com/blueprints/india/",
         "top": "7.50% GOI Sovereign Green Bond 2056",
         "amount": "INR 3,000 cr",
@@ -1461,7 +1461,7 @@
       {
         "slug": "brazil",
         "name": "Brazil",
-        "n": 385,
+        "n": 384,
         "url": "https://perfectnations.com/blueprints/brazil/",
         "top": "Euro bonds 2030, 2033 and 2036",
         "amount": "EUR 5B",
@@ -1470,7 +1470,7 @@
       {
         "slug": "turkiye",
         "name": "Türkiye",
-        "n": 312,
+        "n": 314,
         "url": "https://perfectnations.com/blueprints/turkiye/",
         "top": "Green bond in euros due 2034",
         "amount": "1.25 billion euros",
@@ -1533,7 +1533,7 @@
       {
         "slug": "egypt",
         "name": "Egypt",
-        "n": 205,
+        "n": 206,
         "url": "https://perfectnations.com/blueprints/egypt/",
         "top": "Sustainability Samurai bond",
         "amount": "JPY 80B",
@@ -1560,7 +1560,7 @@
       {
         "slug": "ukraine",
         "name": "Ukraine",
-        "n": 164,
+        "n": 165,
         "url": "https://perfectnations.com/blueprints/ukraine/",
         "top": "GDP-linked warrants restructuring",
         "amount": "$3.5B",
@@ -1623,10 +1623,19 @@
       {
         "slug": "ghana",
         "name": "Ghana",
-        "n": 106,
+        "n": 108,
         "url": "https://perfectnations.com/blueprints/ghana/",
         "top": "Four-year fixed-rate bond",
         "amount": "GH¢3.15B",
+        "money": true
+      },
+      {
+        "slug": "ecuador",
+        "name": "Ecuador",
+        "n": 106,
+        "url": "https://perfectnations.com/blueprints/ecuador/",
+        "top": "International bonds 2034 and 2039",
+        "amount": "$4B",
         "money": true
       },
       {
@@ -1648,21 +1657,21 @@
         "money": true
       },
       {
-        "slug": "ecuador",
-        "name": "Ecuador",
-        "n": 104,
-        "url": "https://perfectnations.com/blueprints/ecuador/",
-        "top": "International bonds 2034 and 2039",
-        "amount": "$4B",
-        "money": true
-      },
-      {
         "slug": "peru",
         "name": "Peru",
         "n": 98,
         "url": "https://perfectnations.com/blueprints/peru/",
         "top": "Sustainable global bonds, 12 and 30 years",
         "amount": "$4.5bn",
+        "money": true
+      },
+      {
+        "slug": "senegal",
+        "name": "Senegal",
+        "n": 98,
+        "url": "https://perfectnations.com/blueprints/senegal/",
+        "top": "Second public bond offering of 2026",
+        "amount": "FCFA 338.2bn",
         "money": true
       },
       {
@@ -1675,18 +1684,9 @@
         "money": true
       },
       {
-        "slug": "senegal",
-        "name": "Senegal",
-        "n": 97,
-        "url": "https://perfectnations.com/blueprints/senegal/",
-        "top": "Second public bond offering of 2026",
-        "amount": "FCFA 338.2bn",
-        "money": true
-      },
-      {
         "slug": "cote-divoire",
         "name": "Côte d’Ivoire",
-        "n": 95,
+        "n": 96,
         "url": "https://perfectnations.com/blueprints/cote-d-ivoire/",
         "top": "Treasury bonds by auction, with the first 20-year bond in the Union",
         "amount": "FCFA 88bn",
@@ -1695,7 +1695,7 @@
       {
         "slug": "jordan",
         "name": "Jordan",
-        "n": 95,
+        "n": 96,
         "url": "https://perfectnations.com/blueprints/jordan/",
         "top": "Eurobond due 2032",
         "amount": "$700M",
@@ -1749,7 +1749,7 @@
       {
         "slug": "dr-congo",
         "name": "DR Congo",
-        "n": 86,
+        "n": 87,
         "url": "https://perfectnations.com/blueprints/dr-congo/",
         "top": "Debut Eurobond, dual tranche",
         "amount": "$1.25B",
@@ -1758,7 +1758,7 @@
       {
         "slug": "chile",
         "name": "Chile",
-        "n": 81,
+        "n": 82,
         "url": "https://perfectnations.com/blueprints/chile/",
         "top": "Swiss franc bonds, two tranches",
         "amount": "CHF 380M",
@@ -1776,7 +1776,7 @@
       {
         "slug": "uzbekistan",
         "name": "Uzbekistan",
-        "n": 79,
+        "n": 80,
         "url": "https://perfectnations.com/blueprints/uzbekistan/",
         "top": "Sovereign international bonds in soum (three years, 12.25%)",
         "amount": "UZS 12.2tn",
@@ -1828,21 +1828,21 @@
         "money": true
       },
       {
+        "slug": "el-salvador",
+        "name": "El Salvador",
+        "n": 65,
+        "url": "https://perfectnations.com/blueprints/el-salvador/",
+        "top": "Extended Fund Facility",
+        "amount": "$1.4bn",
+        "money": true
+      },
+      {
         "slug": "kazakhstan",
         "name": "Kazakhstan",
         "n": 65,
         "url": "https://perfectnations.com/blueprints/kazakhstan/",
         "top": "Sovereign Eurobonds in euros, five years",
         "amount": "700 million euros",
-        "money": true
-      },
-      {
-        "slug": "el-salvador",
-        "name": "El Salvador",
-        "n": 64,
-        "url": "https://perfectnations.com/blueprints/el-salvador/",
-        "top": "Extended Fund Facility",
-        "amount": "$1.4bn",
         "money": true
       },
       {
@@ -1857,25 +1857,25 @@
       {
         "slug": "cameroon",
         "name": "Cameroon",
-        "n": 62,
+        "n": 63,
         "url": "https://perfectnations.com/blueprints/cameroon/",
         "top": "International bond by private placement",
         "amount": "$750M",
         "money": true
       },
       {
-        "slug": "kyrgyzstan",
-        "name": "Kyrgyzstan",
-        "n": 61,
-        "url": "https://perfectnations.com/blueprints/kyrgyzstan/",
-        "top": "First sovereign Eurobond",
-        "amount": "$700M",
+        "slug": "guatemala",
+        "name": "Guatemala",
+        "n": 62,
+        "url": "https://perfectnations.com/blueprints/guatemala/",
+        "top": "Treasury bonds in the international market, maturing 2039",
+        "amount": "$800M",
         "money": true
       },
       {
         "slug": "palestine",
         "name": "Palestine",
-        "n": 61,
+        "n": 60,
         "url": "https://perfectnations.com/blueprints/state-of-palestine/",
         "top": "Flash Appeal for the Occupied Palestinian Territory 2026",
         "amount": "$4.06B",
@@ -1891,12 +1891,12 @@
         "money": true
       },
       {
-        "slug": "guatemala",
-        "name": "Guatemala",
+        "slug": "kyrgyzstan",
+        "name": "Kyrgyzstan",
         "n": 59,
-        "url": "https://perfectnations.com/blueprints/guatemala/",
-        "top": "Treasury bonds in the international market, maturing 2039",
-        "amount": "$800M",
+        "url": "https://perfectnations.com/blueprints/kyrgyzstan/",
+        "top": "First sovereign Eurobond",
+        "amount": "$700M",
         "money": true
       },
       {
@@ -1909,21 +1909,21 @@
         "money": true
       },
       {
+        "slug": "madagascar",
+        "name": "Madagascar",
+        "n": 55,
+        "url": "https://perfectnations.com/blueprints/madagascar/",
+        "top": "Integrated Urban Development and Resilience Project for Jobs (PRODUIRE2)",
+        "amount": "$225M",
+        "money": true
+      },
+      {
         "slug": "angola",
         "name": "Angola",
         "n": 54,
         "url": "https://perfectnations.com/blueprints/angola/",
         "top": "Eurobond, dual tranche",
         "amount": "$1.5B",
-        "money": true
-      },
-      {
-        "slug": "madagascar",
-        "name": "Madagascar",
-        "n": 54,
-        "url": "https://perfectnations.com/blueprints/madagascar/",
-        "top": "Integrated Urban Development and Resilience Project for Jobs (PRODUIRE2)",
-        "amount": "$225M",
         "money": true
       },
       {
@@ -1947,7 +1947,7 @@
       {
         "slug": "tajikistan",
         "name": "Tajikistan",
-        "n": 52,
+        "n": 51,
         "url": "https://perfectnations.com/blueprints/tajikistan/",
         "top": "Resilient Water Systems for All (RWS4All)",
         "amount": "$59.7M",
@@ -1965,10 +1965,19 @@
       {
         "slug": "poland",
         "name": "Poland",
-        "n": 49,
+        "n": 50,
         "url": "https://perfectnations.com/blueprints/poland/",
         "top": "Ten-year green bond in Swiss francs",
         "amount": "CHF 200M",
+        "money": true
+      },
+      {
+        "slug": "azerbaijan",
+        "name": "Azerbaijan",
+        "n": 49,
+        "url": "https://perfectnations.com/blueprints/azerbaijan/",
+        "top": "Azerbaijan Scaling-Up Renewable Energy Project (AZURE)",
+        "amount": "$173.5M",
         "money": true
       },
       {
@@ -1981,12 +1990,12 @@
         "money": true
       },
       {
-        "slug": "azerbaijan",
-        "name": "Azerbaijan",
-        "n": 47,
-        "url": "https://perfectnations.com/blueprints/azerbaijan/",
-        "top": "Azerbaijan Scaling-Up Renewable Energy Project (AZURE)",
-        "amount": "$173.5M",
+        "slug": "united-states",
+        "name": "United States",
+        "n": 48,
+        "url": "https://perfectnations.com/blueprints/united-states/",
+        "top": "Section 32 food purchase for food banks (October 2026)",
+        "amount": "$472.5M",
         "money": true
       },
       {
@@ -1999,12 +2008,12 @@
         "money": true
       },
       {
-        "slug": "united-states",
-        "name": "United States",
+        "slug": "panama",
+        "name": "Panama",
         "n": 47,
-        "url": "https://perfectnations.com/blueprints/united-states/",
-        "top": "Section 32 food purchase for food banks (October 2026)",
-        "amount": "$472.5M",
+        "url": "https://perfectnations.com/blueprints/panama/",
+        "top": "Global Bonds due 2034 and 2038, with a repurchase of nine Global Bonds",
+        "amount": "$2.98bn",
         "money": true
       },
       {
@@ -2017,21 +2026,21 @@
         "money": true
       },
       {
+        "slug": "moldova",
+        "name": "Moldova",
+        "n": 46,
+        "url": "https://perfectnations.com/blueprints/moldova/",
+        "top": "Growth and Resilience Development Policy Loan",
+        "amount": "$250M",
+        "money": true
+      },
+      {
         "slug": "myanmar",
         "name": "Myanmar",
         "n": 46,
         "url": "https://perfectnations.com/blueprints/myanmar/",
         "top": "EU humanitarian aid for Myanmar, 2026",
         "amount": "€38.6M",
-        "money": true
-      },
-      {
-        "slug": "moldova",
-        "name": "Moldova",
-        "n": 45,
-        "url": "https://perfectnations.com/blueprints/moldova/",
-        "top": "Growth and Resilience Development Policy Loan",
-        "amount": "$250M",
         "money": true
       },
       {
@@ -2059,15 +2068,6 @@
         "url": "https://perfectnations.com/blueprints/lebanon/",
         "top": "Revised Flash Appeal for Lebanon, March to August 2026",
         "amount": "$639.9M",
-        "money": true
-      },
-      {
-        "slug": "panama",
-        "name": "Panama",
-        "n": 42,
-        "url": "https://perfectnations.com/blueprints/panama/",
-        "top": "Global Bonds due 2034 and 2038, with a repurchase of nine Global Bonds",
-        "amount": "$2.98bn",
         "money": true
       },
       {
@@ -2116,21 +2116,21 @@
         "money": true
       },
       {
+        "slug": "guinea",
+        "name": "Guinea",
+        "n": 39,
+        "url": "https://perfectnations.com/blueprints/guinea/",
+        "top": "Extended Credit Facility and Extended Fund Facility, 38 months",
+        "amount": "SDR 310.59M",
+        "money": true
+      },
+      {
         "slug": "france",
         "name": "France",
         "n": 38,
         "url": "https://perfectnations.com/blueprints/france/",
         "top": "Caisse des Dépôts sustainable bond, 2031",
         "amount": "€1bn",
-        "money": true
-      },
-      {
-        "slug": "guinea",
-        "name": "Guinea",
-        "n": 38,
-        "url": "https://perfectnations.com/blueprints/guinea/",
-        "top": "Extended Credit Facility and Extended Fund Facility, 38 months",
-        "amount": "SDR 310.59M",
         "money": true
       },
       {
@@ -2181,7 +2181,7 @@
       {
         "slug": "papua-new-guinea",
         "name": "Papua New Guinea",
-        "n": 35,
+        "n": 34,
         "url": "https://perfectnations.com/blueprints/papua-new-guinea/",
         "top": "2026 Supplementary Budget",
         "amount": "K32,245M",
@@ -2203,6 +2203,15 @@
         "url": "https://perfectnations.com/blueprints/north-macedonia/",
         "top": "Tenth Eurobond, two tranches",
         "amount": "€1bn",
+        "money": true
+      },
+      {
+        "slug": "portugal",
+        "name": "Portugal",
+        "n": 33,
+        "url": "https://perfectnations.com/blueprints/portugal/",
+        "top": "Storm Kristin public infrastructure loan",
+        "amount": "€250M",
         "money": true
       },
       {
@@ -2242,21 +2251,21 @@
         "money": true
       },
       {
+        "slug": "uruguay",
+        "name": "Uruguay",
+        "n": 32,
+        "url": "https://perfectnations.com/blueprints/uruguay/",
+        "top": "Nominal peso and US dollar bonds",
+        "amount": "$1.7bn",
+        "money": true
+      },
+      {
         "slug": "netherlands",
         "name": "Netherlands",
         "n": 31,
         "url": "https://perfectnations.com/blueprints/netherlands/",
         "top": "New 20-year Dutch State Loan, DSL 2048",
         "amount": "€5.99bn",
-        "money": true
-      },
-      {
-        "slug": "uruguay",
-        "name": "Uruguay",
-        "n": 31,
-        "url": "https://perfectnations.com/blueprints/uruguay/",
-        "top": "Nominal peso and US dollar bonds",
-        "amount": "$1.7bn",
         "money": true
       },
       {
@@ -2269,6 +2278,24 @@
         "money": true
       },
       {
+        "slug": "bhutan",
+        "name": "Bhutan",
+        "n": 30,
+        "url": "https://perfectnations.com/blueprints/bhutan/",
+        "top": "Bhutan Livable and Resilient Cities Project (FP315)",
+        "amount": "$28M",
+        "money": true
+      },
+      {
+        "slug": "denmark",
+        "name": "Denmark",
+        "n": 30,
+        "url": "https://perfectnations.com/blueprints/denmark/",
+        "top": "Green government bond under the European Green Bond Standard (DGB 2.25% 2035G)",
+        "amount": "DKK 7bn",
+        "money": true
+      },
+      {
         "slug": "gabon",
         "name": "Gabon",
         "n": 30,
@@ -2278,39 +2305,12 @@
         "money": true
       },
       {
-        "slug": "portugal",
-        "name": "Portugal",
-        "n": 30,
-        "url": "https://perfectnations.com/blueprints/portugal/",
-        "top": "IFRRU 2030 rental housing line",
-        "amount": "€300M",
-        "money": true
-      },
-      {
-        "slug": "bhutan",
-        "name": "Bhutan",
-        "n": 29,
-        "url": "https://perfectnations.com/blueprints/bhutan/",
-        "top": "Bhutan Livable and Resilient Cities Project (FP315)",
-        "amount": "$28M",
-        "money": true
-      },
-      {
         "slug": "botswana",
         "name": "Botswana",
         "n": 29,
         "url": "https://perfectnations.com/blueprints/botswana/",
         "top": "Government Bond Issuance Programme, ceiling raised",
         "amount": "P85bn",
-        "money": true
-      },
-      {
-        "slug": "denmark",
-        "name": "Denmark",
-        "n": 29,
-        "url": "https://perfectnations.com/blueprints/denmark/",
-        "top": "Green government bond under the European Green Bond Standard (DGB 2.25% 2035G)",
-        "amount": "DKK 7bn",
         "money": true
       },
       {
@@ -2392,6 +2392,15 @@
         "url": "https://perfectnations.com/blueprints/malaysia/",
         "top": "Global sukuk, July 2026",
         "amount": "$1.5bn",
+        "money": true
+      },
+      {
+        "slug": "oman",
+        "name": "Oman",
+        "n": 25,
+        "url": "https://perfectnations.com/blueprints/oman/",
+        "top": "Government Development Bonds and domestic sovereign sukuk, 2026 borrowing plan",
+        "amount": "RO 850M",
         "money": true
       },
       {
@@ -2566,21 +2575,21 @@
         "money": true
       },
       {
-        "slug": "oman",
-        "name": "Oman",
-        "n": 19,
-        "url": "https://perfectnations.com/blueprints/oman/",
-        "top": "Government Development Bonds and domestic sovereign sukuk, 2026 borrowing plan",
-        "amount": "RO 850M",
-        "money": true
-      },
-      {
         "slug": "singapore",
         "name": "Singapore",
         "n": 19,
         "url": "https://perfectnations.com/blueprints/singapore/",
         "top": "Green SGS (Infrastructure), August 2046",
         "amount": "S$2.6bn",
+        "money": true
+      },
+      {
+        "slug": "syria",
+        "name": "Syria",
+        "n": 19,
+        "url": "https://perfectnations.com/blueprints/syria/",
+        "top": "Humanitarian Needs and Response Plan 2026",
+        "amount": "$2.92bn",
         "money": true
       },
       {
@@ -2611,15 +2620,6 @@
         "money": true
       },
       {
-        "slug": "syria",
-        "name": "Syria",
-        "n": 18,
-        "url": "https://perfectnations.com/blueprints/syria/",
-        "top": "Humanitarian Needs and Response Plan 2026",
-        "amount": "$2.92bn",
-        "money": true
-      },
-      {
         "slug": "belgium",
         "name": "Belgium",
         "n": 17,
@@ -2638,6 +2638,15 @@
         "money": true
       },
       {
+        "slug": "namibia",
+        "name": "Namibia",
+        "n": 17,
+        "url": "https://perfectnations.com/blueprints/namibia/",
+        "top": "Eurobond, redeemed",
+        "amount": "$750M",
+        "money": true
+      },
+      {
         "slug": "suriname",
         "name": "Suriname",
         "n": 17,
@@ -2653,15 +2662,6 @@
         "url": "https://perfectnations.com/blueprints/algeria/",
         "top": "Sovereign sukuk, first issue",
         "amount": "DZD 296.65bn",
-        "money": true
-      },
-      {
-        "slug": "namibia",
-        "name": "Namibia",
-        "n": 16,
-        "url": "https://perfectnations.com/blueprints/namibia/",
-        "top": "Eurobond, redeemed",
-        "amount": "$750M",
         "money": true
       },
       {
@@ -2692,6 +2692,15 @@
         "money": true
       },
       {
+        "slug": "finland",
+        "name": "Finland",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/finland/",
+        "top": "Recovery and resilience plan",
+        "amount": "€1.95bn",
+        "money": true
+      },
+      {
         "slug": "kiribati",
         "name": "Kiribati",
         "n": 15,
@@ -2710,21 +2719,21 @@
         "money": true
       },
       {
+        "slug": "sweden",
+        "name": "Sweden",
+        "n": 15,
+        "url": "https://perfectnations.com/blueprints/sweden/",
+        "top": "Kommuninvest social sustainability loans, 2025",
+        "amount": "SEK 7bn",
+        "money": true
+      },
+      {
         "slug": "vanuatu",
         "name": "Vanuatu",
         "n": 15,
         "url": "https://perfectnations.com/blueprints/vanuatu/",
         "top": "Australia, earthquake humanitarian and recovery assistance",
         "amount": "A$28M",
-        "money": true
-      },
-      {
-        "slug": "finland",
-        "name": "Finland",
-        "n": 14,
-        "url": "https://perfectnations.com/blueprints/finland/",
-        "top": "Recovery and resilience plan",
-        "amount": "€1.95bn",
         "money": true
       },
       {
@@ -2764,21 +2773,30 @@
         "money": false
       },
       {
-        "slug": "comoros",
-        "name": "Comoros",
+        "slug": "iceland",
+        "name": "Iceland",
         "n": 13,
-        "url": "https://perfectnations.com/blueprints/comoros/",
-        "top": "Shock Responsive and Resilient Social Safety Net Project",
-        "amount": "$11M",
+        "url": "https://perfectnations.com/blueprints/iceland/",
+        "top": "Landsvirkjun green bonds, US private placement, 2026",
+        "amount": "$220M",
         "money": true
       },
       {
-        "slug": "sweden",
-        "name": "Sweden",
+        "slug": "lithuania",
+        "name": "Lithuania",
         "n": 13,
-        "url": "https://perfectnations.com/blueprints/sweden/",
-        "top": "Kommuninvest social sustainability loans, 2025",
-        "amount": "SEK 7bn",
+        "url": "https://perfectnations.com/blueprints/lithuania/",
+        "top": "Green securitisation of renovation loans (Vytis Reno Loans)",
+        "amount": "€112M",
+        "money": true
+      },
+      {
+        "slug": "comoros",
+        "name": "Comoros",
+        "n": 12,
+        "url": "https://perfectnations.com/blueprints/comoros/",
+        "top": "Shock Responsive and Resilient Social Safety Net Project",
+        "amount": "$11M",
         "money": true
       },
       {
@@ -2797,33 +2815,6 @@
         "url": "https://perfectnations.com/blueprints/djibouti/",
         "top": "Horn of Africa Initiative: Djibouti Regional Economic Corridor",
         "amount": "$45M",
-        "money": true
-      },
-      {
-        "slug": "iceland",
-        "name": "Iceland",
-        "n": 12,
-        "url": "https://perfectnations.com/blueprints/iceland/",
-        "top": "Landsvirkjun green bonds, US private placement, 2026",
-        "amount": "$220M",
-        "money": true
-      },
-      {
-        "slug": "lithuania",
-        "name": "Lithuania",
-        "n": 12,
-        "url": "https://perfectnations.com/blueprints/lithuania/",
-        "top": "Green securitisation of renovation loans (Vytis Reno Loans)",
-        "amount": "€112M",
-        "money": true
-      },
-      {
-        "slug": "sao-tome-and-principe",
-        "name": "São Tomé and Príncipe",
-        "n": 12,
-        "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/",
-        "top": "Youth Employment Opportunities Project",
-        "amount": "$21M",
         "money": true
       },
       {
@@ -2854,6 +2845,15 @@
         "money": true
       },
       {
+        "slug": "estonia",
+        "name": "Estonia",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/estonia/",
+        "top": "Recovery and resilience plan",
+        "amount": "€953M",
+        "money": true
+      },
+      {
         "slug": "micronesia",
         "name": "Micronesia",
         "n": 11,
@@ -2869,6 +2869,15 @@
         "url": "https://perfectnations.com/blueprints/saint-lucia/",
         "top": "Eight-year Government bond (LCG080834), Regional Government Securities Market",
         "amount": "EC$47.3M",
+        "money": true
+      },
+      {
+        "slug": "sao-tome-and-principe",
+        "name": "São Tomé and Príncipe",
+        "n": 11,
+        "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/",
+        "top": "Youth Employment Opportunities Project",
+        "amount": "$21M",
         "money": true
       },
       {
@@ -2890,13 +2899,22 @@
         "money": true
       },
       {
-        "slug": "estonia",
-        "name": "Estonia",
+        "slug": "italy",
+        "name": "Italy",
         "n": 10,
-        "url": "https://perfectnations.com/blueprints/estonia/",
-        "top": "Recovery and resilience plan",
-        "amount": "€953M",
+        "url": "https://perfectnations.com/blueprints/italy/",
+        "top": "CDP social bond, February 2034",
+        "amount": "€750M",
         "money": true
+      },
+      {
+        "slug": "palau",
+        "name": "Palau",
+        "n": 10,
+        "url": "https://perfectnations.com/blueprints/palau/",
+        "top": "Regional Programmatic Approach on Climate Action (FP318)",
+        "amount": "",
+        "money": false
       },
       {
         "slug": "south-korea",
@@ -2917,15 +2935,6 @@
         "money": true
       },
       {
-        "slug": "italy",
-        "name": "Italy",
-        "n": 9,
-        "url": "https://perfectnations.com/blueprints/italy/",
-        "top": "CDP social bond, February 2034",
-        "amount": "€750M",
-        "money": true
-      },
-      {
         "slug": "monaco",
         "name": "Monaco",
         "n": 9,
@@ -2942,15 +2951,6 @@
         "top": "Intergenerational Trust Fund for the People of the Republic of Nauru",
         "amount": "A$412M",
         "money": true
-      },
-      {
-        "slug": "palau",
-        "name": "Palau",
-        "n": 9,
-        "url": "https://perfectnations.com/blueprints/palau/",
-        "top": "Regional Programmatic Approach on Climate Action (FP318)",
-        "amount": "",
-        "money": false
       },
       {
         "slug": "saint-vincent-and-the-grenadines",
@@ -3018,7 +3018,7 @@
       {
         "slug": "venezuela",
         "name": "Venezuela",
-        "n": 7,
+        "n": 8,
         "url": "https://perfectnations.com/blueprints/venezuela/",
         "top": "External bonds of the Republic and PDVSA: comprehensive debt restructuring",
         "amount": "",
@@ -3197,7 +3197,7 @@
       }
     ],
     "note": "Counts, never sums: the amounts are in many currencies. Every line is dated and sourced on its blueprint.",
-    "as_of": "2026-12-30T06:31Z"
+    "as_of": "2027-01-01T07:34Z"
   },
   "funders": {
     "eyebrow": "Who finances the Living Line",

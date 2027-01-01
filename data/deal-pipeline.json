@@ -1,6 +1,6 @@
 {
  "page": "deal-pipeline",
- "updated": "2026-12-15",
+ "updated": "2027-01-01",
  "about": "The Perfect Nations deal pipeline: every financeable Solution designed for the 195 blueprints, one line each. Built by tools/build_pipeline.py from data/state-of-nations.json, data/solutions-by-nation.json and data/more-solutions.json; do not edit by hand. Read by perfectnations.com/for-funders/.",
  "stage": "Designed: each line is designed by Perfect Nations from public data. A line becomes a mandate only when the nation asks for it.",
  "count": {
@@ -1976,9 +1976,9 @@
    "advises": "Nations where shelter is furthest from reach should issue a social bond whose proceeds can be spent only on eligible homes, toilets and sewers.",
    "instrument": "Social bond",
    "at_work": {
-    "name": "Energy-efficiency loans for low-income households, Partner Microcredit Foundation",
-    "amount": "€3.5M",
-    "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/partner-microcredit-foundation-supporting-energy-efficiency-investments-for-low-income-households-in-bih/"
+    "name": "Housing finance loan to Mikra, Habitat for Humanity’s MicroBuild Fund",
+    "amount": "€1.5 million",
+    "url": "https://www.habitat.org/media/28891/view"
    },
    "proof": {
     "where": "Ecuador",
@@ -2236,9 +2236,9 @@
    "advises": "Nations where shelter is furthest from reach should issue a social bond whose proceeds can be spent only on eligible homes, toilets and sewers.",
    "instrument": "Social bond",
    "at_work": {
-    "name": "Green leasing syndicated loan: Haitong Unitrust International Financial Leasing",
-    "amount": "CNY 1.2bn",
-    "url": "https://www.ndb.int/news/new-development-bank-bank-of-china-and-haitong-unitrust-financial-leasing-sign-rmb-1-2-billion-syndicated-loan-agreement-to-support-environmental-projects-in-china/"
+    "name": "Wastewater and water supply: China Water Affairs Group",
+    "amount": "$150M",
+    "url": "https://www.adb.org/news/adb-cwa-sign-deal-improve-wastewater-management-system-prc"
    },
    "proof": {
     "where": "Ecuador",
@@ -2557,12 +2557,12 @@
    "region": "Africa",
    "standard": "Education",
    "title": "Finance learning, not only classrooms.",
-   "challenge": "81.1% of young people in Equatorial Guinea do not complete lower secondary school, on 2015 data.",
+   "challenge": "72.8% of young people in Equatorial Guinea do not complete lower secondary school, on 2021 data.",
    "advises": "Nations where education is furthest from reach should borrow on a Program-for-Results basis, releasing each tranche only when pupils reach an agreed learning level, verified independently.",
    "instrument": "Program-for-Results",
    "at_work": {
     "name": "Project to Strengthen Human Capital in Support of Economic and Social Inclusion, phase 1 (PARCH 1)",
-    "amount": "€58.61M",
+    "amount": "€58.62M",
     "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-equatorial-guinea-sign-eu58-million-financing-agreement-youth-inclusion-and-employment-88284"
    },
    "proof": {
@@ -2574,7 +2574,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169380"
    },
    "source": {
-    "label": "World Bank, 2015",
+    "label": "World Bank, 2021",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GQ"
    },
    "url": "https://perfectnations.com/blueprints/equatorial-guinea/"
@@ -2591,9 +2591,9 @@
    "advises": "Nations where energy is furthest from reach should issue a sovereign green bond ring-fenced for clean power and clean cooking.",
    "instrument": "Sovereign green bond",
    "at_work": {
-    "name": "Desert to Power Eritrea 12 MW Mini-Grid Project",
-    "amount": "$19.5M",
-    "url": "https://allafrica.com/stories/202503240627.html"
+    "name": "Dekemhare 30 MW Solar PV Project",
+    "amount": "$49.92M",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/eritrea-african-development-bank-board-approves-us4992-million-build-30-mw-solar-photovoltaic-power-plant-dekemhare-60271"
    },
    "proof": {
     "where": "India",
@@ -3121,9 +3121,9 @@
    "advises": "Nations where shelter is furthest from reach should issue a social bond whose proceeds can be spent only on eligible homes, toilets and sewers.",
    "instrument": "Social bond",
    "at_work": {
-    "name": "Japan Emergency Grant, share for Iran",
-    "amount": "$10M",
-    "url": "https://www.mofa.go.jp/press/release/pressite_000001_02464.html"
+    "name": "UN Central Emergency Response Fund, rapid response for Iran",
+    "amount": "$12M",
+    "url": "https://cerf.un.org/what-we-do/allocation/2026/summary/CERF-IRN-26-RR-1538"
    },
    "proof": {
     "where": "Ecuador",
@@ -3435,6 +3435,11 @@
    "challenge": "74.3% of Lebanese lack safely managed sanitation.",
    "advises": "Nations where shelter is furthest from reach should issue a social bond whose proceeds can be spent only on eligible homes, toilets and sewers.",
    "instrument": "Social bond",
+   "at_work": {
+    "name": "Lake Qaraoun Pollution Prevention Project",
+    "amount": "$55M",
+    "url": "https://documents1.worldbank.org/curated/en/099062426121555045/pdf/BOSIB-f73d40d2-8802-410b-acf5-f61b31cd783c.pdf"
+   },
    "proof": {
     "where": "Ecuador",
     "year": "2020",
@@ -3461,9 +3466,9 @@
    "advises": "Nations where energy is furthest from reach should issue a sovereign green bond ring-fenced for clean power and clean cooking.",
    "instrument": "Sovereign green bond",
    "at_work": {
-    "name": "Regional Emergency Solar Power Intervention Project (RESPITE), additional financing",
-    "amount": "$57M",
-    "url": "https://emansion.gov.lr/node/9252"
+    "name": "Beyond the Grid Fund for Africa: results-based financing for off-grid energy, Liberia",
+    "amount": "5.5 MEUR",
+    "url": "https://openaid.se/contributions/SE-0-SE-6-12534"
    },
    "proof": {
     "where": "India",
@@ -3520,6 +3525,11 @@
    "challenge": "5.5% of young people in Liechtenstein do not complete lower secondary school.",
    "advises": "Nations where education is furthest from reach should borrow on a Program-for-Results basis, releasing each tranche only when pupils reach an agreed learning level, verified independently.",
    "instrument": "Program-for-Results",
+   "at_work": {
+    "name": "School centre Unterland II, Ruggell",
+    "amount": "CHF 56.1M",
+    "url": "https://www.gesetze.li/chrono/pdf/2026268000"
+   },
    "proof": {
     "where": "Tanzania",
     "year": "2021",
@@ -3605,6 +3615,11 @@
    "challenge": "42% of children in Malaysia cannot read a simple text by the end of primary school, on 2019 data.",
    "advises": "Nations where education is furthest from reach should borrow on a Program-for-Results basis, releasing each tranche only when pupils reach an agreed learning level, verified independently.",
    "instrument": "Program-for-Results",
+   "at_work": {
+    "name": "Sustainability sukuk, April 2021",
+    "amount": "$1.3bn",
+    "url": "https://www.mof.gov.my/portal/en/news/press-citations/malaysia-s-sustainability-sukuk-oversubscribed-by-6-4-times-allocation-well-spread-globally"
+   },
    "proof": {
     "where": "Tanzania",
     "year": "2021",
@@ -3631,9 +3646,9 @@
    "advises": "Nations where shelter is furthest from reach should issue a social bond whose proceeds can be spent only on eligible homes, toilets and sewers.",
    "instrument": "Social bond",
    "at_work": {
-    "name": "500 social housing units in Malé",
-    "amount": "",
-    "url": "https://blogs.presidency.gov.mv/daily-blogs/maldives-and-china-sign-agreement-for-500-social-housing-units-in-male"
+    "name": "Interest-free loan for 504 homes in Malé",
+    "amount": "CNY 300M",
+    "url": "https://www.finance.gov.mv/index.php/media/news/maldives-and-china-sign-rmb-yuan-300-million-interest-free-loan-agreement-for-504-homes"
    },
    "proof": {
     "where": "Ecuador",
@@ -3722,7 +3737,7 @@
    "instrument": "Small-business credit guarantee",
    "at_work": {
     "name": "Urban Resilience Project, additional financing",
-    "amount": "",
+    "amount": "$30M",
     "url": "https://www.worldbank.org/en/news/press-release/2026/04/08/new-world-bank-support-to-strengthen-disaster-resilience-and-protect-jobs-in-the-marshall-islands"
    },
    "proof": {
@@ -3866,9 +3881,9 @@
    "advises": "Nations where water is furthest from reach should swap costly debt for cheaper, guaranteed debt and commit the savings to water and sewerage.",
    "instrument": "Debt-for-climate-resilience swap",
    "at_work": {
-    "name": "Gerlug Green Apartments",
-    "amount": "$30M",
-    "url": "https://www.adb.org/news/adb-supports-mongolias-first-green-certified-residential-complex-built-private-sector"
+    "name": "Mongolia Water Compact",
+    "amount": "$350M",
+    "url": "https://www.mcc.gov/news-and-events/release/release-033126-mongolia-water-compact-completion/"
    },
    "proof": {
     "where": "El Salvador",
@@ -3956,9 +3971,9 @@
    "advises": "Nations where water is furthest from reach should swap costly debt for cheaper, guaranteed debt and commit the savings to water and sewerage.",
    "instrument": "Debt-for-climate-resilience swap",
    "at_work": {
-    "name": "Development Fund Projection, 2025–26",
-    "amount": "A$157.7M",
-    "url": "https://naurufinance.info/wp-content/uploads/2025/09/Draft-Dev-Fund-Speech-FY25-26_FINAL.pdf"
+    "name": "Sustainable and Resilient Urban Development Project",
+    "amount": "$37.5M",
+    "url": "https://www.adb.org/news/adb-helps-nauru-transformative-investment-resilient-urban-services"
    },
    "proof": {
     "where": "El Salvador",
@@ -4235,6 +4250,11 @@
    "challenge": "28.1% of Palauans are moderately or severely food insecure.",
    "advises": "Nations where food is furthest from reach should buy drought insurance that releases funds on measured rainfall, with the trigger and the price of the cover set district by district before the season begins.",
    "instrument": "Sovereign drought insurance",
+   "at_work": {
+    "name": "Adapting tuna-dependent Pacific Island communities and economies to climate change (FP259)",
+    "amount": "",
+    "url": "https://www.greenclimate.fund/project/fp259"
+   },
    "proof": {
     "where": "Malawi",
     "year": "2024",
@@ -4244,7 +4264,7 @@
     "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-african-risk-capacity-group-issue-112-million-insurance-payout-government-malawi-73593"
    },
    "source": {
-    "label": "FAO, 2023",
+    "label": "FAO, 2024",
     "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PW"
    },
    "url": "https://perfectnations.com/blueprints/palau/"
@@ -4432,13 +4452,13 @@
    "region": "Europe",
    "standard": "Education",
    "title": "Finance learning, not only classrooms.",
-   "challenge": "22% of young people in Romania do not complete lower secondary school.",
+   "challenge": "23.2% of young people in Romania do not complete lower secondary school, on 2024 data.",
    "advises": "Nations where education is furthest from reach should borrow on a Program-for-Results basis, releasing each tranche only when pupils reach an agreed learning level, verified independently.",
    "instrument": "Program-for-Results",
    "at_work": {
-    "name": "Schools, housing and urban regeneration, Bucharest Sector 2",
-    "amount": "€38.8M",
-    "url": "https://coebank.org/en/news-and-publications/news/bucharests-sector-2-and-ceb-partner-to-invest-388-million-in-schools-housing-and-urban-regeneration/"
+    "name": "Roma integration through education and capacity building",
+    "amount": "€3M",
+    "url": "https://coebank.org/en/about/member-countries/romania/"
    },
    "proof": {
     "where": "Tanzania",
@@ -4449,7 +4469,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169380"
    },
    "source": {
-    "label": "World Bank, 2023",
+    "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
    },
    "url": "https://perfectnations.com/blueprints/romania/"
@@ -4521,9 +4541,9 @@
    "advises": "Nations where livelihoods are furthest from reach should set up a facility that guarantees most of each small-business loan, so that local banks lend to the firms they would otherwise turn away.",
    "instrument": "Small-business credit guarantee",
    "at_work": {
-    "name": "FISH-ADAPT: climate resilience for Saint Lucia’s fisheries communities (SAP053)",
-    "amount": "$14.75M",
-    "url": "https://www.greenclimate.fund/project/sap053"
+    "name": "Climate Actions for Building Resilience in Coastal Communities (CABRIC) in the Caribbean (FP325)",
+    "amount": "",
+    "url": "https://www.greenclimate.fund/portfolio/projects/fp325"
    },
    "proof": {
     "where": "Morocco",
@@ -4892,7 +4912,7 @@
    "region": "Asia",
    "standard": "Food",
    "title": "Protect the harvest before it fails.",
-   "challenge": "5.4% of people in the Republic of Korea are moderately or severely food insecure.",
+   "challenge": "5.8% of people in the Republic of Korea are moderately or severely food insecure.",
    "advises": "Nations where food is furthest from reach should buy drought insurance that releases funds on measured rainfall, with the trigger and the price of the cover set district by district before the season begins.",
    "instrument": "Sovereign drought insurance",
    "proof": {
@@ -4904,7 +4924,7 @@
     "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-african-risk-capacity-group-issue-112-million-insurance-payout-government-malawi-73593"
    },
    "source": {
-    "label": "FAO, 2023",
+    "label": "FAO, 2024",
     "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KR"
    },
    "url": "https://perfectnations.com/blueprints/south-korea/"
