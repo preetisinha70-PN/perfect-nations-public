@@ -1,12 +1,24 @@
 {
  "page": "ticker",
  "updated": "2026-12-31",
- "edition": "7 am",
+ "edition": "7 pm",
  "count": {
-  "deals": 443,
-  "nations": 137
+  "deals": 452,
+  "nations": 140
  },
  "items": [
+  {
+   "date": "2026-12-31",
+   "nation": "Syria",
+   "slug": "syria",
+   "figure": "US$90m",
+   "line": "Deposit to help settle arrears",
+   "signal": "",
+   "type": "Development bank financing",
+   "title": "IsDB and SFD Sign US$90 Million Investment Deposit Agreement to Help Resume Development Financing in Syria and Support Its Recovery",
+   "source": "Islamic Development Bank",
+   "url": "https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery"
+  },
   {
    "date": "2026-12-30",
    "nation": "Portugal",
@@ -138,18 +150,6 @@
    "title": "CAF respalda a Ecuador con USD 185 millones en financiamiento y USD 300 mil en ayuda humanitaria para enfrentar el fenómeno de El Niño",
    "source": "CAF",
    "url": "https://www.caf.com/es/actualidad/noticias/caf-respalda-a-ecuador-con-usd-185-millones-en-financiamiento-y-usd-300-mil-en-ayuda-humanitaria-para-enfrentar-el-fenomeno-de-el-nino/"
-  },
-  {
-   "date": "2026-12-24",
-   "nation": "Oman",
-   "slug": "oman",
-   "figure": "OMR 82.5m",
-   "line": "Hospital, road and small firm credit",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "سلطنة عُمان توقّع على 3 اتفاقيات تمويل بقيمة 82.5 مليون ريال عُماني لمشروعات صحية وتنموية",
-   "source": "Oman News Agency",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478733"
   }
  ]
 }
