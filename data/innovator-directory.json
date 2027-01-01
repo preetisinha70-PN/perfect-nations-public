@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "about": "The Innovator Directory of Perfect Nations: innovators already at work on the BASE standards, each listed in a recognised programme's own public portfolio and linked to its own site. One line each, in Perfect Nations' own words; no figure unless a primary source gives it. Read live by Innovator Profiles (/innovators/), 24 cards at a time. Kept by the Innovator Steward, in bulk runs, by pull request (Preeti Sinha, Founder and Chief Designer, 15 Dec 2026: \"I want thousands of innovators in the site\").",
   "kinds": [
     "Innovative enterprise",
@@ -180,6 +180,42 @@
     "food-planet-prize": {
       "name": "Curt Bergfors Food Planet Prize",
       "url": "https://foodplanetprize.org/"
+    },
+    "eep-africa": {
+      "name": "EEP Africa (Nordic Development Fund)",
+      "url": "https://eepafrica.org/"
+    },
+    "preo": {
+      "name": "PREO, Powering Renewable Energy Opportunities (Carbon Trust and Energy 4 Impact)",
+      "url": "https://preo.org/"
+    },
+    "hundred-global-collection": {
+      "name": "HundrED Global Collection",
+      "url": "https://hundred.org/"
+    },
+    "toilet-board-accelerator": {
+      "name": "Toilet Board Coalition Accelerator",
+      "url": "https://toiletboard.org/"
+    },
+    "securing-water-for-food": {
+      "name": "Securing Water for Food Grand Challenge",
+      "url": "https://securingwaterforfood.org/"
+    },
+    "unreasonable": {
+      "name": "Unreasonable Group",
+      "url": "https://unreasonablegroup.com/"
+    },
+    "halcyon": {
+      "name": "Halcyon",
+      "url": "https://halcyonaccelerator.org/"
+    },
+    "global-good-fund": {
+      "name": "The Global Good Fund",
+      "url": "https://globalgoodfund.org/"
+    },
+    "lipman-family-prize": {
+      "name": "Lipman Family Prize (Wharton School, University of Pennsylvania)",
+      "url": "https://lipmanfamilyprize.wharton.upenn.edu/"
     }
   },
   "innovators": [
@@ -15519,6 +15555,1066 @@
       "url": "https://www.adoptaunabuelo.org/",
       "programme": "eib-social-innovation-tournament",
       "listing": "https://eib.org/en/stories/retirement-home-coronavirus-crisis"
+    },
+    {
+      "slug": "dream-project",
+      "name": "DREAM Project",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Dominican Republic"
+      ],
+      "where": "Puerto Plata province, Dominican Republic",
+      "line": "Runs early childhood classes, reading clubs, summer learning and technical training for children and young people in underserved Dominican communities.",
+      "url": "https://www.dominicandream.org/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/literacy/laureates",
+      "year": 2023
+    },
+    {
+      "slug": "feed-ghana",
+      "name": "FEED Ghana",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Ghana"
+      ],
+      "where": "Five regions of Ghana",
+      "line": "Brings books, reading spots and digital learning to children in communities without libraries, with scholarships and mentoring for young people.",
+      "url": "https://feedghana.org/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/literacy/laureates",
+      "year": 2024
+    },
+    {
+      "slug": "sokola-institute",
+      "name": "Sokola Institute",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Indonesia"
+      ],
+      "where": "Jambi, Sumba and other parts of Indonesia",
+      "line": "Teaches reading and writing to indigenous and other marginalised communities in Indonesia, starting from the mother tongue and local culture.",
+      "url": "https://www.sokola.org/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/literacy/laureates",
+      "year": 2024
+    },
+    {
+      "slug": "inepe",
+      "name": "INEPE",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Ecuador"
+      ],
+      "where": "South-west Quito, Ecuador",
+      "line": "Runs a community school, an early childhood centre, a teacher-training institute and arts programmes for families in the south-west of Quito.",
+      "url": "https://inepe.net/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/literacy/laureates",
+      "year": 2025
+    },
+    {
+      "slug": "fundacion-elche-acoge",
+      "name": "Fundación Elche Acoge",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood",
+        "Education"
+      ],
+      "nations": [
+        "Spain"
+      ],
+      "where": "Elche, Spain",
+      "line": "Gives newly arrived migrants and refugees temporary homes, help with basic needs, and guidance on work, training and housing.",
+      "url": "https://www.elcheacoge.org/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/literacy/laureates",
+      "year": 2018
+    },
+    {
+      "slug": "reprograma",
+      "name": "{reprograma}",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Brazil"
+      ],
+      "where": "São Paulo, Brazil",
+      "line": "Teaches programming free of charge to women and girls in vulnerable situations, with priority for Black and trans women, and helps graduates find work.",
+      "url": "https://reprograma.com.br/",
+      "programme": "unesco-education-prizes",
+      "listing": "https://www.unesco.org/en/prizes/girls-womens-education/laureates",
+      "year": 2021
+    },
+    {
+      "slug": "zayith-yogurt",
+      "name": "Zayith Yogurt",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food"
+      ],
+      "nations": [
+        "Nigeria"
+      ],
+      "where": "Lagos, Nigeria",
+      "line": "Makes Greek yogurt and yogurt drinks in Lagos and sells them to families through its online shop and retail outlets across Nigeria.",
+      "url": "https://zayithyogurt.com/",
+      "programme": "africas-business-heroes",
+      "listing": "https://africabusinessheroes.org/en/the-prize/finalists/all/top100",
+      "year": 2026
+    },
+    {
+      "slug": "canopy-housing",
+      "name": "Canopy",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter",
+        "Livelihood"
+      ],
+      "nations": [
+        "United Kingdom"
+      ],
+      "where": "Leeds, England",
+      "line": "Renovates long-empty houses in Leeds with volunteers and future tenants, then lets them as affordable, supported homes to people who are homeless or in housing need.",
+      "url": "https://www.canopyhousing.org/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/awards/winners/self-help-housing-in-the-north-of-england/",
+      "year": 2015
+    },
+    {
+      "slug": "buildingcommunityworkshop",
+      "name": "buildingcommunityWORKSHOP",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Texas",
+      "line": "Designs affordable homes with Texas residents, including houses rebuilt after storms and starter homes that families can extend room by room.",
+      "url": "https://www.bcworkshop.org/",
+      "programme": "world-habitat-awards",
+      "listing": "https://world-habitat.org/world-habitat-awards/winners-and-finalists/micasita-incremental-financing-for-affordable-home-expansion/",
+      "year": 2021
+    },
+    {
+      "slug": "la-titaranya",
+      "name": "La Titaranya",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "Spain"
+      ],
+      "where": "Valls, Catalonia",
+      "line": "A housing cooperative that restores old buildings in the historic centre of Valls as affordable, stable homes and shared premises for its member families and local groups.",
+      "url": "https://latitaranya.coop/",
+      "programme": "european-social-innovation-competition",
+      "listing": "https://eic.ec.europa.eu/news/european-social-innovation-competition-2022-21-finalists-challenge-prize-announced-2022-08-10_en",
+      "year": 2022
+    },
+    {
+      "slug": "little-sun",
+      "name": "Little Sun",
+      "kind": "Social enterprise",
+      "standards": [
+        "Energy",
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Zambia"
+      ],
+      "where": "Chibombo and Lusaka, Zambia",
+      "line": "Opens solar community hubs in rural Zambia where smallholder dairy farmers can chill their milk and sell it to the formal market.",
+      "url": "https://littlesun.org/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/documents/About-The-Fund/EEP_NewPortfolio2025.pdf",
+      "year": 2025
+    },
+    {
+      "slug": "toto-safi",
+      "name": "Toto Safi",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Rwanda",
+        "Kenya",
+        "Tanzania",
+        "Uganda"
+      ],
+      "where": "Rwanda and East Africa",
+      "line": "Makes reusable nappies, period underwear and nursing pads in small factories led by women, for mothers, babies and teenagers in East Africa.",
+      "url": "https://totosafi.com/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/documents/About-The-Fund/EEP_NewPortfolio2025.pdf",
+      "year": 2025
+    },
+    {
+      "slug": "plentify",
+      "name": "Plentify",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "South Africa",
+      "line": "Makes controllers that run home water heaters, solar panels and batteries at the best hours, so South African households use less grid power.",
+      "url": "https://plentify.io/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/documents/About-The-Fund/2021-new-portfolio.pdf",
+      "year": 2021
+    },
+    {
+      "slug": "mopo",
+      "name": "MOPO",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Livelihood"
+      ],
+      "nations": [
+        "Sierra Leone",
+        "Liberia",
+        "Nigeria",
+        "DR Congo",
+        "Chad"
+      ],
+      "where": "West and Central Africa",
+      "line": "Rents out batteries charged at solar hubs run by local agents, giving power to homes and small shops that lack reliable electricity.",
+      "url": "https://mopo.co/",
+      "programme": "preo",
+      "listing": "https://www.preo.org/wp-content/uploads/2024/02/PREO_M&E_REPORT_16_February_2024.pdf"
+    },
+    {
+      "slug": "seenaryo",
+      "name": "Seenaryo",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Lebanon",
+        "Jordan",
+        "Palestine"
+      ],
+      "where": "Lebanon, Jordan and Palestine",
+      "line": "Uses theatre and play to help children and young people learn, in classrooms and in refugee communities.",
+      "url": "https://www.seenaryo.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/seenaryo",
+      "year": 2025
+    },
+    {
+      "slug": "school-the-world",
+      "name": "School the World",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Guatemala",
+        "Honduras",
+        "Panama"
+      ],
+      "where": "Rural Guatemala, Honduras and Panama",
+      "line": "Builds schools and playgrounds, trains parents and teachers, and tutors children in remote rural communities who have fallen behind.",
+      "url": "https://schooltheworld.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/school-the-world-s-accelerated-learning-recovery-program",
+      "year": 2026
+    },
+    {
+      "slug": "enabling-leadership",
+      "name": "Enabling Leadership",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "India",
+        "Cambodia",
+        "Kenya"
+      ],
+      "where": "India, Cambodia and Kenya",
+      "line": "Teaches life skills to children from low-income communities through mixed football leagues, music and building challenges.",
+      "url": "https://enablingleadership.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/enabling-leadership-el-play",
+      "year": 2026
+    },
+    {
+      "slug": "sina-social-innovation-academy",
+      "name": "SINA (Social Innovation Academy)",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Uganda, with communities in other nations",
+      "line": "Runs self-organised learning communities where refugees and other disadvantaged young people build skills and start social enterprises.",
+      "url": "https://socialinnovationacademy.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/6-sina-social-innovation-academy",
+      "year": 2026
+    },
+    {
+      "slug": "protsahan-india-foundation",
+      "name": "Protsahan India Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "Delhi, India",
+      "line": "Gives adolescent girls in city slum communities schooling support, health care, protection from abuse and help to heal.",
+      "url": "https://protsahan.co.in/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/protsahan-girl-champions-program",
+      "year": 2025
+    },
+    {
+      "slug": "afrikids",
+      "name": "AfriKids",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Ghana"
+      ],
+      "where": "Northern Ghana",
+      "line": "Works with communities in Ghana to keep children in school, protect them from harm and strengthen family livelihoods.",
+      "url": "https://afrikids.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/afrikids-powerhouse-communities",
+      "year": 2026
+    },
+    {
+      "slug": "padher",
+      "name": "PadHer",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Education"
+      ],
+      "nations": [
+        "Nigeria"
+      ],
+      "where": "Lagos, Nigeria, and other African nations",
+      "line": "Teaches African schoolgirls about periods and puberty through comics, games and workshops, and gives reusable pads to girls in need.",
+      "url": "https://padher.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/padher",
+      "year": 2026
+    },
+    {
+      "slug": "jusoor",
+      "name": "Jusoor",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Syria",
+        "Lebanon"
+      ],
+      "where": "Syria and Lebanon",
+      "line": "Helps Syrian children and young people keep learning through support classes, lessons by WhatsApp, scholarships and job training.",
+      "url": "https://www.jusoor.ngo/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/azima-an-online-arabic-learning-platform-for-refugees",
+      "year": 2026
+    },
+    {
+      "slug": "community-keepers",
+      "name": "Community Keepers",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Education"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "Western Cape, South Africa",
+      "line": "Places counselling rooms on school grounds, where learners and their caregivers in low-income areas get mental health care and life skills.",
+      "url": "https://communitykeepers.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/community-keepers",
+      "year": 2026
+    },
+    {
+      "slug": "notopedia",
+      "name": "Notopedia",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "India",
+      "line": "Offers free online study help for school boards, entrance tests and public job exams to students and job seekers in India.",
+      "url": "https://www.notopedia.com/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/collections/hundred-global-collection-2026",
+      "year": 2026
+    },
+    {
+      "slug": "esonga-care",
+      "name": "Esonga Care",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Jinja, Uganda",
+      "line": "Sells low-cost pads, menstrual cups and hygiene kits to women and girls in remote communities, through kiosks and local agents.",
+      "url": "https://www.esongacare.com/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/introducing-the-2026-cohort-of-the-toilet-board-coalition-accelerator/",
+      "year": 2026
+    },
+    {
+      "slug": "kitambaa",
+      "name": "Kitambaa",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Senegal"
+      ],
+      "where": "Dakar, Senegal",
+      "line": "Sells washable antimicrobial period pads and underwear to women and girls, with delivery in Dakar.",
+      "url": "https://kitambaa-woman.com/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/introducing-the-2026-cohort-of-the-toilet-board-coalition-accelerator/",
+      "year": 2026
+    },
+    {
+      "slug": "mi-bliss",
+      "name": "Mi Bliss",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "India",
+      "line": "Makes biodegradable and reusable period pads, liners and underwear, sold online to women and girls.",
+      "url": "https://mibliss.co.in/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/introducing-the-2026-cohort-of-the-toilet-board-coalition-accelerator/",
+      "year": 2026
+    },
+    {
+      "slug": "himalayan-hemp",
+      "name": "Himalayan Hemp",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health",
+        "Livelihood"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "Himachal Pradesh, India",
+      "line": "Works with Himalayan farmers who grow hemp, and turns the fibre into reusable period pads for women.",
+      "url": "https://www.himalayanhemp.in/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/introducing-the-2026-cohort-of-the-toilet-board-coalition-accelerator/",
+      "year": 2026
+    },
+    {
+      "slug": "brilliant-sanitation",
+      "name": "Brilliant Sanitation",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health",
+        "Water"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Kampala and Wakiso, Uganda",
+      "line": "Empties pit latrines and septic tanks and builds toilets for homes, schools and markets, including on lanes too narrow for trucks.",
+      "url": "https://brilliantsanitation.com/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/toilet-board-coalition-accelerator-2025-cohort/",
+      "year": 2025
+    },
+    {
+      "slug": "anabio-technologies",
+      "name": "Anabio Technologies",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "India"
+      ],
+      "where": "India",
+      "line": "Makes plant-based period pads that break up in water and can be flushed, for women who lack a safe way to discard them.",
+      "url": "https://anabio.in/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/alumni-portfolio/"
+    },
+    {
+      "slug": "homebiogas",
+      "name": "HomeBiogas",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Food"
+      ],
+      "nations": [
+        "Kenya",
+        "Ghana",
+        "Rwanda",
+        "Fiji",
+        "Brazil"
+      ],
+      "where": "Kenya, Ghana, Rwanda, Fiji and Brazil",
+      "line": "Makes compact units that turn manure and food scraps into cooking gas and liquid fertiliser for small farms and schools.",
+      "url": "https://www.homebiogas.com/",
+      "programme": "toilet-board-accelerator",
+      "listing": "https://toiletboard.org/2020-toilet-accelerator-shortlist/",
+      "year": 2020
+    },
+    {
+      "slug": "lal-teer-seed",
+      "name": "Lal Teer Seed",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Bangladesh"
+      ],
+      "where": "Bangladesh",
+      "line": "Breeds and sells vegetable, rice and field crop seed to smallholder farmers, including salt-tolerant vegetables for saline land.",
+      "url": "https://lalteer.com/",
+      "programme": "securing-water-for-food",
+      "listing": "https://securingwaterforfood.org/innovator-news/swff-winners-round-4"
+    },
+    {
+      "slug": "heat-geek",
+      "name": "Heat Geek",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Shelter"
+      ],
+      "nations": [
+        "United Kingdom"
+      ],
+      "where": "United Kingdom",
+      "line": "Matches homeowners with trained heat pump installers, and gives each home its own estimate of costs and savings before the work begins.",
+      "url": "https://www.heatgeek.com/",
+      "programme": "unreasonable",
+      "listing": "https://unreasonablegroup.com/impact/energy"
+    },
+    {
+      "slug": "wassha",
+      "name": "WASSHA",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania",
+        "Uganda",
+        "Mozambique",
+        "Nigeria",
+        "DR Congo",
+        "Malawi",
+        "Kenya"
+      ],
+      "where": "East, West and Southern Africa; head office in Tokyo",
+      "line": "Supplies solar-powered devices through local shops to households and small businesses beyond the grid, who are charged only for what they use.",
+      "url": "https://wassha.com/",
+      "programme": "unreasonable",
+      "listing": "https://unreasonablegroup.com/impact/energy"
+    },
+    {
+      "slug": "kuli-kuli",
+      "name": "Kuli Kuli",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States, with growers in Ghana and other countries",
+      "line": "Sells moringa, baobab and other nutritious plant foods to American households, bought from the farming communities that grow them.",
+      "url": "https://www.kulikulifoods.com/",
+      "programme": "unreasonable",
+      "listing": "https://unreasonablegroup.com/impact/food"
+    },
+    {
+      "slug": "red-diamond-compost",
+      "name": "Red Diamond Compost",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food"
+      ],
+      "nations": [
+        "Barbados"
+      ],
+      "where": "Barbados",
+      "line": "Makes organic plant foods and soil biostimulants for farmers and home gardeners, and offers a free course in regenerative growing.",
+      "url": "https://reddiamondcompost.com/",
+      "programme": "halcyon",
+      "listing": "https://halcyonaccelerator.org/news/halcyon-and-the-hazelwood-network-announce-2026-cohort-for-caribbean-climate-pre-accelerator/",
+      "year": 2026
+    },
+    {
+      "slug": "health-access-connect",
+      "name": "Health Access Connect",
+      "kind": "Social enterprise",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Uganda"
+      ],
+      "where": "Remote communities of Uganda",
+      "line": "Brings monthly outreach clinics to remote Ugandan communities by helping government health workers reach families who live far from a health centre.",
+      "url": "https://www.healthaccessconnect.org/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "empowerment-plan",
+      "name": "Empowerment Plan",
+      "kind": "Social enterprise",
+      "standards": [
+        "Livelihood",
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Detroit, United States",
+      "line": "Employs and trains people experiencing homelessness in Detroit to sew a coat that turns into a sleeping bag for others without a home.",
+      "url": "https://www.empowermentplan.org/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "america-on-tech",
+      "name": "America On Tech",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "New York, Los Angeles, Miami and Atlanta",
+      "line": "Teaches technology skills to high school students from underestimated communities in four American cities, with mentors and a path into careers.",
+      "url": "https://www.americaontech.org/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "fightthestroke",
+      "name": "FightTheStroke",
+      "kind": "Social enterprise",
+      "si": true,
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "Italy"
+      ],
+      "where": "Milan, Italy",
+      "line": "Supports children with cerebral palsy after an early stroke, and their families, with sports camps, guides and a phone app that watches for night seizures.",
+      "url": "https://www.fightthestroke.org/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "4p-foods",
+      "name": "4P Foods",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Food"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Washington, DC, Virginia, Maryland and North Carolina",
+      "line": "Delivers groceries from regional farms to the doors of households around Washington, DC, Virginia, Maryland and North Carolina.",
+      "url": "https://4pfoods.com/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "voiceitt",
+      "name": "Voiceitt",
+      "kind": "SI innovation",
+      "standards": [
+        "Health"
+      ],
+      "nations": [
+        "United States",
+        "United Kingdom",
+        "Ireland",
+        "Australia"
+      ],
+      "where": "United States, United Kingdom, Ireland and Australia",
+      "line": "Learns the speech of people whose words are hard to understand, then turns it into clear voice or text so they can talk, write and join calls.",
+      "url": "https://www.voiceitt.com/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "barbershop-books",
+      "name": "Barbershop Books",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "New York, United States",
+      "line": "Inspires Black boys and other vulnerable children to read for fun, with reading programmes and an online library.",
+      "url": "https://barbershopbooks.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2025
+    },
+    {
+      "slug": "technovation",
+      "name": "Technovation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [],
+      "where": "Worldwide, from California",
+      "line": "Teaches girls and young people around the world to build technology for problems in their own communities, free of charge to those who join.",
+      "url": "https://www.technovation.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2025
+    },
+    {
+      "slug": "trees-for-the-future",
+      "name": "Trees for the Future",
+      "kind": "Social enterprise",
+      "standards": [
+        "Food",
+        "Livelihood"
+      ],
+      "nations": [
+        "Kenya",
+        "Tanzania",
+        "Uganda"
+      ],
+      "where": "Kenya, Tanzania and Uganda",
+      "line": "Trains smallholder farmers in East Africa to plant forest gardens that mix trees and crops, for food and income through the year.",
+      "url": "https://trees.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2020
+    },
+    {
+      "slug": "acev",
+      "name": "AÇEV, Mother Child Education Foundation",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Türkiye"
+      ],
+      "where": "Türkiye",
+      "line": "Helps young children in Türkiye start well through home learning with their mothers, support for fathers and literacy classes for women.",
+      "url": "https://www.acev.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2019
+    },
+    {
+      "slug": "ubuntu-pathways",
+      "name": "Ubuntu Pathways",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Health"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "Gqeberha, South Africa",
+      "line": "Supports orphaned and vulnerable children in Gqeberha from birth to work, with schooling, health care and help for the household.",
+      "url": "https://ubuntupathways.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2018
+    },
+    {
+      "slug": "women-against-abuse",
+      "name": "Women Against Abuse",
+      "kind": "Social enterprise",
+      "standards": [
+        "Shelter"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Philadelphia, United States",
+      "line": "Gives survivors of domestic violence in Philadelphia emergency shelter, safe housing, a hotline and legal help.",
+      "url": "https://www.womenagainstabuse.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2017
+    },
+    {
+      "slug": "soccer-without-borders",
+      "name": "Soccer Without Borders",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States, from Baltimore",
+      "line": "Runs free, year-round football programmes that help refugee, immigrant and newcomer young people find confidence, friends and belonging.",
+      "url": "https://www.soccerwithoutborders.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2016
+    },
+    {
+      "slug": "innovation-africa",
+      "name": "Innovation: Africa",
+      "kind": "Social enterprise",
+      "standards": [
+        "Water",
+        "Energy"
+      ],
+      "nations": [
+        "Malawi",
+        "South Africa",
+        "Tanzania",
+        "Zambia"
+      ],
+      "where": "Rural villages in Africa",
+      "line": "Uses solar power to pump clean water for remote African villages that have no reliable electricity or safe drinking water.",
+      "url": "https://innoafrica.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2015
+    },
+    {
+      "slug": "read-global",
+      "name": "READ Global",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "Nepal",
+        "Bhutan",
+        "India"
+      ],
+      "where": "Rural Nepal, Bhutan and India",
+      "line": "Opens community library centres in rural Nepal, Bhutan and India, where villagers learn, women gain skills and local savings groups grow.",
+      "url": "https://www.readglobal.org/",
+      "programme": "lipman-family-prize",
+      "listing": "https://lipmanfamilyprize.wharton.upenn.edu/meet-our-winners/",
+      "year": 2013
+    },
+    {
+      "slug": "code2college",
+      "name": "Code2College",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "Texas, United States",
+      "line": "Prepares high school students from low-access communities for technology careers with skills training, mentors and internships.",
+      "url": "https://code2college.org/",
+      "programme": "drk-foundation",
+      "listing": "https://www.drkfoundation.org/wp-content/uploads/2025/12/DRK-2021-Audited-Financial-Statement-Report.pdf"
+    },
+    {
+      "slug": "learn-to-play",
+      "name": "Learn To Play",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Botswana"
+      ],
+      "where": "Botswana, with partners in other African nations",
+      "line": "Runs play-based early learning playgroups for young children in Botswana, led by trained local educators, and helps parents teach through play at home.",
+      "url": "https://learntoplay.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://foundation.hundred.org/en/innovations/learn-to-play-ithute-go-tshameka",
+      "year": 2026
+    },
+    {
+      "slug": "play-africa",
+      "name": "Play Africa",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "Johannesburg, South Africa",
+      "line": "Runs a children’s museum at Constitution Hill and travelling play sessions where young children learn through hands-on discovery.",
+      "url": "https://playafrica.org.za/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/play-africa",
+      "year": 2024
+    },
+    {
+      "slug": "skateistan",
+      "name": "Skateistan",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education"
+      ],
+      "nations": [
+        "Afghanistan",
+        "Cambodia",
+        "South Africa"
+      ],
+      "where": "Afghanistan, Cambodia and South Africa",
+      "line": "Combines skateboarding with classroom learning for children at risk, with a focus on girls, in its own skate schools.",
+      "url": "https://www.skateistan.org/",
+      "programme": "hundred-global-collection",
+      "listing": "https://hundred.org/en/innovations/skateistan",
+      "year": 2019
+    },
+    {
+      "slug": "celebrate-edu",
+      "name": "Celebrate EDU",
+      "kind": "Social enterprise",
+      "standards": [
+        "Education",
+        "Livelihood"
+      ],
+      "nations": [
+        "United States"
+      ],
+      "where": "United States, from Colorado",
+      "line": "Teaches people with intellectual and developmental disabilities to start and run their own small businesses, through online courses and small grants.",
+      "url": "https://celebrateedu.org/",
+      "programme": "global-good-fund",
+      "listing": "https://globalgoodfund.org/entrepreneurs/"
+    },
+    {
+      "slug": "hydrobox",
+      "name": "Hydrobox",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy"
+      ],
+      "nations": [
+        "Kenya"
+      ],
+      "where": "Murang’a county, Kenya",
+      "line": "Builds and runs small river-powered electricity plants that supply homes, small businesses and community institutions in rural Kenya.",
+      "url": "https://hydrobox.africa/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/portfolio/62526/hydrobox",
+      "year": 2023
+    },
+    {
+      "slug": "zonke-energy",
+      "name": "Zonke Energy",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Shelter"
+      ],
+      "nations": [
+        "South Africa"
+      ],
+      "where": "Cape Town, South Africa",
+      "line": "Runs small solar towers that supply prepaid electricity to households in informal settlements of Cape Town that have no grid connection.",
+      "url": "https://zonkeenergy.com/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/documents/About-The-Fund/annual-report-2023.pdf",
+      "year": 2023
+    },
+    {
+      "slug": "jaza-energy",
+      "name": "Jaza Energy",
+      "kind": "Innovative enterprise",
+      "standards": [
+        "Energy",
+        "Livelihood"
+      ],
+      "nations": [
+        "Tanzania",
+        "Nigeria"
+      ],
+      "where": "Rural Tanzania and Nigeria",
+      "line": "Rents out batteries charged at village solar hubs, run by young women from the same communities, to homes and small businesses without grid power.",
+      "url": "https://jaza.com/",
+      "programme": "eep-africa",
+      "listing": "https://eepafrica.org/portfolio/83918/jaza-energy-",
+      "year": 2024
     }
   ]
 }
