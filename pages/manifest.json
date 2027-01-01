@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "about": "Pages served live on perfectnations.com by the Perfect Nations Live Pages plugin. Each key is the id of the page's root element; the plugin serves the file in place of any pasted Custom HTML widget that contains that id. A key written as root@post-slug applies on that one post only, and is used before the plain root (plugin 1.1 or later). 'redirects' lists same-site paths answered with a 301 (plugin 1.1 or later). A change merged into main appears on the site within about ten minutes.",
   "pages": {
     "pn-hd": {
@@ -70,7 +70,7 @@
     },
     "pn-bp-brazil": {
       "file": "pages/blueprint-brazil.html",
-      "version": "16.30",
+      "version": "16.32",
       "title": "Brazil blueprint",
       "url": "https://perfectnations.com/blueprints/brazil/"
     },
@@ -1306,7 +1306,7 @@
     },
     "pn-bp-honduras": {
       "file": "pages/blueprint-honduras.html",
-      "version": "16.30",
+      "version": "16.32",
       "title": "Honduras blueprint",
       "url": "https://perfectnations.com/blueprints/honduras/"
     },
@@ -1330,7 +1330,7 @@
     },
     "pn-bp-peru": {
       "file": "pages/blueprint-peru.html",
-      "version": "16.30",
+      "version": "16.32",
       "title": "Peru blueprint",
       "url": "https://perfectnations.com/blueprints/peru/"
     },
@@ -1888,7 +1888,7 @@
     },
     "pn-pipeline": {
       "file": "pages/pipeline.html",
-      "version": "2.3",
+      "version": "2.4",
       "title": "The PN Pipeline (page 18742), a shop window: the deals coming to market counted by region and by structure, a few sample deals that change every week, and Request a nation briefing. The whole record is kept by Perfect Nations, in the private Pipeline screen of the app. Built by tools/build_pn_pipeline.py.",
       "url": "https://perfectnations.com/pipeline/"
     },

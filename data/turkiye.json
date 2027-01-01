@@ -861,6 +861,103 @@
      "IFC"
     ],
     "url": "https://kap.org.tr/en/api/BildirimPdf/1663074"
+   },
+   {
+    "cat": "regional",
+    "status": "Issued",
+    "tone": "active",
+    "name": "QNB Türkiye nature bond (a sustainable bond), with FMO",
+    "detail": "announced by FMO 24 December 2026 · sale notified on the Public Disclosure Platform (KAP) 21 December 2026 · five-year nature bond of QNB Bank A.Ş. · due 24 December 2031 · floating rate, reference SOFR, paid every six months · ISIN XS3598888645 · no arranger named",
+    "amount": "USD 52 million",
+    "money": true,
+    "note": "Maturity date, rate basis and ISIN from the notice of the bank, which calls it a sustainable bond: https://kap.org.tr/en/api/BildirimPdf/1714308. The FMO release does not say how much of the bond FMO holds. Found during the watch, not on record",
+    "text": "A bond that pays for projects against the loss of biodiversity in agriculture, aquaculture and tourism. FMO, the Dutch development bank, is the partner. It serves the food and livelihood standards.",
+    "by": [
+     "FMO",
+     "QNB Türkiye"
+    ],
+    "url": "https://www.fmo.nl/news-detail/d1c154d4-3336-4919-af58-dff8b9fbb6fd/fmo-partners-with-qnb-turkiye-on-usd-52-million-nature-bond"
+   },
+   {
+    "cat": "private",
+    "status": "Issued",
+    "tone": "active",
+    "name": "QNB Türkiye sustainable bond due 2031",
+    "detail": "sale completed, notified 24 December 2026 · sustainable bond of QNB Bank A.Ş. sold abroad under its MTN programme · due 31 December 2031 · floating rate, reference SOFR, paid every six months · ISIN XS3595895817 · no arranger named",
+    "amount": "USD 100.000.000",
+    "money": true,
+    "note": "Amount as the notice prints it. The notice does not name the buyer, and no use of proceeds is given beyond the sustainable label. Found during the watch, not on record",
+    "text": "A five-year sustainable bond of a Turkish bank, sold outside Türkiye days after its nature bond. The notice does not yet say which projects it will pay for.",
+    "by": [
+     "QNB Türkiye"
+    ],
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1716371"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Enerjisa Üretim YEKA-4 wind farms, Edirne and Kırklareli, KfW IPEX-Bank and DEG loans",
+    "detail": "announced by KfW 16 November 2026, among ten agreements concluded at COP31 · USD 387 million from KfW IPEX-Bank and USD 75 million from DEG · total financing package of USD 620 million · the majority covered by Euler Hermes, the German export credit guarantee · two wind farms, 750 MW, with Nordex turbines",
+    "amount": "USD 462 million",
+    "money": true,
+    "note": "KfW writes “around USD 462 million”. The release does not name the other lenders of the package and gives no tenor or pricing. Found during the watch, not on record",
+    "text": "Export credit backed loans for two wind farms in the north-west of Türkiye. They serve the energy standard.",
+    "by": [
+     "KfW IPEX-Bank",
+     "DEG",
+     "Euler Hermes",
+     "Enerjisa Üretim"
+    ],
+    "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_913728.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "KfW loan to the Development and Investment Bank of Türkiye (TKYB)",
+    "detail": "loan agreement announced by KfW 16 November 2026 · credit line for wind and solar power plants, energy efficiency in industry and the making of clean technology",
+    "amount": "EUR 250 million",
+    "money": true,
+    "note": "The release gives no tenor, pricing or guarantee. Found during the watch, not on record",
+    "text": "A credit line that TKYB lends on to firms for wind and solar power and for energy efficiency. It serves the energy standard.",
+    "by": [
+     "KfW",
+     "TKYB"
+    ],
+    "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_913728.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "KfW loan to Türk Eximbank for climate-friendly investments of exporters",
+    "detail": "loan agreement announced by KfW 16 November 2026 · loan programme that refinances climate-friendly investments of small and medium-sized exporters",
+    "amount": "EUR 250 million",
+    "money": true,
+    "note": "The KfW release gives no tenor, pricing or guarantee. It is separate from the AIIB loans of 13 November 2026. Found during the watch, not on record",
+    "text": "Through Türk Eximbank, small and medium-sized exporters can borrow for climate-friendly investments. It serves the livelihood and energy standards.",
+    "by": [
+     "KfW",
+     "Türk Eximbank"
+    ],
+    "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_913728.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "active",
+    "name": "Yellice YEKA-4 wind farm, Sivas, KfW IPEX-Bank loan",
+    "detail": "announced by KfW 16 November 2026, among ten agreements concluded at COP31 · KfW IPEX-Bank loan covered by Euler Hermes, the German export credit guarantee · Nordex turbines",
+    "amount": "EUR 90 million",
+    "money": true,
+    "note": "The release gives no tenor, pricing or capacity and does not name the borrower. Found during the watch, not on record",
+    "text": "An export credit backed loan for a wind farm in Sivas. It serves the energy standard.",
+    "by": [
+     "KfW IPEX-Bank",
+     "Euler Hermes"
+    ],
+    "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_913728.html"
    }
   ]
  },
