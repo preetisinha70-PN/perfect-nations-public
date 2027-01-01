@@ -1,8 +1,10 @@
 <!-- ===========================================================================
-PERFECT NATIONS - FUNDER PROFILES - v2.4 - 2027-01-01
+PERFECT NATIONS - FUNDER PROFILES - v2.5 - 2027-01-01
 Served live from GitHub (pages/funders.html) by the Perfect Nations Live Pages plugin on /funders/, in place of the
 Custom HTML block whose root id is pn-funders. BUILT by tools/build_league.py from src/funders.html and the one deal
 database (tools/site_data.py, tools/deals_index.py); do not edit the built file.
+v2.5 (1 Jan 2027, Preeti Sinha, President and CEO: "fix search for all banks and all sectors like bnp paribas"): the lists
+  hold every deal of every bank, those from IFC, the World Bank and INDIGO included and credited, 200 at a time.
 v2.4 (1 Jan 2027, Preeti Sinha, President and CEO: "find the sector and the institution and list only the institution deals
   in that sector"): /funders/#<funder>/<standard> lists one funder's deals in one BASE standard, read from the deal database
   (public.funder_deals, tools/funder_deals.sql). A funder opened from a link stands alone at the top of the page, with its
@@ -139,6 +141,7 @@ v1.0 to v1.8.2 (29 Nov to 29 Dec 2026): a profile for every development funder o
 #pn-funders .fp-secs a[aria-current]{ background:var(--e); border-color:var(--e); color:#fff; }
 #pn-funders .fp-secs a[aria-current] b{ color:var(--g); }
 #pn-funders.is-pair .fp-deals{ margin-top:0; }
+#pn-funders .fp-credit{ margin-top:12px; font-size:.82rem; color:var(--ink2); }
 #pn-funders .fp-wait{ padding:14px 0; color:var(--ink2); }
 #pn-funders .fp-all{ margin-top:14px; border-color:var(--e); background:transparent; color:var(--e); }
 
@@ -421,15 +424,16 @@ v1.0 to v1.8.2 (29 Nov to 29 Dec 2026): a profile for every development funder o
   /* v2.4: one funder's deals in one sector, from the deal database: counted as the number tapped, newest first */
   var ASK = 'https://jaehxbsqmodbbanaulbl.supabase.co/rest/v1/rpc/funder_deals', KEY = "sb_publishable_mWTJ89WE7UVVx3f-xswk_Q_FvdYnLNQ", got = {}, turn = 0;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  function deals(slug, sec) {
-    var k = slug + '/' + sec;
+  function deals(slug, sec, from) {
+    var k = slug + '/' + sec + '/' + from;
     if (!got[k]) {
-      got[k] = window.fetch ? window.fetch(ASK, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_funder: slug, p_standard: sec }) })
+      got[k] = window.fetch ? window.fetch(ASK, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_funder: slug, p_standard: sec, p_from: from }) })
         .then(function (r) { if (!r.ok) { throw new Error('status'); } return r.json(); }) : Promise.reject(new Error('fetch'));
       got[k]['catch'](function () { delete got[k]; });
     }
     return got[k];
   }
+  var CREDIT = { ifc: 'the International Finance Corporation (CC BY 4.0)', wb: 'the World Bank (CC BY 4.0)', indigo: 'the INDIGO Impact Bond Dataset, Government Outcomes Lab, University of Oxford (CC BY-NC 4.0)' };
   function line(w, nat, url, name, src, amt, state, num) {
     return '<div class="fp-d"><p class="fp-d__w">' + (url ? '<a href="' + esc(url) + '">' + esc(nat) + '</a>' : '<a>' + esc(nat) + '</a>') + esc(w) + '</p><p class="fp-d__t">' +
       (/^https?:/.test(src || '') ? '<a href="' + esc(src) + '" target="_blank" rel="noopener">' + esc(name) + '</a>' : esc(name)) +
@@ -438,17 +442,25 @@ v1.0 to v1.8.2 (29 Nov to 29 Dec 2026): a profile for every development funder o
   function app(text, label) { return '<div class="fp-go"><p>' + text + '</p><a class="fn-btn" href="' + esc(DB.app) + '" target="_blank" rel="noopener">' + label + '</a></div>'; }
   function pairOf(p, sec) {
     var box = id('fp-pair'), me = ++turn, low = sec.toLowerCase();
-    deals(p.s, sec).then(function (j) {
+    deals(p.s, sec, 0).then(function (j) {
       if (me !== turn) { return; }
-      var all_ = j.deals, left = j.total - all_.length, cut = all_.length > 15 ? 12 : all_.length;
-      var html = all_.map(function (d) { return line((d.mo ? MON[d.mo - 1] + ' ' : '') + (d.y || ''), d.n, d.u, d.d, d.src, d.a, d.s, d.m); });
-      function put() {
+      var cut = j.listed > 15 ? 12 : j.listed, left = j.total - j.listed, html = [];
+      function add(r) { r.deals.forEach(function (d) { html.push(line((d.mo ? MON[d.mo - 1] + ' ' : '') + (d.y || ''), d.n, d.u, d.d.length > 130 ? d.d.slice(0, 127).replace(/\s+\S*$/, '') + '...' : d.d, d.src, d.a, d.s, d.m)); }); }
+      function put(fail) {
+        var more_ = j.listed - Math.min(cut, html.length);
         box.innerHTML = '<h3>' + (j.total ? many(j.total, low + ' deal', low + ' deals') : 'No ' + low + ' deals on record') + '</h3>' + html.slice(0, cut).join('') +
-          (cut === html.length ? '' : '<button type="button" class="fn-btn fp-all">Show all ' + n(html.length) + '</button>') +
+          (more_ > 0 ? '<button type="button" class="fn-btn fp-all">' + (fail ? 'Try again' : more_ > 200 ? 'Show 200 more of ' + n(more_) : 'Show the other ' + n(more_)) + '</button>' : '') +
+          (j.credit.length ? '<p class="fp-credit">Includes public data from ' + j.credit.map(function (c) { return CREDIT[c]; }).join('; ') + '.</p>' : '') +
           (left > 0 ? app((html.length ? n(left) + ' more ' : 'All ' + n(left) + ' ') + esc(low) + (left === 1 ? ' deal' : ' deals') + ', each with its source, in the app.', 'Open the app') : '');
-        var b = box.querySelector('.fp-all'); if (b) { b.addEventListener('click', function () { cut = html.length; put(); }); }
+        var b = box.querySelector('.fp-all');
+        if (b) { b.addEventListener('click', function () {
+          var want = Math.min(j.listed, cut + 200);
+          if (html.length >= want) { cut = want; put(); return; }
+          b.disabled = true; b.textContent = 'Opening the deals\u2026';
+          deals(p.s, sec, html.length).then(function (r) { if (me !== turn) { return; } add(r); cut = r.deals.length ? want : html.length; if (!r.deals.length) { j.listed = html.length; } put(); })['catch'](function () { if (me === turn) { put(true); } });
+        }); }
       }
-      put();
+      add(j); put();
     })['catch'](function () {
       if (me === turn) { box.innerHTML = '<h3>' + sec + '</h3><p class="fp-wait">The list could not be opened just now. Please try again in a moment.</p>'; }
     });
