@@ -3,6 +3,24 @@
  "updated": "2027-01-01",
  "wire": [
   {
+   "date": "2026-09-24",
+   "source": "European Investment Bank",
+   "type": "Development bank loan",
+   "title": "Slovenia: EIB and SID Banka join forces to increase availability of public rental housing",
+   "url": "https://www.eib.org/en/press/all/2026-312-eib-and-sid-banka-join-forces-to-increase-availability-of-public-rental-housing-in-slovenia",
+   "by": [],
+   "agency": "",
+   "where": "Slovenia",
+   "nations": [
+    "Slovenia"
+   ],
+   "region": "Europe",
+   "capital": "public",
+   "standard": "Shelter",
+   "arrangers": [],
+   "arrangers_source": ""
+  },
+  {
    "date": "2026-12-24",
    "source": "World Bank",
    "type": "Development bank loan",
@@ -11481,6 +11499,79 @@
   }
  ],
  "deals": [
+  {
+   "no": 386,
+   "kind": "note",
+   "slug": "slovenia-eib-rental-housing-150m-2026",
+   "title": "Slovenia’s SID Banka borrows €150 million for public rental homes",
+   "kicker": "Development bank loan · Ljubljana",
+   "date": "2026-09-24",
+   "nation": "Slovenia",
+   "standards": [
+    "Shelter"
+   ],
+   "standfirst": "The European Investment Bank is lending SID Banka €150 million to build and renovate social and affordable rental homes in Slovenia.",
+   "figure": "€150m",
+   "caption": "European Investment Bank loan of up to 30 years",
+   "terms": [
+    [
+     "Borrower",
+     "SID Banka, Slovenia’s national promotional bank"
+    ],
+    [
+     "Lender",
+     "European Investment Bank (EIB)"
+    ],
+    [
+     "Instrument",
+     "Loan for on-lending"
+    ],
+    [
+     "Amount",
+     "€150 million"
+    ],
+    [
+     "Total programme",
+     "€300 million, with a matching €150 million from the Council of Europe Development Bank"
+    ],
+    [
+     "Tenor",
+     "Up to 30 years"
+    ],
+    [
+     "Support",
+     "An interest-rate subsidy from the Slovene state"
+    ],
+    [
+     "Who can borrow",
+     "Municipalities, public housing funds and non-profit housing associations"
+    ],
+    [
+     "Use of proceeds",
+     "Building and renovating social and affordable rental housing"
+    ],
+    [
+     "Dates",
+     "Announced 24 September 2026"
+    ]
+   ],
+   "unstated": [
+    "Interest rate",
+    "Number of homes"
+   ],
+   "view": "Rents stay low when the debt behind the homes is long and cheap. Thirty years and a state subsidy give towns both, and the homes remain in public or non-profit hands.",
+   "wire": "https://www.eib.org/en/press/all/2026-312-eib-and-sid-banka-join-forces-to-increase-availability-of-public-rental-housing-in-slovenia",
+   "sources": [
+    {
+     "label": "European Investment Bank, “Slovenia: EIB and SID Banka join forces to increase availability of public rental housing”, 24 September 2026",
+     "url": "https://www.eib.org/en/press/all/2026-312-eib-and-sid-banka-join-forces-to-increase-availability-of-public-rental-housing-in-slovenia"
+    },
+    {
+     "label": "Council of Europe Development Bank, “Social and Affordable Housing Facility”, project page",
+     "url": "https://coebank.org/en/project-financing/projects-approved-administrative-council/social-and-affordable-housing-facility/"
+    }
+   ]
+  },
   {
    "no": 385,
    "kind": "note",
