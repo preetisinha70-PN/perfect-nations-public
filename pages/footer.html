@@ -1,5 +1,7 @@
 <!-- ===========================================================================
-PERFECT NATIONS - FOOTER - v12.15 SLIM - 2026-12-30
+PERFECT NATIONS - FOOTER - v12.16 SLIM - 2027-01-01
+v12.16 (the launch check, 1 Jan 2027): on phones the group names and the legal line are larger (11 px and up), a line of
+  links that wraps no longer starts with a divider, and the copyright reads 2026-2027.
 v12.15 (with header v24.14) (Preeti Sinha, President and CEO, 30 Dec 2026, on Sovereign Assets as the first item under The Structure in the
   header and footer: "Ok"): The Structure opens with Sovereign Assets.
 v12.14 (with header v24.12, Preeti Sinha, President and CEO, 22 Dec 2026: "On the website also change Join Community to Join the Design
@@ -198,19 +200,19 @@ Gold is used only for the call to action and the email address.
   #pn-ft .pnft-grp{ flex-direction:column; padding:0; border-left:0; border-bottom:1px solid var(--hair); align-items:center; }
   #pn-ft .pnft-grp + .pnft-grp{ border-left:0; }
   /* v12.4: each group keeps its name, small, above its links */
-  #pn-ft .pnft-gl{ width:auto; padding-top:9px; font-size:.54rem; text-align:center; }
+  #pn-ft .pnft-gl{ width:auto; padding-top:9px; font-size:.62rem; text-align:center; }
   #pn-ft .pnft-grp{ gap:0; }
   #pn-ft .pnft-nav a{ padding-top:6px; }
   #pn-ft .pnft-grp{ justify-content:center; }
-  #pn-ft .pnft-nav ul{ justify-content:center; gap:0; }
-  #pn-ft .pnft-nav li + li::before{ height:10px; margin:0 9px; }
+  #pn-ft .pnft-nav ul{ justify-content:center; gap:0 18px; } /* v12.16: space, not dividers: a wrapped line never starts with one */
+  #pn-ft .pnft-nav li + li::before{ display:none; }
   #pn-ft .pnft-nav a{ padding:9px 0 8px; font-size:.66rem; letter-spacing:.1em; }
-  #pn-ft .pnft-legal{ font-size:.56rem; line-height:1.45; padding-top:7px; }
+  #pn-ft .pnft-legal{ font-size:.62rem; line-height:1.45; padding-top:7px; }
 }
 @media (max-width:360px){
   #pn-ft .pnft-word{ font-size:.76rem; letter-spacing:.1em; }
   #pn-ft .pnft-mail{ font-size:.68rem; }
-  #pn-ft .pnft-nav li + li::before{ margin:0 7px; }
+  #pn-ft .pnft-nav ul{ gap:0 14px; }
   #pn-ft .pnft-nav a{ letter-spacing:.08em; }
 }
 @media (prefers-reduced-motion:reduce){ #pn-ft *{ transition:none !important; } }
@@ -283,7 +285,7 @@ html:has(#pn-ft), html:has(#pn-ft) body{ overflow-x:clip; }
       <a class="pnft-mail" href="mailto:contact@perfectnations.com">contact@perfectnations.com</a>
     </div>
     <p class="pnft-subs"><span class="pnft-subs__l">Subsidiaries</span><a href="https://perfectstates.com/">Perfect States<small>perfectstates.com</small></a><a href="https://childhoodcapital.org/">Childhood Capital<small>childhoodcapital.org</small></a></p>
-    <p class="pnft-legal"><b>&copy; 2026 Perfect Nations LLC.</b> Perfect Nations&reg; is a registered trademark of Perfect Nations LLC, New York. Publications and products are for research, strategy, education and creative purposes, and are not investment advice, legal advice, securities offerings or official government documents.</p>
+    <p class="pnft-legal"><b>&copy; 2026&#8211;2027 Perfect Nations LLC.</b> Perfect Nations&reg; is a registered trademark of Perfect Nations LLC, New York. Publications and products are for research, strategy, education and creative purposes, and are not investment advice, legal advice, securities offerings or official government documents.</p>
   </div>
 </footer>
 <script>

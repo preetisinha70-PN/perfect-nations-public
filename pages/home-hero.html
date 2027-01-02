@@ -647,7 +647,7 @@ If the address differs, change it in the two places it appears (search for pn-ho
 #pn-hero h1.pnhg-civ{
   position:relative; z-index:3; margin:clamp(4px,.8vh,10px) auto 0; max-width:none;
   font-family:var(--hd); font-weight:700; text-transform:none !important; text-shadow:none !important;
-  font-size:clamp(2.2rem,10.8vw,3.4rem); line-height:.92; letter-spacing:-.02em;
+  font-size:clamp(1.85rem,9.8vw,3.4rem); line-height:.92; letter-spacing:-.02em;
   color:#F7EBC6 !important;
   background:linear-gradient(180deg,#FFFDF4 0%,#F6E9C4 55%,#E5CB86 100%);
   -webkit-background-clip:text; background-clip:text;
@@ -655,7 +655,7 @@ If the address differs, change it in the two places it appears (search for pn-ho
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   #pn-hero h1.pnhg-civ{ -webkit-text-fill-color:transparent; }
 }
-#pn-hero h1.pnhg-civ span{ display:inline; }
+#pn-hero h1.pnhg-civ span{ display:inline; white-space:nowrap; } /* never broken inside Re-Defined, even with enlarged text */
 /* its line: lighter, about four tenths of the headline on laptops, two thirds on phones, one line on both */
 #pn-hero .pnhg-dpn{
   position:relative; z-index:3; margin:clamp(6px,1vh,12px) auto 0; max-width:none;

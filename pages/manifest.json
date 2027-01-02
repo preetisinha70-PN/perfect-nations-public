@@ -10,7 +10,7 @@
     },
     "pn-ft": {
       "file": "pages/footer.html",
-      "version": "12.15",
+      "version": "12.16",
       "title": "Footer (every page)",
       "url": "https://perfectnations.com/"
     },
@@ -22,7 +22,7 @@
     },
     "pn-pcap": {
       "file": "pages/perfect-capita.html",
-      "version": "12.2",
+      "version": "12.3",
       "title": "Perfect Capita, one page with BASE, the seven standards (kept by the Perfect Capita Steward; figures from figures/perfect-capita.json)",
       "url": "https://perfectnations.com/perfect-capita/"
     },
@@ -598,7 +598,7 @@
     },
     "pn-hero": {
       "file": "pages/home-hero.html",
-      "version": "10.6",
+      "version": "10.7",
       "title": "Homepage section 01, Civilization Re-Defined (the largest type on the homepage), Designing the Prosperity of Nations as its line, the golden planet on a lapis sea, then The development finance platform for every nation and the search",
       "url": "https://perfectnations.com/"
     },
@@ -658,7 +658,7 @@
     },
     "pn-home": {
       "file": "pages/home.html",
-      "version": "16.52",
+      "version": "16.54",
       "title": "Homepage, the whole page in one file (paste once into one Custom HTML widget; built by tools/build_home.py): Civilization Re-Defined over the golden planet, the Capital Wire, State of Nations (the newspaper band: the latest deal, the Wire, the Op-Ed, the weekly newsletter), Find a funder, the BASE standards, the Blueprints of Nations, Membership and Perfect Nations, the Convenor",
       "url": "https://perfectnations.com/"
     },
@@ -4400,7 +4400,9 @@
     "/blueprints/palestine/": "/blueprints/state-of-palestine/",
     "/50-states/": "/perfect-states/",
     "/50-states/new-york/": "/perfect-states/new-york/",
-    "/login/": "/wp-admin/"
+    "/login/": "/wp-admin/",
+    "/for-funders/": "/pipeline/",
+    "/blueprints/cote-divoire/": "/blueprints/cote-d-ivoire/"
   },
   "redirects_about": {
     "/cart/": "WooCommerce was switched off on 6 Nov 2026 (works are offered by enquiry from Art of Nations), so the old store pages lead to Art of Nations. Remove this line if the store is switched on again.",
@@ -4429,11 +4431,13 @@
     "/blueprints/palestine/": "The Palestine blueprint lives at /blueprints/state-of-palestine/; /blueprints/palestine/ was a page not found, and the site's pages link to it (19 Nov 2026).",
     "/50-states/": "The 50 States was renamed Perfect States on 25 Nov 2026 (Preeti Sinha, Founder); its WordPress page moves from /50-states/ to /perfect-states/, and old links lead to the new address.",
     "/50-states/new-york/": "The 50 States was renamed Perfect States on 25 Nov 2026 (Preeti Sinha, Founder); its WordPress page moves from /50-states/ to /perfect-states/, and old links lead to the new address.",
-    "/login/": "Membership was switched off on 16 Dec 2026 (the Steward-General: \"Also membership is off for now\"), and with it the membership sign-in page. The old address now opens WordPress, which signs the Steward-General in (wp-login.php) so the whole site shows behind the coming-soon page. Remove this line if membership is switched on again."
+    "/login/": "Membership was switched off on 16 Dec 2026 (the Steward-General: \"Also membership is off for now\"), and with it the membership sign-in page. The old address now opens WordPress, which signs the Steward-General in (wp-login.php) so the whole site shows behind the coming-soon page. Remove this line if membership is switched on again.",
+    "/for-funders/": "The For Funders page was never published; Capital Architecture and Perfect Nations Intelligence link to it for the deal pipeline (launch check, 1 Jan 2027).",
+    "/blueprints/cote-divoire/": "The blueprint lives at /blueprints/cote-d-ivoire/; its Data Room links to this spelling (launch check, 1 Jan 2027)."
   },
   "additional_css": {
     "file": "pages/additional.css",
-    "version": "1.20",
+    "version": "1.21",
     "title": "Sitewide Additional CSS, served in place of Appearance > Customize > Additional CSS (Live Pages 1.3)"
   },
   "members": {
@@ -7373,5 +7377,148 @@
   "community": {
     "level": 6,
     "about": "The Perfect Nations Design Studio (Live Pages 1.9; Preeti Sinha, Founder and Chief Designer, 6 Dec 2026): the Paid Memberships Pro level that a Co-Designer holds. It is free and never sold (new sign-ups off): a person who accepts a Co-Designer’s BuddyPress invitation receives it, and only Co-Designers and administrators open the Design Studio and send invitations. Change the number here if the level is created with another id."
+  },
+  "seo_about": "What search engines and social networks show for each address (Live Pages 1.25): its title, description and picture, in place of the text WordPress takes from the old pasted code. A star stands for one part of an address; {title} is the page’s own title in WordPress. An address not listed keeps its own words and takes the picture only if it has none.",
+  "seo": {
+    "image": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/home/share-card.jpg",
+    "image_alt": "Perfect Nations: Civilization Re-Defined. The development finance platform for every nation.",
+    "paths": {
+      "/": {
+        "title": "Perfect Nations® | The development finance platform for every nation",
+        "description": "Civilization Re-Defined. A blueprint for each of 195 nations, every development loan, bond, grant and guarantee on record, and the capital that can lift everyone above the Living Line."
+      },
+      "/about/": {
+        "title": "About Perfect Nations®",
+        "description": "Perfect Nations is the development finance platform, founded and led by Preeti Sinha: every deal, every funder and every nation, measured against the BASE standards of living."
+      },
+      "/state-of-nations/": {
+        "title": "State of Nations | The Perfect Nations® Wire",
+        "description": "The briefing on how nations finance their future: who financed which nation, for what, and why it matters. Each deal with its term sheet and its source."
+      },
+      "/blueprints/": {
+        "title": "Blueprints of 195 nations | Perfect Nations®",
+        "description": "One blueprint for each of 195 nations: what the nation owns, the capital at work there, and what it takes to bring the BASE standards of living to everyone. Free to read."
+      },
+      "/perfect-capita/": {
+        "title": "Perfect Capita | Perfect Nations®",
+        "description": "Perfect Capita is the yearly cost, per person, of lifting everyone in a nation above the Living Line: food, water, shelter, energy, education, health and livelihood."
+      },
+      "/sovereign-assets/": {
+        "title": "Sovereign Assets | Perfect Nations®",
+        "description": "Everyone measures what a nation owes. Perfect Nations values what it owns, so that its greatest assets can finance the BASE standards for every citizen."
+      },
+      "/capital-architecture/": {
+        "title": "Capital Architecture | Perfect Nations®",
+        "description": "How a nation pays for what its people are owed: the instruments that finance food, water, shelter, energy, education, health and livelihood, each with real deals."
+      },
+      "/solutions/": {
+        "title": "Solutions | Perfect Nations®",
+        "description": "The way to the Living Line, standard by standard. For every BASE standard there is already a deal to learn from: see it, then design the next one."
+      },
+      "/hotspots/": {
+        "title": "Hotspots | Perfect Nations®",
+        "description": "The crises rated most severe for human beings, on one map and one scale, with what people need now."
+      },
+      "/funders/": {
+        "title": "Funder Profiles | Perfect Nations®",
+        "description": "Who finances which nations, and for what. Find development banks, private banks, impact investors and government funds by sector, by nation and by name."
+      },
+      "/innovators/": {
+        "title": "Innovator Profiles | Perfect Nations®",
+        "description": "The people and technology already closing the gaps in food, water, shelter, energy, education, health and livelihood, each with its nation and its source."
+      },
+      "/league-tables/": {
+        "title": "League Tables of development finance | Perfect Nations®",
+        "description": "Development finance, ranked: who finances the BASE standards, in each region and nation by nation."
+      },
+      "/pipeline/": {
+        "title": "The Pipeline | Perfect Nations®",
+        "description": "The development finance and ESG deals coming to market, before they close."
+      },
+      "/enablers/": {
+        "title": "Enablers | Perfect Nations®",
+        "description": "The roads, reforms and finance that make the BASE standards possible, nation by nation."
+      },
+      "/design-studio/": {
+        "title": "The Design Studio | Perfect Nations®",
+        "description": "Design a Perfect Nation, together. One community of people who design and finance basic standards of living for everyone. Join free."
+      },
+      "/membership/": {
+        "title": "Join the Design Studio | Perfect Nations®",
+        "description": "Everyone who joins is a Co-Designer: every deal, every blueprint and every gap, open in full. Free."
+      },
+      "/art-of-nations/": {
+        "title": "Art of Nations | Perfect Nations®",
+        "description": "Each of the 195 nations painted as a living bloom, in its own landscape and its own colours."
+      },
+      "/intelligence/": {
+        "title": "Perfect Nations Intelligence | Perfect Nations®",
+        "description": "Intelligence, technology and capital architecture, so that no citizen is left without the basic necessities of life."
+      },
+      "/courses/": {
+        "title": "Courses: Making Capital Do Good | Perfect Nations®",
+        "description": "Courses in impact investing and innovative development finance, taught by Preeti Sinha and built on the real terms of real deals."
+      },
+      "/events/": {
+        "title": "Events | Perfect Nations®",
+        "description": "The Perfect Nations Roundtable: a nation, its bankers and its investors around one deal, online."
+      },
+      "/op-eds/": {
+        "title": "Op-Eds | Perfect Nations®",
+        "description": "The opinion page of Perfect Nations: how each crisis can be financed, and resolved. Free to read."
+      },
+      "/subscribe/": {
+        "title": "Subscribe to State of Nations | Perfect Nations®",
+        "description": "The week in development finance, in five minutes: who financed which nation, for what, and why it matters. Free, every Monday."
+      },
+      "/daily/": {
+        "title": "A Reason to Hope | Perfect Nations®",
+        "description": "One nation, and one good thing that it did for its people. Free, every weekday at 8 am New York time."
+      },
+      "/contact/": {
+        "title": "Contact | Perfect Nations®",
+        "description": "Start a conversation with Perfect Nations. Name the nation, the deal or the question."
+      },
+      "/search/": {
+        "title": "Search | Perfect Nations®",
+        "description": "Search the deals, the funders, the instruments and the news of 195 nations."
+      },
+      "/water/": {
+        "title": "Water | The BASE standards | Perfect Nations®",
+        "description": "Safe water at home, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/food/": {
+        "title": "Food | The BASE standards | Perfect Nations®",
+        "description": "Enough good food, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/shelter/": {
+        "title": "Shelter | The BASE standards | Perfect Nations®",
+        "description": "A safe home, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/energy/": {
+        "title": "Energy | The BASE standards | Perfect Nations®",
+        "description": "Clean and reliable energy, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/education/": {
+        "title": "Education | The BASE standards | Perfect Nations®",
+        "description": "A good school, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/health/": {
+        "title": "Health | The BASE standards | Perfect Nations®",
+        "description": "Health care within reach, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/livelihood/": {
+        "title": "Livelihood | The BASE standards | Perfect Nations®",
+        "description": "A decent livelihood, for every citizen: the finance, technology and enterprise already at work, each with its nation, its year and its source."
+      },
+      "/blueprints/*/": {
+        "title": "{title} | National Blueprint | Perfect Nations®",
+        "description": "The Perfect Nations blueprint of {title}: what the nation owns, the capital at work there, and what it takes to bring the BASE standards of living to everyone."
+      },
+      "/blueprints/*/data-room/": {
+        "title": "{title} | Perfect Nations®",
+        "description": "The assets, the capital, the gap and the deals coming to market, in one Data Room, designed with the community of Co-Designers."
+      }
+    }
   }
 }
