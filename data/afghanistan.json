@@ -743,43 +743,43 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": 62.0,
-   "display": "62%",
-   "note": "Not in food crisis, winter 2026–27",
-   "source": "IPC via WFP, 2026",
-   "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
+   "value": 22.2,
+   "display": "22.2%",
+   "note": "Not food insecure; 77.8% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AF"
   },
   {
    "name": "Water",
-   "value": 31.0,
-   "display": "31%",
+   "value": 30.6,
+   "display": "30.6%",
    "note": "Safely managed drinking water",
    "source": "WHO/UNICEF, 2024",
-   "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AF"
   },
   {
    "name": "Shelter",
-   "value": null,
-   "display": "Not measured",
-   "note": "No national measure of housing quality",
-   "source": "UN-Habitat, 2022",
-   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AF"
+   "value": 24.8,
+   "display": "24.8%",
+   "note": "Safely managed sanitation; 71.6% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AF"
   },
   {
    "name": "Energy",
-   "value": 14.0,
-   "display": "14",
-   "note": "About 142 kWh a person a year, against 1,000",
-   "source": "UN Statistics, 2022",
-   "url": "https://unstats.un.org/unsd/energystats/pubs/eprofiles/2022/pab.pdf"
+   "value": 30.0,
+   "display": "30.0%",
+   "note": "30% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AF"
   },
   {
    "name": "Education",
-   "value": null,
-   "display": "Barred",
-   "note": "Girls after grade six; women at university. Over 90% of ten-year-olds cannot read.",
-   "source": "UNICEF/UNESCO, 2025",
-   "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
+   "value": 6.7,
+   "display": "6.7%",
+   "note": "6.7% of children read a simple text by the end of primary school; 2013, dated; girls are barred from school after grade six",
+   "source": "World Bank, 2013",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AF"
   },
   {
    "name": "Health",
@@ -791,11 +791,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 51.7,
-   "display": "51.7%",
-   "note": "Above the national poverty line, April–June 2023",
-   "source": "World Bank, 2023",
-   "url": "https://openknowledge.worldbank.org/entities/publication/2aeffc3b-4e58-4603-996a-36f6fb652b8a/full"
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Afghanistan on the US dollar lines is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY"
   }
  ],
  "newswire": [
@@ -874,7 +874,7 @@
   "about": "The Afghanistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: \"build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.\"",
   "eyebrow": "The Afghanistan Blueprint · In brief",
   "heading": "Monitored finance could keep the basics reaching families. Schooling comes first.",
-  "text": "Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. On the BASE standards, 31% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
+  "text": "Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. On the BASE standards, 30.6% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
   "link": {
    "text": "The Data Room for Afghanistan",
    "url": "https://perfectnations.com/blueprints/afghanistan/#bp-dataroom"

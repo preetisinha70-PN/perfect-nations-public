@@ -687,10 +687,10 @@
     ]
   },
   "coverage": {
-    "score": 2.3,
+    "score": 5.0,
     "set_by": "Energy",
-    "gap": "97.7%",
-    "gap_text": "Of the electricity a person needs is missing: about 23 kWh a person a year, against the Living Line of 1,000.",
+    "gap": "95%",
+    "gap_text": "Of Somalis still cook without clean fuels.",
     "perfect_capita": "To set"
   },
   "guarantees": [
@@ -720,11 +720,11 @@
     },
     {
       "name": "Energy",
-      "value": 2.3,
-      "display": "2.3",
-      "note": "About 23 kWh of electricity a person a year, against the Living Line of 1,000; 5% cook with clean fuels (2024)",
-      "source": "Ember, 2024",
-      "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      "value": 5.0,
+      "display": "5.0%",
+      "note": "5% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SO"
     },
     {
       "name": "Education",

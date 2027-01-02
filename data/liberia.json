@@ -533,7 +533,7 @@
   {
    "name": "Food",
    "value": 21.0,
-   "display": "21%",
+   "display": "21.0%",
    "note": "Not food insecure; 79% are moderately or severely food insecure",
    "source": "FAO, 2024",
    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=LR"
@@ -557,7 +557,7 @@
   {
    "name": "Energy",
    "value": 1.0,
-   "display": "1%",
+   "display": "1.0%",
    "note": "1% cook with clean fuels and technology; 34.9% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LR"
@@ -565,7 +565,7 @@
   {
    "name": "Education",
    "value": 44.5,
-   "display": "44.5",
+   "display": "44.5%",
    "note": "44.5% of young people complete lower secondary school",
    "source": "World Bank, 2022",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=LR"
@@ -580,11 +580,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 49.1,
-   "display": "49.1%",
-   "note": "Above the national poverty line; 50.9% live below it, dated",
+   "value": 66.4,
+   "display": "66.4%",
+   "note": "Above US$3.00 a day; 33.6% live below it; 2016, dated",
    "source": "World Bank, 2016",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=LR"
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=LR"
   }
  ],
  "newswire": [

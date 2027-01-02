@@ -423,7 +423,7 @@
     {
       "name": "Water",
       "value": 99.0,
-      "display": "99%",
+      "display": "99.0%",
       "note": "Basic drinking water; safely managed water is not measured (lenient), dated",
       "source": "WHO/UNICEF, 2016",
       "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=AR"
@@ -439,7 +439,7 @@
     {
       "name": "Energy",
       "value": 100.0,
-      "display": "100%",
+      "display": "100.0%",
       "note": "100% cook with clean fuels and technology; 98.4% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AR"
@@ -447,7 +447,7 @@
     {
       "name": "Education",
       "value": 40.9,
-      "display": "40.9",
+      "display": "40.9%",
       "note": "40.9% of children read a simple text by the end of primary school; 2019, dated",
       "source": "World Bank, 2019",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AR"
@@ -462,11 +462,11 @@
     },
     {
       "name": "Livelihoods",
-      "value": 71.8,
-      "display": "71.8%",
-      "note": "Above the national poverty line; 28.2% live below it",
-      "source": "World Bank, 2025",
-      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AR"
+      "value": 84.8,
+      "display": "84.8%",
+      "note": "Above US$8.30 a day; 15.2% live below it",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AR"
     }
   ],
   "newswire": [
@@ -569,7 +569,7 @@
     "about": "The Argentina Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Argentina Blueprint · In brief",
     "heading": "Reform with global backing. Education still out of reach.",
-    "text": "Argentina finances its reforms with the IMF and the development banks: a 48-month IMF programme of $20 billion from April 2025, a World Bank Group package of $12 billion over three years, and, in June 2026, guarantees that cover 95% of debt service on up to $2 billion of commercial loans. Every home cooks with clean fuels, 98.4% have electricity and 71.8% live above the national poverty line. Education is furthest from reach: when last measured, in 2019, only 40.9% of children could read a simple text by the end of primary school. The Blueprint: build on Argentina’s farmland and energy to finance a reader in every classroom, beginning with the $500 million literacy programme already under way.",
+    "text": "Argentina finances its reforms with the IMF and the development banks: a 48-month IMF programme of $20 billion from April 2025, a World Bank Group package of $12 billion over three years, and, in June 2026, guarantees that cover 95% of debt service on up to $2 billion of commercial loans. Every home cooks with clean fuels, 98.4% have electricity and 84.8% live above US$8.30 a day (2024). Education is furthest from reach: when last measured, in 2019, only 40.9% of children could read a simple text by the end of primary school. The Blueprint: build on Argentina’s farmland and energy to finance a reader in every classroom, beginning with the $500 million literacy programme already under way.",
     "link": {
       "text": "The Data Room for Argentina",
       "url": "https://perfectnations.com/blueprints/argentina/#bp-dataroom"

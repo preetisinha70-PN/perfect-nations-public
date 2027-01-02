@@ -558,18 +558,18 @@
  },
  "coverage": {
   "set_by": "Energy",
-  "gap": "86.6%",
-  "gap_text": "Of the electricity a person needs is missing: about 134 kWh a person a year, against the Living Line of 1,000.",
+  "gap": "86%",
+  "gap_text": "Of Solomon Islanders still cook without clean fuels.",
   "perfect_capita": "To set"
  },
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for Solomon Islands",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SB"
+   "value": 73.0,
+   "display": "73.0%",
+   "note": "Lenient measure: 27% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SB"
   },
   {
    "name": "Water",
@@ -589,16 +589,16 @@
   },
   {
    "name": "Energy",
-   "value": 13.4,
-   "display": "13.4",
-   "note": "About 134 kWh of electricity a person a year, against the Living Line of 1,000; 14% cook with clean fuels (2024)",
-   "source": "Ember, 2024",
-   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+   "value": 14.0,
+   "display": "14.0%",
+   "note": "14% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SB"
   },
   {
    "name": "Education",
    "value": 57.8,
-   "display": "57.8",
+   "display": "57.8%",
    "note": "57.8% of young people complete lower secondary school",
    "source": "World Bank, 2023",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SB"

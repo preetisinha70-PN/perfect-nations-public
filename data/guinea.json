@@ -548,11 +548,11 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for Guinea",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GN"
+   "value": 91.3,
+   "display": "91.3%",
+   "note": "Lenient measure: 8.7% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=GN"
   },
   {
    "name": "Water",
@@ -565,7 +565,7 @@
   {
    "name": "Shelter",
    "value": 56.0,
-   "display": "56%",
+   "display": "56.0%",
    "note": "City dwellers outside slums; 44% live in slums; safely managed sanitation is not measured",
    "source": "UN-Habitat, 2022",
    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=GN"
@@ -573,7 +573,7 @@
   {
    "name": "Energy",
    "value": 2.0,
-   "display": "2%",
+   "display": "2.0%",
    "note": "2% cook with clean fuels and technology; 53.8% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GN"
@@ -581,7 +581,7 @@
   {
    "name": "Education",
    "value": 17.3,
-   "display": "17.3",
+   "display": "17.3%",
    "note": "17.3% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=GN"
@@ -596,11 +596,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 56.3,
-   "display": "56.3%",
-   "note": "Above the national poverty line; 43.7% live below it, dated",
+   "value": 70.8,
+   "display": "70.8%",
+   "note": "Above US$4.20 a day; 29.2% live below it; 2018, dated",
    "source": "World Bank, 2018",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GN"
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=GN"
   }
  ],
  "newswire": [
@@ -757,7 +757,7 @@
   "about": "The Guinea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Guinea Blueprint · In brief",
   "heading": "Iron, bauxite and rivers could bring clean cooking and power to every home.",
-  "text": "Development lenders have financed Guinea: an AFD loan of €55 million for Conakry’s power network from 2016, World Bank Group financing of $95 million for health in 2024 and a $200 million credit for water in 2025, and IMF arrangements of about US$417 million approved on 23 November 2026. On the BASE standards: 74.2% have basic drinking water (2024), 56.3% live above the national poverty line (2018) and 17.3% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 2% cook with clean fuels and technology, and 53.8% have electricity (2024). The Blueprint: through independent, monitored channels, finance built on the iron, bauxite and rivers could bring clean cooking and power to every home.",
+  "text": "Development lenders have financed Guinea: an AFD loan of €55 million for Conakry’s power network from 2016, World Bank Group financing of $95 million for health in 2024 and a $200 million credit for water in 2025, and IMF arrangements of about US$417 million approved on 23 November 2026. On the BASE standards: 74.2% have basic drinking water (2024), 70.8% live above US$4.20 a day (2018) and 17.3% of children read a simple text by the end of primary school (2019). Energy is furthest from reach: 2% cook with clean fuels and technology, and 53.8% have electricity (2024). The Blueprint: through independent, monitored channels, finance built on the iron, bauxite and rivers could bring clean cooking and power to every home.",
   "link": {
    "text": "The Data Room for Guinea",
    "url": "https://perfectnations.com/blueprints/guinea/#bp-dataroom"

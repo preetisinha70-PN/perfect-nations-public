@@ -494,16 +494,16 @@
   {
    "name": "Energy",
    "value": 99.0,
-   "display": "99%",
+   "display": "99.0%",
    "note": "99% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SC"
   },
   {
    "name": "Education",
-   "value": 93.2,
-   "display": "93.2",
-   "note": "93.2% of young people complete lower secondary school",
+   "value": 98.5,
+   "display": "98.5%",
+   "note": "98.5% of young people complete lower secondary school",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SC"
   },
@@ -517,11 +517,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 74.7,
-   "display": "74.7%",
-   "note": "Above the national poverty line; 25.3% live below it, dated",
+   "value": 91.6,
+   "display": "91.6%",
+   "note": "Above US$8.30 a day; 8.4% live below it; 2018, dated",
    "source": "World Bank, 2018",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SC"
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SC"
   }
  ],
  "newswire": [

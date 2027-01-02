@@ -708,11 +708,11 @@
   "guarantees": [
     {
       "name": "Food",
-      "value": 75.6,
-      "display": "75.6%",
-      "note": "Not food insecure; 24.4% are moderately or severely food insecure",
-      "source": "FAO, 2023",
-      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=UZ"
+      "value": 97.5,
+      "display": "97.5%+",
+      "note": "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=UZ"
     },
     {
       "name": "Water",
@@ -733,7 +733,7 @@
     {
       "name": "Energy",
       "value": 94.0,
-      "display": "94%",
+      "display": "94.0%",
       "note": "94% cook with clean fuels and technology; 100% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=UZ"
@@ -741,7 +741,7 @@
     {
       "name": "Education",
       "value": 67.6,
-      "display": "67.6",
+      "display": "67.6%",
       "note": "67.6% of children read a simple text by the end of primary school",
       "source": "World Bank, 2021",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=UZ"
@@ -756,11 +756,11 @@
     },
     {
       "name": "Livelihoods",
-      "value": 94.2,
-      "display": "94.2%",
-      "note": "Above the national poverty line; 5.8% live below it",
+      "value": 96.0,
+      "display": "96.0%",
+      "note": "Above US$4.20 a day; 4% live below it",
       "source": "World Bank, 2025",
-      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UZ"
+      "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=UZ"
     }
   ],
   "newswire": [

@@ -420,7 +420,7 @@
   {
    "name": "Energy",
    "value": 100.0,
-   "display": "100%",
+   "display": "100.0%",
    "note": "100% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MY"
@@ -428,7 +428,7 @@
   {
    "name": "Education",
    "value": 58.0,
-   "display": "58",
+   "display": "58.0%",
    "note": "58% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MY"
@@ -443,11 +443,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 94.9,
-   "display": "94.9%",
-   "note": "Above the national poverty line; 5.1% live below it",
-   "source": "World Bank, 2023",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MY"
+   "value": 97.1,
+   "display": "97.1%",
+   "note": "Above US$8.30 a day; 2.9% live below it",
+   "source": "World Bank, 2021",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MY"
   }
  ],
  "newswire": [

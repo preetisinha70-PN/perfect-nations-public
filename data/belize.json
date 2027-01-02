@@ -613,8 +613,8 @@
     },
     {
       "name": "Water",
-      "value": 94.9,
-      "display": "94.9%",
+      "value": 94.8,
+      "display": "94.8%",
       "note": "Basic drinking water; safely managed water is not measured (lenient)",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BZ"
@@ -630,7 +630,7 @@
     {
       "name": "Energy",
       "value": 89.0,
-      "display": "89%",
+      "display": "89.0%",
       "note": "89% cook with clean fuels and technology; 99.6% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BZ"
@@ -638,7 +638,7 @@
     {
       "name": "Education",
       "value": 23.6,
-      "display": "23.6",
+      "display": "23.6%",
       "note": "23.6% of children read a simple text by the end of primary school; 2001, dated",
       "source": "World Bank, 2001",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BZ"
@@ -653,11 +653,11 @@
     },
     {
       "name": "Livelihoods",
-      "value": 48.0,
-      "display": "48%",
-      "note": "Above the national poverty line; 52% live below it, dated",
+      "value": 80.3,
+      "display": "80.3%",
+      "note": "Above US$8.30 a day; 19.7% live below it; 2018, dated",
       "source": "World Bank, 2018",
-      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BZ"
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BZ"
     }
   ],
   "newswire": [
@@ -736,7 +736,7 @@
     "about": "The Belize Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Belize Blueprint · In brief",
     "heading": "Debt turned into ocean protection. Education still out of reach.",
-    "text": "Belize turned debt into ocean protection: in 2021 a $364 million blue bond let it buy back $553 million of its debt at a discount, and a $125 million Millennium Challenge Corporation compact followed in 2024. Electricity reaches 99.6%, basic drinking water 94.9%, and 87.2% are free of moderate or severe food insecurity; the WHO service coverage index is 70, and 52% live below the national poverty line, on 2018 data. Education is furthest from reach: on 2001 data, only 23.6% of children read a simple text by the end of primary school. The Blueprint: finance built on the forest and the clean grid, as the blue bond was on the ocean, can bring every child to read.",
+    "text": "Belize turned debt into ocean protection: in 2021 a $364 million blue bond let it buy back $553 million of its debt at a discount, and a $125 million Millennium Challenge Corporation compact followed in 2024. Electricity reaches 99.6%, basic drinking water 94.8%, and 87.2% are free of moderate or severe food insecurity; the WHO service coverage index is 70, and 19.7% live below US$8.30 a day (2018). Education is furthest from reach: on 2001 data, only 23.6% of children read a simple text by the end of primary school. The Blueprint: finance built on the forest and the clean grid, as the blue bond was on the ocean, can bring every child to read.",
     "link": {
       "text": "The Data Room for Belize",
       "url": "https://perfectnations.com/blueprints/belize/#bp-dataroom"

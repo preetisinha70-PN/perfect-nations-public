@@ -823,7 +823,7 @@
     {
       "name": "Food",
       "value": 68.0,
-      "display": "68%",
+      "display": "68.0%",
       "note": "Not food insecure; 32% are moderately or severely food insecure",
       "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=UA"
@@ -847,18 +847,18 @@
     {
       "name": "Energy",
       "value": 97.0,
-      "display": "97",
+      "display": "97.0%",
       "note": "97% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=UA"
     },
     {
       "name": "Education",
-      "value": 89.8,
-      "display": "89.8",
-      "note": "Lower-secondary completion; reading data not published",
-      "source": "UNESCO, 2024",
-      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=UA"
+      "value": 72.1,
+      "display": "72.1%",
+      "note": "72.1% of children read a simple text by the end of primary school; 2007, dated",
+      "source": "World Bank, 2007",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=UA"
     },
     {
       "name": "Health",
@@ -870,11 +870,11 @@
     },
     {
       "name": "Livelihoods",
-      "value": 76.8,
-      "display": "76.8%",
-      "note": "Above the national poverty line; 23.2% live below it, dated",
-      "source": "National statistics, 2020",
-      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UA"
+      "value": 88.7,
+      "display": "88.7%",
+      "note": "Above US$8.30 a day; 11.3% live below it",
+      "source": "World Bank, 2020",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=UA"
     }
   ],
   "newswire": [

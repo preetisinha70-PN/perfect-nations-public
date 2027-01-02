@@ -692,7 +692,7 @@
     {
       "name": "Food",
       "value": 43.0,
-      "display": "43%",
+      "display": "43.0%",
       "note": "Not food insecure; 57% are moderately or severely food insecure",
       "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TZ"
@@ -716,7 +716,7 @@
     {
       "name": "Energy",
       "value": 11.0,
-      "display": "11",
+      "display": "11.0%",
       "note": "11% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TZ"
@@ -724,7 +724,7 @@
     {
       "name": "Education",
       "value": 34.2,
-      "display": "34.2",
+      "display": "34.2%",
       "note": "Lower-secondary completion; reading data not published",
       "source": "UNESCO, 2024",
       "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=TZ"
@@ -740,7 +740,7 @@
     {
       "name": "Livelihoods",
       "value": 30.0,
-      "display": "30%",
+      "display": "30.0%",
       "note": "Above US$4.20 a day; 70% live below it, dated",
       "source": "World Bank, 2018",
       "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TZ"

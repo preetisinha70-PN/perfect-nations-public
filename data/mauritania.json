@@ -564,16 +564,16 @@
   },
   {
    "name": "Energy",
-   "value": 45.8,
-   "display": "45.8",
-   "note": "About 458 kWh of electricity a person a year, against the Living Line of 1,000; 56% cook with clean fuels (2024)",
-   "source": "Ember, 2024",
-   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+   "value": 56.0,
+   "display": "56.0%",
+   "note": "56% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MR"
   },
   {
    "name": "Education",
    "value": 5.2,
-   "display": "5.2",
+   "display": "5.2%",
    "note": "5.2% of children read a simple text by the end of primary school; 2004, dated",
    "source": "World Bank, 2004",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MR"
@@ -588,11 +588,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 68.2,
-   "display": "68.2%",
-   "note": "Above the national poverty line; 31.8% live below it, dated",
+   "value": 74.0,
+   "display": "74.0%",
+   "note": "Above US$4.20 a day; 26% live below it; 2019, dated",
    "source": "World Bank, 2019",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MR"
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=MR"
   }
  ],
  "newswire": [

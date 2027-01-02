@@ -666,8 +666,8 @@
   },
   {
    "name": "Shelter",
-   "value": 70.0,
-   "display": "70%",
+   "value": 69.9,
+   "display": "69.9%",
    "note": "Safely managed sanitation; 17.9% of city dwellers live in slums",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MN"
@@ -675,7 +675,7 @@
   {
    "name": "Energy",
    "value": 59.0,
-   "display": "59%",
+   "display": "59.0%",
    "note": "59% cook with clean fuels and technology; 99.1% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MN"
@@ -683,7 +683,7 @@
   {
    "name": "Education",
    "value": 60.5,
-   "display": "60.5",
+   "display": "60.5%",
    "note": "60.5% of children read a simple text by the end of primary school; 2007, dated",
    "source": "World Bank, 2007",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MN"
@@ -698,11 +698,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 72.9,
-   "display": "72.9%",
-   "note": "Above the national poverty line; 27.1% live below it",
+   "value": 75.6,
+   "display": "75.6%",
+   "note": "Above US$8.30 a day; 24.4% live below it",
    "source": "World Bank, 2022",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MN"
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MN"
   }
  ],
  "newswire": [

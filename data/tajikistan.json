@@ -563,8 +563,8 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": 76,
-   "display": "76%",
+   "value": 76.0,
+   "display": "76.0%",
    "note": "Not food insecure; 24% are moderately or severely food insecure",
    "source": "FAO, 2024",
    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TJ"
@@ -580,7 +580,7 @@
   {
    "name": "Shelter",
    "value": 100.0,
-   "display": "100%",
+   "display": "100.0%",
    "note": "City dwellers outside slums; 0.1% live in slums; safely managed sanitation is not measured, dated",
    "source": "UN-Habitat, 2016",
    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=TJ"
@@ -588,7 +588,7 @@
   {
    "name": "Energy",
    "value": 88.0,
-   "display": "88%",
+   "display": "88.0%",
    "note": "88% cook with clean fuels and technology; 99.9% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TJ"
@@ -596,7 +596,7 @@
   {
    "name": "Education",
    "value": 88.0,
-   "display": "88",
+   "display": "88.0%",
    "note": "88% of young people complete lower secondary school; 2017, dated",
    "source": "World Bank, 2017",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=TJ"
@@ -611,11 +611,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 80.2,
-   "display": "80.2%",
-   "note": "Above the national poverty line; 19.8% live below it",
+   "value": 83.1,
+   "display": "83.1%",
+   "note": "Above US$4.20 a day; 16.9% live below it",
    "source": "World Bank, 2024",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TJ"
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TJ"
   }
  ],
  "newswire": [
@@ -728,7 +728,7 @@
   "about": "The Tajikistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Tajikistan Blueprint · In brief",
   "heading": "Land, water and people could bring safe drinking water to every home.",
-  "text": "Development partners approved grants for Tajikistan: the World Bank a $300 million IDA grant on 30 June 2026 for the second phase of financing for the Rogun Hydropower Plant, expected to create over 30,000 direct and indirect jobs, and the Green Climate Fund a $59.7 million grant on 2 July 2026 for water utilities, shared with the Kyrgyz Republic. 99.9% have electricity and 19.8% live below the national poverty line (2024). Water is furthest from reach of the BASE standards: 65.1% have safely managed drinking water (2024). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring safely managed drinking water to every home.",
+  "text": "Development partners approved grants for Tajikistan: the World Bank a $300 million IDA grant on 30 June 2026 for the second phase of financing for the Rogun Hydropower Plant, expected to create over 30,000 direct and indirect jobs, and the Green Climate Fund a $59.7 million grant on 2 July 2026 for water utilities, shared with the Kyrgyz Republic. 99.9% have electricity and 16.9% live below US$4.20 a day (2024). Water is furthest from reach of the BASE standards: 65.1% have safely managed drinking water (2024). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring safely managed drinking water to every home.",
   "link": {
    "text": "The Data Room for Tajikistan",
    "url": "https://perfectnations.com/blueprints/tajikistan/#bp-dataroom"

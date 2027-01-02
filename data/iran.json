@@ -360,7 +360,7 @@
   {
    "name": "Energy",
    "value": 99.0,
-   "display": "99%",
+   "display": "99.0%",
    "note": "99% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=IR"
@@ -368,7 +368,7 @@
   {
    "name": "Education",
    "value": 58.5,
-   "display": "58.5",
+   "display": "58.5%",
    "note": "58.5% of children read a simple text by the end of primary school",
    "source": "World Bank, 2021",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IR"
@@ -384,7 +384,7 @@
   {
    "name": "Livelihoods",
    "value": 64.0,
-   "display": "64%",
+   "display": "64.0%",
    "note": "Above US$8.30 a day; 36% live below it",
    "source": "World Bank, 2023",
    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IR"

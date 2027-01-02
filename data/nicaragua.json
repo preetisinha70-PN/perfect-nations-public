@@ -282,19 +282,19 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for Nicaragua",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NI"
+   "value": 82.7,
+   "display": "82.7%",
+   "note": "Lenient measure: 17.3% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2022",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=NI"
   },
   {
    "name": "Water",
-   "value": null,
-   "display": "Not measured",
-   "note": "No WHO/UNICEF measure of drinking water is published for Nicaragua",
-   "source": "WHO/UNICEF",
-   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NI"
+   "value": 56.0,
+   "display": "56.0%",
+   "note": "Safely managed drinking water",
+   "source": "UN-Water, 2020",
+   "url": "https://www.sdg6data.org/en/country-or-area/nicaragua"
   },
   {
    "name": "Shelter",
@@ -307,7 +307,7 @@
   {
    "name": "Energy",
    "value": 63.0,
-   "display": "63%",
+   "display": "63.0%",
    "note": "63% cook with clean fuels and technology; 88.7% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NI"
@@ -315,7 +315,7 @@
   {
    "name": "Education",
    "value": 21.1,
-   "display": "21.1",
+   "display": "21.1%",
    "note": "21.1% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=NI"
@@ -330,11 +330,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 75.1,
-   "display": "75.1%",
-   "note": "Above the national poverty line; 24.9% live below it, dated",
-   "source": "World Bank, 2016",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NI"
+   "value": 84.3,
+   "display": "84.3%",
+   "note": "Above US$4.20 a day; 15.7% live below it; 2014, dated",
+   "source": "World Bank, 2014",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=NI"
   }
  ],
  "newswire": [

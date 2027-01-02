@@ -283,16 +283,16 @@
   },
   {
    "name": "Shelter",
-   "value": null,
-   "display": "Not measured",
-   "note": "Neither safely managed sanitation nor urban slums is measured for Saint Kitts and Nevis",
-   "source": "WHO/UNICEF",
-   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KN"
+   "value": 95.0,
+   "display": "95.0%",
+   "note": "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient); 2017, dated",
+   "source": "WHO/UNICEF, 2017",
+   "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=KN"
   },
   {
    "name": "Energy",
    "value": 96.0,
-   "display": "96%",
+   "display": "96.0%",
    "note": "96% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KN"
@@ -300,7 +300,7 @@
   {
    "name": "Education",
    "value": 100.0,
-   "display": "100",
+   "display": "100.0%",
    "note": "100% of young people complete lower secondary school",
    "source": "World Bank, 2023",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=KN"

@@ -447,26 +447,26 @@
   },
   {
    "name": "Shelter",
-   "value": 17.6,
-   "display": "17.6%",
-   "note": "City dwellers outside slums; 82.4% live in slums",
-   "source": "UN-Habitat, 2022",
-   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ST"
+   "value": 34.7,
+   "display": "34.7%",
+   "note": "Safely managed sanitation; 82.4% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ST"
   },
   {
    "name": "Energy",
    "value": 7.0,
-   "display": "7%",
+   "display": "7.0%",
    "note": "7% cook with clean fuels and technology; 77.7% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ST"
   },
   {
    "name": "Education",
-   "value": 74.9,
-   "display": "74.9",
-   "note": "74.9% of young people complete lower secondary school; 2017, dated",
-   "source": "World Bank, 2017",
+   "value": 64.8,
+   "display": "64.8%",
+   "note": "64.8% of young people complete lower secondary school",
+   "source": "World Bank, 2020",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=ST"
   },
   {
@@ -479,11 +479,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 44.5,
-   "display": "44.5%",
-   "note": "Above the national poverty line; 55.5% live below it, dated",
+   "value": 69.5,
+   "display": "69.5%",
+   "note": "Above US$4.20 a day; 30.5% live below it; 2017, dated",
    "source": "World Bank, 2017",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ST"
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=ST"
   }
  ],
  "newswire": [

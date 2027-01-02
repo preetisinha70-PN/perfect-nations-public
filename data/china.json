@@ -882,11 +882,11 @@
   "guarantees": [
     {
       "name": "Food",
-      "value": null,
-      "display": "Not measured",
-      "note": "No FAO measure of food insecurity is published for China",
-      "source": "FAO",
-      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CN"
+      "value": 97.5,
+      "display": "97.5%+",
+      "note": "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=CN"
     },
     {
       "name": "Water",
@@ -907,7 +907,7 @@
     {
       "name": "Energy",
       "value": 90.0,
-      "display": "90%",
+      "display": "90.0%",
       "note": "90% cook with clean fuels and technology; 100% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CN"
@@ -915,7 +915,7 @@
     {
       "name": "Education",
       "value": 81.8,
-      "display": "81.8",
+      "display": "81.8%",
       "note": "81.8% of children read a simple text by the end of primary school; 2016, dated",
       "source": "World Bank, 2016",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CN"

@@ -641,8 +641,8 @@
  },
  "coverage": {
   "set_by": "Education",
-  "gap": "23.2%",
-  "gap_text": "Of young people in Romania do not complete lower secondary school, on 2024 data.",
+  "gap": "17.9%",
+  "gap_text": "Of children in Romania cannot read a simple text by the end of primary school, on 2011 data.",
   "perfect_capita": "To set"
  },
  "guarantees": [
@@ -673,18 +673,18 @@
   {
    "name": "Energy",
    "value": 96.0,
-   "display": "96%",
+   "display": "96.0%",
    "note": "96% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RO"
   },
   {
    "name": "Education",
-   "value": 76.8,
-   "display": "76.8",
-   "note": "76.8% of young people complete lower secondary school",
-   "source": "World Bank, 2024",
-   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
+   "value": 82.1,
+   "display": "82.1%",
+   "note": "82.1% of children read a simple text by the end of primary school; 2011, dated",
+   "source": "World Bank, 2011",
+   "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RO"
   },
   {
    "name": "Health",
@@ -696,11 +696,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 81.6,
-   "display": "81.6%",
-   "note": "Above the national poverty line; 18.4% live below it",
-   "source": "World Bank, 2024",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RO"
+   "value": 94.9,
+   "display": "94.9%",
+   "note": "Above US$8.30 a day; 5.1% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RO"
   }
  ],
  "newswire": [
@@ -845,7 +845,7 @@
   "about": "The Romania Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Romania Blueprint · In brief",
   "heading": "A record green bond debut. Education still out of reach.",
-  "text": "Romania finances its development in the markets and with Europe. On 15 February 2024 it launched its first green bond, €2 billion over 12 years, which the Ministry of Finance calls the largest euro green tranche by an emerging market issuer; its recovery and resilience plan, approved by the Council on 29 October 2021 and since revised, brings €13.1 billion in EU grants and €6.5 billion in loans. Yet 18.4% of Romanians live below the national poverty line (2024). Education is furthest from reach of the BASE standards: 76.8% of young people complete lower secondary school (2024). The Blueprint: finance built on Romania’s farmland, forest and people could carry every young person through school.",
+  "text": "Romania finances its development in the markets and with Europe. On 15 February 2024 it launched its first green bond, €2 billion over 12 years, which the Ministry of Finance calls the largest euro green tranche by an emerging market issuer; its recovery and resilience plan, approved by the Council on 29 October 2021 and since revised, brings €13.1 billion in EU grants and €6.5 billion in loans. Yet 5.1% of Romanians live below US$8.30 a day (2023). Education is furthest from reach of the BASE standards: 82.1% of children read a simple text by the end of primary school (2011). The Blueprint: finance built on Romania’s farmland, forest and people could help every child read.",
   "link": {
    "text": "The Data Room for Romania",
    "url": "https://perfectnations.com/blueprints/romania/#bp-dataroom"
@@ -860,12 +860,12 @@
     "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1/country-pages/romanias-recovery-and-resilience-plan_en"
    },
    {
-    "text": "World Bank, 2024 (18.4% live below the national poverty line)",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RO"
+    "text": "World Bank, 2024 (5.1% live below US$8.30 a day (2023))",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RO"
    },
    {
-    "text": "UNESCO Institute for Statistics, via the World Bank, 2024 (76.8% of young people complete lower secondary school)",
-    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
+    "text": "World Bank, 2011 (82.1% of children read a simple text by the end of primary school)",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RO"
    }
   ],
   "checked": "2026-12-22"

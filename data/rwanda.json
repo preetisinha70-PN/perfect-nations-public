@@ -809,10 +809,10 @@
     ]
   },
   "coverage": {
-    "score": 8.6,
+    "score": 9.0,
     "set_by": "Energy",
-    "gap": "91.4%",
-    "gap_text": "Of the electricity a person needs is missing: about 86 kWh a person a year, against the Living Line of 1,000.",
+    "gap": "91%",
+    "gap_text": "Of Rwandans still cook without clean fuels.",
     "perfect_capita": "To set"
   },
   "guarantees": [
@@ -842,18 +842,18 @@
     },
     {
       "name": "Energy",
-      "value": 8.6,
-      "display": "8.6",
-      "note": "About 86 kWh of electricity a person a year, against the Living Line of 1,000; 9% cook with clean fuels (2024)",
-      "source": "Ember, 2024",
-      "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      "value": 9.0,
+      "display": "9.0%",
+      "note": "9% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RW"
     },
     {
       "name": "Education",
-      "value": 47.6,
-      "display": "47.6",
-      "note": "Lower-secondary completion; reading data not published",
-      "source": "UNESCO, 2024",
+      "value": 48.7,
+      "display": "48.7%",
+      "note": "48.7% of young people complete lower secondary school",
+      "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RW"
     },
     {
@@ -986,7 +986,7 @@
     "about": "The Rwanda Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Rwanda Blueprint · In brief",
     "heading": "Land, water and people could bring clean cooking to every home.",
-    "text": "Lenders have financed households in Rwanda: the World Bank approved $150 million in 2018 for home loans through the Development Bank of Rwanda and participating lenders; before the project, mortgages typically cost 18–22%; by its completion, lenders offered 11–13%. 38.6% of Rwandans live below US$3.00 a day (2023) and 72% have electricity (2024). Energy is furthest from reach of the BASE standards: only 4.7% of people cook with clean fuels and technologies such as electricity, gas or biogas (2025). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
+    "text": "Lenders have financed households in Rwanda: the World Bank approved $150 million in 2018 for home loans through the Development Bank of Rwanda and participating lenders; before the project, mortgages typically cost 18–22%; by its completion, lenders offered 11–13%. 38.6% of Rwandans live below US$3.00 a day (2023) and 72% have electricity (2024). Energy is furthest from reach of the BASE standards: only 9% of people cook with clean fuels and technologies such as electricity, gas or biogas (2024). The Blueprint: through independent, monitored channels, finance built on the land, water and people could bring clean cooking to every home.",
     "link": {
       "text": "The Data Room for Rwanda",
       "url": "https://perfectnations.com/blueprints/rwanda/#bp-dataroom"
@@ -1001,8 +1001,8 @@
         "url": "https://data.worldbank.org/country/rwanda"
       },
       {
-        "text": "National Institute of Statistics of Rwanda, Rwanda Demographic and Health Survey 2025, June 2026 (4.7% of people use clean fuels and technologies for cooking, such as electricity, gas or biogas)",
-        "url": "https://statistics.gov.rw/sites/default/files/documents/2026-08/2025%20RDHS%20Final%20Report.pdf"
+        "text": "World Bank, 2024 (9% of people use clean fuels and technologies for cooking)",
+        "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RW"
       }
     ],
     "checked": "2026-12-23"

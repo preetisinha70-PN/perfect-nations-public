@@ -1102,16 +1102,16 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for Türkiye",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TR"
+   "value": 97.5,
+   "display": "97.5%+",
+   "note": "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=TR"
   },
   {
    "name": "Water",
    "value": 96.0,
-   "display": "96%",
+   "display": "96.0%",
    "note": "Basic drinking water; safely managed water is not measured (lenient)",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=TR"
@@ -1127,7 +1127,7 @@
   {
    "name": "Energy",
    "value": 98.0,
-   "display": "98%",
+   "display": "98.0%",
    "note": "98% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TR"
@@ -1135,7 +1135,7 @@
   {
    "name": "Education",
    "value": 81.5,
-   "display": "81.5",
+   "display": "81.5%",
    "note": "81.5% of children read a simple text by the end of primary school",
    "source": "World Bank, 2021",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=TR"
@@ -1150,11 +1150,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 87.0,
-   "display": "87%",
-   "note": "Above the national poverty line; 13% live below it",
-   "source": "World Bank, 2024",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TR"
+   "value": 95.9,
+   "display": "95.9%",
+   "note": "Above US$8.30 a day; 4.1% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=TR"
   }
  ],
  "newswire": [
@@ -1273,7 +1273,7 @@
   "about": "The Türkiye Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Türkiye Blueprint · In brief",
   "heading": "Clean power, visitors and people could bring safe sanitation to every home.",
-  "text": "The World Bank approved a $2 billion loan for the Istanbul North Rail Crossing, announced on 31 March 2026, and a $700 million financing package for nine disaster-resilient university hospital buildings providing 4,021 beds, announced on 30 October 2026, to be co-financed with $347 million from the AIIB. 100% have electricity and 96% basic drinking water (2024), and 13% live below the national poverty line (2024). Shelter is furthest from reach of the BASE standards: 78.9% have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the clean grid, the visitors and the people could bring safely managed sanitation to every home.",
+  "text": "The World Bank approved a $2 billion loan for the Istanbul North Rail Crossing, announced on 31 March 2026, and a $700 million financing package for nine disaster-resilient university hospital buildings providing 4,021 beds, announced on 30 October 2026, to be co-financed with $347 million from the AIIB. 100% have electricity and 96% basic drinking water (2024), and 4.1% live below US$8.30 a day (2023). Shelter is furthest from reach of the BASE standards: 78.9% have safely managed sanitation (2024). The Blueprint: through independent, monitored channels, finance built on the clean grid, the visitors and the people could bring safely managed sanitation to every home.",
   "link": {
    "text": "The Data Room for Türkiye",
    "url": "https://perfectnations.com/blueprints/turkiye/#bp-dataroom"

@@ -493,24 +493,24 @@
   },
   {
    "name": "Shelter",
-   "value": 41.7,
-   "display": "41.7%",
-   "note": "City dwellers outside slums; 58.3% live in slums",
-   "source": "UN-Habitat, 2022",
-   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MM"
+   "value": 60.5,
+   "display": "60.5%",
+   "note": "Safely managed sanitation; 58.3% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MM"
   },
   {
    "name": "Energy",
-   "value": 40.2,
-   "display": "40.2",
-   "note": "About 402 kWh of electricity a person a year, against the Living Line of 1,000; 46% cook with clean fuels (2024)",
-   "source": "Ember, 2024",
-   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+   "value": 46.0,
+   "display": "46.0%",
+   "note": "46% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MM"
   },
   {
    "name": "Education",
    "value": 10.5,
-   "display": "10.5",
+   "display": "10.5%",
    "note": "10.5% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MM"

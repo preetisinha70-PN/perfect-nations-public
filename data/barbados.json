@@ -831,35 +831,35 @@
     },
     {
       "name": "Water",
-      "value": 99,
-      "display": "99%",
-      "note": "Basic water; safely managed water is not measured",
+      "value": 99.2,
+      "display": "99.2%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BB"
     },
     {
       "name": "Shelter",
-      "value": 99.7,
-      "display": "99.7%",
-      "note": "Durable dwellings; safe-sanitation data not published",
-      "source": "Census, 2021",
-      "url": "https://stats.gov.bb/"
+      "value": 98.1,
+      "display": "98.1%",
+      "note": "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient)",
+      "source": "WHO/UNICEF, 2024",
+      "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=BB"
     },
     {
       "name": "Energy",
-      "value": 100,
-      "display": "100",
+      "value": 100.0,
+      "display": "100.0%",
       "note": "About 4,200 kWh a person a year; all cook cleanly",
       "source": "IRENA, 2023, and World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BB"
     },
     {
       "name": "Education",
-      "value": 88.3,
-      "display": "88",
-      "note": "Reading by the end of primary, all children; 97% finish lower secondary",
-      "source": "World Bank, BEST appraisal, 2023",
-      "url": "https://documents1.worldbank.org/curated/en/099030326141026683/pdf/BOSIB-f59b7bb8-7d5d-44f8-ab8b-9721b505f6dc.pdf"
+      "value": 97.3,
+      "display": "97.3%",
+      "note": "97.3% of young people complete lower secondary school",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BB"
     },
     {
       "name": "Health",
@@ -871,11 +871,11 @@
     },
     {
       "name": "Livelihoods",
-      "value": 82.5,
-      "display": "82.5%",
-      "note": "Above the national poverty line; the survey is dated",
-      "source": "IDB and BSS, 2016",
-      "url": "https://data.iadb.org/file/download/338e39ac-3988-4de8-ba03-5bfe36a2459d"
+      "value": 84.2,
+      "display": "84.2%",
+      "note": "Above US$8.30 a day; 15.8% live below it; 2016, dated",
+      "source": "World Bank, 2016",
+      "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BB"
     }
   ],
   "newswire": [

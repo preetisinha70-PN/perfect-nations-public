@@ -209,11 +209,11 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for North Korea",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KP"
+   "value": 53.0,
+   "display": "53.0%",
+   "note": "Lenient measure: 47% are undernourished; food insecurity experience is not published; 2018, dated",
+   "source": "FAO, 2018",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=KP"
   },
   {
    "name": "Water",
@@ -226,7 +226,7 @@
   {
    "name": "Shelter",
    "value": 77.0,
-   "display": "77%",
+   "display": "77.0%",
    "note": "City dwellers outside slums; 23% live in slums; safely managed sanitation is not measured",
    "source": "UN-Habitat, 2022",
    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=KP"
@@ -234,7 +234,7 @@
   {
    "name": "Energy",
    "value": 22.0,
-   "display": "22%",
+   "display": "22.0%",
    "note": "22% cook with clean fuels and technology; 61.4% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KP"

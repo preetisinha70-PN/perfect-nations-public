@@ -662,18 +662,18 @@
     {
       "name": "Energy",
       "value": 8.0,
-      "display": "8%",
+      "display": "8.0%",
       "note": "8% cook with clean fuels and technology; 59% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BJ"
     },
     {
       "name": "Education",
-      "value": 27.9,
-      "display": "27.9",
-      "note": "27.9% of young people complete lower secondary school",
-      "source": "World Bank, 2022",
-      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BJ"
+      "value": 44.2,
+      "display": "44.2%",
+      "note": "44.2% of children read a simple text by the end of primary school; 2019, dated",
+      "source": "World Bank, 2019",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BJ"
     },
     {
       "name": "Health",
@@ -686,7 +686,7 @@
     {
       "name": "Livelihoods",
       "value": 50.0,
-      "display": "50%",
+      "display": "50.0%",
       "note": "Above US$4.20 a day; 50% live below it",
       "source": "World Bank, 2021",
       "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=BJ"

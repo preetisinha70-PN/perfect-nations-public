@@ -519,11 +519,11 @@
  },
  "guarantees": [
   {
-   "value": 60.0,
-   "display": "60%",
-   "note": "Not in IPC Phase 3 or above; nearly 19.5 million, two in five, face acute food insecurity",
-   "source": "IPC via WFP, 2026",
-   "url": "https://www.wfp.org/news/joint-news-release-wfpfaounicef-risk-famine-persists-nearly-195-million-people-face-acute-food",
+   "value": 89.1,
+   "display": "89.1%",
+   "note": "Lenient measure: 10.9% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2021",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SD",
    "name": "Food"
   },
   {
@@ -544,16 +544,16 @@
   },
   {
    "name": "Energy",
-   "value": 30.9,
-   "display": "30.9",
-   "note": "About 309 kWh of electricity a person a year, against the Living Line of 1,000; 47% cook with clean fuels (2024)",
-   "source": "Ember, 2024",
-   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+   "value": 47.0,
+   "display": "47.0%",
+   "note": "47% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SD"
   },
   {
    "name": "Education",
    "value": 47.5,
-   "display": "47.5",
+   "display": "47.5%",
    "note": "47.5% of young people complete lower secondary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SD"
@@ -568,11 +568,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 53.5,
-   "display": "53.5%",
-   "note": "Above the national poverty line; 46.5% live below it, dated",
-   "source": "World Bank, 2009",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SD"
+   "value": 89.9,
+   "display": "89.9%",
+   "note": "Above US$3.00 a day; 10.1% live below it; 2014, dated",
+   "source": "World Bank, 2014",
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SD"
   }
  ],
  "newswire": [

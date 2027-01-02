@@ -567,8 +567,8 @@
  },
  "coverage": {
   "set_by": "Livelihood",
-  "gap": "25%",
-  "gap_text": "Of Grenadians live below the national poverty line, on 2018 data.",
+  "gap": "19.6%",
+  "gap_text": "Of Grenadians live below US$8.30 a day, on 2018 data.",
   "perfect_capita": "To set"
  },
  "guarantees": [
@@ -590,26 +590,26 @@
   },
   {
    "name": "Shelter",
-   "value": null,
-   "display": "Not measured",
-   "note": "Neither safely managed sanitation nor urban slums is measured for Grenada",
-   "source": "WHO/UNICEF",
-   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=GD"
+   "value": 92.6,
+   "display": "92.6%",
+   "note": "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient)",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=GD"
   },
   {
    "name": "Energy",
    "value": 96.0,
-   "display": "96%",
+   "display": "96.0%",
    "note": "96% cook with clean fuels and technology; 95.6% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=GD"
   },
   {
    "name": "Education",
-   "value": 97.4,
-   "display": "97.4",
-   "note": "97.4% of young people complete lower secondary school",
-   "source": "World Bank, 2025",
+   "value": 89.5,
+   "display": "89.5%",
+   "note": "89.5% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GD"
   },
   {
@@ -622,11 +622,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 75.0,
-   "display": "75%",
-   "note": "Above the national poverty line; 25% live below it, dated",
+   "value": 80.4,
+   "display": "80.4%",
+   "note": "Above US$8.30 a day; 19.6% live below it; 2018, dated",
    "source": "World Bank, 2018",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GD"
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GD"
   }
  ],
  "newswire": [
@@ -738,7 +738,7 @@
   "about": "The Grenada Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Grenada Blueprint · In brief",
   "heading": "Disaster-ready finance. Livelihood still out of reach.",
-  "text": "Grenada has written disaster protection into its finances: hurricane clauses agreed with creditors in 2015, the first Cat DDO approved for the Latin America and Caribbean Region financed by IDA (US$20 million, 2020), and US$12 million of bond payments deferred after Hurricane Beryl in 2024 under a disaster clause, the first time such a clause has been invoked, the IMF reports. Energy reaches 96% (clean cooking, 2024), 97.4% of young people complete lower secondary school and 83.5% are free of moderate or severe food insecurity (2024). Livelihood is furthest from reach: 25% live below the national poverty line (2018). The Blueprint: finance built on Grenada’s visitors, forest, farmland and diaspora can bring a living income to every household.",
+  "text": "Grenada has written disaster protection into its finances: hurricane clauses agreed with creditors in 2015, the first Cat DDO approved for the Latin America and Caribbean Region financed by IDA (US$20 million, 2020), and US$12 million of bond payments deferred after Hurricane Beryl in 2024 under a disaster clause, the first time such a clause has been invoked, the IMF reports. Energy reaches 96% (clean cooking, 2024), 89.5% of young people complete lower secondary school and 83.5% are free of moderate or severe food insecurity (2024). Livelihood is furthest from reach: 19.6% live below US$8.30 a day (2018). The Blueprint: finance built on Grenada’s visitors, forest, farmland and diaspora can bring a living income to every household.",
   "link": {
    "text": "The Data Room for Grenada",
    "url": "https://perfectnations.com/blueprints/grenada/#bp-dataroom"
@@ -757,8 +757,8 @@
     "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1grdea2026001-source-pdf.pdf"
    },
    {
-    "text": "World Bank, 2018 (share below the national poverty line: 25%)",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GD"
+    "text": "World Bank, 2018 (19.6% live below US$8.30 a day)",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GD"
    }
   ],
   "checked": "2026-12-18"

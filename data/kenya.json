@@ -808,7 +808,7 @@
     ]
   },
   "coverage": {
-    "score": 21.0,
+    "score": 20.7,
     "set_by": "Education",
     "gap": "4 in 5",
     "gap_text": "Kenyan children reach the end of primary school unable to read a simple text. Education is the standard furthest from reach.",
@@ -825,33 +825,33 @@
     },
     {
       "name": "Water",
-      "value": 66.0,
-      "display": "66%",
-      "note": "Basic water; safely managed water is not measured",
+      "value": 65.6,
+      "display": "65.6%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient)",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=KE"
     },
     {
       "name": "Shelter",
-      "value": 36.0,
-      "display": "36%",
-      "note": "Safely managed sanitation",
+      "value": 35.8,
+      "display": "35.8%",
+      "note": "Safely managed sanitation; 40.5% of city dwellers live in slums",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KE"
     },
     {
       "name": "Energy",
-      "value": 25.0,
-      "display": "25",
-      "note": "About 252 kWh a person a year, against 1,000; 32% cook cleanly",
-      "source": "EPRA and World Bank, 2024",
+      "value": 32.0,
+      "display": "32.0%",
+      "note": "32% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KE"
     },
     {
       "name": "Education",
-      "value": 21.0,
-      "display": "21",
-      "note": "21% of children read a simple text by the end of primary school",
+      "value": 20.7,
+      "display": "20.7%",
+      "note": "20.7% of children read a simple text by the end of primary school",
       "source": "World Bank, 2023",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=KE"
     },
@@ -865,9 +865,9 @@
     },
     {
       "name": "Livelihoods",
-      "value": 35.0,
-      "display": "35%",
-      "note": "Above US$4.20 a day; 65% live below it",
+      "value": 34.5,
+      "display": "34.5%",
+      "note": "Above US$4.20 a day; 65.5% live below it",
       "source": "World Bank, 2022",
       "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KE"
     }
@@ -1000,7 +1000,7 @@
     "about": "The Kenya Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Kenya Blueprint · In brief",
     "heading": "Wind finance and market access. Education still out of reach.",
-    "text": "Kenya draws on private, multilateral and market finance: in March 2014 lenders arranged by the African Development Bank signed €623 million for Lake Turkana Wind Power, the largest private investment in Kenya’s history; in April 2021 the IMF approved about US$2.34 billion; and in February 2024 Kenya issued US$1.5 billion of notes to buy back notes of its US$2 billion Eurobond due that June. 66% have basic water (2024), but only 28.3% are not food insecure (2024). Education is furthest from reach: 21% of children read a simple text by the end of primary school (2023). The Blueprint: finance built on the heat beneath the Rift, Turkana’s wind and Kenya’s own savings can make every child a reader.",
+    "text": "Kenya draws on private, multilateral and market finance: in March 2014 lenders arranged by the African Development Bank signed €623 million for Lake Turkana Wind Power, the largest private investment in Kenya’s history; in April 2021 the IMF approved about US$2.34 billion; and in February 2024 Kenya issued US$1.5 billion of notes to buy back notes of its US$2 billion Eurobond due that June. 65.6% have basic water (2024), but only 28.3% are not food insecure (2024). Education is furthest from reach: 20.7% of children read a simple text by the end of primary school (2023). The Blueprint: finance built on the heat beneath the Rift, Turkana’s wind and Kenya’s own savings can make every child a reader.",
     "link": {
       "text": "The Data Room for Kenya",
       "url": "https://perfectnations.com/blueprints/kenya/#bp-dataroom"

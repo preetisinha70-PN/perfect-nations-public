@@ -471,24 +471,24 @@
     },
     {
       "name": "Water",
-      "value": 99.0,
-      "display": "99%",
-      "note": "Basic drinking water; safely managed water is not measured (lenient), dated",
+      "value": 98.9,
+      "display": "98.9%",
+      "note": "Basic drinking water; safely managed water is not measured (lenient); 2019, dated",
       "source": "WHO/UNICEF, 2019",
       "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BS"
     },
     {
       "name": "Shelter",
-      "value": null,
-      "display": "Not measured",
-      "note": "Neither safely managed sanitation nor urban slums is measured for the Bahamas",
-      "source": "WHO/UNICEF",
-      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BS"
+      "value": 93.7,
+      "display": "93.7%",
+      "note": "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient); 2019, dated",
+      "source": "WHO/UNICEF, 2019",
+      "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=BS"
     },
     {
       "name": "Energy",
       "value": 100.0,
-      "display": "100%",
+      "display": "100.0%",
       "note": "100% cook with clean fuels and technology; 100% have electricity",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BS"
@@ -496,7 +496,7 @@
     {
       "name": "Education",
       "value": 95.3,
-      "display": "95.3",
+      "display": "95.3%",
       "note": "95.3% of young people complete lower secondary school; 2010, dated",
       "source": "World Bank, 2010",
       "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BS"
@@ -662,7 +662,7 @@
     "about": "The Bahamas Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Bahamas Blueprint · In brief",
     "heading": "Back in global markets. Food still out of reach.",
-    "text": "The Bahamas finances its development with markets and partners: a $300 million debt conversion in November 2024 is expected to provide $124 million for marine conservation over 15 years, and a $1.067 billion bond in June 2025 marked its first return to international markets since 2022. Everyone has electricity and cooks with clean fuels; health service coverage scores 80 of 100. 99% had basic drinking water (2019) and 95.3% completed lower secondary school (2010). Shelter and livelihood are not measured. Food is furthest from reach: 17.2% of Bahamians were moderately or severely food insecure in 2022. The Blueprint: turn the ocean and the visitors it draws into food security, through debt conversions like the one the Bahamas completed in 2024.",
+    "text": "The Bahamas finances its development with markets and partners: a $300 million debt conversion in November 2024 is expected to provide $124 million for marine conservation over 15 years, and a $1.067 billion bond in June 2025 marked its first return to international markets since 2022. Everyone has electricity and cooks with clean fuels; health service coverage scores 80 of 100. 98.9% had basic drinking water (2019) and 95.3% completed lower secondary school (2010). Shelter and livelihood are not measured. Food is furthest from reach: 17.2% of Bahamians were moderately or severely food insecure in 2022. The Blueprint: turn the ocean and the visitors it draws into food security, through debt conversions like the one the Bahamas completed in 2024.",
     "link": {
       "text": "The Data Room for the Bahamas",
       "url": "https://perfectnations.com/blueprints/bahamas/#bp-dataroom"

@@ -492,16 +492,16 @@
   },
   {
    "name": "Energy",
-   "value": 33.3,
-   "display": "33%",
-   "note": "The Minister of Energy: EDL supplies about one third of national demand, and existing plants give 8 to 10 hours a day at best. 90% cook with clean fuels (2024)",
-   "source": "Ministry of Energy and Water, Dec 2025",
-   "url": "https://energyandwater.gov.lb/ar/details/101089/minister-joe-saddi-s-power-sector-reset-energy-minister-joe-saddi-lays-out-a-hard-line-reform-roadmap-to-rescue-lebanon-s-electricity-sector-from-debt-decay-and-dysfunction-1768810589"
+   "value": 90.0,
+   "display": "90.0%",
+   "note": "90% cook with clean fuels and technology; access only, power cuts not counted",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LB"
   },
   {
    "name": "Education",
    "value": 52.9,
-   "display": "52.9",
+   "display": "52.9%",
    "note": "52.9% of young people complete lower secondary school",
    "source": "World Bank, 2023",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=LB"
@@ -516,11 +516,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 72.6,
-   "display": "72.6%",
-   "note": "Above the national poverty line; 27.4% live below it, dated",
-   "source": "World Bank, 2012",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=LB"
+   "value": 84.3,
+   "display": "84.3%",
+   "note": "Above US$4.20 a day; 15.7% live below it",
+   "source": "World Bank, 2022",
+   "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=LB"
   }
  ],
  "newswire": [

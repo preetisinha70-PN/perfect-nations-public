@@ -241,7 +241,7 @@
   {
    "name": "Water",
    "value": 100.0,
-   "display": "100%",
+   "display": "100.0%",
    "note": "Basic drinking water; safely managed water is not measured (lenient)",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BN"
@@ -257,7 +257,7 @@
   {
    "name": "Energy",
    "value": 100.0,
-   "display": "100%",
+   "display": "100.0%",
    "note": "100% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BN"
@@ -265,7 +265,7 @@
   {
    "name": "Education",
    "value": 100.0,
-   "display": "100",
+   "display": "100.0%",
    "note": "100% of young people complete lower secondary school",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BN"

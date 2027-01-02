@@ -1080,7 +1080,7 @@
     {
       "name": "Water",
       "value": 80.0,
-      "display": "80%",
+      "display": "80.0%",
       "note": "Safely managed drinking water",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=MA"
@@ -1096,7 +1096,7 @@
     {
       "name": "Energy",
       "value": 97.0,
-      "display": "97",
+      "display": "97.0%",
       "note": "97% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MA"
@@ -1104,7 +1104,7 @@
     {
       "name": "Education",
       "value": 40.2,
-      "display": "40.2",
+      "display": "40.2%",
       "note": "40.2% of children read a simple text by the end of primary school; 2021",
       "source": "World Bank, 2021",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=MA"

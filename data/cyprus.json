@@ -455,7 +455,7 @@
   {
    "name": "Shelter",
    "value": 77.0,
-   "display": "77%",
+   "display": "77.0%",
    "note": "Safely managed sanitation; 0.3% of city dwellers live in slums",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CY"
@@ -463,7 +463,7 @@
   {
    "name": "Energy",
    "value": 99.0,
-   "display": "99%",
+   "display": "99.0%",
    "note": "99% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CY"
@@ -471,7 +471,7 @@
   {
    "name": "Education",
    "value": 89.8,
-   "display": "89.8",
+   "display": "89.8%",
    "note": "89.8% of children read a simple text by the end of primary school",
    "source": "World Bank, 2021",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CY"
@@ -486,11 +486,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 86.1,
-   "display": "86.1%",
-   "note": "Above the national poverty line; 13.9% live below it",
-   "source": "World Bank, 2021",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CY"
+   "value": 99.9,
+   "display": "99.9%",
+   "note": "Above US$8.30 a day; 0.1% live below it",
+   "source": "World Bank, 2023",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CY"
   }
  ],
  "newswire": [

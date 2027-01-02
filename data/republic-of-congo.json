@@ -650,7 +650,7 @@
     {
       "name": "Food",
       "value": 75.0,
-      "display": "75%",
+      "display": "75.0%",
       "note": "Lenient measure: 25% are undernourished; food insecurity experience is not published",
       "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=CG"
@@ -674,7 +674,7 @@
     {
       "name": "Energy",
       "value": 40.0,
-      "display": "40",
+      "display": "40.0%",
       "note": "40% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CG"
@@ -682,7 +682,7 @@
     {
       "name": "Education",
       "value": 30.0,
-      "display": "30",
+      "display": "30.0%",
       "note": "30% of children read a simple text by the end of primary school; 2019, dated",
       "source": "World Bank, 2019",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
@@ -698,7 +698,7 @@
     {
       "name": "Livelihoods",
       "value": 45.0,
-      "display": "45%",
+      "display": "45.0%",
       "note": "Above US$4.20 a day; 55% live below it, dated",
       "source": "World Bank, 2011",
       "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=CG"

@@ -393,18 +393,18 @@
  },
  "coverage": {
   "set_by": "Food",
-  "gap": "13.7%",
-  "gap_text": "Of American households were food insecure at times in 2024.",
+  "gap": "10.7%",
+  "gap_text": "Of Americans were moderately or severely food insecure in 2024.",
   "perfect_capita": "To set"
  },
  "guarantees": [
   {
    "name": "Food",
-   "value": 86.3,
-   "display": "86.3%",
-   "note": "Households food secure all year; 13.7% were food insecure at times in 2024",
-   "source": "USDA ERS, 2025",
-   "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358_Summary.pdf?v=61636"
+   "value": 89.3,
+   "display": "89.3%",
+   "note": "Not food insecure; 10.7% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=US"
   },
   {
    "name": "Water",
@@ -417,7 +417,7 @@
   {
    "name": "Shelter",
    "value": 97.0,
-   "display": "97%",
+   "display": "97.0%",
    "note": "Safely managed sanitation; 0.1% of city dwellers live in slums",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=US"
@@ -425,7 +425,7 @@
   {
    "name": "Energy",
    "value": 100.0,
-   "display": "100%",
+   "display": "100.0%",
    "note": "100% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=US"
@@ -433,7 +433,7 @@
   {
    "name": "Education",
    "value": 90.3,
-   "display": "90.3",
+   "display": "90.3%",
    "note": "90.3% of children read a simple text by the end of primary school",
    "source": "World Bank, 2021",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=US"
@@ -562,15 +562,15 @@
   "about": "The United States Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The United States Blueprint · In brief",
   "heading": "Energy for all. Food still out of reach.",
-  "text": "The United States finances development through public programmes, cities and territories: food boxes for families at a cost of about $5.5 billion, $33 billion of liabilities restructured in Puerto Rico, social bonds for homes in New York City and nearly $25 billion of rural loans and grants in fiscal year 2026. Energy reaches everyone, 97.6% of people have safely managed drinking water and 98.2% live above US$8.30 a day. Food is furthest from reach of the BASE standards: 86.3% of households were food secure throughout 2024, and 13.7% were food insecure at least some time during the year. The Blueprint: finance built on the nation’s farms, food banks and community lenders can close that gap, household by household.",
+  "text": "The United States finances development through public programmes, cities and territories: food boxes for families at a cost of about $5.5 billion, $33 billion of liabilities restructured in Puerto Rico, social bonds for homes in New York City and nearly $25 billion of rural loans and grants in fiscal year 2026. Energy reaches everyone, 97.6% of people have safely managed drinking water and 98.2% live above US$8.30 a day. Food is furthest from reach of the BASE standards: 89.3% of people were food secure in 2024, and 10.7% were moderately or severely food insecure. The Blueprint: finance built on the nation’s farms, food banks and community lenders can close that gap, household by household.",
   "link": {
    "text": "The Data Room for the United States",
    "url": "https://perfectnations.com/blueprints/united-states/#bp-dataroom"
   },
   "sources": [
    {
-    "text": "USDA Economic Research Service, 2025 (household food security in 2024)",
-    "url": "https://www.ers.usda.gov/publications/113622"
+    "text": "FAO, via the World Bank, 2024 (10.7% moderately or severely food insecure)",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=US"
    },
    {
     "text": "WHO/UNICEF, via the World Bank, 2024 (safely managed drinking water)",

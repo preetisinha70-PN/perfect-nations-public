@@ -8,7 +8,7 @@
   },
   "population": 35631653,
   "hero": {
-    "lead": "A nation of 35.6 million, where a $20 billion gas project has restarted and nearly two in three citizens live below the national poverty line.",
+    "lead": "A nation of 35.6 million, where a $20 billion gas project has restarted and more than four in five citizens live on less than US$3.00 a day.",
     "stats": [
       {
         "value": "$20B",
@@ -726,17 +726,17 @@
     {
       "name": "Energy",
       "value": 8.0,
-      "display": "8",
+      "display": "8.0%",
       "note": "8% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MZ"
     },
     {
       "name": "Education",
-      "value": 26.1,
-      "display": "26.1",
-      "note": "Lower-secondary completion; reading data not published, dated",
-      "source": "UNESCO, 2019",
+      "value": 31.9,
+      "display": "31.9%",
+      "note": "31.9% of young people complete lower secondary school",
+      "source": "World Bank, 2023",
       "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MZ"
     },
     {

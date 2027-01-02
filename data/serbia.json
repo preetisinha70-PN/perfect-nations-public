@@ -464,7 +464,7 @@
   {
    "name": "Water",
    "value": 75.0,
-   "display": "75%",
+   "display": "75.0%",
    "note": "Safely managed drinking water",
    "source": "WHO/UNICEF, 2024",
    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=RS"
@@ -480,7 +480,7 @@
   {
    "name": "Energy",
    "value": 89.0,
-   "display": "89%",
+   "display": "89.0%",
    "note": "89% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RS"
@@ -488,7 +488,7 @@
   {
    "name": "Education",
    "value": 91.2,
-   "display": "91.2",
+   "display": "91.2%",
    "note": "91.2% of children read a simple text by the end of primary school",
    "source": "World Bank, 2021",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RS"
@@ -503,11 +503,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 80.3,
-   "display": "80.3%",
-   "note": "Above the national poverty line; 19.7% live below it",
+   "value": 91.0,
+   "display": "91.0%",
+   "note": "Above US$8.30 a day; 9% live below it",
    "source": "World Bank, 2023",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RS"
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RS"
   }
  ],
  "newswire": [

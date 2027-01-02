@@ -538,11 +538,11 @@
  "guarantees": [
   {
    "name": "Food",
-   "value": null,
-   "display": "Not measured",
-   "note": "No FAO measure of food insecurity is published for Panama",
-   "source": "FAO",
-   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PA"
+   "value": 95.3,
+   "display": "95.3%",
+   "note": "Lenient measure: 4.7% are undernourished; food insecurity experience is not published",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=PA"
   },
   {
    "name": "Water",
@@ -563,7 +563,7 @@
   {
    "name": "Energy",
    "value": 94.0,
-   "display": "94%",
+   "display": "94.0%",
    "note": "94% cook with clean fuels and technology; 96% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PA"
@@ -571,7 +571,7 @@
   {
    "name": "Education",
    "value": 21.5,
-   "display": "21.5",
+   "display": "21.5%",
    "note": "21.5% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=PA"
@@ -586,11 +586,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 78.3,
-   "display": "78.3%",
-   "note": "Above the national poverty line; 21.7% live below it",
-   "source": "World Bank, 2023",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PA"
+   "value": 80.2,
+   "display": "80.2%",
+   "note": "Above US$8.30 a day; 19.8% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=PA"
   }
  ],
  "newswire": [

@@ -494,17 +494,17 @@
   {
    "name": "Energy",
    "value": 96.0,
-   "display": "96%",
+   "display": "96.0%",
    "note": "96% cook with clean fuels and technology; 100% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PW"
   },
   {
    "name": "Education",
-   "value": 92.2,
-   "display": "92.2",
-   "note": "92.2% of young people complete lower secondary school",
-   "source": "World Bank, 2025",
+   "value": 91.7,
+   "display": "91.7%",
+   "note": "91.7% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
   },
   {
@@ -517,11 +517,11 @@
   },
   {
    "name": "Livelihoods",
-   "value": 75.1,
-   "display": "75.1%",
-   "note": "Above the national poverty line; 24.9% live below it, dated",
-   "source": "World Bank, 2006",
-   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PW"
+   "value": null,
+   "display": "Not measured",
+   "note": "No poverty survey for Palau on the US dollar lines is published by the World Bank",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY"
   }
  ],
  "newswire": [

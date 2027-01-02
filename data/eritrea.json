@@ -391,8 +391,8 @@
  },
  "coverage": {
   "set_by": "Energy",
-  "gap": "87.3%",
-  "gap_text": "Of the electricity a person needs is missing: about 127 kWh a person a year, against the Living Line of 1,000.",
+  "gap": "79%",
+  "gap_text": "Of Eritreans still cook without clean fuels.",
   "perfect_capita": "To set"
  },
  "guarantees": [
@@ -406,9 +406,9 @@
   },
   {
    "name": "Water",
-   "value": 51.9,
-   "display": "51.9%",
-   "note": "Basic drinking water; safely managed water is not measured (lenient), dated",
+   "value": 51.8,
+   "display": "51.8%",
+   "note": "Basic drinking water; safely managed water is not measured (lenient); 2016, dated",
    "source": "WHO/UNICEF, 2016",
    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=ER"
   },
@@ -422,16 +422,16 @@
   },
   {
    "name": "Energy",
-   "value": 12.7,
-   "display": "12.7",
-   "note": "About 127 kWh of electricity a person a year, against the Living Line of 1,000; 21% cook with clean fuels (2024)",
-   "source": "Ember, 2024",
-   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+   "value": 21.0,
+   "display": "21.0%",
+   "note": "21% cook with clean fuels and technology",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ER"
   },
   {
    "name": "Education",
    "value": 53.4,
-   "display": "53.4",
+   "display": "53.4%",
    "note": "53.4% of young people complete lower secondary school",
    "source": "World Bank, 2022",
    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=ER"
@@ -543,7 +543,7 @@
   "about": "The Eritrea Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
   "eyebrow": "The Eritrea Blueprint · In brief",
   "heading": "Finance that pays by results could bring power and clean cooking to every home.",
-  "text": "Grants have been approved for power and schools in Eritrea: the African Development Bank approved US$49.92 million for a solar plant at Dekemhare (2023) and US$58 million for mini-grids in Gash Barka (2026), and the Global Partnership for Education US$11.82 million (2024). 51.9% have basic drinking water (2016), 51.3% of city dwellers live outside slums (2022), 53.4% of young people complete lower secondary school (2022) and the WHO service coverage index stands at 40 (2023); food and livelihood are not measured. Energy is furthest from reach: about 127 kWh of electricity a person a year and 21% cooking with clean fuels (2024). The Blueprint: finance that pays by results, with independent checks on which homes are connected, could bring electricity and clean cooking to every home.",
+  "text": "Grants have been approved for power and schools in Eritrea: the African Development Bank approved US$49.92 million for a solar plant at Dekemhare (2023) and US$58 million for mini-grids in Gash Barka (2026), and the Global Partnership for Education US$11.82 million (2024). 51.8% have basic drinking water (2016), 51.3% of city dwellers live outside slums (2022), 53.4% of young people complete lower secondary school (2022) and the WHO service coverage index stands at 40 (2023); food and livelihood are not measured. Energy is furthest from reach: only 21% cook with clean fuels (2024). The Blueprint: finance that pays by results, with independent checks on which homes are connected, could bring electricity and clean cooking to every home.",
   "link": {
    "text": "The Data Room for Eritrea",
    "url": "https://perfectnations.com/blueprints/eritrea/#bp-dataroom"
@@ -562,8 +562,8 @@
     "url": "https://www.globalpartnership.org/library/decision-top-triggers-and-system-transformation-grant-eritrea-may-2024"
    },
    {
-    "text": "Ember, Yearly Electricity Data, 2024 (electricity per person)",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "text": "World Bank, 2024 (21% cook with clean fuels and technology)",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ER"
    }
   ],
   "checked": "2026-12-19"

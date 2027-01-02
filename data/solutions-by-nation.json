@@ -139,49 +139,49 @@
    "gap": "9 in 10",
    "gap_text": "Ten-year-olds in Afghanistan who cannot read a simple text. Education is the standard furthest from reach.",
    "source": {
-    "label": "UNICEF/UNESCO, 2025",
-    "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
+    "label": "World Bank, 2013",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AF"
    },
    "seven": [
     [
      "Food",
-     "62%",
-     62.0,
-     "Not in food crisis, winter 2026–27",
-     "IPC via WFP, 2026",
-     "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
+     "22.2%",
+     22.2,
+     "Not food insecure; 77.8% are moderately or severely food insecure",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AF"
     ],
     [
      "Water",
-     "31%",
-     31.0,
+     "30.6%",
+     30.6,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
-     "https://www.sdg6data.org/country-or-area/Afghanistan"
+     "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AF"
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "No national measure of housing quality",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AF"
+     "24.8%",
+     24.8,
+     "Safely managed sanitation; 71.6% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AF"
     ],
     [
      "Energy",
-     "14",
-     14.0,
-     "About 142 kWh a person a year, against 1,000",
-     "UN Statistics, 2022",
-     "https://unstats.un.org/unsd/energystats/pubs/eprofiles/2022/pab.pdf"
+     "30.0%",
+     30.0,
+     "30% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AF"
     ],
     [
      "Education",
-     "Barred",
-     null,
-     "Girls after grade six; women at university. Over 90% of ten-year-olds cannot read.",
-     "UNICEF/UNESCO, 2025",
-     "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
+     "6.7%",
+     6.7,
+     "6.7% of children read a simple text by the end of primary school; 2013, dated; girls are barred from school after grade six",
+     "World Bank, 2013",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=AF"
     ],
     [
      "Health",
@@ -193,11 +193,11 @@
     ],
     [
      "Livelihood",
-     "51.7%",
-     51.7,
-     "Above the national poverty line, April–June 2023",
-     "World Bank, 2023",
-     "https://openknowledge.worldbank.org/entities/publication/2aeffc3b-4e58-4603-996a-36f6fb652b8a/full"
+     "Not measured",
+     null,
+     "No poverty survey for Afghanistan on the US dollar lines is published by the World Bank",
+     "World Bank",
+     "https://data.worldbank.org/indicator/SI.POV.DDAY"
     ]
    ],
    "at_work": {
@@ -257,7 +257,7 @@
     ],
     [
      "Energy",
-     "89%",
+     "89.0%",
      89.0,
      "89% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -265,7 +265,7 @@
     ],
     [
      "Education",
-     "89.8",
+     "89.8%",
      89.8,
      "89.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -320,7 +320,7 @@
     ],
     [
      "Water",
-     "69%",
+     "69.0%",
      69.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -336,7 +336,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -344,7 +344,7 @@
     ],
     [
      "Education",
-     "32.1",
+     "32.1%",
      32.1,
      "32.1% of children read a simple text by the end of primary school; 2007, dated",
      "World Bank, 2007",
@@ -401,7 +401,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed sanitation; 0% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -409,7 +409,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -417,10 +417,10 @@
     ],
     [
      "Education",
-     "94.8",
-     94.8,
-     "94.8% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "93.4%",
+     93.4,
+     "93.4% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AD"
     ],
     [
@@ -466,7 +466,7 @@
     ],
     [
      "Water",
-     "68%",
+     "68.0%",
      68.0,
      "Basic water; safely managed water is not measured",
      "WHO/UNICEF, 2024",
@@ -482,18 +482,18 @@
     ],
     [
      "Energy",
-     "51.5",
-     51.5,
-     "About 515 kWh a person a year (2023), against 1,000; 56% cook cleanly (2024)",
-     "IRENA, 2023; World Bank, 2024",
+     "56.0%",
+     56.0,
+     "56% cook with clean fuels and technology",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AO"
     ],
     [
      "Education",
-     "42",
-     42.0,
-     "42% complete lower secondary school; reading by age ten is not measured",
-     "UNESCO, 2023",
+     "42.1%",
+     42.1,
+     "42.1% of young people complete lower secondary school",
+     "World Bank, 2023",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AO"
     ],
     [
@@ -506,9 +506,9 @@
     ],
     [
      "Livelihood",
-     "46%",
-     46.0,
-     "Above US$4.20 a day; 54% live below it; dated",
+     "46.3%",
+     46.3,
+     "Above US$4.20 a day; 53.7% live below it; 2018, dated",
      "World Bank, 2018",
      "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=AO"
     ]
@@ -570,7 +570,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -578,7 +578,7 @@
     ],
     [
      "Education",
-     "100",
+     "100.0%",
      100.0,
      "100% of young people complete lower secondary school",
      "World Bank, 2022",
@@ -627,7 +627,7 @@
     ],
     [
      "Water",
-     "99%",
+     "99.0%",
      99.0,
      "Basic drinking water; safely managed water is not measured (lenient), dated",
      "WHO/UNICEF, 2016",
@@ -643,7 +643,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 98.4% have electricity",
      "World Bank, 2024",
@@ -651,7 +651,7 @@
     ],
     [
      "Education",
-     "40.9",
+     "40.9%",
      40.9,
      "40.9% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -667,11 +667,11 @@
     ],
     [
      "Livelihood",
-     "71.8%",
-     71.8,
-     "Above the national poverty line; 28.2% live below it",
-     "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AR"
+     "84.8%",
+     84.8,
+     "Above US$8.30 a day; 15.2% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AR"
     ]
    ],
    "at_work": {
@@ -722,7 +722,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -730,7 +730,7 @@
     ],
     [
      "Education",
-     "72.8",
+     "72.8%",
      72.8,
      "72.8% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -785,7 +785,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -801,7 +801,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -809,7 +809,7 @@
     ],
     [
      "Education",
-     "90.9",
+     "90.9%",
      90.9,
      "90.9% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -874,7 +874,7 @@
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -882,7 +882,7 @@
     ],
     [
      "Education",
-     "85",
+     "85.0%",
      85.0,
      "85% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -898,11 +898,11 @@
     ],
     [
      "Livelihood",
-     "85.2%",
-     85.2,
-     "Above the national poverty line; 14.8% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AT"
+     "99.0%",
+     99.0,
+     "Above US$8.30 a day; 1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AT"
     ]
    ],
    "at_work": null,
@@ -939,7 +939,7 @@
     ],
     [
      "Shelter",
-     "68%",
+     "68.0%",
      68.0,
      "Safely managed sanitation; 26.9% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -947,7 +947,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -955,7 +955,7 @@
     ],
     [
      "Education",
-     "62.5",
+     "62.5%",
      62.5,
      "62.5% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -1010,23 +1010,23 @@
     ],
     [
      "Water",
-     "99%",
-     99.0,
-     "Basic drinking water; safely managed water is not measured (lenient), dated",
+     "98.9%",
+     98.9,
+     "Basic drinking water; safely managed water is not measured (lenient); 2019, dated",
      "WHO/UNICEF, 2019",
      "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BS"
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "Neither safely managed sanitation nor urban slums is measured for the Bahamas",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BS"
+     "93.7%",
+     93.7,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient); 2019, dated",
+     "WHO/UNICEF, 2019",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=BS"
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -1034,7 +1034,7 @@
     ],
     [
      "Education",
-     "95.3",
+     "95.3%",
      95.3,
      "95.3% of young people complete lower secondary school; 2010, dated",
      "World Bank, 2010",
@@ -1105,7 +1105,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -1113,7 +1113,7 @@
     ],
     [
      "Education",
-     "69.8",
+     "69.8%",
      69.8,
      "69.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -1184,7 +1184,7 @@
     ],
     [
      "Energy",
-     "29",
+     "29.0%",
      29.0,
      "29% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -1192,7 +1192,7 @@
     ],
     [
      "Education",
-     "48.8",
+     "48.8%",
      48.8,
      "48.8% of children read a simple text by the end of primary school; 2022",
      "World Bank, 2022",
@@ -1256,35 +1256,35 @@
     ],
     [
      "Water",
-     "99%",
-     99,
-     "Basic water; safely managed water is not measured",
+     "99.2%",
+     99.2,
+     "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BB"
     ],
     [
      "Shelter",
-     "99.7%",
-     99.7,
-     "Durable dwellings; safe-sanitation data not published",
-     "Census, 2021",
-     "https://stats.gov.bb/"
+     "98.1%",
+     98.1,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient)",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=BB"
     ],
     [
      "Energy",
-     "100",
-     100,
+     "100.0%",
+     100.0,
      "About 4,200 kWh a person a year; all cook cleanly",
      "IRENA, 2023, and World Bank, 2024",
      "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BB"
     ],
     [
      "Education",
-     "88",
-     88.3,
-     "Reading by the end of primary, all children; 97% finish lower secondary",
-     "World Bank, BEST appraisal, 2023",
-     "https://documents1.worldbank.org/curated/en/099030326141026683/pdf/BOSIB-f59b7bb8-7d5d-44f8-ab8b-9721b505f6dc.pdf"
+     "97.3%",
+     97.3,
+     "97.3% of young people complete lower secondary school",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BB"
     ],
     [
      "Health",
@@ -1296,11 +1296,11 @@
     ],
     [
      "Livelihood",
-     "82.5%",
-     82.5,
-     "Above the national poverty line; the survey is dated",
-     "IDB and BSS, 2016",
-     "https://data.iadb.org/file/download/338e39ac-3988-4de8-ba03-5bfe36a2459d"
+     "84.2%",
+     84.2,
+     "Above US$8.30 a day; 15.8% live below it; 2016, dated",
+     "World Bank, 2016",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BB"
     ]
    ],
    "at_work": null,
@@ -1354,7 +1354,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -1362,10 +1362,10 @@
     ],
     [
      "Education",
-     "100",
-     100.0,
-     "100% of young people complete lower secondary school",
-     "World Bank, 2024",
+     "99.7%",
+     99.7,
+     "99.7% of young people complete lower secondary school; 2019, dated",
+     "World Bank, 2019",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BY"
     ],
     [
@@ -1378,11 +1378,11 @@
     ],
     [
      "Livelihood",
-     "96.5%",
-     96.5,
-     "Above the national poverty line; 3.5% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BY"
+     "97.4%",
+     97.4,
+     "Above US$8.30 a day; 2.6% live below it",
+     "World Bank, 2020",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BY"
     ]
    ],
    "at_work": {
@@ -1496,8 +1496,8 @@
     ],
     [
      "Water",
-     "94.9%",
-     94.9,
+     "94.8%",
+     94.8,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=BZ"
@@ -1512,7 +1512,7 @@
     ],
     [
      "Energy",
-     "89%",
+     "89.0%",
      89.0,
      "89% cook with clean fuels and technology; 99.6% have electricity",
      "World Bank, 2024",
@@ -1520,7 +1520,7 @@
     ],
     [
      "Education",
-     "23.6",
+     "23.6%",
      23.6,
      "23.6% of children read a simple text by the end of primary school; 2001, dated",
      "World Bank, 2001",
@@ -1536,11 +1536,11 @@
     ],
     [
      "Livelihood",
-     "48%",
-     48.0,
-     "Above the national poverty line; 52% live below it, dated",
+     "80.3%",
+     80.3,
+     "Above US$8.30 a day; 19.7% live below it; 2018, dated",
      "World Bank, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BZ"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BZ"
     ]
    ],
    "at_work": {
@@ -1591,7 +1591,7 @@
     ],
     [
      "Energy",
-     "8%",
+     "8.0%",
      8.0,
      "8% cook with clean fuels and technology; 59% have electricity",
      "World Bank, 2024",
@@ -1599,11 +1599,11 @@
     ],
     [
      "Education",
-     "27.9",
-     27.9,
-     "27.9% of young people complete lower secondary school",
-     "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BJ"
+     "44.2%",
+     44.2,
+     "44.2% of children read a simple text by the end of primary school; 2019, dated",
+     "World Bank, 2019",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BJ"
     ],
     [
      "Health",
@@ -1615,7 +1615,7 @@
     ],
     [
      "Livelihood",
-     "50%",
+     "50.0%",
      50.0,
      "Above US$4.20 a day; 50% live below it",
      "World Bank, 2021",
@@ -1670,7 +1670,7 @@
     ],
     [
      "Energy",
-     "93%",
+     "93.0%",
      93.0,
      "93% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -1678,7 +1678,7 @@
     ],
     [
      "Education",
-     "56.6",
+     "56.6%",
      56.6,
      "56.6% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -1694,11 +1694,11 @@
     ],
     [
      "Livelihood",
-     "87.6%",
-     87.6,
-     "Above the national poverty line; 12.4% live below it",
+     "99.6%",
+     99.6,
+     "Above US$4.20 a day; 0.4% live below it",
      "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BT"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=BT"
     ]
    ],
    "at_work": {
@@ -1749,7 +1749,7 @@
     ],
     [
      "Energy",
-     "91%",
+     "91.0%",
      91.0,
      "91% cook with clean fuels and technology; 96.6% have electricity",
      "World Bank, 2024",
@@ -1757,9 +1757,9 @@
     ],
     [
      "Education",
-     "88.5",
-     88.5,
-     "88.5% of young people complete lower secondary school",
+     "89.2%",
+     89.2,
+     "89.2% of young people complete lower secondary school",
      "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BO"
     ],
@@ -1773,11 +1773,11 @@
     ],
     [
      "Livelihood",
-     "55.3%",
-     55.3,
-     "Above the national poverty line; 44.7% live below it",
-     "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BO"
+     "95.1%",
+     95.1,
+     "Above US$4.20 a day; 4.9% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=BO"
     ]
    ],
    "at_work": null,
@@ -1822,7 +1822,7 @@
     ],
     [
      "Energy",
-     "65%",
+     "65.0%",
      65.0,
      "65% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -1830,10 +1830,10 @@
     ],
     [
      "Education",
-     "93.8",
-     93.8,
-     "93.8% of young people complete lower secondary school",
-     "World Bank, 2023",
+     "91.9%",
+     91.9,
+     "91.9% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BA"
     ],
     [
@@ -1846,11 +1846,11 @@
     ],
     [
      "Livelihood",
-     "83.1%",
-     83.1,
-     "Above the national poverty line; 16.9% live below it, dated",
-     "World Bank, 2015",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BA"
+     "88.3%",
+     88.3,
+     "Above US$8.30 a day; 11.7% live below it",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BA"
     ]
    ],
    "at_work": {
@@ -1877,7 +1877,7 @@
    "seven": [
     [
      "Food",
-     "48%",
+     "48.0%",
      48.0,
      "Not food insecure; 52% are moderately or severely food insecure",
      "FAO, 2024",
@@ -1901,7 +1901,7 @@
     ],
     [
      "Energy",
-     "71",
+     "71.0%",
      71.0,
      "71% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -1909,7 +1909,7 @@
     ],
     [
      "Education",
-     "49.2",
+     "49.2%",
      49.2,
      "49.2% of children read a simple text by the end of primary school; 2011, dated",
      "World Bank, 2011",
@@ -2061,7 +2061,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -2077,7 +2077,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -2085,7 +2085,7 @@
     ],
     [
      "Education",
-     "100",
+     "100.0%",
      100.0,
      "100% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -2150,7 +2150,7 @@
     ],
     [
      "Energy",
-     "98%",
+     "98.0%",
      98.0,
      "98% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -2158,7 +2158,7 @@
     ],
     [
      "Education",
-     "81.8",
+     "81.8%",
      81.8,
      "81.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -2174,11 +2174,11 @@
     ],
     [
      "Livelihood",
-     "78.8%",
-     78.8,
-     "Above the national poverty line; 21.2% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BG"
+     "95.6%",
+     95.6,
+     "Above US$8.30 a day; 4.4% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BG"
     ]
    ],
    "at_work": {
@@ -2302,7 +2302,7 @@
     ],
     [
      "Energy",
-     "0",
+     "0.0%",
      0.0,
      "0% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -2310,7 +2310,7 @@
     ],
     [
      "Education",
-     "4.2",
+     "4.2%",
      4.2,
      "4.2% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -2390,7 +2390,7 @@
     ],
     [
      "Energy",
-     "89%",
+     "89.0%",
      89.0,
      "89% cook with clean fuels and technology; 98.4% have electricity",
      "World Bank, 2024",
@@ -2398,10 +2398,10 @@
     ],
     [
      "Education",
-     "83",
-     83.0,
-     "83% of young people complete lower secondary school",
-     "World Bank, 2022",
+     "57.8%",
+     57.8,
+     "57.8% of young people complete lower secondary school",
+     "World Bank, 2023",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CV"
     ],
     [
@@ -2414,7 +2414,7 @@
     ],
     [
      "Livelihood",
-     "35%",
+     "35.0%",
      35.0,
      "Above US$8.30 a day; 65% live below it, dated",
      "World Bank, 2015",
@@ -2453,7 +2453,7 @@
     ],
     [
      "Water",
-     "30%",
+     "30.0%",
      30.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -2469,7 +2469,7 @@
     ],
     [
      "Energy",
-     "57%",
+     "57.0%",
      57.0,
      "57% cook with clean fuels and technology; 99.2% have electricity",
      "World Bank, 2024",
@@ -2477,7 +2477,7 @@
     ],
     [
      "Education",
-     "10",
+     "10.0%",
      10.0,
      "10% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -2493,11 +2493,11 @@
     ],
     [
      "Livelihood",
-     "82.3%",
-     82.3,
-     "Above the national poverty line; 17.7% live below it, dated",
-     "World Bank, 2012",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KH"
+     "Not measured",
+     null,
+     "No poverty survey for Cambodia on the US dollar lines is published by the World Bank",
+     "World Bank",
+     "https://data.worldbank.org/indicator/SI.POV.DDAY"
     ]
    ],
    "at_work": {
@@ -2636,7 +2636,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -2644,7 +2644,7 @@
     ],
     [
      "Education",
-     "95.7",
+     "95.7%",
      95.7,
      "95.7% of children read a simple text by the end of primary school; 2016, dated",
      "World Bank, 2016",
@@ -2715,7 +2715,7 @@
     ],
     [
      "Energy",
-     "1%",
+     "1.0%",
      1.0,
      "1% cook with clean fuels and technology; 18.2% have electricity",
      "World Bank, 2024",
@@ -2723,10 +2723,10 @@
     ],
     [
      "Education",
-     "8.9",
-     8.9,
-     "8.9% of young people complete lower secondary school; 2016, dated",
-     "World Bank, 2016",
+     "11.3%",
+     11.3,
+     "11.3% of young people complete lower secondary school; 2017, dated",
+     "World Bank, 2017",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CF"
     ],
     [
@@ -2858,8 +2858,8 @@
    "seven": [
     [
      "Food",
-     "84%",
-     84,
+     "84.0%",
+     84.0,
      "Not food insecure; 16% are moderately or severely food insecure",
      "FAO, 2024",
      "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL"
@@ -2874,15 +2874,15 @@
     ],
     [
      "Shelter",
-     "92.7%",
-     92.7,
-     "City dwellers outside slums; 7.3% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CL"
+     "95.1%",
+     95.1,
+     "Safely managed sanitation; 7.3% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CL"
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 99% have electricity",
      "World Bank, 2024",
@@ -2890,7 +2890,7 @@
     ],
     [
      "Education",
-     "72.8",
+     "72.8%",
      72.8,
      "72.8% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -2906,11 +2906,11 @@
     ],
     [
      "Livelihood",
-     "93.5%",
-     93.5,
-     "Above the national poverty line; 6.5% live below it",
-     "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CL"
+     "95.5%",
+     95.5,
+     "Above US$8.30 a day; 4.5% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CL"
     ]
    ],
    "at_work": null,
@@ -2931,11 +2931,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for China",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CN"
+     "97.5%+",
+     97.5,
+     "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=CN"
     ],
     [
      "Water",
@@ -2955,7 +2955,7 @@
     ],
     [
      "Energy",
-     "90%",
+     "90.0%",
      90.0,
      "90% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -2963,7 +2963,7 @@
     ],
     [
      "Education",
-     "81.8",
+     "81.8%",
      81.8,
      "81.8% of children read a simple text by the end of primary school; 2016, dated",
      "World Bank, 2016",
@@ -3010,7 +3010,7 @@
    "seven": [
     [
      "Food",
-     "72%",
+     "72.0%",
      72.0,
      "Not food insecure; 28% are moderately or severely food insecure",
      "FAO, 2024",
@@ -3034,7 +3034,7 @@
     ],
     [
      "Energy",
-     "93",
+     "93.0%",
      93.0,
      "93% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -3042,7 +3042,7 @@
     ],
     [
      "Education",
-     "48.6",
+     "48.6%",
      48.6,
      "48.6% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -3058,7 +3058,7 @@
     ],
     [
      "Livelihood",
-     "63%",
+     "63.0%",
      63.0,
      "Above US$8.30 a day; 37% live below it",
      "World Bank, 2024",
@@ -3122,7 +3122,7 @@
     ],
     [
      "Energy",
-     "11%",
+     "11.0%",
      11.0,
      "11% cook with clean fuels and technology; 91.7% have electricity",
      "World Bank, 2024",
@@ -3130,7 +3130,7 @@
     ],
     [
      "Education",
-     "14",
+     "14.0%",
      14.0,
      "14% of children read a simple text by the end of primary school; 2008, dated",
      "World Bank, 2008",
@@ -3146,11 +3146,11 @@
     ],
     [
      "Livelihood",
-     "53.9%",
-     53.9,
-     "Above the national poverty line; 46.1% live below it",
+     "82.0%",
+     82.0,
+     "Above US$4.20 a day; 18% live below it",
      "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KM"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KM"
     ]
    ],
    "at_work": {
@@ -3201,7 +3201,7 @@
     ],
     [
      "Energy",
-     "97%",
+     "97.0%",
      97.0,
      "97% cook with clean fuels and technology; 99.8% have electricity",
      "World Bank, 2024",
@@ -3209,11 +3209,11 @@
     ],
     [
      "Education",
-     "61.4",
-     61.4,
-     "61.4% of young people complete lower secondary school",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CR"
+     "66.0%",
+     66.0,
+     "66% of children read a simple text by the end of primary school; 2019, dated",
+     "World Bank, 2019",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CR"
     ],
     [
      "Health",
@@ -3225,11 +3225,11 @@
     ],
     [
      "Livelihood",
-     "82.9%",
-     82.9,
-     "Above the national poverty line; 17.1% live below it",
+     "90.3%",
+     90.3,
+     "Above US$8.30 a day; 9.7% live below it",
      "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CR"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CR"
     ]
    ],
    "at_work": null,
@@ -3274,15 +3274,15 @@
     ],
     [
      "Energy",
-     "31.5",
-     31.5,
-     "About 315 kWh of electricity a person a year, against the Living Line of 1,000; 48% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "48.0%",
+     48.0,
+     "48% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CI"
     ],
     [
      "Education",
-     "20.1",
+     "20.1%",
      20.1,
      "20.1% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -3362,7 +3362,7 @@
     ],
     [
      "Energy",
-     "97%",
+     "97.0%",
      97.0,
      "97% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -3370,7 +3370,7 @@
     ],
     [
      "Education",
-     "96.1",
+     "96.1%",
      96.1,
      "96.1% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -3386,11 +3386,11 @@
     ],
     [
      "Livelihood",
-     "79.7%",
-     79.7,
-     "Above the national poverty line; 20.3% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HR"
+     "98.0%",
+     98.0,
+     "Above US$8.30 a day; 2% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=HR"
     ]
    ],
    "at_work": {
@@ -3417,39 +3417,39 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO food insecurity survey is published for Cuba. WFP reports that the state ration covered only 46% of recommended daily energy in 2023",
-     "WFP, May 2026",
-     "https://executiveboard.wfp.org/document_download/WFP-0000173486"
+     "96.5%",
+     96.5,
+     "Lenient measure: 3.5% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=CU"
     ],
     [
      "Water",
-     "71.6%",
-     71.6,
-     "On 3 November 2026, 2,681,770 Cubans, 28.4% of the population, had their piped water cut (INRH). 95.2% have basic water (WHO/UNICEF, 2024)",
-     "INRH, 3 Nov 2026",
-     "https://www.cubadebate.cu/noticias/2026/11/04/diaz-canel-sobre-el-abasto-de-agua-en-criterio-compartido-responder-al-pueblo-con-hechos-y-no-con-retorica/"
+     "95.1%",
+     95.1,
+     "Basic drinking water; safely managed water is not measured (lenient); cuts to supply not counted",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=CU"
     ],
     [
      "Shelter",
-     "46%",
-     46,
+     "45.9%",
+     45.9,
      "Safely managed sanitation; 11% of city dwellers live in slums",
-     "UN-Water (WHO/UNICEF), 2024",
-     "https://www.sdg6data.org/country-or-area/Cuba"
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CU"
     ],
     [
      "Energy",
-     "33.4%",
-     33.4,
-     "At the evening peak on 10 November 2026 the grid could serve 970 of 2,900 MW of demand; the day before, supply was cut for all 24 hours. 96% cook with clean fuels (2024)",
-     "Unión Eléctrica, 10 Nov 2026",
-     "https://www.granma.cu/cuba/2026-11-10/afectacion-10-11-2026-07-11-12"
+     "96.0%",
+     96.0,
+     "96% cook with clean fuels and technology; access only, power cuts not counted",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CU"
     ],
     [
      "Education",
-     "89.2",
+     "89.2%",
      89.2,
      "89.2% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -3521,7 +3521,7 @@
     ],
     [
      "Shelter",
-     "77%",
+     "77.0%",
      77.0,
      "Safely managed sanitation; 0.3% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -3529,7 +3529,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -3537,7 +3537,7 @@
     ],
     [
      "Education",
-     "89.8",
+     "89.8%",
      89.8,
      "89.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -3553,11 +3553,11 @@
     ],
     [
      "Livelihood",
-     "86.1%",
-     86.1,
-     "Above the national poverty line; 13.9% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CY"
+     "99.9%",
+     99.9,
+     "Above US$8.30 a day; 0.1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CY"
     ]
    ],
    "at_work": {
@@ -3608,7 +3608,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -3616,7 +3616,7 @@
     ],
     [
      "Education",
-     "85.8",
+     "85.8%",
      85.8,
      "85.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -3632,11 +3632,11 @@
     ],
     [
      "Livelihood",
-     "89.8%",
-     89.8,
-     "Above the national poverty line; 10.2% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CZ"
+     "99.2%",
+     99.2,
+     "Above US$8.30 a day; 0.8% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CZ"
     ]
    ],
    "at_work": {
@@ -3766,7 +3766,7 @@
     ],
     [
      "Energy",
-     "46%",
+     "46.0%",
      46.0,
      "46% cook with clean fuels and technology; 69.2% have electricity",
      "World Bank, 2024",
@@ -3829,7 +3829,7 @@
     ],
     [
      "Water",
-     "97%",
+     "97.0%",
      97.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -3837,15 +3837,15 @@
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "Neither safely managed sanitation nor urban slums is measured for Dominica",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=DM"
+     "80.4%",
+     80.4,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient); 2017, dated",
+     "WHO/UNICEF, 2017",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=DM"
     ],
     [
      "Energy",
-     "94%",
+     "94.0%",
      94.0,
      "94% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -3853,7 +3853,7 @@
     ],
     [
      "Education",
-     "90.4",
+     "90.4%",
      90.4,
      "90.4% of young people complete lower secondary school",
      "World Bank, 2023",
@@ -3916,7 +3916,7 @@
     ],
     [
      "Shelter",
-     "43%",
+     "43.0%",
      43.0,
      "Safely managed sanitation; 11.3% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -3924,7 +3924,7 @@
     ],
     [
      "Energy",
-     "93%",
+     "93.0%",
      93.0,
      "93% cook with clean fuels and technology; 99.5% have electricity",
      "World Bank, 2024",
@@ -3932,7 +3932,7 @@
     ],
     [
      "Education",
-     "22.3",
+     "22.3%",
      22.3,
      "22.3% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -3948,11 +3948,11 @@
     ],
     [
      "Livelihood",
-     "82.7%",
-     82.7,
-     "Above the national poverty line; 17.3% live below it",
-     "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=DO"
+     "86.0%",
+     86.0,
+     "Above US$8.30 a day; 14% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=DO"
     ]
    ],
    "at_work": {
@@ -3970,7 +3970,7 @@
    "name": "DR Congo",
    "url": "https://perfectnations.com/blueprints/dr-congo/",
    "standard": "Education",
-   "gap": "97%",
+   "gap": "96.6%",
    "gap_text": "Of Congolese children could not read a simple text by the end of primary school in 2019. Education is the standard furthest from reach.",
    "source": {
     "label": "World Bank, 2019",
@@ -3987,23 +3987,23 @@
     ],
     [
      "Water",
-     "12%",
-     12.0,
-     "Safely managed drinking water; 36% have at least basic water",
+     "11.9%",
+     11.9,
+     "Safely managed drinking water",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CD"
     ],
     [
      "Shelter",
-     "13%",
-     13.0,
-     "Safely managed sanitation; 78% of city dwellers live in slums",
+     "13.1%",
+     13.1,
+     "Safely managed sanitation; 78.4% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CD"
     ],
     [
      "Energy",
-     "5",
+     "5.0%",
      5.0,
      "5% cook cleanly; 22.5% have electricity, about 124 kWh a person a year",
      "World Bank and ARE, 2024",
@@ -4011,9 +4011,9 @@
     ],
     [
      "Education",
-     "3",
-     3.0,
-     "3% of children read a simple text by the end of primary school; dated",
+     "3.4%",
+     3.4,
+     "3.4% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
      "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CD"
     ],
@@ -4027,9 +4027,9 @@
     ],
     [
      "Livelihood",
-     "15%",
-     15.0,
-     "Above US$3.00 a day; 85% live below it; dated",
+     "14.7%",
+     14.7,
+     "Above US$3.00 a day; 85.3% live below it",
      "World Bank, 2020",
      "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CD"
     ]
@@ -4091,7 +4091,7 @@
     ],
     [
      "Energy",
-     "95",
+     "95.0%",
      95.0,
      "95% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -4099,7 +4099,7 @@
     ],
     [
      "Education",
-     "34.1",
+     "34.1%",
      34.1,
      "34.1% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -4173,7 +4173,7 @@
     ],
     [
      "Energy",
-     "100",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -4181,7 +4181,7 @@
     ],
     [
      "Education",
-     "43.9",
+     "43.9%",
      43.9,
      "43.9% of children read a simple text by the end of primary school; 2021",
      "World Bank, 2021",
@@ -4197,11 +4197,11 @@
     ],
     [
      "Livelihood",
-     "66.5%",
-     66.5,
-     "Above the national poverty line; 33.5% live below it",
-     "National statistics, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=EG"
+     "92.9%",
+     92.9,
+     "Above US$4.20 a day; 7.1% live below it",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=EG"
     ]
    ],
    "at_work": {
@@ -4253,7 +4253,7 @@
     ],
     [
      "Shelter",
-     "36%",
+     "36.0%",
      36.0,
      "Safely managed sanitation; 16.5% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -4261,7 +4261,7 @@
     ],
     [
      "Energy",
-     "95%",
+     "95.0%",
      95.0,
      "95% cook with clean fuels and technology; 98.7% have electricity",
      "World Bank, 2024",
@@ -4269,7 +4269,7 @@
     ],
     [
      "Education",
-     "30.9",
+     "30.9%",
      30.9,
      "30.9% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -4340,7 +4340,7 @@
     ],
     [
      "Energy",
-     "50%",
+     "50.0%",
      50.0,
      "50% cook with clean fuels and technology; 65.1% have electricity",
      "World Bank, 2024",
@@ -4348,7 +4348,7 @@
     ],
     [
      "Education",
-     "27.2",
+     "27.2%",
      27.2,
      "27.2% of young people complete lower secondary school; 2021",
      "World Bank, 2021",
@@ -4386,11 +4386,11 @@
    "name": "Eritrea",
    "url": "https://perfectnations.com/blueprints/eritrea/",
    "standard": "Energy",
-   "gap": "87.3%",
-   "gap_text": "Of the electricity a person needs is missing: about 127 kWh a person a year, against the Living Line of 1,000.",
+   "gap": "79%",
+   "gap_text": "Of Eritreans still cook without clean fuels.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ER"
    },
    "seven": [
     [
@@ -4403,9 +4403,9 @@
     ],
     [
      "Water",
-     "51.9%",
-     51.9,
-     "Basic drinking water; safely managed water is not measured (lenient), dated",
+     "51.8%",
+     51.8,
+     "Basic drinking water; safely managed water is not measured (lenient); 2016, dated",
      "WHO/UNICEF, 2016",
      "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=ER"
     ],
@@ -4419,15 +4419,15 @@
     ],
     [
      "Energy",
-     "12.7",
-     12.7,
-     "About 127 kWh of electricity a person a year, against the Living Line of 1,000; 21% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "21.0%",
+     21.0,
+     "21% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ER"
     ],
     [
      "Education",
-     "53.4",
+     "53.4%",
      53.4,
      "53.4% of young people complete lower secondary school",
      "World Bank, 2022",
@@ -4577,7 +4577,7 @@
     ],
     [
      "Energy",
-     "56",
+     "56.0%",
      56.0,
      "56% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -4585,10 +4585,10 @@
     ],
     [
      "Education",
-     "67.6",
-     67.6,
-     "Lower-secondary completion; reading data not published",
-     "UNESCO, 2023",
+     "76.6%",
+     76.6,
+     "76.6% of young people complete lower secondary school",
+     "World Bank, 2022",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SZ"
     ],
     [
@@ -4665,7 +4665,7 @@
     ],
     [
      "Energy",
-     "7",
+     "7.0%",
      7.0,
      "7% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -4673,7 +4673,7 @@
     ],
     [
      "Education",
-     "9.6",
+     "9.6%",
      9.6,
      "9.6% of children read a simple text by the end of primary school; 2015, dated",
      "World Bank, 2015",
@@ -4753,7 +4753,7 @@
     ],
     [
      "Energy",
-     "61",
+     "61.0%",
      61.0,
      "61% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -4761,7 +4761,7 @@
     ],
     [
      "Education",
-     "97.3",
+     "97.3%",
      97.3,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",
@@ -4825,8 +4825,8 @@
     ],
     [
      "Water",
-     "99.7%",
-     99.7,
+     "99.6%",
+     99.6,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=FI"
@@ -4841,7 +4841,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -4849,7 +4849,7 @@
     ],
     [
      "Education",
-     "95.2",
+     "95.2%",
      95.2,
      "95.2% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -4865,11 +4865,11 @@
     ],
     [
      "Livelihood",
-     "87.8%",
-     87.8,
-     "Above the national poverty line; 12.2% live below it",
-     "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=FI"
+     "99.6%",
+     99.6,
+     "Above US$8.30 a day; 0.4% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=FI"
     ]
    ],
    "at_work": {
@@ -5072,7 +5072,7 @@
     ],
     [
      "Energy",
-     "3%",
+     "3.0%",
      3.0,
      "3% cook with clean fuels and technology; 69% have electricity",
      "World Bank, 2024",
@@ -5080,10 +5080,10 @@
     ],
     [
      "Education",
-     "61.3",
-     61.3,
-     "61.3% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "60.0%",
+     60.0,
+     "60% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GM"
     ],
     [
@@ -5096,11 +5096,11 @@
     ],
     [
      "Livelihood",
-     "46.6%",
-     46.6,
-     "Above the national poverty line; 53.4% live below it, dated",
+     "78.0%",
+     78.0,
+     "Above US$3.00 a day; 22% live below it",
      "World Bank, 2020",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GM"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GM"
     ]
    ],
    "at_work": {
@@ -5143,7 +5143,7 @@
     ],
     [
      "Shelter",
-     "63%",
+     "63.0%",
      63.0,
      "Safely managed sanitation; 7.1% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -5151,7 +5151,7 @@
     ],
     [
      "Energy",
-     "95%",
+     "95.0%",
      95.0,
      "95% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -5159,11 +5159,11 @@
     ],
     [
      "Education",
-     "85.9",
-     85.9,
-     "85.9% of young people complete lower secondary school",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GE"
+     "86.5%",
+     86.5,
+     "86.5% of children read a simple text by the end of primary school",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=GE"
     ],
     [
      "Health",
@@ -5230,7 +5230,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -5238,7 +5238,7 @@
     ],
     [
      "Education",
-     "84.6",
+     "84.6%",
      84.6,
      "84.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -5254,11 +5254,11 @@
     ],
     [
      "Livelihood",
-     "85.2%",
-     85.2,
-     "Above the national poverty line; 14.8% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=DE"
+     "98.4%",
+     98.4,
+     "Above US$8.30 a day; 1.6% live below it",
+     "World Bank, 2022",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=DE"
     ]
    ],
    "at_work": {
@@ -5309,7 +5309,7 @@
     ],
     [
      "Energy",
-     "35",
+     "35.0%",
      35.0,
      "35% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -5317,7 +5317,7 @@
     ],
     [
      "Education",
-     "85.1",
+     "85.1%",
      85.1,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",
@@ -5437,11 +5437,11 @@
    "name": "Grenada",
    "url": "https://perfectnations.com/blueprints/grenada/",
    "standard": "Livelihood",
-   "gap": "25%",
-   "gap_text": "Of Grenadians live below the national poverty line, on 2018 data.",
+   "gap": "19.6%",
+   "gap_text": "Of Grenadians live below US$8.30 a day, on 2018 data.",
    "source": {
     "label": "World Bank, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GD"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GD"
    },
    "seven": [
     [
@@ -5462,15 +5462,15 @@
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "Neither safely managed sanitation nor urban slums is measured for Grenada",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=GD"
+     "92.6%",
+     92.6,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient)",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=GD"
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 95.6% have electricity",
      "World Bank, 2024",
@@ -5478,10 +5478,10 @@
     ],
     [
      "Education",
-     "97.4",
-     97.4,
-     "97.4% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "89.5%",
+     89.5,
+     "89.5% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=GD"
     ],
     [
@@ -5494,11 +5494,11 @@
     ],
     [
      "Livelihood",
-     "75%",
-     75.0,
-     "Above the national poverty line; 25% live below it, dated",
+     "80.4%",
+     80.4,
+     "Above US$8.30 a day; 19.6% live below it; 2018, dated",
      "World Bank, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GD"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GD"
     ]
    ],
    "at_work": {
@@ -5525,7 +5525,7 @@
    "seven": [
     [
      "Food",
-     "51%",
+     "51.0%",
      51.0,
      "Not food insecure; 49% are moderately or severely food insecure",
      "FAO, 2024",
@@ -5549,7 +5549,7 @@
     ],
     [
      "Energy",
-     "51%",
+     "51.0%",
      51.0,
      "51% cook with clean fuels and technology; 90.9% have electricity",
      "World Bank, 2024",
@@ -5557,7 +5557,7 @@
     ],
     [
      "Education",
-     "21.5",
+     "21.5%",
      21.5,
      "21.5% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -5573,11 +5573,11 @@
     ],
     [
      "Livelihood",
-     "44%",
-     44.0,
-     "Above the national poverty line; 56% live below it",
+     "52.7%",
+     52.7,
+     "Above US$8.30 a day; 47.3% live below it",
      "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GT"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GT"
     ]
    ],
    "at_work": {
@@ -5604,11 +5604,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Guinea",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=GN"
+     "91.3%",
+     91.3,
+     "Lenient measure: 8.7% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=GN"
     ],
     [
      "Water",
@@ -5620,7 +5620,7 @@
     ],
     [
      "Shelter",
-     "56%",
+     "56.0%",
      56.0,
      "City dwellers outside slums; 44% live in slums; safely managed sanitation is not measured",
      "UN-Habitat, 2022",
@@ -5628,7 +5628,7 @@
     ],
     [
      "Energy",
-     "2%",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology; 53.8% have electricity",
      "World Bank, 2024",
@@ -5636,7 +5636,7 @@
     ],
     [
      "Education",
-     "17.3",
+     "17.3%",
      17.3,
      "17.3% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -5652,11 +5652,11 @@
     ],
     [
      "Livelihood",
-     "56.3%",
-     56.3,
-     "Above the national poverty line; 43.7% live below it, dated",
+     "70.8%",
+     70.8,
+     "Above US$4.20 a day; 29.2% live below it; 2018, dated",
      "World Bank, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GN"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=GN"
     ]
    ],
    "at_work": {
@@ -5691,7 +5691,7 @@
     ],
     [
      "Water",
-     "24%",
+     "24.0%",
      24.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -5707,7 +5707,7 @@
     ],
     [
      "Energy",
-     "2%",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology; 43.7% have electricity",
      "World Bank, 2024",
@@ -5715,7 +5715,7 @@
     ],
     [
      "Education",
-     "36.3",
+     "36.3%",
      36.3,
      "36.3% of young people complete lower secondary school; 2010, dated",
      "World Bank, 2010",
@@ -5731,11 +5731,11 @@
     ],
     [
      "Livelihood",
-     "49.5%",
-     49.5,
-     "Above the national poverty line; 50.5% live below it",
+     "60.1%",
+     60.1,
+     "Above US$3.00 a day; 39.9% live below it",
      "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GW"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GW"
     ]
    ],
    "at_work": {
@@ -5786,7 +5786,7 @@
     ],
     [
      "Energy",
-     "73%",
+     "73.0%",
      73.0,
      "73% cook with clean fuels and technology; 93% have electricity",
      "World Bank, 2024",
@@ -5794,7 +5794,7 @@
     ],
     [
      "Education",
-     "81.3",
+     "81.3%",
      81.3,
      "81.3% of young people complete lower secondary school; 2010, dated",
      "World Bank, 2010",
@@ -5865,7 +5865,7 @@
     ],
     [
      "Energy",
-     "6%",
+     "6.0%",
      6.0,
      "6% cook with clean fuels and technology; 53.9% have electricity",
      "World Bank, 2024",
@@ -5873,7 +5873,7 @@
     ],
     [
      "Education",
-     "27.4",
+     "27.4%",
      27.4,
      "27.4% of young people complete lower secondary school; 1997, dated",
      "World Bank, 1997",
@@ -5944,7 +5944,7 @@
     ],
     [
      "Energy",
-     "57%",
+     "57.0%",
      57.0,
      "57% cook with clean fuels and technology; 95.5% have electricity",
      "World Bank, 2024",
@@ -5952,7 +5952,7 @@
     ],
     [
      "Education",
-     "20.7",
+     "20.7%",
      20.7,
      "20.7% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -5968,11 +5968,11 @@
     ],
     [
      "Livelihood",
-     "39.9%",
-     39.9,
-     "Above the national poverty line; 60.1% live below it",
-     "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HN"
+     "76.5%",
+     76.5,
+     "Above US$4.20 a day; 23.5% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=HN"
     ]
    ],
    "at_work": {
@@ -6007,7 +6007,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -6023,7 +6023,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6031,7 +6031,7 @@
     ],
     [
      "Education",
-     "90.8",
+     "90.8%",
      90.8,
      "90.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -6047,11 +6047,11 @@
     ],
     [
      "Livelihood",
-     "87.9%",
-     87.9,
-     "Above the national poverty line; 12.1% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HU"
+     "95.1%",
+     95.1,
+     "Above US$8.30 a day; 4.9% live below it; 2017, dated",
+     "World Bank, 2017",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=HU"
     ]
    ],
    "at_work": null,
@@ -6080,7 +6080,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -6088,7 +6088,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "City dwellers outside slums; 0% live in slums; safely managed sanitation is not measured",
      "UN-Habitat, 2022",
@@ -6096,7 +6096,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6104,7 +6104,7 @@
     ],
     [
      "Education",
-     "90.7",
+     "90.7%",
      90.7,
      "90.7% of children read a simple text by the end of primary school; 2006, dated",
      "World Bank, 2006",
@@ -6120,11 +6120,11 @@
     ],
     [
      "Livelihood",
-     "91.2%",
-     91.2,
-     "Above the national poverty line; 8.8% live below it, dated",
-     "World Bank, 2017",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IS"
+     "99.6%",
+     99.6,
+     "Above US$8.30 a day; 0.4% live below it; 2019, dated",
+     "World Bank, 2019",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IS"
     ]
    ],
    "at_work": {
@@ -6142,7 +6142,7 @@
    "name": "India",
    "url": "https://perfectnations.com/blueprints/india/",
    "standard": "Education",
-   "gap": "56%",
+   "gap": "56.1%",
    "gap_text": "Of Indian children could not read a simple text by the end of primary school in 2017. Education is the standard furthest from reach.",
    "source": {
     "label": "World Bank, 2017",
@@ -6151,31 +6151,31 @@
    "seven": [
     [
      "Food",
-     "88%",
-     88.0,
-     "Lenient measure: 12% are undernourished; food insecurity experience is not published",
-     "FAO, 2023",
+     "90.2%",
+     90.2,
+     "Lenient measure: 9.8% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
      "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN"
     ],
     [
      "Water",
-     "76%",
-     76.0,
+     "76.4%",
+     76.4,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=IN"
     ],
     [
      "Shelter",
-     "63%",
-     63.0,
-     "Safely managed sanitation",
+     "62.8%",
+     62.8,
+     "Safely managed sanitation; 5.4% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=IN"
     ],
     [
      "Energy",
-     "81",
+     "81.0%",
      81.0,
      "81% cook cleanly; about 1,400 kWh a person a year",
      "World Bank and CEA, 2024",
@@ -6183,9 +6183,9 @@
     ],
     [
      "Education",
-     "44",
-     44.0,
-     "44% of children read a simple text by the end of primary school; dated",
+     "43.9%",
+     43.9,
+     "43.9% of children read a simple text by the end of primary school; 2017, dated",
      "World Bank, 2017",
      "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IN"
     ],
@@ -6199,9 +6199,9 @@
     ],
     [
      "Livelihood",
-     "84%",
-     84.0,
-     "Above US$4.20 a day; 16% live below it",
+     "83.9%",
+     83.9,
+     "Above US$4.20 a day; 16.1% live below it",
      "World Bank, 2023",
      "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=IN"
     ]
@@ -6263,7 +6263,7 @@
     ],
     [
      "Energy",
-     "90",
+     "90.0%",
      90.0,
      "90% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -6271,7 +6271,7 @@
     ],
     [
      "Education",
-     "47.2",
+     "47.2%",
      47.2,
      "47.2% of children read a simple text by the end of primary school; 2015, dated",
      "World Bank, 2015",
@@ -6351,7 +6351,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6359,7 +6359,7 @@
     ],
     [
      "Education",
-     "58.5",
+     "58.5%",
      58.5,
      "58.5% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -6375,7 +6375,7 @@
     ],
     [
      "Livelihood",
-     "64%",
+     "64.0%",
      64.0,
      "Above US$8.30 a day; 36% live below it",
      "World Bank, 2023",
@@ -6518,7 +6518,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6526,7 +6526,7 @@
     ],
     [
      "Education",
-     "97.7",
+     "97.7%",
      97.7,
      "97.7% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -6542,11 +6542,11 @@
     ],
     [
      "Livelihood",
-     "86%",
-     86.0,
-     "Above the national poverty line; 14% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IE"
+     "99.7%",
+     99.7,
+     "Above US$8.30 a day; 0.3% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IE"
     ]
    ],
    "at_work": {
@@ -6597,7 +6597,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6605,7 +6605,7 @@
     ],
     [
      "Education",
-     "85.6",
+     "85.6%",
      85.6,
      "85.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -6670,7 +6670,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6678,7 +6678,7 @@
     ],
     [
      "Education",
-     "94.5",
+     "94.5%",
      94.5,
      "94.5% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -6694,11 +6694,11 @@
     ],
     [
      "Livelihood",
-     "79.9%",
-     79.9,
-     "Above the national poverty line; 20.1% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IT"
+     "98.1%",
+     98.1,
+     "Above US$8.30 a day; 1.9% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IT"
     ]
    ],
    "at_work": {
@@ -6749,7 +6749,7 @@
     ],
     [
      "Energy",
-     "93",
+     "93.0%",
      93.0,
      "93% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -6757,7 +6757,7 @@
     ],
     [
      "Education",
-     "85.6",
+     "85.6%",
      85.6,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",
@@ -6829,15 +6829,15 @@
     ],
     [
      "Shelter",
-     "98%",
-     98.0,
-     "City dwellers outside slums; 2% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=JP"
+     "99.2%",
+     99.2,
+     "Safely managed sanitation; 2% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=JP"
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -6845,7 +6845,7 @@
     ],
     [
      "Education",
-     "96.4",
+     "96.4%",
      96.4,
      "96.4% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -6894,7 +6894,7 @@
     ],
     [
      "Water",
-     "89%",
+     "89.0%",
      89.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -6910,7 +6910,7 @@
     ],
     [
      "Energy",
-     "100",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -6918,7 +6918,7 @@
     ],
     [
      "Education",
-     "37.8",
+     "37.8%",
      37.8,
      "37.8% of children read a simple text by the end of primary school; 2021",
      "World Bank, 2021",
@@ -6934,11 +6934,11 @@
     ],
     [
      "Livelihood",
-     "84.3%",
-     84.3,
-     "Above the national poverty line; 15.7% live below it, dated",
-     "National statistics, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=JO"
+     "84.7%",
+     84.7,
+     "Above US$8.30 a day; 15.3% live below it; 2010, dated",
+     "World Bank, 2010",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=JO"
     ]
    ],
    "at_work": {
@@ -6982,8 +6982,8 @@
     ],
     [
      "Water",
-     "91.6%",
-     91.6,
+     "91.5%",
+     91.5,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=KZ"
@@ -6998,7 +6998,7 @@
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -7006,7 +7006,7 @@
     ],
     [
      "Education",
-     "89.6",
+     "89.6%",
      89.6,
      "89.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -7061,33 +7061,33 @@
     ],
     [
      "Water",
-     "66%",
-     66.0,
-     "Basic water; safely managed water is not measured",
+     "65.6%",
+     65.6,
+     "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=KE"
     ],
     [
      "Shelter",
-     "36%",
-     36.0,
-     "Safely managed sanitation",
+     "35.8%",
+     35.8,
+     "Safely managed sanitation; 40.5% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KE"
     ],
     [
      "Energy",
-     "25",
-     25.0,
-     "About 252 kWh a person a year, against 1,000; 32% cook cleanly",
-     "EPRA and World Bank, 2024",
+     "32.0%",
+     32.0,
+     "32% cook with clean fuels and technology",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KE"
     ],
     [
      "Education",
-     "21",
-     21.0,
-     "21% of children read a simple text by the end of primary school",
+     "20.7%",
+     20.7,
+     "20.7% of children read a simple text by the end of primary school",
      "World Bank, 2023",
      "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=KE"
     ],
@@ -7101,9 +7101,9 @@
     ],
     [
      "Livelihood",
-     "35%",
-     35.0,
-     "Above US$4.20 a day; 65% live below it",
+     "34.5%",
+     34.5,
+     "Above US$4.20 a day; 65.5% live below it",
      "World Bank, 2022",
      "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KE"
     ]
@@ -7157,15 +7157,15 @@
     ],
     [
      "Shelter",
-     "24.7%",
-     24.7,
+     "24.6%",
+     24.6,
      "Safely managed sanitation; 5.9% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KI"
     ],
     [
      "Energy",
-     "24%",
+     "24.0%",
      24.0,
      "24% cook with clean fuels and technology; 97.7% have electricity",
      "World Bank, 2024",
@@ -7173,7 +7173,7 @@
     ],
     [
      "Education",
-     "96",
+     "96.0%",
      96.0,
      "96% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -7228,7 +7228,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -7236,7 +7236,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed sanitation; 0% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -7244,7 +7244,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -7252,7 +7252,7 @@
     ],
     [
      "Education",
-     "48.9",
+     "48.9%",
      48.9,
      "48.9% of children read a simple text by the end of primary school; 2016, dated",
      "World Bank, 2016",
@@ -7309,7 +7309,7 @@
     ],
     [
      "Shelter",
-     "93%",
+     "93.0%",
      93.0,
      "Safely managed sanitation; 2.4% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -7317,7 +7317,7 @@
     ],
     [
      "Energy",
-     "82%",
+     "82.0%",
      82.0,
      "82% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -7325,7 +7325,7 @@
     ],
     [
      "Education",
-     "35.5",
+     "35.5%",
      35.5,
      "35.5% of children read a simple text by the end of primary school; 2014, dated",
      "World Bank, 2014",
@@ -7341,11 +7341,11 @@
     ],
     [
      "Livelihood",
-     "76%",
-     76.0,
-     "Above the national poverty line; 24% live below it",
-     "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KG"
+     "87.5%",
+     87.5,
+     "Above US$4.20 a day; 12.5% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KG"
     ]
    ],
    "at_work": {
@@ -7388,15 +7388,15 @@
     ],
     [
      "Shelter",
-     "45.2%",
-     45.2,
-     "City dwellers outside slums; 54.8% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LA"
+     "71.4%",
+     71.4,
+     "Safely managed sanitation; 54.8% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LA"
     ],
     [
      "Energy",
-     "10%",
+     "10.0%",
      10.0,
      "10% cook with clean fuels and technology; 96.5% have electricity",
      "World Bank, 2024",
@@ -7404,7 +7404,7 @@
     ],
     [
      "Education",
-     "2.3",
+     "2.3%",
      2.3,
      "2.3% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -7554,15 +7554,15 @@
     ],
     [
      "Energy",
-     "33%",
-     33.3,
-     "The Minister of Energy: EDL supplies about one third of national demand, and existing plants give 8 to 10 hours a day at best. 90% cook with clean fuels (2024)",
-     "Ministry of Energy and Water, Dec 2025",
-     "https://energyandwater.gov.lb/ar/details/101089/minister-joe-saddi-s-power-sector-reset-energy-minister-joe-saddi-lays-out-a-hard-line-reform-roadmap-to-rescue-lebanon-s-electricity-sector-from-debt-decay-and-dysfunction-1768810589"
+     "90.0%",
+     90.0,
+     "90% cook with clean fuels and technology; access only, power cuts not counted",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LB"
     ],
     [
      "Education",
-     "52.9",
+     "52.9%",
      52.9,
      "52.9% of young people complete lower secondary school",
      "World Bank, 2023",
@@ -7578,11 +7578,11 @@
     ],
     [
      "Livelihood",
-     "72.6%",
-     72.6,
-     "Above the national poverty line; 27.4% live below it, dated",
-     "World Bank, 2012",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=LB"
+     "84.3%",
+     84.3,
+     "Above US$4.20 a day; 15.7% live below it",
+     "World Bank, 2022",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=LB"
     ]
    ],
    "at_work": {
@@ -7633,15 +7633,15 @@
     ],
     [
      "Energy",
-     "24.8",
-     24.8,
-     "About 248 kWh of electricity a person a year, against the Living Line of 1,000; 58% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "58.0%",
+     58.0,
+     "58% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LS"
     ],
     [
      "Education",
-     "3.1",
+     "3.1%",
      3.1,
      "3.1% of children read a simple text by the end of primary school; 2016, dated",
      "World Bank, 2016",
@@ -7697,7 +7697,7 @@
    "seven": [
     [
      "Food",
-     "21%",
+     "21.0%",
      21.0,
      "Not food insecure; 79% are moderately or severely food insecure",
      "FAO, 2024",
@@ -7721,7 +7721,7 @@
     ],
     [
      "Energy",
-     "1%",
+     "1.0%",
      1.0,
      "1% cook with clean fuels and technology; 34.9% have electricity",
      "World Bank, 2024",
@@ -7729,7 +7729,7 @@
     ],
     [
      "Education",
-     "44.5",
+     "44.5%",
      44.5,
      "44.5% of young people complete lower secondary school",
      "World Bank, 2022",
@@ -7745,11 +7745,11 @@
     ],
     [
      "Livelihood",
-     "49.1%",
-     49.1,
-     "Above the national poverty line; 50.9% live below it, dated",
+     "66.4%",
+     66.4,
+     "Above US$3.00 a day; 33.6% live below it; 2016, dated",
      "World Bank, 2016",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=LR"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=LR"
     ]
    ],
    "at_work": {
@@ -7800,7 +7800,7 @@
     ],
     [
      "Energy",
-     "95%",
+     "95.0%",
      95.0,
      "95% cook with clean fuels and technology; 77.4% have electricity",
      "World Bank, 2024",
@@ -7863,7 +7863,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -7879,7 +7879,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% have electricity; clean cooking is not measured (lenient)",
      "World Bank, 2024",
@@ -7887,7 +7887,7 @@
     ],
     [
      "Education",
-     "94.5",
+     "94.5%",
      94.5,
      "94.5% of young people complete lower secondary school",
      "World Bank, 2021",
@@ -8116,7 +8116,7 @@
     ],
     [
      "Energy",
-     "2",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -8124,7 +8124,7 @@
     ],
     [
      "Education",
-     "4.8",
+     "4.8%",
      4.8,
      "4.8% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -8204,7 +8204,7 @@
     ],
     [
      "Energy",
-     "2",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -8212,7 +8212,7 @@
     ],
     [
      "Education",
-     "24.4",
+     "24.4%",
      24.4,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",
@@ -8292,7 +8292,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -8300,7 +8300,7 @@
     ],
     [
      "Education",
-     "58",
+     "58.0%",
      58.0,
      "58% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -8316,11 +8316,11 @@
     ],
     [
      "Livelihood",
-     "94.9%",
-     94.9,
-     "Above the national poverty line; 5.1% live below it",
-     "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MY"
+     "97.1%",
+     97.1,
+     "Above US$8.30 a day; 2.9% live below it",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MY"
     ]
    ],
    "at_work": {
@@ -8371,7 +8371,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -8379,7 +8379,7 @@
     ],
     [
      "Education",
-     "94.6",
+     "94.6%",
      94.6,
      "94.6% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -8442,15 +8442,15 @@
     ],
     [
      "Shelter",
-     "7.5%",
-     7.5,
-     "City dwellers outside slums; 92.5% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ML"
+     "20.0%",
+     20.0,
+     "Safely managed sanitation; 92.5% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ML"
     ],
     [
      "Energy",
-     "2%",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology; 49.5% have electricity",
      "World Bank, 2024",
@@ -8458,7 +8458,7 @@
     ],
     [
      "Education",
-     "9.6",
+     "9.6%",
      9.6,
      "9.6% of children read a simple text by the end of primary school; 2012, dated",
      "World Bank, 2012",
@@ -8474,11 +8474,11 @@
     ],
     [
      "Livelihood",
-     "54.5%",
-     54.5,
-     "Above the national poverty line; 45.5% live below it",
+     "63.9%",
+     63.9,
+     "Above US$3.00 a day; 36.1% live below it",
      "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ML"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=ML"
     ]
    ],
    "at_work": {
@@ -8608,7 +8608,7 @@
     ],
     [
      "Energy",
-     "80%",
+     "80.0%",
      80.0,
      "80% cook with clean fuels and technology; 97.2% have electricity",
      "World Bank, 2024",
@@ -8616,10 +8616,10 @@
     ],
     [
      "Education",
-     "86.8%",
-     86.8,
-     "86.8% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "100.0%",
+     100.0,
+     "100% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MH"
     ],
     [
@@ -8687,15 +8687,15 @@
     ],
     [
      "Energy",
-     "45.8",
-     45.8,
-     "About 458 kWh of electricity a person a year, against the Living Line of 1,000; 56% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "56.0%",
+     56.0,
+     "56% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MR"
     ],
     [
      "Education",
-     "5.2",
+     "5.2%",
      5.2,
      "5.2% of children read a simple text by the end of primary school; 2004, dated",
      "World Bank, 2004",
@@ -8711,11 +8711,11 @@
     ],
     [
      "Livelihood",
-     "68.2%",
-     68.2,
-     "Above the national poverty line; 31.8% live below it, dated",
+     "74.0%",
+     74.0,
+     "Above US$4.20 a day; 26% live below it; 2019, dated",
      "World Bank, 2019",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MR"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=MR"
     ]
    ],
    "at_work": {
@@ -8766,7 +8766,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -8774,7 +8774,7 @@
     ],
     [
      "Education",
-     "59.5",
+     "59.5%",
      59.5,
      "59.5% of children read a simple text by the end of primary school; 2006, dated",
      "World Bank, 2006",
@@ -8823,7 +8823,7 @@
     ],
     [
      "Water",
-     "43%",
+     "43.0%",
      43.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -8839,7 +8839,7 @@
     ],
     [
      "Energy",
-     "88",
+     "88.0%",
      88.0,
      "88% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -8847,7 +8847,7 @@
     ],
     [
      "Education",
-     "52.4",
+     "52.4%",
      52.4,
      "52.4% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -8863,11 +8863,11 @@
     ],
     [
      "Livelihood",
-     "70.4%",
-     70.4,
-     "Above the national poverty line; 29.6% live below it",
-     "National statistics, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MX"
+     "78.6%",
+     78.6,
+     "Above US$8.30 a day; 21.4% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MX"
     ]
    ],
    "at_work": {
@@ -8919,15 +8919,15 @@
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "Neither safely managed sanitation nor urban slums is measured for Micronesia",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=FM"
+     "90.5%",
+     90.5,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient)",
+     "WHO/UNICEF, 2020",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=FM"
     ],
     [
      "Energy",
-     "35%",
+     "35.0%",
      35.0,
      "35% cook with clean fuels and technology; 88.9% have electricity",
      "World Bank, 2024",
@@ -8935,10 +8935,10 @@
     ],
     [
      "Education",
-     "68.2",
-     68.2,
-     "68.2% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "75.1%",
+     75.1,
+     "75.1% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=FM"
     ],
     [
@@ -9077,15 +9077,15 @@
     ],
     [
      "Shelter",
-     "70%",
-     70.0,
+     "69.9%",
+     69.9,
      "Safely managed sanitation; 17.9% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MN"
     ],
     [
      "Energy",
-     "59%",
+     "59.0%",
      59.0,
      "59% cook with clean fuels and technology; 99.1% have electricity",
      "World Bank, 2024",
@@ -9093,7 +9093,7 @@
     ],
     [
      "Education",
-     "60.5",
+     "60.5%",
      60.5,
      "60.5% of children read a simple text by the end of primary school; 2007, dated",
      "World Bank, 2007",
@@ -9109,11 +9109,11 @@
     ],
     [
      "Livelihood",
-     "72.9%",
-     72.9,
-     "Above the national poverty line; 27.1% live below it",
+     "75.6%",
+     75.6,
+     "Above US$8.30 a day; 24.4% live below it",
      "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MN"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MN"
     ]
    ],
    "at_work": {
@@ -9140,8 +9140,8 @@
    "seven": [
     [
      "Food",
-     "91%",
-     91,
+     "91.0%",
+     91.0,
      "Not food insecure; 9% are moderately or severely food insecure",
      "FAO, 2024",
      "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ME"
@@ -9164,7 +9164,7 @@
     ],
     [
      "Energy",
-     "73%",
+     "73.0%",
      73.0,
      "73% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -9172,7 +9172,7 @@
     ],
     [
      "Education",
-     "84.2",
+     "84.2%",
      84.2,
      "84.2% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -9188,11 +9188,11 @@
     ],
     [
      "Livelihood",
-     "80%",
-     80.0,
-     "Above the national poverty line; 20% live below it",
-     "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ME"
+     "85.5%",
+     85.5,
+     "Above US$8.30 a day; 14.5% live below it",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=ME"
     ]
    ],
    "at_work": {
@@ -9227,7 +9227,7 @@
     ],
     [
      "Water",
-     "80%",
+     "80.0%",
      80.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -9243,7 +9243,7 @@
     ],
     [
      "Energy",
-     "97",
+     "97.0%",
      97.0,
      "97% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -9251,7 +9251,7 @@
     ],
     [
      "Education",
-     "40.2",
+     "40.2%",
      40.2,
      "40.2% of children read a simple text by the end of primary school; 2021",
      "World Bank, 2021",
@@ -9331,7 +9331,7 @@
     ],
     [
      "Energy",
-     "8",
+     "8.0%",
      8.0,
      "8% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -9339,10 +9339,10 @@
     ],
     [
      "Education",
-     "26.1",
-     26.1,
-     "Lower-secondary completion; reading data not published, dated",
-     "UNESCO, 2019",
+     "31.9%",
+     31.9,
+     "31.9% of young people complete lower secondary school",
+     "World Bank, 2023",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MZ"
     ],
     [
@@ -9411,23 +9411,23 @@
     ],
     [
      "Shelter",
-     "41.7%",
-     41.7,
-     "City dwellers outside slums; 58.3% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MM"
+     "60.5%",
+     60.5,
+     "Safely managed sanitation; 58.3% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MM"
     ],
     [
      "Energy",
-     "40.2",
-     40.2,
-     "About 402 kWh of electricity a person a year, against the Living Line of 1,000; 46% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "46.0%",
+     46.0,
+     "46% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MM"
     ],
     [
      "Education",
-     "10.5",
+     "10.5%",
      10.5,
      "10.5% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -9586,7 +9586,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -9594,10 +9594,10 @@
     ],
     [
      "Education",
-     "97.9",
-     97.9,
-     "97.9% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "83.1%",
+     83.1,
+     "83.1% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=NR"
     ],
     [
@@ -9641,8 +9641,8 @@
    "seven": [
     [
      "Food",
-     "65%",
-     65,
+     "65.0%",
+     65.0,
      "Not food insecure; 35% are moderately or severely food insecure",
      "FAO, 2024",
      "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NP"
@@ -9665,18 +9665,18 @@
     ],
     [
      "Energy",
-     "37.2",
-     37.2,
-     "About 372 kWh of electricity a person a year, against the Living Line of 1,000; 45% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "45.0%",
+     45.0,
+     "45% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NP"
     ],
     [
      "Education",
-     "98.2",
-     98.2,
-     "98.2% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "100.0%",
+     100.0,
+     "100% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=NP"
     ],
     [
@@ -9689,11 +9689,11 @@
     ],
     [
      "Livelihood",
-     "79.7%",
-     79.7,
-     "Above the national poverty line; 20.3% live below it",
+     "90.9%",
+     90.9,
+     "Above US$4.20 a day; 9.1% live below it",
      "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NP"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=NP"
     ]
    ],
    "at_work": {
@@ -9807,7 +9807,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -9823,7 +9823,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -9831,7 +9831,7 @@
     ],
     [
      "Education",
-     "89.1",
+     "89.1%",
      89.1,
      "89.1% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -9872,19 +9872,19 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Nicaragua",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=NI"
+     "82.7%",
+     82.7,
+     "Lenient measure: 17.3% are undernourished; food insecurity experience is not published",
+     "FAO, 2022",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=NI"
     ],
     [
      "Water",
-     "Not measured",
-     null,
-     "No WHO/UNICEF measure of drinking water is published for Nicaragua",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=NI"
+     "56.0%",
+     56.0,
+     "Safely managed drinking water",
+     "UN-Water, 2020",
+     "https://www.sdg6data.org/en/country-or-area/nicaragua"
     ],
     [
      "Shelter",
@@ -9896,7 +9896,7 @@
     ],
     [
      "Energy",
-     "63%",
+     "63.0%",
      63.0,
      "63% cook with clean fuels and technology; 88.7% have electricity",
      "World Bank, 2024",
@@ -9904,7 +9904,7 @@
     ],
     [
      "Education",
-     "21.1",
+     "21.1%",
      21.1,
      "21.1% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -9920,11 +9920,11 @@
     ],
     [
      "Livelihood",
-     "75.1%",
-     75.1,
-     "Above the national poverty line; 24.9% live below it, dated",
-     "World Bank, 2016",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NI"
+     "84.3%",
+     84.3,
+     "Above US$4.20 a day; 15.7% live below it; 2014, dated",
+     "World Bank, 2014",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=NI"
     ]
    ],
    "at_work": null,
@@ -9969,7 +9969,7 @@
     ],
     [
      "Energy",
-     "6%",
+     "6.0%",
      6.0,
      "6% cook with clean fuels and technology; 21.3% have electricity",
      "World Bank, 2024",
@@ -9977,7 +9977,7 @@
     ],
     [
      "Education",
-     "9.6",
+     "9.6%",
      9.6,
      "9.6% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -10113,11 +10113,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for North Korea",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=KP"
+     "53.0%",
+     53.0,
+     "Lenient measure: 47% are undernourished; food insecurity experience is not published; 2018, dated",
+     "FAO, 2018",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=KP"
     ],
     [
      "Water",
@@ -10129,7 +10129,7 @@
     ],
     [
      "Shelter",
-     "77%",
+     "77.0%",
      77.0,
      "City dwellers outside slums; 23% live in slums; safely managed sanitation is not measured",
      "UN-Habitat, 2022",
@@ -10137,7 +10137,7 @@
     ],
     [
      "Energy",
-     "22%",
+     "22.0%",
      22.0,
      "22% cook with clean fuels and technology; 61.4% have electricity",
      "World Bank, 2024",
@@ -10210,7 +10210,7 @@
     ],
     [
      "Energy",
-     "87%",
+     "87.0%",
      87.0,
      "87% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -10218,7 +10218,7 @@
     ],
     [
      "Education",
-     "67",
+     "67.0%",
      67.0,
      "67% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -10234,11 +10234,11 @@
     ],
     [
      "Livelihood",
-     "78.1%",
-     78.1,
-     "Above the national poverty line; 21.9% live below it",
-     "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MK"
+     "79.5%",
+     79.5,
+     "Above US$8.30 a day; 20.5% live below it; 2019, dated",
+     "World Bank, 2019",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MK"
     ]
    ],
    "at_work": {
@@ -10289,7 +10289,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -10297,7 +10297,7 @@
     ],
     [
      "Education",
-     "95.7",
+     "95.7%",
      95.7,
      "95.7% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -10313,11 +10313,11 @@
     ],
     [
      "Livelihood",
-     "87.8%",
-     87.8,
-     "Above the national poverty line; 12.2% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NO"
+     "99.6%",
+     99.6,
+     "Above US$8.30 a day; 0.4% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=NO"
     ]
    ],
    "at_work": {
@@ -10344,11 +10344,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Oman",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=OM"
+     "92.9%",
+     92.9,
+     "Lenient measure: 7.1% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=OM"
     ],
     [
      "Water",
@@ -10360,7 +10360,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "City dwellers outside slums; 0% live in slums; safely managed sanitation is not measured",
      "UN-Habitat, 2022",
@@ -10368,7 +10368,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -10376,7 +10376,7 @@
     ],
     [
      "Education",
-     "59.4",
+     "59.4%",
      59.4,
      "59.4% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -10425,7 +10425,7 @@
     ],
     [
      "Water",
-     "45%",
+     "45.0%",
      45.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -10433,7 +10433,7 @@
     ],
     [
      "Shelter",
-     "44%",
+     "44.0%",
      44.0,
      "City dwellers outside slums; 56% live in slums; safe sanitation not measured",
      "UN-Habitat, 2022",
@@ -10441,7 +10441,7 @@
     ],
     [
      "Energy",
-     "51",
+     "51.0%",
      51.0,
      "51% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -10449,7 +10449,7 @@
     ],
     [
      "Education",
-     "20.5",
+     "20.5%",
      20.5,
      "20.5% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -10529,7 +10529,7 @@
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -10537,10 +10537,10 @@
     ],
     [
      "Education",
-     "92.2",
-     92.2,
-     "92.2% of young people complete lower secondary school",
-     "World Bank, 2025",
+     "91.7%",
+     91.7,
+     "91.7% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
     ],
     [
@@ -10553,11 +10553,11 @@
     ],
     [
      "Livelihood",
-     "75.1%",
-     75.1,
-     "Above the national poverty line; 24.9% live below it, dated",
-     "World Bank, 2006",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PW"
+     "Not measured",
+     null,
+     "No poverty survey for Palau on the US dollar lines is published by the World Bank",
+     "World Bank",
+     "https://data.worldbank.org/indicator/SI.POV.DDAY"
     ]
    ],
    "at_work": {
@@ -10672,11 +10672,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Panama",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=PA"
+     "95.3%",
+     95.3,
+     "Lenient measure: 4.7% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=PA"
     ],
     [
      "Water",
@@ -10696,7 +10696,7 @@
     ],
     [
      "Energy",
-     "94%",
+     "94.0%",
      94.0,
      "94% cook with clean fuels and technology; 96% have electricity",
      "World Bank, 2024",
@@ -10704,7 +10704,7 @@
     ],
     [
      "Education",
-     "21.5",
+     "21.5%",
      21.5,
      "21.5% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -10720,11 +10720,11 @@
     ],
     [
      "Livelihood",
-     "78.3%",
-     78.3,
-     "Above the national poverty line; 21.7% live below it",
-     "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PA"
+     "80.2%",
+     80.2,
+     "Above US$8.30 a day; 19.8% live below it",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=PA"
     ]
    ],
    "at_work": {
@@ -10775,7 +10775,7 @@
     ],
     [
      "Energy",
-     "12%",
+     "12.0%",
      12.0,
      "12% cook with clean fuels and technology; 43.3% have electricity",
      "World Bank, 2024",
@@ -10783,10 +10783,10 @@
     ],
     [
      "Education",
-     "41.9",
-     41.9,
-     "41.9% of young people complete lower secondary school",
-     "World Bank, 2023",
+     "39.6%",
+     39.6,
+     "39.6% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PG"
     ],
     [
@@ -10854,7 +10854,7 @@
     ],
     [
      "Energy",
-     "76%",
+     "76.0%",
      76.0,
      "76% cook with clean fuels and technology; 99.8% have electricity",
      "World Bank, 2024",
@@ -10862,7 +10862,7 @@
     ],
     [
      "Education",
-     "22.3",
+     "22.3%",
      22.3,
      "22.3% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -10925,15 +10925,15 @@
     ],
     [
      "Shelter",
-     "54.9%",
-     54.9,
-     "City dwellers outside slums; 45.1% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PE"
+     "56.5%",
+     56.5,
+     "Safely managed sanitation; 45.1% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=PE"
     ],
     [
      "Energy",
-     "93%",
+     "93.0%",
      93.0,
      "93% cook with clean fuels and technology; 96.5% have electricity",
      "World Bank, 2024",
@@ -10941,7 +10941,7 @@
     ],
     [
      "Education",
-     "55.6",
+     "55.6%",
      55.6,
      "55.6% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -11012,7 +11012,7 @@
     ],
     [
      "Energy",
-     "64",
+     "64.0%",
      64.0,
      "64% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -11020,7 +11020,7 @@
     ],
     [
      "Education",
-     "9.1",
+     "9.1%",
      9.1,
      "9.1% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -11251,8 +11251,8 @@
     ],
     [
      "Water",
-     "95.4%",
-     95.4,
+     "95.3%",
+     95.3,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=QA"
@@ -11267,7 +11267,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11275,7 +11275,7 @@
     ],
     [
      "Education",
-     "78.9",
+     "78.9%",
      78.9,
      "78.9% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -11291,7 +11291,7 @@
     ],
     [
      "Livelihood",
-     "100%",
+     "100.0%",
      100.0,
      "Above US$8.30 a day; 0% live below it, dated",
      "World Bank, 2017",
@@ -11316,7 +11316,7 @@
    "seven": [
     [
      "Food",
-     "75%",
+     "75.0%",
      75.0,
      "Lenient measure: 25% are undernourished; food insecurity experience is not published",
      "FAO, 2024",
@@ -11340,7 +11340,7 @@
     ],
     [
      "Energy",
-     "40",
+     "40.0%",
      40.0,
      "40% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -11348,7 +11348,7 @@
     ],
     [
      "Education",
-     "30",
+     "30.0%",
      30.0,
      "30% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -11364,7 +11364,7 @@
     ],
     [
      "Livelihood",
-     "45%",
+     "45.0%",
      45.0,
      "Above US$4.20 a day; 55% live below it, dated",
      "World Bank, 2011",
@@ -11395,11 +11395,11 @@
    "name": "Romania",
    "url": "https://perfectnations.com/blueprints/romania/",
    "standard": "Education",
-   "gap": "23.2%",
-   "gap_text": "Of young people in Romania do not complete lower secondary school, on 2024 data.",
+   "gap": "17.9%",
+   "gap_text": "Of children in Romania cannot read a simple text by the end of primary school, on 2011 data.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
+    "label": "World Bank, 2011",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RO"
    },
    "seven": [
     [
@@ -11428,7 +11428,7 @@
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11436,11 +11436,11 @@
     ],
     [
      "Education",
-     "76.8",
-     76.8,
-     "76.8% of young people complete lower secondary school",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
+     "82.1%",
+     82.1,
+     "82.1% of children read a simple text by the end of primary school; 2011, dated",
+     "World Bank, 2011",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RO"
     ],
     [
      "Health",
@@ -11452,11 +11452,11 @@
     ],
     [
      "Livelihood",
-     "81.6%",
-     81.6,
-     "Above the national poverty line; 18.4% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RO"
+     "94.9%",
+     94.9,
+     "Above US$8.30 a day; 5.1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RO"
     ]
    ],
    "at_work": {
@@ -11507,7 +11507,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11515,7 +11515,7 @@
     ],
     [
      "Education",
-     "96.2",
+     "96.2%",
      96.2,
      "96.2% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -11531,11 +11531,11 @@
     ],
     [
      "Livelihood",
-     "92.8%",
-     92.8,
-     "Above the national poverty line; 7.2% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RU"
+     "99.1%",
+     99.1,
+     "Above US$8.30 a day; 0.9% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RU"
     ]
    ],
    "at_work": {
@@ -11553,11 +11553,11 @@
    "name": "Rwanda",
    "url": "https://perfectnations.com/blueprints/rwanda/",
    "standard": "Energy",
-   "gap": "91.4%",
-   "gap_text": "Of the electricity a person needs is missing: about 86 kWh a person a year, against the Living Line of 1,000.",
+   "gap": "91%",
+   "gap_text": "Of Rwandans still cook without clean fuels.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RW"
    },
    "seven": [
     [
@@ -11586,18 +11586,18 @@
     ],
     [
      "Energy",
-     "8.6",
-     8.6,
-     "About 86 kWh of electricity a person a year, against the Living Line of 1,000; 9% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "9.0%",
+     9.0,
+     "9% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=RW"
     ],
     [
      "Education",
-     "47.6",
-     47.6,
-     "Lower-secondary completion; reading data not published",
-     "UNESCO, 2024",
+     "48.7%",
+     48.7,
+     "48.7% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RW"
     ],
     [
@@ -11666,15 +11666,15 @@
     ],
     [
      "Shelter",
-     "Not measured",
-     null,
-     "Neither safely managed sanitation nor urban slums is measured for Saint Kitts and Nevis",
-     "WHO/UNICEF",
-     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KN"
+     "95.0%",
+     95.0,
+     "Basic sanitation; neither safely managed sanitation nor urban slums is measured (lenient); 2017, dated",
+     "WHO/UNICEF, 2017",
+     "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=KN"
     ],
     [
      "Energy",
-     "96%",
+     "96.0%",
      96.0,
      "96% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11682,7 +11682,7 @@
     ],
     [
      "Education",
-     "100",
+     "100.0%",
      100.0,
      "100% of young people complete lower secondary school",
      "World Bank, 2023",
@@ -11826,7 +11826,7 @@
     ],
     [
      "Energy",
-     "98%",
+     "98.0%",
      98.0,
      "98% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11834,7 +11834,7 @@
     ],
     [
      "Education",
-     "100",
+     "100.0%",
      100.0,
      "100% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -11905,7 +11905,7 @@
     ],
     [
      "Energy",
-     "65%",
+     "65.0%",
      65.0,
      "65% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11913,7 +11913,7 @@
     ],
     [
      "Education",
-     "96.8",
+     "96.8%",
      96.8,
      "96.8% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -11968,7 +11968,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -11984,7 +11984,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -11992,7 +11992,7 @@
     ],
     [
      "Education",
-     "92.5",
+     "92.5%",
      92.5,
      "92.5% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -12049,15 +12049,15 @@
     ],
     [
      "Shelter",
-     "17.6%",
-     17.6,
-     "City dwellers outside slums; 82.4% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ST"
+     "34.7%",
+     34.7,
+     "Safely managed sanitation; 82.4% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ST"
     ],
     [
      "Energy",
-     "7%",
+     "7.0%",
      7.0,
      "7% cook with clean fuels and technology; 77.7% have electricity",
      "World Bank, 2024",
@@ -12065,10 +12065,10 @@
     ],
     [
      "Education",
-     "74.9",
-     74.9,
-     "74.9% of young people complete lower secondary school; 2017, dated",
-     "World Bank, 2017",
+     "64.8%",
+     64.8,
+     "64.8% of young people complete lower secondary school",
+     "World Bank, 2020",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=ST"
     ],
     [
@@ -12081,11 +12081,11 @@
     ],
     [
      "Livelihood",
-     "44.5%",
-     44.5,
-     "Above the national poverty line; 55.5% live below it, dated",
+     "69.5%",
+     69.5,
+     "Above US$4.20 a day; 30.5% live below it; 2017, dated",
      "World Bank, 2017",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ST"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=ST"
     ]
    ],
    "at_work": {
@@ -12112,15 +12112,15 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Saudi Arabia",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SA"
+     "97.5%+",
+     97.5,
+     "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SA"
     ],
     [
      "Water",
-     "99%",
+     "99.0%",
      99.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -12136,7 +12136,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12144,7 +12144,7 @@
     ],
     [
      "Education",
-     "67.6",
+     "67.6%",
      67.6,
      "67.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -12209,7 +12209,7 @@
     ],
     [
      "Energy",
-     "39",
+     "39.0%",
      39.0,
      "39% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -12217,7 +12217,7 @@
     ],
     [
      "Education",
-     "31.4",
+     "31.4%",
      31.4,
      "31.4% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -12233,11 +12233,11 @@
     ],
     [
      "Livelihood",
-     "62.5%",
-     62.5,
-     "Above the national poverty line; 37.5% live below it",
-     "National statistics, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SN"
+     "62.7%",
+     62.7,
+     "Above US$4.20 a day; 37.3% live below it",
+     "World Bank, 2021",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=SN"
     ]
    ],
    "at_work": {
@@ -12281,7 +12281,7 @@
     ],
     [
      "Water",
-     "75%",
+     "75.0%",
      75.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -12297,7 +12297,7 @@
     ],
     [
      "Energy",
-     "89%",
+     "89.0%",
      89.0,
      "89% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12305,7 +12305,7 @@
     ],
     [
      "Education",
-     "91.2",
+     "91.2%",
      91.2,
      "91.2% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -12321,11 +12321,11 @@
     ],
     [
      "Livelihood",
-     "80.3%",
-     80.3,
-     "Above the national poverty line; 19.7% live below it",
+     "91.0%",
+     91.0,
+     "Above US$8.30 a day; 9% live below it",
      "World Bank, 2023",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RS"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RS"
     ]
    ],
    "at_work": {
@@ -12376,7 +12376,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12384,9 +12384,9 @@
     ],
     [
      "Education",
-     "93.2",
-     93.2,
-     "93.2% of young people complete lower secondary school",
+     "98.5%",
+     98.5,
+     "98.5% of young people complete lower secondary school",
      "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SC"
     ],
@@ -12400,11 +12400,11 @@
     ],
     [
      "Livelihood",
-     "74.7%",
-     74.7,
-     "Above the national poverty line; 25.3% live below it, dated",
+     "91.6%",
+     91.6,
+     "Above US$8.30 a day; 8.4% live below it; 2018, dated",
      "World Bank, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SC"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SC"
     ]
    ],
    "at_work": {
@@ -12455,7 +12455,7 @@
     ],
     [
      "Energy",
-     "2%",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology; 39.2% have electricity",
      "World Bank, 2024",
@@ -12463,10 +12463,10 @@
     ],
     [
      "Education",
-     "57.1",
-     57.1,
-     "57.1% of young people complete lower secondary school",
-     "World Bank, 2021",
+     "93.7%",
+     93.7,
+     "93.7% of young people complete lower secondary school",
+     "World Bank, 2024",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SL"
     ],
     [
@@ -12479,11 +12479,11 @@
     ],
     [
      "Livelihood",
-     "43.2%",
-     43.2,
-     "Above the national poverty line; 56.8% live below it, dated",
+     "58.5%",
+     58.5,
+     "Above US$3.00 a day; 41.5% live below it; 2018, dated",
      "World Bank, 2018",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SL"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SL"
     ]
    ],
    "at_work": {
@@ -12518,7 +12518,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -12526,7 +12526,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "Safely managed sanitation; 0% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -12534,7 +12534,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12542,7 +12542,7 @@
     ],
     [
      "Education",
-     "96.6",
+     "96.6%",
      96.6,
      "96.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -12607,7 +12607,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12615,7 +12615,7 @@
     ],
     [
      "Education",
-     "77.9",
+     "77.9%",
      77.9,
      "77.9% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -12631,11 +12631,11 @@
     ],
     [
      "Livelihood",
-     "86.3%",
-     86.3,
-     "Above the national poverty line; 13.7% live below it",
-     "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SK"
+     "95.9%",
+     95.9,
+     "Above US$8.30 a day; 4.1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SK"
     ]
    ],
    "at_work": {
@@ -12686,7 +12686,7 @@
     ],
     [
      "Energy",
-     "98%",
+     "98.0%",
      98.0,
      "98% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -12694,7 +12694,7 @@
     ],
     [
      "Education",
-     "92.8",
+     "92.8%",
      92.8,
      "92.8% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -12710,11 +12710,11 @@
     ],
     [
      "Livelihood",
-     "87.3%",
-     87.3,
-     "Above the national poverty line; 12.7% live below it",
-     "World Bank, 2022",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SI"
+     "99.9%",
+     99.9,
+     "Above US$8.30 a day; 0.1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SI"
     ]
    ],
    "at_work": {
@@ -12732,20 +12732,20 @@
    "name": "Solomon Islands",
    "url": "https://perfectnations.com/blueprints/solomon-islands/",
    "standard": "Energy",
-   "gap": "86.6%",
-   "gap_text": "Of the electricity a person needs is missing: about 134 kWh a person a year, against the Living Line of 1,000.",
+   "gap": "86%",
+   "gap_text": "Of Solomon Islanders still cook without clean fuels.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SB"
    },
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Solomon Islands",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SB"
+     "73.0%",
+     73.0,
+     "Lenient measure: 27% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SB"
     ],
     [
      "Water",
@@ -12765,15 +12765,15 @@
     ],
     [
      "Energy",
-     "13.4",
-     13.4,
-     "About 134 kWh of electricity a person a year, against the Living Line of 1,000; 14% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "14.0%",
+     14.0,
+     "14% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SB"
     ],
     [
      "Education",
-     "57.8",
+     "57.8%",
      57.8,
      "57.8% of young people complete lower secondary school",
      "World Bank, 2023",
@@ -12811,11 +12811,11 @@
    "name": "Somalia",
    "url": "https://perfectnations.com/blueprints/somalia/",
    "standard": "Energy",
-   "gap": "97.7%",
-   "gap_text": "Of the electricity a person needs is missing: about 23 kWh a person a year, against the Living Line of 1,000.",
+   "gap": "95%",
+   "gap_text": "Of Somalis still cook without clean fuels.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SO"
    },
    "seven": [
     [
@@ -12844,11 +12844,11 @@
     ],
     [
      "Energy",
-     "2.3",
-     2.3,
-     "About 23 kWh of electricity a person a year, against the Living Line of 1,000; 5% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "5.0%",
+     5.0,
+     "5% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SO"
     ],
     [
      "Education",
@@ -12916,7 +12916,7 @@
     ],
     [
      "Water",
-     "68%",
+     "68.0%",
      68.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -12932,7 +12932,7 @@
     ],
     [
      "Energy",
-     "90",
+     "90.0%",
      90.0,
      "90% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -12940,7 +12940,7 @@
     ],
     [
      "Education",
-     "18",
+     "18.0%",
      18.0,
      "18% of children read a simple text by the end of primary school; 2021",
      "World Bank, 2021",
@@ -13006,15 +13006,15 @@
     ],
     [
      "Shelter",
-     "95.5%",
-     95.5,
-     "City dwellers outside slums; 4.5% live in slums",
-     "UN-Habitat, 2022",
-     "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=KR"
+     "99.3%",
+     99.3,
+     "Safely managed sanitation; 4.5% of city dwellers live in slums",
+     "WHO/UNICEF, 2024",
+     "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KR"
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -13022,7 +13022,7 @@
     ],
     [
      "Education",
-     "96.8",
+     "96.8%",
      96.8,
      "96.8% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -13087,7 +13087,7 @@
     ],
     [
      "Energy",
-     "0",
+     "0.0%",
      0.0,
      "0% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -13095,10 +13095,10 @@
     ],
     [
      "Education",
-     "Not measured",
-     null,
-     "Neither reading nor completion is published",
-     "UNESCO",
+     "10.2%",
+     10.2,
+     "10.2% of young people complete lower secondary school; 2015, dated",
+     "World Bank, 2015",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SS"
     ],
     [
@@ -13254,7 +13254,7 @@
     ],
     [
      "Energy",
-     "31",
+     "31.0%",
      31.0,
      "31% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -13262,7 +13262,7 @@
     ],
     [
      "Education",
-     "85.2",
+     "85.2%",
      85.2,
      "85.2% of children read a simple text by the end of primary school; 2015, dated",
      "World Bank, 2015",
@@ -13318,11 +13318,11 @@
    "seven": [
     [
      "Food",
-     "60%",
-     60.0,
-     "Not in IPC Phase 3 or above; nearly 19.5 million, two in five, face acute food insecurity",
-     "IPC via WFP, 2026",
-     "https://www.wfp.org/news/joint-news-release-wfpfaounicef-risk-famine-persists-nearly-195-million-people-face-acute-food"
+     "89.1%",
+     89.1,
+     "Lenient measure: 10.9% are undernourished; food insecurity experience is not published",
+     "FAO, 2021",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SD"
     ],
     [
      "Water",
@@ -13342,15 +13342,15 @@
     ],
     [
      "Energy",
-     "30.9",
-     30.9,
-     "About 309 kWh of electricity a person a year, against the Living Line of 1,000; 47% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "47.0%",
+     47.0,
+     "47% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SD"
     ],
     [
      "Education",
-     "47.5",
+     "47.5%",
      47.5,
      "47.5% of young people complete lower secondary school; 2019, dated",
      "World Bank, 2019",
@@ -13366,11 +13366,11 @@
     ],
     [
      "Livelihood",
-     "53.5%",
-     53.5,
-     "Above the national poverty line; 46.5% live below it, dated",
-     "World Bank, 2009",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SD"
+     "89.9%",
+     89.9,
+     "Above US$3.00 a day; 10.1% live below it; 2014, dated",
+     "World Bank, 2014",
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SD"
     ]
    ],
    "at_work": {
@@ -13421,7 +13421,7 @@
     ],
     [
      "Energy",
-     "95%",
+     "95.0%",
      95.0,
      "95% cook with clean fuels and technology; 99% have electricity",
      "World Bank, 2024",
@@ -13429,7 +13429,7 @@
     ],
     [
      "Education",
-     "42.3",
+     "42.3%",
      42.3,
      "42.3% of young people complete lower secondary school",
      "World Bank, 2021",
@@ -13622,11 +13622,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Syria",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=SY"
+     "59.2%",
+     59.2,
+     "Lenient measure: 40.8% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=SY"
     ],
     [
      "Water",
@@ -13646,15 +13646,15 @@
     ],
     [
      "Energy",
-     "46.2%",
-     46.2,
-     "Generation passed 3,000 MW in January 2026, against demand of about 6,500 MW. 96% cook with clean fuels (2024)",
-     "Petra and Syrian Ministry of Energy, 2026",
-     "https://petra.gov.jo/crm/index.php/en/news/jordan-syria-ink-energy-agreement"
+     "96.0%",
+     96.0,
+     "96% cook with clean fuels and technology; access only, power cuts not counted",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SY"
     ],
     [
      "Education",
-     "42.7",
+     "42.7%",
      42.7,
      "42.7% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -13670,11 +13670,11 @@
     ],
     [
      "Livelihood",
-     "64.8%",
-     64.8,
-     "Above the national poverty line; 35.2% live below it, dated",
-     "World Bank, 2006",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SY"
+     "82.0%",
+     82.0,
+     "Above US$3.00 a day; 18% live below it",
+     "World Bank, 2022",
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SY"
     ]
    ],
    "at_work": null,
@@ -13695,8 +13695,8 @@
    "seven": [
     [
      "Food",
-     "76%",
-     76,
+     "76.0%",
+     76.0,
      "Not food insecure; 24% are moderately or severely food insecure",
      "FAO, 2024",
      "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TJ"
@@ -13711,7 +13711,7 @@
     ],
     [
      "Shelter",
-     "100%",
+     "100.0%",
      100.0,
      "City dwellers outside slums; 0.1% live in slums; safely managed sanitation is not measured, dated",
      "UN-Habitat, 2016",
@@ -13719,7 +13719,7 @@
     ],
     [
      "Energy",
-     "88%",
+     "88.0%",
      88.0,
      "88% cook with clean fuels and technology; 99.9% have electricity",
      "World Bank, 2024",
@@ -13727,7 +13727,7 @@
     ],
     [
      "Education",
-     "88",
+     "88.0%",
      88.0,
      "88% of young people complete lower secondary school; 2017, dated",
      "World Bank, 2017",
@@ -13743,11 +13743,11 @@
     ],
     [
      "Livelihood",
-     "80.2%",
-     80.2,
-     "Above the national poverty line; 19.8% live below it",
+     "83.1%",
+     83.1,
+     "Above US$4.20 a day; 16.9% live below it",
      "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TJ"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TJ"
     ]
    ],
    "at_work": {
@@ -13774,7 +13774,7 @@
    "seven": [
     [
      "Food",
-     "43%",
+     "43.0%",
      43.0,
      "Not food insecure; 57% are moderately or severely food insecure",
      "FAO, 2024",
@@ -13798,7 +13798,7 @@
     ],
     [
      "Energy",
-     "11",
+     "11.0%",
      11.0,
      "11% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -13806,7 +13806,7 @@
     ],
     [
      "Education",
-     "34.2",
+     "34.2%",
      34.2,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",
@@ -13822,7 +13822,7 @@
     ],
     [
      "Livelihood",
-     "30%",
+     "30.0%",
      30.0,
      "Above US$4.20 a day; 70% live below it, dated",
      "World Bank, 2018",
@@ -13870,7 +13870,7 @@
     ],
     [
      "Water",
-     "100%",
+     "100.0%",
      100.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -13886,7 +13886,7 @@
     ],
     [
      "Energy",
-     "88%",
+     "88.0%",
      88.0,
      "88% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -13894,7 +13894,7 @@
     ],
     [
      "Education",
-     "76.6",
+     "76.6%",
      76.6,
      "76.6% of children read a simple text by the end of primary school; 2011, dated",
      "World Bank, 2011",
@@ -13965,7 +13965,7 @@
     ],
     [
      "Energy",
-     "19%",
+     "19.0%",
      19.0,
      "19% cook with clean fuels and technology; 94.3% have electricity",
      "World Bank, 2024",
@@ -13973,7 +13973,7 @@
     ],
     [
      "Education",
-     "88.3",
+     "88.3%",
      88.3,
      "88.3% of young people complete lower secondary school; 2020, dated",
      "World Bank, 2020",
@@ -14036,7 +14036,7 @@
     ],
     [
      "Shelter",
-     "13%",
+     "13.0%",
      13.0,
      "Safely managed sanitation; 38.5% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -14044,7 +14044,7 @@
     ],
     [
      "Energy",
-     "15%",
+     "15.0%",
      15.0,
      "15% cook with clean fuels and technology; 61.1% have electricity",
      "World Bank, 2024",
@@ -14052,7 +14052,7 @@
     ],
     [
      "Education",
-     "18.3",
+     "18.3%",
      18.3,
      "18.3% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -14109,23 +14109,23 @@
     ],
     [
      "Shelter",
-     "31.3%",
-     31.3,
+     "31.2%",
+     31.2,
      "Safely managed sanitation; 0.3% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=TO"
     ],
     [
      "Energy",
-     "67.2",
-     67.2,
-     "About 672 kWh of electricity a person a year, against the Living Line of 1,000; 91% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "91.0%",
+     91.0,
+     "91% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TO"
     ],
     [
      "Education",
-     "99.4",
+     "99.4%",
      99.4,
      "99.4% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -14188,7 +14188,7 @@
     ],
     [
      "Shelter",
-     "38%",
+     "38.0%",
      38.0,
      "Safely managed sanitation; 8.6% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -14196,7 +14196,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14204,7 +14204,7 @@
     ],
     [
      "Education",
-     "79.4",
+     "79.4%",
      79.4,
      "79.4% of children read a simple text by the end of primary school; 2016, dated",
      "World Bank, 2016",
@@ -14259,7 +14259,7 @@
     ],
     [
      "Water",
-     "65%",
+     "65.0%",
      65.0,
      "Safely managed drinking water",
      "WHO/UNICEF, 2024",
@@ -14275,7 +14275,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14283,7 +14283,7 @@
     ],
     [
      "Education",
-     "34.5",
+     "34.5%",
      34.5,
      "34.5% of children read a simple text by the end of primary school; 2011, dated",
      "World Bank, 2011",
@@ -14299,11 +14299,11 @@
     ],
     [
      "Livelihood",
-     "83.4%",
-     83.4,
-     "Above the national poverty line; 16.6% live below it",
+     "97.6%",
+     97.6,
+     "Above US$4.20 a day; 2.4% live below it",
      "World Bank, 2021",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TN"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TN"
     ]
    ],
    "at_work": {
@@ -14330,15 +14330,15 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Türkiye",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TR"
+     "97.5%+",
+     97.5,
+     "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=TR"
     ],
     [
      "Water",
-     "96%",
+     "96.0%",
      96.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -14354,7 +14354,7 @@
     ],
     [
      "Energy",
-     "98%",
+     "98.0%",
      98.0,
      "98% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14362,7 +14362,7 @@
     ],
     [
      "Education",
-     "81.5",
+     "81.5%",
      81.5,
      "81.5% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -14378,11 +14378,11 @@
     ],
     [
      "Livelihood",
-     "87%",
-     87.0,
-     "Above the national poverty line; 13% live below it",
-     "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TR"
+     "95.9%",
+     95.9,
+     "Above US$8.30 a day; 4.1% live below it",
+     "World Bank, 2023",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=TR"
     ]
    ],
    "at_work": {
@@ -14409,11 +14409,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Turkmenistan",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=TM"
+     "95.9%",
+     95.9,
+     "Lenient measure: 4.1% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=TM"
     ],
     [
      "Water",
@@ -14433,7 +14433,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14441,7 +14441,7 @@
     ],
     [
      "Education",
-     "81.1",
+     "81.1%",
      81.1,
      "81.1% of young people complete lower secondary school",
      "World Bank, 2022",
@@ -14506,7 +14506,7 @@
     ],
     [
      "Energy",
-     "84%",
+     "84.0%",
      84.0,
      "84% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14514,7 +14514,7 @@
     ],
     [
      "Education",
-     "100",
+     "100.0%",
      100.0,
      "100% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -14585,7 +14585,7 @@
     ],
     [
      "Energy",
-     "2",
+     "2.0%",
      2.0,
      "2% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -14593,7 +14593,7 @@
     ],
     [
      "Education",
-     "18.1",
+     "18.1%",
      18.1,
      "18.1% of children read a simple text by the end of primary school; 2014, dated",
      "World Bank, 2014",
@@ -14649,7 +14649,7 @@
    "seven": [
     [
      "Food",
-     "68%",
+     "68.0%",
      68.0,
      "Not food insecure; 32% are moderately or severely food insecure",
      "FAO, 2024",
@@ -14673,7 +14673,7 @@
     ],
     [
      "Energy",
-     "97",
+     "97.0%",
      97.0,
      "97% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -14681,11 +14681,11 @@
     ],
     [
      "Education",
-     "89.8",
-     89.8,
-     "Lower-secondary completion; reading data not published",
-     "UNESCO, 2024",
-     "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=UA"
+     "72.1%",
+     72.1,
+     "72.1% of children read a simple text by the end of primary school; 2007, dated",
+     "World Bank, 2007",
+     "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=UA"
     ],
     [
      "Health",
@@ -14697,11 +14697,11 @@
     ],
     [
      "Livelihood",
-     "76.8%",
-     76.8,
-     "Above the national poverty line; 23.2% live below it, dated",
-     "National statistics, 2020",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UA"
+     "88.7%",
+     88.7,
+     "Above US$8.30 a day; 11.3% live below it",
+     "World Bank, 2020",
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=UA"
     ]
    ],
    "at_work": {
@@ -14753,15 +14753,15 @@
     ],
     [
      "Shelter",
-     "98.5%",
-     98.5,
+     "98.4%",
+     98.4,
      "Safely managed sanitation; 0.1% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
      "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=AE"
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14769,7 +14769,7 @@
     ],
     [
      "Education",
-     "74.1",
+     "74.1%",
      74.1,
      "74.1% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -14880,20 +14880,20 @@
    "name": "United States",
    "url": "https://perfectnations.com/blueprints/united-states/",
    "standard": "Food",
-   "gap": "13.7%",
-   "gap_text": "Of American households were food insecure at times in 2024.",
+   "gap": "10.7%",
+   "gap_text": "Of Americans were moderately or severely food insecure in 2024.",
    "source": {
-    "label": "USDA ERS, 2025",
-    "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358_Summary.pdf?v=61636"
+    "label": "FAO, 2024",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=US"
    },
    "seven": [
     [
      "Food",
-     "86.3%",
-     86.3,
-     "Households food secure all year; 13.7% were food insecure at times in 2024",
-     "USDA ERS, 2025",
-     "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358_Summary.pdf?v=61636"
+     "89.3%",
+     89.3,
+     "Not food insecure; 10.7% are moderately or severely food insecure",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=US"
     ],
     [
      "Water",
@@ -14905,7 +14905,7 @@
     ],
     [
      "Shelter",
-     "97%",
+     "97.0%",
      97.0,
      "Safely managed sanitation; 0.1% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -14913,7 +14913,7 @@
     ],
     [
      "Energy",
-     "100%",
+     "100.0%",
      100.0,
      "100% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -14921,7 +14921,7 @@
     ],
     [
      "Education",
-     "90.3",
+     "90.3%",
      90.3,
      "90.3% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -15001,7 +15001,7 @@
     ],
     [
      "Energy",
-     "99%",
+     "99.0%",
      99.0,
      "99% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -15009,7 +15009,7 @@
     ],
     [
      "Education",
-     "56.4",
+     "56.4%",
      56.4,
      "56.4% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -15025,11 +15025,11 @@
     ],
     [
      "Livelihood",
-     "82.7%",
-     82.7,
-     "Above the national poverty line; 17.3% live below it",
+     "94.1%",
+     94.1,
+     "Above US$8.30 a day; 5.9% live below it",
      "World Bank, 2024",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UY"
+     "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=UY"
     ]
    ],
    "at_work": null,
@@ -15050,11 +15050,11 @@
    "seven": [
     [
      "Food",
-     "75.6%",
-     75.6,
-     "Not food insecure; 24.4% are moderately or severely food insecure",
-     "FAO, 2023",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=UZ"
+     "97.5%+",
+     97.5,
+     "Lenient measure: fewer than 2.5% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=UZ"
     ],
     [
      "Water",
@@ -15074,7 +15074,7 @@
     ],
     [
      "Energy",
-     "94%",
+     "94.0%",
      94.0,
      "94% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -15082,7 +15082,7 @@
     ],
     [
      "Education",
-     "67.6",
+     "67.6%",
      67.6,
      "67.6% of children read a simple text by the end of primary school",
      "World Bank, 2021",
@@ -15098,11 +15098,11 @@
     ],
     [
      "Livelihood",
-     "94.2%",
-     94.2,
-     "Above the national poverty line; 5.8% live below it",
+     "96.0%",
+     96.0,
+     "Above US$4.20 a day; 4% live below it",
      "World Bank, 2025",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UZ"
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=UZ"
     ]
    ],
    "at_work": {
@@ -15153,7 +15153,7 @@
     ],
     [
      "Energy",
-     "20%",
+     "20.0%",
      20.0,
      "20% cook with clean fuels and technology; 65.5% have electricity",
      "World Bank, 2024",
@@ -15161,7 +15161,7 @@
     ],
     [
      "Education",
-     "64.6",
+     "64.6%",
      64.6,
      "64.6% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -15208,11 +15208,11 @@
    "seven": [
     [
      "Food",
-     "Not measured",
-     null,
-     "No FAO measure of food insecurity is published for Venezuela",
-     "FAO",
-     "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=VE"
+     "94.7%",
+     94.7,
+     "Lenient measure: 5.3% are undernourished; food insecurity experience is not published",
+     "FAO, 2024",
+     "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=VE"
     ],
     [
      "Water",
@@ -15224,7 +15224,7 @@
     ],
     [
      "Shelter",
-     "26%",
+     "26.0%",
      26.0,
      "Safely managed sanitation; 25.7% of city dwellers live in slums",
      "WHO/UNICEF, 2024",
@@ -15232,7 +15232,7 @@
     ],
     [
      "Energy",
-     "92%",
+     "92.0%",
      92.0,
      "92% cook with clean fuels and technology; 100% have electricity",
      "World Bank, 2024",
@@ -15240,7 +15240,7 @@
     ],
     [
      "Education",
-     "83.2",
+     "83.2%",
      83.2,
      "83.2% of young people complete lower secondary school",
      "World Bank, 2024",
@@ -15256,11 +15256,11 @@
     ],
     [
      "Livelihood",
-     "66.9%",
-     66.9,
-     "Above the national poverty line; 33.1% live below it, dated",
-     "World Bank, 2015",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=VE"
+     "83.6%",
+     83.6,
+     "Above US$4.20 a day; 16.4% live below it; 2006, dated",
+     "World Bank, 2006",
+     "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=VE"
     ]
    ],
    "at_work": {
@@ -15311,7 +15311,7 @@
     ],
     [
      "Energy",
-     "91",
+     "91.0%",
      91.0,
      "91% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -15319,7 +15319,7 @@
     ],
     [
      "Education",
-     "81.9",
+     "81.9%",
      81.9,
      "81.9% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -15383,7 +15383,7 @@
     ],
     [
      "Water",
-     "75%",
+     "75.0%",
      75.0,
      "Basic drinking water; safely managed water is not measured (lenient)",
      "WHO/UNICEF, 2024",
@@ -15399,15 +15399,15 @@
     ],
     [
      "Energy",
-     "12.9",
-     12.9,
-     "About 129 kWh of electricity a person a year, against the Living Line of 1,000; 47% cook with clean fuels (2024)",
-     "Ember, 2024",
-     "https://ember-energy.org/data/yearly-electricity-data/"
+     "47.0%",
+     47.0,
+     "47% cook with clean fuels and technology",
+     "World Bank, 2024",
+     "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=YE"
     ],
     [
      "Education",
-     "5.3",
+     "5.3%",
      5.3,
      "5.3% of children read a simple text by the end of primary school; 2011, dated",
      "World Bank, 2011",
@@ -15423,11 +15423,11 @@
     ],
     [
      "Livelihood",
-     "51.4%",
-     51.4,
-     "Above the national poverty line; 48.6% live below it, dated",
+     "66.7%",
+     66.7,
+     "Above US$3.00 a day; 33.3% live below it; 2014, dated",
      "World Bank, 2014",
-     "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=YE"
+     "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=YE"
     ]
    ],
    "at_work": {
@@ -15478,7 +15478,7 @@
     ],
     [
      "Energy",
-     "10",
+     "10.0%",
      10.0,
      "10% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -15486,7 +15486,7 @@
     ],
     [
      "Education",
-     "1.5",
+     "1.5%",
      1.5,
      "1.5% of children read a simple text by the end of primary school; 2019, dated",
      "World Bank, 2019",
@@ -15566,7 +15566,7 @@
     ],
     [
      "Energy",
-     "37",
+     "37.0%",
      37.0,
      "37% cook with clean fuels and technology",
      "World Bank, 2024",
@@ -15574,7 +15574,7 @@
     ],
     [
      "Education",
-     "65.6",
+     "65.6%",
      65.6,
      "Lower-secondary completion; reading data not published",
      "UNESCO, 2024",

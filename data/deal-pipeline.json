@@ -116,7 +116,7 @@
    "region": "Americas",
    "standard": "Food",
    "title": "The American Table Fund",
-   "challenge": "The harvest is not the problem: 13.7% of American households went short of food at times in 2024 for lack of money or other resources. Since 1 October 2026 the states also carry 75% of the cost of running SNAP, the national food benefit.",
+   "challenge": "The harvest is not the problem: 10.7% of Americans were moderately or severely food insecure in 2024. Since 1 October 2026 the states also carry 75% of the cost of running SNAP, the national food benefit.",
    "advises": "The United States should seed a fresh food fund in every state, with state money taking the first loss and community lenders multiplying it with bank capital and New Markets Tax Credits. The fund finances grocers, food banks and the cold chains that carry food from American farms to the counties where families go short, while grocers and health plans match every SNAP dollar a family spends on fruit and vegetables, so the money a family has buys more fresh food.",
    "instrument": "Fresh Food Financing Initiative",
    "proof": {
@@ -128,8 +128,8 @@
     "url": "https://www.reinvestment.com/insights/pennsylvania-fresh-food-financing-initiative/"
    },
    "source": {
-    "label": "USDA Economic Research Service, December 2025",
-    "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358_Summary.pdf?v=61636"
+    "label": "FAO, via the World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=US"
    },
    "url": "https://perfectnations.com/solutions/#solution-51",
    "date": "2026-11-16"
@@ -359,7 +359,7 @@
    "region": "Asia",
    "standard": "Education",
    "title": "Solar Schools, Reading Children",
-   "challenge": "56% of Indian children could not read a simple text by the end of primary school in 2017.",
+   "challenge": "56.1% of Indian children could not read a simple text by the end of primary school in 2017.",
    "advises": "India should put solar on the roof of every government school through its sovereign green bonds, and commit the electricity savings to reading programmes rewarded on results, as the Educate Girls impact bond first did in Rajasthan.",
    "instrument": "Development Impact Bond",
    "proof": {
@@ -1304,7 +1304,7 @@
    "region": "Africa",
    "standard": "Education",
    "title": "Cobalt for Classrooms",
-   "challenge": "97% of Congolese children could not read a simple text by the end of primary school in 2019.",
+   "challenge": "96.6% of Congolese children could not read a simple text by the end of primary school in 2019.",
    "advises": "DR Congo should pledge a share of future cobalt royalties to a learning trust that finances teachers, books and school meals, releasing each tranche as independent tests show children reading, and invite the battery makers who buy its cobalt to join as outcome funders.",
    "instrument": "Program-for-Results",
    "proof": {
@@ -2582,7 +2582,7 @@
    "region": "Africa",
    "standard": "Energy",
    "title": "Finance clean power and clean cooking at national scale.",
-   "challenge": "87.3% of the electricity a person needs is missing: about 127 kWh a person a year, against the Living Line of 1,000.",
+   "challenge": "79% of Eritreans still cook without clean fuels.",
    "advises": "Nations where energy is furthest from reach should issue a sovereign green bond ring-fenced for clean power and clean cooking.",
    "instrument": "Sovereign green bond",
    "at_work": {
@@ -2599,8 +2599,8 @@
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55004"
    },
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=ER"
    },
    "url": "https://perfectnations.com/blueprints/eritrea/"
   },
@@ -2847,7 +2847,7 @@
    "region": "Americas",
    "standard": "Livelihood",
    "title": "Let local banks lend to the enterprises that hire.",
-   "challenge": "25% of Grenadians live below the national poverty line, on 2018 data.",
+   "challenge": "19.6% of Grenadians live below US$8.30 a day, on 2018 data.",
    "advises": "Nations where livelihoods are furthest from reach should set up a facility that guarantees most of each small-business loan, so that local banks lend to the firms they would otherwise turn away.",
    "instrument": "Small-business credit guarantee",
    "at_work": {
@@ -2865,7 +2865,7 @@
    },
    "source": {
     "label": "World Bank, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GD"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GD"
    },
    "url": "https://perfectnations.com/blueprints/grenada/"
   },
@@ -4447,7 +4447,7 @@
    "region": "Europe",
    "standard": "Education",
    "title": "Finance learning, not only classrooms.",
-   "challenge": "23.2% of young people in Romania do not complete lower secondary school, on 2024 data.",
+   "challenge": "17.9% of children in Romania cannot read a simple text by the end of primary school, on 2011 data.",
    "advises": "Nations where education is furthest from reach should borrow on a Program-for-Results basis, releasing each tranche only when pupils reach an agreed learning level, verified independently.",
    "instrument": "Program-for-Results",
    "at_work": {
@@ -4464,8 +4464,8 @@
     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169380"
    },
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RO"
+    "label": "World Bank, 2011",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=RO"
    },
    "url": "https://perfectnations.com/blueprints/romania/"
   },
@@ -4877,7 +4877,7 @@
    "region": "Oceania",
    "standard": "Energy",
    "title": "Finance clean power and clean cooking at national scale.",
-   "challenge": "86.6% of the electricity a person needs is missing: about 134 kWh a person a year, against the Living Line of 1,000.",
+   "challenge": "86% of Solomon Islanders still cook without clean fuels.",
    "advises": "Nations where energy is furthest from reach should issue a sovereign green bond ring-fenced for clean power and clean cooking.",
    "instrument": "Sovereign green bond",
    "at_work": {
@@ -4894,8 +4894,8 @@
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55004"
    },
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SB"
    },
    "url": "https://perfectnations.com/blueprints/solomon-islands/"
   },
@@ -5588,11 +5588,11 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "The CASA Current",
-   "challenge": "People in Afghanistan use about 142 kWh of electricity a year, against the Living Line of 1,000 kWh.",
+   "challenge": "Only 30% of people in Afghanistan cook with clean fuels and technology.",
    "advises": "Afghanistan should complete its stretch of the CASA transmission line with the development banks and trust funds already behind it, and take a share of the Central Asian power it carries for its own towns and clinics.",
    "source": {
-    "label": "UN Statistics, 2022",
-    "url": "https://unstats.un.org/unsd/energystats/pubs/eprofiles/2022/pab.pdf"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=AF"
    },
    "url": "https://perfectnations.com/blueprints/afghanistan/"
   },
@@ -5605,11 +5605,11 @@
    "standard": "Water",
    "finance": "Private investors",
    "title": "Snowmelt to Every Tap",
-   "challenge": "Only 31% of people in Afghanistan use safely managed drinking water.",
+   "challenge": "Only 30.6% of people in Afghanistan use safely managed drinking water.",
    "advises": "Afghanistan should invite private water operators and impact investors to build and run small piped networks in towns and villages under contracts that UN agencies and donors can monitor, so the snowmelt of the Hindu Kush reaches every home safely.",
    "source": {
     "label": "WHO/UNICEF, 2024",
-    "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
+    "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=AF"
    },
    "url": "https://perfectnations.com/blueprints/afghanistan/"
   },
@@ -5792,10 +5792,10 @@
    "standard": "Education",
    "finance": "Development banks",
    "title": "Schools of the Corridor",
-   "challenge": "Only 42% of young people in Angola complete lower secondary school.",
+   "challenge": "Only 42.1% of young people in Angola complete lower secondary school.",
    "advises": "Angola should finance secondary schools along the Lobito Corridor with the African Development Bank and the World Bank, each linked to the trades the railway brings, so young people stay in school for the jobs at their door.",
    "source": {
-    "label": "UNESCO, 2023",
+    "label": "World Bank, 2023",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=AO"
    },
    "url": "https://perfectnations.com/blueprints/angola/"
@@ -5894,11 +5894,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Peso Growth Fund",
-   "challenge": "28.2% of people in Argentina live below the national poverty line.",
+   "challenge": "15.2% of people in Argentina live on less than US$8.30 a day.",
    "advises": "Argentina should channel pension and insurance savings into a peso fund for small firms, with private investors alongside, so workshops and farms can borrow long term and hire.",
    "source": {
-    "label": "World Bank, 2025",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AR"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AR"
    },
    "url": "https://perfectnations.com/blueprints/argentina/"
   },
@@ -6030,11 +6030,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Second Chance Bond",
-   "challenge": "14.8% of people in Austria live below the national poverty line.",
+   "challenge": "1% of people in Austria live on less than US$8.30 a day.",
    "advises": "Austria should invite private investors into a social impact bond that finances training, childcare and housing for families below the poverty line, with returns linked to the jobs they secure.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AT"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AT"
    },
    "url": "https://perfectnations.com/blueprints/austria/"
   },
@@ -6251,11 +6251,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Blue Enterprise Fund",
-   "challenge": "In the last poverty survey of Barbados, now dated, 82.5% of people lived above the national poverty line.",
+   "challenge": "In 2016, 15.8% of people in Barbados lived on less than US$8.30 a day.",
    "advises": "Barbados should invite private investors into a blue economy fund for fishers, boat builders and small tourism firms, so the sea that surrounds the island becomes a livelihood for more of its people.",
    "source": {
-    "label": "IDB and BSS, 2016",
-    "url": "https://data.iadb.org/file/download/338e39ac-3988-4de8-ba03-5bfe36a2459d"
+    "label": "World Bank, 2016",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BB"
    },
    "url": "https://perfectnations.com/blueprints/barbados/"
   },
@@ -6268,10 +6268,10 @@
    "standard": "Education",
    "finance": "Corporate partners",
    "title": "Every Child, a Reader",
-   "challenge": "97% of young people in Barbados complete lower secondary school, and reading is not yet measured.",
+   "challenge": "Not every young person in Barbados finishes school: 97.3% complete lower secondary.",
    "advises": "Barbados should invite its hotels and international business firms to co-finance a national reading assessment and apprenticeships for every school leaver, so the nation knows that every child can read and has a path to work.",
    "source": {
-    "label": "UNESCO, 2024",
+    "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BB"
    },
    "url": "https://perfectnations.com/blueprints/barbados/"
@@ -6319,11 +6319,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Regional Enterprise Fund",
-   "challenge": "3.5% of people in Belarus live below the national poverty line.",
+   "challenge": "2.6% of people in Belarus live on less than US$8.30 a day.",
    "advises": "Belarus should open a fund for small firms in its regions to private investors, so workshops, farms and services beyond the capital can borrow and hire.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BY"
+    "label": "World Bank, 2020",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BY"
    },
    "url": "https://perfectnations.com/blueprints/belarus/"
   },
@@ -6387,11 +6387,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Barrier Reef Enterprise Fund",
-   "challenge": "52% of people in Belize live below the national poverty line.",
+   "challenge": "In 2018, 19.7% of people in Belize lived on less than US$8.30 a day.",
    "advises": "Belize should open a blue and green enterprise fund to impact investors, building on its marine conservation debt swap, so fishers, guides and small tourism firms can borrow and grow while the reef is protected.",
    "source": {
     "label": "World Bank, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BZ"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BZ"
    },
    "url": "https://perfectnations.com/blueprints/belize/"
   },
@@ -6472,11 +6472,11 @@
    "standard": "Education",
    "finance": "Corporate partners",
    "title": "Cotton for Classrooms",
-   "challenge": "Only 27.9% of young people in Benin complete lower secondary school.",
+   "challenge": "In 2019, only 44.2% of children in Benin could read a simple text by the end of primary school.",
    "advises": "Benin should invite its cotton and cashew companies to co-finance lower secondary schools in the farming regions they buy from, so the children of every grower stay in school.",
    "source": {
-    "label": "World Bank, 2022",
-    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BJ"
+    "label": "World Bank, 2019",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BJ"
    },
    "url": "https://perfectnations.com/blueprints/benin/"
   },
@@ -6540,11 +6540,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Lithium for Livelihoods",
-   "challenge": "44.7% of people in Bolivia live below the national poverty line.",
+   "challenge": "4.9% of people in Bolivia live on less than US$4.20 a day.",
    "advises": "Bolivia should require the companies that develop its lithium to buy from local firms, train local workers and co-finance small businesses in the communities of the salt flats, so the metal of the future builds livelihoods today.",
    "source": {
-    "label": "World Bank, 2025",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BO"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=BO"
    },
    "url": "https://perfectnations.com/blueprints/bolivia/"
   },
@@ -6574,7 +6574,7 @@
    "standard": "Education",
    "finance": "Private investors",
    "title": "The Stay-in-School Bond",
-   "challenge": "Only 88.5% of young people in Bolivia complete lower secondary school.",
+   "challenge": "Only 89.2% of young people in Bolivia complete lower secondary school.",
    "advises": "Bolivia should invite impact investors into an education outcomes bond that finances transport, meals and tutors, with returns linked to more young people completing school, so no one leaves too early.",
    "source": {
     "label": "World Bank, 2024",
@@ -6625,11 +6625,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "The Diaspora Supply Chain",
-   "challenge": "16.9% of people in Bosnia and Herzegovina live below the national poverty line.",
+   "challenge": "11.7% of people in Bosnia and Herzegovina live on less than US$8.30 a day.",
    "advises": "Bosnia and Herzegovina should invite its exporters and the companies of its diaspora to buy from small local suppliers with supplier finance and training, so their orders create work in every town.",
    "source": {
-    "label": "World Bank, 2015",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BA"
+    "label": "World Bank, 2021",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BA"
    },
    "url": "https://perfectnations.com/blueprints/bosnia-and-herzegovina/"
   },
@@ -6778,11 +6778,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Regional Jobs Fund",
-   "challenge": "21.2% of people in Bulgaria live below the national poverty line.",
+   "challenge": "4.4% of people in Bulgaria live on less than US$8.30 a day.",
    "advises": "Bulgaria should invite private investors into a fund for small firms and social enterprises in its poorest regions, so the families below the poverty line find work close to home.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BG"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BG"
    },
    "url": "https://perfectnations.com/blueprints/bulgaria/"
   },
@@ -7135,10 +7135,10 @@
    "standard": "Education",
    "finance": "Corporate partners",
    "title": "Timber and Gold for Schools",
-   "challenge": "Only 8.9% of young people in the Central African Republic complete lower secondary school in 2016.",
+   "challenge": "In 2017, only 11.3% of young people in the Central African Republic completed lower secondary school.",
    "advises": "The Central African Republic should ask the mining and forestry companies that operate in its regions to co-finance secondary schools and teachers in the communities around their sites, so young people stay in school close to home.",
    "source": {
-    "label": "World Bank, 2016",
+    "label": "World Bank, 2017",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CF"
    },
    "url": "https://perfectnations.com/blueprints/central-african-republic/"
@@ -7254,11 +7254,11 @@
    "standard": "Shelter",
    "finance": "Corporate partners",
    "title": "From Camps to Homes",
-   "challenge": "7.3% of city dwellers in Chile live in slums.",
+   "challenge": "Not every home in Chile has safe sanitation: 95.1% of people use safely managed sanitation, and 7.3% of city dwellers live in slums.",
    "advises": "Chile should invite its mining companies to co-finance housing, water and sanitation for the families in the informal camps of the mining regions, so the wealth of copper builds secure homes.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CL"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=CL"
    },
    "url": "https://perfectnations.com/blueprints/chile/"
   },
@@ -7424,11 +7424,11 @@
    "standard": "Education",
    "finance": "Corporate partners",
    "title": "The Medical Device Diploma",
-   "challenge": "Only 61.4% of young people in Costa Rica complete lower secondary school.",
+   "challenge": "In 2019, only 66% of children in Costa Rica could read a simple text by the end of primary school.",
    "advises": "Costa Rica should invite its medical device and technology companies to co-finance technical schools and apprenticeships that keep young people in school to the end, so every student has a path to a skilled job.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=CR"
+    "label": "World Bank, 2019",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CR"
    },
    "url": "https://perfectnations.com/blueprints/costa-rica/"
   },
@@ -7458,11 +7458,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Green Enterprise Fund",
-   "challenge": "17.1% of people in Costa Rica live below the national poverty line.",
+   "challenge": "9.7% of people in Costa Rica live on less than US$8.30 a day.",
    "advises": "Costa Rica should invite impact investors into a fund for small firms in ecotourism, farming and services outside the Central Valley, so the families below the line find work close to home.",
    "source": {
     "label": "World Bank, 2025",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CR"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CR"
    },
    "url": "https://perfectnations.com/blueprints/costa-rica/"
   },
@@ -7492,11 +7492,11 @@
    "standard": "Energy",
    "finance": "Corporate partners",
    "title": "Cocoa Villages, Clean Kitchens",
-   "challenge": "People in Côte d’Ivoire use about 315 kWh of electricity a year, against the Living Line of 1,000 kWh, and 48% cook with clean fuels.",
+   "challenge": "Only 48% of people in Côte d’Ivoire cook with clean fuels and technology.",
    "advises": "Côte d’Ivoire should invite its cocoa companies to finance solar power and clean cooking in the villages they buy from, earning carbon credits as smoke leaves the kitchen, so the families who grow cocoa live with light and clean air.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CI"
    },
    "url": "https://perfectnations.com/blueprints/cote-divoire/"
   },
@@ -7543,11 +7543,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Year-Round Work",
-   "challenge": "20.3% of people in Croatia live below the national poverty line.",
+   "challenge": "2% of people in Croatia live on less than US$8.30 a day.",
    "advises": "Croatia should invite its hotel and tourism companies to create year-round jobs and training for the families below the poverty line, with off-season work in maintenance, food and services, so a summer job becomes a living.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HR"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=HR"
    },
    "url": "https://perfectnations.com/blueprints/croatia/"
   },
@@ -7645,11 +7645,11 @@
    "standard": "Livelihood",
    "finance": "Development banks",
    "title": "The Island Jobs Plan",
-   "challenge": "13.9% of people in Cyprus live below the national poverty line.",
+   "challenge": "0.1% of people in Cyprus live on less than US$8.30 a day.",
    "advises": "Cyprus should finance training, childcare and small-business loans for the families below the poverty line with the Council of Europe Development Bank and the European Investment Bank, so work reaches those who need it most.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CY"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CY"
    },
    "url": "https://perfectnations.com/blueprints/cyprus/"
   },
@@ -7696,11 +7696,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Fresh Start Bond",
-   "challenge": "10.2% of people in Czechia live below the national poverty line.",
+   "challenge": "0.8% of people in Czechia live on less than US$8.30 a day.",
    "advises": "Czechia should invite private investors into a social impact bond that finances debt advice, training and work for the families trapped below the poverty line, with returns linked to the families who recover.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CZ"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CZ"
    },
    "url": "https://perfectnations.com/blueprints/czechia/"
   },
@@ -7951,7 +7951,7 @@
    "standard": "Water",
    "finance": "Corporate partners",
    "title": "Cobalt to Clean Water",
-   "challenge": "Only 12% of people in DR Congo use safely managed drinking water.",
+   "challenge": "Only 11.9% of people in DR Congo use safely managed drinking water.",
    "advises": "DR Congo should ask its cobalt and copper miners to co-finance water networks for the towns of the Copperbelt, under long-term stewardship contracts, so the metal that powers the world’s batteries brings safe water to every home around the mines.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -7968,7 +7968,7 @@
    "standard": "Shelter",
    "finance": "Private investors",
    "title": "The Kinshasa Homes Fund",
-   "challenge": "Only 13% of people in DR Congo use safely managed sanitation, and 78% of city dwellers live in slums.",
+   "challenge": "Only 13.1% of people in DR Congo use safely managed sanitation, and 78.4% of city dwellers live in slums.",
    "advises": "DR Congo should invite private developers and investors into a housing and sanitation fund for Kinshasa and its growing cities, with plots, titles and safe toilets, so families move from slums into secure homes.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -8053,11 +8053,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Upper Egypt Jobs Fund",
-   "challenge": "33.5% of people in Egypt live below the national poverty line.",
+   "challenge": "7.1% of people in Egypt live on less than US$4.20 a day.",
    "advises": "Egypt should invite private equity and impact investors into a fund for the small firms of Upper Egypt, with a first-loss guarantee from its own banks, so workshops, farms and solar installers can borrow, grow and hire where work is needed most.",
    "source": {
-    "label": "National statistics, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=EG"
+    "label": "World Bank, 2021",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=EG"
    },
    "url": "https://perfectnations.com/blueprints/egypt/"
   },
@@ -8223,7 +8223,7 @@
    "standard": "Water",
    "finance": "Private investors",
    "title": "Rain Caught in the Highlands",
-   "challenge": "Only 51.9% of people in Eritrea have basic drinking water, and safely managed water is not yet measured.",
+   "challenge": "Only 51.8% of people in Eritrea have basic drinking water in 2016, and safely managed water is not yet measured.",
    "advises": "Eritrea should invite private investors and water operators to finance small dams, solar-powered boreholes and town networks under performance contracts, so safe water reaches every family.",
    "source": {
     "label": "WHO/UNICEF, 2016",
@@ -8461,11 +8461,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Finnish Work Bond",
-   "challenge": "12.2% of people in Finland live below the national poverty line.",
+   "challenge": "0.4% of people in Finland live on less than US$8.30 a day.",
    "advises": "Finland should invite private investors into outcomes bonds that finance training and jobs for the long-term unemployed, with returns linked to the people who find lasting work, so every family stands above the poverty line.",
    "source": {
-    "label": "World Bank, 2022",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=FI"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=FI"
    },
    "url": "https://perfectnations.com/blueprints/finland/"
   },
@@ -8614,11 +8614,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "The River Harvest",
-   "challenge": "53.4% of people in the Gambia live below the national poverty line.",
+   "challenge": "22% of people in the Gambia live on less than US$3.00 a day.",
    "advises": "The Gambia should invite its food processors, exporters and hotels into contracts with the farmers and fishers along the river, buying cashew, groundnuts, fish and vegetables at fair prices, so families climb above the poverty line.",
    "source": {
     "label": "World Bank, 2020",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GM"
+    "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GM"
    },
    "url": "https://perfectnations.com/blueprints/gambia/"
   },
@@ -8699,11 +8699,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Apprentices for the Mittelstand",
-   "challenge": "14.8% of people in Germany live below the national poverty line.",
+   "challenge": "1.6% of people in Germany live on less than US$8.30 a day.",
    "advises": "Germany should invite private investors into a fund that finances apprenticeships in small and medium firms for young people and newcomers, with returns from the firms that hire them, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=DE"
+    "label": "World Bank, 2022",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=DE"
    },
    "url": "https://perfectnations.com/blueprints/germany/"
   },
@@ -8903,11 +8903,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Remittances Into Enterprise",
-   "challenge": "56% of people in Guatemala live below the national poverty line.",
+   "challenge": "47.3% of people in Guatemala live on less than US$8.30 a day.",
    "advises": "Guatemala should invite private investors and its diaspora into a fund that turns remittances into savings and credit for small farms and family businesses, so families climb above the poverty line.",
    "source": {
     "label": "World Bank, 2023",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=GT"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=GT"
    },
    "url": "https://perfectnations.com/blueprints/guatemala/"
   },
@@ -9158,11 +9158,11 @@
    "standard": "Livelihood",
    "finance": "Development banks",
    "title": "Credit for the Coffee Hills",
-   "challenge": "60.1% of people in Honduras live below the national poverty line.",
+   "challenge": "23.5% of people in Honduras live on less than US$4.20 a day.",
    "advises": "Honduras should finance credit for small farms and family businesses with the Central American Bank for Economic Integration and the Inter-American Development Bank, through local banks and cooperatives, so families climb above the poverty line.",
    "source": {
-    "label": "World Bank, 2025",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HN"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=HN"
    },
    "url": "https://perfectnations.com/blueprints/honduras/"
   },
@@ -9226,11 +9226,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Factory Skills for Every County",
-   "challenge": "12.1% of people in Hungary live below the national poverty line.",
+   "challenge": "In 2017, 4.9% of people in Hungary lived on less than US$8.30 a day.",
    "advises": "Hungary should invite its car makers, manufacturers and banks into training and hiring partnerships in the counties where work is scarcest, so families stand above the poverty line through skilled jobs.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=HU"
+    "label": "World Bank, 2017",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=HU"
    },
    "url": "https://perfectnations.com/blueprints/hungary/"
   },
@@ -9277,11 +9277,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Geothermal Enterprise Fund",
-   "challenge": "8.8% of people in Iceland live below the national poverty line.",
+   "challenge": "In 2019, 0.4% of people in Iceland lived on less than US$8.30 a day.",
    "advises": "Iceland should invite its pension funds and private investors into a fund for new enterprises built on its geothermal power and its fisheries, from greenhouses to food processing, so every family has work above the poverty line.",
    "source": {
-    "label": "World Bank, 2017",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IS"
+    "label": "World Bank, 2019",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IS"
    },
    "url": "https://perfectnations.com/blueprints/iceland/"
   },
@@ -9311,7 +9311,7 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "From Every Toilet to Treatment",
-   "challenge": "Only 63% of people in India use safely managed sanitation.",
+   "challenge": "Only 62.8% of people in India use safely managed sanitation, and 5.4% of city dwellers live in slums.",
    "advises": "India should finance sewerage and faecal sludge treatment for its towns with the Asian Development Bank, the Asian Infrastructure Investment Bank and the World Bank, so every toilet built connects to safe treatment.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -9345,7 +9345,7 @@
    "standard": "Water",
    "finance": "Private investors",
    "title": "Sun-Powered Taps",
-   "challenge": "Only 76% of people in India use safely managed drinking water.",
+   "challenge": "Only 76.4% of people in India use safely managed drinking water.",
    "advises": "India should invite private investors into green bonds that finance solar-powered water treatment and piped supply for its villages and towns, building on the country’s green bond market, so every tap runs safe.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -9532,11 +9532,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Skills Where the Jobs Are",
-   "challenge": "14% of people in Ireland live below the national poverty line.",
+   "challenge": "0.3% of people in Ireland live on less than US$8.30 a day.",
    "advises": "Ireland should invite its technology, pharmaceutical and food companies into training and hiring partnerships with the towns where work is scarcest, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IE"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IE"
    },
    "url": "https://perfectnations.com/blueprints/ireland/"
   },
@@ -9617,11 +9617,11 @@
    "standard": "Livelihood",
    "finance": "Development banks",
    "title": "Credit for the Mezzogiorno",
-   "challenge": "20.1% of people in Italy live below the national poverty line.",
+   "challenge": "1.9% of people in Italy live on less than US$8.30 a day.",
    "advises": "Italy should finance small businesses and training in its southern regions with the European Investment Bank and the Council of Europe Development Bank, through local banks, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=IT"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=IT"
    },
    "url": "https://perfectnations.com/blueprints/italy/"
   },
@@ -9804,11 +9804,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Phosphate, Potash and Jobs",
-   "challenge": "15.7% of people in Jordan live below the national poverty line.",
+   "challenge": "In 2010, 15.3% of people in Jordan lived on less than US$8.30 a day.",
    "advises": "Jordan should invite its phosphate, potash and technology companies into hiring and training partnerships for young people and women in the governorates, so every family earns above the poverty line.",
    "source": {
-    "label": "National statistics, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=JO"
+    "label": "World Bank, 2010",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=JO"
    },
    "url": "https://perfectnations.com/blueprints/jordan/"
   },
@@ -9855,7 +9855,7 @@
    "standard": "Water",
    "finance": "Private investors",
    "title": "The Village Water Concession",
-   "challenge": "Kazakhstan still falls short of safe water for all: 91.6% use safely managed drinking water.",
+   "challenge": "Kazakhstan still falls short of safe water for all: 91.5% use safely managed drinking water.",
    "advises": "Kazakhstan should invite private investors and water operators to finance pipelines and treatment for its villages under long-term contracts, so every family drinks safe water.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -9872,10 +9872,10 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "Rift Heat for Every Home",
-   "challenge": "People in Kenya use about 252 kWh of electricity a year, against the Living Line of 1,000 kWh, and 32% cook with clean fuels.",
+   "challenge": "Only 32% of people in Kenya cook with clean fuels and technology.",
    "advises": "Kenya should finance more geothermal power from the Rift and clean cooking with electricity and gas with the African Development Bank and the World Bank, so every home has power and cooks without smoke.",
    "source": {
-    "label": "EPRA and World Bank, 2024",
+    "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=KE"
    },
    "url": "https://perfectnations.com/blueprints/kenya/"
@@ -9906,7 +9906,7 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Digital Work for Young Kenyans",
-   "challenge": "65% of people in Kenya live on less than US$4.20 a day.",
+   "challenge": "65.5% of people in Kenya live on less than US$4.20 a day.",
    "advises": "Kenya should invite private investors and its pension funds into a fund for digital skills, small businesses and young workers, so families climb above the poverty line.",
    "source": {
     "label": "World Bank, 2022",
@@ -9940,7 +9940,7 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "A Clean Lagoon for Tarawa",
-   "challenge": "Only 24.7% of people in Kiribati use safely managed sanitation, and 5.9% of city dwellers live in slums.",
+   "challenge": "Only 24.6% of people in Kiribati use safely managed sanitation, and 5.9% of city dwellers live in slums.",
    "advises": "Kiribati should finance sanitation and safe homes for South Tarawa and the outer islands with the Asian Development Bank and the World Bank, so every family has a safe toilet and the lagoon stays clean.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -10042,11 +10042,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Work at Home, Not Abroad",
-   "challenge": "24% of people in Kyrgyzstan live below the national poverty line.",
+   "challenge": "12.5% of people in Kyrgyzstan live on less than US$4.20 a day.",
    "advises": "Kyrgyzstan should invite its diaspora and impact investors into a fund for small firms in tourism, textiles and food processing, so families earn at home rather than abroad.",
    "source": {
-    "label": "World Bank, 2025",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KG"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=KG"
    },
    "url": "https://perfectnations.com/blueprints/kyrgyzstan/"
   },
@@ -10093,11 +10093,11 @@
    "standard": "Shelter",
    "finance": "Corporate partners",
    "title": "Homes for Vientiane",
-   "challenge": "54.8% of city dwellers in Laos live in slums.",
+   "challenge": "Only 71.4% of people in Laos use safely managed sanitation, and 54.8% of city dwellers live in slums.",
    "advises": "Laos should invite its mining, hydropower and construction companies to co-finance the upgrading of informal neighbourhoods in Vientiane and the provincial towns, with drainage, water and safe homes, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LA"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LA"
    },
    "url": "https://perfectnations.com/blueprints/laos/"
   },
@@ -10212,11 +10212,11 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "Power from the Highlands",
-   "challenge": "People in Lesotho use about 248 kWh of electricity a year, against the Living Line of 1,000 kWh, and 58% cook with clean fuels.",
+   "challenge": "Only 58% of people in Lesotho cook with clean fuels and technology.",
    "advises": "Lesotho should finance hydropower, solar plants and mini-grids for its mountain villages with the African Development Bank and the World Bank, building on the Lesotho Highlands Water Project, so every home has power.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LS"
    },
    "url": "https://perfectnations.com/blueprints/lesotho/"
   },
@@ -10688,11 +10688,11 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "Safe Homes Along the Niger",
-   "challenge": "92.5% of city dwellers in Mali live in slums.",
+   "challenge": "Only 20% of people in Mali use safely managed sanitation, and 92.5% of city dwellers live in slums.",
    "advises": "Mali should finance the upgrading of informal neighbourhoods in Bamako and the towns along the Niger with the African Development Bank, the West African Development Bank and the Islamic Development Bank, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ML"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ML"
    },
    "url": "https://perfectnations.com/blueprints/mali/"
   },
@@ -10977,11 +10977,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Nearshoring for the South",
-   "challenge": "29.6% of people in Mexico live below the national poverty line.",
+   "challenge": "21.4% of people in Mexico live on less than US$8.30 a day.",
    "advises": "Mexico should invite private investors and its pension funds into a fund for small businesses and suppliers in its southern states, so the factories moving to Mexico bring work to every region and families climb above the poverty line.",
    "source": {
-    "label": "National statistics, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MX"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MX"
    },
    "url": "https://perfectnations.com/blueprints/mexico/"
   },
@@ -11147,7 +11147,7 @@
    "standard": "Shelter",
    "finance": "Private investors",
    "title": "From Ger to Home",
-   "challenge": "Only 70% of people in Mongolia use safely managed sanitation, and 17.9% of city dwellers live in slums.",
+   "challenge": "Only 69.9% of people in Mongolia use safely managed sanitation, and 17.9% of city dwellers live in slums.",
    "advises": "Mongolia should invite private investors and housing developers to finance apartments and connected homes for families in the ger districts, with long-term mortgages, so every family has safe sanitation and a warm home.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -11198,11 +11198,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Tourism All Year",
-   "challenge": "20% of people in Montenegro live below the national poverty line.",
+   "challenge": "14.5% of people in Montenegro live on less than US$8.30 a day.",
    "advises": "Montenegro should invite its hotels and tourism companies to hire and train local workers all year, with new seasons in the mountains and on the coast, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2023",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ME"
+    "label": "World Bank, 2021",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=ME"
    },
    "url": "https://perfectnations.com/blueprints/montenegro/"
   },
@@ -11283,10 +11283,10 @@
    "standard": "Education",
    "finance": "Corporate partners",
    "title": "Gas for Schools",
-   "challenge": "26.1% of young people in Mozambique complete lower secondary school, and reading is not yet measured.",
+   "challenge": "Only 31.9% of young people in Mozambique complete lower secondary school.",
    "advises": "Mozambique should ask its gas, coal and aluminium companies to co-finance secondary schools, teachers and bursaries in the provinces where they operate, so every young person completes school.",
    "source": {
-    "label": "UNESCO, 2019",
+    "label": "World Bank, 2023",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=MZ"
    },
    "url": "https://perfectnations.com/blueprints/mozambique/"
@@ -11317,11 +11317,11 @@
    "standard": "Energy",
    "finance": "Private investors",
    "title": "Solar Villages",
-   "challenge": "People in Myanmar use about 402 kWh of electricity a year, against the Living Line of 1,000 kWh, and 46% cook with clean fuels.",
+   "challenge": "Only 46% of people in Myanmar cook with clean fuels and technology.",
    "advises": "Myanmar should invite private investors to finance solar mini-grids and home systems for its villages, recovered through small monthly charges, so every home has power and cooks cleanly.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=MM"
    },
    "url": "https://perfectnations.com/blueprints/myanmar/"
   },
@@ -11334,11 +11334,11 @@
    "standard": "Shelter",
    "finance": "Corporate partners",
    "title": "Safe Homes for Yangon",
-   "challenge": "58.3% of city dwellers in Myanmar live in slums.",
+   "challenge": "Only 60.5% of people in Myanmar use safely managed sanitation, and 58.3% of city dwellers live in slums.",
    "advises": "Myanmar should invite its construction and building materials companies to co-finance the upgrading of informal settlements in Yangon and Mandalay, with drainage, water and safe homes, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=MM"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=MM"
    },
    "url": "https://perfectnations.com/blueprints/myanmar/"
   },
@@ -11470,11 +11470,11 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "Himalayan Power in Every Kitchen",
-   "challenge": "People in Nepal use about 372 kWh of electricity a year, against the Living Line of 1,000 kWh, and 45% cook with clean fuels.",
+   "challenge": "Only 45% of people in Nepal cook with clean fuels and technology.",
    "advises": "Nepal should finance hydropower, transmission and electric cooking with the Asian Development Bank, the World Bank and the Asian Infrastructure Investment Bank, so every home has power and cooks without smoke.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=NP"
    },
    "url": "https://perfectnations.com/blueprints/nepal/"
   },
@@ -11657,11 +11657,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Nicaraguan Small Farm Fund",
-   "challenge": "24.9% of people in Nicaragua live below the national poverty line.",
+   "challenge": "In 2014, 15.7% of people in Nicaragua lived on less than US$4.20 a day.",
    "advises": "Nicaragua should invite impact investors and its diaspora into a fund for small farms and family businesses, with credit and storage, so families climb above the poverty line.",
    "source": {
-    "label": "World Bank, 2016",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NI"
+    "label": "World Bank, 2014",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=NI"
    },
    "url": "https://perfectnations.com/blueprints/nicaragua/"
   },
@@ -11861,11 +11861,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Credit for Every Town",
-   "challenge": "21.9% of people in North Macedonia live below the national poverty line.",
+   "challenge": "In 2019, 20.5% of people in North Macedonia lived on less than US$8.30 a day.",
    "advises": "North Macedonia should invite private investors into a fund for small businesses and young entrepreneurs in its smaller towns, with credit guarantees, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2023",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=MK"
+    "label": "World Bank, 2019",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=MK"
    },
    "url": "https://perfectnations.com/blueprints/north-macedonia/"
   },
@@ -11878,11 +11878,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Work for Every Family in Norway",
-   "challenge": "12.2% of people in Norway live below the national poverty line.",
+   "challenge": "0.4% of people in Norway live on less than US$8.30 a day.",
    "advises": "Norway should invite private investors and its pension funds into outcomes contracts that finance training, language courses and jobs for the families on the lowest incomes, so every household stands above the poverty line.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=NO"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=NO"
    },
    "url": "https://perfectnations.com/blueprints/norway/"
   },
@@ -12031,11 +12031,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Reefs for Livelihoods",
-   "challenge": "24.9% of people in Palau live below the national poverty line.",
+   "challenge": "No poverty survey on the international lines is published for Palau, so livelihood is not yet measured there.",
    "advises": "Palau should invite its resorts and dive operators into partnerships that hire, train and buy from Palauan families, so every family earns above the poverty line from the reefs it protects.",
    "source": {
-    "label": "World Bank, 2006",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PW"
+    "label": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SI.POV.DDAY"
    },
    "url": "https://perfectnations.com/blueprints/palau/"
   },
@@ -12116,11 +12116,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Logistics Jobs for Every Province",
-   "challenge": "21.7% of people in Panama live below the national poverty line.",
+   "challenge": "19.8% of people in Panama live on less than US$8.30 a day.",
    "advises": "Panama should invite its logistics, port and banking companies into training and hiring partnerships with the provinces where work is scarcest, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2023",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PA"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=PA"
    },
    "url": "https://perfectnations.com/blueprints/panama/"
   },
@@ -12269,11 +12269,11 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "Homes for the Hillsides of Lima",
-   "challenge": "45.1% of city dwellers in Peru live in slums.",
+   "challenge": "Only 56.5% of people in Peru use safely managed sanitation, and 45.1% of city dwellers live in slums.",
    "advises": "Peru should finance the upgrading of informal neighbourhoods on the hillsides of Lima and the other cities with the Inter-American Development Bank, CAF and the World Bank, with water, retaining walls and land titles, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PE"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=PE"
    },
    "url": "https://perfectnations.com/blueprints/peru/"
   },
@@ -12490,7 +12490,7 @@
    "standard": "Water",
    "finance": "Corporate partners",
    "title": "Every Tap Safe in Qatar",
-   "challenge": "Qatar still falls short of safe water for all: 95.4% use safely managed drinking water.",
+   "challenge": "Qatar still falls short of safe water for all: 95.3% use safely managed drinking water.",
    "advises": "Qatar should invite its utility, gas and construction companies to co-finance safe water connections for the last homes and workers’ accommodation still without them, so every resident drinks safe water.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -12592,11 +12592,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Credit for the Rural Economy",
-   "challenge": "18.4% of people in Romania live below the national poverty line.",
+   "challenge": "5.1% of people in Romania live on less than US$8.30 a day.",
    "advises": "Romania should invite private investors into a fund for small farms and rural businesses, with credit guarantees, so families in the countryside climb above the poverty line.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RO"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RO"
    },
    "url": "https://perfectnations.com/blueprints/romania/"
   },
@@ -12643,11 +12643,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Enterprise for the Regions",
-   "challenge": "7.2% of people in Russia live below the national poverty line.",
+   "challenge": "0.9% of people in Russia live on less than US$8.30 a day.",
    "advises": "Russia should invite private investors into a fund for small businesses and farms in its poorest regions, with credit guarantees, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RU"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RU"
    },
    "url": "https://perfectnations.com/blueprints/russia/"
   },
@@ -12660,10 +12660,10 @@
    "standard": "Education",
    "finance": "Development banks",
    "title": "Secondary School on Every Hill",
-   "challenge": "47.6% of young people in Rwanda complete lower secondary school, and reading is not yet measured.",
+   "challenge": "Only 48.7% of young people in Rwanda complete lower secondary school.",
    "advises": "Rwanda should finance secondary schools, teachers and school meals with the African Development Bank and the World Bank, so every young person completes lower secondary school.",
    "source": {
-    "label": "UNESCO, 2024",
+    "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=RW"
    },
    "url": "https://perfectnations.com/blueprints/rwanda/"
@@ -12932,11 +12932,11 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "Safe Homes on Two Islands",
-   "challenge": "82.4% of city dwellers in São Tomé and Príncipe live in slums.",
+   "challenge": "Only 34.7% of people in São Tomé and Príncipe use safely managed sanitation, and 82.4% of city dwellers live in slums.",
    "advises": "São Tomé and Príncipe should finance the upgrading of informal neighbourhoods with water, sanitation and safe homes with the African Development Bank and the World Bank, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ST"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=ST"
    },
    "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/"
   },
@@ -12966,11 +12966,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Fine Cocoa, Fair Livelihoods",
-   "challenge": "55.5% of people in São Tomé and Príncipe live below the national poverty line.",
+   "challenge": "In 2017, 30.5% of people in São Tomé and Príncipe lived on less than US$4.20 a day.",
    "advises": "São Tomé and Príncipe should invite its cocoa and chocolate buyers into contracts that guarantee fair prices and finance processing on the islands, so families climb above the poverty line.",
    "source": {
     "label": "World Bank, 2017",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=ST"
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=ST"
    },
    "url": "https://perfectnations.com/blueprints/sao-tome-and-principe/"
   },
@@ -13102,11 +13102,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Code and Harvest",
-   "challenge": "19.7% of people in Serbia live below the national poverty line.",
+   "challenge": "9% of people in Serbia live on less than US$8.30 a day.",
    "advises": "Serbia should invite its technology and agribusiness companies into training and hiring partnerships in its poorest districts, so every family earns above the poverty line.",
    "source": {
     "label": "World Bank, 2023",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=RS"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=RS"
    },
    "url": "https://perfectnations.com/blueprints/serbia/"
   },
@@ -13136,11 +13136,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Second Blue Bond",
-   "challenge": "25.3% of people in Seychelles live below the national poverty line.",
+   "challenge": "In 2018, 8.4% of people in Seychelles lived on less than US$8.30 a day.",
    "advises": "Seychelles should invite private investors into a second blue bond, after its first, that finances fishing, aquaculture and marine enterprises owned by Seychellois families, so every family earns above the poverty line.",
    "source": {
     "label": "World Bank, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SC"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SC"
    },
    "url": "https://perfectnations.com/blueprints/seychelles/"
   },
@@ -13289,11 +13289,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Car Makers for Every Region",
-   "challenge": "13.7% of people in Slovakia live below the national poverty line.",
+   "challenge": "4.1% of people in Slovakia live on less than US$8.30 a day.",
    "advises": "Slovakia should invite its car makers and their suppliers into training and hiring partnerships in the districts where work is scarcest, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2021",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SK"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SK"
    },
    "url": "https://perfectnations.com/blueprints/slovakia/"
   },
@@ -13323,11 +13323,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Work for Older Slovenians",
-   "challenge": "12.7% of people in Slovenia live below the national poverty line.",
+   "challenge": "0.1% of people in Slovenia live on less than US$8.30 a day.",
    "advises": "Slovenia should invite private investors into an outcomes fund that finances training and part-time work for older people on low incomes, so every family stands above the poverty line.",
    "source": {
-    "label": "World Bank, 2022",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SI"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=SI"
    },
    "url": "https://perfectnations.com/blueprints/slovenia/"
   },
@@ -13527,11 +13527,11 @@
    "standard": "Shelter",
    "finance": "Private investors",
    "title": "From Basement to Daylight",
-   "challenge": "4.5% of city dwellers in South Korea live in slums.",
+   "challenge": "Not every home in South Korea has safe sanitation: 99.3% of people use safely managed sanitation, and 4.5% of city dwellers live in slums.",
    "advises": "South Korea should invite private investors to finance affordable homes for the families living in semi-basement and other substandard homes in its cities, so every city family lives securely.",
    "source": {
-    "label": "UN-Habitat, 2022",
-    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=KR"
+    "label": "WHO/UNICEF, 2024",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=KR"
    },
    "url": "https://perfectnations.com/blueprints/south-korea/"
   },
@@ -13714,11 +13714,11 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "Solar Power for Sudan",
-   "challenge": "People in Sudan use about 309 kWh of electricity a year, against the Living Line of 1,000 kWh, and 47% cook with clean fuels.",
+   "challenge": "Only 47% of people in Sudan cook with clean fuels and technology.",
    "advises": "Sudan should finance solar power, mini-grids and the repair of its grid with the African Development Bank and the Islamic Development Bank, so homes, hospitals and water pumps have power.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=SD"
    },
    "url": "https://perfectnations.com/blueprints/sudan/"
   },
@@ -13952,11 +13952,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "The Return and Rebuild Fund",
-   "challenge": "35.2% of people in Syria live below the national poverty line.",
+   "challenge": "18% of people in Syria live on less than US$3.00 a day.",
    "advises": "Syria should invite its diaspora and impact investors into a fund for small businesses, farms and workshops, so families climb above the poverty line as they rebuild.",
    "source": {
-    "label": "World Bank, 2006",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SY"
+    "label": "World Bank, 2022",
+    "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SY"
    },
    "url": "https://perfectnations.com/blueprints/syria/"
   },
@@ -14003,11 +14003,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Remittances for Mountain Enterprise",
-   "challenge": "19.8% of people in Tajikistan live below the national poverty line.",
+   "challenge": "16.9% of people in Tajikistan live on less than US$4.20 a day.",
    "advises": "Tajikistan should invite private investors and its workers abroad into a fund that turns savings sent home into businesses in farming, crafts and tourism, so families earn above the poverty line at home.",
    "source": {
     "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TJ"
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=TJ"
    },
    "url": "https://perfectnations.com/blueprints/tajikistan/"
   },
@@ -14224,7 +14224,7 @@
    "standard": "Shelter",
    "finance": "Development banks",
    "title": "Safe Sanitation for Tongatapu",
-   "challenge": "Only 31.3% of people in Tonga use safely managed sanitation.",
+   "challenge": "Only 31.2% of people in Tonga use safely managed sanitation.",
    "advises": "Tonga should finance modern septic systems and small treatment plants for the villages of Tongatapu and the outer islands with the World Bank and the Asian Development Bank, so every family has safe sanitation and the groundwater stays clean.",
    "source": {
     "label": "WHO/UNICEF, 2024",
@@ -14241,11 +14241,11 @@
    "standard": "Energy",
    "finance": "Private investors",
    "title": "Solar for the Kingdom of Tonga",
-   "challenge": "People in Tonga use about 672 kWh of electricity a year, against the Living Line of 1,000 kWh, and 91% cook with clean fuels.",
+   "challenge": "Not every home in Tonga cooks cleanly: 91% of people cook with clean fuels and technology.",
    "advises": "Tonga should invite private investors to finance solar power and batteries for every island, so every home has power and less fuel is imported.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=TO"
    },
    "url": "https://perfectnations.com/blueprints/tonga/"
   },
@@ -14411,11 +14411,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Work for Every Family in Türkiye",
-   "challenge": "13% of people in Türkiye live below the national poverty line.",
+   "challenge": "4.1% of people in Türkiye live on less than US$8.30 a day.",
    "advises": "Türkiye should invite its manufacturers, textile and food companies into training and hiring partnerships with the provinces where work is scarcest, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TR"
+    "label": "World Bank, 2023",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=TR"
    },
    "url": "https://perfectnations.com/blueprints/turkiye/"
   },
@@ -14581,11 +14581,11 @@
    "standard": "Livelihood",
    "finance": "Private investors",
    "title": "Enterprise for Recovery",
-   "challenge": "23.2% of people in Ukraine live below the national poverty line.",
+   "challenge": "11.3% of people in Ukraine live on less than US$8.30 a day.",
    "advises": "Ukraine should invite private investors into a fund for small businesses and farms, with war-risk guarantees, so families climb above the poverty line as the country rebuilds.",
    "source": {
-    "label": "National statistics, 2020",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UA"
+    "label": "World Bank, 2020",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=UA"
    },
    "url": "https://perfectnations.com/blueprints/ukraine/"
   },
@@ -14768,11 +14768,11 @@
    "standard": "Livelihood",
    "finance": "Development banks",
    "title": "Credit for Every Uruguayan Family Business",
-   "challenge": "17.3% of people in Uruguay live below the national poverty line.",
+   "challenge": "5.9% of people in Uruguay live on less than US$8.30 a day.",
    "advises": "Uruguay should finance credit for small and family businesses through local banks with the Inter-American Development Bank and CAF, so every family earns above the poverty line.",
    "source": {
     "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=UY"
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=UY"
    },
    "url": "https://perfectnations.com/blueprints/uruguay/"
   },
@@ -14836,11 +14836,11 @@
    "standard": "Food",
    "finance": "Private investors",
    "title": "Orchards of the Fergana Valley",
-   "challenge": "24.4% of people in Uzbekistan are moderately or severely food insecure.",
+   "challenge": "Fewer than 2.5% of people in Uzbekistan are undernourished, and food insecurity is not yet measured.",
    "advises": "Uzbekistan should invite private investors into a fund for orchards, greenhouses, drip irrigation and cold storage, so every household eats well all year.",
    "source": {
-    "label": "FAO, 2023",
-    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=UZ"
+    "label": "FAO, 2024",
+    "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=UZ"
    },
    "url": "https://perfectnations.com/blueprints/uzbekistan/"
   },
@@ -14921,11 +14921,11 @@
    "standard": "Livelihood",
    "finance": "Corporate partners",
    "title": "Work for Every Venezuelan Family",
-   "challenge": "33.1% of people in Venezuela live below the national poverty line.",
+   "challenge": "In 2006, 16.4% of people in Venezuela lived on less than US$4.20 a day.",
    "advises": "Venezuela should invite its oil, food and telecom companies into training and hiring partnerships, with credit for small suppliers, so every family earns above the poverty line.",
    "source": {
-    "label": "World Bank, 2015",
-    "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=VE"
+    "label": "World Bank, 2006",
+    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=VE"
    },
    "url": "https://perfectnations.com/blueprints/venezuela/"
   },
@@ -15023,11 +15023,11 @@
    "standard": "Energy",
    "finance": "Development banks",
    "title": "Solar Power for Yemen",
-   "challenge": "People in Yemen use about 129 kWh of electricity a year, against the Living Line of 1,000 kWh, and 47% cook with clean fuels.",
+   "challenge": "Only 47% of people in Yemen cook with clean fuels and technology.",
    "advises": "Yemen should finance solar power for homes, hospitals and water pumps with the Islamic Development Bank and the World Bank, so every family has power.",
    "source": {
-    "label": "Ember, 2024",
-    "url": "https://ember-energy.org/data/yearly-electricity-data/"
+    "label": "World Bank, 2024",
+    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=YE"
    },
    "url": "https://perfectnations.com/blueprints/yemen/"
   },

@@ -567,16 +567,16 @@
   },
   {
    "name": "Shelter",
-   "value": 45.2,
-   "display": "45.2%",
-   "note": "City dwellers outside slums; 54.8% live in slums",
-   "source": "UN-Habitat, 2022",
-   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LA"
+   "value": 71.4,
+   "display": "71.4%",
+   "note": "Safely managed sanitation; 54.8% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=LA"
   },
   {
    "name": "Energy",
    "value": 10.0,
-   "display": "10%",
+   "display": "10.0%",
    "note": "10% cook with clean fuels and technology; 96.5% have electricity",
    "source": "World Bank, 2024",
    "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LA"
@@ -584,7 +584,7 @@
   {
    "name": "Education",
    "value": 2.3,
-   "display": "2.3",
+   "display": "2.3%",
    "note": "2.3% of children read a simple text by the end of primary school; 2019, dated",
    "source": "World Bank, 2019",
    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=LA"

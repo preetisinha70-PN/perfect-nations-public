@@ -731,7 +731,7 @@
     {
       "name": "Food",
       "value": 72.0,
-      "display": "72%",
+      "display": "72.0%",
       "note": "Not food insecure; 28% are moderately or severely food insecure",
       "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CO"
@@ -755,7 +755,7 @@
     {
       "name": "Energy",
       "value": 93.0,
-      "display": "93",
+      "display": "93.0%",
       "note": "93% cook with clean fuels and technology",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=CO"
@@ -763,7 +763,7 @@
     {
       "name": "Education",
       "value": 48.6,
-      "display": "48.6",
+      "display": "48.6%",
       "note": "48.6% of children read a simple text by the end of primary school; 2019, dated",
       "source": "World Bank, 2019",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CO"
@@ -779,7 +779,7 @@
     {
       "name": "Livelihoods",
       "value": 63.0,
-      "display": "63%",
+      "display": "63.0%",
       "note": "Above US$8.30 a day; 37% live below it",
       "source": "World Bank, 2024",
       "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=CO"

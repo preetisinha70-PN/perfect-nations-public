@@ -1083,7 +1083,7 @@
         "figure": "99.9%",
         "money": false,
         "label": "Of people with electricity, 2024",
-        "text": "About 1,400 kWh a person a year, above the 1,000 kWh that Perfect Capita sets for every citizen.",
+        "text": "About 1,400 kWh a person a year, above the 1,000 kWh a decent life needs.",
         "alt": "Transmission lines across Indian farmland",
         "images": [
           "https://perfectnations.com/wp-content/uploads/2026/10/The-Grid-India-768x560.png"
@@ -1254,50 +1254,50 @@
     ]
   },
   "coverage": {
-    "score": 44.0,
+    "score": 43.9,
     "set_by": "Education",
-    "gap": "56%",
+    "gap": "56.1%",
     "gap_text": "Of Indian children could not read a simple text by the end of primary school in 2017. Education is the standard furthest from reach.",
     "perfect_capita": "To set"
   },
   "guarantees": [
     {
       "name": "Food",
-      "value": 88.0,
-      "display": "88%",
-      "note": "Lenient measure: 12% are undernourished; food insecurity experience is not published",
-      "source": "FAO, 2023",
+      "value": 90.2,
+      "display": "90.2%",
+      "note": "Lenient measure: 9.8% are undernourished; food insecurity experience is not published",
+      "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=IN"
     },
     {
       "name": "Water",
-      "value": 76.0,
-      "display": "76%",
+      "value": 76.4,
+      "display": "76.4%",
       "note": "Safely managed drinking water",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=IN"
     },
     {
       "name": "Shelter",
-      "value": 63.0,
-      "display": "63%",
-      "note": "Safely managed sanitation",
+      "value": 62.8,
+      "display": "62.8%",
+      "note": "Safely managed sanitation; 5.4% of city dwellers live in slums",
       "source": "WHO/UNICEF, 2024",
       "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=IN"
     },
     {
       "name": "Energy",
       "value": 81.0,
-      "display": "81",
+      "display": "81.0%",
       "note": "81% cook cleanly; about 1,400 kWh a person a year",
       "source": "World Bank and CEA, 2024",
       "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=IN"
     },
     {
       "name": "Education",
-      "value": 44.0,
-      "display": "44",
-      "note": "44% of children read a simple text by the end of primary school; dated",
+      "value": 43.9,
+      "display": "43.9%",
+      "note": "43.9% of children read a simple text by the end of primary school; 2017, dated",
       "source": "World Bank, 2017",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=IN"
     },
@@ -1311,9 +1311,9 @@
     },
     {
       "name": "Livelihoods",
-      "value": 84.0,
-      "display": "84%",
-      "note": "Above US$4.20 a day; 16% live below it",
+      "value": 83.9,
+      "display": "83.9%",
+      "note": "Above US$4.20 a day; 16.1% live below it",
       "source": "World Bank, 2023",
       "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=IN"
     }
@@ -1445,7 +1445,7 @@
     "about": "The India Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The India Blueprint · In brief",
     "heading": "Power for almost everyone. Education still out of reach.",
-    "text": "India finances its development at home and with partners: the World Bank approved US$1 billion in 2020, its largest ever health sector support to India, and US$1.5 billion for low-carbon energy in 2024, while India issued its first sovereign green bonds, two tranches of ₹8,000 crore, in 2023. Of the BASE standards, 99.9% of people have electricity and 81% cook cleanly (2024); 76% have safely managed drinking water and 63% safely managed sanitation (2024); 84% live above US$4.20 a day (2023). Education is furthest from reach: only 44% of children read a simple text by the end of primary school (2017). The Blueprint: finance built on India’s sun, grid and green bond market can make every child a reader.",
+    "text": "India finances its development at home and with partners: the World Bank approved US$1 billion in 2020, its largest ever health sector support to India, and US$1.5 billion for low-carbon energy in 2024, while India issued its first sovereign green bonds, two tranches of ₹8,000 crore, in 2023. Of the BASE standards, 99.9% of people have electricity and 81% cook cleanly (2024); 76.4% have safely managed drinking water and 62.8% safely managed sanitation (2024); 83.9% live above US$4.20 a day (2023). Education is furthest from reach: only 43.9% of children read a simple text by the end of primary school (2017). The Blueprint: finance built on India’s sun, grid and green bond market can make every child a reader.",
     "link": {
       "text": "The Data Room for India",
       "url": "https://perfectnations.com/blueprints/india/#bp-dataroom"

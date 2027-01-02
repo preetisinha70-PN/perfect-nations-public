@@ -573,16 +573,16 @@
     },
     {
       "name": "Energy",
-      "value": 24.8,
-      "display": "24.8",
-      "note": "About 248 kWh of electricity a person a year, against the Living Line of 1,000; 58% cook with clean fuels (2024)",
-      "source": "Ember, 2024",
-      "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      "value": 58.0,
+      "display": "58.0%",
+      "note": "58% cook with clean fuels and technology",
+      "source": "World Bank, 2024",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=LS"
     },
     {
       "name": "Education",
       "value": 3.1,
-      "display": "3.1",
+      "display": "3.1%",
       "note": "3.1% of children read a simple text by the end of primary school; 2016, dated",
       "source": "World Bank, 2016",
       "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=LS"
