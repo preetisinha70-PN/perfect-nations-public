@@ -1,12 +1,36 @@
 {
  "page": "ticker",
  "updated": "2027-01-01",
- "edition": "7 am",
+ "edition": "7 pm",
  "count": {
-  "deals": 518,
+  "deals": 530,
   "nations": 185
  },
  "items": [
+  {
+   "date": "2027-01-01",
+   "nation": "India",
+   "slug": "india",
+   "figure": "US$200m",
+   "line": "Wider district roads in Bihar",
+   "signal": "",
+   "type": "Development bank loan",
+   "title": "Additional Financing for Enhancing Connectivity and Sustainability in Bihar Roads Project",
+   "source": "Asian Development Bank",
+   "url": "https://www.adb.org/projects/58113-001/main"
+  },
+  {
+   "date": "2027-01-01",
+   "nation": "Africa",
+   "slug": "",
+   "figure": "US$6.14m",
+   "line": "Youth-owned climate businesses",
+   "signal": "",
+   "type": "Development bank grant",
+   "title": "African Development Bank Group approves $6.14 million to scale youth-owned climate adaptation businesses across Africa",
+   "source": "African Development Bank",
+   "url": "https://www.afdb.org/en/news-and-events/african-development-bank-group-approves-614-99723"
+  },
   {
    "date": "2026-12-31",
    "nation": "Syria",
@@ -126,30 +150,6 @@
    "title": "REC Energy Infrastructure Project",
    "source": "New Development Bank",
    "url": "https://www.ndb.int/project/rec-energy-infrastructure-project/"
-  },
-  {
-   "date": "2026-12-28",
-   "nation": "Türkiye",
-   "slug": "turkiye",
-   "figure": "US$100m",
-   "line": "Leasing for cleaner energy and transport",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "AIIB Invests USD100 Million in Two Financial Leasing Services to Support Clean Energy and Mobility in Türkiye",
-   "source": "AIIB",
-   "url": "https://www.aiib.org/en/news-events/news/2026/aiib-invests-usd100-million-two-financial-leasing-services-support-clean-energy-mobility-in-turkiye.html"
-  },
-  {
-   "date": "2026-12-27",
-   "nation": "Egypt",
-   "slug": "egypt",
-   "figure": "EGP 1.1bn",
-   "line": "Saudi grant for small businesses",
-   "signal": "",
-   "type": "Development bank grant",
-   "title": "SFD Signs EGP1.1 Billion Financing Agreements to Support Micro, Small, and Medium Enterprises in Egypt",
-   "source": "Saudi Press Agency",
-   "url": "https://www.spa.gov.sa/en/N2766085"
   }
  ]
 }
