@@ -812,11 +812,11 @@
   "guarantees": [
     {
       "name": "Food",
-      "value": 90.0,
-      "display": "90%+",
-      "note": "Fewer than one in ten moderately or severely food insecure, 2024",
-      "source": "FAO, via IFZ, 2025",
-      "url": "https://ifz.org.br/brazil-off-the-hunger-map-again-what-this-teaches-us/"
+      "value": 90.4,
+      "display": "90.4%",
+      "note": "Not food insecure; 9.6% are moderately or severely food insecure",
+      "source": "FAO, 2024",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BR"
     },
     {
       "name": "Water",

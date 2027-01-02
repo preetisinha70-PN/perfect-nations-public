@@ -388,17 +388,17 @@
   },
   "coverage": {
     "set_by": "Food",
-    "gap": "13.8%",
+    "gap": "15.1%",
     "gap_text": "Of Australians are moderately or severely food insecure.",
     "perfect_capita": "To set"
   },
   "guarantees": [
     {
       "name": "Food",
-      "value": 86.2,
-      "display": "86.2%",
-      "note": "Not food insecure; 13.8% are moderately or severely food insecure",
-      "source": "FAO, 2023",
+      "value": 84.9,
+      "display": "84.9%",
+      "note": "Not food insecure; 15.1% are moderately or severely food insecure",
+      "source": "FAO, 2024",
       "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AU"
     },
     {
@@ -532,7 +532,7 @@
     "about": "The Australia Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Australia Blueprint · In brief",
     "heading": "Strong capital markets. Food still out of reach.",
-    "text": "Australia finances its transition and its housing through its own markets and agencies: A$7 billion in its first Green Treasury Bond in June 2024, a second of A$7.5 billion in May 2026 that drew orders of A$24 billion, and A$9.3 billion over five years for social housing and homelessness. Everyone has basic drinking water and electricity, 95.8% have safely managed sanitation and, when last measured in 2020, 98.5% lived above US$8.30 a day. Food is furthest from reach: 13.8% of Australians are moderately or severely food insecure, so food stands at 86.2%. The Blueprint: bring the discipline of its green bonds to food, financed against Australia’s own farmland and water, so that every household can afford a healthy diet.",
+    "text": "Australia finances its transition and its housing through its own markets and agencies: A$7 billion in its first Green Treasury Bond in June 2024, a second of A$7.5 billion in May 2026 that drew orders of A$24 billion, and A$9.3 billion over five years for social housing and homelessness. Everyone has basic drinking water and electricity, 95.8% have safely managed sanitation and, when last measured in 2020, 98.5% lived above US$8.30 a day. Food is furthest from reach: 15.1% of Australians are moderately or severely food insecure, so food stands at 84.9%. The Blueprint: bring the discipline of its green bonds to food, financed against Australia’s own farmland and water, so that every household can afford a healthy diet.",
     "link": {
       "text": "The Data Room for Australia",
       "url": "https://perfectnations.com/blueprints/australia/#bp-dataroom"
@@ -551,7 +551,7 @@
         "url": "https://www.pm.gov.au/media/delivering-more-homes-australia"
       },
       {
-        "text": "FAO, 2023 (food insecurity)",
+        "text": "FAO, 2024 (food insecurity)",
         "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=AU"
       }
     ],
