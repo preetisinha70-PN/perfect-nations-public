@@ -167,5 +167,12 @@
    "url": "https://www.who.int/nepal/news/detail/24-12-2026-building-a-healthier-nepal--reflecting-on-a-year-of-progress-with-who-and-partners"
   }
  ],
- "sdg": "SDG 3"
+ "sdg": "SDG 3",
+ "none": {
+  "default": {
+   "text": "WHO publishes no service coverage index.",
+   "source": "WHO",
+   "url": "https://data.who.int/indicators/i/3805B1E/9A706FD"
+  }
+ }
 }

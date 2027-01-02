@@ -137,18 +137,27 @@
   }
  ],
  "ncol": "Safe water at home",
- "nsub": "Share of people with safe drinking water at home, from each nation’s blueprint. The two WHO/UNICEF measures are listed apart: safely managed where it is published, basic where only that is.",
+ "nsub": "Share of people with safely managed drinking water at home, and share with at least basic drinking water (WHO and UNICEF, through the World Bank).",
  "nnote": "The order shows how many people have safe water at home. It does not show how reliable or affordable the supply is. The national records behind the figures differ. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "safe",
    "label": "Safely managed",
-   "match": "^(?!basic)"
+   "match": "(?!)",
+   "wb": "SH.H2O.SMDW.ZS",
+   "extra": {
+    "nicaragua": {
+     "value": 56,
+     "source": "UN-Water, 2020",
+     "url": "https://www.sdg6data.org/en/country-or-area/nicaragua"
+    }
+   }
   },
   {
    "key": "basic",
    "label": "Basic",
-   "match": "^basic"
+   "match": "(?!)",
+   "wb": "SH.H2O.BASW.ZS"
   }
  ],
  "sdg": "SDG 6",
@@ -159,5 +168,12 @@
    "source": "WHO",
    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/4818"
   }
- ]
+ ],
+ "none": {
+  "default": {
+   "text": "WHO and UNICEF publish no drinking water figure.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS"
+  }
+ }
 }

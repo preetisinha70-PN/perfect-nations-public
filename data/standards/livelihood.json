@@ -41,21 +41,24 @@
    "label": "US$3.00 a day",
    "match": "(?!)",
    "wb": "SI.POV.DDAY",
-   "below": true
+   "below": true,
+   "survey": true
   },
   {
    "key": "l4",
    "label": "US$4.20 a day",
    "match": "(?!)",
    "wb": "SI.POV.LMIC",
-   "below": true
+   "below": true,
+   "survey": true
   },
   {
    "key": "l8",
    "label": "US$8.30 a day",
    "match": "(?!)",
    "wb": "SI.POV.UMIC",
-   "below": true
+   "below": true,
+   "survey": true
   }
  ],
  "exclude": [
@@ -164,5 +167,31 @@
    "url": "https://worldbank.org/ext/en/topic/poverty/measuring-poverty"
   }
  ],
- "missing": "The World Bank publishes no figure on these lines for %d nations: %s."
+ "none": {
+  "default": {
+   "text": "The World Bank publishes no survey result on these lines.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.DDAY"
+  },
+  "afghanistan": {
+   "text": "The World Bank publishes a figure only on the nation’s own line, which cannot be compared.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AF"
+  },
+  "cambodia": {
+   "text": "The World Bank publishes a figure only on the nation’s own line, which cannot be compared.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=KH"
+  },
+  "palau": {
+   "text": "The World Bank publishes a figure only on the nation’s own line, which cannot be compared.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=PW"
+  },
+  "somalia": {
+   "text": "The World Bank publishes a figure only on the nation’s own line, which cannot be compared.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=SO"
+  }
+ }
 }

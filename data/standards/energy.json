@@ -40,24 +40,20 @@
   "Energy"
  ],
  "ncol": "Clean cooking",
- "nsub": "Share of people who cook with clean fuels (WHO, from each nation’s blueprint), or who have electricity at home (World Bank).",
+ "nsub": "Share of people who cook with clean fuels (WHO), and share who have electricity at home, both through the World Bank.",
  "nnote": "The two lists show access only, not blackouts, electricity use or energy bills. Striped bars are assumed, not measured: the source counts high-income nations as having full access. Other figures are built on national surveys. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "cook",
    "label": "Clean cooking",
-   "match": "cook with clean"
+   "match": "(?!)",
+   "wb": "EG.CFT.ACCS.ZS"
   },
   {
    "key": "elec",
    "label": "Electricity",
    "match": "(?!)",
    "wb": "EG.ELC.ACCS.ZS"
-  },
-  {
-   "key": "other",
-   "label": "Other measures",
-   "match": "."
   }
  ],
  "exclude": [
@@ -171,6 +167,12 @@
   "apart_note": "Deals that bring gas or diesel to power stations so that people get electricity. They are shown here, labelled, and not counted as clean power above."
  },
  "sdg": "SDG 7",
- "share": "([\\d.]+)% cook (?:with clean|cleanly)|clean cooking for ([\\d.]+)%|(?<!\\w)all cook cleanly",
- "assumed": "Assumed: the source counts high-income nations as 100%."
+ "assumed": "Assumed: the source counts high-income nations as 100%.",
+ "none": {
+  "default": {
+   "text": "Neither clean cooking nor electricity is published.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+  }
+ }
 }

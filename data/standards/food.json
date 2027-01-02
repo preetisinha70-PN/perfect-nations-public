@@ -40,18 +40,23 @@
   "Food"
  ],
  "ncol": "Food secure",
- "nsub": "Share of people who are not food insecure, from each nation’s blueprint (FAO). Nations measured another way are listed apart.",
+ "nsub": "Share of people who are not food insecure, and share who are not undernourished (FAO, through the World Bank).",
  "nnote": "The order follows people’s own answers in national surveys, often of about 1,000 adults, averaged by FAO over three years. It shows who can afford and reach food, not how much food a nation grows or holds. Some figures are older than others. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "fies",
-   "label": "Food secure (FAO)",
-   "match": "^(Not food insecure|Fewer than)"
+   "label": "Food secure",
+   "match": "^(Not food insecure|Fewer than)",
+   "wb": "SN.ITK.MSFI.ZS",
+   "below": true
   },
   {
-   "key": "other",
-   "label": "Other measures",
-   "match": "."
+   "key": "und",
+   "label": "Not undernourished",
+   "match": "(?!)",
+   "wb": "SN.ITK.DEFC.ZS",
+   "below": true,
+   "floor": 2.5
   }
  ],
  "exclude": [
@@ -161,9 +166,21 @@
  "terms": [
   {
    "term": "Undernourished",
-   "text": "a person’s usual food gives too little energy for a normal, active and healthy life. It is used under Other measures where FAO publishes no food insecurity figure.",
+   "text": "a person’s usual food gives too little energy for a normal, active and healthy life. FAO does not print a share below 2.5%, so the best result here reads 97.5%+.",
    "source": "FAO",
    "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/2.1.1-prevalence-of-undernourishment/en"
   }
- ]
+ ],
+ "none": {
+  "default": {
+   "text": "FAO publishes neither figure. It names a nation’s survey result only if it rests on official data or if the authorities did not object.",
+   "source": "FAO",
+   "url": "https://openknowledge.fao.org/server/api/core/bitstreams/39dbc6d1-58eb-4aac-bd8a-47a8a2c07c67/content/state-food-security-and-nutrition-2024/statistical-tables-chapter-2.html"
+  },
+  "bhutan": {
+   "text": "FAO publishes neither figure. Bhutan’s own survey asks another question: 98.5% of households had enough food in 2022.",
+   "source": "National Statistics Bureau, Bhutan",
+   "url": "https://www.nsb.gov.bt/download/11124"
+  }
+ }
 }

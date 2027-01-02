@@ -36,23 +36,27 @@
   "Shelter"
  ],
  "ncol": "Housed safely",
- "nsub": "Share of people with safely managed sanitation, or of city dwellers outside slums, from each nation’s blueprint. The two measures are listed apart.",
+ "nsub": "Share of people with safely managed or at least basic sanitation (WHO and UNICEF), and share of city dwellers outside slums (UN-Habitat), all through the World Bank.",
  "nnote": "The order shows one part of a safe home, a proper toilet or a home outside a slum. It does not show rents, crowding or homelessness. The years and the national records differ. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "san",
    "label": "Safe sanitation",
-   "match": "^Safely managed sanitation"
+   "match": "(?!)",
+   "wb": "SH.STA.SMSS.ZS"
   },
   {
    "key": "slum",
    "label": "Outside slums",
-   "match": "slums"
+   "match": "(?!)",
+   "wb": "EN.POP.SLUM.UR.ZS",
+   "below": true
   },
   {
-   "key": "other",
-   "label": "Other measures",
-   "match": "."
+   "key": "bas",
+   "label": "Basic sanitation",
+   "match": "(?!)",
+   "wb": "SH.STA.BASS.ZS"
   }
  ],
  "exclude": [
@@ -134,6 +138,25 @@
    "text": "a toilet the household does not share, with the waste safely treated or disposed of.",
    "source": "WHO",
    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/4820"
+  },
+  {
+   "term": "Slum",
+   "text": "a city home that lacks one or more of these: clean water, a proper toilet, enough room, lasting walls and roof, or the security of not being put out.",
+   "source": "World Bank",
+   "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/EN.POP.SLUM.UR.ZS"
+  },
+  {
+   "term": "Basic sanitation",
+   "text": "an improved toilet, such as a flush toilet or a pit with a slab. This measure does not confirm that the waste is treated.",
+   "source": "World Bank",
+   "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SH.STA.BASS.ZS"
   }
- ]
+ ],
+ "none": {
+  "default": {
+   "text": "No sanitation figure (WHO and UNICEF) and no slum figure (UN-Habitat) is published.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS"
+  }
+ }
 }

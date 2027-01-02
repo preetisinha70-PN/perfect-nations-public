@@ -48,23 +48,22 @@
   "Education"
  ],
  "ncol": "Learning",
- "nsub": "Share of children who read a simple text by the end of primary school, or of young people who complete lower secondary, from each nation’s blueprint. The two measures are listed apart.",
- "nnote": "The order follows the latest figure published for each nation. The tests, the surveys and their years differ, and some are more than ten years old. A small gap does not prove that one nation is better off than the next.",
+ "nsub": "Share of children who read a simple text by the end of primary school, and share of young people who complete lower secondary school (World Bank).",
+ "nnote": "The tests, the surveys and their years differ, and some are more than ten years old. School completion compares the pupils who reach the last grade with the children of that age, so late starters can lift it to 100%. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "read",
    "label": "Reading",
-   "match": "read a simple text"
+   "match": "(?!)",
+   "wb": "SE.LPV.PRIM",
+   "below": true
   },
   {
    "key": "comp",
    "label": "School completion",
-   "match": "complet"
-  },
-  {
-   "key": "other",
-   "label": "Other measures",
-   "match": "."
+   "match": "(?!)",
+   "wb": "SE.SEC.CMPT.LO.ZS",
+   "until": "2024"
   }
  ],
  "exclude": [
@@ -137,5 +136,22 @@
    "url": "https://www.unicef.org/nigeria/press-releases/tecno-and-unicef-release-second-year-results-partnership-learning-passport-now"
   }
  ],
- "sdg": "SDG 4"
+ "sdg": "SDG 4",
+ "none": {
+  "default": {
+   "text": "Neither a reading result nor lower secondary completion is published.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS"
+  },
+  "north-korea": {
+   "text": "Neither figure is published. A 2017 survey used another test: 95% of children aged 7 to 14 had basic reading skills.",
+   "source": "UNICEF",
+   "url": "https://www.unicef.org/dprk/media/626/file/MICS%202017.pdf"
+  },
+  "somalia": {
+   "text": "No reading result is published, and the completion series shows only 0%, which we do not treat as a result.",
+   "source": "World Bank",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=SO"
+  }
+ }
 }
