@@ -1,6 +1,6 @@
 {
  "page": "standard-food",
- "updated": "2026-12-01",
+ "updated": "2027-01-02",
  "about": "The Food standard page (perfectnations.com/food/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 1,
  "name": "Food",
@@ -11,7 +11,27 @@
   "figure": "2.1B",
   "label": "people moderately or severely food insecure in 2025, 1 in 4 people on Earth",
   "source": "FAO, IFAD, UNICEF, WFP and WHO, SOFI 2026, July 2026",
-  "url": "https://data.unicef.org/resources/sofi-2026/"
+  "url": "https://data.unicef.org/resources/sofi-2026/",
+  "means": [
+   {
+    "term": "Food insecure",
+    "text": "a person cannot count on regular access to enough safe and nutritious food."
+   },
+   {
+    "term": "Moderately",
+    "text": "they are not sure their food will last, and cut its quality or its amount."
+   },
+   {
+    "term": "Severely",
+    "text": "they have run out of food and, at worst, gone a day or more without eating."
+   }
+  ],
+  "means_source": [
+   {
+    "source": "FAO",
+    "url": "https://www.fao.org/newsroom/story/Measuring-hunger/en"
+   }
+  ]
  },
  "match": "\\b(food|agri\\w*|agro\\w*|farm\\w*|crops?|irrigat\\w*|fisher\\w*|fishing|aquaculture|livestock|seeds?|fertili[sz]\\w*|grains?|cocoa|coffee|rice|wheat|maize|harvests?|nutrition|cereals?|smallholders?|dairy)\\b",
  "not": "\\bwind farm|\\bsolar farm|\\bfarmland\\b",

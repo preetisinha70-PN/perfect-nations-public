@@ -1,6 +1,6 @@
 {
  "page": "standard-energy",
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "about": "The Energy standard page (perfectnations.com/energy/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 4,
  "name": "Energy",
@@ -11,7 +11,27 @@
   "figure": "2.0B",
   "label": "people without clean cooking, and 655 million without electricity",
   "source": "Tracking SDG7 2026 (IEA, IRENA, UN, World Bank, WHO), June 2026",
-  "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
+  "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access",
+  "means": [
+   {
+    "term": "Clean cooking",
+    "text": "a home that cooks mainly with electricity, gas, biogas, solar or alcohol fuel, not with the smoke of wood, charcoal, coal or kerosene."
+   },
+   {
+    "term": "Without electricity",
+    "text": "a home with no steady supply for its lights from a grid, a mini-grid or a solar system. Candles, batteries and back-up generators do not count."
+   }
+  ],
+  "means_source": [
+   {
+    "source": "WHO",
+    "url": "https://www.who.int/tools/clean-household-energy-solutions-toolkit/module-7-defining-clean"
+   },
+   {
+    "source": "UN, SDG 7.1.1",
+    "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-07-01-01.pdf"
+   }
+  ]
  },
  "match": "\\b(energy|power|electri\\w*|solar|wind|grids?|renewables?|hydropower|hydroelectric|geothermal|clean cooking|cookstoves?|stoves?|mini-?grids?|photovoltaic|batter(y|ies))\\b",
  "not": "\\b(monetis\\w*|monetiz\\w*|upstream|exploration|refiner\\w*|crude|LNG export\\w*|oil ?fields?|oil production|oil blocks?)\\b",

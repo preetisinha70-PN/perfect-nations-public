@@ -1,6 +1,6 @@
 {
  "page": "standard-shelter",
- "updated": "2026-11-30",
+ "updated": "2027-01-02",
  "about": "The Shelter standard page (perfectnations.com/shelter/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 3,
  "name": "Shelter",
@@ -11,7 +11,23 @@
   "figure": "1.16B",
   "label": "people in slums or informal settlements, nearly a quarter of city dwellers",
   "source": "UN-Habitat, housing data, 2024",
-  "url": "https://unhabitat.org/housing-data"
+  "url": "https://unhabitat.org/housing-data",
+  "means": [
+   {
+    "term": "A slum household",
+    "text": "a home that lacks one or more of five things: a protected water source, a proper toilet, enough room, lasting walls and roof, or the legal security to stay."
+   },
+   {
+    "term": "An informal settlement",
+    "text": "homes built without secure rights to the land, often cut off from city services and outside building rules."
+   }
+  ],
+  "means_source": [
+   {
+    "source": "UN-Habitat, SDG 11.1.1",
+    "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-11-01-01.pdf"
+   }
+  ]
  },
  "match": "\\b(housing|homes?|mortgages?|dwellings?|shelters?|slums?|informal settlements?|sanitation|toilets?|latrines?|resettlement|affordable hous\\w*)\\b",
  "not": "\\bhome-grown\\b|\\bhomeland\\b",
@@ -110,5 +126,13 @@
    "url": "https://buildchange.org/philippines-expanding-investment-pathways-for-resilient-and-affordable-housing"
   }
  ],
- "sdg": "SDG 11"
+ "sdg": "SDG 11",
+ "terms": [
+  {
+   "term": "Safely managed sanitation",
+   "text": "a toilet the household does not share, with the waste safely treated or disposed of.",
+   "source": "WHO",
+   "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/4820"
+  }
+ ]
 }

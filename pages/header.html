@@ -1,5 +1,7 @@
 <!-- ==========================================================================
-PERFECT NATIONS - CUSTOM HEADER - v24.17 EARTHRISE - 2026-12-31
+PERFECT NATIONS - CUSTOM HEADER - v24.18 EARTHRISE - 2027-01-02
+v24.18 (2 Jan 2027): the registered mark is set in one pass, every style read before the first change, so long pages do not
+  stand still on phones. Nothing looks different.
 v24.17 (Preeti Sinha, President and CEO, 30 Dec 2026: "Publish now", to the button opening directly on Sign in): Sign in,
   in the bar and the search, opens app.perfectnations.com/sign-in?mode=in, which starts on Sign in, not on New here.
 v24.16 (Preeti Sinha, President and CEO, 30 Dec 2026: "Yes", to a Sign in button in the header): Sign in returns to the
@@ -1264,10 +1266,10 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
     if (pull > 0.5) { s.style.marginLeft = (-pull + 1).toFixed(1) + 'px'; }
     return s;
   }
-  function fix(t){
+  function fix(t, st){
     var v = t.nodeValue;
     if (!v || v.length < 15 || v.toLowerCase().indexOf('perfect nations') === -1 || !t.parentNode) { return; }
-    var m, last = 0, frag = null, end, nx, st = null;
+    var m, last = 0, frag = null, end, nx;
     RX.lastIndex = 0;
     while ((m = RX.exec(v))) {
       end = m.index + 15;
@@ -1305,8 +1307,10 @@ html:has(#pn-hd), html:has(#pn-hd) body{ overflow-x:clip; }
     if (root.nodeType === 3) { if (root.parentNode && !skip(root.parentNode)) { fix(root); } return; }
     if (root.nodeType !== 1 || skip(root)) { return; }
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, found = [];
-    while ((n = w.nextNode())) { if (n.nodeValue && n.nodeValue.length > 14) { found.push(n); } }
-    found.forEach(function(x){ if (!skip(x.parentNode)) { fix(x); } });
+    /* 2 Jan 2027: only the texts that hold the name are looked at, and every style is read before the first change, so a
+       long page is laid out once and not once for each mark (State of Nations stood still for a moment on phones) */
+    while ((n = w.nextNode())) { if (n.nodeValue && n.nodeValue.length > 14 && /perfect nations/i.test(n.nodeValue) && !skip(n.parentNode)) { found.push(n); } }
+    found.map(function(x){ return look(x.parentNode, /perfect nations/i.exec(x.nodeValue)[0]); }).forEach(function(st, i){ fix(found[i], st); });
   }
   function start(){
     walk(document.body);

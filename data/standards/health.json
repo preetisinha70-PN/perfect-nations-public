@@ -1,6 +1,6 @@
 {
  "page": "standard-health",
- "updated": "2026-12-28",
+ "updated": "2027-01-02",
  "about": "The Health standard page (perfectnations.com/health/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 6,
  "name": "Health",
@@ -11,7 +11,23 @@
   "figure": "4.6B",
   "label": "people without full access to essential health services",
   "source": "WHO and World Bank, UHC Global Monitoring Report, December 2025",
-  "url": "https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds"
+  "url": "https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds",
+  "means": [
+   {
+    "term": "Essential health services",
+    "text": "the care every person needs, from prevention to treatment: for mothers and children, for infectious diseases and for long-term illness."
+   },
+   {
+    "term": "Without full access",
+    "text": "some of that care does not reach them when and where they need it."
+   }
+  ],
+  "means_source": [
+   {
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28uhc%29"
+   }
+  ]
  },
  "match": "\\b(health\\w*|hospitals?|clinics?|vaccin\\w*|immuni[sz]\\w*|medic\\w*|diseases?|malaria|HIV|AIDS|tubercul\\w*|maternal|pandemics?|cholera|polio|pharma\\w*|nurs(e|es|ing)|doctors?)\\b",
  "not": "",

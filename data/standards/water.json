@@ -1,6 +1,6 @@
 {
  "page": "standard-water",
- "updated": "2026-12-06",
+ "updated": "2027-01-02",
  "about": "The Water standard page (perfectnations.com/water/). Built by tools/build_standards.py with the deals, investors and nations read from each data/<nation>.json at build time. Solutions must be deployed or piloted, each with a dated primary source; no forecasts.",
  "no": 2,
  "name": "Water",
@@ -11,7 +11,19 @@
   "figure": "2.1B",
   "label": "people without safely managed drinking water, 1 in 4 people on Earth",
   "source": "WHO/UNICEF JMP, August 2025",
-  "url": "https://data.unicef.org/resources/jmp-report-2025/"
+  "url": "https://data.unicef.org/resources/jmp-report-2025/",
+  "means": [
+   {
+    "term": "Safely managed",
+    "text": "the water comes from a protected source, such as a pipe, a borehole or a covered well. It is at the home, it is there when needed, and it is free from contamination."
+   }
+  ],
+  "means_source": [
+   {
+    "source": "WHO",
+    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/4819"
+   }
+  ]
  },
  "match": "\\b(water|sanitation|WASH|desalin\\w*|wastewater|drinking|sewer\\w*|sewage|aqueduct)\\b",
  "not": "hydropower|hydroelectric|hydro power",
@@ -138,5 +150,13 @@
    "match": "^basic"
   }
  ],
- "sdg": "SDG 6"
+ "sdg": "SDG 6",
+ "terms": [
+  {
+   "term": "Basic",
+   "text": "a protected source that takes no more than 30 minutes to reach, queue at and return from. This measure does not confirm that the water is safe to drink.",
+   "source": "WHO",
+   "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/4818"
+  }
+ ]
 }
