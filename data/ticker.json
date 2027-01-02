@@ -3,7 +3,7 @@
  "updated": "2027-01-01",
  "edition": "7 pm",
  "count": {
-  "deals": 530,
+  "deals": 534,
   "nations": 185
  },
  "items": [
@@ -33,6 +33,30 @@
   },
   {
    "date": "2026-12-31",
+   "nation": "Saudi Arabia",
+   "slug": "saudi-arabia",
+   "figure": "US$5.3bn",
+   "line": "Syndicated loan for infrastructure",
+   "signal": "",
+   "type": "Syndicated loan",
+   "title": "NDMC Finalizes Arrangement of $5.3 Billion International Syndicated Loan",
+   "source": "Saudi Press Agency",
+   "url": "https://www.spa.gov.sa/en/N2769279"
+  },
+  {
+   "date": "2026-12-31",
+   "nation": "Pakistan",
+   "slug": "pakistan",
+   "figure": "US$468m",
+   "line": "Flood defences and irrigation",
+   "signal": "",
+   "type": "Development bank loan",
+   "title": "Pakistan, ADB sign two loan agreements worth $468 million",
+   "source": "Radio Pakistan",
+   "url": "https://www.radio.gov.pk/31-12-2026/pakistan-adb-sign-two-loan-agreements-worth-468-million"
+  },
+  {
+   "date": "2026-12-31",
    "nation": "Syria",
    "slug": "syria",
    "figure": "US$90m",
@@ -45,6 +69,18 @@
   },
   {
    "date": "2026-12-30",
+   "nation": "Venezuela",
+   "slug": "venezuela",
+   "figure": "US$2.4bn",
+   "line": "Repays a bridge loan that cleared arrears",
+   "signal": "",
+   "type": "Development bank financing",
+   "title": "Venezuela regularizes its outstanding obligations with CAF and opens a new stage of cooperation for development",
+   "source": "CAF, Development Bank of Latin America and the Caribbean",
+   "url": "https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/"
+  },
+  {
+   "date": "2026-12-30",
    "nation": "Portugal",
    "slug": "portugal",
    "figure": "€250m",
@@ -54,6 +90,18 @@
    "title": "EIB sign €250 million loan with the Portuguese Republic to support the reconstruction and climate adaptation of infrastructures affected by Storm Kristin",
    "source": "European Investment Bank",
    "url": "https://www.eib.org/en/press/all/2026-538-eib-sign-eur250-million-loan-with-the-portuguese-republic-to-support-the-reconstruction-and-climate-adaptation-of-infrastructures-affected-by-storm-kristin"
+  },
+  {
+   "date": "2026-12-30",
+   "nation": "India",
+   "slug": "india",
+   "figure": "US$139.55m",
+   "line": "Water and sanitation in Puducherry",
+   "signal": "",
+   "type": "Development bank loan",
+   "title": "ADB Approves $139.55 Million Loan to Enhance Urban Services in Puducherry, India",
+   "source": "Asian Development Bank",
+   "url": "https://www.adb.org/news/adb-approves-139-55-million-loan-enhance-urban-services-puducherry-india"
   },
   {
    "date": "2026-12-29",
@@ -102,54 +150,6 @@
    "title": "EBRD and Unibank boost green finance and women-led businesses in Azerbaijan",
    "source": "European Bank for Reconstruction and Development",
    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-unibank-boost-green-finance-and-women-led-businesses-in-azerbaijan.html"
-  },
-  {
-   "date": "2026-12-29",
-   "nation": "Azerbaijan",
-   "slug": "azerbaijan",
-   "figure": "AZN 27m",
-   "line": "Bakery loan in local currency",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "EBRD supports expansion, energy efficiency of Azerbaijan’s AZZA",
-   "source": "European Bank for Reconstruction and Development",
-   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-expansion,-energy-efficiency-of-azerbaijan-s-azza.html"
-  },
-  {
-   "date": "2026-12-29",
-   "nation": "Moldova",
-   "slug": "moldova",
-   "figure": "€10m",
-   "line": "Warmer homes and women-led firms",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "EBRD lends €10 million to Intesa Sanpaolo Bank Moldova",
-   "source": "European Bank for Reconstruction and Development",
-   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-lends-eur-10-million-to-intesa-sanpaolo-bank-moldova.html"
-  },
-  {
-   "date": "2026-12-28",
-   "nation": "Nigeria",
-   "slug": "nigeria",
-   "figure": "US$2bn",
-   "line": "Five projects proposed for 2027",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "Nigeria Seeks US$2 Billion in World Bank Loans for Five Projects in 2027",
-   "source": "World Bank",
-   "url": "https://projects.worldbank.org/en/country/nigeria"
-  },
-  {
-   "date": "2026-12-28",
-   "nation": "India",
-   "slug": "india",
-   "figure": "US$300m",
-   "line": "Hybrid renewables and battery storage",
-   "signal": "",
-   "type": "Development bank loan",
-   "title": "REC Energy Infrastructure Project",
-   "source": "New Development Bank",
-   "url": "https://www.ndb.int/project/rec-energy-infrastructure-project/"
   }
  ]
 }
