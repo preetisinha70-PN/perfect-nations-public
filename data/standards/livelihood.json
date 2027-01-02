@@ -33,33 +33,29 @@
   "Livelihoods"
  ],
  "ncol": "Above the poverty line",
- "nsub": "Share of people above the poverty line, from each nation’s blueprint (World Bank). Each line is listed apart: the national line, US$3.00, US$4.20 or US$8.30 a day.",
- "nnote": "Each nation sets its own national line, and the World Bank advises against comparing nations on it, so a place in that list does not show that one nation is poorer than another. The US dollar lines are the same everywhere, but the survey years differ. A small gap does not prove that one nation is better off than the next.",
+ "nsub": "Share of people who live above US$3.00, US$4.20 and US$8.30 a day (World Bank), adjusted so that a dollar buys the same in every nation. Each list uses one line for every nation in it.",
+ "nnote": "The survey years differ, from 1992 to 2025, and each row shows its year. Some surveys measure what people spend, others what they earn. A nation near 100% still has people in hardship by its own standards. A small gap does not prove that one nation is better off than the next.",
  "measures": [
-  {
-   "key": "nat",
-   "label": "National line",
-   "match": "national poverty line"
-  },
   {
    "key": "l3",
    "label": "US$3.00 a day",
-   "match": "US\\$3\\.00"
+   "match": "(?!)",
+   "wb": "SI.POV.DDAY",
+   "below": true
   },
   {
    "key": "l4",
    "label": "US$4.20 a day",
-   "match": "US\\$4\\.20"
+   "match": "(?!)",
+   "wb": "SI.POV.LMIC",
+   "below": true
   },
   {
    "key": "l8",
    "label": "US$8.30 a day",
-   "match": "US\\$8\\.30"
-  },
-  {
-   "key": "other",
-   "label": "Other measures",
-   "match": "."
+   "match": "(?!)",
+   "wb": "SI.POV.UMIC",
+   "below": true
   }
  ],
  "exclude": [
@@ -156,12 +152,6 @@
  "sdg": "SDG 8 and SDG 1",
  "terms": [
   {
-   "term": "National line",
-   "text": "the poverty line each nation sets for itself, so it differs from nation to nation.",
-   "source": "World Bank",
-   "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC"
-  },
-  {
    "term": "US$3.00",
    "text": "the line for extreme poverty, the typical line of low-income economies.",
    "source": "World Bank",
@@ -173,5 +163,6 @@
    "source": "World Bank",
    "url": "https://worldbank.org/ext/en/topic/poverty/measuring-poverty"
   }
- ]
+ ],
+ "missing": "The World Bank publishes no figure on these lines for %d nations: %s."
 }
