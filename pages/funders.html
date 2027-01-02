@@ -1,5 +1,5 @@
 <!-- ===========================================================================
-PERFECT NATIONS - FUNDER PROFILES - v2.7 - 2027-01-02
+PERFECT NATIONS - FUNDER PROFILES - v2.8 - 2027-01-02
 Served live from GitHub (pages/funders.html) by the Perfect Nations Live Pages plugin on /funders/, in place of the
 Custom HTML block whose root id is pn-funders. BUILT by tools/build_league.py from src/funders.html and the one deal
 database (tools/site_data.py, tools/deals_index.py); do not edit the built file.
@@ -462,7 +462,7 @@ v1.0 to v1.8.2 (29 Nov to 29 Dec 2026): a profile for every development funder o
     return '<p class="fp-s__x">' + esc(d.x) + '</p><h4>Term sheet</h4><dl>' + d.t.map(function (r) { return '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'; }).join('') +
       (d.v ? '<div><dt>Through</dt><dd>' + esc(d.v) + '</dd></div>' : '') + (d.un.length ? '<div class="is-un"><dt>Not stated</dt><dd>' + esc(d.un.join(', ')) + '</dd></div>' : '') + '</dl>' +
       (d.no ? '<p><a class="fn-btn" href="https://perfectnations.com/state-of-nations/#deal-' + (d.no > 9 ? d.no : '0' + d.no) + '">Read Deal Note No. ' + d.no + '</a></p>' : '') +
-      '<p class="fp-s__src"><b>Source</b> ' + (host ? '<a href="' + esc(d.src) + '" target="_blank" rel="noopener">' + esc(name) + '</a>' : d.h ? 'Reported in the news. Perfect Nations holds the report on file.' : esc(name || 'Perfect Nations capital instruments register')) +
+      '<p class="fp-s__src"><b>Source</b> ' + (host ? '<a href="' + esc(d.src) + '" target="_blank" rel="noopener">' + esc(name) + '</a>' + (d.e ? ', external source' : '') : d.h ? 'Perfect Nations holds the report on file.' : esc(name || 'Perfect Nations capital instruments register')) +
       (d.ok === 'auditor' ? '<br>Verified by Perfect Nations Auditor.' : '') + '<br>Not an offer or investment advice.</p>';
   }
   function app(text, label) { return '<div class="fp-go"><p>' + text + '</p><a class="fn-btn" href="' + esc(DB.app) + '" target="_blank" rel="noopener">' + label + '</a></div>'; }
