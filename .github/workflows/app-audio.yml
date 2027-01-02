@@ -1,0 +1,86 @@
+# The recordings of the app: made by an AI voice from published facts, kept in the branch audio.
+name: app-audio
+on:
+  push:
+    branches: [main]
+    paths: ['apps/connect/tools/deal_audio.py', 'apps/connect/content/*.json', 'data/state-of-nations.json']
+  # New deals reach main in data/state-of-nations.json: that push starts a run. GitHub starts timed runs late or not at all
+  # (31 Dec 2026: one of ten hourly runs came), so the timer is only for the change of day, and asks three times an hour.
+  schedule:
+    - cron: '7,27,47 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: app-audio
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      TOKEN: ${{ github.token }}
+      PUBLIC: ${{ github.repository }}
+      VOICE: https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: work
+          persist-credentials: false
+          sparse-checkout: apps/connect
+      - name: Wait until the app's database has the new deals
+        if: github.event_name == 'push'
+        run: | # the database reads main's public copy every ten minutes; after 25 minutes go on with what is there
+          python3 - <<'P'
+          import datetime as dt, json, re, time, urllib.request
+          s = open('work/apps/connect/tools/deal_audio.py', encoding='utf-8').read()
+          url, key = re.search(r"^URL = '(.+?)'", s, re.M)[1], re.search(r"^KEY = '(.+?)'", s, re.M)[1]
+          start = dt.datetime.now(dt.timezone.utc)
+          while dt.datetime.now(dt.timezone.utc) - start < dt.timedelta(minutes=25):
+              try:
+                  q = urllib.request.Request(url + 'capital_wire?select=synced_at&order=synced_at.desc&limit=1', headers={'apikey': key})
+                  at = dt.datetime.fromisoformat(json.load(urllib.request.urlopen(q, timeout=30))[0]['synced_at'])
+                  if at > start + dt.timedelta(seconds=20): print('Synced at', at); break
+              except Exception as e: print(e)
+              time.sleep(30)
+          else: print('No sync seen; going on')
+          P
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: voice
+          key: kokoro-v1.0
+      - name: The voice
+        run: |
+          mkdir -p voice
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do test -s voice/$f || curl -fsSL --retry 3 -o voice/$f "$VOICE/$f"; done
+          pip install -q kokoro-onnx==0.7.0 soundfile numpy
+          command -v ffmpeg > /dev/null || { sudo apt-get update -q; sudo apt-get install -yq ffmpeg > /dev/null; }
+      - name: The recordings made so far
+        run: |
+          URL="https://x-access-token:${TOKEN}@github.com/${PUBLIC}.git"
+          if [ -n "$(git ls-remote --heads "$URL" refs/heads/audio)" ]; then git clone -q --depth 1 --branch audio "$URL" audio
+          else git init -q -b audio audio; git -C audio remote add origin "$URL"; fi
+      # The newest first, saved in steps, so the first recordings are ready within minutes.
+      - name: Record and save
+        run: |
+          cd audio
+          git config user.name "Perfect Nations"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for n in 30 90 240; do
+            python3 ../work/apps/connect/tools/deal_audio.py --out . --model ../voice/kokoro-v1.0.onnx --voices ../voice/voices-v1.0.bin --notes $n
+            # files first, then the index that names their exact commit (jsDelivr serves a commit at once, a branch late)
+            git add -A -- . ':!index.json'
+            git diff --cached --quiet || git commit -q -m "Recordings"
+            git push -q origin HEAD:refs/heads/audio
+            BASE="https://cdn.jsdelivr.net/gh/${PUBLIC}@$(git rev-parse HEAD)/" python3 - <<'P'
+          import json, os
+          d = json.load(open('index.json', encoding='utf-8')); d = {'base': os.environ['BASE'], **{k: v for k, v in d.items() if k != 'base'}}
+          json.dump(d, open('index.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+          P
+            git add index.json
+            git diff --cached --quiet || git commit -q -m "Index"
+            git push -q origin HEAD:refs/heads/audio
+          done

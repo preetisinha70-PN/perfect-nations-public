@@ -1,0 +1,48 @@
+# The small page behind every shared deal, kept in share/ of the branch gh-pages.
+name: app-share-pages
+on:
+  push:
+    branches: [main]
+    paths: ['apps/connect/**', 'data/**']
+  schedule:
+    - cron: '2,17,32,47 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: app-share-pages
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TOKEN: ${{ github.token }}
+      PUBLIC: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: work
+          persist-credentials: false
+          sparse-checkout: apps/connect
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow
+      # If the web app is published at the same minute, the push is refused: start again from the newest copy.
+      - name: Make and save
+        run: |
+          for try in 1 2 3; do
+            rm -rf web
+            git clone -q --depth 1 --branch gh-pages "https://x-access-token:${TOKEN}@github.com/${PUBLIC}.git" web
+            python3 work/apps/connect/tools/share_pages.py --out web
+            cd web
+            git config user.name "Perfect Nations"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A -- share
+            if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+            git commit -q -m "Pages of shared deals"
+            if git push -q origin HEAD:refs/heads/gh-pages; then exit 0; fi
+            cd ..; sleep 10
+          done
+          exit 1

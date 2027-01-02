@@ -1,0 +1,44 @@
+# After new published files arrive, the website is asked to bring its stored copies up to date, until it says that it
+# holds this version. Then the main pages are opened once, on a phone and a laptop.
+name: site-refresh
+on:
+  push:
+    branches: [main]
+    paths: ['pages/**', 'data/**', 'assets/**', 'figures/**']
+  workflow_dispatch:
+concurrency:
+  group: site-refresh
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - name: Ask the site to refresh
+        id: ping
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REFRESH_URL: https://perfectnations.com/wp-json/pn-live/v1/refresh
+          SOURCE_SHA: ${{ github.sha }}
+          PUBLIC_REPO: ${{ github.repository }}
+          PUBLIC_SHA: ${{ github.sha }}
+        run: bash .github/scripts/site-refresh.sh
+      - name: Open the main pages once (phone and laptop)
+        if: steps.ping.outputs.warm == 'yes' || github.event_name == 'workflow_dispatch'
+        run: |
+          set +e
+          PHONE="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36"
+          LAPTOP="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+          ACC="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8"
+          for path in / /blueprints/ /about/ /state-of-nations/ /art-of-nations/ /design-studio/ /perfect-capita/ /sovereign-assets/ /contact/ \
+                      /blueprints/barbados/ /blueprints/kenya/ /blueprints/india/ /blueprints/brazil/ /blueprints/rwanda/ /blueprints/afghanistan/; do
+            for ua in "$PHONE" "$LAPTOP"; do
+              curl -s -o /dev/null --compressed -A "$ua" -H "Accept: $ACC" -w "%{http_code} %{time_starttransfer}s ${path}\n" "https://perfectnations.com${path}"
+              sleep 0.5
+            done
+          done
