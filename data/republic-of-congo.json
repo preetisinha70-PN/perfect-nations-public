@@ -640,10 +640,10 @@
     ]
   },
   "coverage": {
-    "score": 30.0,
-    "set_by": "Education",
-    "gap": "70%",
-    "gap_text": "Of Congolese children could not read a simple text by the end of primary school in 2019.",
+    "score": 24.7,
+    "set_by": "Shelter",
+    "gap": "75.3%",
+    "gap_text": "Of city dwellers in the Republic of the Congo live in slums.",
     "perfect_capita": "To set"
   },
   "guarantees": [
@@ -665,9 +665,9 @@
     },
     {
       "name": "Shelter",
-      "value": 51.7,
-      "display": "51.7%",
-      "note": "Outside urban slums; 75.3% of city dwellers live in slums; safe sanitation not measured",
+      "value": 24.7,
+      "display": "24.7%",
+      "note": "City dwellers outside slums; 75.3% live in slums; safe sanitation not measured",
       "source": "UN-Habitat, 2022",
       "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
     },
@@ -811,8 +811,8 @@
   "brief": {
     "about": "The Republic of the Congo Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
     "eyebrow": "The Republic of the Congo Blueprint · In brief",
-    "heading": "Forest, water and people could help every child read.",
-    "text": "On 26 June 2024, the World Bank approved finance for schools and power in the Republic of the Congo: $95 million, with the Global Partnership for Education, for reading and math in primary schools, and $100 million expected to improve electricity access for some 1.75 million people. 45.9% have safely managed drinking water (2021). Education is furthest from reach: 70% of children are in learning poverty at the end of primary school, a World Bank measure that also counts children out of school (2019). The Blueprint: through independent, monitored channels, finance built on the forest, water and people could help every child read by the end of primary school.",
+    "heading": "Forest, water and people could help build safe homes.",
+    "text": "On 26 June 2024, the World Bank approved finance for schools and power in the Republic of the Congo: $95 million, with the Global Partnership for Education, for reading and math in primary schools, and $100 million expected to improve electricity access for some 1.75 million people. 45.9% have safely managed drinking water (2021). Shelter is furthest from reach: 75.3% of city dwellers live in slums (2022). The Blueprint: through independent, monitored channels, finance built on the forest, water and people could bring water, toilets, drainage and secure tenure to the informal neighbourhoods of Brazzaville and Pointe-Noire.",
     "link": {
       "text": "The Data Room for the Republic of the Congo",
       "url": "https://perfectnations.com/blueprints/republic-of-congo/#bp-dataroom"
@@ -827,8 +827,8 @@
         "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=CG"
       },
       {
-        "text": "World Bank, 2019 (70% of children are in learning poverty at the end of primary school; 30% read a simple text)",
-        "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
+        "text": "UN-Habitat, 2022 (75.3% of city dwellers live in slums)",
+        "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
       }
     ],
     "checked": "2026-12-22"

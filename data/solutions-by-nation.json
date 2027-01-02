@@ -11306,12 +11306,12 @@
    "slug": "republic-of-congo",
    "name": "Republic of the Congo",
    "url": "https://perfectnations.com/blueprints/republic-of-congo/",
-   "standard": "Education",
-   "gap": "70%",
-   "gap_text": "Of Congolese children could not read a simple text by the end of primary school in 2019.",
+   "standard": "Shelter",
+   "gap": "75.3%",
+   "gap_text": "Of city dwellers in the Republic of the Congo live in slums.",
    "source": {
-    "label": "World Bank, 2019",
-    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
    },
    "seven": [
     [
@@ -11332,9 +11332,9 @@
     ],
     [
      "Shelter",
-     "51.7%",
-     51.7,
-     "Outside urban slums; 75.3% of city dwellers live in slums; safe sanitation not measured",
+     "24.7%",
+     24.7,
+     "City dwellers outside slums; 75.3% live in slums; safe sanitation not measured",
      "UN-Habitat, 2022",
      "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
     ],
@@ -11372,21 +11372,21 @@
     ]
    ],
    "at_work": {
-    "name": "Transforming the Education Sector for Better Outcomes and Results (TRESOR)",
-    "amount": "$95M",
+    "name": "Strengthening Urban Resilience Project",
+    "amount": "$60M",
     "money": true,
     "status": "Approved",
-    "url": "https://www.worldbank.org/en/news/press-release/2024/06/26/republic-of-congo-to-strengthen-access-to-education-and-electricity"
+    "url": "https://www.worldbank.org/en/news/press-release/2025/10/30/republic-of-congo-commits-to-reducing-climate-risks-and-strengthening-urban-infrastructure-and-sustainable-development"
    },
    "solutions": [
     27
    ],
    "design": {
     "no": 27,
-    "title": "Carbon for Classrooms",
-    "idea": "The forest that earns carbon revenue also educates the children who live beside it.",
-    "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the schools of the communities that keep the forest standing, rewarding each school as its children learn to read.",
-    "ai": "Perfect Nations Intelligence reads satellite images to prove the forest still stands and tracks reading in each community school, so carbon revenue rewards both.",
+    "title": "Carbon for Homes",
+    "idea": "The forest that earns carbon revenue also builds safe homes for the families of the cities.",
+    "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the informal neighbourhoods of Brazzaville and Pointe-Noire, financing water, toilets, drainage and secure tenure street by street.",
+    "ai": "Perfect Nations Intelligence reads satellite images to prove the forest still stands and to follow each neighbourhood as it is upgraded, so carbon revenue rewards both.",
     "url": "https://perfectnations.com/solutions/#solution-27"
    }
   },

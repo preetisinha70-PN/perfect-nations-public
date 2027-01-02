@@ -10644,27 +10644,27 @@
   {
    "no": 27,
    "kind": "design",
-   "slug": "republic-of-congo-carbon-for-classrooms",
+   "slug": "republic-of-congo-carbon-for-homes",
    "nation": "Republic of the Congo",
    "blueprint": "https://perfectnations.com/blueprints/republic-of-congo/",
-   "title": "Carbon for Classrooms",
+   "title": "Carbon for Homes",
    "kicker": "Perfect Nations Solution",
    "date": "2026-11-09",
-   "standfirst": "The forest that earns carbon revenue also educates the children who live beside it.",
-   "figure": "70%",
-   "caption": "of Congolese children could not read a simple text, 2019",
-   "gap_seen": "70%",
+   "standfirst": "The forest that earns carbon revenue also builds safe homes for the families of the cities.",
+   "figure": "75.3%",
+   "caption": "of Congolese city dwellers live in slums, 2022",
+   "gap_seen": "75.3%",
    "standards": [
-    "Education",
-    "Livelihood"
+    "Shelter",
+    "Water"
    ],
-   "challenge": "70% of Congolese children could not read a simple text by the end of primary school in 2019.",
-   "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the schools of the communities that keep the forest standing, rewarding each school as its children learn to read.",
-   "ai": "Perfect Nations Intelligence reads satellite images to prove the forest still stands and tracks reading in each community school, so carbon revenue rewards both.",
+   "challenge": "75.3% of city dwellers in the Republic of the Congo live in slums.",
+   "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the informal neighbourhoods of Brazzaville and Pointe-Noire, financing water, toilets, drainage and secure tenure street by street.",
+   "ai": "Perfect Nations Intelligence reads satellite images to prove the forest still stands and to follow each neighbourhood as it is upgraded, so carbon revenue rewards both.",
    "how": [
     "Forest across most of its land, and a carbon agreement already signed.",
-    "A share of results-based carbon revenue, rewarded to schools on learning.",
-    "Standing forest, and children who read, in the same villages."
+    "A share of results-based carbon revenue, released as each street is upgraded.",
+    "Standing forest, and safe homes in Brazzaville and Pointe-Noire."
    ],
    "proof": {
     "name": "Results-Based Payments",
@@ -10676,11 +10676,11 @@
     "url": "https://www.worldbank.org/en/news/press-release/2021/05/03/world-bank-and-republic-of-congo-sign-agreement-to-reduce-carbon-emissions-and-preserve-forests",
     "own": false
    },
-   "first": "Write the schools’ share into the benefit-sharing plan of the carbon agreement.",
+   "first": "Write the neighbourhoods’ share into the benefit-sharing plan of the carbon agreement.",
    "sources": [
     {
-     "label": "World Bank, 2019",
-     "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
+     "label": "UN-Habitat, 2022",
+     "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
     },
     {
      "label": "World Bank, May 2021",

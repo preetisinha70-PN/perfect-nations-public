@@ -12,13 +12,13 @@
    "more": 564
   },
   "by_standard": {
-   "Food": 91,
-   "Water": 83,
-   "Shelter": 123,
+   "Food": 90,
+   "Water": 82,
+   "Shelter": 130,
    "Energy": 76,
    "Education": 134,
-   "Health": 137,
-   "Livelihood": 114
+   "Health": 135,
+   "Livelihood": 111
   },
   "by_finance": {
    "Development banks": 185,
@@ -36,22 +36,22 @@
   },
   "matrix": {
    "Food": {
-    "Development banks": 4,
+    "Development banks": 3,
     "Private investors": 12,
     "Corporate partners": 55,
     "": 20
    },
    "Water": {
     "Development banks": 27,
-    "Private investors": 29,
+    "Private investors": 28,
     "Corporate partners": 12,
     "": 15
    },
    "Shelter": {
-    "Development banks": 43,
-    "Private investors": 21,
+    "Development banks": 44,
+    "Private investors": 26,
     "Corporate partners": 15,
-    "": 44
+    "": 45
    },
    "Energy": {
     "Development banks": 16,
@@ -61,19 +61,19 @@
    },
    "Education": {
     "Development banks": 15,
-    "Private investors": 25,
+    "Private investors": 26,
     "Corporate partners": 42,
-    "": 52
+    "": 51
    },
    "Health": {
     "Development banks": 76,
-    "Private investors": 37,
+    "Private investors": 35,
     "Corporate partners": 23,
     "": 1
    },
    "Livelihood": {
     "Development banks": 4,
-    "Private investors": 53,
+    "Private investors": 50,
     "Corporate partners": 29,
     "": 28
    }
@@ -762,10 +762,10 @@
    "nation": "Republic of the Congo",
    "slug": "republic-of-congo",
    "region": "Africa",
-   "standard": "Education",
-   "title": "Carbon for Classrooms",
-   "challenge": "70% of Congolese children could not read a simple text by the end of primary school in 2019.",
-   "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the schools of the communities that keep the forest standing, rewarding each school as its children learn to read.",
+   "standard": "Shelter",
+   "title": "Carbon for Homes",
+   "challenge": "75.3% of city dwellers in the Republic of the Congo live in slums.",
+   "advises": "The Republic of the Congo should direct a share of its forest carbon revenue to the informal neighbourhoods of Brazzaville and Pointe-Noire, financing water, toilets, drainage and secure tenure street by street.",
    "instrument": "Results-Based Payments",
    "proof": {
     "where": "Republic of the Congo",
@@ -776,8 +776,8 @@
     "url": "https://www.worldbank.org/en/news/press-release/2021/05/03/world-bank-and-republic-of-congo-sign-agreement-to-reduce-carbon-emissions-and-preserve-forests"
    },
    "source": {
-    "label": "World Bank, 2019",
-    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=CG"
    },
    "url": "https://perfectnations.com/solutions/#solution-27",
    "date": "2026-11-09"
@@ -5772,6 +5772,23 @@
    "nation": "Angola",
    "slug": "angola",
    "region": "Africa",
+   "standard": "Shelter",
+   "finance": "Private investors",
+   "title": "Homes for Growing Cities",
+   "challenge": "63% of city dwellers in Angola live in slums.",
+   "advises": "Angola should invite its pension funds and private investors into a fund that upgrades informal neighbourhoods in Luanda and the provincial capitals, with piped water, toilets, drainage and secure tenure, so every city family lives in a safe home.",
+   "source": {
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AO"
+   },
+   "url": "https://perfectnations.com/blueprints/angola/"
+  },
+  {
+   "id": "angola-2",
+   "kind": "more",
+   "nation": "Angola",
+   "slug": "angola",
+   "region": "Africa",
    "standard": "Education",
    "finance": "Development banks",
    "title": "Schools of the Corridor",
@@ -5784,7 +5801,7 @@
    "url": "https://perfectnations.com/blueprints/angola/"
   },
   {
-   "id": "angola-2",
+   "id": "angola-3",
    "kind": "more",
    "nation": "Angola",
    "slug": "angola",
@@ -5797,23 +5814,6 @@
    "source": {
     "label": "WHO and World Bank, 2023",
     "url": "https://cdn.who.int/media/docs/default-source/gho-documents/gmr-2025_conference-edition_online.pdf"
-   },
-   "url": "https://perfectnations.com/blueprints/angola/"
-  },
-  {
-   "id": "angola-3",
-   "kind": "more",
-   "nation": "Angola",
-   "slug": "angola",
-   "region": "Africa",
-   "standard": "Livelihood",
-   "finance": "Private investors",
-   "title": "The Lobito Harvest Fund",
-   "challenge": "54% of people in Angola live on less than US$4.20 a day.",
-   "advises": "Angola should invite private equity and impact investors into a farm fund along the corridor, financing processors and small farms that can now reach new markets by rail, so a harvest becomes an income.",
-   "source": {
-    "label": "World Bank, 2018",
-    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=AO"
    },
    "url": "https://perfectnations.com/blueprints/angola/"
   },
@@ -11399,14 +11399,14 @@
    "nation": "Namibia",
    "slug": "namibia",
    "region": "Africa",
-   "standard": "Health",
+   "standard": "Shelter",
    "finance": "Private investors",
-   "title": "Clinics for the Northern Regions",
-   "challenge": "Namibia scores 66 of 100 on the WHO index of essential health service coverage.",
-   "advises": "Namibia should invite private investors and medical aid funds to finance clinics and health workers in its northern and rural regions, so essential care reaches every family.",
+   "title": "Serviced Land for Every Family",
+   "challenge": "41.4% of city dwellers in Namibia live in slums.",
+   "advises": "Namibia should invite its pension funds and insurers to finance serviced plots, with water, toilets and title, for the families in informal settlements around Windhoek and the northern towns, so each can build a safe home in stages.",
    "source": {
-    "label": "WHO, 2023",
-    "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~NAM"
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=NA"
    },
    "url": "https://perfectnations.com/blueprints/namibia/"
   },
@@ -11960,6 +11960,23 @@
    "nation": "Pakistan",
    "slug": "pakistan",
    "region": "Asia",
+   "standard": "Shelter",
+   "finance": "Private investors",
+   "title": "The City Homes Sukuk",
+   "challenge": "56% of city dwellers in Pakistan live in slums.",
+   "advises": "Pakistan should invite private investors into a sukuk that finances the upgrading of informal settlements in its cities, with sewers, drainage and secure tenure, so families stay where they live and live there safely.",
+   "source": {
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=PK"
+   },
+   "url": "https://perfectnations.com/blueprints/pakistan/"
+  },
+  {
+   "id": "pakistan-2",
+   "kind": "more",
+   "nation": "Pakistan",
+   "slug": "pakistan",
+   "region": "Asia",
    "standard": "Water",
    "finance": "Development banks",
    "title": "Safe Water for Every City",
@@ -11972,7 +11989,7 @@
    "url": "https://perfectnations.com/blueprints/pakistan/"
   },
   {
-   "id": "pakistan-2",
+   "id": "pakistan-3",
    "kind": "more",
    "nation": "Pakistan",
    "slug": "pakistan",
@@ -11985,23 +12002,6 @@
    "source": {
     "label": "World Bank, 2024",
     "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=PK"
-   },
-   "url": "https://perfectnations.com/blueprints/pakistan/"
-  },
-  {
-   "id": "pakistan-3",
-   "kind": "more",
-   "nation": "Pakistan",
-   "slug": "pakistan",
-   "region": "Asia",
-   "standard": "Livelihood",
-   "finance": "Private investors",
-   "title": "The Women’s Enterprise Fund",
-   "challenge": "47.9% of people in Pakistan live on less than US$4.20 a day.",
-   "advises": "Pakistan should invite private investors and its banks into a fund for small businesses run by women, with credit guarantees and digital accounts, so families climb above the poverty line.",
-   "source": {
-    "label": "World Bank, 2024",
-    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=PK"
    },
    "url": "https://perfectnations.com/blueprints/pakistan/"
   },
@@ -12504,6 +12504,23 @@
    "nation": "Republic of the Congo",
    "slug": "republic-of-congo",
    "region": "Africa",
+   "standard": "Education",
+   "finance": "Private investors",
+   "title": "Carbon for Classrooms",
+   "challenge": "In 2019, only 30% of children in the Republic of the Congo could read a simple text by the end of primary school.",
+   "advises": "The Republic of the Congo should invite private buyers of its forest carbon to direct a share of the revenue to the schools of the communities that keep the forest standing, rewarding each school as its children learn to read.",
+   "source": {
+    "label": "World Bank, 2019",
+    "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=CG"
+   },
+   "url": "https://perfectnations.com/blueprints/republic-of-congo/"
+  },
+  {
+   "id": "republic-of-congo-2",
+   "kind": "more",
+   "nation": "Republic of the Congo",
+   "slug": "republic-of-congo",
+   "region": "Africa",
    "standard": "Energy",
    "finance": "Corporate partners",
    "title": "Congo Gas for Clean Kitchens",
@@ -12516,7 +12533,7 @@
    "url": "https://perfectnations.com/blueprints/republic-of-congo/"
   },
   {
-   "id": "republic-of-congo-2",
+   "id": "republic-of-congo-3",
    "kind": "more",
    "nation": "Republic of the Congo",
    "slug": "republic-of-congo",
@@ -12529,23 +12546,6 @@
    "source": {
     "label": "WHO, 2023",
     "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~COG"
-   },
-   "url": "https://perfectnations.com/blueprints/republic-of-congo/"
-  },
-  {
-   "id": "republic-of-congo-3",
-   "kind": "more",
-   "nation": "Republic of the Congo",
-   "slug": "republic-of-congo",
-   "region": "Africa",
-   "standard": "Livelihood",
-   "finance": "Private investors",
-   "title": "Enterprise for Brazzaville and Pointe-Noire",
-   "challenge": "55% of people in the Republic of the Congo live on less than US$4.20 a day.",
-   "advises": "The Republic of the Congo should invite impact investors into a fund for small businesses in food processing, timber products and services, with credit guarantees, so families climb above the poverty line.",
-   "source": {
-    "label": "World Bank, 2011",
-    "url": "https://data.worldbank.org/indicator/SI.POV.LMIC?locations=CG"
    },
    "url": "https://perfectnations.com/blueprints/republic-of-congo/"
   },
@@ -13558,6 +13558,23 @@
    "nation": "South Sudan",
    "slug": "south-sudan",
    "region": "Africa",
+   "standard": "Shelter",
+   "finance": "Private investors",
+   "title": "Safe Homes for Juba and the Towns",
+   "challenge": "94.2% of city dwellers in South Sudan live in slums.",
+   "advises": "South Sudan should invite impact investors to finance safe toilets, drainage and lasting building materials for homes in Juba and the larger towns, through independent, monitored channels, so every family has a home that stands through the rains.",
+   "source": {
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=SS"
+   },
+   "url": "https://perfectnations.com/blueprints/south-sudan/"
+  },
+  {
+   "id": "south-sudan-2",
+   "kind": "more",
+   "nation": "South Sudan",
+   "slug": "south-sudan",
+   "region": "Africa",
    "standard": "Food",
    "finance": "Development banks",
    "title": "Harvests for South Sudan",
@@ -13570,7 +13587,7 @@
    "url": "https://perfectnations.com/blueprints/south-sudan/"
   },
   {
-   "id": "south-sudan-2",
+   "id": "south-sudan-3",
    "kind": "more",
    "nation": "South Sudan",
    "slug": "south-sudan",
@@ -13583,23 +13600,6 @@
    "source": {
     "label": "World Bank, 2016",
     "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SS"
-   },
-   "url": "https://perfectnations.com/blueprints/south-sudan/"
-  },
-  {
-   "id": "south-sudan-3",
-   "kind": "more",
-   "nation": "South Sudan",
-   "slug": "south-sudan",
-   "region": "Africa",
-   "standard": "Water",
-   "finance": "Private investors",
-   "title": "Water for Every County of South Sudan",
-   "challenge": "Only 39.7% of people in South Sudan have basic drinking water, and safely managed water is not yet measured.",
-   "advises": "South Sudan should invite impact investors and water operators to finance solar-powered boreholes and water points under performance contracts, so every family drinks safe water.",
-   "source": {
-    "label": "WHO/UNICEF, 2024",
-    "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=SS"
    },
    "url": "https://perfectnations.com/blueprints/south-sudan/"
   },
@@ -13694,14 +13694,14 @@
    "nation": "Sri Lanka",
    "slug": "sri-lanka",
    "region": "Asia",
-   "standard": "Health",
+   "standard": "Shelter",
    "finance": "Private investors",
-   "title": "Clinics for the Estates and the North",
-   "challenge": "Sri Lanka scores 72 of 100 on the WHO index of essential health service coverage.",
-   "advises": "Sri Lanka should invite private investors to finance primary care centres in the tea estates and the northern and eastern provinces, in partnership with the free public health service, so essential care reaches every family.",
+   "title": "Lasting Homes for City Families",
+   "challenge": "44.7% of city dwellers in Sri Lanka live in slums.",
+   "advises": "Sri Lanka should invite private investors and its housing banks to finance the renewal of crowded city settlements, with toilets, drainage and secure tenure on or near the same land, so every city family lives in a safe home.",
    "source": {
-    "label": "WHO, 2023",
-    "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~LKA"
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=LK"
    },
    "url": "https://perfectnations.com/blueprints/sri-lanka/"
   },
@@ -15105,14 +15105,14 @@
    "nation": "Zambia",
    "slug": "zambia",
    "region": "Africa",
-   "standard": "Food",
+   "standard": "Shelter",
    "finance": "Development banks",
-   "title": "Irrigation for Zambian Harvests",
-   "challenge": "45.8% of people in Zambia are moderately or severely food insecure.",
-   "advises": "Zambia should finance irrigation, storage and crop insurance for small farms with the African Development Bank and the World Bank, so every household eats well even in a drought.",
+   "title": "Safe Homes for Lusaka and the Copperbelt",
+   "challenge": "48.3% of city dwellers in Zambia live in slums.",
+   "advises": "Zambia should finance the upgrading of informal settlements in Lusaka and the Copperbelt towns with the African Development Bank and the World Bank, with water, toilets, drainage and title, so every family lives in a safe home.",
    "source": {
-    "label": "FAO, 2024",
-    "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=ZM"
+    "label": "UN-Habitat, 2022",
+    "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=ZM"
    },
    "url": "https://perfectnations.com/blueprints/zambia/"
   },
