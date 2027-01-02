@@ -1,0 +1,826 @@
+{
+ "about": "What changes every day on the Deals page (30 Dec 2026): one story and one country of focus a day, New York time. day number since start, modulo the list. Add a story at the end: every figure from a published Deal Note. show is on the screen; say, when given, is what the narrator reads; deal is the deal the narrator has reached.",
+ "start": "2026-12-30",
+ "stories": [
+  {
+   "key": "india-clean-energy",
+   "published": "2026-12-29",
+   "question": "Who is financing India’s clean energy?",
+   "answer": "Mostly global banks. They lend because a World Bank Group guarantee stands behind the loan.",
+   "pattern": "Three of the four deals pass through lenders owned by the Indian state. Only the smallest is private from end to end, and it is the one that reaches rooftops.",
+   "by": "Who lends",
+   "deals": [
+    {
+     "note": 267,
+     "fig": "$1bn",
+     "size": 1000,
+     "title": "Up to $1 billion for solar and batteries",
+     "who": "Citi $400m, HSBC $300m, J.P. Morgan $200m and MUFG Bank $100m, to the state-owned lender NaBFID",
+     "risk": "Covered by MIGA, the World Bank Group’s guarantee agency",
+     "use": "About 2.4 GW of solar and 2.0 GWh of storage",
+     "when": "Announced 8 December 2026"
+    },
+    {
+     "note": 264,
+     "fig": "$321.5m",
+     "size": 321.5,
+     "title": "Up to $321.5 million to refinance solar",
+     "who": "Citi, HSBC and J.P. Morgan, to the state-owned lender IIFCL",
+     "risk": "Covered by MIGA",
+     "use": "Longer funding, over 15 years, for solar projects now on short bridge loans",
+     "when": "Announced 22 December 2026"
+    },
+    {
+     "note": 277,
+     "fig": "$300m",
+     "size": 300,
+     "title": "$300 million for solar, wind and storage",
+     "who": "The New Development Bank, to the state-owned lender REC",
+     "risk": "Carried by the New Development Bank on a non-sovereign loan",
+     "use": "REC’s loans to private solar-wind and battery projects",
+     "when": "Borrowing announced 28 December 2026"
+    },
+    {
+     "note": 274,
+     "fig": "$16m",
+     "size": 16,
+     "title": "$16 million for homes and small firms",
+     "who": "Lightrock and existing investors, buying a stake in Metafin",
+     "risk": "Carried by the investors, with no guarantee reported",
+     "use": "Metafin’s growth as a lender for rooftop solar in new states",
+     "when": "Reported 22 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "say": "Who is financing India's clean energy? Mostly, global banks.",
+     "show": "Who is financing India’s clean energy? Mostly global banks."
+    },
+    {
+     "say": "Four banks are lending up to one billion dollars for solar and batteries. Three of them are lending up to three hundred and twenty-one and a half million more, to refinance solar projects.",
+     "show": "Four banks are lending up to $1 billion for solar and batteries. Three of them are lending up to $321.5 million more, to refinance solar projects.",
+     "deal": 0
+    },
+    {
+     "say": "They lend because a World Bank Group guarantee stands behind both loans.",
+     "show": "They lend because a World Bank Group guarantee stands behind both loans."
+    },
+    {
+     "say": "A third deal, for three hundred million dollars, comes from the New Development Bank.",
+     "show": "A third deal, for $300 million, comes from the New Development Bank.",
+     "deal": 2
+    },
+    {
+     "say": "Only the smallest deal, sixteen million dollars for rooftop solar, is private from end to end.",
+     "show": "Only the smallest deal, $16 million for rooftop solar, is private from end to end.",
+     "deal": 3
+    }
+   ],
+   "brief": "Now, the story. Who is financing India’s clean energy? Four deals this month point to one answer: mostly global banks, with a World Bank Group guarantee behind their loans."
+  },
+  {
+   "key": "women-homes-business",
+   "published": "2026-12-30",
+   "question": "Who is financing women’s homes and businesses?",
+   "answer": "Development banks lead two of the three deals. Private investors put money into two.",
+   "pattern": "Where private investors take part, someone else softens the risk: a guarantee and a first-loss layer in one deal, a concessional loan from Canada in the other.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 292,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for women’s home ownership in India",
+     "who": "British International Investment, to Piramal Finance",
+     "risk": "No guarantee reported",
+     "use": "Home finance for women on low incomes, and for very small and small firms owned by women",
+     "when": "Announced 21 December 2026"
+    },
+    {
+     "note": 281,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million of private credit for women-led firms",
+     "who": "Aegon Asset Management and other institutional investors, through ALMA",
+     "risk": "A $75 million partial guarantee from GuarantCo, and a $10 million first-loss layer from ALMA",
+     "use": "Loans to women-led firms, lenders to women and climate-positive firms in Asia and Sub-Saharan Africa",
+     "when": "Announced 29 October 2026"
+    },
+    {
+     "note": 230,
+     "fig": "$45m",
+     "size": 45,
+     "title": "$45 million for women microborrowers in Pakistan",
+     "who": "The Asian Development Bank up to $25m, the private fund ILX up to $15m, and a Canadian climate fund up to $5m",
+     "risk": "The Canadian money is a concessional loan. No guarantee is reported",
+     "use": "Small loans, and insurance that eases repayments after floods and extreme heat",
+     "when": "Signing announced 17 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing women’s homes and businesses? Development banks lead two of these three deals."
+    },
+    {
+     "show": "In India, British International Investment is lending $100 million to Piramal Finance, so that more women own a home, with their names on the property title.",
+     "deal": 0
+    },
+    {
+     "show": "Across Asia and Sub-Saharan Africa, $100 million of private credit is meant for women-led firms and for lenders to women. A guarantee covers part of the risk.",
+     "deal": 1
+    },
+    {
+     "show": "In Pakistan, $45 million goes to the Kashf Foundation, for small loans to women.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing women’s homes and businesses? Three deals show development banks and private investors working side by side."
+  },
+  {
+   "key": "pacific-islands-disaster",
+   "published": "2026-12-30",
+   "question": "Who stands behind Pacific islands when disaster strikes?",
+   "answer": "The World Bank, the Asian Development Bank and a regional insurer, with terms set before the disaster.",
+   "pattern": "Each deal has a trigger. In Samoa and Tonga it is a declared emergency. In the insurance pilot it is the severity of the drought.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 234,
+     "fig": "$30m",
+     "size": 30,
+     "title": "$30 million for Samoa",
+     "who": "The World Bank Group",
+     "risk": "$20 million stands ready until Samoa declares an emergency; $10 million is an upfront grant",
+     "use": "Disaster response, with reforms such as stronger drought management and early warning",
+     "when": "Announced 14 December 2026"
+    },
+    {
+     "note": 173,
+     "fig": "$10m",
+     "size": 10,
+     "title": "$10 million for Tonga’s drought",
+     "who": "The Asian Development Bank",
+     "risk": "Released after the government declared a drought emergency on 19 November",
+     "use": "Emergency response and early recovery for water, farming and livestock",
+     "when": "Announced 1 December 2026"
+    },
+    {
+     "note": 175,
+     "fig": "$6m",
+     "size": 6,
+     "title": "Up to $6 million of drought insurance",
+     "who": "The Pacific Catastrophe Risk Insurance Company, with premium support from a trust fund backed by Japan",
+     "risk": "Carried by the insurer, up to $6 million for the three nations together",
+     "use": "Drought cover for Micronesia, the Marshall Islands and Nauru, with payouts within ten days of a trigger",
+     "when": "Reported 30 November 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who stands behind Pacific islands when disaster strikes? Two development banks and a regional insurer."
+    },
+    {
+     "show": "Samoa has $30 million from the World Bank Group. Two thirds of it stands ready until an emergency is declared.",
+     "deal": 0
+    },
+    {
+     "show": "Tonga has $10 million from the Asian Development Bank, after it declared a drought emergency.",
+     "deal": 1
+    },
+    {
+     "show": "And three island nations share up to $6 million of drought insurance, in a two-year pilot.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who stands behind Pacific islands when disaster strikes? Three deals set the terms before the disaster comes."
+  },
+  {
+   "key": "africa-sun-wind",
+   "published": "2026-12-30",
+   "question": "Who is financing Africa’s sun and wind?",
+   "answer": "The African Development Bank in two of the three deals. A commercial bank leads the third.",
+   "pattern": "Egypt’s wind farm has one buyer for 25 years. Zambia’s solar plant has no such contract today: it sells its power on the regional market.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 194,
+     "fig": "$400m",
+     "size": 400,
+     "title": "$400 million for solar power in Nigeria",
+     "who": "The African Development Bank",
+     "risk": "Carried by the African Development Bank; about $450 million of private and local capital is still to be raised",
+     "use": "Solar mini-grids and off-grid systems, to reach about 7.5 million people",
+     "when": "Approved 15 December 2026"
+    },
+    {
+     "note": 179,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for a wind farm in Egypt",
+     "who": "The African Development Bank",
+     "risk": "A state guarantee stands behind the 25-year power contract. Freedom House rates Egypt Not Free",
+     "use": "The 900 MW Shadwan wind farm on the Red Sea coast",
+     "when": "Announced 14 December 2026"
+    },
+    {
+     "note": 275,
+     "fig": "$86.2m",
+     "size": 86.2,
+     "title": "$86.2 million for a solar plant in Zambia",
+     "who": "Standard Bank South Africa, with the Dutch development bank FMO",
+     "risk": "Carried by the lenders, with limited support from the owner’s parent company",
+     "use": "The third phase of the Mailo solar plant, and refinancing of an earlier loan",
+     "when": "Financial close announced 17 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing Africa’s sun and wind? The African Development Bank, in two of these three deals."
+    },
+    {
+     "show": "It is lending Nigeria $400 million for solar mini-grids and off-grid systems, meant to reach about seven and a half million people.",
+     "deal": 0
+    },
+    {
+     "show": "It approved $100 million for a large wind farm in Egypt.",
+     "deal": 1
+    },
+    {
+     "show": "In Zambia, a commercial bank leads. Standard Bank and its partner have committed $86.2 million for a solar plant.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing Africa’s sun and wind? The African Development Bank stands in two of three deals, and a commercial bank leads the third."
+  },
+  {
+   "key": "small-farmers",
+   "published": "2026-12-30",
+   "question": "Who is financing small farmers?",
+   "answer": "Development banks, in all four deals. Two go through governments, and two through companies that buy from farmers.",
+   "pattern": "The company deals keep trade moving, from fertiliser to harvest. The government deals reach what no single farmer can build or carry alone: canals, and a season of support.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 232,
+     "fig": "$400m",
+     "size": 400,
+     "title": "$400 million for irrigation in Indonesia",
+     "who": "The Asian Development Bank",
+     "risk": "The terms are not yet stated",
+     "use": "18 irrigation schemes, serving about 200,000 households in nine provinces",
+     "when": "Approval announced 16 December 2026"
+    },
+    {
+     "note": 233,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for coffee and cotton farmers",
+     "who": "The Asian Development Bank, to Louis Dreyfus Company",
+     "risk": "No guarantee reported",
+     "use": "Working capital to buy from about 46,000 smallholders in India, Indonesia, Pakistan and Vietnam",
+     "when": "Signing announced 14 December 2026"
+    },
+    {
+     "note": 201,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for fertiliser and farm inputs",
+     "who": "British International Investment, to ETG",
+     "risk": "The loan rewards ETG for meeting targets on emissions and forests",
+     "use": "Fertiliser first for Zambia, Uganda, Tanzania and Malawi",
+     "when": "Announced 14 December 2026"
+    },
+    {
+     "note": 248,
+     "fig": "$30m",
+     "size": 30,
+     "title": "$30 million for Malawi’s farm season",
+     "who": "The African Development Fund, as a grant",
+     "risk": "A grant, so Malawi takes on no debt",
+     "use": "The 2026/27 farm season, as El Niño threatens harvests",
+     "when": "Announced 18 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing small farmers? Development banks, in all four of these deals."
+    },
+    {
+     "show": "The largest, $400 million, repairs irrigation for about 200,000 households in Indonesia.",
+     "deal": 0
+    },
+    {
+     "show": "Two loans of $100 million each go to companies that trade with farmers. One buys coffee and cotton in four Asian nations.",
+     "deal": 1
+    },
+    {
+     "show": "The other starts with fertiliser for four African nations.",
+     "deal": 2
+    },
+    {
+     "show": "And Malawi has a grant of $30 million for its farm season.",
+     "deal": 3
+    }
+   ],
+   "brief": "Now, the story. Who is financing small farmers? Four deals reach them by two roads: through governments, and through the companies that buy from farmers."
+  },
+  {
+   "key": "small-firms-americas",
+   "published": "2026-12-30",
+   "question": "Who is financing small firms in Latin America and the Caribbean?",
+   "answer": "IDB Invest, in three different ways: a shared loan, a stake in a bank and money for unpaid invoices.",
+   "pattern": "None of the three lends to a small firm directly. Each one strengthens a local lender that already knows its clients.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 279,
+     "fig": "$100m",
+     "size": 100,
+     "title": "Up to $100 million for Mibanco in Peru",
+     "who": "IDB Invest, up to half in Peruvian soles; other lenders up to half",
+     "risk": "Unsecured, so carried by the lenders",
+     "use": "Loans to micro, small and medium-sized firms",
+     "when": "Announced 23 December 2026"
+    },
+    {
+     "note": 199,
+     "fig": "$20m",
+     "size": 20,
+     "title": "Up to $20 million for a stake in Finabank, Suriname",
+     "who": "IDB Invest, buying up to 20% of the bank",
+     "risk": "Carried by IDB Invest as a shareholder, in local currency",
+     "use": "More lending to small and medium-sized firms",
+     "when": "Announced 4 December 2026"
+    },
+    {
+     "note": 249,
+     "fig": "$10m",
+     "size": 10,
+     "title": "$10 million for Coval in Chile and Peru",
+     "who": "IDB Invest, which also set up a 15 billion peso facility in Colombia",
+     "risk": "No guarantee reported",
+     "use": "Mainly factoring: a small firm receives the money for its invoices early",
+     "when": "Announced 18 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing small firms in Latin America and the Caribbean? Here, one institution does it in three different ways."
+    },
+    {
+     "show": "In Peru, IDB Invest is arranging up to $100 million for Mibanco, a bank for very small firms.",
+     "deal": 0
+    },
+    {
+     "show": "In Suriname, it approved up to $20 million for a stake in Finabank.",
+     "deal": 1
+    },
+    {
+     "show": "And it is lending $10 million to Coval, which gives small firms early money for their invoices.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing small firms in Latin America and the Caribbean? IDB Invest appears in all three deals, each time in a different way."
+  },
+  {
+   "key": "clean-water",
+   "published": "2026-12-30",
+   "question": "Who is financing clean water?",
+   "answer": "Development banks in three of the four deals. In India, a blended climate fund and a commercial bank.",
+   "pattern": "Size is not reach. Zambia’s $8.4 million grant is the smallest of the four, and is expected to reach about 836,000 people.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 300,
+     "fig": "$165m",
+     "size": 165,
+     "title": "$165 million for rural water in Sindh, Pakistan",
+     "who": "The Asian Development Bank",
+     "risk": "Borrowed by the Government of Pakistan",
+     "use": "Rural water and sanitation, expected to reach about 1.5 million people",
+     "when": "Signed 29 December 2026"
+    },
+    {
+     "note": 271,
+     "fig": "$100.2m",
+     "size": 100.2,
+     "title": "$100.2 million for city water in India",
+     "who": "The GAIA Climate Loan Fund $70.2m and MUFG Bank $30m, to the state-owned lender HUDCO",
+     "risk": "Unsecured. The Green Climate Fund takes the first loss inside the GAIA fund",
+     "use": "Water supply, sanitation and drainage in cities",
+     "when": "Announced 17 December 2026"
+    },
+    {
+     "note": 177,
+     "fig": "$59.5m",
+     "size": 59.5,
+     "title": "$59.5 million for the south of Madagascar",
+     "who": "The World Bank and three trust funds",
+     "risk": "$50 million is credit and $9.5 million is grants",
+     "use": "Pipelines and water systems for about 200,000 more people",
+     "when": "Approved 4 December 2026"
+    },
+    {
+     "note": 257,
+     "fig": "$8.4m",
+     "size": 8.4,
+     "title": "$8.4 million for four water utilities in Zambia",
+     "who": "The African Development Fund, as a grant",
+     "risk": "A grant, covering 92% of the project cost",
+     "use": "Protection of water supply against drought and floods",
+     "when": "Announced 23 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing clean water? Mostly, development banks."
+    },
+    {
+     "show": "Pakistan signed $165 million with the Asian Development Bank, mostly for rural water and sanitation in Sindh.",
+     "deal": 0
+    },
+    {
+     "show": "In India, a climate fund and MUFG Bank are lending $100.2 million for city water and sanitation.",
+     "deal": 1
+    },
+    {
+     "show": "Madagascar has $59.5 million more for its dry south.",
+     "deal": 2
+    },
+    {
+     "show": "And the smallest deal, $8.4 million in Zambia, is expected to reach about 836,000 people.",
+     "deal": 3
+    }
+   ],
+   "brief": "Now, the story. Who is financing clean water? Four deals point mostly to development banks, and the smallest reaches further than its size suggests."
+  },
+  {
+   "key": "grid-batteries",
+   "published": "2026-12-30",
+   "question": "Who is financing batteries for the power grid?",
+   "answer": "Public development lenders, in all three deals.",
+   "pattern": "A battery earns its keep when the sun goes down. In each deal something steadies the lender’s risk: an Italian guarantee in Chile, a 20-year tariff in the Philippines, grants beside the loan in Palau.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 225,
+     "fig": "$200m",
+     "size": 200,
+     "title": "$200 million for batteries and the grid in Chile",
+     "who": "The European Investment Bank, to Enel Chile",
+     "risk": "SACE, backed by the Italian state, covers up to 80% of the lender’s exposure",
+     "use": "Three large battery systems, and upgrades to the Santiago grid",
+     "when": "Reported 15 December 2026"
+    },
+    {
+     "note": 294,
+     "fig": "$40m",
+     "size": 40,
+     "title": "$40 million more for solar and batteries",
+     "who": "British International Investment and Pentagreen Capital, to ib vogt",
+     "risk": "The main project has a 20-year tariff from a government auction",
+     "use": "Solar with storage in the Philippines and South-East Asia",
+     "when": "Announced 23 December 2026"
+    },
+    {
+     "note": 235,
+     "fig": "$10m",
+     "size": 10,
+     "title": "$10 million for Palau’s power supply",
+     "who": "The Asian Development Bank, beside grants of $6 million and $700,000",
+     "risk": "A concessional loan to Palau",
+     "use": "A battery system for the main grid, and six new generators",
+     "when": "Announced 11 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing batteries for the power grid? Public development lenders, in all three of these deals."
+    },
+    {
+     "show": "The European Investment Bank is lending $200 million in Chile, with an Italian guarantee behind most of it.",
+     "deal": 0
+    },
+    {
+     "show": "In the Philippines and South-East Asia, two investors are adding $40 million for solar with batteries.",
+     "deal": 1
+    },
+    {
+     "show": "And Palau is borrowing $10 million for a battery system and new generators.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing batteries for the power grid? Public development lenders stand in all three deals."
+  },
+  {
+   "key": "clinics-medicines",
+   "published": "2026-12-30",
+   "question": "Who is financing clinics and medicines?",
+   "answer": "The World Bank, the Asian Development Bank and a partnership led by the Global Fund.",
+   "pattern": "The three deals work at three points: results in the clinic, the building itself, and the order for medicines before it is placed.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 240,
+     "fig": "$410m",
+     "size": 410,
+     "title": "$410 million for primary care in Uganda",
+     "who": "The World Bank Group, including grants of $50 million and $40 million",
+     "risk": "Most is released only after an independent agency confirms results. Freedom House rates Uganda Not Free",
+     "use": "The first phase of a ten-nation programme for primary health care",
+     "when": "Announced 21 December 2026"
+    },
+    {
+     "note": 258,
+     "fig": "$250m+",
+     "size": 250,
+     "title": "Over $250 million to buy health products",
+     "who": "The Global Fund, the Gates Foundation, MedAccess and the Children’s Investment Fund Foundation",
+     "risk": "How the partners share the risk is not stated",
+     "use": "Better prices from manufacturers, and early finance for government buyers",
+     "when": "Announced 16 December 2026"
+    },
+    {
+     "note": 170,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for rural hospitals in Papua New Guinea",
+     "who": "The Asian Development Bank, beside a $139.5 million grant from Australia",
+     "risk": "A concessional loan to Papua New Guinea",
+     "use": "District hospitals and health centres in nine rural districts",
+     "when": "Announced 9 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing clinics and medicines? Two development banks, and a partnership led by the Global Fund."
+    },
+    {
+     "show": "Uganda has a first $410 million from the World Bank Group. Most of it is released only when results are confirmed.",
+     "deal": 0
+    },
+    {
+     "show": "The Global Fund and its partners unlocked over $250 million to help nations buy health products.",
+     "deal": 1
+    },
+    {
+     "show": "And Papua New Guinea is borrowing $100 million for rural hospitals, beside a grant from Australia.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing clinics and medicines? Two development banks and a partnership led by the Global Fund, each at a different point."
+  },
+  {
+   "key": "europe-electricity",
+   "published": "2026-12-30",
+   "question": "Who is financing Europe’s electricity?",
+   "answer": "Two public banks. The European Investment Bank is in the two larger deals, and the EBRD in the two smaller ones.",
+   "pattern": "The two larger loans add clean power and electric heat. The two smaller ones keep the grid steady, with a battery in Romania and new controls in North Macedonia.",
+   "by": "Who lends",
+   "deals": [
+    {
+     "note": 295,
+     "fig": "€310m",
+     "size": 310,
+     "title": "Up to €310 million for Iberdrola",
+     "who": "The European Investment Bank",
+     "risk": "No guarantee stated",
+     "use": "Solar, vehicle charging and electric heat for industry in Spain, Italy and Portugal",
+     "when": "Announced 23 December 2026"
+    },
+    {
+     "note": 195,
+     "fig": "€150m",
+     "size": 150,
+     "title": "€150 million for wind in Austria",
+     "who": "The European Investment Bank, to Vienna’s city-owned utility group",
+     "risk": "No guarantee stated",
+     "use": "The first part of a €400 million loan for 16 wind farms",
+     "when": "Reported 16 December 2026"
+    },
+    {
+     "note": 255,
+     "fig": "€23.4m",
+     "size": 23.4,
+     "title": "€23.4 million for a battery in Romania",
+     "who": "The EBRD, to a Romanian subsidiary of Scatec",
+     "risk": "A first-loss guarantee from the European Union’s InvestEU programme",
+     "use": "An 88 MW battery system in Bacău County",
+     "when": "Announced 22 December 2026"
+    },
+    {
+     "note": 286,
+     "fig": "€18.6m",
+     "size": 18.6,
+     "title": "Up to €18.6 million for North Macedonia’s grid",
+     "who": "The EBRD, to the state-owned operator MEPSO",
+     "risk": "Guaranteed by the state",
+     "use": "Cybersecurity, control systems and a new transformer",
+     "when": "Announced 22 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing Europe’s electricity? Two public banks."
+    },
+    {
+     "show": "The European Investment Bank approved up to €310 million for Iberdrola, across three nations.",
+     "deal": 0
+    },
+    {
+     "show": "It also signed €150 million for wind farms in Austria.",
+     "deal": 1
+    },
+    {
+     "show": "The European Bank for Reconstruction and Development is lending €23.4 million for a battery in Romania.",
+     "deal": 2
+    },
+    {
+     "show": "And it is lending up to €18.6 million to protect the grid of North Macedonia.",
+     "deal": 3
+    }
+   ],
+   "brief": "Now, the story. Who is financing Europe’s electricity? Two public banks stand behind all four deals."
+  },
+  {
+   "key": "fuel-fertiliser-prices",
+   "published": "2026-12-30",
+   "question": "Who helps when fuel and fertiliser prices rise?",
+   "answer": "Development banks, with money that goes straight to the national budget.",
+   "pattern": "Budget support moves quickly, and it is harder to follow than a road or a school. Freedom House rates all three nations Not Free, so how the money is reported matters.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 246,
+     "fig": "$107.2m",
+     "size": 107.2,
+     "title": "$107.2 million for Burkina Faso",
+     "who": "The African Development Bank Group, almost all of it in loans",
+     "risk": "The release does not describe independent monitoring",
+     "use": "At least 200,000 tonnes of subsidised fertiliser and 12,000 tonnes of certified seed",
+     "when": "Announced 18 December 2026"
+    },
+    {
+     "note": 287,
+     "fig": "$40.2m",
+     "size": 40.23,
+     "title": "$40.23 million for Guinea",
+     "who": "The African Development Bank Group, in loans and grants",
+     "risk": "Budget support, with electronic procurement included in the programme",
+     "use": "Subsidised fertiliser for two seasons, and the finances of the energy sector",
+     "when": "Approved 16 December 2026"
+    },
+    {
+     "note": 261,
+     "fig": "$8m",
+     "size": 8,
+     "title": "$8 million for Tajikistan",
+     "who": "The Asian Development Bank, as a grant",
+     "risk": "The release does not state how use of the grant is monitored",
+     "use": "Revenue given up when taxes on imported fuel were cut, so that social benefits and wages are protected",
+     "when": "Announced 23 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who helps when fuel and fertiliser prices rise? Development banks, with money for the national budget."
+    },
+    {
+     "show": "Burkina Faso has $107.2 million, mostly for subsidised fertiliser and seed.",
+     "deal": 0
+    },
+    {
+     "show": "Guinea has $40.23 million, for fertiliser and for its energy sector.",
+     "deal": 1
+    },
+    {
+     "show": "And Tajikistan has a grant of $8 million, after it cut taxes on imported fuel.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who helps when fuel and fertiliser prices rise? Three deals show development banks sending money straight to the national budget."
+  },
+  {
+   "key": "affordable-homes",
+   "published": "2026-12-30",
+   "question": "Who is financing affordable homes?",
+   "answer": "Development banks, in all three deals. One lends to a government, and two lend through private lenders.",
+   "pattern": "In The Bahamas the money builds and repairs homes. In India and Jamaica it reaches families as housing finance.",
+   "by": "Who funds it",
+   "deals": [
+    {
+     "note": 292,
+     "fig": "$100m",
+     "size": 100,
+     "title": "$100 million for women’s home ownership in India",
+     "who": "British International Investment, to Piramal Finance",
+     "risk": "No guarantee reported",
+     "use": "Home finance for women on low incomes beyond the major cities",
+     "when": "Announced 21 December 2026"
+    },
+    {
+     "note": 190,
+     "fig": "$60m",
+     "size": 60,
+     "title": "Up to $60 million for homes in Jamaica",
+     "who": "IDB Invest, to VM Group",
+     "risk": "Half is an unsecured loan. The other half is a guarantee, not yet committed",
+     "use": "Affordable mortgages, green projects and small firms",
+     "when": "Signed 4 December 2026"
+    },
+    {
+     "note": 188,
+     "fig": "$50m",
+     "size": 50,
+     "title": "$50 million for homes in The Bahamas",
+     "who": "The Inter-American Development Bank",
+     "risk": "Guaranteed by the state",
+     "use": "About 180 new homes, 60 rental homes repaired and about 700 small loans for repairs",
+     "when": "Approved 8 December 2026"
+    }
+   ],
+   "script": [
+    {
+     "show": "Who is financing affordable homes? Development banks, in all three of these deals."
+    },
+    {
+     "show": "British International Investment is lending $100 million in India, to bring home finance to more women.",
+     "deal": 0
+    },
+    {
+     "show": "In Jamaica, IDB Invest signed up to $60 million with VM Group, for affordable mortgages and more.",
+     "deal": 1
+    },
+    {
+     "show": "And The Bahamas has $50 million to build about 180 homes, and to repair many more.",
+     "deal": 2
+    }
+   ],
+   "brief": "Now, the story. Who is financing affordable homes? Development banks stand in all three deals."
+  }
+ ],
+ "focus": [
+  "ukraine",
+  "kenya",
+  "philippines",
+  "peru",
+  "morocco",
+  "bangladesh",
+  "romania",
+  "zambia",
+  "vietnam",
+  "jordan",
+  "nigeria",
+  "sri-lanka",
+  "colombia",
+  "uzbekistan",
+  "south-africa",
+  "indonesia",
+  "ecuador",
+  "turkiye",
+  "senegal",
+  "nepal",
+  "mexico",
+  "armenia",
+  "tanzania",
+  "papua-new-guinea",
+  "argentina",
+  "oman",
+  "ethiopia",
+  "india",
+  "jamaica",
+  "albania",
+  "uganda",
+  "thailand",
+  "barbados",
+  "egypt",
+  "ghana",
+  "samoa",
+  "uruguay",
+  "montenegro",
+  "cote-divoire",
+  "cambodia",
+  "el-salvador",
+  "tunisia",
+  "malawi",
+  "maldives",
+  "chile",
+  "kazakhstan",
+  "mozambique",
+  "pakistan",
+  "panama",
+  "mauritania",
+  "malaysia",
+  "bolivia",
+  "kyrgyzstan",
+  "angola",
+  "marshall-islands",
+  "honduras",
+  "rwanda",
+  "tajikistan",
+  "cameroon",
+  "brazil",
+  "dr-congo",
+  "niger"
+ ]
+}

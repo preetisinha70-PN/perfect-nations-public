@@ -1,0 +1,20 @@
+{
+  "about": "Recordings that are written by hand. say is what the narrator reads; show is what the screen shows. The deal, nation and daily recordings are written by tools/deal_audio.py from the published record. The stories are in daily.json.",
+  "extras": {
+    "minister-trailer": [
+      { "say": "What does your nation own? What do your people need most? And, what deal would you sign tomorrow?", "show": "" },
+      { "say": "Three questions. Three minutes. One voice from the nation, beside its deals.", "show": "" },
+      { "say": "The Minister's Three Minutes. Coming to Perfect Nations.", "show": "" }
+    ]
+  },
+  "terms": [
+    ["The B loan", "A development bank lends in its own name, and private investors take a share of the loan, and of its risk."],
+    ["On-lending", "The borrower lends the money on to others, who carry out the projects."],
+    ["First loss", "One investor agrees to lose money first, which makes the deal safer for the others."],
+    ["The guarantee", "A stronger party promises to pay the lenders if the borrower does not."],
+    ["Outcome bond", "Part of the return depends on results that are measured and checked."],
+    ["Nonsovereign loan", "The loan goes to a company or public body, and the national government does not guarantee it."],
+    ["Debt swap", "A nation replaces costly debt with cheaper debt, and spends part of the saving on an agreed purpose."]
+  ],
+  "sound": { "MIGA": "Meega", "HUDCO": "Hudco", "IFFIm": "If-im", "UNICEF": "Unicef", "COP31": "Cop thirty-one", "Yas": "Yass", "CO2": "carbon dioxide", "CO₂": "carbon dioxide", "PROPARCO": "Proparco", "ASEAN": "Aseean", "FONPLATA": "Fonplata", "SMEs": "small and medium enterprises", "SME": "small and medium enterprise", "MSMEs": "small enterprises", "GWh": "gigawatt-hours", "MWh": "megawatt-hours", "MWp": "megawatts", "MW": "megawatts", "GW": "gigawatts", "km": "kilometres", "No.": "number" }
+}
