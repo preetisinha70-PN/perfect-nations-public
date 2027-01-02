@@ -1,15 +1,16 @@
 <!-- ===========================================================================
-PERFECT NATIONS - ENABLERS - v2.2 - 2027-01-02
+PERFECT NATIONS - ENABLERS - v2.3 - 2027-01-02
 Served live from GitHub (pages/enablers.html) by the Perfect Nations Live Pages plugin on /enablers/, in place of the
 Custom HTML block whose root id is pn-enablers. BUILT by tools/build_enablers.py from src/enablers.html,
 data/enablers.json and the deal index (tools/deals_index.py); do not edit the built file.
+v2.3 (2 Jan 2027, Preeti Sinha, President and CEO: "Build all three"): the page carries the newest deals of each kind, and the
+  search looks through those; every one is in the app. The file with the whole record is gone.
 v2.0 (29 Dec 2026, Preeti Sinha, President and CEO: "I need to make each of the pages ... more eye-catching and attractive in
   design"): the look of the seven BASE standard pages: the name beside a picture and the size of the record, the kinds of enabler
   as large figures that open their deals, the deals on Earthrise, the investors as gold bars, and a map of the nations with
   the most enabler deals.
 v1.0 to v1.4 (29 Nov to 17 Dec 2026), Preeti Sinha, Founder: "Ok go for it": every development deal that serves no BASE
   standard directly has a home here. Fossil-fuel production or export and defence spending are left out. Counts, never sums.
-  The newest deals of each kind come with the page; the full record, data/enablers-deals.json, follows from GitHub.
 =========================================================================== -->
 <style>
 #pn-enablers{
@@ -330,14 +331,13 @@ article:has(#pn-enablers) .entry-header{ display:none !important; }
 @media (prefers-reduced-motion:reduce){ #pn-enablers *{ animation:none !important; transition:none !important; } }
 </style>
 
-<div id="pn-enablers"
-  data-feed="https://raw.githubusercontent.com/preetisinha70-PN/perfect-nations-public/main/data/enablers-deals.json https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/data/enablers-deals.json">
+<div id="pn-enablers">
   <div class="sp-strip"><div class="sp-in"><nav aria-label="The BASE standards"><a href="https://perfectnations.com/food/">Food</a><a href="https://perfectnations.com/water/">Water</a><a href="https://perfectnations.com/shelter/">Shelter</a><a href="https://perfectnations.com/energy/">Energy</a><a href="https://perfectnations.com/education/">Education</a><a href="https://perfectnations.com/health/">Health</a><a href="https://perfectnations.com/livelihood/">Livelihood</a><span aria-current="page">Enablers</span></nav></div></div>
 
   <header class="sp-hero">
     <div class="sp-t"><h1>Enablers</h1><p class="sp-line">The roads, reforms and finance that make BASE possible.</p></div>
     <figure class="sp-pic"><img src="https://perfectnations.com/wp-content/uploads/2026/12/pn-deal-enablers-port.jpg" alt="Two port workers check a list on the quay as cranes unload a cargo ship. Perfect Nations image." width="1080" height="1080" decoding="async" fetchpriority="high"></figure>
-    <div class="sp-g"><p class="sp-gap" data-pn-n="enablers">3,524</p><p class="sp-gapl">Enabler deals in the Perfect Nations deal database</p><p class="sp-gaps"><a href="https://app.perfectnations.com/register" target="_blank" rel="noopener">Co-Designers open every one in the app</a></p></div>
+    <div class="sp-g"><p class="sp-gap" data-pn-n="enablers">1,821</p><p class="sp-gapl">Enabler deals in the Perfect Nations deal database</p><p class="sp-gaps"><a href="https://app.perfectnations.com/register" target="_blank" rel="noopener">Co-Designers open every one in the app</a></p></div>
   </header>
 
   <nav class="sp-tabs" aria-label="On this page"><div class="sp-in"><a class="sp-tab" href="#st-kinds">Kinds<em>5</em></a><a class="sp-tab" href="#st-deals">Deals<em>1,821</em></a><a class="sp-tab" href="#st-investors">Investors<em>10</em></a><a class="sp-tab" href="#st-nations">Nations<em>188</em></a></div></nav>
@@ -354,10 +354,10 @@ article:has(#pn-enablers) .entry-header{ display:none !important; }
     <div class="sp-in">
       <h2 class="sp-h" id="st-deals-h">1,821 enabler deals, in 188 nations</h2>
       <p class="sp-sub">The financing behind the nation blueprints that serves no single BASE standard, newest first.</p>
-      <input class="sp-q" id="st-dq" type="search" autocomplete="off" placeholder="Search a nation, deal or investor" aria-label="Search the deals">
+      <input class="sp-q" id="st-dq" type="search" autocomplete="off" placeholder="Search the newest deals" aria-label="Search the newest deals">
       <div class="sp-tools" role="group" aria-label="Filter the deals by kind"><button type="button" class="sp-f" data-c="all" aria-pressed="true">All<em>1821</em></button><button type="button" class="sp-f" data-c="climate" aria-pressed="false">Resilience and recovery<em>411</em></button><button type="button" class="sp-f" data-c="trade" aria-pressed="false">Trade and business finance<em>348</em></button><button type="button" class="sp-f" data-c="transport" aria-pressed="false">Transport and ports<em>168</em></button><button type="button" class="sp-f" data-c="governance" aria-pressed="false">Governance and budget support<em>167</em></button><button type="button" class="sp-f" data-c="digital" aria-pressed="false">Digital<em>46</em></button><button type="button" class="sp-f" data-c="other" aria-pressed="false">Other development<em>681</em></button></div>
       <ul class="sp-l" id="st-dt"><li class="sp-d"><b class="is-long">No amount on record</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/algeria/">Algeria</a></p><h3><a href="https://sonatrach.com/en/sonatrach-and-the-german-company-vng-sign-contract-for-natural-gas-supply/" target="_blank" rel="noopener">Natural gas supply to Germany</a></h3></div><div><p>Sonatrach &#183; VNG</p><p>Signed, Jan 2027. Other development</p></div></li><li class="sp-d"><b>$500M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/vietnam/">Vietnam</a></p><h3><a href="https://www.adb.org/news/adb-viet-nam-sign-500-million-loan-boost-private-sector-growth-and-competitiveness" target="_blank" rel="noopener">Accelerating Competitiveness and Trade Program, Subprogram 1</a></h3></div><div><p>Asian Development Bank</p><p>Signed, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b>$300M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/uzbekistan/">Uzbekistan</a></p><h3><a href="https://www.adb.org/news/adb-approves-300-million-loan-strengthen-and-diversify-uzbekistan-finance-sector" target="_blank" rel="noopener">Financial Sector Reform Program, Subprogram 1</a></h3></div><div><p>Asian Development Bank</p><p>Approved, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b>$500M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/uzbekistan/">Uzbekistan</a></p><h3><a href="https://www.adb.org/news/adb-supports-sustainable-and-green-economic-growth-uzbekistan" target="_blank" rel="noopener">Accelerating the Climate Transition for Green, Inclusive, and Resilient Economic Growth Program, Subprogram 2</a></h3></div><div><p>Asian Development Bank</p><p>Approved, Dec 2026. Resilience and recovery</p></div></li><li class="sp-d"><b>$1.159 billion</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/uruguay/">Uruguay</a></p><h3><a href="https://idbinvest.org/en/news-media/idb-invest-leads-international-financing-transaction-ferrocarril-central-uruguay" target="_blank" rel="noopener">Ferrocarril Central railway, IDB Invest Global B Bond for Transport Infrastructure</a></h3></div><div><p>IDB Invest &#183; Grupo V&#237;a Central S.A. &#183; Goldman Sachs</p><p>Signed, Dec 2026. Transport and ports</p></div></li><li class="sp-d"><b>USD 52 million</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/turkiye/">T&#252;rkiye</a></p><h3><a href="https://www.fmo.nl/news-detail/d1c154d4-3336-4919-af58-dff8b9fbb6fd/fmo-partners-with-qnb-turkiye-on-usd-52-million-nature-bond" target="_blank" rel="noopener">QNB T&#252;rkiye nature bond (a sustainable bond), with FMO</a></h3></div><div><p>FMO &#183; QNB T&#252;rkiye</p><p>Issued, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b class="is-long">USD 100.000.000</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/turkiye/">T&#252;rkiye</a></p><h3><a href="https://kap.org.tr/en/api/BildirimPdf/1716371" target="_blank" rel="noopener">QNB T&#252;rkiye sustainable bond due 2031</a></h3></div><div><p>QNB T&#252;rkiye</p><p>Issued, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b class="is-long">up to &#8364;180 million</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/togo/">Togo</a></p><h3><a href="https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation" target="_blank" rel="noopener">Debt-for-development swap with IDA and MIGA guarantees</a></h3></div><div><p>World Bank (IDA) &#183; MIGA</p><p>Announced, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b>$15M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/suriname/">Suriname</a></p><h3><a href="https://idbinvest.org/en/projects/finabank-equity-0" target="_blank" rel="noopener">Equity investment in Finabank</a></h3></div><div><p>IDB Invest &#183; Finabank</p><p>Signed, Dec 2026. Other development</p></div></li><li class="sp-d"><b>&#8364;125 million</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/spain/">Spain</a></p><h3><a href="https://www.eib.org/en/press/all/2026-471-eib-and-fira-2000-sign-eur125-million-loan-for-first-phase-of-redevelopment-of-barcelona-historic-montjuic-exhibition-venue" target="_blank" rel="noopener">EIB guaranteed loan for the Montju&#239;c exhibition venue, Fira 2000</a></h3></div><div><p>European Investment Bank &#183; Fira 2000 &#183; Government of Catalonia</p><p>Signed, Dec 2026. Trade and business finance</p></div></li><li class="sp-d"><b>$22.1M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/samoa/">Samoa</a></p><h3><a href="https://www.adb.org/news/adb-approves-22-1-million-grants-support-samoa-s-fiscal-resilience-and-digital-transformation" target="_blank" rel="noopener">Samoa Fiscal and Investment Resilience Strengthening Sector Development Program</a></h3></div><div><p>Asian Development Bank &#183; Government of Finland</p><p>Approved, Dec 2026. Resilience and recovery</p></div></li><li class="sp-d"><b>&#8364;22M</b><div><p class="sp-n"><a href="https://perfectnations.com/blueprints/romania/">Romania</a></p><h3><a href="https://www.ebrd.com/home/news-and-events/news/2026/ebrd-deepen-support-for-romania-s-sustainable-infrastructure.html" target="_blank" rel="noopener">Timi&#537;oara second ring road and green mobility corridor</a></h3></div><div><p>EBRD &#183; City of Timi&#537;oara</p><p>Signed, Dec 2026. Transport and ports</p></div></li></ul>
-      <p class="sp-sub" id="st-dempty" hidden>No deal matches that search.</p>
+      <p class="sp-sub" id="st-dempty" hidden>None of the newest deals matches that search. The app searches every one.</p>
       <div class="sp-lock" id="st-dlock"><p>Co-Designers open all <span data-n>1,821</span> enabler deals, each with its source.</p><a class="sp-btn" href="https://app.perfectnations.com/sign-in" target="_blank" rel="noopener">Become a Co-Designer</a></div>
       <div class="sp-foot"><span id="st-dnote"></span><span>Amounts as each source states them, in their own currencies.</span></div>
     </div>
@@ -458,8 +458,8 @@ article:has(#pn-enablers) .entry-header{ display:none !important; }
   function id(x) { return document.getElementById(x); }
   function all(sel, el) { return Array.prototype.slice.call((el || root).querySelectorAll(sel)); }
 
-  /* the deals: the newest of each kind come with the page; the full record (data/enablers-deals.json) follows */
-  var D = null, full = false, kind = 'all', dq = id('st-dq'), list = id('st-dt'), lock = id('st-dlock');
+  /* the deals: the newest of each kind come with the page; the whole record is in the app */
+  var D = null, kind = 'all', dq = id('st-dq'), list = id('st-dt'), lock = id('st-dlock');
   try { D = JSON.parse(id('en-data').textContent); } catch (e) { D = null; }
   function row(r) {
     var n = D.n[r[0]], a = r[5] || 'No amount on record';
@@ -471,25 +471,16 @@ article:has(#pn-enablers) .entry-header{ display:none !important; }
     var q = dq.value.toLowerCase().replace(/['\u2019"]/g, '').trim(), n = 0, out = [];
     if (q.normalize) { q = q.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
     D.r.forEach(function (r) { if ((kind === 'all' || r[1] === kind) && (!q || r[9].indexOf(q) > -1)) { n += 1; if (n <= LIMIT) { out.push(row(r)); } } });
-    if (!full && !q) { n = kind === 'all' ? D.t : (D.c[kind] || n); }
+    if (!q) { n = kind === 'all' ? D.t : (D.c[kind] || n); }
     list.innerHTML = out.join('');
     id('st-dempty').hidden = out.length > 0;
-    lock.hidden = n <= LIMIT; lock.querySelector('[data-n]').textContent = n.toLocaleString('en-US');
-    id('st-dnote').textContent = 'Showing ' + out.length + ' of ' + n.toLocaleString('en-US') + (n === 1 ? ' deal.' : ' deals.') + (full || !q ? '' : ' Searching the newest of each kind while the full record loads.');
+    lock.hidden = q ? false : n <= LIMIT; lock.querySelector('[data-n]').textContent = (q || kind === 'all' ? D.t : D.c[kind] || n).toLocaleString('en-US');
+    id('st-dnote').textContent = 'Showing ' + out.length + ' of ' + n.toLocaleString('en-US') + (n === 1 ? ' deal.' : ' deals.') + (q ? ' The search here covers the newest deals of each kind.' : '');
     all('[aria-label="Filter the deals by kind"] button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-c') === kind)); });
   }
   dq.addEventListener('input', deals);
   root.querySelector('[aria-label="Filter the deals by kind"]').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { kind = b.getAttribute('data-c'); deals(); } });
   all('.en-k a').forEach(function (a) { a.addEventListener('click', function () { kind = a.getAttribute('data-c'); deals(); }); });
-  function feed(urls, i) {
-    if (i === urls.length) { return; }
-    fetch(urls[i], { cache: 'no-cache' }).then(function (r) { if (!r.ok) { throw new Error('feed ' + r.status); } return r.json(); })
-      .then(function (j) { if (j && j.r && j.r.length) { D = j; full = true; deals(); } })['catch'](function () { feed(urls, i + 1); });
-  }
-  if (D && window.fetch) {
-    var get = function () { feed((root.getAttribute('data-feed') || '').split(/\s+/).filter(Boolean), 0); };
-    if (window.requestIdleCallback) { window.requestIdleCallback(get, { timeout: 2500 }); } else { setTimeout(get, 600); }
-  }
   deals();
 
   /* the map: the nations with the most enabler deals, lit in gold, the most brightest */
