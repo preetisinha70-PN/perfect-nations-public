@@ -16,12 +16,28 @@
    {
     "term": "Out of school",
     "text": "a child or young person of primary or secondary school age, about 6 to 17, who is not enrolled in any formal education."
+   },
+   {
+    "term": "Reading",
+    "text": "by the end of primary school, about age 10, a child can read and understand a simple text. A child who is out of school counts as not yet reading."
+   },
+   {
+    "term": "School completion",
+    "text": "the pupils who reach the last year of lower secondary school, as a share of all children of the age to start that year."
    }
   ],
   "means_source": [
    {
-    "source": "UNESCO Institute for Statistics",
+    "source": "UNESCO, out of school",
     "url": "https://uis.unesco.org/sites/default/files/documents/new-methodology-shows-258-million-children-adolescents-and-youth-are-out-school.pdf"
+   },
+   {
+    "source": "World Bank, reading",
+    "url": "https://www.worldbank.org/en/topic/education/brief/what-is-learning-poverty"
+   },
+   {
+    "source": "World Bank, completion",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SE.SEC.CMPT.LO.FE.ZS"
    }
   ]
  },
@@ -33,7 +49,7 @@
  ],
  "ncol": "Learning",
  "nsub": "Share of children who read a simple text by the end of primary school, or of young people who complete lower secondary, from each nation’s blueprint. The two measures are listed apart.",
- "nnote": "This is not a ranking. The tests, the surveys and their years differ from nation to nation.",
+ "nnote": "The order follows the latest figure published for each nation. The tests, the surveys and their years differ, and some are more than ten years old. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "read",

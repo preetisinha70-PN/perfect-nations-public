@@ -41,7 +41,7 @@
  ],
  "ncol": "Clean cooking",
  "nsub": "Share of people who cook with clean fuels and technology, from each nation’s blueprint (WHO).",
- "nnote": "This is not a ranking. The figures are estimates from national surveys, and a small gap between two nations means little.",
+ "nnote": "The order shows clean cooking only, not blackouts, electricity use or energy bills. Estimates are built on national surveys, and the source assumes that most high-income nations stand at 100%; it does not measure them. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "cook",
@@ -164,5 +164,6 @@
   "apart": "Gas and diesel for power",
   "apart_note": "Deals that bring gas or diesel to power stations so that people get electricity. They are shown here, labelled, and not counted as clean power above."
  },
- "sdg": "SDG 7"
+ "sdg": "SDG 7",
+ "share": "([\\d.]+)% cook (?:with clean|cleanly)|clean cooking for ([\\d.]+)%|(?<!\\w)all cook cleanly"
 }

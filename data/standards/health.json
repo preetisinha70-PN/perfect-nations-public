@@ -20,12 +20,20 @@
    {
     "term": "Without full access",
     "text": "some of that care does not reach them when and where they need it."
+   },
+   {
+    "term": "Service coverage index",
+    "text": "a score from 0 to 100, not a share of people. It joins 14 signs of care: for mothers and children, for infectious diseases, for long-term illness, and the clinics and staff to give it."
    }
   ],
   "means_source": [
    {
     "source": "WHO",
     "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28uhc%29"
+   },
+   {
+    "source": "WHO, the index",
+    "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/uhc-index-of-service-coverage"
    }
   ]
  },
@@ -37,12 +45,13 @@
  ],
  "ncol": "Care covered (index)",
  "nsub": "The WHO service coverage index, 0 to 100, from each nation’s blueprint: how many essential health services reach the people who need them.",
- "nnote": "This is not a ranking. The index joins many services in one score, and a small gap between two nations means little.",
+ "nnote": "The order follows one score that joins many services. Where a nation has no figure for a service, WHO estimates it. It does not show how good the care is, or who waits for it. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "uhc",
    "label": "Service coverage index",
-   "match": "^(WHO|UHC) service coverage index|medical training"
+   "match": "^(WHO|UHC) service coverage index|medical training",
+   "unit": "index"
   },
   {
    "key": "other",

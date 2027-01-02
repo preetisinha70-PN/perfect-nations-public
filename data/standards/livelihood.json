@@ -34,13 +34,12 @@
  ],
  "ncol": "Above the poverty line",
  "nsub": "Share of people above the poverty line, from each nation’s blueprint (World Bank). Each line is listed apart: the national line, US$3.00, US$4.20 or US$8.30 a day.",
- "nnote": "This is not a ranking. Each nation draws its own national line, so two nations cannot be compared on it. The US dollar lines are the same everywhere, but the survey years differ.",
+ "nnote": "Each nation sets its own national line, and the World Bank advises against comparing nations on it, so a place in that list does not show that one nation is poorer than another. The US dollar lines are the same everywhere, but the survey years differ. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "nat",
    "label": "National line",
-   "match": "national poverty line",
-   "alpha": true
+   "match": "national poverty line"
   },
   {
    "key": "l3",
@@ -56,6 +55,11 @@
    "key": "l8",
    "label": "US$8.30 a day",
    "match": "US\\$8\\.30"
+  },
+  {
+   "key": "other",
+   "label": "Other measures",
+   "match": "."
   }
  ],
  "exclude": [
@@ -156,6 +160,12 @@
    "text": "the poverty line each nation sets for itself, so it differs from nation to nation.",
    "source": "World Bank",
    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC"
+  },
+  {
+   "term": "US$3.00",
+   "text": "the line for extreme poverty, the typical line of low-income economies.",
+   "source": "World Bank",
+   "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines"
   },
   {
    "term": "US$4.20 and US$8.30",

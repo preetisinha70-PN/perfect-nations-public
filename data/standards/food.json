@@ -41,7 +41,7 @@
  ],
  "ncol": "Food secure",
  "nsub": "Share of people who are not food insecure, from each nation’s blueprint (FAO). Nations measured another way are listed apart.",
- "nnote": "This is not a ranking. FAO builds each figure from people’s own answers in a national survey, often of about 1,000 adults, averaged over three years. It shows who can afford and reach food, not how much food a nation grows or holds, and a small gap between two nations may be no gap at all.",
+ "nnote": "The order follows people’s own answers in national surveys, often of about 1,000 adults, averaged by FAO over three years. It shows who can afford and reach food, not how much food a nation grows or holds. Some figures are older than others. A small gap does not prove that one nation is better off than the next.",
  "measures": [
   {
    "key": "fies",
@@ -157,5 +157,13 @@
    "url": "https://www.wfp.org/news/mozambique-activates-early-action-strong-el-nino-threatens-food-security-12-million-people"
   }
  ],
- "sdg": "SDG 2"
+ "sdg": "SDG 2",
+ "terms": [
+  {
+   "term": "Undernourished",
+   "text": "a person’s usual food gives too little energy for a normal, active and healthy life. It is used under Other measures where FAO publishes no food insecurity figure.",
+   "source": "FAO",
+   "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/2.1.1-prevalence-of-undernourishment/en"
+  }
+ ]
 }
