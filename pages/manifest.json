@@ -724,7 +724,7 @@
     },
     "pn-arch": {
       "file": "pages/capital-architecture.html",
-      "version": "7.1.1",
+      "version": "7.1.2",
       "title": "Capital Architecture page, the whole page in one file (root pn-arch, page 8549; built by tools/build_capital.py; kept by the Capital Architecture Steward)",
       "url": "https://perfectnations.com/capital-architecture/"
     },
@@ -4402,7 +4402,8 @@
     "/50-states/new-york/": "/perfect-states/new-york/",
     "/login/": "/wp-admin/",
     "/for-funders/": "/pipeline/",
-    "/blueprints/cote-divoire/": "/blueprints/cote-d-ivoire/"
+    "/blueprints/cote-divoire/": "/blueprints/cote-d-ivoire/",
+    "/tokenization/": "/capital-architecture/"
   },
   "redirects_about": {
     "/cart/": "WooCommerce was switched off on 6 Nov 2026 (works are offered by enquiry from Art of Nations), so the old store pages lead to Art of Nations. Remove this line if the store is switched on again.",
@@ -4433,7 +4434,8 @@
     "/50-states/new-york/": "The 50 States was renamed Perfect States on 25 Nov 2026 (Preeti Sinha, Founder); its WordPress page moves from /50-states/ to /perfect-states/, and old links lead to the new address.",
     "/login/": "Membership was switched off on 16 Dec 2026 (the Steward-General: \"Also membership is off for now\"), and with it the membership sign-in page. The old address now opens WordPress, which signs the Steward-General in (wp-login.php) so the whole site shows behind the coming-soon page. Remove this line if membership is switched on again.",
     "/for-funders/": "The For Funders page was never published; Capital Architecture and Perfect Nations Intelligence link to it for the deal pipeline (launch check, 1 Jan 2027).",
-    "/blueprints/cote-divoire/": "The blueprint lives at /blueprints/cote-d-ivoire/; its Data Room links to this spelling (launch check, 1 Jan 2027)."
+    "/blueprints/cote-divoire/": "The blueprint lives at /blueprints/cote-d-ivoire/; its Data Room links to this spelling (launch check, 1 Jan 2027).",
+    "/tokenization/": "The Tokenization page is hidden (a WordPress draft) at the word of Preeti Sinha, 1 Jan 2027; the State of Nations Solution and the Pipeline still name it, so it leads to Capital Architecture, which explains Standard Tokens. Remove this line if the page is published again."
   },
   "additional_css": {
     "file": "pages/additional.css",
