@@ -68,7 +68,7 @@ def latest_three(notes):
     return [n for n in notes if not SOUGHT.search(n.get('wire_title') or n['title'])][:3]
 
 def nation_script(name, count, latest, gap):
-    many = f"{count} deal{('' if count == 1 else 's')}"
+    many = f'{count} deal{('' if count == 1 else 's')}'
     ps = [(f'{name}, in brief. Perfect Nations has {many} in detail since March.', f'{many} in detail since March.'), ('The latest. ' + latest[0] + '.', 'The latest: ' + latest[0] + '.')]
     if len(latest) > 1:
         ps.append(('Before it. ' + latest[1] + '.', 'Before it: ' + latest[1] + '.'))
@@ -80,13 +80,13 @@ def of_day(day, what):
     return DAILY[what][(day - dt.date.fromisoformat(DAILY['start'])).days % len(DAILY[what])]
 
 def today_script(day, notes):
-    date = f"{day.strftime('%A')}, {day.day} {day.strftime('%B')}"
+    date = f'{day.strftime('%A')}, {day.day} {day.strftime('%B')}'
     hello = f'Welcome. This is Perfect Nations Today, for {date}.'
     brief = of_day(day, 'stories')['brief'].removeprefix('Now, the story. ')
     ps = [(hello, hello), (f'The story of the day. {brief}', f'Today’s story: {brief}')]
     for word, n in zip(('Now, the latest three deals. First', 'Second', 'Third'), latest_three(notes)):
         s = sentences(n['standfirst'])[0]
-        ps.append((f"{word}, {n['nation']}. {s}", f"{n['nation']}: {s}"))
+        ps.append((f'{word}, {n['nation']}. {s}', f'{n['nation']}: {s}'))
     name, mean = C['terms'][day.toordinal() % len(C['terms'])]
     ps.append((f'The term of the day. {name}. {mean}', f'Term of the day: {name}. {mean}'))
     ps.append(('This is Perfect Nations Today.', 'This is Perfect Nations Today.'))
@@ -189,7 +189,7 @@ def main():
     for name, c in [x for i, x in enumerate(ranked) if i < a.nations or by[x[0]]['slug'] in soon]:
         latest = [title[w['id']] for w in d['wire'] if name in (w.get('nations') or []) and w['id'] in title][:2]
         g = by[name]
-        gap = f"{g['gap']} {COMMON.sub(lambda x: x[0].lower(), g['gap_text'])}" if g.get('gap') and g.get('gap_text') else g.get('gap_text')
+        gap = f'{g['gap']} {COMMON.sub(lambda x: x[0].lower(), g['gap_text'])}' if g.get('gap') and g.get('gap_text') else g.get('gap_text')
         if latest:
             out['nations'][g['slug']] = m.make('n', g['slug'], nation_script(name, c, latest, gap))
     if a.print:
