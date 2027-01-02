@@ -1,637 +1,622 @@
 {
-  "nation": "Belarus",
-  "page_version": "1.0",
-  "updated": "2026-12-06",
-  "steward": {
-    "name": "Alesia Kavalenka",
-    "role": "Nation Steward of Belarus"
-  },
-  "population": 9085991,
-  "hero": {
-    "lead": "A nation of 9.1 million with forest across four tenths of its land, where public debt is 31.3% of GDP and one person in four lacks safely managed sanitation.",
-    "stats": [
-      {
-        "value": "31.3%",
-        "label": "Public debt, share of GDP, 2025"
-      },
-      {
-        "value": "1.9%",
-        "label": "Growth projected for 2026, IMF"
-      },
-      {
-        "value": "9.1m",
-        "label": "People, 2025"
-      }
-    ]
-  },
-  "capital": {
-    "heading": "Capital for forests, heat and stability.",
-    "record": [
-      {
-        "value": "31.3%",
-        "money": false,
-        "text": "General government gross debt, share of GDP, 2025",
-        "source": "IMF, WEO Oct 2026",
-        "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/BLR"
-      },
-      {
-        "value": "1.9%",
-        "money": false,
-        "text": "Real GDP growth projected for 2026",
-        "source": "IMF, WEO Oct 2026",
-        "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/BLR"
-      },
-      {
-        "value": "2.5%",
-        "money": false,
-        "text": "Remittances received from citizens abroad, share of GDP, 2025",
-        "source": "World Bank, 2025",
-        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=BY"
-      },
-      {
-        "value": "$4.56bn",
-        "money": true,
-        "text": "Financial credits of the Eurasian Fund for Stabilization and Development to Belarus, completed and active",
-        "source": "EFSD, 2026",
-        "url": "https://efsd.org/en/detail/5"
-      }
-    ],
-    "register": [
-      {
-        "cat": "govt",
-        "status": "Issued",
-        "tone": "active",
-        "name": "Government bonds in Belarusian rubles, issue 399",
-        "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 31 March 2026 · matures 31 December 2032 · coupon 4.00%",
-        "amount": "BYN 150M",
-        "money": true,
-        "note": "Issue volume of BYN 150 million, in 150,000 bonds of BYN 1,000, on the exchange’s national quotation list",
-        "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus in Belarusian rubles (MF-LB-BYN-0399), listed on the Belarusian Currency and Stock Exchange. Bonds in the national currency are one of the instruments through which the Republic borrows at home.",
-        "by": [
-          "Ministry of Finance of the Republic of Belarus"
-        ],
-        "url": "https://bcse.by/stock/securitydirectory/100691903/MF-LB-BYN-0399"
-      },
-      {
-        "cat": "govt",
-        "status": "Issued",
-        "tone": "active",
-        "name": "Government bonds in US dollars, issue 362",
-        "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 5 March 2026 · matures 14 May 2031 · coupon 2.90%",
-        "amount": "$50M",
-        "money": true,
-        "note": "Issue volume of $50 million, in 50,000 bonds of $1,000, with ten coupons",
-        "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus denominated in US dollars (MF-LB-USD-0362), listed on the Belarusian Currency and Stock Exchange. The issue runs for just over five years at a coupon of 2.90% a year.",
-        "by": [
-          "Ministry of Finance of the Republic of Belarus"
-        ],
-        "url": "https://bcse.by/stock/securitydirectory/100691903/MF-LB-USD-0362"
-      },
-      {
-        "cat": "govt",
-        "status": "Issued",
-        "tone": "active",
-        "name": "Government bonds in US dollars, issue 361",
-        "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 24 February 2026 · matures 24 February 2031 · coupon 6.38%",
-        "amount": "$27.0M",
-        "money": true,
-        "note": "Issue volume of $27,005,000, in 27,005 bonds of $1,000",
-        "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus denominated in US dollars (MF-LB-USD-0361), listed on the Belarusian Currency and Stock Exchange. The issue runs for five years, to 24 February 2031.",
-        "by": [
-          "Ministry of Finance of the Republic of Belarus"
-        ],
-        "url": "https://www.bcse.by/stock/securitydirectory/100691903/MF-LB-USD-0361"
-      },
-      {
-        "cat": "govt",
-        "status": "Active",
-        "tone": "active",
-        "name": "Eurobonds of the Republic of Belarus",
-        "detail": "Ministry of Finance · coupons of USD 24.0M equivalent on Belarus-2026 and Belarus-2031, 21 and 25 August 2025 · Bank of Russia: payments and exchange in 2026",
-        "amount": "",
-        "money": false,
-        "note": "Payments credited in full to a separate account at ASB Belarusbank under Resolution No. 212/10 of 6 April 2022",
-        "text": "The Republic’s international bonds, among them Belarus-2026 and Belarus-2031. Under Resolution No. 212/10 of the Council of Ministers and the National Bank on temporary measures for external state debt (6 April 2022), the Ministry of Finance credits payments to a separate account at ASB Belarusbank; the Bank of Russia states that in 2026 holders may receive coupons and present the bonds for redemption through Russian infrastructure, or exchange them for government securities of the Republic of Belarus.",
-        "by": [
-          "Ministry of Finance of the Republic of Belarus"
-        ],
-        "url": "https://www.minfin.gov.by/special/en/public_debt/pressreleases/archive/2025/a39f4c3fa2f54258.html"
-      },
-      {
-        "cat": "govt",
-        "status": "Issued",
-        "tone": "active",
-        "name": "Eurobonds of 2017, notes due 2023 and 2027",
-        "detail": "Ministry of Finance · prospectus of 27 June 2017 · delivery date 29 June 2017 · $800M at 6.875%, issue price 98.864%, due 28 February 2023 · $600M at 7.625%, issue price 100%, due 29 June 2027 · Irish Stock Exchange",
-        "amount": "$1.4bn",
-        "money": true,
-        "note": "Net proceeds of about $1,376.9 million, to refinance the Republic’s external public debt",
-        "text": "Two series of international notes issued by the Republic of Belarus, acting through the Ministry of Finance: $800 million at 6.875% due 2023 and $600 million at 7.625% due 2027. The prospectus states that the net proceeds, about $1,376.9 million, would be used to refinance the Republic’s external public debt; the notes are budget-wide finance, not tied to one BASE standard.",
-        "by": [
-          "Ministry of Finance of the Republic of Belarus"
-        ],
-        "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
-      },
-      {
-        "cat": "multi",
-        "status": "Cancelled",
-        "tone": "completed",
-        "name": "World Bank loan for the Sustainable Energy Scale-Up Project",
-        "detail": "IBRD Loan 9014-BY · approved 30 October 2019 · loan agreement of 28 November 2019 for EUR 90 million · project ended by World Bank notification of 18 March 2022 · EUR 76.3 million cancelled as of 27 June 2022",
-        "amount": "$99.3M",
-        "money": true,
-        "note": "EUR 13.68 million disbursed by 31 December 2022; the World Bank Group stopped all its programmes in Belarus on 2 March 2022",
-        "text": "An IBRD loan of $99.3 million (EUR 90 million), approved on 30 October 2019 alongside $99.3 million from the European Investment Bank, to switch heating plants from gas to woodchips and renovate the heating systems of about 250 apartment buildings in the Grodno and Mogilev regions. The project was ended after the World Bank Group stopped its programmes in Belarus in March 2022, and the undisbursed EUR 76,265,648.63 was cancelled at the Government’s request. It was to serve the energy and shelter standards; EUR 13.68 million had been disbursed by the end of 2022.",
-        "by": [
-          "World Bank (IBRD)"
-        ],
-        "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
-      },
-      {
-        "cat": "regional",
-        "status": "Completed",
-        "tone": "completed",
-        "name": "EFSD financial credit for budget support, 2020",
-        "detail": "Approved by the EFSD Council on 9 October 2020 · full amount transferred to the Republic of Belarus on 16 October 2020",
-        "amount": "$500M",
-        "money": true,
-        "note": "Listed by the EFSD as a completed financial credit",
-        "text": "A financial credit of $500 million from the Eurasian Fund for Stabilization and Development to the Republic of Belarus, approved by the Fund Council on 9 October 2020 and transferred in full on 16 October 2020, after the loan agreement entered into force. The EFSD lists it as a completed financial credit; it is budget-wide finance, not tied to one BASE standard.",
-        "by": [
-          "Eurasian Fund for Stabilization and Development"
-        ],
-        "url": "https://efsd.org/en/members/by/"
-      },
-      {
-        "cat": "regional",
-        "status": "Completed",
-        "tone": "completed",
-        "name": "EFSD stabilisation credit, 2016",
-        "detail": "Approved by the EFSD Council on 25 March 2016 · $2 billion in seven tranches over 2016–2018 · sixth tranche of $200M, October 2018 · $1.8 billion disbursed",
-        "amount": "$1.8bn",
-        "money": true,
-        "note": "$1.8 billion of the $2 billion credit disbursed, the previous instalments included; the EFSD lists the credit as completed",
-        "text": "A stabilisation credit of $2 billion from the Eurasian Fund for Stabilization and Development, approved on 25 March 2016 to support the reform programme of the Republic of Belarus, in seven tranches. By October 2018 the Eurasian Development Bank, which manages the Fund’s resources, had disbursed $1.8 billion in six tranches; it is budget-wide finance, not tied to one BASE standard.",
-        "by": [
-          "Eurasian Fund for Stabilization and Development",
-          "Eurasian Development Bank"
-        ],
-        "url": "https://eabr.org/en/press/detail/the-edb-extends-the-sixth-tranche-of-the-efsd-credit-to-belarus/"
-      },
-      {
-        "cat": "bilat",
-        "status": "Ratified",
-        "tone": "active",
-        "name": "Rescheduling of payments on Russian state loans, 2025 agreement",
-        "detail": "Signed in Minsk on 27 June 2025 and in Moscow on 30 June 2025 · ratified by the State Duma, January 2026 · Federal Law No. 7-FZ of 30 January 2026",
-        "amount": "",
-        "money": false,
-        "note": "The provisions of the agreement are confidential",
-        "text": "An agreement between the Governments of the Russian Federation and the Republic of Belarus that changes the terms of certain intergovernmental agreements and provides for the rescheduling of payments by Belarus on Russian state loans. The Russian Government submitted it to the State Duma on 15 January 2026.",
-        "by": [
-          "Government of the Russian Federation",
-          "Government of the Republic of Belarus"
-        ],
-        "url": "https://postavy.vitebsk-region.gov.by/special/en/news_region-en/view/russias-state-duma-ratifies-agreement-with-belarus-to-change-credit-repayment-terms-30925-2026/"
-      },
-      {
-        "cat": "bilat",
-        "status": "Draft approved for negotiation",
-        "tone": "pipeline",
-        "name": "Concessional loan for medical equipment",
-        "detail": "Council of Ministers Resolution No. 489 of 9 September 2025 approved the draft loan agreement as a basis for negotiations · not signed: no signature published by 6 December 2026 · 20-year term · to be drawn in 2025–2026",
-        "amount": "CNY 474.1M",
-        "money": true,
-        "note": "A draft approved by the Government for negotiation, not a signed loan: the Ministry of Finance may sign once agreement is reached within the approved draft",
-        "text": "A draft concessional loan agreement for 474.1 million Chinese yuan from the Export-Import Bank of China, for a term of 20 years, to fit Belarusian healthcare institutions with medical equipment. The Government approved the draft as a basis for negotiations; no signed agreement has been published. It would serve the health standard.",
-        "by": [
-          "Export-Import Bank of China"
-        ],
-        "url": "https://www.belarus.by/en/government/events/belarus-to-attract-chinese-loan-to-fit-healthcare-institutions-with-medical-equipment_i_197698.html"
-      },
-      {
-        "cat": "bilat",
-        "status": "Ratified",
-        "tone": "active",
-        "name": "Deferral of payments on Russian state loans, 2024 agreement",
-        "detail": "Agreement signed in Moscow on 25 April 2024 · protocol of 11 July 2024 · ratification laws published 20 March 2025",
-        "amount": "$800M",
-        "money": true,
-        "note": "About $800 million of payments deferred, according to the Deputy Finance Minister of Russia",
-        "text": "An intergovernmental agreement and its protocol that postpone payments by Belarus on Russian government loans: principal from 1 April to 31 December 2024 and interest from 1 July to 31 December 2024, to the period 2031–2036. Russia’s ratification laws were passed by the State Duma on 4 March 2025 and the Federation Council on 14 March 2025.",
-        "by": [
-          "Government of the Russian Federation",
-          "Government of the Republic of Belarus"
-        ],
-        "url": "https://www.belarus.by/en/government/events/russia-ratifies-documents-on-deferral-of-payments-on-its-government-loans-by-belarus_i_187890.html"
-      }
-    ],
-    "landmarks": [
-      {
-        "year": "2015",
-        "figure": "$40.71M",
-        "money": true,
-        "title": "Forests managed for the future",
-        "text": "A World Bank loan for forest nurseries, fire control and modern harvesters, to bring four million hectares of forest under more biodiversity-friendly management.",
-        "source": "World Bank, 2015",
-        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P147760"
-      },
-      {
-        "year": "2016",
-        "figure": "$2bn",
-        "money": true,
-        "title": "A stabilisation credit in seven tranches",
-        "text": "Approved by the EFSD Council on 25 March 2016: a $2 billion stabilisation credit to Belarus, in seven tranches planned for 2016–2018; the EFSD lists it as completed.",
-        "source": "EFSD",
-        "url": "https://efsd.org/en/members/by/"
-      },
-      {
-        "year": "2017",
-        "figure": "$1.4bn",
-        "money": true,
-        "title": "Eurobonds to refinance external debt",
-        "text": "Notes of $800M due 2023 and $600M due 2027, issued on 29 June 2017, with the net proceeds to refinance the Republic’s external public debt.",
-        "source": "Ministry of Finance, 2017",
-        "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
-      },
-      {
-        "year": "2019",
-        "figure": "€90M",
-        "money": true,
-        "title": "Heat from woodchips, not gas",
-        "text": "An IBRD loan of €90 million to switch heating to woodchips and renovate apartment buildings; the World Bank ended it on 18 March 2022 and €76.3 million was cancelled.",
-        "source": "World Bank, 2023",
-        "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
-      },
-      {
-        "year": "2020",
-        "figure": "$500M",
-        "money": true,
-        "title": "Budget support through the pandemic",
-        "text": "Approved by the EFSD Council on 9 October 2020: a $500 million financial credit to support the state budget amid the COVID-19 pandemic.",
-        "source": "EFSD, 2020",
-        "url": "https://efsd.org/en/projects/belarus-financial-credit-budget-support-and-or-balance-of-payments-support/"
-      },
-      {
-        "year": "2024",
-        "figure": "$800M",
-        "money": true,
-        "title": "Russian state loan payments deferred",
-        "text": "Signed in Moscow on 25 April 2024: payments on Russian government loans due in April–December 2024 moved to 2031–2036; about $800M, says Russia’s Deputy Finance Minister.",
-        "source": "Belarus.by, 2025",
-        "url": "https://www.belarus.by/en/government/events/russia-ratifies-documents-on-deferral-of-payments-on-its-government-loans-by-belarus_i_187890.html"
-      }
-    ]
-  },
-  "assets": {
-    "heading": "Five assets no balance sheet counts.",
-    "items": [
-      {
-        "name": "The Forest",
-        "figure": "44.1%",
-        "money": false,
-        "label": "Of the land under forest, 2024",
-        "text": "Standing forest that stores carbon and water, and can earn as it stands.",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belarus-768x573.jpg"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belarus-300x224.jpg",
-        "alt": "Pine and birch forest in morning mist, Belarus"
-      },
-      {
-        "name": "The Farmland",
-        "figure": "39.1%",
-        "money": false,
-        "label": "Of the land in agriculture, 2024",
-        "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belarus-768x573.jpg"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belarus-300x224.jpg",
-        "alt": "Golden grain fields and birch trees under a wide sky, Belarus"
-      },
-      {
-        "name": "The People",
-        "figure": "9.1m",
-        "money": false,
-        "label": "Citizens, 2025",
-        "text": "15.9% are under fifteen: the workforce and the market of the next generation.",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belarus-768x573.jpg"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belarus-300x224.jpg",
-        "alt": "A wide avenue of neoclassical buildings in Minsk at evening, Belarus"
-      },
-      {
-        "name": "The Fresh Water",
-        "figure": "3,684 m³",
-        "money": false,
-        "label": "Renewable fresh water a person, 2022",
-        "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belarus-768x573.jpg"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belarus-300x224.jpg",
-        "alt": "A winding river through reed beds and water meadows, Belarus"
-      },
-      {
-        "name": "The Land",
-        "figure": "202,976 km²",
-        "money": false,
-        "label": "Land area, 2024",
-        "text": "Territory to farm, power and protect.",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Belarus-768x573.jpg"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Belarus-300x224.jpg",
-        "alt": "Fields, forests and blue lakes stretching to the horizon, Belarus"
-      }
-    ],
-    "pictures": true
-  },
-  "ai": {
-    "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
-    "checked": "2026-12-05",
-    "items": [
-      {
-        "standard": "Health",
-        "name": "An AI assistant at hospital admissions",
-        "who": "Grodno emergency care hospital, with TeleMed AI",
-        "status": "Rolling out",
-        "text": "Started by July 2025: an AI assistant interviews gynaecology patients on admission and turns their answers into the doctor’s record, cutting queues for expectant mothers.",
-        "source": "BelTA, 18 July 2025",
-        "url": "https://belta.by/regions/view/nejroset-pomogaet-vracham-v-grodnenskoj-bsmp-voprosy-patsientam-zadaet-ii-assistent-727215-2025/"
-      },
-      {
-        "standard": "Enablers",
-        "name": "Forest Guardian fire watch",
-        "who": "ARMOSOFT, a Hi-Tech Park resident, for forestry institutions",
-        "status": "At scale",
-        "text": "Machine vision on about 450 monitoring points finds the exact place and nature of forest fires early; in 2024 it covered all the Ministry of Forestry’s forest fund.",
-        "figure": "100%",
-        "label": "of the Ministry of Forestry’s forest fund covered in 2024",
-        "source": "Hi-Tech Park, 4 June 2024",
-        "url": "https://park.by/en/press/news/Smart%20guardian%20of%20Belarusian%20forests.%20Hi-Tech%20Park%20resident%20protects%20from%20fires/"
-      }
-    ]
-  },
-  "enterprises": {
-    "heading": "Already working in Belarus.",
-    "items": [
-      {
-        "standard": "Health",
-        "name": "Eberbach-Polesye",
-        "text": "A company in Mozyr, described by UNDP as a social commercial enterprise, that opened the first production of polyurethane tyres for wheelchairs in Belarus in 2025, so that people with disabilities can buy quality products in Belarus at a low price instead of ordering them from China. About 24,000 people in Belarus use wheelchairs; through the initiative, 150 have already received new tyres free of charge.",
-        "source": "UNDP Belarus, 2026",
-        "url": "https://www.undp.org/ru/node/565121"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "Raik (public association)",
-        "text": "A Mozyr association that first opened a coffee-roasting workshop and then, with UNDP support, the first fully barrier-free space in the country for learning to make coffee, where a person in a wheelchair can train as a barista or coffee roaster.",
-        "source": "UNDP Belarus, 2026",
-        "url": "https://www.undp.org/ru/node/565121"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "ApiMir",
-        "text": "A centre for the development and promotion of beekeeping in Zhlobin district, set up with the support of UNDP and the local authorities, with a demonstration apiary and training and consultations for beginning and experienced beekeepers from across Belarus on turning a traditional craft into a profitable business.",
-        "source": "UNDP Belarus, 2025",
-        "url": "https://www.undp.org/ru/node/545436"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "Eco-Innovation Fund",
-        "text": "A local fund for the support of entrepreneurship and rural development in Bragin district, through which local farmers have learned to use environmentally clean technologies for growing crops, raising livestock and making cheese.",
-        "source": "UNDP Belarus, 2025",
-        "url": "https://www.undp.org/ru/node/545436"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "Kofeyny Baron",
-        "text": "A coffee-roasting and packaging company created by people who use wheelchairs, one of five social enterprises in a UNDP Accelerator Lab pilot in the Bragin and Khoiniki districts, which received its first international orders and took on another employee with disabilities to manage its online promotion.",
-        "source": "UNDP Belarus, 2024",
-        "url": "https://www.undp.org/belarus/stories/social-entrepreneurship-digital-age"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "Vegetables Farm",
-        "text": "A farm in agricultural production that popularises organic products and creates new jobs in rural communities, including for people with disabilities; one of five social enterprises in a UNDP Accelerator Lab pilot in the Bragin and Khoiniki districts.",
-        "source": "UNDP Belarus, 2024",
-        "url": "https://www.undp.org/belarus/stories/social-entrepreneurship-digital-age"
-      }
-    ]
-  },
-  "coverage": {
-    "set_by": "Shelter",
-    "gap": "25.6%",
-    "gap_text": "Of Belarusians lack safely managed sanitation.",
-    "perfect_capita": "To set"
-  },
-  "guarantees": [
-    {
-      "name": "Food",
-      "value": 99.0,
-      "display": "99.0%",
-      "note": "Not food insecure; 1% are moderately or severely food insecure",
-      "source": "FAO, 2024",
-      "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BY"
-    },
-    {
-      "name": "Water",
-      "value": 93.1,
-      "display": "93.1%",
-      "note": "Safely managed drinking water",
-      "source": "WHO/UNICEF, 2024",
-      "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=BY"
-    },
-    {
-      "name": "Shelter",
-      "value": 74.4,
-      "display": "74.4%",
-      "note": "Safely managed sanitation; 0% of city dwellers live in slums",
-      "source": "WHO/UNICEF, 2024",
-      "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BY"
-    },
-    {
-      "name": "Energy",
-      "value": 100.0,
-      "display": "100%",
-      "note": "100% cook with clean fuels and technology; 100% have electricity",
-      "source": "World Bank, 2024",
-      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BY"
-    },
-    {
-      "name": "Education",
-      "value": 100.0,
-      "display": "100",
-      "note": "100% of young people complete lower secondary school",
-      "source": "World Bank, 2024",
-      "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BY"
-    },
-    {
-      "name": "Health",
-      "value": 80.0,
-      "display": "80",
-      "note": "WHO service coverage index",
-      "source": "WHO, 2023",
-      "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~BLR"
-    },
-    {
-      "name": "Livelihoods",
-      "value": 96.5,
-      "display": "96.5%",
-      "note": "Above the national poverty line; 3.5% live below it",
-      "source": "World Bank, 2024",
-      "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BY"
-    }
+ "nation": "Belarus",
+ "page_version": "1.0",
+ "updated": "2026-12-06",
+ "steward": {
+  "name": "Alesia Kavalenka",
+  "role": "Nation Steward of Belarus"
+ },
+ "population": 9085991,
+ "hero": {
+  "lead": "A nation of 9.1 million with forest across four tenths of its land, where public debt is 31.3% of GDP and one person in four lacks safely managed sanitation.",
+  "stats": [
+   {
+    "value": "31.3%",
+    "label": "Public debt, share of GDP, 2025"
+   },
+   {
+    "value": "1.9%",
+    "label": "Growth projected for 2026, IMF"
+   },
+   {
+    "value": "9.1m",
+    "label": "People, 2025"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "Capital for forests, heat and stability.",
+  "record": [
+   {
+    "value": "31.3%",
+    "money": false,
+    "text": "General government gross debt, share of GDP, 2025",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/BLR"
+   },
+   {
+    "value": "1.9%",
+    "money": false,
+    "text": "Real GDP growth projected for 2026",
+    "source": "IMF, WEO Oct 2026",
+    "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/BLR"
+   },
+   {
+    "value": "2.5%",
+    "money": false,
+    "text": "Remittances received from citizens abroad, share of GDP, 2025",
+    "source": "World Bank, 2025",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=BY"
+   },
+   {
+    "value": "$4.56bn",
+    "money": true,
+    "text": "Financial credits of the Eurasian Fund for Stabilization and Development to Belarus, completed and active",
+    "source": "EFSD, 2026",
+    "url": "https://efsd.org/en/detail/5"
+   }
   ],
-  "newswire": [
-    {
-      "date": "2026-08-24",
-      "label": "24 Aug 2026",
-      "title": "Belarus, Russia to jointly spend almost 2 bln Russian rubles on program to overcome Chernobyl NPP disaster aftermath",
-      "highlight": "2 bln Russian rubles",
-      "url": "https://interfax.com/newsroom/top-stories/118838/",
-      "source": "Interfax"
-    },
-    {
-      "date": "2026-08-10",
-      "label": "10 Aug 2026",
-      "title": "Belarusian Ministry of Finance places $30 mln more bonds to complete issue",
-      "highlight": "$30 mln",
-      "url": "https://interfax.com/newsroom/top-stories/118662/",
-      "source": "Interfax"
-    },
-    {
-      "date": "2026-04-26",
-      "label": "26 Apr 2026",
-      "title": "Development Bank Allowed for Another Year to Service Eurobonds in Rubles",
-      "highlight": "",
-      "url": "https://reform.news/en/development-bank-allowed-for-another-year-to-service-eurobonds-in-rubles",
-      "source": "Reform.news"
-    },
-    {
-      "date": "2026-03-04",
-      "label": "4 Mar 2026",
-      "title": "Belarus Finance Ministry to Issue $50 Million in Bonds",
-      "highlight": "$50 Million",
-      "url": "https://reform.news/en/belarus-finance-ministry-to-issue-50-million-in-bonds",
-      "source": "Reform.news"
-    },
-    {
-      "date": "2026-01-30",
-      "label": "30 Jan 2026",
-      "title": "Putin Signs Deferral of Loan Payments Issued to Belarus",
-      "highlight": "",
-      "url": "https://reform.news/en/putin-signs-deferral-of-loan-payments-issued-to-belarus",
-      "source": "Reform.news"
-    },
-    {
-      "date": "2025-09-11",
-      "label": "11 Sep 2025",
-      "title": "Belarus to attract Chinese loan to fit healthcare institutions with medical equipment",
-      "highlight": "",
-      "url": "https://www.belarus.by/en/government/events/belarus-to-attract-chinese-loan-to-fit-healthcare-institutions-with-medical-equipment_i_197698.html",
-      "source": "BelTA via belarus.by"
-    },
-    {
-      "date": "2025-08-25",
-      "label": "25 Aug 2025",
-      "title": "Belarus pays $24 mln on 2026, 2030 Eurobonds in national currency",
-      "highlight": "$24 mln",
-      "url": "https://interfax.com/newsroom/top-stories/113429/",
-      "source": "Interfax"
-    },
-    {
-      "date": "2025-07-16",
-      "label": "16 Jul 2025",
-      "title": "Belarus to attract concessional loan from China for Great Stone industrial park",
-      "highlight": "",
-      "url": "https://www.belarus.by/en/business/business-news/belarus-to-attract-concessional-loan-from-china-for-great-stone-industrial-park_i_194622.html",
-      "source": "BelTA via belarus.by"
-    }
-  ],
-  "dispatches": [],
-  "checked": "2026-12-19T04:25Z",
-  "reviewed": "2026-12-06T08:58Z",
-  "brief": {
-    "about": "The Belarus Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
-    "eyebrow": "The Belarus Blueprint · In brief",
-    "heading": "Forest, farmland and fresh water could bring safe sanitation to every home.",
-    "text": "The larger finance on record for Belarus: a $2 billion stabilisation credit from the EFSD in 2016, $1.4 billion of Eurobonds in 2017, and a World Bank loan in 2019 for woodchip heating, mostly cancelled in 2022. All have electricity and clean cooking fuels, all young people complete lower secondary school, 99.0% are free of moderate or severe food insecurity, 96.5% live above the national poverty line, 93.1% have safely managed drinking water and the WHO service coverage index is 80. Shelter is furthest from reach: 74.4% of Belarusians have safely managed sanitation. The Blueprint: only where sanctions allow, and through independent, monitored channels, finance built on the forest, farmland and fresh water could bring safe sanitation to every home.",
-    "link": {
-      "text": "The Data Room for Belarus",
-      "url": "https://perfectnations.com/blueprints/belarus/#bp-dataroom"
-    },
-    "sources": [
-      {
-        "text": "EFSD (the 2016 stabilisation credit)",
-        "url": "https://efsd.org/en/members/by/"
-      },
-      {
-        "text": "Ministry of Finance, 2017 (the Eurobonds)",
-        "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
-      },
-      {
-        "text": "World Bank, 2023 (the woodchip heating loan, mostly cancelled in 2022)",
-        "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
-      },
-      {
-        "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
-        "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BY"
-      }
+  "register": [
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Government bonds in Belarusian rubles, issue 399",
+    "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 31 March 2026 · matures 31 December 2032 · coupon 4.00%",
+    "amount": "BYN 150M",
+    "money": true,
+    "note": "Issue volume of BYN 150 million, in 150,000 bonds of BYN 1,000, on the exchange’s national quotation list",
+    "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus in Belarusian rubles (MF-LB-BYN-0399), listed on the Belarusian Currency and Stock Exchange. Bonds in the national currency are one of the instruments through which the Republic borrows at home.",
+    "by": [
+     "Ministry of Finance of the Republic of Belarus"
     ],
-    "checked": "2026-12-05"
+    "url": "https://bcse.by/stock/securitydirectory/100691903/MF-LB-BYN-0399"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Government bonds in US dollars, issue 362",
+    "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 5 March 2026 · matures 14 May 2031 · coupon 2.90%",
+    "amount": "$50M",
+    "money": true,
+    "note": "Issue volume of $50 million, in 50,000 bonds of $1,000, with ten coupons",
+    "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus denominated in US dollars (MF-LB-USD-0362), listed on the Belarusian Currency and Stock Exchange. The issue runs for just over five years at a coupon of 2.90% a year.",
+    "by": [
+     "Ministry of Finance of the Republic of Belarus"
+    ],
+    "url": "https://bcse.by/stock/securitydirectory/100691903/MF-LB-USD-0362"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Government bonds in US dollars, issue 361",
+    "detail": "Ministry of Finance · Belarusian Currency and Stock Exchange · placement from 24 February 2026 · matures 24 February 2031 · coupon 6.38%",
+    "amount": "$27.0M",
+    "money": true,
+    "note": "Issue volume of $27,005,000, in 27,005 bonds of $1,000",
+    "text": "Registered government bonds of the Ministry of Finance of the Republic of Belarus denominated in US dollars (MF-LB-USD-0361), listed on the Belarusian Currency and Stock Exchange. The issue runs for five years, to 24 February 2031.",
+    "by": [
+     "Ministry of Finance of the Republic of Belarus"
+    ],
+    "url": "https://www.bcse.by/stock/securitydirectory/100691903/MF-LB-USD-0361"
+   },
+   {
+    "cat": "govt",
+    "status": "Active",
+    "tone": "active",
+    "name": "Eurobonds of the Republic of Belarus",
+    "detail": "Ministry of Finance · coupons of USD 24.0M equivalent on Belarus-2026 and Belarus-2031, 21 and 25 August 2025 · Bank of Russia: payments and exchange in 2026",
+    "amount": "",
+    "money": false,
+    "note": "Payments credited in full to a separate account at ASB Belarusbank under Resolution No. 212/10 of 6 April 2022",
+    "text": "The Republic’s international bonds, among them Belarus-2026 and Belarus-2031. Under Resolution No. 212/10 of the Council of Ministers and the National Bank on temporary measures for external state debt (6 April 2022), the Ministry of Finance credits payments to a separate account at ASB Belarusbank; the Bank of Russia states that in 2026 holders may receive coupons and present the bonds for redemption through Russian infrastructure, or exchange them for government securities of the Republic of Belarus.",
+    "by": [
+     "Ministry of Finance of the Republic of Belarus"
+    ],
+    "url": "https://www.minfin.gov.by/special/en/public_debt/pressreleases/archive/2025/a39f4c3fa2f54258.html"
+   },
+   {
+    "cat": "govt",
+    "status": "Issued",
+    "tone": "active",
+    "name": "Eurobonds of 2017, notes due 2023 and 2027",
+    "detail": "Ministry of Finance · prospectus of 27 June 2017 · delivery date 29 June 2017 · $800M at 6.875%, issue price 98.864%, due 28 February 2023 · $600M at 7.625%, issue price 100%, due 29 June 2027 · Irish Stock Exchange",
+    "amount": "$1.4bn",
+    "money": true,
+    "note": "Net proceeds of about $1,376.9 million, to refinance the Republic’s external public debt",
+    "text": "Two series of international notes issued by the Republic of Belarus, acting through the Ministry of Finance: $800 million at 6.875% due 2023 and $600 million at 7.625% due 2027. The prospectus states that the net proceeds, about $1,376.9 million, would be used to refinance the Republic’s external public debt; the notes are budget-wide finance, not tied to one BASE standard.",
+    "by": [
+     "Ministry of Finance of the Republic of Belarus"
+    ],
+    "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Cancelled",
+    "tone": "completed",
+    "name": "World Bank loan for the Sustainable Energy Scale-Up Project",
+    "detail": "IBRD Loan 9014-BY · approved 30 October 2019 · loan agreement of 28 November 2019 for EUR 90 million · project ended by World Bank notification of 18 March 2022 · EUR 76.3 million cancelled as of 27 June 2022",
+    "amount": "$99.3M",
+    "money": true,
+    "note": "EUR 13.68 million disbursed by 31 December 2022; the World Bank Group stopped all its programmes in Belarus on 2 March 2022",
+    "text": "An IBRD loan of $99.3 million (EUR 90 million), approved on 30 October 2019 alongside $99.3 million from the European Investment Bank, to switch heating plants from gas to woodchips and renovate the heating systems of about 250 apartment buildings in the Grodno and Mogilev regions. The project was ended after the World Bank Group stopped its programmes in Belarus in March 2022, and the undisbursed EUR 76,265,648.63 was cancelled at the Government’s request. It was to serve the energy and shelter standards; EUR 13.68 million had been disbursed by the end of 2022.",
+    "by": [
+     "World Bank (IBRD)"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "EFSD financial credit for budget support, 2020",
+    "detail": "Approved by the EFSD Council on 9 October 2020 · full amount transferred to the Republic of Belarus on 16 October 2020",
+    "amount": "$500M",
+    "money": true,
+    "note": "Listed by the EFSD as a completed financial credit",
+    "text": "A financial credit of $500 million from the Eurasian Fund for Stabilization and Development to the Republic of Belarus, approved by the Fund Council on 9 October 2020 and transferred in full on 16 October 2020, after the loan agreement entered into force. The EFSD lists it as a completed financial credit; it is budget-wide finance, not tied to one BASE standard.",
+    "by": [
+     "Eurasian Fund for Stabilization and Development"
+    ],
+    "url": "https://efsd.org/en/members/by/"
+   },
+   {
+    "cat": "regional",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "EFSD stabilisation credit, 2016",
+    "detail": "Approved by the EFSD Council on 25 March 2016 · $2 billion in seven tranches over 2016–2018 · sixth tranche of $200M, October 2018 · $1.8 billion disbursed",
+    "amount": "$1.8bn",
+    "money": true,
+    "note": "$1.8 billion of the $2 billion credit disbursed, the previous instalments included; the EFSD lists the credit as completed",
+    "text": "A stabilisation credit of $2 billion from the Eurasian Fund for Stabilization and Development, approved on 25 March 2016 to support the reform programme of the Republic of Belarus, in seven tranches. By October 2018 the Eurasian Development Bank, which manages the Fund’s resources, had disbursed $1.8 billion in six tranches; it is budget-wide finance, not tied to one BASE standard.",
+    "by": [
+     "Eurasian Fund for Stabilization and Development",
+     "Eurasian Development Bank"
+    ],
+    "url": "https://eabr.org/en/press/detail/the-edb-extends-the-sixth-tranche-of-the-efsd-credit-to-belarus/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Ratified",
+    "tone": "active",
+    "name": "Rescheduling of payments on Russian state loans, 2025 agreement",
+    "detail": "Signed in Minsk on 27 June 2025 and in Moscow on 30 June 2025 · ratified by the State Duma, January 2026 · Federal Law No. 7-FZ of 30 January 2026",
+    "amount": "",
+    "money": false,
+    "note": "The provisions of the agreement are confidential",
+    "text": "An agreement between the Governments of the Russian Federation and the Republic of Belarus that changes the terms of certain intergovernmental agreements and provides for the rescheduling of payments by Belarus on Russian state loans. The Russian Government submitted it to the State Duma on 15 January 2026.",
+    "by": [
+     "Government of the Russian Federation",
+     "Government of the Republic of Belarus"
+    ],
+    "url": "https://postavy.vitebsk-region.gov.by/special/en/news_region-en/view/russias-state-duma-ratifies-agreement-with-belarus-to-change-credit-repayment-terms-30925-2026/"
+   },
+   {
+    "cat": "bilat",
+    "status": "Ratified",
+    "tone": "active",
+    "name": "Deferral of payments on Russian state loans, 2024 agreement",
+    "detail": "Agreement signed in Moscow on 25 April 2024 · protocol of 11 July 2024 · ratification laws published 20 March 2025",
+    "amount": "$800M",
+    "money": true,
+    "note": "About $800 million of payments deferred, according to the Deputy Finance Minister of Russia",
+    "text": "An intergovernmental agreement and its protocol that postpone payments by Belarus on Russian government loans: principal from 1 April to 31 December 2024 and interest from 1 July to 31 December 2024, to the period 2031–2036. Russia’s ratification laws were passed by the State Duma on 4 March 2025 and the Federation Council on 14 March 2025.",
+    "by": [
+     "Government of the Russian Federation",
+     "Government of the Republic of Belarus"
+    ],
+    "url": "https://www.belarus.by/en/government/events/russia-ratifies-documents-on-deferral-of-payments-on-its-government-loans-by-belarus_i_187890.html"
+   }
+  ],
+  "landmarks": [
+   {
+    "year": "2015",
+    "figure": "$40.71M",
+    "money": true,
+    "title": "Forests managed for the future",
+    "text": "A World Bank loan for forest nurseries, fire control and modern harvesters, to bring four million hectares of forest under more biodiversity-friendly management.",
+    "source": "World Bank, 2015",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P147760"
+   },
+   {
+    "year": "2016",
+    "figure": "$2bn",
+    "money": true,
+    "title": "A stabilisation credit in seven tranches",
+    "text": "Approved by the EFSD Council on 25 March 2016: a $2 billion stabilisation credit to Belarus, in seven tranches planned for 2016–2018; the EFSD lists it as completed.",
+    "source": "EFSD",
+    "url": "https://efsd.org/en/members/by/"
+   },
+   {
+    "year": "2017",
+    "figure": "$1.4bn",
+    "money": true,
+    "title": "Eurobonds to refinance external debt",
+    "text": "Notes of $800M due 2023 and $600M due 2027, issued on 29 June 2017, with the net proceeds to refinance the Republic’s external public debt.",
+    "source": "Ministry of Finance, 2017",
+    "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
+   },
+   {
+    "year": "2019",
+    "figure": "€90M",
+    "money": true,
+    "title": "Heat from woodchips, not gas",
+    "text": "An IBRD loan of €90 million to switch heating to woodchips and renovate apartment buildings; the World Bank ended it on 18 March 2022 and €76.3 million was cancelled.",
+    "source": "World Bank, 2023",
+    "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
+   },
+   {
+    "year": "2020",
+    "figure": "$500M",
+    "money": true,
+    "title": "Budget support through the pandemic",
+    "text": "Approved by the EFSD Council on 9 October 2020: a $500 million financial credit to support the state budget amid the COVID-19 pandemic.",
+    "source": "EFSD, 2020",
+    "url": "https://efsd.org/en/projects/belarus-financial-credit-budget-support-and-or-balance-of-payments-support/"
+   },
+   {
+    "year": "2024",
+    "figure": "$800M",
+    "money": true,
+    "title": "Russian state loan payments deferred",
+    "text": "Signed in Moscow on 25 April 2024: payments on Russian government loans due in April–December 2024 moved to 2031–2036; about $800M, says Russia’s Deputy Finance Minister.",
+    "source": "Belarus.by, 2025",
+    "url": "https://www.belarus.by/en/government/events/russia-ratifies-documents-on-deferral-of-payments-on-its-government-loans-by-belarus_i_187890.html"
+   }
+  ]
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Forest",
+    "figure": "44.1%",
+    "money": false,
+    "label": "Of the land under forest, 2024",
+    "text": "Standing forest that stores carbon and water, and can earn as it stands.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belarus-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Forest-Belarus-300x224.jpg",
+    "alt": "Pine and birch forest in morning mist, Belarus"
+   },
+   {
+    "name": "The Farmland",
+    "figure": "39.1%",
+    "money": false,
+    "label": "Of the land in agriculture, 2024",
+    "text": "Land that can feed the nation and earn abroad, valued and financed against its harvest.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belarus-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Farmland-Belarus-300x224.jpg",
+    "alt": "Golden grain fields and birch trees under a wide sky, Belarus"
+   },
+   {
+    "name": "The People",
+    "figure": "9.1m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "15.9% are under fifteen: the workforce and the market of the next generation.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belarus-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-People-Belarus-300x224.jpg",
+    "alt": "A wide avenue of neoclassical buildings in Minsk at evening, Belarus"
+   },
+   {
+    "name": "The Fresh Water",
+    "figure": "3,684 m³",
+    "money": false,
+    "label": "Renewable fresh water a person, 2022",
+    "text": "Rain and rivers renewed every year: power, irrigation and drinking water.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belarus-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Fresh-Water-Belarus-300x224.jpg",
+    "alt": "A winding river through reed beds and water meadows, Belarus"
+   },
+   {
+    "name": "The Land",
+    "figure": "202,976 km²",
+    "money": false,
+    "label": "Land area, 2024",
+    "text": "Territory to farm, power and protect.",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Belarus-768x573.jpg"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/11/The-Land-Belarus-300x224.jpg",
+    "alt": "Fields, forests and blue lakes stretching to the horizon, Belarus"
+   }
+  ],
+  "pictures": true
+ },
+ "ai": {
+  "note": "How AI is helping the nation develop (blueprint v16.16): other people's programmes already deployed or piloted, each with a dated source.",
+  "checked": "2026-12-05",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "An AI assistant at hospital admissions",
+    "who": "Grodno emergency care hospital, with TeleMed AI",
+    "status": "Rolling out",
+    "text": "Started by July 2025: an AI assistant interviews gynaecology patients on admission and turns their answers into the doctor’s record, cutting queues for expectant mothers.",
+    "source": "BelTA, 18 July 2025",
+    "url": "https://belta.by/regions/view/nejroset-pomogaet-vracham-v-grodnenskoj-bsmp-voprosy-patsientam-zadaet-ii-assistent-727215-2025/"
+   },
+   {
+    "standard": "Enablers",
+    "name": "Forest Guardian fire watch",
+    "who": "ARMOSOFT, a Hi-Tech Park resident, for forestry institutions",
+    "status": "At scale",
+    "text": "Machine vision on about 450 monitoring points finds the exact place and nature of forest fires early; in 2024 it covered all the Ministry of Forestry’s forest fund.",
+    "figure": "100%",
+    "label": "of the Ministry of Forestry’s forest fund covered in 2024",
+    "source": "Hi-Tech Park, 4 June 2024",
+    "url": "https://park.by/en/press/news/Smart%20guardian%20of%20Belarusian%20forests.%20Hi-Tech%20Park%20resident%20protects%20from%20fires/"
+   }
+  ]
+ },
+ "enterprises": {
+  "heading": "Already working in Belarus.",
+  "items": [
+   {
+    "standard": "Health",
+    "name": "Eberbach-Polesye",
+    "text": "A company in Mozyr, described by UNDP as a social commercial enterprise, that opened the first production of polyurethane tyres for wheelchairs in Belarus in 2025, so that people with disabilities can buy quality products in Belarus at a low price instead of ordering them from China. About 24,000 people in Belarus use wheelchairs; through the initiative, 150 have already received new tyres free of charge.",
+    "source": "UNDP Belarus, 2026",
+    "url": "https://www.undp.org/ru/node/565121"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Raik (public association)",
+    "text": "A Mozyr association that first opened a coffee-roasting workshop and then, with UNDP support, the first fully barrier-free space in the country for learning to make coffee, where a person in a wheelchair can train as a barista or coffee roaster.",
+    "source": "UNDP Belarus, 2026",
+    "url": "https://www.undp.org/ru/node/565121"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "ApiMir",
+    "text": "A centre for the development and promotion of beekeeping in Zhlobin district, set up with the support of UNDP and the local authorities, with a demonstration apiary and training and consultations for beginning and experienced beekeepers from across Belarus on turning a traditional craft into a profitable business.",
+    "source": "UNDP Belarus, 2025",
+    "url": "https://www.undp.org/ru/node/545436"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Eco-Innovation Fund",
+    "text": "A local fund for the support of entrepreneurship and rural development in Bragin district, through which local farmers have learned to use environmentally clean technologies for growing crops, raising livestock and making cheese.",
+    "source": "UNDP Belarus, 2025",
+    "url": "https://www.undp.org/ru/node/545436"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Kofeyny Baron",
+    "text": "A coffee-roasting and packaging company created by people who use wheelchairs, one of five social enterprises in a UNDP Accelerator Lab pilot in the Bragin and Khoiniki districts, which received its first international orders and took on another employee with disabilities to manage its online promotion.",
+    "source": "UNDP Belarus, 2024",
+    "url": "https://www.undp.org/belarus/stories/social-entrepreneurship-digital-age"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Vegetables Farm",
+    "text": "A farm in agricultural production that popularises organic products and creates new jobs in rural communities, including for people with disabilities; one of five social enterprises in a UNDP Accelerator Lab pilot in the Bragin and Khoiniki districts.",
+    "source": "UNDP Belarus, 2024",
+    "url": "https://www.undp.org/belarus/stories/social-entrepreneurship-digital-age"
+   }
+  ]
+ },
+ "coverage": {
+  "set_by": "Shelter",
+  "gap": "25.6%",
+  "gap_text": "Of Belarusians lack safely managed sanitation.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 99.0,
+   "display": "99.0%",
+   "note": "Not food insecure; 1% are moderately or severely food insecure",
+   "source": "FAO, 2024",
+   "url": "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=BY"
   },
-  "symbols": [
-    {
-      "kicker": "The national flag",
-      "title": "The flag",
-      "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/by.svg",
-      "alt": "The flag of Belarus: a red band over a green band, the red two thirds of the width and the green one third, with a red-on-white Belarusian national ornament at the hoist",
-      "flag": true
-    },
-    {
-      "kicker": "From the State Emblem",
-      "title": "The flax flower",
-      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-flax.svg",
-      "alt": "A flax flower with five veined petals on a slender stem, with narrow leaves and two buds, from the wreath of the State Emblem, engraved in gold on deep teal",
-      "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
-      "url": "https://mfa.gov.by/en/sgp/state_symbols/"
-    },
-    {
-      "kicker": "From the State Emblem",
-      "title": "The clover",
-      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-clover.svg",
-      "alt": "A round clover flower head on its stem, with three-leaved clover leaves, from the wreath of the State Emblem, engraved in gold on deep teal",
-      "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
-      "url": "https://mfa.gov.by/en/sgp/state_symbols/"
-    },
-    {
-      "kicker": "From the State Emblem",
-      "title": "The ears of wheat",
-      "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-wheat.svg",
-      "alt": "Three ears of wheat with long awns, bound at the stem, from the wreath of the State Emblem, engraved in gold on deep teal",
-      "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
-      "url": "https://mfa.gov.by/en/sgp/state_symbols/"
-    },
-    {
-      "kicker": "1944",
-      "title": "3 July",
-      "mark": "3"
-    }
-  ],
-  "context": {
-    "heading": "Country context and sources",
-    "paras": [
-      "Freedom House rates Belarus Not Free, 7 out of 100 (2026)."
-    ],
-    "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Belarus rated Not Free, with a global score of 7 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      }
-    ]
+  {
+   "name": "Water",
+   "value": 93.1,
+   "display": "93.1%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=BY"
+  },
+  {
+   "name": "Shelter",
+   "value": 74.4,
+   "display": "74.4%",
+   "note": "Safely managed sanitation; 0% of city dwellers live in slums",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BY"
+  },
+  {
+   "name": "Energy",
+   "value": 100.0,
+   "display": "100%",
+   "note": "100% cook with clean fuels and technology; 100% have electricity",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=BY"
+  },
+  {
+   "name": "Education",
+   "value": 100.0,
+   "display": "100",
+   "note": "100% of young people complete lower secondary school",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=BY"
+  },
+  {
+   "name": "Health",
+   "value": 80.0,
+   "display": "80",
+   "note": "WHO service coverage index",
+   "source": "WHO, 2023",
+   "url": "https://ourworldindata.org/grapher/universal-health-coverage-index?country=~BLR"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 96.5,
+   "display": "96.5%",
+   "note": "Above the national poverty line; 3.5% live below it",
+   "source": "World Bank, 2024",
+   "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BY"
   }
+ ],
+ "newswire": [
+  {
+   "date": "2026-08-24",
+   "label": "24 Aug 2026",
+   "title": "Belarus, Russia to jointly spend almost 2 bln Russian rubles on program to overcome Chernobyl NPP disaster aftermath",
+   "highlight": "2 bln Russian rubles",
+   "url": "https://interfax.com/newsroom/top-stories/118838/",
+   "source": "Interfax"
+  },
+  {
+   "date": "2026-08-10",
+   "label": "10 Aug 2026",
+   "title": "Belarusian Ministry of Finance places $30 mln more bonds to complete issue",
+   "highlight": "$30 mln",
+   "url": "https://interfax.com/newsroom/top-stories/118662/",
+   "source": "Interfax"
+  },
+  {
+   "date": "2026-04-26",
+   "label": "26 Apr 2026",
+   "title": "Development Bank Allowed for Another Year to Service Eurobonds in Rubles",
+   "highlight": "",
+   "url": "https://reform.news/en/development-bank-allowed-for-another-year-to-service-eurobonds-in-rubles",
+   "source": "Reform.news"
+  },
+  {
+   "date": "2026-03-04",
+   "label": "4 Mar 2026",
+   "title": "Belarus Finance Ministry to Issue $50 Million in Bonds",
+   "highlight": "$50 Million",
+   "url": "https://reform.news/en/belarus-finance-ministry-to-issue-50-million-in-bonds",
+   "source": "Reform.news"
+  },
+  {
+   "date": "2026-01-30",
+   "label": "30 Jan 2026",
+   "title": "Putin Signs Deferral of Loan Payments Issued to Belarus",
+   "highlight": "",
+   "url": "https://reform.news/en/putin-signs-deferral-of-loan-payments-issued-to-belarus",
+   "source": "Reform.news"
+  },
+  {
+   "date": "2025-09-11",
+   "label": "11 Sep 2025",
+   "title": "Belarus to attract Chinese loan to fit healthcare institutions with medical equipment",
+   "highlight": "",
+   "url": "https://www.belarus.by/en/government/events/belarus-to-attract-chinese-loan-to-fit-healthcare-institutions-with-medical-equipment_i_197698.html",
+   "source": "BelTA via belarus.by"
+  },
+  {
+   "date": "2025-08-25",
+   "label": "25 Aug 2025",
+   "title": "Belarus pays $24 mln on 2026, 2030 Eurobonds in national currency",
+   "highlight": "$24 mln",
+   "url": "https://interfax.com/newsroom/top-stories/113429/",
+   "source": "Interfax"
+  },
+  {
+   "date": "2025-07-16",
+   "label": "16 Jul 2025",
+   "title": "Belarus to attract concessional loan from China for Great Stone industrial park",
+   "highlight": "",
+   "url": "https://www.belarus.by/en/business/business-news/belarus-to-attract-concessional-loan-from-china-for-great-stone-industrial-park_i_194622.html",
+   "source": "BelTA via belarus.by"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-12-19T04:25Z",
+ "reviewed": "2026-12-06T08:58Z",
+ "brief": {
+  "about": "The Belarus Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: “build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.”",
+  "eyebrow": "The Belarus Blueprint · In brief",
+  "heading": "Forest, farmland and fresh water could bring safe sanitation to every home.",
+  "text": "The larger finance on record for Belarus: a $2 billion stabilisation credit from the EFSD in 2016, $1.4 billion of Eurobonds in 2017, and a World Bank loan in 2019 for woodchip heating, mostly cancelled in 2022. All have electricity and clean cooking fuels, all young people complete lower secondary school, 99.0% are free of moderate or severe food insecurity, 96.5% live above the national poverty line, 93.1% have safely managed drinking water and the WHO service coverage index is 80. Shelter is furthest from reach: 74.4% of Belarusians have safely managed sanitation. The Blueprint: only where sanctions allow, and through independent, monitored channels, finance built on the forest, farmland and fresh water could bring safe sanitation to every home.",
+  "link": {
+   "text": "The Data Room for Belarus",
+   "url": "https://perfectnations.com/blueprints/belarus/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "EFSD (the 2016 stabilisation credit)",
+    "url": "https://efsd.org/en/members/by/"
+   },
+   {
+    "text": "Ministry of Finance, 2017 (the Eurobonds)",
+    "url": "https://www.minfin.gov.by/upload/gosdolg/vneshniy/prospekt2023and2027.pdf"
+   },
+   {
+    "text": "World Bank, 2023 (the woodchip heating loan, mostly cancelled in 2022)",
+    "url": "https://documents1.worldbank.org/curated/en/099020424090014202/pdf/P1656511dea1730b31b21b170817cd9f15e.pdf"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed sanitation)",
+    "url": "https://data.worldbank.org/indicator/SH.STA.SMSS.ZS?locations=BY"
+   }
+  ],
+  "checked": "2026-12-05"
+ },
+ "symbols": [
+  {
+   "kicker": "The national flag",
+   "title": "The flag",
+   "img": "https://cdn.jsdelivr.net/npm/flag-icons@7.6.0/flags/1x1/by.svg",
+   "alt": "The flag of Belarus: a red band over a green band, the red two thirds of the width and the green one third, with a red-on-white Belarusian national ornament at the hoist",
+   "flag": true
+  },
+  {
+   "kicker": "From the State Emblem",
+   "title": "The flax flower",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-flax.svg",
+   "alt": "A flax flower with five veined petals on a slender stem, with narrow leaves and two buds, from the wreath of the State Emblem, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
+   "url": "https://mfa.gov.by/en/sgp/state_symbols/"
+  },
+  {
+   "kicker": "From the State Emblem",
+   "title": "The clover",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-clover.svg",
+   "alt": "A round clover flower head on its stem, with three-leaved clover leaves, from the wreath of the State Emblem, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
+   "url": "https://mfa.gov.by/en/sgp/state_symbols/"
+  },
+  {
+   "kicker": "From the State Emblem",
+   "title": "The ears of wheat",
+   "img": "https://cdn.jsdelivr.net/gh/preetisinha70-PN/perfect-nations-public@main/assets/symbols/belarus-wheat.svg",
+   "alt": "Three ears of wheat with long awns, bound at the stem, from the wreath of the State Emblem, engraved in gold on deep teal",
+   "source": "Ministry of Foreign Affairs of the Republic of Belarus, 2026",
+   "url": "https://mfa.gov.by/en/sgp/state_symbols/"
+  },
+  {
+   "kicker": "1944",
+   "title": "3 July",
+   "mark": "3"
+  }
+ ],
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Belarus Not Free, 7 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Belarus rated Not Free, with a global score of 7 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
+ }
 }

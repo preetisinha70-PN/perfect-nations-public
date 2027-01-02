@@ -1,931 +1,914 @@
 {
-  "nation": "Afghanistan",
-  "page_version": "9.0",
-  "updated": "2026-12-12",
-  "steward": {
-    "name": "Farid Rahimi",
-    "role": "Nation Steward of Afghanistan"
-  },
-  "population": 43844111,
-  "hero": {
-    "lead": "A nation of 43.8 million at the crossroads of Asia, where close to $2 billion from the World Bank has reached people since August 2021 through the ARTF and United Nations agencies.",
-    "stats": [
-      {
-        "value": "58.4%",
-        "label": "Of land farmed or grazed"
-      },
-      {
-        "value": "30",
-        "label": "Instruments and investments on record"
-      },
-      {
-        "value": "$1.2B",
-        "label": "CASA-1000 power corridor"
-      }
-    ]
-  },
-  "capital": {
-    "heading": "How finance still reaches the Afghan people.",
-    "record": [
-      {
-        "value": "$1.71B",
-        "money": true,
-        "text": "UN appeal for 2026, for 17.5 million of the 21.9 million people in need",
-        "source": "UN OCHA, 2026",
-        "url": "https://humanitarianaction.info/plan/1502/document/humanitarian-needs-and-response-plan-afghanistan-2026/article/glance-23"
-      },
-      {
-        "value": "$2B",
-        "money": true,
-        "text": "Close to this in World Bank support since August 2021, routed through the ARTF and UN agencies",
-        "source": "World Bank, 2026",
-        "url": "https://www.worldbank.org/en/country/afghanistan/overview"
-      },
-      {
-        "value": "$1.568B",
-        "money": true,
-        "text": "Asian Development Bank grants committed since 2022, delivered through the United Nations",
-        "source": "ADB, 2026",
-        "url": "https://www.adb.org/where-we-work/afghanistan/overview"
-      },
-      {
-        "value": "$1.2B",
-        "money": true,
-        "text": "CASA-1000, the regional power line from Central Asia to Pakistan; work resumed in Afghanistan in December 2024",
-        "source": "World Bank, 2026",
-        "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
-      },
-      {
-        "value": "€162M",
-        "money": true,
-        "text": "EU humanitarian funding for Afghanistan in 2026, the initial allocation",
-        "source": "European Commission, 2026",
-        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/afghanistan_en"
-      }
-    ],
-    "register": [
-      {
-        "cat": "humanitarian",
-        "status": "Allocated",
-        "tone": "granted",
-        "name": "CERF allocation for underfunded emergencies, 2026",
-        "detail": "Released 2 October 2026 · Central Emergency Response Fund · $160 million for 12 underfunded crises",
-        "amount": "$18M",
-        "money": true,
-        "note": "Life-saving help in one of the most underfunded crises on the planet",
-        "text": "An allocation from the UN Central Emergency Response Fund, released by the UN’s aid coordination office to keep life-saving help flowing in 12 of the most underfunded crises on the planet, Afghanistan among them. Humanitarian funding of this kind carries much of the basics for those with the least.",
-        "by": [
-          "UN OCHA",
-          "Central Emergency Response Fund"
-        ],
-        "url": "https://news.un.org/en/story/2026/10/1168516"
-      },
-      {
-        "cat": "humanitarian",
-        "status": "Appeal",
-        "tone": "appeal",
-        "name": "Response Plan for Afghan Returnees 2026",
-        "detail": "Launched 19 May 2026 · April to December 2026 · Border response $100.7 million · Reintegration $428.5 million",
-        "amount": "$529M",
-        "money": true,
-        "note": "An estimated 2.7 million returnees from Iran and Pakistan",
-        "text": "The plan of the United Nations and NGO partners for Afghans returning from Iran and Pakistan: cash, health, nutrition, water and transport at the border, then education, health, water, livelihoods, housing and land rights where they settle. It reaches water, shelter, education, health and livelihood.",
-        "by": [
-          "United Nations",
-          "NGO partners"
-        ],
-        "url": "https://unama.unmissions.org/en/news/un-and-ngos-launch-529-million-usd-response-plan-for-27-million-afghan-returnees-from"
-      },
-      {
-        "cat": "humanitarian",
-        "status": "Allocated",
-        "tone": "annual",
-        "name": "EU humanitarian aid for Afghanistan, 2026",
-        "detail": "Initial allocation for 2026 · Through UN agencies, international organisations and NGOs",
-        "amount": "€162M",
-        "money": true,
-        "note": "About €2.1 billion of EU humanitarian aid since 1994",
-        "text": "The European Commission’s humanitarian funding for Afghanistan in 2026, delivered through its partners: emergency food, health care, nutrition, education in emergencies, water, sanitation and hygiene, protection, shelter and disaster preparedness. It reaches food, water, shelter, education and health.",
-        "by": [
-          "European Commission"
-        ],
-        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/afghanistan_en"
-      },
-      {
-        "cat": "humanitarian",
-        "status": "Appeal",
-        "tone": "appeal",
-        "name": "Humanitarian Needs and Response Plan 2026",
-        "detail": "1 January to 31 December 2026",
-        "amount": "$1.71B",
-        "money": true,
-        "note": "21.9 million people in need; 17.5 million targeted",
-        "text": "The United Nations appeal for Afghanistan in 2026. Humanitarian funding still carries much of the basics: food, water, health care and shelter for those with the least.",
-        "by": [
-          "UN OCHA",
-          "UN agencies and partners"
-        ],
-        "url": "https://humanitarianaction.info/plan/1502/document/humanitarian-needs-and-response-plan-afghanistan-2026/article/glance-23"
-      },
-      {
-        "cat": "multi",
-        "status": "Approved",
-        "tone": "granted",
-        "name": "Community Resilience and Livelihoods, 2026 financing",
-        "detail": "Announced 13 February 2026 · $95 million approved by the World Bank Board · $48 million by the ARTF Steering Committee · UNOPS",
-        "amount": "$143M",
-        "money": true,
-        "note": "Now a $562 million project, extended to all 34 provinces",
-        "text": "A grant that expands community-led support for livelihoods, essential services and climate resilience: cash-for-work, social grants for households that cannot take part, home-based livelihoods for women, and the repair of water reservoirs, irrigation channels and village roads. It carries livelihood, water and food together.",
-        "by": [
-          "World Bank",
-          "Afghanistan Resilience Trust Fund",
-          "UNOPS"
-        ],
-        "url": "https://www.unops.org/news-and-stories/news/for-more-jobs-services-and-climate-resilience-across-afghanistan"
-      },
-      {
-        "cat": "multi",
-        "status": "Approved",
-        "tone": "granted",
-        "name": "Health Emergency Response, Second Additional Financing",
-        "detail": "Approved 15 March 2025 · UNICEF and WFP",
-        "amount": "$241M",
-        "money": true,
-        "note": "Essential health services; care for mothers and newborns",
-        "text": "A second additional financing for the project that keeps essential health and nutrition services running in Afghanistan, with a sharper focus on the quality of care for mothers and newborns. UNICEF delivers the health services and the World Food Programme the nutrition work. It carries health and food.",
-        "by": [
-          "World Bank",
-          "UNICEF",
-          "World Food Programme"
-        ],
-        "url": "https://documents1.worldbank.org/curated/en/099062725110031257/pdf/P178775-66b67181-85b3-47f8-aa52-74ab3f94a69b.pdf"
-      },
-      {
-        "cat": "multi",
-        "status": "Active",
-        "tone": "active",
-        "name": "Education Emergency Response, Additional Financing",
-        "detail": "Grant agreements signed December 2024 · IDA grant SDR 52.6 million · ARTF grant $25 million · UNICEF",
-        "amount": "SDR 52.6M",
-        "money": true,
-        "note": "Plus a $25 million ARTF grant; delivered by UNICEF",
-        "text": "Improves children’s access to learning and the conditions in the schools it supports.",
-        "by": [
-          "World Bank",
-          "UNICEF"
-        ],
-        "url": "https://documents1.worldbank.org/curated/en/099122424110520927/pdf/P1787581d195a60f81850f1a8cf9158f0bc.pdf"
-      },
-      {
-        "cat": "multi",
-        "status": "Active",
-        "tone": "active",
-        "name": "Community Resilience and Livelihoods, Additional Financing, 2024",
-        "detail": "Approved 30 April 2024 · IDA grant $84 million · ARTF $70 million · UNOPS",
-        "amount": "$154M",
-        "money": true,
-        "note": "Short-term employment and essential services",
-        "text": "Expands the project to more areas: short-term employment, essential services such as roads, sanitation and water supply, more livelihood opportunities for women, climate resilience, and jobs and services for returning Afghan migrants.",
-        "by": [
-          "World Bank",
-          "Afghanistan Resilience Trust Fund",
-          "UNOPS"
-        ],
-        "url": "https://www.worldbank.org/en/news/press-release/2024/04/24/afghanistan-world-bank-artf-provide-additional-financing-to-the-afghanistan-community-resilience-and-livelihoods-project"
-      },
-      {
-        "cat": "multi",
-        "status": "Active",
-        "tone": "active",
-        "name": "EMERGe",
-        "detail": "Announced 3 April 2024 · ARTF grant · Aga Khan Foundation and the Afghan Credit Guarantee Foundation",
-        "amount": "$16M",
-        "money": true,
-        "note": "Finance for micro and small enterprises",
-        "text": "Expands access to finance for micro and small enterprises, with a focus on women and women-led businesses.",
-        "by": [
-          "World Bank"
-        ],
-        "url": "https://www.worldbank.org/en/news/press-release/2024/04/03/afghanistan-world-bank-artf-support-access-to-finance-for-small-businesses-women-s-economic-inclusion-with-16m-grant"
-      },
-      {
-        "cat": "multi",
-        "status": "Endorsed",
-        "tone": "active",
-        "name": "ARTF, Approach 3.0",
-        "detail": "Endorsed by the World Bank Board, 15 February 2024",
-        "amount": "IDA grants",
-        "money": false,
-        "note": "Grants through UN agencies and public international organisations",
-        "text": "The current framework: IDA grants for basic services and livelihoods, delivered through UN agencies and other public international organisations.",
-        "by": [
-          "World Bank"
-        ],
-        "url": "https://www.worldbank.org/en/news/press-release/2024/02/15/world-bank-group-announces-next-phase-of-support-for-people-of-afghanistan"
-      },
-      {
-        "cat": "multi",
-        "status": "Approved",
-        "tone": "granted",
-        "name": "ARTF, Approach 2.0",
-        "detail": "Approved 1 March 2022 · Afghanistan Resilience Trust Fund",
-        "amount": "$1.3B+",
-        "money": true,
-        "note": "Delivered outside the authorities",
-        "text": "More than $1.3 billion from the ARTF for health, education, food security, water and livelihoods, delivered through UN agencies and other partners rather than through government.",
-        "by": [
-          "World Bank",
-          "ARTF donors",
-          "UN agencies"
-        ],
-        "url": "https://www.worldbank.org/en/country/afghanistan/overview"
-      },
-      {
-        "cat": "multi",
-        "status": "Decided",
-        "tone": "granted",
-        "name": "ARTF, Approach 1.0",
-        "detail": "Decided 10 December 2021 · ARTF funds · $100 million UNICEF, $180 million WFP",
-        "amount": "$280M",
-        "money": true,
-        "note": "Transferred to UNICEF and the World Food Programme",
-        "text": "The first step to repurpose funds in the ARTF portfolio: $100 million to UNICEF for essential health services and $180 million to the World Food Programme for food security and nutrition operations.",
-        "by": [
-          "World Bank",
-          "UNICEF",
-          "World Food Programme"
-        ],
-        "url": "https://www.worldbank.org/en/news/press-release/2021/12/10/statement-on-the-decision-of-artf-donors-to-transfer-out-280-million-for-the-humanitarian-response-in-afghanistan"
-      },
-      {
-        "cat": "multi",
-        "status": "Approved",
-        "tone": "granted",
-        "name": "Water, Sanitation, Hygiene and Institutional Support",
-        "detail": "Approved 11 December 2020 · IDA $50 million · ARTF $150 million",
-        "amount": "$200M",
-        "money": true,
-        "note": "Urban water",
-        "text": "Improves access to and the quality of water supply in selected cities, and strengthens the capacity of the urban water utility, AUWSSC, which carries out the project.",
-        "by": [
-          "World Bank"
-        ],
-        "url": "https://www.worldbank.org/en/news/press-release/2020/12/11/world-bank-approves-us85-million-grant-to-expand-public-services-access-to-clean-water-and-sanitation-in-afghanistan"
-      },
-      {
-        "cat": "multi",
-        "status": "Resumed",
-        "tone": "active",
-        "name": "CASA-1000 Electricity Transmission and Trade",
-        "detail": "Approved 27 March 2014 · Regional · Work resumed in Afghanistan, December 2024 · Full implementation expected by end 2027",
-        "amount": "$1.2B",
-        "money": true,
-        "note": "The whole regional project: Kyrgyz Republic, Tajikistan, Afghanistan, Pakistan",
-        "text": "A regional line to carry 1,300 megawatts of surplus summer hydropower from the Kyrgyz Republic and Tajikistan across Afghanistan to Pakistan. Work resumed in Afghanistan in December 2024, with payments to contractors made directly into offshore accounts; the World Bank expects the project to be fully implemented by the end of 2027.",
-        "by": [
-          "World Bank"
-        ],
-        "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
-      },
-      {
-        "cat": "multi",
-        "status": "Completed",
-        "tone": "completed",
-        "name": "CASA-1000 Community Support Program",
-        "detail": "Approved 24 March 2014 · Trust fund TF-17012 · Revised closing date 30 June 2022",
-        "amount": "$40M",
-        "money": true,
-        "note": "Electricity and community infrastructure along the line",
-        "text": "A programme to provide access to electricity or other social and economic infrastructure services to communities along the CASA-1000 line in Afghanistan.",
-        "by": [
-          "World Bank"
-        ],
-        "url": "https://documents1.worldbank.org/curated/en/521951622124493425/text/Disclosable-Version-of-the-ISR-CASA-1000-Community-Support-Program-P149410-P149410-Sequence-No-12.txt"
-      },
-      {
-        "cat": "regional",
-        "status": "Granted",
-        "tone": "granted",
-        "name": "ADB grants for health care, nutrition and livelihoods",
-        "detail": "Approval announced 7 December 2026 · Asian Development Fund · $202.5 million through UNICEF · $51 million through WFP",
-        "amount": "$253.5M",
-        "money": true,
-        "note": "Health services for about 19 million people in 17 provinces",
-        "text": "Asian Development Fund grants: $202.5 million through UNICEF for essential health services, including maternal and child health, immunisation, disease control and nutrition, for about 19 million people across 17 provinces; and $51 million through the World Food Programme for cash transfers to more than 69,000 women, with vocational training, business coaching and start-up grants for more than 11,000 participants. It reaches health, food and livelihood.",
-        "by": [
-          "Asian Development Bank",
-          "UNICEF",
-          "World Food Programme"
-        ],
-        "url": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan"
-      },
-      {
-        "cat": "regional",
-        "status": "Granted",
-        "tone": "granted",
-        "name": "ADB grant for health services and farm inputs",
-        "detail": "Approved 9 October 2025 · Asian Development Fund",
-        "amount": "$370M",
-        "money": true,
-        "note": "Health services in 17 provinces; farm inputs for 161,000 households",
-        "text": "An Asian Development Fund grant that continues essential health services in 17 provinces and provides inputs for crop and livestock production to at least 161,000 households. It carries two of the BASE standards: health and food.",
-        "by": [
-          "Asian Development Bank"
-        ],
-        "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
-      },
-      {
-        "cat": "regional",
-        "status": "Granted",
-        "tone": "granted",
-        "name": "ADB grant for food assistance and resilience",
-        "detail": "Approved 9 October 2025 · Asian Development Fund",
-        "amount": "$100M",
-        "money": true,
-        "note": "Hunger hotspots and communities hit by natural hazards",
-        "text": "Food assistance for households in hunger hotspots, community action against weather and natural hazards, and alternative livelihoods for communities hit by natural hazards, including the earthquake of 31 August 2025. It reaches food and livelihood together.",
-        "by": [
-          "Asian Development Bank"
-        ],
-        "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
-      },
-      {
-        "cat": "regional",
-        "status": "Granted",
-        "tone": "granted",
-        "name": "ADB emergency grant after the Nangarhar earthquake",
-        "detail": "Approved 17 September 2025 · Asia Pacific Disaster Response Fund",
-        "amount": "$3M",
-        "money": true,
-        "note": "Food assistance for about 60,000 people",
-        "text": "A fast-tracked grant for life-saving food assistance, in kind or in cash, for about 60,000 people after the earthquake that struck Nangarhar Province on 31 August 2025.",
-        "by": [
-          "Asian Development Bank"
-        ],
-        "url": "https://www.adb.org/news/adb-provide-3-million-emergency-earthquake-relief-afghanistan"
-      },
-      {
-        "cat": "regional",
-        "status": "Pipeline",
-        "tone": "pipeline",
-        "name": "Trans-Afghan railway",
-        "detail": "Signing of a framework agreement on a joint feasibility study set for Kabul, 17 July 2025",
-        "amount": "Feasibility study",
-        "money": false,
-        "note": "Uzbekistan, Afghanistan and Pakistan",
-        "text": "A planned rail link to connect Uzbekistan with Pakistan via Afghanistan and give Central Asian States access to Pakistani seaports. Pakistan’s Ministry of Foreign Affairs announced that its Deputy Prime Minister and Foreign Minister would visit Kabul on 17 July 2025 to sign the three countries’ Framework Agreement on Joint Feasibility Study.",
-        "by": [
-          "Uzbekistan",
-          "Afghanistan",
-          "Pakistan"
-        ],
-        "url": "https://mofa.gov.pk/press-releases/curtain-raiser-deputy-prime-minister-foreign-minister-to-visit-afghanistan-for-signing-of-framework-agreement-on-joint-feasibility-study-of-uap-railway-project"
-      },
-      {
-        "cat": "regional",
-        "status": "Under construction",
-        "tone": "active",
-        "name": "TAPI gas pipeline, Herat section",
-        "detail": "Serhetabat to Herat, 153 km · Construction began 11 September 2024",
-        "amount": "153 km",
-        "money": false,
-        "note": "The key Afghan section of the Turkmenistan–Afghanistan–Pakistan–India pipeline",
-        "text": "The key Afghan section of the Turkmenistan–Afghanistan–Pakistan–India gas pipeline, under construction from Serhetabat to Herat since 11 September 2024. It matters for energy.",
-        "by": [
-          "Turkmenistan",
-          "Afghanistan"
-        ],
-        "url": "https://oilgas.gov.tm/en/posts/news/17575/the-hero-arkadag-discusses-the-progress-of-the-tapi-gas-pipeline-construction-in-afghanistan"
-      },
-      {
-        "cat": "regional",
-        "status": "Granted",
-        "tone": "granted",
-        "name": "ADB grants through the United Nations",
-        "detail": "Approved 25 January 2022 · Asian Development Fund",
-        "amount": "$405M",
-        "money": true,
-        "note": "$200m UNICEF, $135m WFP, $65m FAO, $5m UNDP",
-        "text": "Emergency food for more than 800,000 people, farm inputs for about 390,000 households, basic health care for about 5.3 million people, and community classes for about 264,000 children, with support for female secondary teachers and adolescent girls.",
-        "by": [
-          "Asian Development Bank",
-          "UNICEF",
-          "WFP",
-          "FAO",
-          "UNDP"
-        ],
-        "url": "https://www.adb.org/sites/default/files/project-documents/55343/55343-001-dpta-en.pdf"
-      },
-      {
-        "cat": "regional",
-        "status": "Active",
-        "tone": "active",
-        "name": "Afghanistan Humanitarian Trust Fund",
-        "detail": "Established by the OIC, December 2021 · Managed by the Islamic Development Bank",
-        "amount": "$35M",
-        "money": true,
-        "note": "Pledges of almost US$35 million by March 2024; 16 projects under way",
-        "text": "Grants for agriculture, education, food security, health, irrigation, hygiene and livelihoods, delivered through implementing partners. Donors include the King Salman Humanitarian Aid and Relief Centre, the Saudi Fund for Development and the Kuwait Society for Relief.",
-        "by": [
-          "Islamic Development Bank",
-          "Organisation of Islamic Cooperation"
-        ],
-        "url": "https://www.isdb.org/news/ahtf-unveils-1st-comprehensive-report-on-afghanistan-humanitarian-trust-fund"
-      },
-      {
-        "cat": "bilat",
-        "status": "Signed",
-        "tone": "granted",
-        "name": "Japan grant for alternative livelihoods and drug treatment",
-        "detail": "Grant agreement signed 3 September 2026 · JICA and UNODC · 24 months",
-        "amount": "¥1,488M",
-        "money": true,
-        "note": "Badakhshan, Badghis, Helmand, Kandahar and Takhar; maximum amount",
-        "text": "A Japanese grant, executed by UNODC, that promotes alternative livelihoods for poppy and former poppy farmers and supports drug use prevention, treatment and recovery services in five provinces. It reaches livelihood and health.",
-        "by": [
-          "JICA",
-          "UNODC"
-        ],
-        "url": "https://www.jica.go.jp/english/information/press/2026/20260902_11.html"
-      },
-      {
-        "cat": "bilat",
-        "status": "Allocated",
-        "tone": "granted",
-        "name": "BRIDGE, resilience and reintegration",
-        "detail": "31 August 2026 · €10 million EU allocation to a €13.5 million initiative · 36 months · Aga Khan Foundation",
-        "amount": "€10M",
-        "money": true,
-        "note": "Ten provinces; €3.5 million co-funded by the Aga Khan Foundation",
-        "text": "An EU-funded initiative to strengthen the resilience and reintegration of returnees and internally displaced persons in ten provinces, through climate-smart and regenerative agriculture, jobs and community resilience. It reaches food and livelihood.",
-        "by": [
-          "European Union",
-          "Aga Khan Foundation"
-        ],
-        "url": "https://www.eeas.europa.eu/delegations/afghanistan/eu-allocates-eur10-million-promote-stability-resilience-and-economic-opportunity_en"
-      },
-      {
-        "cat": "bilat",
-        "status": "Allocated",
-        "tone": "granted",
-        "name": "EU support for returnees, through IOM",
-        "detail": "21 June 2026 · New allocation · International Organization for Migration",
-        "amount": "€20M",
-        "money": true,
-        "note": "High-return areas",
-        "text": "A European Union allocation that lets IOM scale up help for displaced people and returnees in high-return areas: protection services, health, psychosocial support, livelihoods and recovery programmes, vocational training and support for small and medium enterprises. It reaches health and livelihood.",
-        "by": [
-          "European Union",
-          "International Organization for Migration"
-        ],
-        "url": "https://www.eeas.europa.eu/delegations/afghanistan/european-union-provide-eur-20-million-support-afghanistan-returnees_en"
-      },
-      {
-        "cat": "bilat",
-        "status": "Signed",
-        "tone": "granted",
-        "name": "Japan grant for polio eradication",
-        "detail": "Grant agreement signed 10 February 2026 · JICA and UNICEF · 12 months",
-        "amount": "¥980M",
-        "money": true,
-        "note": "Polio vaccines and technical support; maximum amount",
-        "text": "A Japanese grant, executed by UNICEF, for the procurement and provision of polio vaccines and for technical support, so that children in Afghanistan are vaccinated against polio. It carries health.",
-        "by": [
-          "JICA",
-          "UNICEF"
-        ],
-        "url": "https://www.jica.go.jp/english/information/press/2025/20260212_11.html"
-      },
-      {
-        "cat": "bilat",
-        "status": "Signed",
-        "tone": "granted",
-        "name": "Japan grant for climate change adaptation in Kabul Province",
-        "detail": "Grant agreement signed 8 February 2026 · JICA and UNOPS",
-        "amount": "¥1,474M",
-        "money": true,
-        "note": "Climate adaptation facilities and community disaster preparedness",
-        "text": "A Japanese grant, executed by UNOPS, to build climate change adaptation facilities in Kabul Province and to help communities handle disaster risks linked to climate change. It matters for water, shelter and livelihood.",
-        "by": [
-          "JICA",
-          "UNOPS"
-        ],
-        "url": "https://www.jica.go.jp/english/information/press/2025/20260209_11.html"
-      },
-      {
-        "cat": "bilat",
-        "status": "Signed",
-        "tone": "granted",
-        "name": "Japan grant for women’s livelihoods in the border areas",
-        "detail": "Grant agreement signed 19 November 2025 · JICA and UNDP · 24 months",
-        "amount": "¥864M",
-        "money": true,
-        "note": "Balkh, Takhar, Badakhshan and Paktika; maximum amount",
-        "text": "A Japanese grant, executed by UNDP, to promote women’s economic activity in four provinces on Afghanistan’s borders: facilities built or rehabilitated, better access to finance and markets, and awareness and training. It carries livelihood.",
-        "by": [
-          "JICA",
-          "UNDP"
-        ],
-        "url": "https://www.jica.go.jp/english/information/press/2025/20251119_11.html"
-      },
-      {
-        "cat": "bilat",
-        "status": "Provided",
-        "tone": "granted",
-        "name": "German support through the World Food Programme, UN agencies and NGOs",
-        "detail": "14 August 2025 · Federal Foreign Office and Federal Ministry for Economic Cooperation and Development",
-        "amount": "€5.8M",
-        "money": true,
-        "note": "Food and basic health care for returnees and border regions",
-        "text": "Additional German funding, on top of existing support through the United Nations, for food and life-saving basic health care, focused on returning Afghans and people in border regions, especially women and children. It carries food and health.",
-        "by": [
-          "German Federal Foreign Office",
-          "Federal Ministry for Economic Cooperation and Development",
-          "World Food Programme"
-        ],
-        "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2730450-2730450"
-      }
-    ],
-    "landmarks": [
-      {
-        "year": "2020",
-        "figure": "$200M",
-        "money": true,
-        "title": "Clean water for the cities",
-        "text": "An IDA and ARTF grant to widen access to safe water in selected cities and build the capacity of the urban water utility.",
-        "source": "World Bank",
-        "url": "https://www.worldbank.org/en/news/press-release/2020/12/11/world-bank-approves-us85-million-grant-to-expand-public-services-access-to-clean-water-and-sanitation-in-afghanistan"
-      },
-      {
-        "year": "2021",
-        "figure": "$280M",
-        "money": true,
-        "title": "Aid rerouted through the UN",
-        "text": "After August 2021, ARTF donors moved $100 million to UNICEF for health and $180 million to the World Food Programme for food and nutrition.",
-        "source": "World Bank",
-        "url": "https://www.worldbank.org/en/news/press-release/2021/12/10/statement-on-the-decision-of-artf-donors-to-transfer-out-280-million-for-the-humanitarian-response-in-afghanistan"
-      },
-      {
-        "year": "2022",
-        "figure": "$405M",
-        "money": true,
-        "title": "Development banks return, through the UN",
-        "text": "ADB grants for emergency food for over 800,000 people, farm inputs for about 390,000 households and basic health care for about 5.3 million.",
-        "source": "Asian Development Bank",
-        "url": "https://www.adb.org/sites/default/files/project-documents/55343/55343-001-dpta-en.pdf"
-      },
-      {
-        "year": "2022",
-        "figure": "$1.3B+",
-        "money": true,
-        "title": "The ARTF reopens for basic services",
-        "text": "Over $1.3 billion for health, education, food security, water and livelihoods, delivered through UN agencies and partners rather than the government.",
-        "source": "World Bank",
-        "url": "https://www.worldbank.org/en/country/afghanistan/overview"
-      },
-      {
-        "year": "2024",
-        "figure": "$1.2B",
-        "money": true,
-        "title": "The power corridor resumes",
-        "text": "Work on CASA-1000, carrying Central Asian hydropower across Afghanistan to Pakistan, resumed in December 2024, with contractors paid offshore.",
-        "source": "World Bank",
-        "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
-      },
-      {
-        "year": "2025",
-        "figure": "$370M",
-        "money": true,
-        "title": "Health and harvests together",
-        "text": "An ADB grant that keeps health services running in 17 provinces and gives at least 161,000 households inputs for crops and livestock.",
-        "source": "Asian Development Bank",
-        "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
-      }
-    ],
-    "lead": "Six landmarks in how development finance has reached Afghans, from 2020 to 2025, each with its source."
-  },
-  "assets": {
-    "heading": "Five assets no balance sheet counts.",
-    "items": [
-      {
-        "name": "The Land",
-        "figure": "58.4%",
-        "money": false,
-        "label": "Of land in agriculture, 2024",
-        "text": "Most of the land is farmed or grazed, while 27.8% of people are undernourished.",
-        "alt": "Terraced fields in an Afghan valley",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Afghanistan-768x560.png"
-        ],
-        "tint": [
-          "#C9B07A",
-          "#5E4A22"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Afghanistan-300x219.png",
-        "ai": true
-      },
-      {
-        "name": "The Snowmelt",
-        "figure": "1,162 m³",
-        "money": false,
-        "label": "Renewable fresh water per person, 2022",
-        "text": "The mountains feed the rivers, and the rivers feed the fields.",
-        "alt": "A mountain river in Afghanistan",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/10/The-Snowmelt-Afghanistan-768x560.png"
-        ],
-        "tint": [
-          "#3FB3A5",
-          "#14596A"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Snowmelt-Afghanistan-300x219.png",
-        "ai": true
-      },
-      {
-        "name": "The Minerals",
-        "figure": "20 areas",
-        "money": false,
-        "label": "Mineralised, delineated by the USGS, 2007",
-        "text": "Copper and iron among known deposits; quantitative estimates exist for copper and rare earths.",
-        "alt": "Mineral-bearing rock in the Afghan mountains",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/10/The-Minerals-Afghanistan-768x560.png"
-        ],
-        "tint": [
-          "#8E8A84",
-          "#3A3632"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Minerals-Afghanistan-300x219.png",
-        "ai": true
-      },
-      {
-        "name": "The Corridor",
-        "figure": "$1.2B",
-        "money": true,
-        "label": "CASA-1000, the whole regional project",
-        "text": "A line to carry Central Asian power across Afghanistan to Pakistan. The World Bank says work in Afghanistan resumed in December 2024.",
-        "alt": "Transmission towers crossing Afghan terrain",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Afghanistan-768x560.png"
-        ],
-        "tint": [
-          "#E07A3A",
-          "#6A2410"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Afghanistan-300x219.png",
-        "ai": true
-      },
-      {
-        "name": "The People",
-        "figure": "43.8m",
-        "money": false,
-        "label": "Citizens, 2025",
-        "text": "Young, and three in four live outside cities.",
-        "alt": "A street market in an Afghan city",
-        "images": [
-          "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Afghanistan-768x560.png"
-        ],
-        "tint": [
-          "#C7684A",
-          "#5A2414"
-        ],
-        "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Afghanistan-300x219.png",
-        "ai": true
-      }
-    ],
-    "pictures": true
-  },
-  "enterprises": {
-    "heading": "Already working in Afghanistan.",
-    "items": [
-      {
-        "standard": "Food",
-        "name": "Local seed dealers",
-        "text": "Farmers redeem subsidised inputs by e-voucher through established networks of private seed enterprises and input dealers; certified seed with adequate fertiliser and good agronomic practices lifts wheat yields by 32.8 percent.",
-        "source": "FAO, 2026",
-        "url": "https://www.fao.org/newsroom/detail/fao-seeks-time-sensitive-support-to-protect-afghanistan%27s-2027-wheat-harvest-ahead-of-critical-planting-window/en"
-      },
-      {
-        "standard": "Water",
-        "name": "Karez revival",
-        "text": "Check dams recharge the ground, and dried-up karez channels flow again in the south.",
-        "source": "UNDP, 2024",
-        "url": "https://www.undp.org/afghanistan/stories/water-table-rethink"
-      },
-      {
-        "standard": "Shelter",
-        "name": "Turquoise Mountain",
-        "text": "150 historic or community buildings restored or rebuilt in old Kabul.",
-        "source": "Turquoise Mountain",
-        "url": "https://www.turquoisemountain.org/afghanistan/muradkhani"
-      },
-      {
-        "standard": "Energy",
-        "name": "Pamir Energy",
-        "text": "Surplus hydropower exported across the river, reaching about 40,000 people in Afghanistan.",
-        "source": "AKDN, 2020",
-        "url": "https://the.akdn/our-stories/pamir-energy-and-future-clean-electricity-central-asia"
-      },
-      {
-        "standard": "Education",
-        "name": "Begum TV",
-        "text": "Secondary school lessons by satellite, 21 hours a day, for girls learning at home.",
-        "source": "Malala Fund, 2024",
-        "url": "https://malala.org/newsroom/begum-organization-for-women-is-using-television-to-give-afghan-girls-access"
-      },
-      {
-        "standard": "Health",
-        "name": "FMIC, Kabul",
-        "text": "A 176-bed hospital renowned for its cardiac surgery programme; it has served over two million patients from all 34 provinces.",
-        "source": "AKDN, 2026",
-        "url": "https://the.akdn/en/where-we-work/central-asia/afghanistan/health-afghanistan"
-      },
-      {
-        "standard": "Livelihood",
-        "name": "Rumi Spice",
-        "text": "Afghan saffron processed by 1,900 women, paid 1.5 times a living wage.",
-        "source": "FoodNavigator, 2018",
-        "url": "https://www.foodnavigator.com/Article/2018/10/09/Rumi-Spice-takes-single-origin-saffron-to-wider-US-audience/"
-      }
-    ]
-  },
-  "coverage": {
-    "score": null,
-    "set_by": "Education",
-    "gap": "9 in 10",
-    "gap_text": "Ten-year-olds in Afghanistan who cannot read a simple text. Education is the standard furthest from reach.",
-    "perfect_capita": "To set"
-  },
-  "guarantees": [
-    {
-      "name": "Food",
-      "value": 62.0,
-      "display": "62%",
-      "note": "Not in food crisis, winter 2026–27",
-      "source": "IPC via WFP, 2026",
-      "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
-    },
-    {
-      "name": "Water",
-      "value": 31.0,
-      "display": "31%",
-      "note": "Safely managed drinking water",
-      "source": "WHO/UNICEF, 2024",
-      "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
-    },
-    {
-      "name": "Shelter",
-      "value": null,
-      "display": "Not measured",
-      "note": "No national measure of housing quality",
-      "source": "UN-Habitat, 2022",
-      "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AF"
-    },
-    {
-      "name": "Energy",
-      "value": 14.0,
-      "display": "14",
-      "note": "About 142 kWh a person a year, against 1,000",
-      "source": "UN Statistics, 2022",
-      "url": "https://unstats.un.org/unsd/energystats/pubs/eprofiles/2022/pab.pdf"
-    },
-    {
-      "name": "Education",
-      "value": null,
-      "display": "Barred",
-      "note": "Girls after grade six; women at university. Over 90% of ten-year-olds cannot read.",
-      "source": "UNICEF/UNESCO, 2025",
-      "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
-    },
-    {
-      "name": "Health",
-      "value": 42.0,
-      "display": "42",
-      "note": "Women barred from medical training since December 2024",
-      "source": "WHO and World Bank, 2023",
-      "url": "https://www.who.int/publications/i/item/9789240117808"
-    },
-    {
-      "name": "Livelihoods",
-      "value": 51.7,
-      "display": "51.7%",
-      "note": "Above the national poverty line, April–June 2023",
-      "source": "World Bank, 2023",
-      "url": "https://openknowledge.worldbank.org/entities/publication/2aeffc3b-4e58-4603-996a-36f6fb652b8a/full"
-    }
+ "nation": "Afghanistan",
+ "page_version": "9.0",
+ "updated": "2026-12-12",
+ "steward": {
+  "name": "Farid Rahimi",
+  "role": "Nation Steward of Afghanistan"
+ },
+ "population": 43844111,
+ "hero": {
+  "lead": "A nation of 43.8 million at the crossroads of Asia, where close to $2 billion from the World Bank has reached people since August 2021 through the ARTF and United Nations agencies.",
+  "stats": [
+   {
+    "value": "58.4%",
+    "label": "Of land farmed or grazed"
+   },
+   {
+    "value": "30",
+    "label": "Instruments and investments on record"
+   },
+   {
+    "value": "$1.2B",
+    "label": "CASA-1000 power corridor"
+   }
+  ]
+ },
+ "capital": {
+  "heading": "How finance still reaches the Afghan people.",
+  "record": [
+   {
+    "value": "$1.71B",
+    "money": true,
+    "text": "UN appeal for 2026, for 17.5 million of the 21.9 million people in need",
+    "source": "UN OCHA, 2026",
+    "url": "https://humanitarianaction.info/plan/1502/document/humanitarian-needs-and-response-plan-afghanistan-2026/article/glance-23"
+   },
+   {
+    "value": "$2B",
+    "money": true,
+    "text": "Close to this in World Bank support since August 2021, routed through the ARTF and UN agencies",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/country/afghanistan/overview"
+   },
+   {
+    "value": "$1.568B",
+    "money": true,
+    "text": "Asian Development Bank grants committed since 2022, delivered through the United Nations",
+    "source": "ADB, 2026",
+    "url": "https://www.adb.org/where-we-work/afghanistan/overview"
+   },
+   {
+    "value": "$1.2B",
+    "money": true,
+    "text": "CASA-1000, the regional power line from Central Asia to Pakistan; work resumed in Afghanistan in December 2024",
+    "source": "World Bank, 2026",
+    "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
+   },
+   {
+    "value": "€162M",
+    "money": true,
+    "text": "EU humanitarian funding for Afghanistan in 2026, the initial allocation",
+    "source": "European Commission, 2026",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/afghanistan_en"
+   }
   ],
-  "newswire": [
-    {
-      "date": "2026-12-07",
-      "label": "7 Dec 2026",
-      "title": "ADB Grants to Boost Health Care, Nutrition, and Livelihoods for Vulnerable Households in Afghanistan",
-      "highlight": "",
-      "url": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan",
-      "source": "Asian Development Bank",
-      "dn": 163,
-      "dn_title": "ADB grants US$253.5 million for health, nutrition and livelihoods in Afghanistan through UN agencies",
-      "dn_figure": "US$253.5m"
-    },
-    {
-      "date": "2026-10-26",
-      "label": "26 Oct 2026",
-      "title": "UAE Aid Agency announces $3 million in support for those returning to Afghanistan",
-      "highlight": "$3 million",
-      "url": "https://www.thenationalnews.com/news/uae/2026/10/26/uae-aid-agency-announces-3-million-in-support-for-those-returning-to-afghanistan/",
-      "source": "The National"
-    },
-    {
-      "date": "2026-10-15",
-      "label": "15 Oct 2026",
-      "title": "Food insecurity and child malnutrition worsen in Afghanistan despite strong agricultural season",
-      "highlight": "",
-      "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season",
-      "source": "World Food Programme"
-    },
-    {
-      "date": "2026-09-23",
-      "label": "23 Sep 2026",
-      "title": "Afghanistan’s Aid Plan Faces 70 Percent Funding Gap, Says UN",
-      "highlight": "",
-      "url": "https://www.afintl.com/en/202609232473",
-      "source": "Afghanistan International"
-    },
-    {
-      "date": "2026-08-06",
-      "label": "6 Aug 2026",
-      "title": "FAO seeks USD 38m for seed and fertiliser for 600,000 farming households",
-      "highlight": "USD 38m",
-      "url": "https://www.world-grain.com/articles/23075-fao-seeks-help-to-protect-afghanistans-wheat-harvest",
-      "source": "World Grain"
-    },
-    {
-      "date": "2026-06-23",
-      "label": "23 Jun 2026",
-      "title": "European Union to provide EUR 20 Million to support Afghanistan returnees",
-      "highlight": "EUR 20 Million",
-      "url": "https://www.eeas.europa.eu/delegations/afghanistan/european-union-provide-eur-20-million-support-afghanistan-returnees_en",
-      "source": "Delegation of the European Union to Afghanistan"
-    },
-    {
-      "date": "2026-05-19",
-      "label": "19 May 2026",
-      "title": "UN and NGOs launch 529 million USD response plan for 2.7 million Afghan returnees from Iran and Pakistan",
-      "highlight": "529 million USD",
-      "url": "https://unama.unmissions.org/en/news/un-and-ngos-launch-529-million-usd-response-plan-for-27-million-afghan-returnees-from",
-      "source": "UNAMA"
-    },
-    {
-      "date": "2026-05-13",
-      "label": "13 May 2026",
-      "title": "Afghanistan crisis deepens as record returns, drought and aid cuts strain economy",
-      "highlight": "",
-      "url": "https://news.un.org/en/story/2026/05/1167500",
-      "source": "UN News"
-    }
+  "register": [
+   {
+    "cat": "humanitarian",
+    "status": "Allocated",
+    "tone": "granted",
+    "name": "CERF allocation for underfunded emergencies, 2026",
+    "detail": "Released 2 October 2026 · Central Emergency Response Fund · $160 million for 12 underfunded crises",
+    "amount": "$18M",
+    "money": true,
+    "note": "Life-saving help in one of the most underfunded crises on the planet",
+    "text": "An allocation from the UN Central Emergency Response Fund, released by the UN’s aid coordination office to keep life-saving help flowing in 12 of the most underfunded crises on the planet, Afghanistan among them. Humanitarian funding of this kind carries much of the basics for those with the least.",
+    "by": [
+     "UN OCHA",
+     "Central Emergency Response Fund"
+    ],
+    "url": "https://news.un.org/en/story/2026/10/1168516"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Response Plan for Afghan Returnees 2026",
+    "detail": "Launched 19 May 2026 · April to December 2026 · Border response $100.7 million · Reintegration $428.5 million",
+    "amount": "$529M",
+    "money": true,
+    "note": "An estimated 2.7 million returnees from Iran and Pakistan",
+    "text": "The plan of the United Nations and NGO partners for Afghans returning from Iran and Pakistan: cash, health, nutrition, water and transport at the border, then education, health, water, livelihoods, housing and land rights where they settle. It reaches water, shelter, education, health and livelihood.",
+    "by": [
+     "United Nations",
+     "NGO partners"
+    ],
+    "url": "https://unama.unmissions.org/en/news/un-and-ngos-launch-529-million-usd-response-plan-for-27-million-afghan-returnees-from"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Allocated",
+    "tone": "annual",
+    "name": "EU humanitarian aid for Afghanistan, 2026",
+    "detail": "Initial allocation for 2026 · Through UN agencies, international organisations and NGOs",
+    "amount": "€162M",
+    "money": true,
+    "note": "About €2.1 billion of EU humanitarian aid since 1994",
+    "text": "The European Commission’s humanitarian funding for Afghanistan in 2026, delivered through its partners: emergency food, health care, nutrition, education in emergencies, water, sanitation and hygiene, protection, shelter and disaster preparedness. It reaches food, water, shelter, education and health.",
+    "by": [
+     "European Commission"
+    ],
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/afghanistan_en"
+   },
+   {
+    "cat": "humanitarian",
+    "status": "Appeal",
+    "tone": "appeal",
+    "name": "Humanitarian Needs and Response Plan 2026",
+    "detail": "1 January to 31 December 2026",
+    "amount": "$1.71B",
+    "money": true,
+    "note": "21.9 million people in need; 17.5 million targeted",
+    "text": "The United Nations appeal for Afghanistan in 2026. Humanitarian funding still carries much of the basics: food, water, health care and shelter for those with the least.",
+    "by": [
+     "UN OCHA",
+     "UN agencies and partners"
+    ],
+    "url": "https://humanitarianaction.info/plan/1502/document/humanitarian-needs-and-response-plan-afghanistan-2026/article/glance-23"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Community Resilience and Livelihoods, 2026 financing",
+    "detail": "Announced 13 February 2026 · $95 million approved by the World Bank Board · $48 million by the ARTF Steering Committee · UNOPS",
+    "amount": "$143M",
+    "money": true,
+    "note": "Now a $562 million project, extended to all 34 provinces",
+    "text": "A grant that expands community-led support for livelihoods, essential services and climate resilience: cash-for-work, social grants for households that cannot take part, home-based livelihoods for women, and the repair of water reservoirs, irrigation channels and village roads. It carries livelihood, water and food together.",
+    "by": [
+     "World Bank",
+     "Afghanistan Resilience Trust Fund",
+     "UNOPS"
+    ],
+    "url": "https://www.unops.org/news-and-stories/news/for-more-jobs-services-and-climate-resilience-across-afghanistan"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Health Emergency Response, Second Additional Financing",
+    "detail": "Approved 15 March 2025 · UNICEF and WFP",
+    "amount": "$241M",
+    "money": true,
+    "note": "Essential health services; care for mothers and newborns",
+    "text": "A second additional financing for the project that keeps essential health and nutrition services running in Afghanistan, with a sharper focus on the quality of care for mothers and newborns. UNICEF delivers the health services and the World Food Programme the nutrition work. It carries health and food.",
+    "by": [
+     "World Bank",
+     "UNICEF",
+     "World Food Programme"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099062725110031257/pdf/P178775-66b67181-85b3-47f8-aa52-74ab3f94a69b.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Education Emergency Response, Additional Financing",
+    "detail": "Grant agreements signed December 2024 · IDA grant SDR 52.6 million · ARTF grant $25 million · UNICEF",
+    "amount": "SDR 52.6M",
+    "money": true,
+    "note": "Plus a $25 million ARTF grant; delivered by UNICEF",
+    "text": "Improves children’s access to learning and the conditions in the schools it supports.",
+    "by": [
+     "World Bank",
+     "UNICEF"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/099122424110520927/pdf/P1787581d195a60f81850f1a8cf9158f0bc.pdf"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "Community Resilience and Livelihoods, Additional Financing, 2024",
+    "detail": "Approved 30 April 2024 · IDA grant $84 million · ARTF $70 million · UNOPS",
+    "amount": "$154M",
+    "money": true,
+    "note": "Short-term employment and essential services",
+    "text": "Expands the project to more areas: short-term employment, essential services such as roads, sanitation and water supply, more livelihood opportunities for women, climate resilience, and jobs and services for returning Afghan migrants.",
+    "by": [
+     "World Bank",
+     "Afghanistan Resilience Trust Fund",
+     "UNOPS"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/04/24/afghanistan-world-bank-artf-provide-additional-financing-to-the-afghanistan-community-resilience-and-livelihoods-project"
+   },
+   {
+    "cat": "multi",
+    "status": "Active",
+    "tone": "active",
+    "name": "EMERGe",
+    "detail": "Announced 3 April 2024 · ARTF grant · Aga Khan Foundation and the Afghan Credit Guarantee Foundation",
+    "amount": "$16M",
+    "money": true,
+    "note": "Finance for micro and small enterprises",
+    "text": "Expands access to finance for micro and small enterprises, with a focus on women and women-led businesses.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/04/03/afghanistan-world-bank-artf-support-access-to-finance-for-small-businesses-women-s-economic-inclusion-with-16m-grant"
+   },
+   {
+    "cat": "multi",
+    "status": "Endorsed",
+    "tone": "active",
+    "name": "ARTF, Approach 3.0",
+    "detail": "Endorsed by the World Bank Board, 15 February 2024",
+    "amount": "IDA grants",
+    "money": false,
+    "note": "Grants through UN agencies and public international organisations",
+    "text": "The current framework: IDA grants for basic services and livelihoods, delivered through UN agencies and other public international organisations.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2024/02/15/world-bank-group-announces-next-phase-of-support-for-people-of-afghanistan"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "ARTF, Approach 2.0",
+    "detail": "Approved 1 March 2022 · Afghanistan Resilience Trust Fund",
+    "amount": "$1.3B+",
+    "money": true,
+    "note": "Delivered outside the authorities",
+    "text": "More than $1.3 billion from the ARTF for health, education, food security, water and livelihoods, delivered through UN agencies and other partners rather than through government.",
+    "by": [
+     "World Bank",
+     "ARTF donors",
+     "UN agencies"
+    ],
+    "url": "https://www.worldbank.org/en/country/afghanistan/overview"
+   },
+   {
+    "cat": "multi",
+    "status": "Decided",
+    "tone": "granted",
+    "name": "ARTF, Approach 1.0",
+    "detail": "Decided 10 December 2021 · ARTF funds · $100 million UNICEF, $180 million WFP",
+    "amount": "$280M",
+    "money": true,
+    "note": "Transferred to UNICEF and the World Food Programme",
+    "text": "The first step to repurpose funds in the ARTF portfolio: $100 million to UNICEF for essential health services and $180 million to the World Food Programme for food security and nutrition operations.",
+    "by": [
+     "World Bank",
+     "UNICEF",
+     "World Food Programme"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2021/12/10/statement-on-the-decision-of-artf-donors-to-transfer-out-280-million-for-the-humanitarian-response-in-afghanistan"
+   },
+   {
+    "cat": "multi",
+    "status": "Approved",
+    "tone": "granted",
+    "name": "Water, Sanitation, Hygiene and Institutional Support",
+    "detail": "Approved 11 December 2020 · IDA $50 million · ARTF $150 million",
+    "amount": "$200M",
+    "money": true,
+    "note": "Urban water",
+    "text": "Improves access to and the quality of water supply in selected cities, and strengthens the capacity of the urban water utility, AUWSSC, which carries out the project.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/news/press-release/2020/12/11/world-bank-approves-us85-million-grant-to-expand-public-services-access-to-clean-water-and-sanitation-in-afghanistan"
+   },
+   {
+    "cat": "multi",
+    "status": "Resumed",
+    "tone": "active",
+    "name": "CASA-1000 Electricity Transmission and Trade",
+    "detail": "Approved 27 March 2014 · Regional · Work resumed in Afghanistan, December 2024 · Full implementation expected by end 2027",
+    "amount": "$1.2B",
+    "money": true,
+    "note": "The whole regional project: Kyrgyz Republic, Tajikistan, Afghanistan, Pakistan",
+    "text": "A regional line to carry 1,300 megawatts of surplus summer hydropower from the Kyrgyz Republic and Tajikistan across Afghanistan to Pakistan. Work resumed in Afghanistan in December 2024, with payments to contractors made directly into offshore accounts; the World Bank expects the project to be fully implemented by the end of 2027.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
+   },
+   {
+    "cat": "multi",
+    "status": "Completed",
+    "tone": "completed",
+    "name": "CASA-1000 Community Support Program",
+    "detail": "Approved 24 March 2014 · Trust fund TF-17012 · Revised closing date 30 June 2022",
+    "amount": "$40M",
+    "money": true,
+    "note": "Electricity and community infrastructure along the line",
+    "text": "A programme to provide access to electricity or other social and economic infrastructure services to communities along the CASA-1000 line in Afghanistan.",
+    "by": [
+     "World Bank"
+    ],
+    "url": "https://documents1.worldbank.org/curated/en/521951622124493425/text/Disclosable-Version-of-the-ISR-CASA-1000-Community-Support-Program-P149410-P149410-Sequence-No-12.txt"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "ADB grants for health care, nutrition and livelihoods",
+    "detail": "Approval announced 7 December 2026 · Asian Development Fund · $202.5 million through UNICEF · $51 million through WFP",
+    "amount": "$253.5M",
+    "money": true,
+    "note": "Health services for about 19 million people in 17 provinces",
+    "text": "Asian Development Fund grants: $202.5 million through UNICEF for essential health services, including maternal and child health, immunisation, disease control and nutrition, for about 19 million people across 17 provinces; and $51 million through the World Food Programme for cash transfers to more than 69,000 women, with vocational training, business coaching and start-up grants for more than 11,000 participants. It reaches health, food and livelihood.",
+    "by": [
+     "Asian Development Bank",
+     "UNICEF",
+     "World Food Programme"
+    ],
+    "url": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "ADB grant for health services and farm inputs",
+    "detail": "Approved 9 October 2025 · Asian Development Fund",
+    "amount": "$370M",
+    "money": true,
+    "note": "Health services in 17 provinces; farm inputs for 161,000 households",
+    "text": "An Asian Development Fund grant that continues essential health services in 17 provinces and provides inputs for crop and livestock production to at least 161,000 households. It carries two of the BASE standards: health and food.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "ADB grant for food assistance and resilience",
+    "detail": "Approved 9 October 2025 · Asian Development Fund",
+    "amount": "$100M",
+    "money": true,
+    "note": "Hunger hotspots and communities hit by natural hazards",
+    "text": "Food assistance for households in hunger hotspots, community action against weather and natural hazards, and alternative livelihoods for communities hit by natural hazards, including the earthquake of 31 August 2025. It reaches food and livelihood together.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "ADB emergency grant after the Nangarhar earthquake",
+    "detail": "Approved 17 September 2025 · Asia Pacific Disaster Response Fund",
+    "amount": "$3M",
+    "money": true,
+    "note": "Food assistance for about 60,000 people",
+    "text": "A fast-tracked grant for life-saving food assistance, in kind or in cash, for about 60,000 people after the earthquake that struck Nangarhar Province on 31 August 2025.",
+    "by": [
+     "Asian Development Bank"
+    ],
+    "url": "https://www.adb.org/news/adb-provide-3-million-emergency-earthquake-relief-afghanistan"
+   },
+   {
+    "cat": "regional",
+    "status": "Under construction",
+    "tone": "active",
+    "name": "TAPI gas pipeline, Herat section",
+    "detail": "Serhetabat to Herat, 153 km · Construction began 11 September 2024",
+    "amount": "153 km",
+    "money": false,
+    "note": "The key Afghan section of the Turkmenistan–Afghanistan–Pakistan–India pipeline",
+    "text": "The key Afghan section of the Turkmenistan–Afghanistan–Pakistan–India gas pipeline, under construction from Serhetabat to Herat since 11 September 2024. It matters for energy.",
+    "by": [
+     "Turkmenistan",
+     "Afghanistan"
+    ],
+    "url": "https://oilgas.gov.tm/en/posts/news/17575/the-hero-arkadag-discusses-the-progress-of-the-tapi-gas-pipeline-construction-in-afghanistan"
+   },
+   {
+    "cat": "regional",
+    "status": "Granted",
+    "tone": "granted",
+    "name": "ADB grants through the United Nations",
+    "detail": "Approved 25 January 2022 · Asian Development Fund",
+    "amount": "$405M",
+    "money": true,
+    "note": "$200m UNICEF, $135m WFP, $65m FAO, $5m UNDP",
+    "text": "Emergency food for more than 800,000 people, farm inputs for about 390,000 households, basic health care for about 5.3 million people, and community classes for about 264,000 children, with support for female secondary teachers and adolescent girls.",
+    "by": [
+     "Asian Development Bank",
+     "UNICEF",
+     "WFP",
+     "FAO",
+     "UNDP"
+    ],
+    "url": "https://www.adb.org/sites/default/files/project-documents/55343/55343-001-dpta-en.pdf"
+   },
+   {
+    "cat": "regional",
+    "status": "Active",
+    "tone": "active",
+    "name": "Afghanistan Humanitarian Trust Fund",
+    "detail": "Established by the OIC, December 2021 · Managed by the Islamic Development Bank",
+    "amount": "$35M",
+    "money": true,
+    "note": "Pledges of almost US$35 million by March 2024; 16 projects under way",
+    "text": "Grants for agriculture, education, food security, health, irrigation, hygiene and livelihoods, delivered through implementing partners. Donors include the King Salman Humanitarian Aid and Relief Centre, the Saudi Fund for Development and the Kuwait Society for Relief.",
+    "by": [
+     "Islamic Development Bank",
+     "Organisation of Islamic Cooperation"
+    ],
+    "url": "https://www.isdb.org/news/ahtf-unveils-1st-comprehensive-report-on-afghanistan-humanitarian-trust-fund"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Japan grant for alternative livelihoods and drug treatment",
+    "detail": "Grant agreement signed 3 September 2026 · JICA and UNODC · 24 months",
+    "amount": "¥1,488M",
+    "money": true,
+    "note": "Badakhshan, Badghis, Helmand, Kandahar and Takhar; maximum amount",
+    "text": "A Japanese grant, executed by UNODC, that promotes alternative livelihoods for poppy and former poppy farmers and supports drug use prevention, treatment and recovery services in five provinces. It reaches livelihood and health.",
+    "by": [
+     "JICA",
+     "UNODC"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260902_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Allocated",
+    "tone": "granted",
+    "name": "BRIDGE, resilience and reintegration",
+    "detail": "31 August 2026 · €10 million EU allocation to a €13.5 million initiative · 36 months · Aga Khan Foundation",
+    "amount": "€10M",
+    "money": true,
+    "note": "Ten provinces; €3.5 million co-funded by the Aga Khan Foundation",
+    "text": "An EU-funded initiative to strengthen the resilience and reintegration of returnees and internally displaced persons in ten provinces, through climate-smart and regenerative agriculture, jobs and community resilience. It reaches food and livelihood.",
+    "by": [
+     "European Union",
+     "Aga Khan Foundation"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/afghanistan/eu-allocates-eur10-million-promote-stability-resilience-and-economic-opportunity_en"
+   },
+   {
+    "cat": "bilat",
+    "status": "Allocated",
+    "tone": "granted",
+    "name": "EU support for returnees, through IOM",
+    "detail": "21 June 2026 · New allocation · International Organization for Migration",
+    "amount": "€20M",
+    "money": true,
+    "note": "High-return areas",
+    "text": "A European Union allocation that lets IOM scale up help for displaced people and returnees in high-return areas: protection services, health, psychosocial support, livelihoods and recovery programmes, vocational training and support for small and medium enterprises. It reaches health and livelihood.",
+    "by": [
+     "European Union",
+     "International Organization for Migration"
+    ],
+    "url": "https://www.eeas.europa.eu/delegations/afghanistan/european-union-provide-eur-20-million-support-afghanistan-returnees_en"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Japan grant for polio eradication",
+    "detail": "Grant agreement signed 10 February 2026 · JICA and UNICEF · 12 months",
+    "amount": "¥980M",
+    "money": true,
+    "note": "Polio vaccines and technical support; maximum amount",
+    "text": "A Japanese grant, executed by UNICEF, for the procurement and provision of polio vaccines and for technical support, so that children in Afghanistan are vaccinated against polio. It carries health.",
+    "by": [
+     "JICA",
+     "UNICEF"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20260212_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Japan grant for climate change adaptation in Kabul Province",
+    "detail": "Grant agreement signed 8 February 2026 · JICA and UNOPS",
+    "amount": "¥1,474M",
+    "money": true,
+    "note": "Climate adaptation facilities and community disaster preparedness",
+    "text": "A Japanese grant, executed by UNOPS, to build climate change adaptation facilities in Kabul Province and to help communities handle disaster risks linked to climate change. It matters for water, shelter and livelihood.",
+    "by": [
+     "JICA",
+     "UNOPS"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20260209_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Signed",
+    "tone": "granted",
+    "name": "Japan grant for women’s livelihoods in the border areas",
+    "detail": "Grant agreement signed 19 November 2025 · JICA and UNDP · 24 months",
+    "amount": "¥864M",
+    "money": true,
+    "note": "Balkh, Takhar, Badakhshan and Paktika; maximum amount",
+    "text": "A Japanese grant, executed by UNDP, to promote women’s economic activity in four provinces on Afghanistan’s borders: facilities built or rehabilitated, better access to finance and markets, and awareness and training. It carries livelihood.",
+    "by": [
+     "JICA",
+     "UNDP"
+    ],
+    "url": "https://www.jica.go.jp/english/information/press/2025/20251119_11.html"
+   },
+   {
+    "cat": "bilat",
+    "status": "Provided",
+    "tone": "granted",
+    "name": "German support through the World Food Programme, UN agencies and NGOs",
+    "detail": "14 August 2025 · Federal Foreign Office and Federal Ministry for Economic Cooperation and Development",
+    "amount": "€5.8M",
+    "money": true,
+    "note": "Food and basic health care for returnees and border regions",
+    "text": "Additional German funding, on top of existing support through the United Nations, for food and life-saving basic health care, focused on returning Afghans and people in border regions, especially women and children. It carries food and health.",
+    "by": [
+     "German Federal Foreign Office",
+     "Federal Ministry for Economic Cooperation and Development",
+     "World Food Programme"
+    ],
+    "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2730450-2730450"
+   }
   ],
-  "dispatches": [],
-  "checked": "2026-11-26T04:20Z",
-  "reviewed": "2026-12-11T09:07Z",
-  "brief": {
-    "about": "The Afghanistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: \"build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.\"",
-    "eyebrow": "The Afghanistan Blueprint · In brief",
-    "heading": "Monitored finance could keep the basics reaching families. Schooling comes first.",
-    "text": "Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. On the BASE standards, 31% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
-    "link": {
-      "text": "The Data Room for Afghanistan",
-      "url": "https://perfectnations.com/blueprints/afghanistan/#bp-dataroom"
-    },
-    "sources": [
-      {
-        "text": "World Bank, Afghanistan overview, 2026 (support since August 2021)",
-        "url": "https://www.worldbank.org/en/country/afghanistan/overview"
-      },
-      {
-        "text": "WHO/UNICEF, 2024 (safely managed water)",
-        "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
-      },
-      {
-        "text": "IPC, via the World Food Programme, 2026 (acute food insecurity, November to April)",
-        "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
-      },
-      {
-        "text": "UNICEF and UNESCO, 2025 (education)",
-        "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
-      }
+  "landmarks": [
+   {
+    "year": "2020",
+    "figure": "$200M",
+    "money": true,
+    "title": "Clean water for the cities",
+    "text": "An IDA and ARTF grant to widen access to safe water in selected cities and build the capacity of the urban water utility.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2020/12/11/world-bank-approves-us85-million-grant-to-expand-public-services-access-to-clean-water-and-sanitation-in-afghanistan"
+   },
+   {
+    "year": "2021",
+    "figure": "$280M",
+    "money": true,
+    "title": "Aid rerouted through the UN",
+    "text": "After August 2021, ARTF donors moved $100 million to UNICEF for health and $180 million to the World Food Programme for food and nutrition.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2021/12/10/statement-on-the-decision-of-artf-donors-to-transfer-out-280-million-for-the-humanitarian-response-in-afghanistan"
+   },
+   {
+    "year": "2022",
+    "figure": "$405M",
+    "money": true,
+    "title": "Development banks return, through the UN",
+    "text": "ADB grants for emergency food for over 800,000 people, farm inputs for about 390,000 households and basic health care for about 5.3 million.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/sites/default/files/project-documents/55343/55343-001-dpta-en.pdf"
+   },
+   {
+    "year": "2022",
+    "figure": "$1.3B+",
+    "money": true,
+    "title": "The ARTF reopens for basic services",
+    "text": "Over $1.3 billion for health, education, food security, water and livelihoods, delivered through UN agencies and partners rather than the government.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/country/afghanistan/overview"
+   },
+   {
+    "year": "2024",
+    "figure": "$1.2B",
+    "money": true,
+    "title": "The power corridor resumes",
+    "text": "Work on CASA-1000, carrying Central Asian hydropower across Afghanistan to Pakistan, resumed in December 2024, with contractors paid offshore.",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/country/afghanistan/brief/updated-q-a-on-casa-1000-resumption-in-afghanistan"
+   },
+   {
+    "year": "2025",
+    "figure": "$370M",
+    "money": true,
+    "title": "Health and harvests together",
+    "text": "An ADB grant that keeps health services running in 17 provinces and gives at least 161,000 households inputs for crops and livestock.",
+    "source": "Asian Development Bank",
+    "url": "https://www.adb.org/news/adb-grants-support-food-security-health-services-resilience-afghan-people"
+   }
+  ],
+  "lead": "Six landmarks in how development finance has reached Afghans, from 2020 to 2025, each with its source."
+ },
+ "assets": {
+  "heading": "Five assets no balance sheet counts.",
+  "items": [
+   {
+    "name": "The Land",
+    "figure": "58.4%",
+    "money": false,
+    "label": "Of land in agriculture, 2024",
+    "text": "Most of the land is farmed or grazed, while 27.8% of people are undernourished.",
+    "alt": "Terraced fields in an Afghan valley",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Afghanistan-768x560.png"
     ],
-    "checked": "2026-12-03"
+    "tint": [
+     "#C9B07A",
+     "#5E4A22"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Land-Afghanistan-300x219.png",
+    "ai": true
+   },
+   {
+    "name": "The Snowmelt",
+    "figure": "1,162 m³",
+    "money": false,
+    "label": "Renewable fresh water per person, 2022",
+    "text": "The mountains feed the rivers, and the rivers feed the fields.",
+    "alt": "A mountain river in Afghanistan",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/10/The-Snowmelt-Afghanistan-768x560.png"
+    ],
+    "tint": [
+     "#3FB3A5",
+     "#14596A"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Snowmelt-Afghanistan-300x219.png",
+    "ai": true
+   },
+   {
+    "name": "The Minerals",
+    "figure": "20 areas",
+    "money": false,
+    "label": "Mineralised, delineated by the USGS, 2007",
+    "text": "Copper and iron among known deposits; quantitative estimates exist for copper and rare earths.",
+    "alt": "Mineral-bearing rock in the Afghan mountains",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/10/The-Minerals-Afghanistan-768x560.png"
+    ],
+    "tint": [
+     "#8E8A84",
+     "#3A3632"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Minerals-Afghanistan-300x219.png",
+    "ai": true
+   },
+   {
+    "name": "The Corridor",
+    "figure": "$1.2B",
+    "money": true,
+    "label": "CASA-1000, the whole regional project",
+    "text": "A line to carry Central Asian power across Afghanistan to Pakistan. The World Bank says work in Afghanistan resumed in December 2024.",
+    "alt": "Transmission towers crossing Afghan terrain",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Afghanistan-768x560.png"
+    ],
+    "tint": [
+     "#E07A3A",
+     "#6A2410"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-Corridor-Afghanistan-300x219.png",
+    "ai": true
+   },
+   {
+    "name": "The People",
+    "figure": "43.8m",
+    "money": false,
+    "label": "Citizens, 2025",
+    "text": "Young, and three in four live outside cities.",
+    "alt": "A street market in an Afghan city",
+    "images": [
+     "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Afghanistan-768x560.png"
+    ],
+    "tint": [
+     "#C7684A",
+     "#5A2414"
+    ],
+    "thumb": "https://perfectnations.com/wp-content/uploads/2026/10/The-People-Afghanistan-300x219.png",
+    "ai": true
+   }
+  ],
+  "pictures": true
+ },
+ "enterprises": {
+  "heading": "Already working in Afghanistan.",
+  "items": [
+   {
+    "standard": "Food",
+    "name": "Local seed dealers",
+    "text": "Farmers redeem subsidised inputs by e-voucher through established networks of private seed enterprises and input dealers; certified seed with adequate fertiliser and good agronomic practices lifts wheat yields by 32.8 percent.",
+    "source": "FAO, 2026",
+    "url": "https://www.fao.org/newsroom/detail/fao-seeks-time-sensitive-support-to-protect-afghanistan%27s-2027-wheat-harvest-ahead-of-critical-planting-window/en"
+   },
+   {
+    "standard": "Water",
+    "name": "Karez revival",
+    "text": "Check dams recharge the ground, and dried-up karez channels flow again in the south.",
+    "source": "UNDP, 2024",
+    "url": "https://www.undp.org/afghanistan/stories/water-table-rethink"
+   },
+   {
+    "standard": "Shelter",
+    "name": "Turquoise Mountain",
+    "text": "150 historic or community buildings restored or rebuilt in old Kabul.",
+    "source": "Turquoise Mountain",
+    "url": "https://www.turquoisemountain.org/afghanistan/muradkhani"
+   },
+   {
+    "standard": "Energy",
+    "name": "Pamir Energy",
+    "text": "Surplus hydropower exported across the river, reaching about 40,000 people in Afghanistan.",
+    "source": "AKDN, 2020",
+    "url": "https://the.akdn/our-stories/pamir-energy-and-future-clean-electricity-central-asia"
+   },
+   {
+    "standard": "Education",
+    "name": "Begum TV",
+    "text": "Secondary school lessons by satellite, 21 hours a day, for girls learning at home.",
+    "source": "Malala Fund, 2024",
+    "url": "https://malala.org/newsroom/begum-organization-for-women-is-using-television-to-give-afghan-girls-access"
+   },
+   {
+    "standard": "Health",
+    "name": "FMIC, Kabul",
+    "text": "A 176-bed hospital renowned for its cardiac surgery programme; it has served over two million patients from all 34 provinces.",
+    "source": "AKDN, 2026",
+    "url": "https://the.akdn/en/where-we-work/central-asia/afghanistan/health-afghanistan"
+   },
+   {
+    "standard": "Livelihood",
+    "name": "Rumi Spice",
+    "text": "Afghan saffron processed by 1,900 women, paid 1.5 times a living wage.",
+    "source": "FoodNavigator, 2018",
+    "url": "https://www.foodnavigator.com/Article/2018/10/09/Rumi-Spice-takes-single-origin-saffron-to-wider-US-audience/"
+   }
+  ]
+ },
+ "coverage": {
+  "score": null,
+  "set_by": "Education",
+  "gap": "9 in 10",
+  "gap_text": "Ten-year-olds in Afghanistan who cannot read a simple text. Education is the standard furthest from reach.",
+  "perfect_capita": "To set"
+ },
+ "guarantees": [
+  {
+   "name": "Food",
+   "value": 62.0,
+   "display": "62%",
+   "note": "Not in food crisis, winter 2026–27",
+   "source": "IPC via WFP, 2026",
+   "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
   },
-  "context": {
-    "heading": "Country context and sources",
-    "paras": [
-      "Freedom House rates Afghanistan Not Free, 8 out of 100 (2026)."
-    ],
-    "sources": [
-      {
-        "text": "Freedom House, Freedom in the World 2026 (Afghanistan rated Not Free, with a global score of 8 out of 100)",
-        "url": "https://freedomhouse.org/country/scores"
-      }
-    ]
+  {
+   "name": "Water",
+   "value": 31.0,
+   "display": "31%",
+   "note": "Safely managed drinking water",
+   "source": "WHO/UNICEF, 2024",
+   "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
+  },
+  {
+   "name": "Shelter",
+   "value": null,
+   "display": "Not measured",
+   "note": "No national measure of housing quality",
+   "source": "UN-Habitat, 2022",
+   "url": "https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS?locations=AF"
+  },
+  {
+   "name": "Energy",
+   "value": 14.0,
+   "display": "14",
+   "note": "About 142 kWh a person a year, against 1,000",
+   "source": "UN Statistics, 2022",
+   "url": "https://unstats.un.org/unsd/energystats/pubs/eprofiles/2022/pab.pdf"
+  },
+  {
+   "name": "Education",
+   "value": null,
+   "display": "Barred",
+   "note": "Girls after grade six; women at university. Over 90% of ten-year-olds cannot read.",
+   "source": "UNICEF/UNESCO, 2025",
+   "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
+  },
+  {
+   "name": "Health",
+   "value": 42.0,
+   "display": "42",
+   "note": "Women barred from medical training since December 2024",
+   "source": "WHO and World Bank, 2023",
+   "url": "https://www.who.int/publications/i/item/9789240117808"
+  },
+  {
+   "name": "Livelihoods",
+   "value": 51.7,
+   "display": "51.7%",
+   "note": "Above the national poverty line, April–June 2023",
+   "source": "World Bank, 2023",
+   "url": "https://openknowledge.worldbank.org/entities/publication/2aeffc3b-4e58-4603-996a-36f6fb652b8a/full"
   }
+ ],
+ "newswire": [
+  {
+   "date": "2026-12-07",
+   "label": "7 Dec 2026",
+   "title": "ADB Grants to Boost Health Care, Nutrition, and Livelihoods for Vulnerable Households in Afghanistan",
+   "highlight": "",
+   "url": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan",
+   "source": "Asian Development Bank",
+   "dn": 163,
+   "dn_title": "ADB grants US$253.5 million for health, nutrition and livelihoods in Afghanistan through UN agencies",
+   "dn_figure": "US$253.5m"
+  },
+  {
+   "date": "2026-10-26",
+   "label": "26 Oct 2026",
+   "title": "UAE Aid Agency announces $3 million in support for those returning to Afghanistan",
+   "highlight": "$3 million",
+   "url": "https://www.thenationalnews.com/news/uae/2026/10/26/uae-aid-agency-announces-3-million-in-support-for-those-returning-to-afghanistan/",
+   "source": "The National"
+  },
+  {
+   "date": "2026-10-15",
+   "label": "15 Oct 2026",
+   "title": "Food insecurity and child malnutrition worsen in Afghanistan despite strong agricultural season",
+   "highlight": "",
+   "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season",
+   "source": "World Food Programme"
+  },
+  {
+   "date": "2026-09-23",
+   "label": "23 Sep 2026",
+   "title": "Afghanistan’s Aid Plan Faces 70 Percent Funding Gap, Says UN",
+   "highlight": "",
+   "url": "https://www.afintl.com/en/202609232473",
+   "source": "Afghanistan International"
+  },
+  {
+   "date": "2026-08-06",
+   "label": "6 Aug 2026",
+   "title": "FAO seeks USD 38m for seed and fertiliser for 600,000 farming households",
+   "highlight": "USD 38m",
+   "url": "https://www.world-grain.com/articles/23075-fao-seeks-help-to-protect-afghanistans-wheat-harvest",
+   "source": "World Grain"
+  },
+  {
+   "date": "2026-06-23",
+   "label": "23 Jun 2026",
+   "title": "European Union to provide EUR 20 Million to support Afghanistan returnees",
+   "highlight": "EUR 20 Million",
+   "url": "https://www.eeas.europa.eu/delegations/afghanistan/european-union-provide-eur-20-million-support-afghanistan-returnees_en",
+   "source": "Delegation of the European Union to Afghanistan"
+  },
+  {
+   "date": "2026-05-19",
+   "label": "19 May 2026",
+   "title": "UN and NGOs launch 529 million USD response plan for 2.7 million Afghan returnees from Iran and Pakistan",
+   "highlight": "529 million USD",
+   "url": "https://unama.unmissions.org/en/news/un-and-ngos-launch-529-million-usd-response-plan-for-27-million-afghan-returnees-from",
+   "source": "UNAMA"
+  },
+  {
+   "date": "2026-05-13",
+   "label": "13 May 2026",
+   "title": "Afghanistan crisis deepens as record returns, drought and aid cuts strain economy",
+   "highlight": "",
+   "url": "https://news.un.org/en/story/2026/05/1167500",
+   "source": "UN News"
+  }
+ ],
+ "dispatches": [],
+ "checked": "2026-11-26T04:20Z",
+ "reviewed": "2026-12-11T09:07Z",
+ "brief": {
+  "about": "The Afghanistan Blueprint in brief, carried in the Letter as its blueprint panel (v16.13). Preeti Sinha, Founder, 3 Dec 2026: \"build up all the other 195 blueprints to the standard of the Barbados blueprint. Start alphabetically.\"",
+  "eyebrow": "The Afghanistan Blueprint · In brief",
+  "heading": "Monitored finance could keep the basics reaching families. Schooling comes first.",
+  "text": "Since August 2021, development finance has reached Afghans through the United Nations rather than the government: close to $2 billion from the World Bank alone, through the ARTF and UN agencies. On the BASE standards, 31% of Afghans have safely managed drinking water, 19.2 million people, nearly four in ten, face high levels of acute food insecurity this winter, and girls are barred from school after grade six while over 90% of ten-year-olds cannot read. The Blueprint: only through UN agencies and independent, monitored channels, and only where sanctions allow, finance could keep the basics reaching people directly and help open schooling to every child.",
+  "link": {
+   "text": "The Data Room for Afghanistan",
+   "url": "https://perfectnations.com/blueprints/afghanistan/#bp-dataroom"
+  },
+  "sources": [
+   {
+    "text": "World Bank, Afghanistan overview, 2026 (support since August 2021)",
+    "url": "https://www.worldbank.org/en/country/afghanistan/overview"
+   },
+   {
+    "text": "WHO/UNICEF, 2024 (safely managed water)",
+    "url": "https://www.sdg6data.org/country-or-area/Afghanistan"
+   },
+   {
+    "text": "IPC, via the World Food Programme, 2026 (acute food insecurity, November to April)",
+    "url": "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
+   },
+   {
+    "text": "UNICEF and UNESCO, 2025 (education)",
+    "url": "https://www.unicef.org/afghanistan/press-releases/afghanistans-education-system-facing-deepening-crisis-both-girls-and-boys-warn"
+   }
+  ],
+  "checked": "2026-12-03"
+ },
+ "context": {
+  "heading": "Country context and sources",
+  "paras": [
+   "Freedom House rates Afghanistan Not Free, 8 out of 100 (2026)."
+  ],
+  "sources": [
+   {
+    "text": "Freedom House, Freedom in the World 2026 (Afghanistan rated Not Free, with a global score of 8 out of 100)",
+    "url": "https://freedomhouse.org/country/scores"
+   }
+  ]
+ }
 }

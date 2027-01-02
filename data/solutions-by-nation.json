@@ -1,6 +1,6 @@
 {
  "page": "solutions-by-nation",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "about": "Built by tools/build_state_of_nations.py from data/<nation>.json (coverage, guarantees, capital.register) and data/capital-architecture.json. Read by perfectnations.com/state-of-nations/ on every visit. Adds no fact: change a figure in its nation file, then rebuild.",
  "standards": [
   {
@@ -1623,11 +1623,11 @@
     ]
    ],
    "at_work": {
-    "name": "Regional DARES, distributed renewable energy, phase 1",
-    "amount": "$200M",
+    "name": "EnDev results-based financing for off-grid solar, Benin",
+    "amount": "€3,060,000",
     "money": true,
-    "status": "Approved",
-    "url": "https://www.worldbank.org/en/news/press-release/2026/06/22/world-bank-supports-regional-program-to-expand-renewable-energy-access-and-create-jobs-in-west-and-central-africa"
+    "status": "Completed",
+    "url": "https://assets.publishing.service.gov.uk/media/5ad89732ed915d32a65dbed6/Results-Based-Financing-for-Low-Carbon-Energy-Access-Programme.PDF"
    },
    "solutions": [],
    "design": null
@@ -2108,13 +2108,7 @@
      "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BN"
     ]
    ],
-   "at_work": {
-    "name": "Development Fund, 12th National Development Plan, 2026/2027",
-    "amount": "BND480M",
-    "money": true,
-    "status": "Proposed",
-    "url": "https://www.mof.gov.bn/wp-content/uploads/2026/03/Slaid-Pembentangan-Kertas-Cadangan-Peruntukan-Wang-Kemajuan-2026-2027.pdf"
-   },
+   "at_work": null,
    "solutions": [],
    "design": null
   },
@@ -10543,10 +10537,10 @@
     ],
     [
      "Education",
-     "91.7",
-     91.7,
-     "91.7% of young people complete lower secondary school",
-     "World Bank, 2024",
+     "92.2",
+     92.2,
+     "92.2% of young people complete lower secondary school",
+     "World Bank, 2025",
      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.ZS?locations=PW"
     ],
     [
@@ -11217,11 +11211,11 @@
     ]
    ],
    "at_work": {
-    "name": "InvestEU Fomento-FEI",
-    "amount": "€6.5bn",
+    "name": "Storm Kristin loan for small and mid-sized firms",
+    "amount": "€500M",
     "money": true,
-    "status": "Announced",
-    "url": "https://portugal.gov.pt/en/gc25/communication/news/portugal-offers-65-billion-euros-in-corporate-funding-"
+    "status": "Signed",
+    "url": "https://www.eib.org/en/press/all/2026-515-eib-and-bpf-to-strengthen-support-for-portuguese-smes-and-midcaps-affected-by-storm-kristin-with-up-to-eur-500-million-in-long-term-financing"
    },
    "solutions": [
     53
