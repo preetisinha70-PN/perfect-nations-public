@@ -37,6 +37,7 @@
  ],
  "ncol": "Care covered (index)",
  "nsub": "The WHO service coverage index, 0 to 100, from each nation’s blueprint: how many essential health services reach the people who need them.",
+ "nnote": "This is not a ranking. The index joins many services in one score, and a small gap between two nations means little.",
  "measures": [
   {
    "key": "uhc",

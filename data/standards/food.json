@@ -40,7 +40,8 @@
   "Food"
  ],
  "ncol": "Food secure",
- "nsub": "Share of people who are not food insecure, from each nation’s blueprint (FAO). Nations measured another way are ranked apart.",
+ "nsub": "Share of people who are not food insecure, from each nation’s blueprint (FAO). Nations measured another way are listed apart.",
+ "nnote": "This is not a ranking. FAO builds each figure from people’s own answers in a national survey, often of about 1,000 adults, averaged over three years. It shows who can afford and reach food, not how much food a nation grows or holds, and a small gap between two nations may be no gap at all.",
  "measures": [
   {
    "key": "fies",
